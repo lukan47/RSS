@@ -1173,93 +1173,6 @@ Not every organization is ready for a commercial engagement, but every organizat
 Whether organizations turn to Sophos or another qualified provider, our message is the same. Prepare now, know who to call, and get experienced help when you need it.
 
 The goal is to prevent as many organizations as possible from becoming the next emergency.",first-party,1,full
-ed82b16303b3,ed82b16303b3,2026-12-15 00:00 UTC,"Attacks, Breaches & Threat Intel",Sophos,Sophos Blogs,Threat Intelligence; Endpoint Security; Identity Security Posture Management; Vulnerability Management,Article,Additional details on Cisco FMC attacks delivering Cyclops Blink,https://www.sophos.com/en-us/blog/additional-details-on-cisco-fmc-attacks-delivering-cyclops-blink,"Campaign and malware details Several weeks after the March 3 disclosure of a critical vulnerability (CVE-2026-20079) that impacts Cisco FMC devices, Sophos detected malicious...","In a 2026 campaign, threat actors compromised internet-facing Cisco Firewall Management Center (FMC) devices and deployed open-source tunneling software and a sophisticated implant to the devices. Counter Threat Unit™ (CTU) analysis of the implant samples revealed significant code overlap with the Cyclops Blink malware that is likely associated with the Russia-based IRON VIKING threat group (also known as Sandworm and Seashell Blizzard). CTU™ researchers assess with high confidence that the implants are a Cyclops Blink variant that is compiled for x86-64 Linux systems and enhanced with additional intelligence-gathering capabilities.
-
-Campaign and malware details
-
-Several weeks after the March 3 disclosure of a critical vulnerability (CVE-2026-20079) that impacts Cisco FMC devices, Sophos detected malicious command-line activity originating from IP address 89[.]34[.]96[.]56. Analysis of the activity led to a compromised FMC device on which an attacker had issued shell commands that explored account details in the /etc/passwd and /etc/shadow files, gathered host information via ‘uname -a’, listed various directory contents, and added a new account named ‘ciscoSupport’. After setting a custom password for the new account, the threat actor logged into the account using the ‘su’ command, listed the contents of /tmp, and then changed the permissions of a file downloaded from 89[.]34[.]96[.]56 so that it was executable. Network telemetry showed hourly connections from the FMC device to that IP address on ports 43856 and 49172.
-
-Sophos researchers analyzed the file (timezone_check) and identified it as an updated Cyclops Blink variant. The stealthy backdoor was first documented by the UK National Cyber Security Centre (NCSC) in 2022 and linked to Russian military intelligence. The 2026 sample contained command and control (C2) configuration parameters that matched the beaconing that CTU researchers observed in telemetry.
-
-Evidence indicated that other threat actors obtained access to the compromised FMC devices. However, a direct link to the Cyclops Blink activity was difficult to establish based on available logs. For example, threat actors used Wget to download a copy of the open-source Chisel tunneling tool (chisel_1.11.5_linux_amd64) from 91[.]214[.]78[.]118:8000 to one FMC device. Subsequent connections between the device and the remote server via ports 443 and 22 indicated an active tunnel. It is unclear if the Cyclops Blink implant was used to initiate the Chisel download and execution.
-
-The attackers then conducted internal discovery by probing internal Active Directory accounts then moved laterally into critical domain infrastructure via multiple administrative accounts the threat actors had likely compromised. Network telemetry did not indicate if Cyclops Blink or Chisel enabled the post-compromise activity, so it is possible the threat actors used alternative backdoor access channels. However, the use of compromised FMC devices to gather intelligence is consistent with the design of the 2026 Cyclops Blink variant.
-
-In a separate incident, CTU researchers identified another Cyclops Blink implant on a compromised Cisco FMC device. The sample shared the same functionality and embedded C2 configuration as the other 2026 sample. In this incident, the threat actor probed the Cisco FMC from the observed Cyclops Blink C2 address in reconnaissance activity that started mid-May. In early June, the implant was installed and began beaconing to its C2 server.
-
-Multiple crontab-based backdoor and persistence mechanisms were identified on the compromised Cisco FMC appliances exploited in this campaign. However, CTU researchers were unable to establish a clear relationship between these mechanisms and the Cyclops Blink implant. One crontab entry is a bash script that decrypts and executes a Base64-encoded blob that checks for the presence of a running process named ‘defunct’. If the process is not found, the script sets a few environment variables before running the ‘defunct’ binary located in the /usr/bin directory (see Figure 1). CTU analysis determined that ‘defunct’ is a copy of the open-source Global Socket (gsocket) networking toolkit, and a related ‘defunct.dat’ file is its associated secrets file.
-
-Figure 1: Gsocket binary (defunct) launched via Cisco FMC’s crontab
-
-Third-party reporting from August 2024 and July 2025 describe cryptominer campaigns that executed a similarly structured crontab entry using a gsocket binary with the same name. Cisco researchers observed the same crontab script and binary in a March 2026 campaign that dropped XMRig malware on compromised Cisco Catalyst SD-WAN devices. However, there was no evidence of cryptomining activity in the incidents analyzed by CTU researchers.
-
-A second crontab entry runs a shell script (/usr/local/bin/start-gost.sh) that modifies the local firewall and starts a SOCKS5 tunnel by using a copy of the open-source GO Simple Tunnel (gost) tunneling tool (see Figure 2).
-
-Figure 2: Contents of the start-gost.sh shell script executed via cron
-
-A third crontab entry establishes and maintains a netcat named pipe reverse shell with the external host 89[.]44[.]80[.]7 (see Figure 3). This tunneling technique uses native Unix utilities and leaves a minimal footprint on disk.
-
-Figure 3: Netcat named pipe reverse shell started from cron
-
-The third entry closely resembles a persistence mechanism described in a September 2026 Cisco Talos report. The report details abuse of two vulnerabilities impacting Cisco’s Secure FMC software (CVE-2026-20079 and CVE-2026-20316) in three separate activity clusters linked to state and cybercriminal threat actors. Cisco attributes two artifacts — a Cyclops Blink variant that communicated with C2 server 89[.]34[.]96[.]56, and a netcat named pipe reverse shell connected to 91[.]214[.]78[.]118 — to a cluster named UAT-11823. However, the evidence observed by CTU researchers does not support this connection, and they associate these artifacts with two separate clusters.
-
-A mix of Russian Cyclops Blink malware and ecrime-linked backdoors appeared on multiple compromised Cisco FMC devices in April and May 2026, weeks after vendor disclosure. These examples highlight the recurring pattern of rapid exploit development, targeting, and device compromise. The threat actors may choose to leverage that access for additional gain (e.g., monetizing CPU processing cycles, deploying ransomware, or stealing sensitive information).
-
-Recommendations
-
-Organizations should identify and patch Cisco FMC devices vulnerable to CVE-2026-20079 and CVE-2026-20316 as appropriate. Security teams should investigate potentially compromised FMC devices by reviewing available logs for signs of network reconnaissance or lateral movement originating from the device.
-
-Countermeasures and indicators
-
-The following Sophos countermeasure relates to this threat:
-
-Linux/Agnt-JG
-
-The threat indicators in Table 1 can be used to detect activity related to this threat. Note that IP addresses can be reallocated. The IP addresses may contain malicious content, so consider the risks before opening them in a browser.
-
-Indicator
-
-Type
-
-Context
-
-89[.]34[.]96[.]56
-
-IP address
-
-Cyclops Blink C2 server linked to Cisco FMC exploitation campaign
-
-91[.]214[.]78[.]118
-
-IP address
-
-Chisel C2 server linked to Cisco FMC exploitation campaign
-
-89[.] 44[.]80[.]7
-
-IP address
-
-Netcat named pipe reverse shell server linked to Cisco FMC exploitation campaign
-
-d94f75a70b5cabaf786ac57177ed841732e62bdcc9a29e06e5b41d9be567bcfa
-
-SHA256 hash
-
-gsocket binary (‘defunct’) linked to Cisco FMC exploitation campaign
-
-18821dbb53892d6faa14b1f063517a0302057290
-
-SHA1 hash
-
-gsocket binary (‘defunct’) linked to Cisco FMC exploitation campaign
-
-d75cb9920d1d3d280518ddccfe4789d2
-
-MD5 hash
-
-gsocket binary (‘defunct’) linked to Cisco FMC exploitation campaign
-
-Table 1: Indicators for this threat",first-party,1,full
 bf24598c4aa7,bf24598c4aa7,2026-12-15 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Vulnerability Management; AI Security; Data Security Posture Management; Threat Intelligence,Article,Outrunning AI-Enabled Attacks: Closing the Speed Gap in Patching and Incident Response,https://www.sophos.com/en-us/blog/outrunning-ai-enabled-attacks-closing-the-speed-gap-in-patching-and-incident-response,"First, patch-only strategies lose when exploitation precedes the patch, so exposure reduction and compensating controls matter as much as speed","This article is part of an ongoing series from Sophos frontline security operations specialists, sharing the expertise they use to strengthen our industry-leading Managed Detection and Response (MDR) service and defend customers against evolving AI-era threats.
 
 The speed gap in numbers
@@ -1423,6 +1336,93 @@ Verizon 2026 DBIR coverage: SecurityWeek, TechTarget, Qualys, Veracode
 NIST, Cyber AI Profile, IR 8596 preliminary draft (December 2025)
 
 Search snippets and secondary coverage, not the full Verizon, Sophos, IBM, ReliaQuest or VulnCheck reports, were the basis for several of those figures. CSF 2.0, the AI RMF, ATLAS and SP 800-61 Rev. 3 are described from general knowledge of the standards, not from pages opened for this article.",first-party,1,full
+ed82b16303b3,ed82b16303b3,2026-12-15 00:00 UTC,"Attacks, Breaches & Threat Intel",Sophos,Sophos Blogs,Threat Intelligence; Endpoint Security; Identity Security Posture Management; Vulnerability Management,Article,Additional details on Cisco FMC attacks delivering Cyclops Blink,https://www.sophos.com/en-us/blog/additional-details-on-cisco-fmc-attacks-delivering-cyclops-blink,"Campaign and malware details Several weeks after the March 3 disclosure of a critical vulnerability (CVE-2026-20079) that impacts Cisco FMC devices, Sophos detected malicious...","In a 2026 campaign, threat actors compromised internet-facing Cisco Firewall Management Center (FMC) devices and deployed open-source tunneling software and a sophisticated implant to the devices. Counter Threat Unit™ (CTU) analysis of the implant samples revealed significant code overlap with the Cyclops Blink malware that is likely associated with the Russia-based IRON VIKING threat group (also known as Sandworm and Seashell Blizzard). CTU™ researchers assess with high confidence that the implants are a Cyclops Blink variant that is compiled for x86-64 Linux systems and enhanced with additional intelligence-gathering capabilities.
+
+Campaign and malware details
+
+Several weeks after the March 3 disclosure of a critical vulnerability (CVE-2026-20079) that impacts Cisco FMC devices, Sophos detected malicious command-line activity originating from IP address 89[.]34[.]96[.]56. Analysis of the activity led to a compromised FMC device on which an attacker had issued shell commands that explored account details in the /etc/passwd and /etc/shadow files, gathered host information via ‘uname -a’, listed various directory contents, and added a new account named ‘ciscoSupport’. After setting a custom password for the new account, the threat actor logged into the account using the ‘su’ command, listed the contents of /tmp, and then changed the permissions of a file downloaded from 89[.]34[.]96[.]56 so that it was executable. Network telemetry showed hourly connections from the FMC device to that IP address on ports 43856 and 49172.
+
+Sophos researchers analyzed the file (timezone_check) and identified it as an updated Cyclops Blink variant. The stealthy backdoor was first documented by the UK National Cyber Security Centre (NCSC) in 2022 and linked to Russian military intelligence. The 2026 sample contained command and control (C2) configuration parameters that matched the beaconing that CTU researchers observed in telemetry.
+
+Evidence indicated that other threat actors obtained access to the compromised FMC devices. However, a direct link to the Cyclops Blink activity was difficult to establish based on available logs. For example, threat actors used Wget to download a copy of the open-source Chisel tunneling tool (chisel_1.11.5_linux_amd64) from 91[.]214[.]78[.]118:8000 to one FMC device. Subsequent connections between the device and the remote server via ports 443 and 22 indicated an active tunnel. It is unclear if the Cyclops Blink implant was used to initiate the Chisel download and execution.
+
+The attackers then conducted internal discovery by probing internal Active Directory accounts then moved laterally into critical domain infrastructure via multiple administrative accounts the threat actors had likely compromised. Network telemetry did not indicate if Cyclops Blink or Chisel enabled the post-compromise activity, so it is possible the threat actors used alternative backdoor access channels. However, the use of compromised FMC devices to gather intelligence is consistent with the design of the 2026 Cyclops Blink variant.
+
+In a separate incident, CTU researchers identified another Cyclops Blink implant on a compromised Cisco FMC device. The sample shared the same functionality and embedded C2 configuration as the other 2026 sample. In this incident, the threat actor probed the Cisco FMC from the observed Cyclops Blink C2 address in reconnaissance activity that started mid-May. In early June, the implant was installed and began beaconing to its C2 server.
+
+Multiple crontab-based backdoor and persistence mechanisms were identified on the compromised Cisco FMC appliances exploited in this campaign. However, CTU researchers were unable to establish a clear relationship between these mechanisms and the Cyclops Blink implant. One crontab entry is a bash script that decrypts and executes a Base64-encoded blob that checks for the presence of a running process named ‘defunct’. If the process is not found, the script sets a few environment variables before running the ‘defunct’ binary located in the /usr/bin directory (see Figure 1). CTU analysis determined that ‘defunct’ is a copy of the open-source Global Socket (gsocket) networking toolkit, and a related ‘defunct.dat’ file is its associated secrets file.
+
+Figure 1: Gsocket binary (defunct) launched via Cisco FMC’s crontab
+
+Third-party reporting from August 2024 and July 2025 describe cryptominer campaigns that executed a similarly structured crontab entry using a gsocket binary with the same name. Cisco researchers observed the same crontab script and binary in a March 2026 campaign that dropped XMRig malware on compromised Cisco Catalyst SD-WAN devices. However, there was no evidence of cryptomining activity in the incidents analyzed by CTU researchers.
+
+A second crontab entry runs a shell script (/usr/local/bin/start-gost.sh) that modifies the local firewall and starts a SOCKS5 tunnel by using a copy of the open-source GO Simple Tunnel (gost) tunneling tool (see Figure 2).
+
+Figure 2: Contents of the start-gost.sh shell script executed via cron
+
+A third crontab entry establishes and maintains a netcat named pipe reverse shell with the external host 89[.]44[.]80[.]7 (see Figure 3). This tunneling technique uses native Unix utilities and leaves a minimal footprint on disk.
+
+Figure 3: Netcat named pipe reverse shell started from cron
+
+The third entry closely resembles a persistence mechanism described in a September 2026 Cisco Talos report. The report details abuse of two vulnerabilities impacting Cisco’s Secure FMC software (CVE-2026-20079 and CVE-2026-20316) in three separate activity clusters linked to state and cybercriminal threat actors. Cisco attributes two artifacts — a Cyclops Blink variant that communicated with C2 server 89[.]34[.]96[.]56, and a netcat named pipe reverse shell connected to 91[.]214[.]78[.]118 — to a cluster named UAT-11823. However, the evidence observed by CTU researchers does not support this connection, and they associate these artifacts with two separate clusters.
+
+A mix of Russian Cyclops Blink malware and ecrime-linked backdoors appeared on multiple compromised Cisco FMC devices in April and May 2026, weeks after vendor disclosure. These examples highlight the recurring pattern of rapid exploit development, targeting, and device compromise. The threat actors may choose to leverage that access for additional gain (e.g., monetizing CPU processing cycles, deploying ransomware, or stealing sensitive information).
+
+Recommendations
+
+Organizations should identify and patch Cisco FMC devices vulnerable to CVE-2026-20079 and CVE-2026-20316 as appropriate. Security teams should investigate potentially compromised FMC devices by reviewing available logs for signs of network reconnaissance or lateral movement originating from the device.
+
+Countermeasures and indicators
+
+The following Sophos countermeasure relates to this threat:
+
+Linux/Agnt-JG
+
+The threat indicators in Table 1 can be used to detect activity related to this threat. Note that IP addresses can be reallocated. The IP addresses may contain malicious content, so consider the risks before opening them in a browser.
+
+Indicator
+
+Type
+
+Context
+
+89[.]34[.]96[.]56
+
+IP address
+
+Cyclops Blink C2 server linked to Cisco FMC exploitation campaign
+
+91[.]214[.]78[.]118
+
+IP address
+
+Chisel C2 server linked to Cisco FMC exploitation campaign
+
+89[.] 44[.]80[.]7
+
+IP address
+
+Netcat named pipe reverse shell server linked to Cisco FMC exploitation campaign
+
+d94f75a70b5cabaf786ac57177ed841732e62bdcc9a29e06e5b41d9be567bcfa
+
+SHA256 hash
+
+gsocket binary (‘defunct’) linked to Cisco FMC exploitation campaign
+
+18821dbb53892d6faa14b1f063517a0302057290
+
+SHA1 hash
+
+gsocket binary (‘defunct’) linked to Cisco FMC exploitation campaign
+
+d75cb9920d1d3d280518ddccfe4789d2
+
+MD5 hash
+
+gsocket binary (‘defunct’) linked to Cisco FMC exploitation campaign
+
+Table 1: Indicators for this threat",first-party,1,full
 20e84a23f450,20e84a23f450,2026-12-14 00:00 UTC,General Security News,Sophos,Sophos Blogs,Network Security; Compliance Management; Server & Workload Protection,Article,Getting ready for post-quantum cryptography: what Sophos Firewall customers can do today,https://www.sophos.com/en-us/blog/getting-ready-for-post-quantum-cryptography-what-sophos-firewall-customers-can-do-today,"This capability, introduced with Sophos Firewall IS (SFOS) v22 MR2, gives you visibility into where post-quantum key exchange is already used on your network and the policy...","On December 16, 2026, join our webinar, Cryptographic Resilience: What You Need to Know and How to Prepare, to learn what advances in AI and quantum computing mean for your business, get practical steps to strengthen your protections today, and hear about Sophos' quantum-readiness plans.Register now.
 
 What Sophos Firewall delivers today

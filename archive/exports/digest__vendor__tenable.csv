@@ -1,5 +1,5 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
-684bb8045ae0,684bb8045ae0,2026-12-25 03:58 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Endpoint Security; Vulnerability Management,Article,CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor,https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor,Identifying affected systems A list of Tenable plugins for this vulnerability can be found on the individual CVE page for CVE-2026-159651 as they're released,"Google Security disclosed a backdoor in anacron, a Linux job scheduler packaged by Debian, that can run one specific payload as root. Affected versions reached Kali Linux and shipped with Ubuntu 26.10 Desktop. Debian's stable releases and Ubuntu's LTS releases are not affected.
+684bb8045ae0,4c14ddbb35a5,2026-12-25 03:58 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Endpoint Security; Vulnerability Management,Article,CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor,https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor,Identifying affected systems A list of Tenable plugins for this vulnerability can be found on the individual CVE page for CVE-2026-159651 as they're released,"Google Security disclosed a backdoor in anacron, a Linux job scheduler packaged by Debian, that can run one specific payload as root. Affected versions reached Kali Linux and shipped with Ubuntu 26.10 Desktop. Debian's stable releases and Ubuntu's LTS releases are not affected.
 
 Key takeaways
 
@@ -227,7 +227,7 @@ Ubuntu: Bug #2194102, backdoor in anacron for Ubuntu 26.10 and 27.04
 
 Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.
 
-Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,1,full
+Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,4,full
 4472f5b92c4e,8d26cf072eab,2026-12-24 23:49 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management; Attack Surface Discovery,Article,Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities,https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities,Zero-day vulnerabilities in PaperCut NG/MF are being exploited in targeted attacks on internet-facing servers,"Zero-day vulnerabilities in PaperCut NG/MF are being exploited in targeted attacks on internet-facing servers. Fixes are scheduled for December 28, and PaperCut advises customers to block internet access to these servers until then.
 
 Key takeaways

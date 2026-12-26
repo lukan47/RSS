@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-26 10:15 PHT
-60 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-26 20:49 PHT
+57 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (60)
+## Policy, Legal & Compliance (57)
 ### [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
 2026-12-26 · The Hacker News
 Evidence: press · single source · full text
@@ -441,110 +441,6 @@ Last week the ICO fined NHS Dumfries and Galloway after a series of serious secu
 
 The trust had failed to put in place adequate password security or MFA, accounts had unnecessary access rights, and insufficient monitoring left anomalous activity to continue unchecked for days.
 
-### [FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist](https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html)
-2026-12-21 · The Hacker News
-Evidence: press · single source · full text
-
-> The threat actor has also been found to leverage an alternate attack chain in which the operator likely acquires ClickFix traffic from ErrTraffic, a commercial crimeware kit, to...
-
-The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets.
-
-"TraderTraitor actors operated a fictitious company, 'CITA Lab,' to lure targets into fraudulent employment interviews and 'code review tests' that surreptitiously installed malware on victims' computers," the FBI said in an alert. As of October 2026, infrastructure associated with the company has been taken offline.
-
-The list of associated domains is as follows -
-
-citalab[.]com
-
-git.citalab[.]com
-
-citalab[.]net
-
-git.citalab[.]net
-
-The front company is said to have been operational since at least late July 2026, enabling North Korean hackers to conduct social engineering operations. On its Medium page, CITA Lab claimed to be founded in Singapore in April 2026. As recently as October 2026, the "company" published guidance on "how to prepare for a Web3 penetration test."
-
-CITA Lab portrayed itself as a blockchain infrastructure provider, posting multiple job listings on its website, as well as on professional networking and employment platforms to trick employees into applying for these opportunities. The sites on which the jobs were posted include LinkedIn, Job3.co, medium.com, dejob.ai, bebee.com, jooble.org, X, and Facebook.
-
-In tandem, individuals posing as CITA Lab recruiters have been found to use LinkedIn and MaiMai, a Chinese professional social networking platform, to directly approach DevOps employees at blockchain and cryptocurrency companies with fraudulent job offers.
-
-The recruitment process involves the attackers instructing targets to take a skills test or review code that requires them to clone a repository hosted on git.citalab[.]com or git.citalab[.]net.
-
-The staged repository served as a conduit for malware that enabled access to victim devices once cloned and run locally. This, in turn, allowed credential harvesting, privilege escalation, and cryptocurrency theft.
-
-"TraderTraitor actors employ several methods to enhance perceived legitimacy: Registering domains that closely resemble legitimate company websites, sending communications from domains similar to those of real companies, [and] creating collaboration platforms and inviting targets to simulate organizational infrastructure."
-
-According to Bloomberg, CITA Lab was the company that lured a software engineer working at Binance into downloading malware during a fake job interview, ultimately paving the way for the theft of $6.3 billion from the cryptocurrency exchange in October 2026. North Korea has denied it was behind the theft.
-
-The company also sought to lend the scheme a veneer of legitimacy through its presence at the TOKEN2049 cryptocurrency conference held in Singapore weeks before the hack took place, an X post shows.
-
-Interestingly, a fake Web3 accelerator called Apex Accelerator using tactics similar to that of North Korean threat actors was also exposed around the same time for participating in the event in an attempt to "manufacture legitimacy by appearing at widely attended conferences."
-
-While the recruitment-themed modus operandi mirrors that of Contagious Interview, Security Alliance noted last month that these two clusters have a "number of core differences."
-
-First, Contagious Interview is more scatter-shot, targeting a broad swath of developers with varying specializations and experience levels. TraderTraitor is more selective, mainly focusing on backend, cloud infrastructure, and DevOps engineers, particularly those with experience using HashiCorp Terraform and related infrastructure tools.
-
-"The second difference is what happens after the repository runs," Security Alliance said. "The sophistication demonstrated during the subsequent intrusion can be wildly different from the quality of the initial social engineering."
-
-The cryptocurrency and Web3 cybersecurity non-profit has also described front companies like CITA Lab as serving a dual purpose: deceiving prospective hires and using the infrastructure to hire legitimate third-party recruiters who are used at various stages of the fake hiring process.
-
-Besides CITA Lab, some of the fictitious companies observed by Security Alliance in 2026 are listed below -
-
-bitfit[.]io
-
-oddium[.]io
-
-Contagious Interview Delivers OtterCandy
-
-The development coincides with the discovery of a new campaign that involves distributing fake job repositories containing read-only commands like "git status" to install malware. The take-home task activity has been attributed to Contagious Interview (aka WaterPlum) with moderate confidence.
-
-The repositories "ship with a prepared .git folder, in which a clean filter registered in .git/config executes a shell script whenever a Git command reads the working tree," Security Alliance said.
-
-"That includes read-only commands such as git status and git diff, which are commonly considered safe, and which some editors and shell prompts could even run in the background. The victim doesn't have to run npm install, a build or any script from the project or execute any malicious Git hooks implementation."
-
-The attack chain paves the way for a bootstrapper that installs three components depending on the operating system -
-
-Node.js
-
-A loader that resolves its control server from a Polygon smart contract, a technique known as EtherHiding
-
-OtterCandy, a Node.js stealer and remote access tool linked to Contagious Interview
-
-NTT Security, which first flagged the campaign late last month, has revealed that the abuse of Git clean filters to execute OtterCandy has been observed as far back as September 2026.
-
-The threat actor has also been found to leverage an alternate attack chain in which the operator likely acquires ClickFix traffic from ErrTraffic, a commercial crimeware kit, to serve the same stealer to random website visitors, expanding the targeting beyond the developers who have been chosen.
-
-The ClickFix lure, per Security Alliance, appeared on "www.leadgg[.]com" on December 9, 2026, and prompted visitors to copy and paste a malicious command into the macOS Terminal app. It's currently not known how the website is promoted.
-
-"At least one victim lost about $7,000 through this attack and couldn't pinpoint how they had landed on the site, although they suspect they followed a promotional post on Twitter," it added.
-
-The same ClickFix Cloudflare verification prompt is also designed to target Windows systems, resulting in the execution of a single-line PowerShell command via Terminal or PowerShell. The command downloads a ZIP archive, unpacks it, and establishes persistence by means of a scheduled task.
-
-Present within the ZIP file is a legitimate Notepad++ binary ("notepad++.exe") that's used to launch a DLL that masquerades as a plugin ("plugins\ygehmwo\ygehmwo.dll") and communicates with an external server ("licensecheckmax[.]com") to register the infection and poll for tasks. If the server is unreachable, the DLL reads an encoded fallback address from the body of a GitHub release.
-
-"It is a native DLL where OtterCandy is a Node.js application; it uses a hard-coded domain with GitHub as a fallback where OtterCandy reads a smart contract, no domain, server, path or identifier is shared, and the code we read contains tasking and download routines but no stealing routines," Security Alliance said.
-
-UAT-12643: Another Suspected North Korea-Aligned Actor Emerges
-
-The disclosure also follows the emergence of a possible campaign targeting cryptocurrency holders, gaming platform account owners, and VoIP software to deliver various payloads, including -
-
-Overlord RAT
-
-A publicly-available, Python-based infostealer internally labeled "Good Game" that targets 23 Chromium-family and Firefox-based browser variants, as well as data associated with Discord clients, Roblox, Telegram, and cryptocurrency wallets, along with screenshots and files
-
-A compact, multi-cryptocurrency clipboard hijacker written in C++ that polls the Windows clipboard every 500 milliseconds and substitutes wallet addresses with one under the attacker's control
-
-Attributing the attacks to a financially motivated threat group called UAT-12643, Cisco Talos noted that the targeting focuses on victims in Europe, based on the use of documents with file names in English, French, Spanish, and Portuguese.
-
-The links to North Korea stem from the use of Overlord RAT, which has been previously used by a North Korean threat actor tracked by Proofpoint under the moniker UNK_DeadDrop. The Overlord RAT variant used in the campaign implements Solana blockchain transaction memos as a dead-drop resolver for command-and-control (C2) rotation, an approach that was first reported in March 2026.
-
-A modular Windows malware compiled from Go, Overlord RAT supports 35 commands that allow the threat actor to capture keystrokes, stream webcam, capture microphone and desktop audio, take screenshots, perform file system operations, enumerate and terminate processes, execute arbitrary commands and scripts, set up a reverse SOCKS proxy tunnel, and deliver additional plugins at runtime.
-
-The exact initial access vector used in the campaign has not been determined. That undetermined mechanism functions as a pathway for three different droppers, weaponized Windows shortcut (LNK), HTML Application (HTA), and XML files, to deliver and execute the malware.
-
-"Based on the lure themes and payload file names, the potential victim pool spans across multiple verticals," Cisco Talos researcher Chetan Raghuprasad said. "A lure financial statement decoy PDF – launched when the Good Game stealer is executed – indicates targeting finance and accounting staff."
-
-"The Viber trojanized installer lure targets messaging platform users, while additional payload variants of files named microsip indicate targeting VoIP softphone operators, consistent with call-center or business telephone environments. Cryptocurrency and gaming users are also targeted by both the clipboard hijacker and the infostealer."
-
 ### [Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop](https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773)
 2026-12-18 · The Register Security
 Evidence: press · single source · full text
@@ -554,7 +450,7 @@ Evidence: press · single source · full text
 Five people in the US face criminal charges over an alleged scheme to sell security clearance sponsorships to jobseekers hoping to land government work. At the center of the alleged operation were William Scurlock Casselle, Jr., 36, and Mia Charity Brown, 34, who both worked as security specialists at the Naval Facilities Engineering Systems Command Washington. Announcing the charges on Thursday, prosecutors said the pair abused their positions of trust by “fraudulently sponsoring individuals for security-clearance eligibility despite those individuals lacking any legitimate basis to enter the clearance process.” Sponsoring jobseekers for security-clearance eligibility does not mean handing over credentials to access classified files. However, candidates holding security clearances are often seen as more attractive when applying for higher-paying US government work, as the clearance process for box-fresh applicants can take months. Casselle was allegedly the ringleader of the scheme, earning an estimated $675,000, while Brown only took around $13,000. Despite working in the same role as Casselle, Brown appears to have played a supporting role in this alleged operation. As described in the affidavit [PDF], Brown allegedly took instructions from Casselle, including sending out key forms to customers he or others had recruited and initiating security clearance applications on their behalf. Officials said they have identified at least 20 people suspected of working for him as “money bundlers,” although only three were charged this week, all of whom were US government contractors. Mohammad Usman Pirzada, 28, is a US citizen born in Pakistan who worked as a US Army contractor and had held Top Secret clearance since February 2025. Kwame Korankye Tsiboe, 29, is a US citizen born in Ghana who held Secret clearance as a US Air Force contractor. US citizen Monty Terraze Capri Fenner, 31, held Top Secret/Sensitive Compartmented Information (TS/SCI) clearance as a contractor with the National Geospatial-Intelligence Agency (NGA). Prosecutors claim all three worked as recruiters in Casselle’s scheme, taking a cut of the sales before sending the rest to Casselle. Of the three, only Fenner’s alleged receipts from buyers were disclosed, with prosecutors estimating that he took in at least $260,000. According to the affidavit, the scheme ran from at least May 2024 through September 2026 and involved selling security clearance sponsorships at varying prices. The sponsorships on offer included Secret and Top Secret clearances, the latter also available with SCI access. While the Justice Department said buyers paid up to $3,000, its own court filings detail payments of as much as $3,500. A strong social media presence Much of the evidence in the affidavit related to Fenner, who was far from shy when it came to his role as a recruiter, acting somewhat like a social media influencer to attract buyers. Fenner allegedly made various social media posts advertising his offerings, with varying degrees of opacity, mentioning the need to get clearances as well as technical certifications in order to have the best chance of securing “govtech” roles. One post shared in the court documents appeared to show a chat with a happy customer, which Fenner captioned with the words “money well spent.” In another, he boasted about his “$29,556.26 total net income this month in Gov Tech.” He also encouraged viewers to book a call with him via a link in his profile’s bio. However, social media wasn’t the only recruitment tool that the alleged schemers used. One buyer told investigators their hairdresser had referred them to Casselle, while another said they obtained his contact details from an acquaintance at the gym. The investigation began after the Justice Department’s Corporate Whistleblower Awards Program received a tip alleging that Casselle had offered to help someone obtain a security clearance in exchange for money. Court documents included images of SMS and iMessage exchanges obtained during the investigation, showing buyers discussing payments of varying amounts. Investigators identified nearly 60 buyers who paid Casselle directly. Messages and financial records revealed payments made using Apple Pay, Cash App, Navy Federal Credit Union transfers, and Zelle, with some buyers revealing the reason for their payments in the transaction references. One buyer set their reference as “Secret Clearance [their name],” while another set theirs as “for clear TS and SCI.” Investigators identified around 16,000 iMessages and records of approximately 450 calls between Casselle and Fenner, as well as some 5,149 iMessages between Casselle and Brown. In total, investigators identified more than 1,000 individuals allegedly processed for security clearances through the scheme, around 240 of whom were using those clearances in government or contracting jobs, including approximately 180 working for the Department of Defense. Other affected federal agencies include the Department of Justice, the Department of the Interior, the Treasury, the Food and Drug Administration, the Social Security Administration, and the Federal Reserve Board. The Justice Department’s press release ended with a message to anyone who paid for access to a security clearance to self-report to the FBI by January 17, 2027, if they want to be considered for a non-prosecution agreement. “These defendants put a price tag on access to America’s most sensitive, closely held, and classified information,” said US Attorney Jeanine Pirro. “When trusted insiders conspire with outsiders to offer pay-to-play access to America’s national-security clearance system, criminals profit while our national security pays the price. Security clearances are meant to be earned through trust and vetting, not sold to the highest bidder. The charges brought today by my Office and our law enforcement partners should send a message nationwide and beyond: America’s security is not for sale.” ®
 
 ### [Deloitte faces class-action lawsuit over US payroll data breach](https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5)
-2026-12-18 · Google News: Deloitte · Deloitte
+2026-12-18 · Google News: PwC · Deloitte
 Evidence: aggregator · aggregator only · no text
 
 ### [North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI](https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/)
@@ -2521,26 +2417,6 @@ Start with the PQC Readiness dashboard to identify a priority service and build 
 
 See our Product Briefing or Demo Video to see how Vectra AI approaches PQC readiness.
 
-### [How to Understand the NSA’s and Big Tech’s AI Encryption Warnings](https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/)
-2026-12-03 · Wired Security
-Evidence: press · single source · full text
-
-> Instead, it suggests that the frontier AI firms may have found and privately demonstrated progress toward breaking the same encryption systems that were already understood to be...
-
-Read the warnings from the National Security Agency and tech firms in recent days about the vulnerability of certain encryption systems to AI-accelerated code-breaking, and it’s possible to come away with a sense of impending doom measuring anywhere from a mere Y2K to a panic-inducing Defcon 1. The real threat level, as is often the case in the fog of vague, technical, and contradictory cybersecurity alerts, is somewhere in between.
-
-This much is clear: The looming fear of future quantum computers breaking much of the world’s encryption has been superseded by the risk that AI-accelerated techniques will do so significantly earlier, and everyone responsible for overseeing and implementing those systems—the entire tech world, in other words—will have to reckon with that new reality.
-
-The newest alarm was first sounded Wednesday morning, when the NSA posted an advisory on its website recommending an “immediate transition” to post-quantum cryptography—systems for encrypting data such that even a quantum computer, if one exists or will exist in the future, won’t be able to crack it. The agency noted that “frontier SI companies have engaged with the US government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use,” using the shorthand for “superintelligence,” the Trump administration’s term for AI.
-
-The threat, the NSA warned, affects nearly all forms “of modern technology that depend on cryptography for secure communications and trusted systems.” By Wednesday night, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle had issued their own joint statement essentially agreeing with that dire assessment.
-
-To clear up perhaps the most confusing part of these “post-quantum” warnings: None of this suggests that anyone has invented a working quantum computer capable of code-breaking, a development most computer scientists still believe to be years or even decades away. Instead, it suggests that the frontier AI firms may have found and privately demonstrated progress toward breaking the same encryption systems that were already understood to be threatened by quantum computing—but without a quantum computer.
-
-That means everyone in the tech world who uses these older encryption systems—often called “classical” encryption in contrast to newer, post-quantum systems—needs to make the post-quantum transition far faster. As Cloudflare CEO Matthew Prince noted in a post on X, what we once called post-quantum now might be “more appropriately called post-AI.”
-
-“The best advice right now is to follow the NSA guidelines and move to post-quantum cryptographic algorithms,” Prince wrote in another X post on Thursday. “We're not doomed, the researchers have been responsible and we have time before any potential techniques are released, but this is no longer a drill.” Cloudflare itself has declared that it will accelerate its transition to post-quantum encryption from a goal of 2029 to the end of next year.
-
 ### [NSA Calls for “Immediate” Transition to Post-Quantum Cryptography](https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/)
 2026-12-03 · Infosecurity Magazine
 Evidence: press · 10 sources · full text
@@ -3322,44 +3198,4 @@ Ollie Whitehouse, NCSC Chief Technology Officer, said:
 Late on Monday, Anthropic published four papers referring to discoveries made by frontier AI, related to cryptography, including a theoretical advance in the analysis of one of the mathematical problems underpinning standardised post-quantum cryptography.
 
 While this is significant theoretical work, it does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms ML-KEM and ML-DSA. The research presents a theoretical quantum attack, but the resources needed to turn this into a practical cryptographic attack are enormous and far beyond the capabilities of any realistic future computer.Our advice to organisations remains unchanged.They should continue preparing to migrate to post-quantum cryptography in line with our recommended timelines, including a focus on 2031 for migrating high-priority systems and services. It remains vital to mitigate the future threat quantum computers pose to existing public key cryptography.Organisations should ensure their business plans reflect the investment needed for this transition. This includes developing clear visibility of their data, assets and suppliers, work that will deliver wider cyber security benefits as well as helping to manage the quantum threat.Cryptographic agility should also be an important part of this transition. Organisations designing and managing their own systems should ensure they can readily implement cryptographic changes and other security updates as technologies and threats develop.
-
-### [Home Office Reprimanded After GDPR Failure at the Border](https://www.infosecurity-magazine.com/news/home-office-reprimanded-gdpr/)
-2026-11-26 · Infosecurity Magazine
-Evidence: press · single source · full text
-
-> “Our investigation found the Home Office introduced a new system without ensuring staff had a clear, effective process for reporting and correcting inaccurate personal...
-
-A major data integrity failure in a new UK border control system led to people being wrongly detained, the country’s data protection regulator has revealed in a reprimand for the government.
-
-The Information Commissioner’s Office (ICO) reprimanded the Home Office after finding infringements of Articles 5(1)(d) and 25(1) of the UK GDPR and sections 38(1) and 56(1) of Part 3 of the Data Protection Act 2018.
-
-They boil down to a failure to ensure the personal information (PII) it processed remained accurate and up to date.
-
-“Our investigation found the Home Office introduced a new system without ensuring staff had a clear, effective process for reporting and correcting inaccurate personal information,” said ICO investigations manager, Joanne Stones.
-
-“That failure could potentially have resulted in serious consequences, including people being wrongly detained for additional checks or refused entry to the UK.”
-
-Read more on Home Office GDPR failures: UK Home Office Breached Data Protection Law with Migrant Tracking Program, ICO Finds
-
-The issue stemmed from the new Helios border control information platform, introduced on October 2 2024. The Home Office failed to put in place a dedicated mechanism for reporting inaccurate personal information, according to the reprimand.
-
-Under the previous system a dedicated team corrected any issues in real time, but the new regime required inaccuracies to be reported to and corrected by the owner of the source data, the ICO said.
-
-Without a system to do so, many of these inaccuracies were left unchecked. Additionally, staff were told not to include PII when filing reports, which the ICO said made it “virtually impossible” to provide the information needed to correct a record.
-
-Over a year later, on October 25 2025, the Home Office introduced a temporary reporting system for inaccuracies in PII. By March the following year, border force officers had raised 6500 incidents through this system, with around 5000 incorrect records removed, the ICO confirmed.
-
-Psychological Distress for Data Subjects
-
-The ICO claimed that these uncorrected inaccuracies in Home Office records led to individuals being wrongly stopped at the border for additional checks.
-
-It said this was likely to cause the “affected individuals psychological distress and potentially result in them experiencing other adverse impacts.”
-
-None have complained to the Home Office since their ordeal, but this may be because the government department never told them about the real cause of their detention at the border, the ICO said.
-
-“Data protection by design is not just about the technology. It’s about making sure the processes, responsibilities, training and safeguards needed to protect people's information are correct from the start,” continued Stones.
-
-“We recognize that federated systems like Helios present unique challenges and welcome the steps the Home Office has taken since this issue was identified. However, the Home Office must ensure that its permanent solution provides a robust and effective way to identify and correct inaccurate information without delay.”
-
-Article 25(1) of the UK GDPR states that organizations must “implement appropriate technical and organizational measures to effectively implement the data protection principles, specifically the accuracy principle.”
 

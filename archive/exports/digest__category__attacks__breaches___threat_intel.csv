@@ -1,5 +1,83 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 d8d9e6252cf2,d8d9e6252cf2,2027-02-09 16:00 UTC,"Attacks, Breaches & Threat Intel",,Dark Reading,Attack Surface Discovery,Article,[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats,https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats,,,press,1,none
+910f63914d56,ed4327d8ca73,2026-12-26 14:17 UTC,"Attacks, Breaches & Threat Intel",,The Hacker News,Data Security Posture Management,Article,"Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html,"Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a...","Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a ""limited number"" of customers.
+
+The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details.
+
+In a small number of cases, the breach also led to unauthorized access to customers' Card Verification Value (CVV) numbers, and, in an even limited number of instances, their contact details as well.
+
+""It is important to note that, thanks to strong payment authentication protocols (e.g., smartphone app notifications and biometrics), knowledge of the data involved alone is not sufficient to complete transactions subject to these protocols,"" Nexi said in a statement earlier this week.
+
+In a follow-up statement shared on December 25, 2026, Nexi also emphasized that the incident impacted an ""extremely limited number of transactions and customers.""
+
+Specifically, it's estimated to have affected card data relating to approximately 42,000 transactions, which it said represents 0.0001% of the approximately 42 billion transactions processed annually by Nexi Group.
+
+""Nexi has already informed both the payment schemes and all its customers affected by the incident,"" it said in the new notice.
+
+The company said it has since taken appropriate containment measures, including intensifying anti-fraud and monitoring controls, and notified relevant authorities, such as the Italian data protection watchdog.
+
+It has also informed the relevant payment networks so that they can adopt additional security measures, and urged customers to watch for suspicious transactions, and immediately report them to the issuing banks.",press,2,full
+34c3f50f60e2,b24d48a2a7f3,2026-12-26 12:16 UTC,"Attacks, Breaches & Threat Intel",,The Hacker News,Threat Intelligence; Data Security Posture Management,Article,"WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html,"Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack...","Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.
+
+According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a spokesperson for the company said the skimmer has since been removed from the site.
+
+The compromise of Supré's website has been attributed by Ohey and Sansec to a threat actor tracked as KghRtc (aka QuickFetch), with the skimmer leveraging WebRTC to steal card information.
+
+The development comes as multiple skimmer crews have been attributed to a massive surge in attacks targeting online retail, ticketing, accessibility, and furniture platforms in recent days.
+
+These attacks don't directly compromise the websites themselves. Rather, they hit open-source content delivery networks (CDNs) like jsDelivr, accessibility widgets, ad and analytics scripts, and rogue Google Tag Manager containers to deliver the skimmer malware.
+
+According to reports published by security researcher Matt Kirkland and Sansec, KghRtc has been observed changing third-party scripts hosted by Clarip, OneLink, NextBee, Adora POS, ArrowPOS, SeatEngine, Queue-Fair, UserWay, SkyGlue, Preciso, and NuCitrus as a distribution vector.
+
+""When a shopper reaches checkout, KghRtc hijacks the browser's video-call channel so stolen cards never appear in ordinary web logs,"" Kirkland said.
+
+""Its loader negotiates a WebRTC session over HTTPS encrypted with AES-256-GCM, receives credentials for a TURN relay (a forwarding server that carries video-call traffic past firewalls), pulls the actual card-stealing script over the data channel, and sends RSA-1024-encrypted card and gift-card fields back the same way.""
+
+December's card skimmers have so far hit six kinds of ""choke points,"" per Ohey -
+
+Accessibility widgets (UserWay, accessiBe)
+
+Privacy and consent banners (Clarip, Seers)
+
+Ad, analytics, and translation tags (TransPerfect OneLink, BrightEdge, Preciso, SkyGlue, NuCitrus)
+
+Vertical commerce, payment and ticketing CDNs, and county-hosted S3 buckets (RenCommerce, SeatEngine, Laissez-Passer, Theater Toolkit, ArrowPOS, Lunchbox, Payway, Grupo Aviatur, Funraisin, Capture CAMA)
+
+Public open-source CDNs (jsDelivr backed by GitHub)
+
+Rogue Google Tag Manager containers
+
+The disclosure also follows a decision by Electrolux to disable online payment gateways on its Australian websites following the discovery of an RTCGnaw-linked skimmer, ABC News and News.com.au reported. Affected websites include Electrolux, Westinghouse, AEG Australia, Beef Eater BBQ, and Unilux Accessories -
+
+shop.electrolux.com[.]au
+
+shop.westinghouse.com[.]au
+
+shop.aegaustralia.com[.]au
+
+shop.beefeaterbbq.com[.]au
+
+shop.uniluxaccessories.com[.]au
+
+""It looks like the Electrolux skimmers were there for ~4 months,"" Report URI security researcher Scott Helme said in an X post. ""Evidence shows the skimmer was on the first two by 3 Sep, and on all five by 8 Sep.""
+
+Also affected by the same RTCGnaw are other stores, Ohey noted -
+
+battlefoam[.]com
+
+directpetsuppliesperth.com[.]au
+
+westkiss[.]com
+
+thelane[.]com
+
+As previously reported by The Hacker News, RTCGnaw (aka hybridWs) is a Magecart card skimmer that relies on blockchain smart contracts to deliver a shop-specific skimmer. The skimmer is equipped to collect the card number, expiry date, security code and every billing field, including name, address, phone, and email address. As of December 25, 2025, the skimmer code has been removed from all five Electrolux Australia stores.
+
+The captured data is exfiltrated as an image request, via a path like ""/media/cache/2026-10-29/pixel.gif."" Once the data is sent, the page displays an error message ""The card was declined. Please try again."" and displays the payment processor's real form, in this case, Stripe.
+
+""Some builds fetch the next script over WebRTC, the browser feature behind video calls,"" Ohey said. ""The loader writes the other side's connection details itself, opens a data channel to the operator's server and runs the script that arrives in pieces. The script never appears as a file in the page's ordinary web requests.""
+
+""When the channel fails or stays silent for ten seconds, one build falls back to a WebSocket whose path ends in the shop's own hostname. The open channel works in both directions, so later code can send data back through it.""",press,2,full
 23519c850df6,23519c850df6,2026-12-25 19:02 UTC,"Attacks, Breaches & Threat Intel",,Security Affairs,Network Security; Endpoint Security; Email and Collaboration Security,Article,From the Russian Business Network to Modern Cybercrime Empires,https://securityaffairs.com/206387/cyber-crime/from-the-russian-business-network-to-modern-cybercrime-empires.html,Attackers did not need to own servers or develop every capability themselves,"From the Russian Business Network to Modern Cybercrime Empires: Understanding the Organizations Behind Digital Crime
 
 The Russian Business Network (RBN) was one of the earliest examples of cybercrime operating as an organized industry. Long before ransomware became a global business, RBN provided infrastructure and services used by criminals involved in phishing, malware distribution, spam and identity theft.
@@ -182,7 +260,7 @@ Follow me on Twitter: @securityaffairs and Facebook and Mastodon
 
 Pierluigi Paganini
 
-(SecurityAffairs – hacking, data breach)",press,1,full
+(SecurityAffairs – hacking, data breach)",press,2,full
 1d62cc2fcc91,1d62cc2fcc91,2026-12-25 15:39 UTC,"Attacks, Breaches & Threat Intel",,Databreaches.net,Data Security Posture Management,Article,Seoul National University Hospital payment agency hacked… some patient information leaked,https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/,"Eum Young-tae reports: The card payment processing agency for Seoul National University Hospital has been hacked, leading to the leak of some patients’ personal information","Eum Young-tae reports: The card payment processing agency for Seoul National University Hospital has been hacked, leading to the leak of some patients’ personal information. According to a notice posted on the Seoul National University Hospital website on the 24th, an unauthorized outsider gained access to the merchant system of Korea Payment Network, the hospital’s...",press,1,excerpt
 65bd5bf79427,4c14ddbb35a5,2026-12-25 10:21 UTC,"Attacks, Breaches & Threat Intel",,Bleeping Computer,Endpoint Security; Code Security,Article,"Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/,SKILL website hacked to distribute malware in software downloads Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules New NFS2ROOT Linux flaw can let...,"Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.
 
@@ -250,7 +328,7 @@ Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules
 
 New NFS2ROOT Linux flaw can let attackers gain root privileges
 
-Palo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks",press,2,full
+Palo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks",press,4,full
 c06a20792125,c06a20792125,2026-12-25 13:57 UTC,"Attacks, Breaches & Threat Intel",,Databreaches.net,Data Security Posture Management,Article,"South Korea says cyberattack may have exposed data of 860,000 travelers",https://databreaches.net/2026/12/25/south-korea-says-cyberattack-may-have-exposed-data-of-860000-travelers/,SANA reports: South Korean customs authorities said Friday that a suspected AI-assisted cyberattack targeting the country’s online customs declaration system may have exposed...,"SANA reports: South Korean customs authorities said Friday that a suspected AI-assisted cyberattack targeting the country’s online customs declaration system may have exposed the personal information of approximately 860,000 travelers. The Korea Customs Service (KCS) detected suspicious activity on the website on Tuesday and immediately blocked unauthorized access, Yonhap News Agency reported. The potentially compromised...",press,1,excerpt
 09cb78351044,187fb0042e0e,2026-12-25 13:56 UTC,"Attacks, Breaches & Threat Intel",,Databreaches.net,Other/General,Article,ARTEX agents posed as an Air Force colonel to self-register on a DoD platform,https://databreaches.net/2026/12/25/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/,From the nobody-could-have-possibly-foreseen-this-right,"From the nobody-could-have-possibly-foreseen-this-right? dept., Jessica Lyons reports: ARTEX AI agents posed as an Air Force colonel and used fake military identities to register on a US Department of Defense (DoD) DevSecOps platform, enroll in multi-factor authentication, and obtain access tokens. In the same ARTEX campaign, uncovered by SOCRadar, agents also gained access to a federal...",press,2,excerpt
 e0f23085571d,e0f23085571d,2026-12-25 15:31 UTC,"Attacks, Breaches & Threat Intel",,The Hacker News,Threat Intelligence; Identity Security Posture Management; Endpoint Security; AI Security,Article,Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords,https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html,"dll"" loaders within the ""OpenAI"" and ""DnsCache"" folders have been found to contain the same code designed to decrypt and launch an unknown encrypted payload named ""dotnet","Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.
@@ -644,7 +722,7 @@ The incident has been assigned the CVE identifier CVE-2026-159651 (CVSS score: 7
 
 The discovery has its echoes in the XZ Utils backdoor incident in late March 2024, indicating how surreptitious changes introduced through trusted channels can become a vector for supply chain attacks.
 
-""Nobody knows who's behind and whether/how was it used,"" security researcher Lukasz Olejnik said in an X post. ""To be fair, the backdoor is very well secured. Merry Christmas!""",press,2,full
+""Nobody knows who's behind and whether/how was it used,"" security researcher Lukasz Olejnik said in an X post. ""To be fair, the backdoor is very well secured. Merry Christmas!""",press,4,full
 70436e318abc,a3406e371ea2,2026-12-25 01:45 UTC,"Attacks, Breaches & Threat Intel",,Security Affairs,Data Security Posture Management,Article,Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People,https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html,” The attackers appear to have exploited a weakness in an application connected to a customer feedback survey service,"Singapore’s NHG Health confirms unauthorized access to personal data of 1.1 million people, but finds no evidence of data exfiltration.
 
 NHG Health, one of Singapore’s public healthcare groups, has disclosed unauthorized access to its customer relationship management (CRM) system that affected the personal information of approximately 1.1 million people. The incident involved an external cloud-based system used to manage administrative interactions with patients and residents, not the systems that store medical records.
@@ -5612,7 +5690,7 @@ Jscrambler said enrollment showed preparation rather than confirmed infection, s
 
 Jscrambler advised limiting every script that reads payment forms, first-party code included, to approved network destinations and avoiding broad vendor permissions. It also recommended blocking WebRTC on payment pages that don't need it, using the CSP webrtc directive, loading runtime protections first and checking CDN and third-party files against build output and vendor releases.
 
-After cleanup, it advised closing the access used to make the change and redeploying clean code under fresh file names. ""Treat a new vendor or destination on a payment page as an incident until it is explained,"" Bowker wrote.",press,1,full
+After cleanup, it advised closing the access used to make the change and redeploying clean code under fresh file names. ""Treat a new vendor or destination on a payment page as an incident until it is explained,"" Bowker wrote.",press,2,full
 11c8b5876066,f6dc23dd0135,2026-12-22 20:23 UTC,"Attacks, Breaches & Threat Intel",,The Hacker News,Code Security; AI Security; Endpoint Security; Data Security Posture Management,Article,Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials,https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html,Socket said the attack is an example of how compromising a widely used dependency in AI infrastructure can give threat actors unauthorized access to environments containing...,"Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.
 
 According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline.
@@ -13347,73 +13425,6 @@ Through continuous threat actor tracking. Teams watch each actor's infrastructur
 What tools are used in threat actor profiling?
 
 Many teams combine external threat intelligence, SIEM and EDR for internal telemetry, SOAR for automation, malware sandboxes, and open-source intelligence (OSINT). Many store profiles in a TIP and map TTPs to MITRE ATT&CK. Recorded Future integrates with these tools, including TIPs, to deliver real-time intelligence into existing workflows.",first-party,1,full
-928f11362b95,928f11362b95,2026-12-18 00:00 UTC,"Attacks, Breaches & Threat Intel",Falco / Sysdig,Falco / Sysdig Blog,AI Security; Code Security,Article,Why your coding agent looks like a C2 implant,https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant,"In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections","I recently joined a panel on AI agent security with the VP and Head of AI Security at Sapiens, Matt Adams, at the Ground Truth London event. The discussion helped sharpen my own mental model of AI agentic security, and to see firsthand how much variation there is amongst organizations and their approach to AI security. In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections.
-
-My take is that we must treat a coding agent as an untrusted actor using a trusted identity, and anchor the controls and records we rely on outside its loop. Starting from what a coding agent really does, look at how it fails, and where the controls and records can sit so that they still hold up when the agent gets it wrong.
-
-What a coding agent really does
-
-Strip away the AI branding and look at what we install when we adopt an agentic harness: a local process with access to the shell, the filesystem, and the user's credentials. This harness packages local context, sends it over HTTPS to a remote endpoint, gets structured instructions back, runs them, and feeds the output into the next turn.
-
-If you are familiar with offensive tooling, this looks similar to a C2 implant. A command-and-control (C2) implant runs on a host, beacons out over normal web traffic, runs commands through local modules, and sends back the output. A coding agent runs the same loop, with its control plane behind the model provider's API.
-
-The obvious difference is who sits at the other end and how the program ends up on your machine. For an agent, the other end is, hopefully, a legitimate model provider, but the key point here is that whoever can assign the agent tasks inherits its reach: the shell, the files, and the credentials of the user who runs it. This analogy has limits; an agent is not malware, and it usually does what we ask. But I think it is useful to highlight the risks we accept when we install agents.
-
-Unsurprisingly, attackers have started to experiment with the victim's own agents. In the s1ngularity supply chain attack of August 2025, a malicious Nx package on npm prompted the AI command-line tools already on the victims' machines to search the filesystem for secrets and configuration files. The technique was crude, but it shows attackers are experimenting with using the agents that we already run.
-
-Mistake or hijacking?
-
-If whoever tasks the agent inherits its reach, the next question is how the agent ends up doing something we did not want. For agents, the risks come down to two broad cases:
-
-Misinterpretation is easy to picture. Ask a colleague to ""clean up the test environment,"" and shared context sets the limits without anyone saying them. Ask an agent, and it fills the gaps with its best statistical guess. Better models and more context will make that gap smaller, but I do not think they will close it. Natural language is ambiguous, and that ambiguity is both what makes agents useful and where much of the new risk comes from. If we had to state every constraint formally, we would lose the convenience that made us adopt agents in the first place.
-
-Hijacking comes from a missing separation between instructions and data. Models read trusted instructions and untrusted content in the same token stream, so code comments, issues, READMEs, web pages, and MCP tool descriptions can all steer what the agent does. In the C2 frame, this is indirect remote command execution over a trusted channel. When OpenAI described its defenses for ChatGPT Atlas in late 2025, it said that prompt injection ""is unlikely to ever be fully 'solved.'""
-
-Both failures come from basic properties of the models, so we should expect them to be a possibility with any model that we can use today. You cannot filter every injected instruction or rule out every misreading, so the useful question is where to put the controls that still hold when the agent gets it wrong.
-
-A layered view of the agentic deployment
-
-If a failure cannot be removed inside the agent, the answer has to come from the architecture around it. The controls we lean on should be the ones that do not depend on the model being right.
-
-Architectural patterns such as Simon Willison's lethal trifecta and Meta's Agents Rule of Two, or running the agent in a contained environment, are the best way to limit what a failure can cost before it happens. But the safest agent is often the least useful one, so we tend to accept some degree of risk on purpose. Whatever architecture we choose, we still need layers that govern what the agent does and detect when an accepted risk turns into an incident.
-
-When building a detection and control strategy, I find it useful to look at where each component of the agentic loop runs. The picture above shows two boundaries: what we control, and what depends on the model being right.
-
-The model sits outside our control. Unless we host it ourselves, it is a black box, and we rely on the provider's safety training and guardrails to make it refuse harmful actions. These are a necessary filter, but a non-deterministic one: they lower the odds of a harmful action, but they cannot guarantee a refusal, and an attacker can rephrase until one gets through.
-
-The agent harness, such as Claude Code, Codex CLI, or Gemini CLI, runs on our endpoint, so we control its configuration. It writes the agent log: the user's request, the tool calls, and their results. Its controls are useful (system prompts, permission prompts, tool hooks, and sandboxes that the operating system enforces), but the harness sits inside the agent's loop, and two of its gaps are structural:
-
-First, the agent log records the tool calls that the agent intended, not the operating system activity those calls cause. In our report on AI agents, the agent log had no record of 82% of the credential files that the agent read, while the kernel recorded every read.
-
-Second, its strongest gate, a human in the loop, is often skipped. In our data, 61% of tool calls ran with no human approval, most of them in auto mode where a classifier model reviews actions and blocks the ones it judges risky. So the gate depends on a model again, and recent Claude Code versions start in auto mode by default.
-
-The rest of the picture sits outside the loop and does not depend on the model: the kernel on the same endpoint, an optional AI gateway on the path to the model provider, and the company systems whose audit logs record what the agent reached.
-
-Outside the agent's loop
-
-Each of these three approaches sees a different part of what the agent does. The AI gateway sits closest to the loop: It is a proxy that the organization runs between the harness and the model provider. The agent cannot edit its record, and it is one place to apply policy to every model turn, such as data loss prevention, a list of allowed models, or budgets. Claude Code, for example, can be set to refuse any session that does not go through the company gateway. But the gateway sees only what the harness sends: the tool calls that the model proposes and the results that the harness reports back, not what those calls did on the endpoint.
-
-The kernel sits closest to what actually happens on the endpoint, and it does not depend on which model drives the agent. A local model, or a tool that is not set to use the gateway, never shows up in the gateway's record. The kernel still sees it: every process start, file open, and network connection passes through it, whether you watch it with eBPF on Linux, Apple's Endpoint Security framework on macOS, or kernel callbacks and ETW on Windows. That gives it three properties that the model, the guardrails, and the harness do not have:
-
-It cannot be prompt-injected. An instruction in a README cannot convince the kernel to skip an execve or a file open.
-
-It sees the whole process tree. Child binaries, spawned scripts, and native CLI tools that read credentials on their own are all recorded, so a blocked action cannot be rerouted through another tool without the kernel seeing it.
-
-It enforces deterministically. If a policy says an agent's process tree must not read SSH keys or connect to an unknown host, the kernel can block or stop it at machine speed, without waiting for a model to reconsider.
-
-The company systems complete the picture. Their audit logs record what the agent reached and what changed. No single component is enough. The kernel cannot tell what the user asked for, the gateway cannot see what ran, and the audit logs cannot tell the agent from the user. The kernel record is what closes these gaps. It names the agent's process tree and the account it ran under, so we can line it up against the identity and timestamps in the audit logs and see which actions came from the agent and which came from the person. To govern agents, we need all three of them. The agent log says what was asked, the kernel what ran, and the audit logs what the agent reached. Only together do they distinguish a requested action from a hijacked one.
-
-Controls that hold up when the agent is wrong
-
-A coding agent runs the same loop as a C2 implant, with the identity and the reach of the user who runs it. It will sometimes misread what we asked, and someone else will sometimes steer it, because both failures come from how the models work. Architectural patterns can limit what a failure costs, but most useful deployments still accept some of that risk.
-
-That leaves the question of which controls and which records to trust. The model, its guardrails, and the harness sit inside the agent's loop. They are useful, but they can fail together with the model, and they write their own record. The AI gateway, the kernel, and the company systems sit outside the loop and do not depend on the model being right. None of them sees the whole picture alone, but together they can tell you which actions were requested and which are the result of hijacking.
-
-My takeaway is to treat the agent as a untrusted actor that uses a trusted identity. Keep the agent log for intent, but put the controls you rely on and the records you investigate with outside its loop, and read them together so every action is tied to an action and the person it acted on behalf of.
-
-Get the complete kit for defending AI
-
-Seven free resources, all yours.",first-party,1,full
 d222fcc4387b,d222fcc4387b,2026-12-18 00:00 UTC,"Attacks, Breaches & Threat Intel",Varonis,Varonis Blog,Identity Security Posture Management,Article,"Stored Safely, Sent Anywhere: How Varonis Threat Labs Made Databases Leak Credentials",https://www.varonis.com/blog/oracle-neo4j-clickhouse-credential-leak,"Varonis Threat Labs found four issues in Oracle Database, Neo4j, and ClickHouse that allowed a low-privileged user to steal credentials that the database was supposed to keep...","Varonis Threat Labs found four issues in Oracle Database, Neo4j, and ClickHouse that allowed a low-privileged user to steal credentials that the database was supposed to keep hidden.
 
 These credentials are the keys a database uses to log in to other services, like API keys for AI providers, cloud account keys, and logins for other databases. They work outside the database too, so whoever holds an AI provider key can use the account behind it while someone else pays the bill.
@@ -13547,6 +13558,73 @@ In all four findings, the credential store did what it promised, and the credent
 The same risk applies anywhere a system holds credentials on someone else’s behalf. Those credentials are only as safe as the most permissive thing the system will do with them when asked.
 
 Trust boundaries in modern data and AI infrastructure. This research follows trusted systems as they make one dangerous mistake: acting on untrusted input with more authority than the caller has.",first-party,1,full
+928f11362b95,928f11362b95,2026-12-18 00:00 UTC,"Attacks, Breaches & Threat Intel",Falco / Sysdig,Falco / Sysdig Blog,AI Security; Code Security,Article,Why your coding agent looks like a C2 implant,https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant,"In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections","I recently joined a panel on AI agent security with the VP and Head of AI Security at Sapiens, Matt Adams, at the Ground Truth London event. The discussion helped sharpen my own mental model of AI agentic security, and to see firsthand how much variation there is amongst organizations and their approach to AI security. In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections.
+
+My take is that we must treat a coding agent as an untrusted actor using a trusted identity, and anchor the controls and records we rely on outside its loop. Starting from what a coding agent really does, look at how it fails, and where the controls and records can sit so that they still hold up when the agent gets it wrong.
+
+What a coding agent really does
+
+Strip away the AI branding and look at what we install when we adopt an agentic harness: a local process with access to the shell, the filesystem, and the user's credentials. This harness packages local context, sends it over HTTPS to a remote endpoint, gets structured instructions back, runs them, and feeds the output into the next turn.
+
+If you are familiar with offensive tooling, this looks similar to a C2 implant. A command-and-control (C2) implant runs on a host, beacons out over normal web traffic, runs commands through local modules, and sends back the output. A coding agent runs the same loop, with its control plane behind the model provider's API.
+
+The obvious difference is who sits at the other end and how the program ends up on your machine. For an agent, the other end is, hopefully, a legitimate model provider, but the key point here is that whoever can assign the agent tasks inherits its reach: the shell, the files, and the credentials of the user who runs it. This analogy has limits; an agent is not malware, and it usually does what we ask. But I think it is useful to highlight the risks we accept when we install agents.
+
+Unsurprisingly, attackers have started to experiment with the victim's own agents. In the s1ngularity supply chain attack of August 2025, a malicious Nx package on npm prompted the AI command-line tools already on the victims' machines to search the filesystem for secrets and configuration files. The technique was crude, but it shows attackers are experimenting with using the agents that we already run.
+
+Mistake or hijacking?
+
+If whoever tasks the agent inherits its reach, the next question is how the agent ends up doing something we did not want. For agents, the risks come down to two broad cases:
+
+Misinterpretation is easy to picture. Ask a colleague to ""clean up the test environment,"" and shared context sets the limits without anyone saying them. Ask an agent, and it fills the gaps with its best statistical guess. Better models and more context will make that gap smaller, but I do not think they will close it. Natural language is ambiguous, and that ambiguity is both what makes agents useful and where much of the new risk comes from. If we had to state every constraint formally, we would lose the convenience that made us adopt agents in the first place.
+
+Hijacking comes from a missing separation between instructions and data. Models read trusted instructions and untrusted content in the same token stream, so code comments, issues, READMEs, web pages, and MCP tool descriptions can all steer what the agent does. In the C2 frame, this is indirect remote command execution over a trusted channel. When OpenAI described its defenses for ChatGPT Atlas in late 2025, it said that prompt injection ""is unlikely to ever be fully 'solved.'""
+
+Both failures come from basic properties of the models, so we should expect them to be a possibility with any model that we can use today. You cannot filter every injected instruction or rule out every misreading, so the useful question is where to put the controls that still hold when the agent gets it wrong.
+
+A layered view of the agentic deployment
+
+If a failure cannot be removed inside the agent, the answer has to come from the architecture around it. The controls we lean on should be the ones that do not depend on the model being right.
+
+Architectural patterns such as Simon Willison's lethal trifecta and Meta's Agents Rule of Two, or running the agent in a contained environment, are the best way to limit what a failure can cost before it happens. But the safest agent is often the least useful one, so we tend to accept some degree of risk on purpose. Whatever architecture we choose, we still need layers that govern what the agent does and detect when an accepted risk turns into an incident.
+
+When building a detection and control strategy, I find it useful to look at where each component of the agentic loop runs. The picture above shows two boundaries: what we control, and what depends on the model being right.
+
+The model sits outside our control. Unless we host it ourselves, it is a black box, and we rely on the provider's safety training and guardrails to make it refuse harmful actions. These are a necessary filter, but a non-deterministic one: they lower the odds of a harmful action, but they cannot guarantee a refusal, and an attacker can rephrase until one gets through.
+
+The agent harness, such as Claude Code, Codex CLI, or Gemini CLI, runs on our endpoint, so we control its configuration. It writes the agent log: the user's request, the tool calls, and their results. Its controls are useful (system prompts, permission prompts, tool hooks, and sandboxes that the operating system enforces), but the harness sits inside the agent's loop, and two of its gaps are structural:
+
+First, the agent log records the tool calls that the agent intended, not the operating system activity those calls cause. In our report on AI agents, the agent log had no record of 82% of the credential files that the agent read, while the kernel recorded every read.
+
+Second, its strongest gate, a human in the loop, is often skipped. In our data, 61% of tool calls ran with no human approval, most of them in auto mode where a classifier model reviews actions and blocks the ones it judges risky. So the gate depends on a model again, and recent Claude Code versions start in auto mode by default.
+
+The rest of the picture sits outside the loop and does not depend on the model: the kernel on the same endpoint, an optional AI gateway on the path to the model provider, and the company systems whose audit logs record what the agent reached.
+
+Outside the agent's loop
+
+Each of these three approaches sees a different part of what the agent does. The AI gateway sits closest to the loop: It is a proxy that the organization runs between the harness and the model provider. The agent cannot edit its record, and it is one place to apply policy to every model turn, such as data loss prevention, a list of allowed models, or budgets. Claude Code, for example, can be set to refuse any session that does not go through the company gateway. But the gateway sees only what the harness sends: the tool calls that the model proposes and the results that the harness reports back, not what those calls did on the endpoint.
+
+The kernel sits closest to what actually happens on the endpoint, and it does not depend on which model drives the agent. A local model, or a tool that is not set to use the gateway, never shows up in the gateway's record. The kernel still sees it: every process start, file open, and network connection passes through it, whether you watch it with eBPF on Linux, Apple's Endpoint Security framework on macOS, or kernel callbacks and ETW on Windows. That gives it three properties that the model, the guardrails, and the harness do not have:
+
+It cannot be prompt-injected. An instruction in a README cannot convince the kernel to skip an execve or a file open.
+
+It sees the whole process tree. Child binaries, spawned scripts, and native CLI tools that read credentials on their own are all recorded, so a blocked action cannot be rerouted through another tool without the kernel seeing it.
+
+It enforces deterministically. If a policy says an agent's process tree must not read SSH keys or connect to an unknown host, the kernel can block or stop it at machine speed, without waiting for a model to reconsider.
+
+The company systems complete the picture. Their audit logs record what the agent reached and what changed. No single component is enough. The kernel cannot tell what the user asked for, the gateway cannot see what ran, and the audit logs cannot tell the agent from the user. The kernel record is what closes these gaps. It names the agent's process tree and the account it ran under, so we can line it up against the identity and timestamps in the audit logs and see which actions came from the agent and which came from the person. To govern agents, we need all three of them. The agent log says what was asked, the kernel what ran, and the audit logs what the agent reached. Only together do they distinguish a requested action from a hijacked one.
+
+Controls that hold up when the agent is wrong
+
+A coding agent runs the same loop as a C2 implant, with the identity and the reach of the user who runs it. It will sometimes misread what we asked, and someone else will sometimes steer it, because both failures come from how the models work. Architectural patterns can limit what a failure costs, but most useful deployments still accept some of that risk.
+
+That leaves the question of which controls and which records to trust. The model, its guardrails, and the harness sit inside the agent's loop. They are useful, but they can fail together with the model, and they write their own record. The AI gateway, the kernel, and the company systems sit outside the loop and do not depend on the model being right. None of them sees the whole picture alone, but together they can tell you which actions were requested and which are the result of hijacking.
+
+My takeaway is to treat the agent as a untrusted actor that uses a trusted identity. Keep the agent log for intent, but put the controls you rely on and the records you investigate with outside its loop, and read them together so every action is tied to an action and the person it acted on behalf of.
+
+Get the complete kit for defending AI
+
+Seven free resources, all yours.",first-party,1,full
 a8533ab2d5ba,a8533ab2d5ba,2026-12-17 22:35 UTC,"Attacks, Breaches & Threat Intel",,Dark Reading,Data Security Posture Management,Article,Abbott Suffers 14M+ Data Breach & Class 1 Device Recall,https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall,,,press,1,none
 67e98fd8926e,67e98fd8926e,2026-12-17 23:28 UTC,"Attacks, Breaches & Threat Intel",,The Register Security,Threat Intelligence; Vulnerability Management; AI Security; Data Security Posture Management,Article,Inception joins the ARTEX hacking party,https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534,"” The latter would look like an initial access broker partnership, where one group or individual finds and exploits vulnerabilities to break into corporate networks, and then...","Data theft and extortion crew Inception used the agentic AI framework ARTEX in its recent attacks, according to Palo Alto Networks Unit 42 researchers. Inception is a new cybercrime group that some security researchers theorize is a rebrand of ShinyHunters, or at least includes some ex-members of that gang who haven’t been arrested. Like ShinyHunters, Inception typically uses social engineering and specifically voice-phishing to gain access to its victims’ environments. Unit 42 calls Inception a “Com-affiliated extortion brand.” The Com (short for ""community"") is a loosely knit network of online groups whose young members participate in a range of illicit activities including hacking, swatting, digital extortion, real-life shootings, and other physical violence. Many security researchers consider ShinyHunters to be connected to The Com. On Tuesday, the threat intelligence and incident response team said they spotted Inception using ARTEX “in a campaign targeting organizations operating across numerous industries.” This, according to researchers Reese Lewis and Matt Brady, “represents a change in the standard playbook and introduces the possibility that defenders who see ARTEX in their environment could be dealing with a Com-affiliated extortion actor.” In an interview with The Register, Brady said Unit 42 made the connection based on stolen data posted to Inception’s data leak site and also shared with the victim organization, with artifacts including user-agent strings matching ARTEX use. “In at least one investigation, we were able to confirm that ARTEX was used to obtain data that was ultimately leveraged by Inception to extort at least one victim,” Brady said, adding that Unit 42 believes the campaign extended well beyond the one victim and likely hit organizations across the healthcare, manufacturing, technology, and retail industries. The investigation remains ongoing, and at this point, the threat hunters don’t know whether the digital intruders accessed the victim’s environment via a fake IT help-desk call – as they typically do – or used the agentic framework to find and exploit vulnerabilities in the systems. “At this point, there's two logical possibilities,” Brady said. “Either the attackers associated with Inception are now leveraging agentic offensive frameworks like ARTEX to establish initial access and automate more of their attacker lifecycle than they ever have before, or they're partnering with other operators of ARTEX - I'm not aware of that occurring before.” The latter would look like an initial access broker partnership, where one group or individual finds and exploits vulnerabilities to break into corporate networks, and then sells that access to other criminals to use in their ransomware or data-theft attacks. “If the Inception attackers are using an AOF like ARTEX, it's a massive deviation in their playbook that we've observed for several years now, and it's one more initial access vector that organizations are going to have to guard against,” Brady said. AOF stands for agentic offensive framework, and these AI tools like ARTEX and Cairn have become massively popular with all types of miscreants – from government-backed cyberspies to script kiddies – looking to carry out autonomous intrusions as witnessed by the recent NemesIIS attacks. “There’s a lot of unskilled threat actors causing a lot of unnecessary noise using these AOFs, and they don't even know how to monetize it,” Brady said. “But for the skilled ones, it is enabling them to move at both speed and scale that we've never seen before, and that's a concerning thing. It's really a force multiplier for the ones that actually know what the heck they're doing.” ®",press,1,full
 2f8af9305e64,2f8af9305e64,2026-12-17 21:16 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Blog,Email and Collaboration Security; Identity Security Posture Management,Article,Hostile Harbor: The Phishing Kit That Takes Over Microsoft 365 Accounts in 18 Seconds,https://blog.checkpoint.com/email-security/hostile-harbor-the-phishing-kit-that-takes-over-microsoft-365-accounts-in-18-seconds/,"In as little as 18 seconds after its first sign-in, it registers an authenticator the attacker controls","A familiar email, a link that starts on a trusted domain, and an automated account takeover that survives a password reset.
@@ -15002,7 +15080,6 @@ Ransomware Attacks Hit All-Time High in November
 The researchers observed 1319 claimed attacks by ransomware groups in November 2026, which represents the highest monthly total of 2026 and the highest ever total recorded by NCC Group.
 
 It is also a 15% rise compared to claimed attacks in October.",press,1,full
-2047d862690e,2047d862690e,2026-12-17 11:20 UTC,"Attacks, Breaches & Threat Intel",NCC Group,Google News: NCC Group,Endpoint Security,Article,N0n Group Makes Up Quarter of Ransomware Attacks in November,https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ3JFR0RWSld6enM5UUxQdEJNdnE2QnZwcHRldFlfbDJKc3ZWbTVhYWxwU2k4RGxUam9DODFXNS1JQmRJSDJocjgteGZyVjI4STdwOTdtdndUalpYQ05xOVctakk2TjllN3ExY1g3RUQ5ZF96YzNTZUVIQmFiNEI1OQ?oc=5,,,aggregator,1,none
 879a87d2f36c,879a87d2f36c,2026-12-17 11:00 UTC,"Attacks, Breaches & Threat Intel",Broadcom / Symantec,Broadcom/Symantec Blog,Identity Security Posture Management; AI Security,Article,Mooncrack: Attacker Targets AI Gateways for Cloud Takeover and Credential Theft,https://www.security.com/threat-intelligence/mooncrack-ai-gateway-credential-theft,"The injected Python script was designed to dump environment variables, which commonly hold cloud and AI provider API keys, and to send them to a listener on port 9999 of the...","Between October 10 and October 16, 2026, a single IP address sent 267 requests to an AI honeypot—an internet-facing AI gateway monitored by Symantec researchers— in a campaign aimed at LiteLLM proxy deployments and Model Context Protocol (MCP) tool-calling interfaces. The apparent goal of the campaign was to steal AI credentials and compromise cloud accounts.
 
 The attacker attempted three different ways to reach the credentials. These were server-side request forgery (SSRF) against the Amazon Web Services (AWS) instance metadata service, Python code injection through MCP tool endpoints, and SQL injection in the HTTP Authorization header.
@@ -16604,6 +16681,21 @@ Metricbeat shipping metrics to our cluster. Metricbeat runs on the same systems 
 processors: - drop_event: when: and: - equals: event.module: ""auditd"" - equals: event.action: ""connected-to"" - equals: process.executable: ""/usr/share/metricbeat/bin/metricbeat"" - equals: destination.port: ""443"" - network: destination.ip: [""203.0.113.0/24""]
 
 A database modifying its own data files. An audit watch on a database's data directory shows you when anything other than the database touches those files, but the database itself writes there constantly. The PostgreSQL filter in the config section drops those auditd events when the database executable is the one writing. A different process touching the same file [truncated for CSV - full text is in the JSON export]",first-party,1,full
+c988a7cbb47a,c988a7cbb47a,2026-12-16 15:00 UTC,"Attacks, Breaches & Threat Intel",,KnowBe4 Blog,Phishing Simulations; Threat Intelligence,Article,Alert: Scammers Continue to Target Holiday Shoppers,https://blog.knowbe4.com/alert-scammers-continue-to-target-holiday-shoppers,"With Black Friday behind us, threat actors are transitioning shopping-themed scams to target the winter holidays, particularly Christmas, according to researchers at LevelBlue","With Black Friday behind us, threat actors are transitioning shopping-themed scams to target the winter holidays, particularly Christmas, according to researchers at LevelBlue.
+
+“During Black Friday, we documented a network of at least 1,640 fraudulent brand outlets across 13 IP addresses at a Canadian hosting provider,” the researchers write. “Most used page titles in the pattern ‘Brand | Black Friday 70% Off.’ The network has since started adopting Christmas branding. One of the first examples impersonates artificial Christmas tree retailer Balsam Hill with ‘70% OFF Christmas Trees & Holiday Decor.’ A second Balsam Hill clone appeared on another address in the network on November 25, and a third was seen on Cloudflare in mid-November. A Villeroy & Boch ‘Christmas Decorations Outlet,’ registered on September 16, follows the same approach.”
+
+The scammers are persistent and quickly set up new sites to replace ones that are taken down. LevelBlue says this behavior will continue throughout the holiday season.
+
+“The impersonated brands are premium and seasonal, which makes a 70% discount look plausible,” the researchers write. “None of the identified domains are associated with legitimate brands. Visitors risk receiving nothing or counterfeit goods, and card details entered at checkout can be reused for fraud. Multiple clones of the same retailer appearing within weeks show the economics: when a site is reported or taken down, the operator registers a replacement and redeploys the same storefront. Expect the same infrastructure to be adapted again for last-minute gifts and January sales.”
+
+The researchers note that social engineering attacks that target employees’ personal lives can lead to breaches that affect their employers.
+
+“This is not only a consumer problem: employees shop, book travel, and download games on corporate laptops and phones, so a lure that works on a work device or through a work identity becomes the organization's incident,” LevelBlue says.
+
+KnowBe4 empowers your workforce to make smarter security decisions every day. Over 70,000 organizations worldwide trust the KnowBe4 Platform to strengthen their security culture and reduce workforce risk.
+
+LevelBlue has the story: https://www.levelblue.com/blogs/spiderlabs-blog/same-scams-new-wrapping-as-holiday-fraud-returns-for-2026",first-party,1,full
 fc050bd01342,fc050bd01342,2026-12-16 15:00 UTC,"Attacks, Breaches & Threat Intel",,Infosecurity Magazine,Code Security; Container Security; Identity Security Posture Management; Server & Workload Protection,Article,Attacker Rigged Bex Log Redactor to Leak Cloud Secrets,https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/,"In the first, the attacker's code compressed and encoded the build runner's environment and production Kubernetes configuration and sent it to an outside server, with each...","A supply chain attack has exposed Bex's production secrets after the attacker doctored the project's log redactor so they reached public build logs unmasked.
 
 Socket and StepSecurity published analyses of the attack on December 15. Bex is an open-source, self-hosted deployment platform promoted as an AI-native rival to Render, and its main repository has drawn some 2000 stars on GitHub.
@@ -16631,43 +16723,7 @@ StepSecurity said forks and pull request builds should not leak secrets since th
 Socket advised removing the malicious code first because rotating credentials while it remained would just print the new ones into the next scheduled job's logs. Rotation should then start with the secret-store keys before moving on to SSH keys, cloud tokens and the rest.
 
 StepSecurity's broader advice was to ""treat logs of public repositories as public output.""",press,1,full
-c988a7cbb47a,c988a7cbb47a,2026-12-16 15:00 UTC,"Attacks, Breaches & Threat Intel",,KnowBe4 Blog,Phishing Simulations; Threat Intelligence,Article,Alert: Scammers Continue to Target Holiday Shoppers,https://blog.knowbe4.com/alert-scammers-continue-to-target-holiday-shoppers,"With Black Friday behind us, threat actors are transitioning shopping-themed scams to target the winter holidays, particularly Christmas, according to researchers at LevelBlue","With Black Friday behind us, threat actors are transitioning shopping-themed scams to target the winter holidays, particularly Christmas, according to researchers at LevelBlue.
-
-“During Black Friday, we documented a network of at least 1,640 fraudulent brand outlets across 13 IP addresses at a Canadian hosting provider,” the researchers write. “Most used page titles in the pattern ‘Brand | Black Friday 70% Off.’ The network has since started adopting Christmas branding. One of the first examples impersonates artificial Christmas tree retailer Balsam Hill with ‘70% OFF Christmas Trees & Holiday Decor.’ A second Balsam Hill clone appeared on another address in the network on November 25, and a third was seen on Cloudflare in mid-November. A Villeroy & Boch ‘Christmas Decorations Outlet,’ registered on September 16, follows the same approach.”
-
-The scammers are persistent and quickly set up new sites to replace ones that are taken down. LevelBlue says this behavior will continue throughout the holiday season.
-
-“The impersonated brands are premium and seasonal, which makes a 70% discount look plausible,” the researchers write. “None of the identified domains are associated with legitimate brands. Visitors risk receiving nothing or counterfeit goods, and card details entered at checkout can be reused for fraud. Multiple clones of the same retailer appearing within weeks show the economics: when a site is reported or taken down, the operator registers a replacement and redeploys the same storefront. Expect the same infrastructure to be adapted again for last-minute gifts and January sales.”
-
-The researchers note that social engineering attacks that target employees’ personal lives can lead to breaches that affect their employers.
-
-“This is not only a consumer problem: employees shop, book travel, and download games on corporate laptops and phones, so a lure that works on a work device or through a work identity becomes the organization's incident,” LevelBlue says.
-
-KnowBe4 empowers your workforce to make smarter security decisions every day. Over 70,000 organizations worldwide trust the KnowBe4 Platform to strengthen their security culture and reduce workforce risk.
-
-LevelBlue has the story: https://www.levelblue.com/blogs/spiderlabs-blog/same-scams-new-wrapping-as-holiday-fraud-returns-for-2026",first-party,1,full
 d4d6c2873ece,d4d6c2873ece,2026-12-16 14:22 UTC,"Attacks, Breaches & Threat Intel",Proofpoint,Proofpoint Blog,N/A,Article,"UAE, Saudi Institutions Targeted by Hackers for Hire",https://www.proofpoint.com/us/newsroom/news/uae-saudi-institutions-targeted-hackers-hire,,,first-party,2,none
-9c85c13c0c07,9c85c13c0c07,2026-12-16 14:00 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,SentinelLabs,Threat Intelligence; AI Security,Article,LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI,https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/,"Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach...","In this LABScon 26 presentation, Dreadnode's Martin Wendiggensen asks what the AI threat to defenders realistically looks like. Lab announcements and benchmarks, he argues, measure what a model could do at its best, and treating that potential as the expected threat skews defenders' threat models.
-
-A threat actor running campaigns for volume has reasons to avoid frontier models altogether, since lab guardrails degrade the output and lab threat intelligence teams are watching. The more economical choice is the least capable open-weights model that still gets the job done.
-
-Using speed, scale and proliferation as his lens, Martin and his Dreadnode colleagues used leading open-weights models, including DeepSeek and Kimi, to drive agentic attackers against a simulated Windows enterprise network. He looks at which of the environment's vulnerabilities the models exploit and what their activity looks like from the defender's side.
-
-Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach costs in preparation and expertise.
-
-The talk closes on defence as Martin describes pitting attacking and defending models against each other in the same environment. With the ground truth from each side used to score the other, the simulation offers a way to produce hard-to-come-by blue team training data. Dreadnode has open-sourced the environment as DreadGOAD, a fork of the Game of Active Directory (GOAD) lab, alongside the Ares agent platform.
-
-This talk speaks to red and blue teamers, defenders preparing for AI-driven intrusions, and researchers tracking the proliferation of AI offensive capability. Interested viewers will come away with a clearer picture of what open-weights attackers do on an enterprise network, and the tools to test that against their own.
-
-About the Author
-
-Martin Wendiggensen is an AI Research Scientist at Dreadnode and PhD candidate at Johns Hopkins AIST. His research focuses on how AI is shifting the Cybersecurity Offensive-Defensive Balance. He has conducted research at NATO as well as the University of Mannheim and specialized in leveraging High Performance Computing for applied research on AI capabilities at Hopkins. Currently, he is a visiting researcher at ETH Zurich and writes a twice-monthly column explaining the technology of AI to a general audience for one of Europe’s largest newspapers.
-
-About LABScon
-
-This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
-
-Keep up with all the latest on LABScon here.",first-party,1,full
 0730152cbe98,0730152cbe98,2026-12-16 14:00 UTC,"Attacks, Breaches & Threat Intel",Cloudflare,Cloudflare Blog,Identity Security Posture Management; AI Security; Data Security Posture Management; File Security,Article,You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers,https://blog.cloudflare.com/oidc-workers-bindings/,"If either token leaks, an attacker may be able to use it before it expires","Static API tokens are a liability: if one leaks, it stays valid until you notice and revoke it.
 
 OpenID Connect (OIDC) workload identity narrows that window by replacing static keys with short-lived tokens. But OIDC still leaves two secrets in your application's hands — the OIDC token your platform signs, and the short-lived credential the external service returns. If either token leaks, an attacker may be able to use it before it expires.
@@ -16823,6 +16879,27 @@ Get started
 The federated_credentials and oidc_tokens bindings are in open beta. The Cloudflare developer docs include step-by-step guides for configuring each provider — AWS IAM, Google Cloud, Anthropic, and OpenAI — with trust policy examples and SDK setup. Start with the federated credentials documentation to begin connecting to external services without static credentials.
 
 We’d love to hear which providers you want us to add built-in support for next. Tell us on X, and follow @cloudflaredev. We want to do everything possible to let developers building on Cloudflare replace the need for static API keys.",first-party,1,full
+9c85c13c0c07,9c85c13c0c07,2026-12-16 14:00 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,SentinelLabs,Threat Intelligence; AI Security,Article,LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI,https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/,"Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach...","In this LABScon 26 presentation, Dreadnode's Martin Wendiggensen asks what the AI threat to defenders realistically looks like. Lab announcements and benchmarks, he argues, measure what a model could do at its best, and treating that potential as the expected threat skews defenders' threat models.
+
+A threat actor running campaigns for volume has reasons to avoid frontier models altogether, since lab guardrails degrade the output and lab threat intelligence teams are watching. The more economical choice is the least capable open-weights model that still gets the job done.
+
+Using speed, scale and proliferation as his lens, Martin and his Dreadnode colleagues used leading open-weights models, including DeepSeek and Kimi, to drive agentic attackers against a simulated Windows enterprise network. He looks at which of the environment's vulnerabilities the models exploit and what their activity looks like from the defender's side.
+
+Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach costs in preparation and expertise.
+
+The talk closes on defence as Martin describes pitting attacking and defending models against each other in the same environment. With the ground truth from each side used to score the other, the simulation offers a way to produce hard-to-come-by blue team training data. Dreadnode has open-sourced the environment as DreadGOAD, a fork of the Game of Active Directory (GOAD) lab, alongside the Ares agent platform.
+
+This talk speaks to red and blue teamers, defenders preparing for AI-driven intrusions, and researchers tracking the proliferation of AI offensive capability. Interested viewers will come away with a clearer picture of what open-weights attackers do on an enterprise network, and the tools to test that against their own.
+
+About the Author
+
+Martin Wendiggensen is an AI Research Scientist at Dreadnode and PhD candidate at Johns Hopkins AIST. His research focuses on how AI is shifting the Cybersecurity Offensive-Defensive Balance. He has conducted research at NATO as well as the University of Mannheim and specialized in leveraging High Performance Computing for applied research on AI capabilities at Hopkins. Currently, he is a visiting researcher at ETH Zurich and writes a twice-monthly column explaining the technology of AI to a general audience for one of Europe’s largest newspapers.
+
+About LABScon
+
+This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
+
+Keep up with all the latest on LABScon here.",first-party,1,full
 a498b4c0face,a498b4c0face,2026-12-16 13:30 UTC,"Attacks, Breaches & Threat Intel",,Infosecurity Magazine,Data Security Posture Management; Identity Security Posture Management,Article,UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas,https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/,"The most severe breach appears to have impacted The Range, with CDS Superstores confirming that some limited card information may have been accessed, including cardholder names,...","A number of UK retailers have been hit by cyber incidents during the crucial Christmas shopping period, with customer data confirmed to have been breached.
 
 CDS Superstores, which owns well-known UK brands including The Range, Wilko, Homebase and Bathstore, revealed on December 15 that an unauthorized third party gained access to its systems and accessed some customer information related to online accounts and orders.
@@ -21829,11 +21906,11 @@ Our Security team has reviewed HashiCorp’s security bulletin (HCSEC-2026-64) a
 Okta and Auth0 production platforms and services do not rely on the affected HCP Terraform environment. HashiCorp has independently confirmed this assessment. We will continue to monitor HashiCorp’s ongoing investigation and provide updates if new material information is disclosed.",first-party,9,full
 8b8b0c043b6c,8b8b0c043b6c,2026-12-13 08:00 UTC,"Attacks, Breaches & Threat Intel",Deloitte,Google News: Deloitte,N/A,Article,"Cyberattack at Deloitte, one of the world's largest consulting firms",https://news.google.com/rss/articles/CBMif0FVX3lxTE53dnpLaFlGNUZyMWg1T1BReUpoSmtuOG81ZnR2YWJ3MGthdnlXbkR1MEVGeE5oWTd2Vkx5ZVcwOUpxb1VRMktDZEZ1Y3lVTTNiUUJZR3ROLVdiWnI2SjNkLU0wVk5zNXhZVDA1OUREdWxxM3hHQ1RrV1ZjdktMMmc?oc=5,,,aggregator,0,none
 f9e1b017454f,f9e1b017454f,2026-12-12 08:00 UTC,"Attacks, Breaches & Threat Intel",NCC Group,Google News: NCC Group,N/A,Article,Alberta’s breach shows who controls the story now,https://news.google.com/rss/articles/CBMikgFBVV95cUxQajZ1Y1owSUxESEgwSVJ3cFltallPZmJtdDRWWkM1OGI0UnNLVDZYRENXcDVxazlqV2Rndm91aTN1S3RXb2tIcEhYdFpuMnF1UTE0c3REc0c1bDdVU2hsV3dkVklRUlQ5dHhrQWdNbWJ5QkRoTmZ4bjRlVjF1RFFoS2hGMUJDeTNqSDJaSWw3QldIdw?oc=5,,,aggregator,0,none
+6b90041e21fa,6b90041e21fa,2026-12-12 08:00 UTC,"Attacks, Breaches & Threat Intel",Deloitte,Google News: PwC,N/A,Article,Deloitte Discloses Cyberattack on US Employee Payroll Records,https://news.google.com/rss/articles/CBMiekFVX3lxTE13cThvMFJubUl2dlN4MDg4bnV2NkZTczFYNElQajNpZVpwbGNQUFpIZFN3YmZTVHl6RU9MZEs2NWFUNEpkM2hlblNibFR5V2xFR3F5UHJXWFFTM05zcnliQkxoNHBXdzFQRy1BR2thQWo0aE1FQTVqS3F3?oc=5,,,aggregator,0,none
 83038239b9fc,83038239b9fc,2026-12-12 08:00 UTC,"Attacks, Breaches & Threat Intel",Deloitte,Google News: Deloitte,N/A,Article,"Deloitte sells cybersecurity advice, yet hackers got into its own payroll records. 5 questions every worke",https://news.google.com/rss/articles/CBMinwJBVV95cUxQLXpRMkFMY3hOYk1BbUc3a3JoNk4xQmpoQk5lb283ZTNEb2cxWDRFb01yRnNqa29teGg1MVVMZktDTWRuT2dLS2FzSng1Y05xcmtGVllEb2g3NTdTNHdwYk9jLVBVWms2aTZLaTc5c1pfX2hGR1IzWS1TUHlfVGlxbFVNc1g2d1p2MVFkNE12Rnp2UFpJZXNRX1ZIallMbEVNbUUza0tIMHRuMUZmU1BBRmIydk1iaThXejRENnVVbTFnVkNFbTRHMWxlWm5VVU40ODBWRFZ4dzRNMm4xU09NTUJaUjhqeVpSdXE2RW5ia2dzOHQzbEFYaGxPYTZLckFMMV80RlNLcDNtRU9kOXlaMnhuLWtXLVNZT1hOS3JHSdIBpAJBVV95cUxPcVcxcFRWczd6ajhEQlZrd3RTVjhDVVBmaU9DMkx6MHN6SGNEVFpIUlJUMVVuRmdLbzB3STlIM2h3RXpCbnhSZi1rU2lJMVcweW1ldWp3M3hSWmdmWllGbl9RWTF5UjVuMkdYbExoRzY2bVB1QmNuS3plY1lrQzhTZHI0ZnVrZ29NT0dBMHpiZnlRVUlfcTlSNGZ2YThBMHN3MlRGVlBtOFZOMmU1eUIwc19lSWRDNjQ3VzBPWHhBaWRWUVF0SHgtX2RUWFNQWjlNYXJUYURZMndIS1lOdHo2bEZrRUFuNWhraXVHR3VwUklWd1VmcGhBamZjU0lEVU5KdVBwN3E0MzBTcnZyZmptM040enBfRU9vUXhZQWljeWxPeDQ5?oc=5,,,aggregator,0,none
 d7564511c819,ca1c8165a908,2026-12-12 08:00 UTC,"Attacks, Breaches & Threat Intel",Deloitte,Google News: Deloitte,N/A,Article,Deloitte Says US Employee Payroll Data Affected By Cybersecurity Incident,https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWRSNGd5V3hJMGJsNHBoVmthallYWnhsS1J4NHVjZThvZzVmREtIb0h2cFZaRTA2VnpfbFlWaFE3bVZnbzhPRTlGSURrZVlDWjZKakpfTkhNbS1oSm9ZdmJBZnpDdEFnTUpZRTNRd2VpVUFnLTByMUtDTXN0Q0VSdXljalNETllGemQwVWVSQk5TSzdUYmZNazRDZlRnNjl4T0ROVW43VjlKc3lEZUxZdnlzUlLSAbwBQVVfeXFMTmVmZXQxSUZXTmJzYkI4amgwell6Nnota3FSd0pwTnQycU8zeVBsMUN4Z3prMU9xaUYtZzRpbVoyQjJTbDBULXN6Y0xYTGxvUGhwUVZhLWhkVVpYcWVYZUxzZVJLSzhKcmc0eUx5OU5FUGU5Q0VweTVNV1U1U25DRS1BS0cwQXVmRFYzMkhYbHV4dWdhNXluWFlFTzBJQlBmbHczN0hwNzlfYmFyNmdoZkxQZ2g2MllEQ0IxbFc?oc=5,,,aggregator,1,none
 ef47ec88c20f,ca1c8165a908,2026-12-12 08:00 UTC,"Attacks, Breaches & Threat Intel",Deloitte,Google News: Deloitte,Data Security Posture Management,Article,Deloitte Confirms Data Breach Exposing US Employees,https://news.google.com/rss/articles/CBMikgFBVV95cUxNLU5TTDY3dXA2ZXJZUFdOMFdXSzJZenl2cVBLaHViM1VtMmpnZURoWlhrWWRHb3FmVkc3VF9KaS05N0FWamhkaFRuNG9sNDh3OW8xMlFsWFZzNWxhY1BaZm04UXoyVXRIZE1BczJ4THJsd1BJWkpWbDc2OTNGQ0J5OW1Ec0NaR1ZfY0d4MVhqT0Mwdw?oc=5,,,aggregator,1,none
 1c7fac4f943d,1c7fac4f943d,2026-12-12 08:00 UTC,"Attacks, Breaches & Threat Intel",Deloitte,Google News: Deloitte,N/A,Article,Deloitte US tells staff about payroll breach 80 days after intrusion,https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGhiSTRuaXBROEEySzNqdXBiX3F5VW9xUEpkeTlhOHZoWWpQTUlKQTZlckFEa2phQ1pvekt0SlZKQlpqckRQbmdoME1wOHpRNnlFSldxU1hvTTMxM3AzQ2ZFcnZWZGxLQXlEQ3B4MVhFYXlGeVdmSGMtSEZBNlBRakR3MVhuNW9KOFVXUDlvSl9za2hDT2k0Q3ZEa19GSUZIRXpJQ1YwOVc4ZFZkX2Q0?oc=5,,,aggregator,0,none
-6b90041e21fa,6b90041e21fa,2026-12-12 08:00 UTC,"Attacks, Breaches & Threat Intel",Deloitte,Google News: Deloitte,N/A,Article,Deloitte Discloses Cyberattack on US Employee Payroll Records,https://news.google.com/rss/articles/CBMiekFVX3lxTE13cThvMFJubUl2dlN4MDg4bnV2NkZTczFYNElQajNpZVpwbGNQUFpIZFN3YmZTVHl6RU9MZEs2NWFUNEpkM2hlblNibFR5V2xFR3F5UHJXWFFTM05zcnliQkxoNHBXdzFQRy1BR2thQWo0aE1FQTVqS3F3?oc=5,,,aggregator,0,none
 8b87f68b73c7,ca1c8165a908,2026-12-12 08:00 UTC,"Attacks, Breaches & Threat Intel",Deloitte,Google News: Deloitte,N/A,Article,Deloitte US Payroll Data Hit By Cybersecurity Incident,https://news.google.com/rss/articles/CBMimAFBVV95cUxQcG85Ty10SnpZNHM1OEhEc0tNZXQ1QXNrV292c0Q4bmtvOUVPVmVYcGFxZkZtd0VfQjBGUE5wdnVwa0tGcWU4dUlzTUkyc0c5V0lSaE1GNWo0eGRDdkNLMHgwTzJoNVRUQ3NlV3RsTG81MUUxZGxac2FaWVhSYUg5ZDlBeW9UMWtsaksxSmFYY3duOTRocXZmVw?oc=5,,,aggregator,1,none
 8c3cf36ccc89,ca1c8165a908,2026-12-12 08:00 UTC,"Attacks, Breaches & Threat Intel",Deloitte,Google News: Deloitte,Data Security Posture Management,Article,Deloitte Confirms Data Breach Exposing US Employee Payroll Records,https://news.google.com/rss/articles/CBMibEFVX3lxTE95RTh3WXJxLV9HWlktWDdOQ09qM3FTSTF5SzFLam5vaHFfUVpTbWI2MVMxWkQ3Xy1maWVtSE5BaWFJUE85RjJfME0zXzVzQkZ5b0p4TFFxRVByYjlzTWZCYlYxZXJtaGVOQ0tvLdIBckFVX3lxTFBuVjVGdW5zajd4MW9kNHJKaUdxR0QybGltdjFrSnQ4RFM3V0VTSGF4NzFFb2tFc1E0THBXZzB2ZmFsWVZHcDZ6ZGZNeENKZV9wTVFISElyVDZKQ211NXhYQW5aTG9qU2pHTUJaX0NOQ2FMdw?oc=5,,,aggregator,1,none
 d8a29741f5f9,ca1c8165a908,2026-12-12 08:00 UTC,"Attacks, Breaches & Threat Intel",Deloitte,Google News: Deloitte,N/A,Article,Deloitte says US employee payroll data affected by cybersecurity incident,https://news.google.com/rss/articles/CBMiygFBVV95cUxQY1djajJmMmg3bG41NkUzUVd6bDdaT0tNOXQzbnpxeFRWYjFvYUZkZ0pZQWRjMENod3l6X01aQ1VIbzZWNDdkRXktLUd0bV9OM0FzYV9FYjhCTmgxWUhxOXZFaEJPZFY2ME1ITm5PZ096RnJSNGgyYVk1TXQwVTZkQzdqN3U2d3pwOG1XUDdqYXFlQVhaN2dhd1JiZkJKZ2w5elVqVjUtU0hhbFU2NmZDak1OSGwxRDdYektzdnBBamcyeUtRbHYyUzF30gHPAUFVX3lxTE1MWDU4Zl80OEYxdkc5d2FRbno5aTdlUklVcXptaEhDQklTQmEzNUoyTmIwTXoxaFZUanQ0bmQ2VXpHejc1T3JJaTRWTlFaMFcwcml0YjRHRVltckJjck1GY3NDUW8yaDRaZVUxV09vbEk5RW90RDZidXdqbXBYeXprbVlIbmg1VDBkWFZNTHpwcW1jV0Vla3Z2TVlzOFZhTDhZdHRtY2FZbGQ2ZzQ5SmdwbGwxaEp6TEhPWmpoeE1WZ3VHTjlXcEpyaUx6dFYwTQ?oc=5,,,aggregator,1,none
@@ -32274,7 +32351,7 @@ Among the most common or highest-grossing for cybercriminals include investment 
 Social media companies earned nearly £3.8bn ($5.2bn) in revenue from malicious ads in Europe last year, off the back of almost one trillion impressions, according to a Juniper Research study published in February.
 
 “Scam adverts will stay on these services until they cost more than they earn,” argued Frost “Whether through fines or contributions to reimbursement, the cost of the harm must fall on the providers that profit from it.”",press,1,full
-db5bcc0b09fb,db5bcc0b09fb,2026-12-03 08:00 UTC,"Attacks, Breaches & Threat Intel",Optiv,Google News: Optiv,N/A,Article,Hackers have a new AI tool called ARTEX that turns one person into an army of hackers. It's causing global chaos.,https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3VpRXc1MjVKazFpUW5DLVlQc3dUaVB3Z2tRMTBDMmVSaWRzSnpIYTB3M1BHcXVMVVBBbG1GU2ljVjdTXzBJYWppUGVqUlhPVHN4QlBGUnVjQVZ5cllkMjJ1UGJPaFpYdVlucFRfT1VkVkJNU1l0NHRpT1JoMHp2TUhhNGRjY1lyWE8zVU9FZy05T01JTm1OR05jSmI2MjFwZFV6MEVrb0FvYy0yU1hyZmZqZDNoQjZJWVE?oc=5,,,aggregator,0,none
+5ef238ca2523,db5bcc0b09fb,2026-12-03 08:00 UTC,"Attacks, Breaches & Threat Intel",Optiv,Google News: Optiv,N/A,Article,Hackers have a new AI tool called ARTEX that turns one person into an army of hackers. It's causing global chaos.,https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU04wZXRBenlkNEwwQV9VNVgtX0xUeTVpVEd0dURtQWhSb2IzU3hmNFVIQkJ5TkxVZUtyZnBxSXZtOXdncnJVZ3F2bGR3SzF1ZmZsc3BjX2VnWGR1ZFhxQl8xRldPWTRyVVZENlRIUjhVQVlzSlZDb2R5SFpFTTJrcl9EYk5pSjBIUkQ4XzBBUUFHZTRsZFhvNUxxWlB1akp3ZWk2VXpicHBjU2JVZWVKYWRiVWpfUmdzTVhR?oc=5,,,aggregator,0,none
 e368da550010,71b95d147da6,2026-12-03 08:00 UTC,"Attacks, Breaches & Threat Intel",Accenture,Google News: Accenture,Data Security Posture Management; Threat Intelligence; Endpoint Security,Article,Accenture Responds to INC Ransomware Group’s Data Theft Claims,https://news.google.com/rss/articles/CBMilgFBVV95cUxQREdvR3hBX0xpZFQ3bFp4dVNEU2VoLUxHam5NVU1OejBJVndwSWl3c1dOTDdXUW40NU1UOU8yZ2JnMWR6VXNDSmJiTzBwdnZ1QVJkZ3cyam1tY0Q2V08yVmE0cDJZR1loc0VyX3ozSS1GeVJySTBwRWI2NEZPMW1FOWoycFZ3QzUtWEN6bF80QmhMMUpRYlHSAZsBQVVfeXFMT3FLMTYwOXJ4ZGJjbFBkMHlDdHh0RE8tLUhDaW1yNjV0eXc0dGZaYmNjYkVINm9vdkdqMGIwaGszZUM1WW9seEhzUmtwN1ZYNVBmTllCdXNiODl5eDdZNXlJYlotSmU2WHBZUU1HeHFvdkw3ODNkOWh1eDJxV2JyQklqblozUk02WkJXeXhnbGgwQlhmOHV1RTdtdEU?oc=5,,,aggregator,1,none
 62d540e66781,62d540e66781,2026-12-03 08:00 UTC,"Attacks, Breaches & Threat Intel",Accenture,Google News: Accenture,Endpoint Security; Threat Intelligence,Article,Accenture and Foxconn hit by INC and WhiteArmor Ransomware Gangs in separate Cyberattacks,https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnJBVG5PbllJTVpOWEpGX3NtcEllelQyQkpPeUpQT0hqZFV0dlhFOC1pS2lYOEgwell0YlhZY0ZyNmVjQlRoUUY2RGpybnMwMndTSmpEbHZuTFphd3paRGNlTlo4V1p2dU5BNTQxdkczVHpKcWFuaHVfOWpOcVp1NzNmdUFaWERLalBPZ1JOa0JOejJNb1poWV9wRjcwdGJxc0tNMXdoVExnbTRWTVRaR2l3cGZnOVY0ZDljWmpRM1lGM3hKdExvVQ?oc=5,,,aggregator,0,none
 ec9c865e7de3,ec9c865e7de3,2026-12-03 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Data Security Posture Management,Article,Quantum Risk: What Security Leaders Need to Know,https://www.recordedfuture.com/research/post-quantum-cryptography-migration,"Inventory vulnerable cryptography, prioritize sensitive data and critical systems, coordinate migration plans with vendors, and pilot PQC before expanding deployment","Note: The research in this report predates this week’s NSA/NCSC advisories, which reinforce our findings but do not change our recommendations.
@@ -33061,8 +33138,8 @@ This is one piece of the broader agentic security operations center (SOC) pictur
 The Open tuning request? button still exists and is useful when an analyst catches something before the weekly run. The ideal outcome is that they never need it, because the workflow found the same rule three days earlier.
 
 My next post takes this a step further and covers a separate workflow that automatically opens GitHub issues for every rule that the digest flags, each prefilled with recommended tuning actions.",first-party,1,full
-a1d1525e195c,a1d1525e195c,2026-12-02 08:00 UTC,"Attacks, Breaches & Threat Intel",Accenture,Google News: Accenture,Endpoint Security; Threat Intelligence,Article,"Accenture, Foxconn confirm breaches after ransomware groups claim attacks",https://news.google.com/rss/articles/CBMiakFVX3lxTFBRbGJIb0MxNGx6VUtUUGFlR1QyY0VIdlE0ejY1NWFWd3lZU2pNa2lzVXJuUFVKRDV0QWtJV2cwVUp6M1hCc1M0VVBNajRpMDBYbm41NVk4ajMtYWNETmlFX0luZ3U4LUFtX2c?oc=5,,,aggregator,0,none
 827ceeeb38df,827ceeeb38df,2026-12-02 08:00 UTC,"Attacks, Breaches & Threat Intel",Deloitte,Google News: Deloitte,N/A,Article,Deloitte Accuses Contractor of Stealing AI Trade Secrets,https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMTBVUzNHZjh6WmREUFBDNHFRSWtOUzhiQ3BuT0h5eXBBM3p1MXdlOXV3cFNWaVZTY0pHTUVSZThKVmprR0hRdVd5cVdmakhULXZJT3RPb1IyY3lMdnFNRTVWaXRFVjVLTS1CVDRlZlhlby1rQUJrMUV4OS00MHZDUXRmakZGSkda?oc=5,,,aggregator,0,none
+a1d1525e195c,a1d1525e195c,2026-12-02 08:00 UTC,"Attacks, Breaches & Threat Intel",Accenture,Google News: Accenture,Endpoint Security; Threat Intelligence,Article,"Accenture, Foxconn confirm breaches after ransomware groups claim attacks",https://news.google.com/rss/articles/CBMiakFVX3lxTFBRbGJIb0MxNGx6VUtUUGFlR1QyY0VIdlE0ejY1NWFWd3lZU2pNa2lzVXJuUFVKRDV0QWtJV2cwVUp6M1hCc1M0VVBNajRpMDBYbm41NVk4ajMtYWNETmlFX0luZ3U4LUFtX2c?oc=5,,,aggregator,0,none
 dc09104f3952,dc09104f3952,2026-12-02 00:00 UTC,"Attacks, Breaches & Threat Intel",,Cofense Blog,Threat Intelligence; Email and Collaboration Security,Article,Fake Adobe Update Emails Are Handing Threat Actors Remote Control of Victims’ Computers,https://cofense.com/blog/fake-adobe-update-emails-are-handing-threat-actors-remote-control-of-victims-computers,"In about 39% of reports, threat actors delivered more than one remote access tool or credential phishing in the same campaign, which gives them a second way back in if the first...","By: Max Gannon, Intelligence Team
 
 Threat actors are sending emails that push a fake software update page, most often posing as Adobe, and the update installs a technically legitimate remote access tool that is abused as a remote access trojan which lets them see and control the victim's computer and even install additional malware. Cofense Intelligence reporting on this activity from January to October of 2026 is up more than 5x over 2025. Because the remote access tools seen in these campaigns are real software that many IT departments use for legitimate purposes, security tools have a harder time telling a threat actor's copy from an IT team's copy. Cofense Intelligence assesses that this activity will very likely continue to increase through the end of 2026 and into 2027.
@@ -36264,79 +36341,4 @@ Protect the people, secure the system.
 Show notes
 
 Risky Bulletin: Hackers breach Erlang and Elixir package manager",press,1,full
-eb20b4b3f5dd,eb20b4b3f5dd,2026-11-26 11:05 UTC,"Attacks, Breaches & Threat Intel",,Infosecurity Magazine,AI Security; Threat Intelligence; Vulnerability Management,Article,"Chinese, North Korean Hackers Adopt ARTEX AI Offensive Framework",https://www.infosecurity-magazine.com/news/chinese-north-korea-artex/,"The named groups have used the framework to automate various stages of the attack chain, including network reconnaissance, credential attacks, and web application exploitation","Reported cases of ARTEX being used in cyber-attack campaigns:
-
-European Commission Confirms AI-Driven Cyber-Attack Took Systems Offline
-
-Microsoft: Chinese State Actor Used AI to Compromise ConnectWise Tenants
-
-Chinese Hacker Deployed AI in Campaign Against South Korean Banks
-
-The ARTEX AI offensive framework is now being widely deployed in cyber campaigns by both allowing both nation-state and cybercriminal groups, new research reports have documented.
-
-The tool has been linked to numerous high-profile incidents in recent months, and more information is emerging about its use.
-
-Microsoft revealed on November 25 that a number of Chinese and North Korean state groups had integrated ARTEX into their toolkits.
-
-The tech giant said it had observed Chinese-nexus actors Salt Typhoon, Crystal Typhoon, Storm-0940 and Storm-3358 leveraging ARTEX in campaigns, in addition to Democratic People’s Republic of Korea (DPRK)-linked actors Onyx Sleet and Pearl Sleet.
-
-The named groups have used the framework to automate various stages of the attack chain, including network reconnaissance, credential attacks, and web application exploitation.
-
-Meanwhile, a Cloud Security Alliance (CSA) report, also published on November 25, described the emergence of Agentic Offensive Frameworks (AOFs), such as ARTEX and Cairn, as the “third wave” of AI-driven cybersecurity threats.
-
-It noted that these frameworks have significantly sped up attack chains, in some cases enabling threat actors to reach privileged access in under three hours. The tools have allowed actors to systematically probe attack surfaces, chain vulnerabilities and perform concurrent internal network pivots rapidly.
-
-The CSA added that ARTEX has allowed complex attack chains to be undertaken by low-resourced criminals.
-
-“While these attacks have been theoretically possible before, we have now seen them deployed by threat actors, at scale,” the report said.
-
-Analysis published by Infrawatch on November 24 highlighted more than 130 variants of ARTEX in the wild.
-
-The cybersecurity company observed ARTEX servers rise sharply in early November, after intrusions surged in October.
-
-Read now: FBI Highlights Growing Abuse of AI-Driven Pentesting Framework ARTEX
-
-How ARTEX is Deployed by Attackers
-
-ARTEX is an open-source, AI model-driven, autonomous penetration testing framework released on GitHub by a user known as ‘Autumn-27’ in July 2026.
-
-Written in Go with an embedded Next.js web console, ARTEX offers an offensive command-and-control (C2) platform that communicates with several AI agents and can be plugged in to large language models (LLMs).
-
-The Microsoft report emphasized that ARTEX does not introduce new attack techniques, rather it uses common, pre-existing penetration testing tools and techniques.
-
-However, threat actors using ARTEX can vary network indicators like source IP address or user agent string, especially to bypass static or simple signature-based detection and blocking.
-
-To deploy the tool, Microsoft explained that a threat actor defines the target scope, and a goals model breaks the engagement into objectives that can be verified.
-
-“Planner” and “worker” agents then work together in formulating and executing an attack cycle based on network reconnaissance undertaken on the target.
-
-A reporter agent communicates the attack stages back to the threat actor with reproduction steps and a proof of concept.",press,2,full
-f7295b65cec8,f7295b65cec8,2026-11-26 09:32 UTC,"Attacks, Breaches & Threat Intel",1Password,Infosecurity Magazine,Code Security; Identity Security Posture Management; Data Security Posture Management,Article,1Password Hit by Backend Breach via Hijacked Employee GitHub Account,https://www.infosecurity-magazine.com/news/1password-github-account-backend/,"""At no time were customer vault contents accessed by, or available to, the attacker,"" 1Password wrote","Password manager 1Password has suffered a backend breach after an attacker took over a staff member's corporate GitHub account and used it to take customer account data.
-
-The company began investigating on November 19 after detecting signs of the intrusion, it said in an incident post.
-
-""At no time were customer vault contents accessed by, or available to, the attacker,"" 1Password wrote.
-
-From GitHub to Backend Services
-
-With the GitHub account, the attacker reached 1Password's source code and pushed malicious code into backend services, which then pulled administrative records on a subset of users.
-
-Private repository code was also copied, and the attacker got into the company's continuous integration and continuous delivery (CI/CD) system. 1Password said the source code held no user secrets, but the CI/CD environment contained infrastructure secrets, which it rotated.
-
-Exposed records included customers' names, email addresses, account and user IDs, the dates accounts were created and last signed in, public keys and parameters used by the Secure Remote Password (SRP) protocol.
-
-Tokens in some invitation, provisioning and recovery emails were also exposed, and those affected, ""a small number of users,"" were told directly. 1Password said a token only worked together with a single sign-on (SSO) login or a code emailed to the account's address.
-
-Read more on GitHub supply chain attacks: New Supply Chain Attack Compromises Tens of Thousands of GitHub Repositories
-
-Vaults Untouched, Codes Lengthened
-
-The keys protecting vaults, account recovery keys and the 1Password apps and its browser extensions were not affected, the company said. It added that it did not store users' account passwords or Secret Keys.
-
-1Password shut down the compromised GitHub account, canceled the token the attacker had stolen and cut off their access. It also rotated or revoked internal credentials that might have been exposed, tightened controls around GitHub, CI/CD and endpoints and introduced new detections.
-
-As a precaution, 1Password lengthened invitation and recovery codes to 10 letters and numbers, up from six digits. It also engaged outside security experts to verify its containment and clean-up work.
-
-The company said customers did not need to change anything in their accounts but should watch for phishing, such as unexpected invitations or recovery requests. Its internal checks found no evidence that exposed provisioning tokens had been used to take over accounts, and the company said it would update its post if anything changed.",press,1,full
-e07fcffc4eae,e07fcffc4eae,2026-11-26 08:00 UTC,"Attacks, Breaches & Threat Intel",WWT,Google News: WWT,AI Security,Article,"AI Agents Break Black Friday Rules: 4, 9, 17 Thefts",https://news.google.com/rss/articles/CBMimAFBVV95cUxQazZwNWIwdTRwN3JCT25Yc0Z5TjFXQ0VvcmM1REFyNzg4VEkyWG1aZ211T3gwT3BuQXN4SkRoMW5Dbjd0SzUzY3RtOEpQRXdsNWFZNURPb2RGSzBwTUVPamNvcTdZLUd1UXdZd0ZyWGkxV2hGUTRaREFJMGpjS2pSQmQ0T3N3M3d3bFU2ME9fSzNnV1JROW9oaA?oc=5,,,aggregator,0,none
 474ec0fce918,474ec0fce918,,"Attacks, Breaches & Threat Intel",McKinsey,McKinsey Insights,Other/General,Article,Supply chain resilience in a semiconductor-powered world,https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world,"Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply stability will gain a...","Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply stability will gain a competitive advantage.",first-party,1,excerpt
