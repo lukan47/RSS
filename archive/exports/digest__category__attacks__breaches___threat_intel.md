@@ -1,11 +1,235 @@
-# CI Overwatch digest: 2026-12-27 21:00 PHT
-420 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-28 02:49 PHT
+431 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Attacks, Breaches & Threat Intel (420)
+## Attacks, Breaches & Threat Intel (431)
 ### [(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)
 2027-02-09 · Dark Reading
 Evidence: press · single source · no text
+
+### [FreakHosting LTD security breach: entire customer database copied](https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/)
+2026-12-27 · Databreaches.net
+Evidence: press · single source · excerpt only
+
+> A reader alerted us to this breach notification on FreakHosting’s Discord server: ||@everyone||: **Security breach at FREAKHOSTING: please change your passwords** On Saturday 26...
+
+A reader alerted us to this breach notification on FreakHosting’s Discord server: ||@everyone||: **Security breach at FREAKHOSTING: please change your passwords** On Saturday 26 December 2026, someone broke into our systems and copied our customer database. If you have or had an account with us, your details were in it. I’m sorry. **What was copied**...
+
+### [Vodafone data breach exposes banking details of some UK customers](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/)
+2026-12-27 · Bleeping Computer
+Evidence: press · single source · full text
+
+> Vodafone has not disclosed how the threat actors gained access to its systems or whether customer data was exfiltrated during the attack
+
+Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.
+
+Vodafone is a British telecommunications giant that provides mobile and fixed-line services to approximately 361 million customers across 15 countries. Its UK operations, which merged with Three in 2025, serve approximately 28 million customers.
+
+In a statement to BleepingComputer, Vodafone confirmed that it discovered unauthorized access to its systems on December 22, 2026, and immediately took the affected systems offline.
+
+"Our investigation confirmed that an unauthorised third party accessed limited information about some customers," Vodafone told BleepingComputer.
+
+"We notified affected customers directly about the incident, the information that may have been accessed, our response and steps they can take to protect themselves."
+
+According to a data breach notification shared on Reddit, the following types of customer data are believed to have been accessed:
+
+Email addresses and personal contact details
+
+Partial payment card details
+
+Bank account numbers and sort codes
+
+Vodafone account information, including recent device purchases
+
+Vodafone told BleepingComputer that fewer than 25,000 customers were affected and that the information varied by customer.
+
+The data breach notification states that the exposed data does not include PINs, online banking logins, or passwords.
+
+"We’ve detected no further suspicious activity since the incident. We’ve notified UK authorities and regulators as standard practice and will continue taking steps to protect affected customers," Vodafone told BleepingComputer.
+
+"The incident has not affected communication services."
+
+Vodafone also says it reported the incident to the UK's Information Commissioner's Office (ICO).
+
+The company is directing impacted customers to its fraud prevention guidance for information on how to protect themselves.
+
+Vodafone has not disclosed how the threat actors gained access to its systems or whether customer data was exfiltrated during the attack.
+
+BleepingComputer also reported today that Canadian telecommunications giant Rogers Communications suffered a data breach that exposed the personal information and account numbers of internet and television customers.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Game marketplace itch.io discloses data breach affecting early users
+
+Financial services giant Voya discloses data breach affecting advisors
+
+USPS confirms cyberattack after 'The Cabal' claims data theft
+
+Nestlé data breach exposed information of 1 million accounts
+
+Deloitte data breach exposed info of nearly 390,000 employees
+
+### [SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 128](https://securityaffairs.com/206609/breaking-news/security-affairs-malware-newsletter-round-128.html)
+2026-12-27 · Security Affairs
+Evidence: press · single source · full text
+
+> Security Affairs Malware newsletter includes a collection of the best articles and research on malware in the international landscape Malware Newsletter I’m thrilled to announce...
+
+Security Affairs Malware newsletter includes a collection of the best articles and research on malware in the international landscape
+
+Malware Newsletter
+
+I’m thrilled to announce the release of my new book! This is a project I’ve devoted a great deal of work and research to, driven by the desire to explore what lies behind cybercrime and how it is evolving into a global industry.
+
+The Cybercrime Factory: The New Illegal Industry at the Crossroads of Cybercrime, Geopolitics and Artificial Intelligence
+
+What happens behind the scenes of cybercrime? The Cybercrime Factory takes you inside a global illegal industry where hackers, criminal networks, underground markets and nation-states increasingly intersect.
+
+Through real-world cases, I explore how this business works, who makes money from it, and how ransomware, cryptocurrency theft, geopolitical conflicts and artificial intelligence are changing the threat landscape.
+
+This book goes beyond individual attacks to reveal the people, markets and machinery driving digital crime. Whether you work in cybersecurity, lead a business, study geopolitics or simply want to understand the forces shaping our digital world, this book will help you see the bigger picture.
+
+Discover the industry behind the attacks!
+
+Get your copy:
+
+Available now on Amazon (paperback):
+
+Available now on Amazon (Kindle):
+
+Available now on Amazon (paperback) [Italian language]:
+
+Available now on Amazon (Kindle) [Italian language]:
+
+I hope you enjoy reading it as much as I enjoyed researching and writing it!
+
+In the meantime, enjoy a new round of the Malware Newsletter
+
+Tarantula Stealer Analysis: A 24-Hour Trial, a Self-Service Panel, and a Two-Stage Infostealer (2026)
+
+Introducing Pasta RAT: A New AI-Assisted Malware Family Combining Surveillance and Steam Credential Theft
+
+Three ClickFix campaigns compile custom malware on your PC with csc.exe
+
+SalatStealer’s Rust rewrite (salat/2.0) – trojanized Telegram proxy releases and four-chain C2 dead drops (Dec 2026)
+
+BTMOB v4.6: Inside a Three-Stage Android Banking RAT
+
+Trading in trouble: GhostBroker roots Android devices while DarkSwordBroker targets iOS
+
+Above the Fold: iOS Exploit Kits Hide in the Front Pages of Global News Sites
+
+WA Extractor and WA Sync: Inside a large-scale WhatsApp account-theft operation in APAC
+
+An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins
+
+WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data
+
+Behavioral Malware Clustering in the Domain of Suspicious Activity Trees: Representation, Validation, and Comparison with Antivirus Family Labels
+
+Detection of Fileless Malware: A Systematic Literature Review with a Focus on Hybrid Deep Learning, Data Sources and Evaluation Limitations
+
+Calibrated, Cost-Aware Triage of Android Malware Network Traffic on Unseen Applications
+
+MultiProbe: A family-centric multi-role active probing approach for IoT C2 server detection
+
+Malware Family Classification, Temporal Robustness, and Multi-Label Capability Detection on the MABEL Benchmark
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, malware newsletter)
+
+### [Rogers warns of data breach impacting internet and TV customers](https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/)
+2026-12-27 · Bleeping Computer
+Evidence: press · single source · full text
+
+> Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information
+
+Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information.
+
+Rogers Communications is one of Canada's largest telecommunications companies, providing wireless, internet, television, and home phone services to residential and business customers.
+
+The company told BleepingComputer that it discovered the cybersecurity incident on December 20 and immediately secured the affected platform.
+
+The compromised system is used by employees to support residential and business internet and television customers in Ontario, New Brunswick, and Newfoundland.
+
+According to Rogers, the customer information exposed in the breach includes names, addresses, email addresses, phone numbers, and Rogers account numbers.
+
+The company confirmed that financial information, including credit card numbers, as well as dates of birth and passwords, was not exposed in the incident.
+
+"We immediately secured the platform and started an investigation into the third party’s unauthorized access," a Rogers spokesperson told BleepingComputer.
+
+"We take our customers’ privacy very seriously, and we are notifying any potentially impacted customers."
+
+Rogers says it has notified law enforcement and is continuing to investigate the breach.
+
+The company has not disclosed how many customers were affected, how the attackers gained access to its systems, or whether any customer data was stolen.
+
+In a data breach notification shared on X, Rogers warns customers to be vigilant for phishing attempts and fraudsters impersonating the company to solicit personal information or make unsolicited offers.
+
+The company also recommends using strong, unique passwords and regularly updating the security questions associated with online accounts.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+KFC Japan warns of data breach affecting up to 17.45 million customers
+
+Casio says Yotpo breach exposed 1.35 million customer records
+
+Insurance giant Sompo warns of breach exposing 27.6 million records
+
+Yazio data breach exposes personal data of 26.5 million users
+
+Konami breach impacts up to 2.24 million accounts dating back to 2003
+
+### [Research data at several Chinese universities lost forever to ransomware, emergency campus notice says](https://databreaches.net/2026/12/27/research-data-at-several-chinese-universities-lost-forever-to-ransomware-emergency-campus-notice-says/)
+2026-12-27 · Databreaches.net
+Evidence: press · single source · excerpt only
+
+> CASRAI reports: Ransomware has recently encrypted papers, course materials and experimental data at several universities in China, and the files could not be recovered, Nanjing...
+
+CASRAI reports: Ransomware has recently encrypted papers, course materials and experimental data at several universities in China, and the files could not be recovered, Nanjing University of Information Science and Technology (NUIST) told its staff and students in an emergency notice on 25 December 2026. It did not name the universities. At least two other...
+
+### [Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack](https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/)
+2026-12-27 · Databreaches.net
+Evidence: press · 2 sources · excerpt only
+
+> Lawrence Abrams reports: Florida healthcare system Orlando Health has confirmed that it’s recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the...
+
+Lawrence Abrams reports: Florida healthcare system Orlando Health has confirmed that it’s recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. In an update published on its website, Orlando Health said it began taking IT systems offline on the evening of December 20 to protect patients and...
+
+### [Rajasthan: More than 120 government websites shut over cyber attack threat](https://databreaches.net/2026/12/27/rajasthan-more-than-120-government-websites-shut-over-cyber-attack-threat/)
+2026-12-27 · Databreaches.net
+Evidence: press · single source · excerpt only
+
+> Mani Raj reports: Several government websites remained severely disrupted for the third day in a row in Rajasthan, over a possible cyber attack
+
+Mani Raj reports: Several government websites remained severely disrupted for the third day in a row in Rajasthan, over a possible cyber attack. The government functions are experiencing a major breakdown in the state following this expected attack. Around 120 government websites have been taken offline as a precautionary step, said a report in NDTV....
+
+### [Cyberattack disrupts access to Springer Nature publications worldwide](https://databreaches.net/2026/12/27/cyberattack-disrupts-access-to-springer-nature-publications-worldwide/)
+2026-12-27 · Databreaches.net
+Evidence: press · single source · excerpt only
+
+> NewsAZ reports: Academic publishing giant Springer Nature has taken several digital platforms offline following a cybersecurity incident, disrupting access to scientific...
+
+NewsAZ reports: Academic publishing giant Springer Nature has taken several digital platforms offline following a cybersecurity incident, disrupting access to scientific publications, manuscript submissions and peer-review services worldwide. In a statement posted on LinkedIn on Friday, the publisher said its internal teams were working with external cybersecurity specialists to assess the scope of the incident,...
 
 ### [Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage](https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html)
 2026-12-27 · Security Affairs
@@ -105,7 +329,7 @@ David M. Higgins II reports: Families and others who used certain contact or enr
 
 ### [Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/)
 2026-12-26 · Bleeping Computer
-Evidence: press · single source · full text
+Evidence: press · 2 sources · full text
 
 > Danny Jenkins, CEO and co-founder of zero-trust endpoint security company ThreatLocker, told BleepingComputer that his own company has also been targeted amid the recent wave of...
 
@@ -509,58 +733,6 @@ A tracker from 7AI has identified 208 publicly reported attacks since September 
 
 "Attacker velocity also demands defensive decisions before an alert ever fires. When agents can compromise a domain in under three hours, waiting for humans to decide when to escalate is no longer viable. Organizations that match automated attacks with decisive, automated defense will do more than weather today's surge."
 
-### [Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs](https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html)
-2026-12-25 · Security Affairs
-Evidence: press · 2 sources · full text
-
-> Nexi confirms a breach exposed payment card details, including some CVVs, but says only a small fraction of cards were affected
-
-Nexi confirms a breach exposed payment card details, including some CVVs, but says only a small fraction of cards were affected.
-
-Nexi has confirmed that attackers gained unauthorized access to one of its systems and stole payment transaction data, including details linked to payment cards. The Italian payments group says the incident affects only a small fraction of cards, but the stolen information includes security codes (CVVs) in a limited number of cases.
-
-The company detected the intrusion on December 10 and says it immediately took steps to contain it. Its investigation has since established, with a high degree of certainty, that some data was taken.
-
-“On 10 December, we detected unauthorised access to one of our systems and immediately took the necessary containment measures. The analyses carried out have enabled us to contain the incident and to determine, with a high degree of certainty, that some payment transaction data had been stolen, including card details” the company’s reads the company’s press release shared by Sole24Ore.“a tiny fraction of cards”.” .
-
-“In a limited number of cases, the security code (CVV) was also compromised and, in an even smaller number of cases, contact details. It is important to note that, thanks to strong payment authentication protocols (notifications via smartphone apps and biometrics), merely knowing the data in question is not sufficient to complete transactions subject to these protocols».”
-
-The company hasn’t disclosed how many cards or customers were affected, which system was breached, or how the attackers got in. It has also provided no details about who may be responsible.
-
-The stolen information includes payment transaction data and card details. Nexi says the CVV, the three-digit security code generally printed on the back of a payment card, was exposed in a limited number of cases. Contact details were involved in an even smaller number.
-
-This is an important qualification, but it doesn’t mean every possible payment is protected in the same way. Strong customer authentication adds a further verification step, such as approving a transaction through a smartphone app or using biometric identification. Customers should still watch their transactions and report any payment they don’t recognize.
-
-What is Nexi and why does the breach matter?
-
-Nexi is one of Europe’s largest digital payments companies. Listed on Euronext Milan, it provides payment processing, card management and digital banking services to banks, businesses and consumers. Its operations cover more than 25 countries, and the group manages around 140 million payment cards. This makes the incident relevant beyond customers who hold a card carrying the Nexi brand: the company also provides services to banks that issue cards under their own names.
-
-The potential consequences depend on which information was exposed and how criminals might use it. Stolen card details could support fraudulent online purchases, while CVVs can make some types of card-not-present fraud easier. Contact details, where exposed, could also help criminals create more convincing phishing messages or impersonate Nexi or a customer’s bank.
-
-Nexi says strong customer authentication helps prevent the stolen information from being used to complete payments that require an additional approval. But this protection shouldn’t be treated as a guarantee against every type of fraud. The company’s statement doesn’t explain whether all affected transactions were subject to these checks, and it doesn’t say that every payment requires an app notification or biometric approval.
-
-In response to the incident, the company has increased anti-fraud checks and monitoring across the affected systems. It has also notified the relevant authorities, including Italy’s Data Protection Authority, and the payment networks so they can work with issuing banks on additional safeguards.
-
-“We have also informed the relevant payment networks so that they can put further security measures in place, where necessary in collaboration with the issuing banks.” concludes the statement. “We will continue, with our usual commitment, to monitor the situation and take the necessary measures to protect our customers’ data and payments.”
-
-For customers, the sensible response is to monitor card transactions and report any payment they don’t recognize to the bank or card issuer. They should also be wary of messages or calls claiming to offer help with the Nexi incident. Criminals could exploit the news to ask for card details, CVVs, passwords or one-time codes. Nexi says it doesn’t ask customers to enter card details or CVVs through links in emails, and advises anyone who has shared such information in response to a suspicious message to contact its card-blocking service.
-
-Nexi has not disclosed the number of affected cards or customers, and the technical details of the intrusion remain undisclosed. For now, the company has confirmed the theft of payment data, including some CVVs, but the full impact on customers is still unknown.
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, data breach)
-
-### [Seoul National University Hospital payment agency hacked… some patient information leaked](https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/)
-2026-12-25 · Databreaches.net
-Evidence: press · single source · excerpt only
-
-> Eum Young-tae reports: The card payment processing agency for Seoul National University Hospital has been hacked, leading to the leak of some patients’ personal information
-
-Eum Young-tae reports: The card payment processing agency for Seoul National University Hospital has been hacked, leading to the leak of some patients’ personal information. According to a notice posted on the Seoul National University Hospital website on the 24th, an unauthorized outsider gained access to the merchant system of Korea Payment Network, the hospital’s...
-
 ### [Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/)
 2026-12-25 · Bleeping Computer
 Evidence: press · 4 sources · full text
@@ -634,22 +806,6 @@ Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules
 New NFS2ROOT Linux flaw can let attackers gain root privileges
 
 Palo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks
-
-### [South Korea says cyberattack may have exposed data of 860,000 travelers](https://databreaches.net/2026/12/25/south-korea-says-cyberattack-may-have-exposed-data-of-860000-travelers/)
-2026-12-25 · Databreaches.net
-Evidence: press · single source · excerpt only
-
-> SANA reports: South Korean customs authorities said Friday that a suspected AI-assisted cyberattack targeting the country’s online customs declaration system may have exposed...
-
-SANA reports: South Korean customs authorities said Friday that a suspected AI-assisted cyberattack targeting the country’s online customs declaration system may have exposed the personal information of approximately 860,000 travelers. The Korea Customs Service (KCS) detected suspicious activity on the website on Tuesday and immediately blocked unauthorized access, Yonhap News Agency reported. The potentially compromised...
-
-### [ARTEX agents posed as an Air Force colonel to self-register on a DoD platform](https://databreaches.net/2026/12/25/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/)
-2026-12-25 · Databreaches.net
-Evidence: press · 2 sources · excerpt only
-
-> From the nobody-could-have-possibly-foreseen-this-right
-
-From the nobody-could-have-possibly-foreseen-this-right? dept., Jessica Lyons reports: ARTEX AI agents posed as an Air Force colonel and used fake military identities to register on a US Department of Defense (DoD) DevSecOps platform, enroll in multi-factor authentication, and obtain access tokens. In the same ARTEX campaign, uncovered by SOCRadar, agents also gained access to a federal...
 
 ### [Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)
 2026-12-25 · The Hacker News
@@ -1143,50 +1299,6 @@ The discovery has its echoes in the XZ Utils backdoor incident in late March 202
 
 "Nobody knows who's behind and whether/how was it used," security researcher Lukasz Olejnik said in an X post. "To be fair, the backdoor is very well secured. Merry Christmas!"
 
-### [Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People](https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html)
-2026-12-25 · Security Affairs
-Evidence: press · 4 sources · full text
-
-> ” The attackers appear to have exploited a weakness in an application connected to a customer feedback survey service
-
-Singapore’s NHG Health confirms unauthorized access to personal data of 1.1 million people, but finds no evidence of data exfiltration.
-
-NHG Health, one of Singapore’s public healthcare groups, has disclosed unauthorized access to its customer relationship management (CRM) system that affected the personal information of approximately 1.1 million people. The incident involved an external cloud-based system used to manage administrative interactions with patients and residents, not the systems that store medical records.
-
-“NHG Health and Synapxe are investigating an unauthorised access to NHG Health’s customer relationship management (CRM) system.” reads the notice of incident. “The incident was detected on 22 December 2026 during a check for cybersecurity threats. NHG Health uses the CRM system primarily to manage administrative interactions with residents and patients.”
-
-NHG Health and Synapxe, Singapore’s public healthcare technology provider, said they detected the incident on December 22, 2026, during a routine check for cybersecurity threats. An analysis of historical logs then revealed suspicious activity dating back several months.
-
-“Preliminary findings indicate that the unauthorised access occurred over three occasions in August and September 2026. The activity appears to have involved an application weakness associated with a vendor service used to support customer experience surveys.” the notice continues. “The unauthorised access involved a session key that was misused, making it harder to distinguish between authorised and unauthorised system access.”
-
-The attackers appear to have exploited a weakness in an application connected to a customer feedback survey service. Investigators also found that a session key had been misused, making it harder to distinguish unauthorized activity from legitimate access. The organizations haven’t established exactly how the attackers gained access, and the investigation is still underway.
-
-The incident exposed personal information used for administrative purposes. The affected data includes names, contact details, National Registration Identity Card (NRIC) numbers, ages and administrative codes for chronic diseases.
-
-The organizations stressed that the incident didn’t affect the systems holding patients’ medical records or financial information. Credit card and banking details were also stored separately and weren’t accessed.
-
-Patient records and financial details were stored separately and weren’t accessed. The breached CRM system was isolated from critical healthcare systems.
-
-“Personal information relating to approximately 1.1 million individuals was accessed without authorisation. The information is used for operational and administrative purposes and include names, contact details, NRIC numbers, age, and administrative codes for chronic diseases.” the healthcare organization says. “Patient medical records, credit card details and banking details are held in separate systems and were not accessed. The affected CRM system is hosted in an external cloud environment and is physically separated from our critical healthcare systems or medical records.”
-
-NHG Health and Synapxe disabled the affected account and took the customer experience survey service offline to prevent further unauthorized access. They’re also reviewing internet-facing systems and adding security measures. The incident has been reported to Singapore’s Cyber Security Agency (CSA) and Personal Data Protection Commission (PDPC), and the organizations have filed a police report.
-
-Singapore Health Minister Ong Ye Kung said investigators found no evidence that data had been altered, corrupted, downloaded or exfiltrated, and no ransom demand had been received. He suggested the incident may have been an opportunistic attack using AI tools to exploit software vulnerabilities. Investigators found no similar breaches in the CRM systems of SingHealth and NUHS. Ong warned that AI-driven attacks are widening the gap between attackers and defenders, allowing individuals to breach defenses built by many organizations over months.
-
-The Health Ministry is strengthening cyber hygiene, system redundancy and network isolation, increasing patching and using AI for penetration tests. He called for greater investment, cooperation across the IT sector and a better balance between digital services and data protection.
-
-NHG Health is warning patients and residents to watch out for phishing messages and identity fraud attempts. Attackers could use the exposed personal details to make fraudulent calls, emails or text messages appear more convincing.
-
-The organization advises anyone receiving an unexpected message claiming to come from NHG Health or a government agency to verify the sender through official contact details. It also warns people not to open suspicious links or share passwords and one-time passwords.
-
-“Stay alert to possible identity fraud and phishing.” concludes the report. “If you receive an unexpected call, email or message claiming to be from NHG Health or a government agency, use the contact details on the organisation’s official website to verify who contacted you before responding. Do not click on suspicious links or share passwords or one-time passwords.”
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, Singapore)
-
 ### [Singapore healthcare data breach impacts 1.1 million people](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/)
 2026-12-24 · Bleeping Computer
 Evidence: press · 4 sources · full text
@@ -1262,22 +1374,6 @@ Quest Diagnostics breach exposes health data of 2.45 million patients
 FBI urges automated defenses against AI-powered cyberattacks
 
 Monash IVF data breach exposes fertility, patient data
-
-### [How Hackers Are Stealing Your Deepest Secrets and AI is Helping](https://databreaches.net/2026/12/24/how-hackers-are-stealing-your-deepest-secrets-and-ai-is-helping/)
-2026-12-24 · Databreaches.net
-Evidence: press · single source · excerpt only
-
-> analyzed troves of data and found the most sensitive information: financials, employee files and thousands of medical records, including photos of naked patients
-
-Tawnell D. Hobbs, Danielle Ivory, and Yanan Sun report: In June, a group of international cybercriminals unleashed an artificial intelligence agent on a small hospital in rural Missouri. The A.I. analyzed troves of data and found the most sensitive information: financials, employee files and thousands of medical records, including photos of naked patients. The hackers,...
-
-### [Singapore Health Group Investigates Cyberattack](https://databreaches.net/2026/12/24/singapore-health-group-investigates-cyberattack/)
-2026-12-24 · Databreaches.net
-Evidence: press · single source · excerpt only
-
-> Simon Yoon reports: Singapore public health care group NHG Health and national health technology agency Synapxe are investigating a cyberattack that may have involved artificial...
-
-Simon Yoon reports: Singapore public health care group NHG Health and national health technology agency Synapxe are investigating a cyberattack that may have involved artificial intelligence tools and allowed unauthorized access to information belonging to about 1.1 million people. The information potentially accessed includes names, contact details, national identification numbers, ages and administrative codes associated...
 
 ### [Attackers ‘sacrificing stealth for speed’ by using noisy ARTEX in AI-powered attacks](https://www.csoonline.com/article/4265172/attackers-sacrificing-stealth-for-speed-by-using-noisy-artex-in-ai-powered-attacks.html)
 2026-12-24 · CSO Online
@@ -1484,6 +1580,14 @@ Casio says Yotpo breach exposed 1.35 million customer records
 Luxury watchmaker OMEGA discloses data breach impacting customers
 
 Hackers steal data of 1.6 million SBC Medical Group customers
+
+### [Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent](https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323)
+2026-12-24 · The Register Security
+Evidence: press · single source · full text
+
+> Our tale of whoa comes courtesy of Andreas Huttenrauch, founder and CEO of InfoLobby, a software company that runs an online database app for businesses
+
+Welcome back to PWNED, the column where we hope that you have locked down all your key accounts before going offline for the holidays. This week, we’re sharing the sad tale of someone who did nothing wrong but still had a key account taken over thanks to some convincing social engineering. Our tale of whoa comes courtesy of Andreas Huttenrauch, founder and CEO of InfoLobby, a software company that runs an online database app for businesses. Huttenrauch, like many small business owners, has a business phone which is linked and serves as a second factor for a number of his accounts. One day, his phone had no service. He waited an hour, thinking it was a network issue, and then he called the carrier. He then found out that a helpful customer service agent had gotten a very sympathetic phone call from a man and a woman who pretended that it was their account and they had lost access to it. “They posed as a husband and wife, called the carrier's customer support, and convinced the agent that the account belonged to them,” Huttenrauch said. “The account had a PIN on it; they got past that too, and the agent gave them access. They moved my number to a SIM in their own phone and added another line to the account for themselves.” The thieves tried to use the phone access to get into Huttenrauch’s email account, because the phone was the second-factor in his authentication. However, because he had a strong password they couldn’t guess, they failed. He called his carrier four separate times over a two-day period and had to show proof that he was, in fact, the business owner. It was harder for him to get the account back than it was for the thieves to steal it. “Getting the account back took four calls over two whole days with the carrier, explaining over and over that I was the real customer,” he said. “The attackers needed one phone call; I needed four and proof of incorporation.” He was very fortunate that the attackers didn’t manage to break into his email account or any of his other accounts. They could have done a lot more damage, including phishing clients or partners or even getting into financial accounts. As for the carrier, they never explained exactly why their agent did not enforce the PIN requirement when changing the phone number over to the thieves’ SIM. “Alledgedly the man and woman were both on the line with the agent at the same time and managed to convince them that it was their account,” Huttenrauch said. “The carrier's security team wouldn't go into too much detail, except to say that law enforcement was involved.” Our lesson here is that, unfortunately, even when you do your best to lock down your accounts, another person you don’t control could compromise your security. However, you can limit the damage if you’ve got strong passwords – and use multi-factor authentication that’s not an SMS message. ®
 
 ### [Ransomware as a Business Model: Inside the Cybercrime Economy](https://blog.checkpoint.com/security/ransomware-as-a-business-model-inside-the-cybercrime-economy/)
 2026-12-24 · Check Point Blog · Check Point
@@ -1794,50 +1898,6 @@ Only “swift action” by the FBI against an unnamed “Middle Eastern” membe
 “Anyone wilfully portraying these people as ‘pranksters’ and ’20-something-year-old children’ instead of ‘terrorists’ and ‘a counterintelligence nightmare’ are fools who will make a mass death scenario more likely.”
 
 The Com has been singled out before by the UK’s National Crime Agency (NCA). The moniker really refers to a loose collection of overlapping networks which operate on social media and instant messaging platforms and engage in a wide range of criminality, including cyber-attacks, fraud, extremism, serious violence and child sexual abuse.
-
-### [How to protect school and college students’ laptops from viruses and scams | Kaspersky official blog](https://www.kaspersky.com/blog/kaspersky-windows-arm-device-protection/58944/)
-2026-12-24 · Kaspersky Blog · Kaspersky
-Evidence: first-party · single source · full text
-
-> To detect malware and prevent attacks, they need to interact much more closely with the operating system
-
-It’s hard to imagine studying today without a computer or tablet. Schoolchildren do their homework on them, college students write term papers, and both use them to look up information on the internet, watch educational videos and communicate with classmates and teachers. There’s no need to buy a powerful laptop just for these tasks – a lightweight, affordable device is often all you need.
-
-Many such devices use ARM processors, which are highly energy-efficient. However, many antivirus solutions don’t support this architecture, so finding reliable protection can be tricky. Fortunately, our security solutions can now protect Windows 11 devices with ARM64 processors, including Qualcomm Snapdragon-powered laptops.
-
-What are ARM processors, and why don’t all antivirus solutions work with them?
-
-is a processor architecture used by Qualcomm, MediaTek, Nvidia and other chipmakers. One of ARM’s main features is its high energy efficiency. Processors based on this architecture can deliver good performance while consuming relatively little power. That’s why ARM has become widely used in smartphones and tablets, where long battery life is particularly important.
-
-Today, these processors are increasingly common in laptops, including models designed for studying. Thanks to their low power consumption, the devices can run for a long time on battery power and are often lightweight and compact. The laptop or tablet your child uses for schoolwork may well have an ARM processor.
-
-It’s important to understand that the processor architecture determines which instructions a processor can execute and how it interacts with software. Simply put, it’s a kind of language that programs use to communicate with the processor. Different architectures use different instruction sets, so you can’t just take a program designed for one architecture and run it on another.
-
-Windows was traditionally designed to run on processors in the x86 family, including their 64-bit variant, x64, and only relatively recently began supporting ARM. To run programs written for x86 and x64 on ARM processors, Windows 11 uses a mechanism known as emulation. In very simplified terms, it’s like simultaneous interpretation from one processor language into another.
-
-However, emulation doesn’t solve compatibility problems for all antivirus components. The reason is that security solutions work somewhat differently from ordinary applications. To detect malware and prevent attacks, they need to interact much more closely with the operating system. To do so, they use specialized components, including low-level drivers that can’t run through emulation – they need to support the ARM64 architecture natively.
-
-That’s why developers of security solutions can’t rely solely on an interpreter (the emulator) and need to master the new language themselves – in other words, carefully adapt their protection to the new processor architecture. Our security solutions have undergone this adaptation and can now protect Windows 11 laptops with ARM processors. For more details about how they work and their limitations, see our online help.
-
-From malicious textbooks to fake scholarships – the cyberthreats school and college students face
-
-Educational institutions have long been targets for cybercriminals – cyberattacks sometimes even force schools and universities to cancel classes. In February 2026, for example, Sapienza University of Rome fell victim to a ransomware attack that left its internal systems inaccessible for three days. And this is far from an isolated incident: according to UK government data published in 2025, 60% of secondary schools, 85% of colleges and 91% of universities experienced cyber incidents.
-
-However, school and college students face cyberthreats outside their educational institutions too. Our recent survey found that nearly 60% of respondents who studied fully or partly online had encountered cyberthreats. Suspicious messages and links were the most common – and that’s often how phishing attacks begin. For example, attackers may email students offering help with securing scholarships and grants. As the US Federal Trade Commission warns, scammers often tell potential victims that they’ve already been selected for a scholarship, but that they must first pay a registration fee or provide their bank details to receive the money. Instead of receiving the promised scholarship, students risk losing their own money.
-
-Another popular pretext for scam emails is tuition fees. In September 2025, for example, Toronto police warned of a scam campaign targeting students at a local university. The scammers impersonated the university in emails claiming that students owed outstanding tuition fees. They threatened that unless the students paid immediately, they would lose access to university services. To settle the fictitious debt, the scammers instructed students to transfer money through a payment service using the email address specified in the message.
-
-Cybercriminals also frequently distribute malware disguised as textbooks and research papers that students download from the internet. Some malicious programs disguise themselves as Word or PDF documents, or even include genuine educational content to avoid raising suspicion, while secretly downloading a malicious payload onto the device – a cryptocurrency miner, for example.
-
-Studying is already stressful enough, and an encounter with cybercriminals can add to that stress and directly affect academic performance. Fortunately, you can protect both your children and their devices from many such threats. We’ll explain how in the next section.
-
-How to protect school and college students from cyberthreats
-
-As artificial intelligence (AI) becomes more widespread, these scams are getting more sophisticated. AI enables cybercriminals to create convincing emails, fake voices and images, and tailor messages to individual victims. This makes it difficult to spot scams even for tech-savvy school and college students.
-
-Kaspersky Premium can help protect young users from a wide range of cyberthreats. The AI-powered Scam Protection feature helps identify scams, including those created using AI. In addition, our security solution detects fraudulent and phishing emails, checks downloaded files for malicious code and prevents users from visiting suspicious websites.
-
-And with the addition of ARM64 support, Kaspersky protection technologies are now available on compatible Windows laptops based on this architecture that school and college students use for studying.
 
 ### [Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex](https://www.csoonline.com/article/4265164/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex.html)
 2026-12-24 · CSO Online · Palo Alto Networks
@@ -3762,70 +3822,6 @@ Huntress partners get a free one-hour consultation with McDonald Hopkins when ou
 Settle roles ahead of time too: who dials counsel, who talks to the client, and who holds back on root cause until the facts are in. Then pressure-test the technical side. Check that your VPN logs have a home, audit MFA exceptions, and ask which accounts can reach which file shares. A tabletop exercise will tell you more about your readiness than another read of the binder.
 
 The MSPs I see handle incidents best are the ones who did this homework before they needed it. Watch the full replay to hear Anton, Spencer, and Sean walk through the case in their own words.
-
-### [Game marketplace itch.io discloses data breach affecting early users](https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/)
-2026-12-23 · Bleeping Computer
-Evidence: press · single source · full text
-
-> io founder and CEO Leaf Corcoran said the attackers did not steal account and purchase information after April 2015, and there is no evidence they accessed the current itch
-
-Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server.
-
-Created in 2013, the open digital storefront is now one of the world's most popular gaming websites, with tens of millions of monthly visits, according to Similarweb and Semrush traffic stats.
-
-In a statement published over the weekend, itch.io founder and CEO Leaf Corcoran said the attackers did not steal account and purchase information after April 2015, and there is no evidence they accessed the current itch.io infrastructure or database.
-
-However, the threat actors used old access data to read profile, game list, and earnings information for a limited number of accounts, access 10 accounts through old email verification links (but made no account changes), claim 575 old purchases through accounts they created, and read some customer and seller records stored by the payment processor.
-
-They also obtained a small number of external keys from claimed purchases, but itch.io reversed the claims and notified affected developers.
-
-The stolen database contained a wide range of account information, including usernames, email addresses, password hashes, and purchase history for people who made purchases without using an account.
-
-"itch.io uses bcrypt to hash passwords. Accounts in 2015 used a lower work factor than what's recommended today," Corcoran noted. "It is possible that a motivated attacker could crack the hashes and obtain the plain-text passwords, which is why we are recommending that you change them if they are still being used. Short or common passwords are especially vulnerable."
-
-Data extracted from the 2015 database copy may also contain the following information:
-
-Connection information including IP addresses for some accounts and purchases.
-
-Names, addresses, and partial payment card numbers
-
-Seller information including sales and payout records, PayPal email addresses and, for a limited subset of sellers, the bank name and last four digits of a bank account number.
-
-Developer keys, including API keys and external keys (e.g., Steam keys) uploaded for buyers to claim.
-
-After detecting the incident, itch.io canceled the exposed API keys, login links, and access tokens, replaced old download links and keys, and disabled the old passwords for about 43,000 accounts.
-
-itch.io also warned users and developers who bought something or generated keys on the platform before April 2015 that attackers may use stolen information to send phishing emails.
-
-They also advised users to change older passwords used on itch.io before April 2015 if they still use them on other websites, and to enable two-factor authentication in their itch.io account settings.
-
-itch.io has not disclosed any details about the attackers, and no ransomware or extortion groups have claimed responsibility for the attack.
-
-This is the latest in a series of data breaches disclosed by gaming companies since the start of the year. For instance, in October, Japanese gaming giant Capcom confirmed that hackers who breached its membership service gained access to the personal information of more than 11.7 million customers.
-
-One month later, SEGA disclosed a newsletter data breach that exposed 2.2 million email addresses, while Jagex told RuneScape players that attackers stole their email addresses, auth token information, and hashed passwords.
-
-More recently, on Friday, Konami said hackers breached servers containing Konami Style online store account data dating back to 2003.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-Nestlé data breach exposed information of 1 million accounts
-
-European railway operator Eurostar discloses data breach
-
-1Password links November security breach to fake job interview
-
-Financial services giant Voya discloses data breach affecting advisors
-
-NRG Energy discloses data breach exposing customer information
 
 ### [The job interview that led to Binance’s $6.3 billion crypto heist](https://www.bitdefender.com/en-us/blog/hotforsecurity/job-interview-binances-6-3-billion-crypto-heist)
 2026-12-23 · Graham Cluley
@@ -7185,6 +7181,14 @@ nodejs.org subsequently confirmed to SafeDep that its preview environment contai
 
 SafeDep researchers warned maintainers against running fork-controlled code in privileged GitHub Actions workflows. Other recommendations included restricting secrets available to preview deployments, and requiring approval before building contributions from external forks. Potentially exposed credentials were asked to be rotated, along with an investigation of the artifacts and build logs generated during the campaign.
 
+### [Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack](https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108)
+2026-12-22 · The Register Security
+Evidence: press · single source · full text
+
+> "At this time, we do not believe that there is a Zero-day vulnerability being used in these attacks
+
+Corporate IT helpdesks and hubs are feeling the pain after Ivanti pulled its entire cloud-hosted IT Service Management (ITSM) platform offline in the wake of an AI-powered attack that handed hackers the credentials to customers' IT environments. The enterprise software slinger said in a security advisory that it first spotted suspicious activity in one of its cloud environments on December 17. By December 20, it was observing suspicious logins across additional environments, initially originating from Hong Kong, mainland China, and Singapore, prompting it to suspend all ITSM cloud services. "This has been an automated attack originating from AI tooling, including at least ARTEX, that has abused legitimate functionality," Ivanti said. "At this time, we do not believe that there is a Zero-day vulnerability being used in these attacks." Ivanti said the attackers accessed a database containing credentials customers had entrusted to its ITSM platform and that it has since received reports that those credentials were used for nefarious purposes in a limited number of customers' environments. The vendor said it is aware of a "handful" of customers whose data may have been compromised and had contacted those affected, though it stopped short of providing a precise figure. Microsoft said it has been tracking a campaign targeting Ivanti-related service principals and application integrations in customers' Entra ID tenants since December 19. The Windows maker has assigned the attackers the moniker Storm-3429. The miscreants have used compromised application credentials to access Microsoft Graph, conduct reconnaissance, search mailboxes, and establish persistent access to customers' environments. "We assess that the threat actor used an agentic offensive framework (AOF) to automate the activity," Microsoft's threat intelligence team said. "This highlights how attackers can combine compromised application credentials with AI-enabled tooling to accelerate reconnaissance and access to organizational resources without requiring interactive user sign-ins." Depending on the permissions customers granted their Ivanti integrations, the stolen credentials could give attackers access to connected mailboxes as well as directory and device data held in Microsoft's Entra ID and Intune. Ivanti wants customers to change any credentials and secrets that may have been exposed without waiting for ITSM to come back online. The vendor recommends starting with those used to access email and collaboration tools and identity management systems. Microsoft says customers should also check for rogue credentials added to applications and look for unusual service principal sign-ins. For customers wondering when they'll be able to get back to dealing with their IT tickets, Ivanti has little in the way of good news. The vendor has yet to provide an estimated time for service restoration and says the nature of the ARTEX attack ruled out switching customers over to its disaster recovery infrastructure. Customers hoping to get their hands on a backup or an export of outstanding support tickets to keep their service desks ticking over in the meantime are similarly out of luck. "All Ivanti resources are prioritizing containment and recovery actions," the vendor said. While Ivanti says its ITSM cloud infrastructure and codebase are separate from those underpinning its other products, its efforts to contain the attack are causing disruption elsewhere in its portfolio. Geographic IP restrictions imposed by the vendor mean Ivanti Neurons agents in Singapore, Beijing, Hong Kong, and Shanghai may also find themselves locked out. Ivanti has also advised customers running on-premises versions of its ITSM software to disable anonymous user functionality as a precaution. As of Tuesday morning, Ivanti's cloud status page continues to list the incident as unresolved. ®
+
 ### [Australia’s Cyber Incidents: Lessons in Exposure Management and Risk Reduction](https://blog.qualys.com/qualys-insights/2026/12/22/australia-december-2026-cyber-incidents-nemesiis)
 2026-12-22 · Qualys Blog · Qualys
 Evidence: first-party · 36 sources · full text
@@ -8565,363 +8569,13 @@ We’ll keep sharing what we learn about ARTEX and the broader agentic threat la
 
 The post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeared first on Microsoft Security Blog.
 
-### [How Zero Trust, MFA, Conditional Access and ITDR Stop Identity Attacks](https://www.sophos.com/en-us/blog/how-zero-trust-mfa-conditional-access-and-itdr-stop-identity-attacks)
-2026-12-22 · Sophos Blogs · Sophos
-Evidence: first-party · single source · full text
+### [Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter](https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089)
+2026-12-22 · The Register Security
+Evidence: press · single source · full text
 
-> Identity threat detection and response (ITDR) ITDR adds the detection layer that prevention controls lack: it watches identity systems for attacks and weaknesses, and responds...
+> Van der Stap allegedly hired a thug named “Alex” to kill Austin Larsen, a prominent security researcher who tracked ShinyHunters and associated threat group The Com for Google’s...
 
-This article is part of an ongoing series from Sophos frontline security operations specialists, sharing the expertise they use to strengthen our industry-leading Managed Detection and Response (MDR) service and defend customers against evolving AI-era threats.
-
-Why the perimeter failed
-
-Traditional security assumed that anything inside the corporate network could be trusted. That assumption broke down as work moved to cloud services, personal devices, remote locations and third-party partners. Once an attacker steals a single credential, a perimeter model lets them move freely. Zero trust, as described in NIST SP 800-207, starts from the opposite premise: no user, device or network location is trusted by default. Every access request is authenticated, authorized and evaluated against current context before it is granted, and access is limited to the specific resource needed. Three principles anchor the model: verify explicitly, grant least privilege, and assume breach. The sections that follow cover the three controls that make those principles enforceable in daily operations: strong MFA, conditional access and ITDR. Identity is the focus because attackers now log in far more often than they break in.
-
-Advantages of a zero-trust model
-
-Zero trust reduces the damage a single compromised account or device can cause, while giving security teams better visibility and giving users more flexible access.
-
-Smaller blast radius. Least-privilege access and micro-segmentation stop an intruder who lands on one system from reaching the rest. Lateral movement, the step that turns a minor incident into a breach, becomes much harder.
-
-Protection for a distributed workforce. Access decisions depend on identity, device health and context rather than network location, so the same policy covers the office, home, and cloud-hosted applications.
-
-Stronger defense against credential theft. Stolen passwords are not enough on their own, because the device, risk level and location are also checked at each request.
-
-Better visibility and detection. Because every request is evaluated and logged, teams get a continuous record of who accessed what, from where, and under which conditions. That data speeds up investigation and anomaly detection.
-
-Easier compliance. Granular access controls and audit trails map well to frameworks such as NIST, ISO 27001, HIPAA and PCI DSS.
-
-Safer cloud and partner access. Contractors, vendors and SaaS applications can be given narrow, time-limited access without extending network trust.
-
-Better user experience over time. Risk-based decisions let low-risk, healthy-device sign-ins pass smoothly and reserve friction for unusual activity.
-
-The most secure MFA: phishing-resistant authentication
-
-The strongest MFA available today is phishing-resistant, public-key authentication based on FIDO2/WebAuthn, delivered through hardware security keys or device-bound passkeys. Not all MFA is equal, and the differences matter.
-
-Method
-
-Phishing resistance
-
-Typical weakness
-
-SMS or voice codes
-
-Low
-
-SIM swapping, interception
-
-Email codes
-
-Low
-
-Relies on a possibly compromised mailbox
-
-Authenticator app one-time codes (TOTP)
-
-Low to moderate
-
-Codes can be relayed by a fake login page
-
-Push approval
-
-Moderate
-
-MFA fatigue and prompt-bombing; number matching helps
-
-Smart card or certificate (PIV/CAC)
-
-High
-
-Heavy infrastructure and lifecycle cost
-
-FIDO2 hardware security key
-
-Highest
-
-Loss and replacement logistics
-
-Passkey bound to a managed device
-
-High
-
-Depends on device security and sync policy
-
-Why FIDO2 is stronger. During sign-in, the key signs a challenge that is cryptographically tied to the real website's domain. A look-alike phishing site cannot obtain a valid response, and no shared secret or one-time code exists to steal or replay. Adversary-in-the-middle phishing kits, which defeat codes and many push prompts, fail against it.
-
-Practical guidance.
-
-Require hardware security keys, or device-bound passkeys on managed devices, for administrators and other high-risk roles first.
-
-Register at least two authenticators per person so that a lost key does not lock someone out.
-
-Disable weaker fallback methods once rollout is complete; an attacker will target the weakest method that still works.
-
-Pair authentication with device trust, since a strong login on a compromised device still carries risk.
-
-Strong authentication proves who is signing in, but it does not say whether a given sign-in should be allowed. That decision is made by conditional access.
-
-Conditional access policies
-
-Conditional access is the policy engine that makes zero trust operational: it evaluates signals about each sign-in and decides whether to allow, challenge or block it.
-
-A policy follows an if-then pattern. If a user in a given group accesses a given application under certain conditions, then require a specific control.
-
-Signal (the if)
-
-Examples
-
-User and role
-
-Administrator, finance staff, contractor, guest
-
-Device state
-
-Managed, compliant, encrypted, patched, jailbroken
-
-Location and network
-
-Trusted country, anonymizing proxy, impossible travel
-
-Application sensitivity
-
-Payroll system versus a company wiki
-
-Real-time risk
-
-Leaked credentials, unusual sign-in behavior, malware activity
-
-Decision (the then)
-
-Examples
-
-Allow
-
-Low-risk sign-in from a compliant device
-
-Require stronger authentication
-
-Phishing-resistant MFA for admins or risky sessions
-
-Limit the session
-
-Read-only access, no downloads, shorter session lifetime
-
-Require a compliant device or password reset
-
-Remediate before access continues
-
-Block
-
-Legacy protocols, high-risk sign-ins, disallowed regions
-
-Typical baseline policies. Require phishing-resistant MFA for all administrators; block legacy authentication; require compliant devices for sensitive applications; step up authentication when sign-in risk is elevated; and limit or block access from unmanaged devices.
-
-Why it matters. Static rules treat every login alike. Conditional access scales the strength of the challenge to the level of risk, which strengthens security where it counts and avoids needless friction where it does not.
-
-Prevention controls such as MFA and conditional access will still miss some attacks, and their policies can drift or contain gaps. Identity threat detection and response covers that remaining risk.
-
-Identity threat detection and response (ITDR)
-
-ITDR adds the detection layer that prevention controls lack: it watches identity systems for attacks and weaknesses, and responds when something slips through. Zero trust, MFA and conditional access decide who gets in; ITDR checks whether those decisions are being abused or undermined.
-
-Typical ITDR capabilities include continuous assessment of identity posture and misconfigurations, monitoring for compromised credentials, detection of suspicious identity behavior such as unusual privilege changes or token abuse, and automated response such as disabling an account or revoking sessions. For example, Sophos ITDR is offered for Sophos XDR and Sophos MDR customers, and combines identity-risk monitoring with dark web credential scanning.
-
-How the four layers work together
-
-No single control stops every identity attack. Each layer covers a gap in the others, so an attacker must defeat all of them in sequence rather than just one.
-
-Attack stage
-
-Common technique
-
-Layer that stops or limits it
-
-Obtain credentials
-
-Phishing, password spraying, credential stuffing, leaked passwords
-
-Phishing-resistant MFA makes stolen passwords and relayed codes useless; ITDR flags exposed credentials so they can be reset early
-
-Bypass MFA
-
-Adversary-in-the-middle phishing, MFA fatigue, SIM swapping, help-desk social engineering
-
-FIDO2 keys and passkeys resist relay; removing weak fallbacks and hardening recovery closes the side doors
-
-Use a stolen session or token
-
-Session hijacking, token theft from a compromised device
-
-Conditional access requires a compliant device, short session lifetimes and re-evaluation on risk; ITDR detects anomalous token use
-
-Escalate privileges
-
-Over-privileged accounts, misconfigured groups, new admin roles
-
-Zero trust least privilege and just-in-time access limit what exists to abuse; ITDR alerts on risky permission changes and misconfigurations
-
-Move laterally
-
-Reusing credentials across systems
-
-Micro-segmentation and per-request verification confine the attacker; ITDR spots unusual access patterns
-
-Persist or exfiltrate
-
-New credentials, hidden mailbox rules, bulk downloads
-
-Conditional access session limits; ITDR automated response disables the account and revokes sessions
-
-Three feedback loops make the combination stronger than the sum of its parts:
-
-Detection tightens prevention. When ITDR spots a risky user or leaked credential, that risk signal can drive conditional access to demand stronger authentication, restrict the session or block access.
-
-Prevention reduces noise. Phishing-resistant MFA and least privilege remove entire classes of attack, so ITDR alerts that remain are fewer and more meaningful.
-
-Posture assessment shrinks the attack surface. ITDR finds stale accounts, excessive privileges and weak configurations that zero trust policy then corrects, including the gaps in conditional access coverage itself.
-
-The result is defense in depth for identity. Phishing-resistant MFA makes credential attacks much harder, conditional access limits what a stolen session can do, zero trust confines any intruder to a small slice of the environment, and ITDR shortens the time between compromise and containment.
-
-Benefits of using the four layers together
-
-Used together, the layers deliver benefits that none of them provide alone. No combination eliminates risk, but the overall likelihood and impact of a successful identity attack fall substantially.
-
-Fewer successful attacks. Phishing-resistant MFA removes the most common routes in, such as phishing, password reuse and code relay, so far fewer attempts reach the later stages.
-
-No single point of failure. If one control is bypassed, misconfigured or unavailable, another still stands in the attacker’s path. An attacker must defeat authentication, policy, segmentation and monitoring in sequence.
-
-Smaller damage when something does fail. Least privilege, segmentation and short, risk-evaluated sessions limit what a compromised account can reach, so incidents stay contained.
-
-Faster detection and response. ITDR and automated actions such as disabling an account or revoking sessions shorten the time an attacker stays undetected, which is often what determines the cost of a breach.
-
-Adaptive security with less friction. Because risk signals drive conditional access, low-risk users pass smoothly while risky sessions face stronger challenges or are blocked.
-
-Continuous improvement. Detection findings, such as stale accounts, excessive privileges and policy gaps, feed back into zero trust policy, so the environment becomes harder to attack over time.
-
-Better evidence for audits and investigations. Every access decision and identity event is recorded and can be traced, which supports compliance and incident response.
-
-Metrics that support the layered approach
-
-Published studies and industry reports back each layer with measurable results, though none test all four layers together. The figures below come from different studies, so treat them as supporting evidence rather than one combined forecast.
-
-Layer
-
-Metric
-
-Source
-
-Identity as the target
-
-Stolen credentials were the initial access vector in 22% of breaches in the 2025 Verizon report, and 54% of ransomware victims had credentials in infostealer logs
-
-Verizon, SpyCloud
-
-MFA
-
-MFA cut the risk of account compromise by 99.22% overall and 98.56% when credentials had leaked
-
-Microsoft Research
-
-MFA
-
-More than 99.9% of compromised Microsoft accounts did not use MFA
-
-Microsoft
-
-Phishing-resistant MFA
-
-Google reported no confirmed account takeovers among 85,000+ employees after requiring physical security keys; a two-year study found one-time codes failed about 3% of the time versus 0% for keys
-
-Krebs on Security, TechTarget
-
-Conditional access
-
-Challenging suspicious sign-ins cut Microsoft account hacking by more than 80%
-
-Microsoft
-
-Conditional access and identity protection
-
-A commissioned Forrester study found a 30% reduction in identity-related risk exposure for a composite organization
-
-Microsoft and Forrester
-
-Zero trust, MFA and conditional access
-
-A commissioned Forrester study reported a 25% to 35% improvement in mean time to respond
-
-Forrester
-
-Detection and response
-
-Breaches that took longer than 200 days to contain cost $1.14 million more on average; the average lifecycle was 241 days
-
-IBM report coverage
-
-Detection and response
-
-Organizations that detected a breach internally saved $900,000 compared with those told by the attacker
-
-Help Net Security
-
-Detection and response
-
-Extensive use of AI and automation in security saved $1.9 million per breach and shortened the lifecycle by 80 days
-
-IBM
-
-How to read these figures. Several come from vendor-commissioned or single-company data, such as Microsoft’s own tenants, Google’s workforce and Forrester composite models, so results will vary. The IBM figures cover automation and detection in general, not ITDR specifically. Credential abuse is also shifting: Infosecurity Magazine reports that the 2026 Verizon report found vulnerability exploitation overtaking it as the top initial access vector, with credential abuse at 13%, partly because pretexting was counted separately. Credentials remain a major route, so identity controls matter, but they should sit alongside patching and other defenses.
-
-Taken together, the data points the same way for each layer. MFA, and phishing-resistant MFA in particular, removes most credential attacks. Risk-based conditional access further reduces successful compromises. Faster detection and containment lowers the cost of those that remain.
-
-Deploying all four layers is demanding, however. The next section describes the obstacles organizations meet and how to overcome them.
-
-Obstacles to deployment
-
-The main obstacles are rarely the technology itself; they are legacy systems, incomplete asset and identity inventories, user resistance, cost, and organizational habits.
-
-1. Legacy systems and protocols. Older applications, on-premises servers and operational technology often cannot use modern authentication. They may rely on basic authentication, NTLM or shared service accounts, which conditional access cannot evaluate well. Mitigations include placing legacy apps behind an identity-aware proxy, wrapping them with a modern gateway, replacing them on a funded schedule, and isolating what cannot be changed.
-
-2. Poor visibility into assets and identities. You cannot write least-privilege policy for resources you have not inventoried. Many organizations have stale accounts, orphaned service accounts, shadow IT and unmanaged devices. A realistic first phase is discovery: users, devices, applications, data flows and who needs access to what.
-
-3. Identity-system sprawl. Multiple directories, inconsistent group structures and unclear ownership make consistent policy hard. Consolidating on a single authoritative identity provider, with clean role definitions, is usually a prerequisite.
-
-4. User resistance and friction. People dislike extra prompts, and enrolling hardware keys is a change in habit. Poorly tuned policies cause lockouts and help-desk surges, which erode executive support. Clear communication, staged rollout, pilot groups and good self-service enrollment reduce the pain.
-
-5. Account recovery as the weak link. If a lost key can be bypassed by a phone call to the help desk or an SMS reset, attackers will use that route. Recovery needs strong identity proofing, such as verified in-person or video checks, manager approval for high-risk roles, and spare authenticators issued in advance.
-
-6. Device diversity and unmanaged devices. Device-compliance checks require device management. Bring-your-own-device programs, contractors and shared kiosks complicate this. Options include app-level protection, browser-isolated sessions and limited access for unmanaged devices.
-
-7. Cost and resourcing. Hardware keys, device-management and identity licenses, integration work and training all cost money, and zero trust competes with other priorities. Costs are easier to justify when tied to reduced breach and fraud risk, and when the rollout starts with the highest-risk users and systems.
-
-8. Policy complexity and risk of lockout. Overlapping or conflicting conditional access rules can accidentally block everyone, including administrators. Use report-only or audit modes first, maintain tested emergency (break-glass) accounts excluded from policies and protected by strong controls, and review policies under change control.
-
-9. Skills and organizational culture. Zero trust crosses identity, network, endpoint, application and data teams that often work separately. Without an executive sponsor, shared ownership and clear metrics, it stalls as a collection of disconnected projects.
-
-10. Third-party and partner access. External users and vendors may not support your authentication standards. Federation, guest identities with scoped access, and contractual security requirements help.
-
-11. Alert fatigue and unclear response ownership. ITDR is only useful if someone acts on its findings. Without tuned detections and agreed playbooks, teams drown in alerts or hesitate to disable accounts. Define who responds, which actions can be automated safely, and consider a managed detection service if in-house coverage is thin.
-
-A practical rollout and conclusion
-
-A phased rollout that starts with the highest-risk identities and builds outward is the most reliable path, and it can show security gains within months rather than years.
-
-Discover and baseline. Inventory identities, devices, applications and data; consolidate on one identity provider; turn on logging.
-
-Protect privileged access first. Enforce phishing-resistant MFA for administrators and executives, and set up tested break-glass accounts.
-
-Block the obvious. Disable legacy authentication and apply baseline conditional access policies in report-only mode, then enforce them.
-
-Add device trust. Enroll devices in management and require compliance for sensitive applications.
-
-Expand to all users. Roll out passkeys or security keys in waves, harden account recovery, and retire weaker authentication methods.
-
-Segment and monitor. Apply least-privilege and micro-segmentation to critical systems, deploy ITDR to monitor identity systems and automate response, and tune conditional access policies using sign-in and risk data.
-
-Measure and iterate. Track phishing-resistant MFA coverage, blocked legacy sign-ins, mean time to detect and help-desk lockout rates.
-
-Zero trust is a journey, not a product. Phishing-resistant MFA closes the most common door attackers use, conditional access ensures every request is judged on current risk rather than past trust, zero trust architecture limits the reach of any intruder, and ITDR catches and contains what the other layers miss. The obstacles are real, but each can be managed with inventory, staged enforcement, strong recovery processes, tuned monitoring and executive backing. Organizations that start with their most privileged accounts see risk fall quickly and build momentum for the broader program.
+A US grand jury indictment unsealed on Monday names two alleged ShinyHunters members, 23-year-old Adel Zohair El Mainy and 27-year-old Rafael Lenoir. The two men, both French nationals, were arrested in France in 2025 and face prosecution. Also on Monday, another suspected ShinyHunter – one of the cybercrime gang’s alleged leaders, Pepijn van der Stap – appeared in a Dutch court where prosecutors reportedly named two intended victims of an alleged murder-for-hire plot that Van der Stap is accused of masterminding. Van der Stap allegedly hired a thug named “Alex” to kill Austin Larsen, a prominent security researcher who tracked ShinyHunters and associated threat group The Com for Google’s threat intelligence team. Wired first reported that Larsen was one of the two targeted individuals. The other alleged target was identified by Dutch news outlet RTL as “Adel E,” a French former member of ShinyHunters, who appears to be El Mainy. Larsen, who was first made aware of the murder plot against him in September, told The Register: “I am proud of my work tracking and disrupting cybercriminal groups and helping impacted organizations respond to their intrusions. Even after facing repeated threats and harassment from these groups over the years, the allegations in this case represent a serious escalation, and I am grateful to the FBI and Dutch authorities for their work.” Van der Stap, according to RTL, said the murder orders were “not meant to be taken seriously.” A ShinyHunters spokesperson previously told The Register, “we don't attack human beings.” According to the indictment, El Mainy and Lenoir were key members of ShinyHunters between 2020 and 2021, during which time they and other criminals victimized more than 60 companies in the US and abroad, stealing data and demanding ransom payments. In June 2023, the two men allegedly established BreachForums v2 as ShinyHunters’ primary data leak site and an online marketplace where other crooks could buy and sell stolen access credentials and hacking services. “El Mainy also profited by selling stolen data himself to forum members who reached out to him through the forum,” the court documents allege. “For example, in or about January 2024, El Mainy sold a database containing data that he had hacked from a telecommunications company that contained more than 70 million customer records, including the customers’ Social Security Numbers, dates of birth, and other PII to a member of BreachForums v2 for $10,000.” While the court documents don't name the victimized telecom firm, the date and 70 million customer record count match up with the massive AT&T breach, which has been attributed to ShinyHunters. By 2023, El Mainy had allegedly begun using the name ShinyHunters for his own cybercrime activities and extorting victim companies by demanding ransom payments in exchange for promising to destroy stolen data. In some cases, those promises were false, according to the court documents. “Not only did El Mainy lie to companies to obtain ransom payments, he also stole from other hackers by lying about the amount of ransom payments and keeping more than his agreed-upon share,” Acting US Attorney Neil Floyd for the Western District of Washington said in a statement, echoing allegations in the indictment. In one case, the crook allegedly demanded $300,000 to delete a foreign restaurant chain’s data. The victim paid him about $200,000, the court documents claim, adding that El Mainy did not delete the files. El Mainy apparently told his co-conspirators that he only received about $100,000 from the victim. After promising the other crims he would pay them 65 percent of the extortion money, he allegedly kept $135,000 of the payment instead of $70,000. El Mainy has been in French custody since his arrest in June 2025. Lenoir has been in French custody since his arrest in September 2025. If convicted in the US, the two men face lengthy sentences. The conspiracy charges carry a maximum penalty of 10 years in prison, and the conspiracy to commit wire fraud charge carries a maximum penalty of 27 years. Aggravated identity theft carries a mandatory penalty of two years in prison to run consecutively to any other sentence imposed, and wire fraud carries a maximum penalty of 20 years. In addition to El Mainy and Lenoir, at least three other alleged ShinyHunters members, including Van der Stap, have been arrested, and the FBI previously said law enforcement has arrested “multiple” suspects following the high-profile FBI hack in September. ®
 
 ### [pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing](https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer/)
 2026-12-22 · Snyk Blog · Snyk
@@ -9777,6 +9431,364 @@ The check that matters most runs on the machine where the agent is about to exec
 
 If you have questions about your exposure, contact your Snyk account team or Snyk Support.
 
+### [How Zero Trust, MFA, Conditional Access and ITDR Stop Identity Attacks](https://www.sophos.com/en-us/blog/how-zero-trust-mfa-conditional-access-and-itdr-stop-identity-attacks)
+2026-12-22 · Sophos Blogs · Sophos
+Evidence: first-party · single source · full text
+
+> Identity threat detection and response (ITDR) ITDR adds the detection layer that prevention controls lack: it watches identity systems for attacks and weaknesses, and responds...
+
+This article is part of an ongoing series from Sophos frontline security operations specialists, sharing the expertise they use to strengthen our industry-leading Managed Detection and Response (MDR) service and defend customers against evolving AI-era threats.
+
+Why the perimeter failed
+
+Traditional security assumed that anything inside the corporate network could be trusted. That assumption broke down as work moved to cloud services, personal devices, remote locations and third-party partners. Once an attacker steals a single credential, a perimeter model lets them move freely. Zero trust, as described in NIST SP 800-207, starts from the opposite premise: no user, device or network location is trusted by default. Every access request is authenticated, authorized and evaluated against current context before it is granted, and access is limited to the specific resource needed. Three principles anchor the model: verify explicitly, grant least privilege, and assume breach. The sections that follow cover the three controls that make those principles enforceable in daily operations: strong MFA, conditional access and ITDR. Identity is the focus because attackers now log in far more often than they break in.
+
+Advantages of a zero-trust model
+
+Zero trust reduces the damage a single compromised account or device can cause, while giving security teams better visibility and giving users more flexible access.
+
+Smaller blast radius. Least-privilege access and micro-segmentation stop an intruder who lands on one system from reaching the rest. Lateral movement, the step that turns a minor incident into a breach, becomes much harder.
+
+Protection for a distributed workforce. Access decisions depend on identity, device health and context rather than network location, so the same policy covers the office, home, and cloud-hosted applications.
+
+Stronger defense against credential theft. Stolen passwords are not enough on their own, because the device, risk level and location are also checked at each request.
+
+Better visibility and detection. Because every request is evaluated and logged, teams get a continuous record of who accessed what, from where, and under which conditions. That data speeds up investigation and anomaly detection.
+
+Easier compliance. Granular access controls and audit trails map well to frameworks such as NIST, ISO 27001, HIPAA and PCI DSS.
+
+Safer cloud and partner access. Contractors, vendors and SaaS applications can be given narrow, time-limited access without extending network trust.
+
+Better user experience over time. Risk-based decisions let low-risk, healthy-device sign-ins pass smoothly and reserve friction for unusual activity.
+
+The most secure MFA: phishing-resistant authentication
+
+The strongest MFA available today is phishing-resistant, public-key authentication based on FIDO2/WebAuthn, delivered through hardware security keys or device-bound passkeys. Not all MFA is equal, and the differences matter.
+
+Method
+
+Phishing resistance
+
+Typical weakness
+
+SMS or voice codes
+
+Low
+
+SIM swapping, interception
+
+Email codes
+
+Low
+
+Relies on a possibly compromised mailbox
+
+Authenticator app one-time codes (TOTP)
+
+Low to moderate
+
+Codes can be relayed by a fake login page
+
+Push approval
+
+Moderate
+
+MFA fatigue and prompt-bombing; number matching helps
+
+Smart card or certificate (PIV/CAC)
+
+High
+
+Heavy infrastructure and lifecycle cost
+
+FIDO2 hardware security key
+
+Highest
+
+Loss and replacement logistics
+
+Passkey bound to a managed device
+
+High
+
+Depends on device security and sync policy
+
+Why FIDO2 is stronger. During sign-in, the key signs a challenge that is cryptographically tied to the real website's domain. A look-alike phishing site cannot obtain a valid response, and no shared secret or one-time code exists to steal or replay. Adversary-in-the-middle phishing kits, which defeat codes and many push prompts, fail against it.
+
+Practical guidance.
+
+Require hardware security keys, or device-bound passkeys on managed devices, for administrators and other high-risk roles first.
+
+Register at least two authenticators per person so that a lost key does not lock someone out.
+
+Disable weaker fallback methods once rollout is complete; an attacker will target the weakest method that still works.
+
+Pair authentication with device trust, since a strong login on a compromised device still carries risk.
+
+Strong authentication proves who is signing in, but it does not say whether a given sign-in should be allowed. That decision is made by conditional access.
+
+Conditional access policies
+
+Conditional access is the policy engine that makes zero trust operational: it evaluates signals about each sign-in and decides whether to allow, challenge or block it.
+
+A policy follows an if-then pattern. If a user in a given group accesses a given application under certain conditions, then require a specific control.
+
+Signal (the if)
+
+Examples
+
+User and role
+
+Administrator, finance staff, contractor, guest
+
+Device state
+
+Managed, compliant, encrypted, patched, jailbroken
+
+Location and network
+
+Trusted country, anonymizing proxy, impossible travel
+
+Application sensitivity
+
+Payroll system versus a company wiki
+
+Real-time risk
+
+Leaked credentials, unusual sign-in behavior, malware activity
+
+Decision (the then)
+
+Examples
+
+Allow
+
+Low-risk sign-in from a compliant device
+
+Require stronger authentication
+
+Phishing-resistant MFA for admins or risky sessions
+
+Limit the session
+
+Read-only access, no downloads, shorter session lifetime
+
+Require a compliant device or password reset
+
+Remediate before access continues
+
+Block
+
+Legacy protocols, high-risk sign-ins, disallowed regions
+
+Typical baseline policies. Require phishing-resistant MFA for all administrators; block legacy authentication; require compliant devices for sensitive applications; step up authentication when sign-in risk is elevated; and limit or block access from unmanaged devices.
+
+Why it matters. Static rules treat every login alike. Conditional access scales the strength of the challenge to the level of risk, which strengthens security where it counts and avoids needless friction where it does not.
+
+Prevention controls such as MFA and conditional access will still miss some attacks, and their policies can drift or contain gaps. Identity threat detection and response covers that remaining risk.
+
+Identity threat detection and response (ITDR)
+
+ITDR adds the detection layer that prevention controls lack: it watches identity systems for attacks and weaknesses, and responds when something slips through. Zero trust, MFA and conditional access decide who gets in; ITDR checks whether those decisions are being abused or undermined.
+
+Typical ITDR capabilities include continuous assessment of identity posture and misconfigurations, monitoring for compromised credentials, detection of suspicious identity behavior such as unusual privilege changes or token abuse, and automated response such as disabling an account or revoking sessions. For example, Sophos ITDR is offered for Sophos XDR and Sophos MDR customers, and combines identity-risk monitoring with dark web credential scanning.
+
+How the four layers work together
+
+No single control stops every identity attack. Each layer covers a gap in the others, so an attacker must defeat all of them in sequence rather than just one.
+
+Attack stage
+
+Common technique
+
+Layer that stops or limits it
+
+Obtain credentials
+
+Phishing, password spraying, credential stuffing, leaked passwords
+
+Phishing-resistant MFA makes stolen passwords and relayed codes useless; ITDR flags exposed credentials so they can be reset early
+
+Bypass MFA
+
+Adversary-in-the-middle phishing, MFA fatigue, SIM swapping, help-desk social engineering
+
+FIDO2 keys and passkeys resist relay; removing weak fallbacks and hardening recovery closes the side doors
+
+Use a stolen session or token
+
+Session hijacking, token theft from a compromised device
+
+Conditional access requires a compliant device, short session lifetimes and re-evaluation on risk; ITDR detects anomalous token use
+
+Escalate privileges
+
+Over-privileged accounts, misconfigured groups, new admin roles
+
+Zero trust least privilege and just-in-time access limit what exists to abuse; ITDR alerts on risky permission changes and misconfigurations
+
+Move laterally
+
+Reusing credentials across systems
+
+Micro-segmentation and per-request verification confine the attacker; ITDR spots unusual access patterns
+
+Persist or exfiltrate
+
+New credentials, hidden mailbox rules, bulk downloads
+
+Conditional access session limits; ITDR automated response disables the account and revokes sessions
+
+Three feedback loops make the combination stronger than the sum of its parts:
+
+Detection tightens prevention. When ITDR spots a risky user or leaked credential, that risk signal can drive conditional access to demand stronger authentication, restrict the session or block access.
+
+Prevention reduces noise. Phishing-resistant MFA and least privilege remove entire classes of attack, so ITDR alerts that remain are fewer and more meaningful.
+
+Posture assessment shrinks the attack surface. ITDR finds stale accounts, excessive privileges and weak configurations that zero trust policy then corrects, including the gaps in conditional access coverage itself.
+
+The result is defense in depth for identity. Phishing-resistant MFA makes credential attacks much harder, conditional access limits what a stolen session can do, zero trust confines any intruder to a small slice of the environment, and ITDR shortens the time between compromise and containment.
+
+Benefits of using the four layers together
+
+Used together, the layers deliver benefits that none of them provide alone. No combination eliminates risk, but the overall likelihood and impact of a successful identity attack fall substantially.
+
+Fewer successful attacks. Phishing-resistant MFA removes the most common routes in, such as phishing, password reuse and code relay, so far fewer attempts reach the later stages.
+
+No single point of failure. If one control is bypassed, misconfigured or unavailable, another still stands in the attacker’s path. An attacker must defeat authentication, policy, segmentation and monitoring in sequence.
+
+Smaller damage when something does fail. Least privilege, segmentation and short, risk-evaluated sessions limit what a compromised account can reach, so incidents stay contained.
+
+Faster detection and response. ITDR and automated actions such as disabling an account or revoking sessions shorten the time an attacker stays undetected, which is often what determines the cost of a breach.
+
+Adaptive security with less friction. Because risk signals drive conditional access, low-risk users pass smoothly while risky sessions face stronger challenges or are blocked.
+
+Continuous improvement. Detection findings, such as stale accounts, excessive privileges and policy gaps, feed back into zero trust policy, so the environment becomes harder to attack over time.
+
+Better evidence for audits and investigations. Every access decision and identity event is recorded and can be traced, which supports compliance and incident response.
+
+Metrics that support the layered approach
+
+Published studies and industry reports back each layer with measurable results, though none test all four layers together. The figures below come from different studies, so treat them as supporting evidence rather than one combined forecast.
+
+Layer
+
+Metric
+
+Source
+
+Identity as the target
+
+Stolen credentials were the initial access vector in 22% of breaches in the 2025 Verizon report, and 54% of ransomware victims had credentials in infostealer logs
+
+Verizon, SpyCloud
+
+MFA
+
+MFA cut the risk of account compromise by 99.22% overall and 98.56% when credentials had leaked
+
+Microsoft Research
+
+MFA
+
+More than 99.9% of compromised Microsoft accounts did not use MFA
+
+Microsoft
+
+Phishing-resistant MFA
+
+Google reported no confirmed account takeovers among 85,000+ employees after requiring physical security keys; a two-year study found one-time codes failed about 3% of the time versus 0% for keys
+
+Krebs on Security, TechTarget
+
+Conditional access
+
+Challenging suspicious sign-ins cut Microsoft account hacking by more than 80%
+
+Microsoft
+
+Conditional access and identity protection
+
+A commissioned Forrester study found a 30% reduction in identity-related risk exposure for a composite organization
+
+Microsoft and Forrester
+
+Zero trust, MFA and conditional access
+
+A commissioned Forrester study reported a 25% to 35% improvement in mean time to respond
+
+Forrester
+
+Detection and response
+
+Breaches that took longer than 200 days to contain cost $1.14 million more on average; the average lifecycle was 241 days
+
+IBM report coverage
+
+Detection and response
+
+Organizations that detected a breach internally saved $900,000 compared with those told by the attacker
+
+Help Net Security
+
+Detection and response
+
+Extensive use of AI and automation in security saved $1.9 million per breach and shortened the lifecycle by 80 days
+
+IBM
+
+How to read these figures. Several come from vendor-commissioned or single-company data, such as Microsoft’s own tenants, Google’s workforce and Forrester composite models, so results will vary. The IBM figures cover automation and detection in general, not ITDR specifically. Credential abuse is also shifting: Infosecurity Magazine reports that the 2026 Verizon report found vulnerability exploitation overtaking it as the top initial access vector, with credential abuse at 13%, partly because pretexting was counted separately. Credentials remain a major route, so identity controls matter, but they should sit alongside patching and other defenses.
+
+Taken together, the data points the same way for each layer. MFA, and phishing-resistant MFA in particular, removes most credential attacks. Risk-based conditional access further reduces successful compromises. Faster detection and containment lowers the cost of those that remain.
+
+Deploying all four layers is demanding, however. The next section describes the obstacles organizations meet and how to overcome them.
+
+Obstacles to deployment
+
+The main obstacles are rarely the technology itself; they are legacy systems, incomplete asset and identity inventories, user resistance, cost, and organizational habits.
+
+1. Legacy systems and protocols. Older applications, on-premises servers and operational technology often cannot use modern authentication. They may rely on basic authentication, NTLM or shared service accounts, which conditional access cannot evaluate well. Mitigations include placing legacy apps behind an identity-aware proxy, wrapping them with a modern gateway, replacing them on a funded schedule, and isolating what cannot be changed.
+
+2. Poor visibility into assets and identities. You cannot write least-privilege policy for resources you have not inventoried. Many organizations have stale accounts, orphaned service accounts, shadow IT and unmanaged devices. A realistic first phase is discovery: users, devices, applications, data flows and who needs access to what.
+
+3. Identity-system sprawl. Multiple directories, inconsistent group structures and unclear ownership make consistent policy hard. Consolidating on a single authoritative identity provider, with clean role definitions, is usually a prerequisite.
+
+4. User resistance and friction. People dislike extra prompts, and enrolling hardware keys is a change in habit. Poorly tuned policies cause lockouts and help-desk surges, which erode executive support. Clear communication, staged rollout, pilot groups and good self-service enrollment reduce the pain.
+
+5. Account recovery as the weak link. If a lost key can be bypassed by a phone call to the help desk or an SMS reset, attackers will use that route. Recovery needs strong identity proofing, such as verified in-person or video checks, manager approval for high-risk roles, and spare authenticators issued in advance.
+
+6. Device diversity and unmanaged devices. Device-compliance checks require device management. Bring-your-own-device programs, contractors and shared kiosks complicate this. Options include app-level protection, browser-isolated sessions and limited access for unmanaged devices.
+
+7. Cost and resourcing. Hardware keys, device-management and identity licenses, integration work and training all cost money, and zero trust competes with other priorities. Costs are easier to justify when tied to reduced breach and fraud risk, and when the rollout starts with the highest-risk users and systems.
+
+8. Policy complexity and risk of lockout. Overlapping or conflicting conditional access rules can accidentally block everyone, including administrators. Use report-only or audit modes first, maintain tested emergency (break-glass) accounts excluded from policies and protected by strong controls, and review policies under change control.
+
+9. Skills and organizational culture. Zero trust crosses identity, network, endpoint, application and data teams that often work separately. Without an executive sponsor, shared ownership and clear metrics, it stalls as a collection of disconnected projects.
+
+10. Third-party and partner access. External users and vendors may not support your authentication standards. Federation, guest identities with scoped access, and contractual security requirements help.
+
+11. Alert fatigue and unclear response ownership. ITDR is only useful if someone acts on its findings. Without tuned detections and agreed playbooks, teams drown in alerts or hesitate to disable accounts. Define who responds, which actions can be automated safely, and consider a managed detection service if in-house coverage is thin.
+
+A practical rollout and conclusion
+
+A phased rollout that starts with the highest-risk identities and builds outward is the most reliable path, and it can show security gains within months rather than years.
+
+Discover and baseline. Inventory identities, devices, applications and data; consolidate on one identity provider; turn on logging.
+
+Protect privileged access first. Enforce phishing-resistant MFA for administrators and executives, and set up tested break-glass accounts.
+
+Block the obvious. Disable legacy authentication and apply baseline conditional access policies in report-only mode, then enforce them.
+
+Add device trust. Enroll devices in management and require compliance for sensitive applications.
+
+Expand to all users. Roll out passkeys or security keys in waves, harden account recovery, and retire weaker authentication methods.
+
+Segment and monitor. Apply least-privilege and micro-segmentation to critical systems, deploy ITDR to monitor identity systems and automate response, and tune conditional access policies using sign-in and risk data.
+
+Measure and iterate. Track phishing-resistant MFA coverage, blocked legacy sign-ins, mean time to detect and help-desk lockout rates.
+
+Zero trust is a journey, not a product. Phishing-resistant MFA closes the most common door attackers use, conditional access ensures every request is judged on current risk rather than past trust, zero trust architecture limits the reach of any intruder, and ITDR catches and contains what the other layers miss. The obstacles are real, but each can be managed with inventory, staged enforcement, strong recovery processes, tuned monitoring and executive backing. Organizations that start with their most privileged accounts see risk fall quickly and build momentum for the broader program.
+
 ### [Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks](https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/)
 2026-12-21 · Palo Alto Unit 42 · Palo Alto Networks
 Evidence: first-party · single source · full text
@@ -10353,80 +10365,6 @@ The disclosure comes as Palo Alto Networks Unit 42 said it detected a "multi-hos
 
 "Both C2 IP addresses and the persistence pattern match public ValleyRAT (Winos 4.0 / WinosStager) samples. We assess with moderate-to-high confidence that this chain delivers ValleyRAT (Winos 4.0)."
 
-### [Coruna and DarkSword hijack Instagram and Telegram accounts | Kaspersky official blog](https://www.kaspersky.com/blog/coruna-darksword-iphone-social-media-hijacking/58927/)
-2026-12-21 · Kaspersky Blog · Kaspersky
-Evidence: first-party · 4 sources · full text
-
-> To break into an iPhone, attackers exploit bugs in WebKit – Apple’s browser engine for displaying webpages
-
-This spring, we wrote about two particularly nasty pieces of iOS malware – Coruna and DarkSword – sophisticated cyberespionage tools apparently built for intelligence agencies. Both eventually fell into the hands of ordinary cybercriminals, who put them to far more mundane uses – stealing cryptocurrency, for one.
-
-Now there’s a twist: experts from Kaspersky’s Global Research and Analysis Team (GReAT) have uncovered another campaign targeting everyday users – this time, using both exploit kits. And it’s not just crypto wallets the criminals are after: they’re also targeting Telegram and Instagram accounts. Here’s how the malware gets onto iPhones and what you can do to protect yours.
-
-How Coruna and DarkSword get onto iPhones
-
-Attackers don’t need to talk you into installing anything or granting permissions to infect your iPhone with Coruna or DarkSword. All they need is for a webpage containing malicious code to load on your device. You may not even have to tap a link.
-
-To break into an iPhone, attackers exploit bugs in WebKit – Apple’s browser engine for displaying webpages. But hacking the browser isn’t enough. iOS has built-in safeguards that stop the browser from reading your conversations in messaging apps or accessing your crypto wallets, for example. So the attackers exploit several more vulnerabilities to get around the system’s restrictions one by one. This allows spyware to run on the iPhone and access your data.
-
-Here’s the catch: WebKit isn’t just used in Safari. All sorts of apps use it to display webpages. So you don’t even have to open a browser for your iPhone to get infected.
-
-It looks like that’s exactly what our experts encountered in the new campaign. They spotted exploits being launched right from the Instagram app. We don’t yet know how users ended up on the malicious webpages – the attackers may have been spreading links on social media or in ads.
-
-What Coruna and DarkSword are after: crypto, accounts and more
-
-Perhaps the most interesting thing about the new campaign is that the attackers are now after Telegram and Instagram accounts, too. Our experts confirmed cases of account hijacking on both services. What can criminals do with a stolen account? Send spam, for example, or trick the victim’s friends and family into sending money. They can also use hijacked accounts to spread links to malicious websites, infecting more and more iPhones in the process.
-
-Stealing cryptocurrency still seems to be the attackers’ main goal, though. In particular, they’re after data from these crypto wallets:
-
-Coinbase Wallet;
-
-MetaMask;
-
-imToken;
-
-TokenPocket;
-
-TronLink;
-
-Trust Wallet.
-
-But remember: Coruna and DarkSword were originally designed for spying. They can scoop up all sorts of data: photos and screenshots, files, clipboard contents, audio recordings, information about the device and the apps installed on it, and much, much more. Attackers can even get their hands on the contents of Keychain – Apple’s password vault. With DarkSword, they can remotely choose exactly which data from the app to decrypt and send to their server.
-
-How to protect your iPhone from Coruna and DarkSword
-
-Coruna targets iPhones running vulnerable versions of iOS 13–17. DarkSword can compromise devices running iOS 18, too. And before you write off iOS 18 as ancient history, remember that Apple changed its version numbering last year, jumping straight from iOS 18 to iOS 26 (the latest version at the time of publication is iOS 27).
-
-Both pieces of spyware run in the smartphone’s memory (RAM) and disappear when you restart the phone. But be honest: how often do you restart your devices, especially just as a precaution? That gives attackers not just hours but days or even weeks to steal your money and data.
-
-If you’ve been putting off that iOS update, now’s the time to install it. What else can you do?
-
-Restart your devices regularly. Many iOS spyware programs, including Coruna and DarkSword, don’t embed themselves in the system: they run only in the device’s RAM. Restart your phone and they stop running. We recommend doing this at least once a day – to give attackers far less time to collect your data.
-
-Don’t put off iOS updates. Apple has already patched the vulnerabilities Coruna and DarkSword exploit. But researchers and attackers keep finding new security holes in iOS.
-
-Don’t click unfamiliar links or ads on social media. The average user can’t tell a malicious site from a safe one. That’s why it’s important to use a security solution that will stop you from visiting suspicious websites before it’s too late.
-
-Turn on “Lockdown Mode” if you’re at higher risk (for example, if you run a large company or hold substantial amounts of cryptocurrency). It does limit some iPhone features, but makes sophisticated cyberattacks harder to pull off.
-
-Check your account security. Think your iPhone may have been hacked? Check your active sessions on Telegram and Instagram, end any suspicious sessions and turn on two-factor authentication (after updating iOS, of course). If you hold cryptocurrency, set up new crypto wallets on an uninfected device and transfer your crypto assets to them as soon as possible. Keep your passwords, two-factor authentication codes and other sensitive data in a securely encrypted password manager.
-
-The myth that Apple devices are invulnerable lives on – even though cybercriminals keep proving otherwise. To learn more about how attackers target Apple users and how to protect your devices, check out our other posts:
-
-The iPhone — invincible no more: a look at DarkSword and Coruna
-
-Predator vs. iPhone: the art of invisible surveillance
-
-CrashStealer: notarized malware for macOS
-
-SparkCat trojan stealer infiltrates App Store and Google Play, steals data from photos
-
-Your cat pics are at risk: the threat posed by the new SparkKitty Trojan
-
-ClickFix on macOS: how Apple users are being scammed
-
-Banshee: A stealer targeting macOS users
-
 ### [21st December– Threat Intelligence Report](https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/)
 2026-12-21 · Check Point Research · Check Point
 Evidence: first-party · single source · full text
@@ -10695,6 +10633,36 @@ Scammers know more about you than you think.
 
 Malwarebytes Mobile Security protects you from phishing, scam texts, malicious sites, and more. With real-time AI-powered Scam Guard built right in.
 
+### [Eurostar Warns Travelers of Scams After Supplier App Incident](https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/)
+2026-12-21 · Infosecurity Magazine · SentinelOne
+Evidence: press · single source · full text
+
+> Eurostar has confirmed a security incident linked to a supplier app and warned passengers to watch for scam messages about their journeys
+
+Eurostar has confirmed a security incident linked to a supplier app and warned passengers to watch for scam messages about their journeys.
+
+The incident took place on December 17, and Eurostar disclosed it in a December 19 statement on its press site. The high-speed rail operator said customers' payment details, passport information and passwords had not been compromised.
+
+Eurostar did not say which supplier or app was involved, what other data was affected or how many people were told. In response to questions from Infosecurity, a Eurostar spokesperson repeated the company's statement without addressing those points.
+
+Read more on supplier breaches in travel: Iberia Airlines Notifies Customers of Supply Chain Data Breach
+
+Eurostar's Response and Advice to Passengers
+
+Eurostar said it moved at once to bring the incident under control and opened an investigation with its own cybersecurity team.
+
+It said those affected had been informed, though its statement referred to them as "clients" and gave no breakdown of who they were. When asked, the company did not clarify whether that covered business clients as well as individual passengers.
+
+In 2018, Eurostar forced a password reset after detecting an unauthorized automated attempt to log in to some customer accounts. On that occasion, the company also said that card and payment details were safe.
+
+Eurostar's advice centered on travel scams. It urged passengers to be wary of unexpected emails, texts or phone calls about their trip, especially any asking them to confirm payment details, passwords or personal information.
+
+It also told them to avoid links and attachments in messages that looked suspicious, to check bookings on its own website or app and, if they thought they had replied to a scam, to get in touch with their bank or service provider quickly.
+
+"Protecting our customers' personal data remains a top priority," the company said.
+
+Image credit: Sergii Figurnyi / Shutterstock.com
+
 ### [How AI Is Accelerating Cyberattacks](https://feeds.fortinet.com/~/977383694/0/fortinet/blogs~How-AI-Is-Accelerating-Cyberattacks)
 2026-12-21 · Fortinet Blog · Fortinet
 Evidence: first-party · single source · full text
@@ -10744,36 +10712,6 @@ MITRE ATT&CK provides a foundation for this approach, and MITRE ATLAS adds speci
 This is the practical value of threat-informed defense: using observed adversary behavior to guide security decisions. When combined with timely patching, layered prevention, and coordinated response, behavioral detection helps organizations reduce opportunities for increasingly automated attackers.
 
 To learn more, download Mastering Modern Threats with MITRE ATT&CK, ATLAS, and Fortinet. For additional context, explore the 2026 Fortinet Global Threat Landscape Report and FortiGuard Labs Cybersecurity Predictions for 2027 report.
-
-### [Eurostar Warns Travelers of Scams After Supplier App Incident](https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/)
-2026-12-21 · Infosecurity Magazine · SentinelOne
-Evidence: press · single source · full text
-
-> Eurostar has confirmed a security incident linked to a supplier app and warned passengers to watch for scam messages about their journeys
-
-Eurostar has confirmed a security incident linked to a supplier app and warned passengers to watch for scam messages about their journeys.
-
-The incident took place on December 17, and Eurostar disclosed it in a December 19 statement on its press site. The high-speed rail operator said customers' payment details, passport information and passwords had not been compromised.
-
-Eurostar did not say which supplier or app was involved, what other data was affected or how many people were told. In response to questions from Infosecurity, a Eurostar spokesperson repeated the company's statement without addressing those points.
-
-Read more on supplier breaches in travel: Iberia Airlines Notifies Customers of Supply Chain Data Breach
-
-Eurostar's Response and Advice to Passengers
-
-Eurostar said it moved at once to bring the incident under control and opened an investigation with its own cybersecurity team.
-
-It said those affected had been informed, though its statement referred to them as "clients" and gave no breakdown of who they were. When asked, the company did not clarify whether that covered business clients as well as individual passengers.
-
-In 2018, Eurostar forced a password reset after detecting an unauthorized automated attempt to log in to some customer accounts. On that occasion, the company also said that card and payment details were safe.
-
-Eurostar's advice centered on travel scams. It urged passengers to be wary of unexpected emails, texts or phone calls about their trip, especially any asking them to confirm payment details, passwords or personal information.
-
-It also told them to avoid links and attachments in messages that looked suspicious, to check bookings on its own website or app and, if they thought they had replied to a scam, to get in touch with their bank or service provider quickly.
-
-"Protecting our customers' personal data remains a top priority," the company said.
-
-Image credit: Sergii Figurnyi / Shutterstock.com
 
 ### [Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Follow-on Access](https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access)
 2026-12-21 · Rapid7 Blog · Rapid7
@@ -12479,9 +12417,21 @@ The supply chain is only one part of the story. The full report also covers:
 
 Methodology: Check Point Software commissioned independent research agency Censuswide to survey 204 Chief Information Security Officers and Heads of Security in large and medium-sized businesses across the UK in October 2026.
 
+### [Akira Ransomware: Tactics, CVEs and Defense](https://news.google.com/rss/articles/CBMiakFVX3lxTE5HdFp0eXFqZ0lZTjFlOEVXWWFRb2ZyVmxUWVNQS3h6MVd4Qk05WFBneDBVbGtPNTdmQldnbUZOb0NWYUNlbkl5dUJQTU5ldHlKSXFJVFRkLXdER2l2ZEMtWGlaWTE4cTUtT0E?oc=5)
+2026-12-21 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
+
 ### [As financial sector maps out 2027 risks, AI hacking dominates concerns](https://news.google.com/rss/articles/CBMixwFBVV95cUxQTU81LU45UEl2S0VCU3R2TkxRLXNuM1laTVhZbXZOVzBMQ2pxVW80dlRXMTd2R1hmTjU0M1d5UUJFdWtOckthNE55dzZmaElqTFdVM0tMaVpfNzBubGRyX2Q3cG9temFaZXVLdk9uSTNLYkIzYlM2OE9QZHFkcklnY3Y3RDY0bUJ3SERoX0ZieHlYdmJ3NGFSem5IUEg4MlBjcV9TUzJQWmc4bDZ2NmdtNFl0TWdIeW91STA3U2JrMUlXaE5FcEhz0gHHAUFVX3lxTFBqbXM0cVNRcXl1bmNxbDBGeXFiUFhjUGJyaURfSzFHSzRVMHVYaEdfYnhhSk9ncDZrdFRMc3pJSl85dmd1SVY0TjYwcjFqVHVCdTNrTUVTRUpaTDlCMGZkWWxkUXY5LU1GbUtUalpxWVh0ZkF0OVNCdjc5WGJfaGdDeUdUdkItS0E5OERGdWFkUkdrUHp2a0RDMG5icWxwd0U4NkRwOENlRzJ3YndoazN6aS14eVBTa1h1M3lkVmI3TW9ZQ0VqNWM?oc=5)
 2026-12-20 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
+
+### [Never-before-seen cyberweapon used in US water system attacks](https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848)
+2026-12-19 · The Register Security
+Evidence: press · 2 sources · full text
+
+> The number of known malware strains designed to disrupt critical industrial systems hit double digits this year, with a newly discovered cyberweapon used in Iran-linked attacks...
+
+The number of known malware strains designed to disrupt critical industrial systems hit double digits this year, with a newly discovered cyberweapon used in Iran-linked attacks on US water systems. Operational technology (OT) security firm Dragos spotted the tenth known strain of industrial control system (ICS) malware and named it Turntag. “Turntag can be used against all controllers, anywhere, indiscriminately, as long as they don't have security controls enabled, and it can be reached from the internet, which the ones that they targeted were,” Dragos’ adversary hunter Jay Deen told The Register. Deen focuses on Middle Eastern threat groups targeting OT infrastructure worldwide and describes Turntag as a relatively “low-sophistication” piece of malware: just two Python scripts totaling 400 lines of code. “It could be written by hand, but they probably did use an LLM to help them build it,” he told us. But low sophistication doesn’t make it ineffective. The malware doesn’t require any vulnerability to exploit, nor does it need controller management credentials. It searches for industrial controllers reachable from the internet and abuses the same native industrial protocol functions that legitimate operators use. In July 2026, a new threat group that Dragos calls Struvite targeted more than 2,000 internet-exposed Rockwell Automation programmable logic controllers (PLCs) across multiple countries, including the US, in a campaign that involved its Turntag malware. “What we saw behind the scenes: up to 100 [water utilities] were impacted,” Deen said. “And then we started seeing reports coming not just in the US water utilities, but beyond that. So we were liaising with the UK government and some of the power infrastructure that [has been] hit.” ICS malware: Stuxnet to Turntag Malware expressly designed to target industrial control systems and operational technology is a rare breed – there have only been 10 of these malicious tools ever discovered, compared to well over 1 billion unique IT malware samples with hundreds of thousands of new variants discovered every single day. However, unlike their IT counterparts, which do things like encrypt data and steal login credentials, OT and ICS malware are cyberweapons that connect the digital and physical worlds. They can cause real-world physical damage and threaten essential services, or even human safety. Researchers largely consider Stuxnet, discovered in 2010, to be the first industrial cyberweapon. It was reportedly developed in a joint operation between the US and Israel to sabotage Iran's uranium-enrichment centrifuges. In 2024, researchers discovered two new ICS-specific malware variants dubbed Fuxnet and FrostyGoop. Both were used in the Russia-Ukraine war, shutting off heat to more than 600 apartment buildings in Ukraine in one instance, and jamming communications to gas, water, and sewage network sensors in Moscow in the other. Historically, ICS malware has been time consuming and difficult to build, requiring deep operational tech knowledge and even deeper pockets. “But at number 10 and even number nine with FrostyGoop, they took a lot less effort to operationalize and have an effect in a real life situation,” Deen said. “These malware are becoming more accessible, and they're lowering the barrier of sophistication to what adversaries can then enter into the ICS landscape.” Meet Struvite In a December report, Dragos identified the threat group behind the Turntag malware campaign as Struvite. According to the OT threat hunters, the group has been targeting internet-exposed PLCs since March. In April, the FBI, CISA, and other federal agencies warned that Iranian-affiliated groups had escalated their intrusions into critical US water and energy facilities, in some cases disrupting operations by targeting internet-exposed PLCs, including Rockwell Automation's Allen-Bradley devices. While Dragos does not attribute cyberattacks to specific individuals or nation-states, it does say that Struvite has “directly impacted the water, oil and natural gas, and electric sectors throughout 2026,” and the report notes that Struvite’s Turntag malware campaign targeting PLCs does coincide with intrusions at more than 100 water utilities across the US. Security researchers have blamed these water system attacks on Iran, and attributed the PLC compromises to CyberAv3ngers, a hacktivist crew linked to Iran's Islamic Revolutionary Guard Corps (IRGC). Dragos, however, says CyberAv3ngers overlaps with the group it tracks as Bauxite, while tracking Struvite separately based on their respective OT and ICS threat profiles. One week, two waves The July water attacks ran in two waves over one week, according to Dragos’ reporting. Between July 26 and 27, miscreants compromised internet-exposed Rockwell Automation MicroLogix 1100 and 1400 controllers, changing passwords and IP addresses, which caused operators to lose visibility and control over the devices. While Dragos wasn’t able to analyze the tooling used in this first wave, the OT threat hunters say it was likely based on EtherSploit/IP, a publicly available ICS security exploitation tool designed to interact with Rockwell Automation MicroLogix controllers. The attacks targeted water and wastewater systems in at least 12 states, according to public reporting cited by Dragos. Then, between July 28 and 31, a second wave of attacks by the same attackers, this time using Turntag, hit about 300 CompactLogix controllers. Around 97 percent of the targeted controllers had at least one value altered. “This activity did not attempt to lock operators out of the controllers. Instead, Turntag modified configured values on the targeted CompactLogix controllers, which would likely have continued to run with the new values in place,” the report says. “While the first wave removed operators' view and control, the second targeted the process's integrity.” In November, a hacktivist persona calling itself The American Reckoning released a set of artifacts it claimed were tied to the July 2026 water attacks. Dragos analyzed them, and assessed “with high confidence” that they were real and used in the July campaign targeting internet-exposed Rockwell Automation PLCs. It has since designated the scripts as ICS malware called Turntag. The threat group hasn’t disappeared. “The characteristics of the attack chain is: reconnaissance, enumeration, development, and attack,” Deen said, describing Struvite’s pattern. “We saw them doing reconnaissance earlier in the year, moving into enumeration, and then into attack in July. And we're starting to see them doing reconnaissance again as of late November. So at some point, we will likely see another attack attempt. I can't predict the future, but it's likely that they will operationalize again.” ®
 
 ### [The RAT is out of the bag. (Research Saturday)](https://thecyberwire.com/podcasts/research-saturday/454/notes)
 2026-12-19 · CyberWire Daily
@@ -14209,9 +14159,13 @@ Dialing for Data: Inside The Com’s High-Profile Heists – Unit 42, Palo Alto 
 
 Out of the Crypt: The Evolving Cyber Extortion Economy – Unit 42, Palo Alto Networks
 
-### [In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTWxuYWRUR1dvRGh5cEpWSHctNlhiODdHak5tdG5XLVBDZFBEa2Q1VWtyNGI3QVR1T05oUmstN0ZUM1puXzEzazNmWS1QYW5ldXduTkY2NGc0c0ppMDJOM0ZzaERXMm0yTFlsR2haMHRfNFREeTBLbFRQTzVzWnZZMHp6T28zdXNXS3JfTGVzcnFXWUpyd05BbV84eDJsS1p3TktUdEN3QTdua0lWV1NTQ1hFNGpQWnPSAbwBQVVfeXFMTjBBa2s0cFlwTXRWTmVSUG8tOXRTWkV1dDJMRmY4Y1hZOHdqejl4X1FaQXFCZlBjZU1FVllRTlJ2aHJPRHdRTE1VVWJITTRLRGE3MDBrUFFkNlJzVEI0YS1EWnFrWHZOalBsV3RxNFEzZ2I4enpGc3BmcDQ3VWp0cTFPWGllMktSb1gtUzZmR0pTVDRjWXhWSG91dndJUksxa2x0OHZpcU9XTGNvc1pBVW41WHBKXzlUbDJpWmw?oc=5)
-2026-12-18 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
+### [1Password to ditch corporate Linux devices after bogus job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662)
+2026-12-18 · The Register Security · 1Password
+Evidence: press · single source · full text
+
+> The company's investigation indicates that the attacker used an existing SSH connection to move from the compromised personal computer to the developer's corporate Linux...
+
+1Password is retiring Linux computers from its internal device fleet after a developer's encounter with a bogus recruiter led to the theft of customer data and the password manager's private source code. The Canadian security biz, which disclosed the breach last month, published its root cause analysis and a technical breakdown of the intrusion on Thursday, revealing a series of security shortcomings that allowed the intruder to get as far as its production environment. The trouble began when a 1Password developer was approached on LinkedIn by a bogus recruiter purporting to be hiring for a backend engineering role at a major European fintech firm. On November 14, the developer ran a malicious coding exercise supplied by the recruiter on their personal computer. The company's investigation indicates that the attacker used an existing SSH connection to move from the compromised personal computer to the developer's corporate Linux machine, which lacked the full suite of mandatory security tools. Having pinched the developer's GitHub authentication token, the intruder began downloading private source code repositories on November 17. Two days later, they got their own code running in production. While 1Password required code changes to be reviewed before they could be merged, its release process allowed code to be tagged for deployment without going through those same checks. The attacker was also able to get their hands on repository-level secrets through workflows running on unreviewed branches. The malicious code was live for 24 minutes before 1Password rolled back the affected backend service. That was enough time for the intruder to make off with customer names, email addresses, account metadata, and tokens used in some account recovery and invitation emails. 1Password still hasn't put a figure on the number of customers affected, although it confirmed the stolen records came exclusively from its US environment. Its European and Canadian environments run on separate infrastructure. The company says its investigation found no evidence that encrypted password vaults were accessed or downloaded and that none of the stolen data, including the recovery tokens, is sufficient on its own to access customer accounts. Recovery and provisioning also require a separate confirmation code sent by email, 1Password says. It has increased those codes from six numeric digits to ten alphanumeric characters. Until its corporate Linux machines are retired, 1Password says they must run the full mandatory security tooling stack to access sensitive company resources. Inbound remote connections to corporate devices, previously prohibited by company policy, are now technically blocked. 1Password has also tightened its release controls and restricted access to publishing credentials. The use of bogus job interviews to compromise developers' machines is a well-worn tactic among North Korean hackers, notably those behind the Contagious Interview campaign, although 1Password has not publicly attributed the intrusion. The password manager says its own investigation is complete, but has enlisted CrowdStrike to independently verify its findings and the effectiveness of its remediation efforts. That work is ongoing. ®
 
 ### [Amid Increasing Attacks, Small Businesses Need More Government Support](https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support)
 2026-12-18 · Dark Reading
@@ -14610,6 +14564,14 @@ The research above comes down to one point: discovery from outside your estate f
 Orca AI AppGen Security extends the agentless discovery that already covers your cloud estate to the apps your teams build with tools like Claude, Replit, Lovable, Vercel and Bolt. Nobody has to report the app, attach a custom domain or point a scanner at a repository. Orca finds it, flags default misconfigurations such as public URLs and missing authentication, and then answers the question this post kept returning to: what is the app connected to?
 
 Findings land in the same risk model as the rest of your cloud, with no new console. An exposed app is weighed against the sensitive data it touches and the overly permissive cloud identities it runs under, so your team sees which AI-built app is one step from a breach, not just a longer inventory. It is part of a unified cloud security platform that covers cloud, code and AI in one place.
+
+### [Blue Badge holders' personal details exposed in parking supplier breach](https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266)
+2026-12-18 · The Register Security
+Evidence: press · single source · full text
+
+> Parking operator APCOA UK has warned Blue Badge holders that their personal information and parking records were exposed in a cyberattack on a technology supplier
+
+Parking operator APCOA UK has warned Blue Badge holders that their personal information and parking records were exposed in a cyberattack on a technology supplier. Blue Badges provide parking concessions for eligible disabled people traveling as drivers or passengers. The concessions vary by location, and private car parks set their own rules. The firm, which manages sites including airports, railway stations, and hospitals, notified impacted customers this week following a suspected attack on Mobile Worker Plus Limited. Compromised data includes names, titles, email and home addresses, telephone numbers, usernames, user roles, account statuses and creation dates, vehicle registration numbers, Blue Badge permit details, and transaction histories. APCOA said banking, payment, and password data were not exposed. The attack specifically affected data held in APCOA's Blue Badge portal, the email notification stated. At participating APCOA car parks using automatic number plate recognition (ANPR), Blue Badge holders must register their vehicles through the operator's portal to receive free parking. "We took immediate action to secure the affected systems and are working with cyber security specialists," APCOA's email notification said. "We would like to reassure you that APCOA takes the security of customer information extremely seriously and we are taking appropriate actions to manage the incident. "We would advise you to remain alert to unexpected emails, calls or text messages requesting personal or financial information, particularly those referring to your Blue Badge. "We apologise for any inconvenience or concern this may cause." Mobile Worker Plus supplies parking operators with technology including ticket-issuing systems, workforce management software, and consumer apps. In a statement, APCOA echoed the facts of its customer notification email, adding that it had reported the incident to the Information Commission's Office. APCOA describes itself as "Europe's leading parking operator," managing 1.8 million parking spaces across more than 13,000 locations in 11 countries. Mobile Worker Plus did not immediately respond to our request for comment. ®
 
 ### [A new Rekoobe variant seen in the wild](https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/)
 2026-12-18 · Securelist (Kaspersky) · Kaspersky
@@ -15145,6 +15107,18 @@ ebb9f634ae7fec9b4627b7d33479ea802454e661
 2026-12-18 · Google News: Deloitte · Deloitte
 Evidence: aggregator · 2 sources · no text
 
+### [In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTWxuYWRUR1dvRGh5cEpWSHctNlhiODdHak5tdG5XLVBDZFBEa2Q1VWtyNGI3QVR1T05oUmstN0ZUM1puXzEzazNmWS1QYW5ldXduTkY2NGc0c0ppMDJOM0ZzaERXMm0yTFlsR2haMHRfNFREeTBLbFRQTzVzWnZZMHp6T28zdXNXS3JfTGVzcnFXWUpyd05BbV84eDJsS1p3TktUdEN3QTdua0lWV1NTQ1hFNGpQWnPSAbwBQVVfeXFMTjBBa2s0cFlwTXRWTmVSUG8tOXRTWkV1dDJMRmY4Y1hZOHdqejl4X1FaQXFCZlBjZU1FVllRTlJ2aHJPRHdRTE1VVWJITTRLRGE3MDBrUFFkNlJzVEI0YS1EWnFrWHZOalBsV3RxNFEzZ2I4enpGc3BmcDQ3VWp0cTFPWGllMktSb1gtUzZmR0pTVDRjWXhWSG91dndJUksxa2x0OHZpcU9XTGNvc1pBVW41WHBKXzlUbDJpWmw?oc=5)
+2026-12-18 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
+### [Three critical VMware vulns allow attackers to execute code on the host](https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592)
+2026-12-18 · The Register Security
+Evidence: press · 2 sources · full text
+
+> VMware on Thursday revealed its key products contain critical vulnerabilities that can allow an attacker to execute code on the host
+
+VMware on Thursday revealed its key products contain critical vulnerabilities that can allow an attacker to execute code on the host. CVE-2026-149556 is a 9.3-rated SVGA out-of-bounds memory access vulnerability in the company’s flagship ESX hypervisor and Cloud Foundation suite, plus the Workstation and Fusion desktop hypervisors. It’s the worst of the lot because it’s a VM escape – the worst case scenario in which an attacker with access to a guest VM can execute code on a host. The culprit is a virtual SVGA device, and the flaw is only present in VMs that have 3D graphics enabled. If exploited, a malicious actor with local administrative privileges on a virtual machine could execute code on the host. VMware has updated its software to address the issues. If it’s not possible to install that new code – VMware acknowledges that the pre-holiday timing of its advisory is “not optimal” – users can disable 3D graphics in a VM. VMware warns that doing so “requires a guest operating system reboot for every virtual machine that has 3D graphics enabled.” CVE-2026-149557 only effects Workstation and Fusion. It’s also a 9.3-rated a heap-overflow vulnerability that can facilitate to executing code on the host. The vulnerability is in the Plan 9 Filesystem Protocol, which enables communication between guest and host and is disabled by default. CVE-2026-149558 also earned a 9.3 rating and only impacts Workstation and Fusion. It’s an easier one to handle as it is only present in the VMXNET3 virtual network adapter. No other vNIC has the problem. Also on Thursday, VMware addressed CVE-2026-126533, a 9.9-rated Kubernetes flaw present in its vSphere Supervisor, Data Services Manager, vSphere Kubernetes, Cloud Foundation, vSphere Foundation and VMware Telco Cloud Platform products. The flaw is present in Kubernetes' kube-controller-manager and k8s.io/client-go tools, which expose the garbage collector's privileged service account and grant cluster-wide access across every namespace of an affected cluster and of any Kubernetes clusters it manages. VMware’s products aren’t immune to that, so the Broadcom business unit has recommended mitigation strategies that we can’t see as Virtzilla’s knowledge base articles are only accessible to those with appropriate product licenses. The Kubernetes project advises upgrading to patched versions of kube-controller-manager and k8s.io/client-go v0.37.4. At a guess, VMware offers the same advice, with some details on how to do the upgrade for its products. ®
+
 ### [Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)](https://isc.sans.edu/diary/rss/33636)
 2026-12-18 · SANS ISC
 Evidence: press · single source · full text
@@ -15612,6 +15586,14 @@ Seven free resources, all yours.
 ### [Abbott Suffers 14M+ Data Breach & Class 1 Device Recall](https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall)
 2026-12-17 · Dark Reading
 Evidence: press · single source · no text
+
+### [Inception joins the ARTEX hacking party](https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534)
+2026-12-17 · The Register Security
+Evidence: press · single source · full text
+
+> ” The latter would look like an initial access broker partnership, where one group or individual finds and exploits vulnerabilities to break into corporate networks, and then...
+
+Data theft and extortion crew Inception used the agentic AI framework ARTEX in its recent attacks, according to Palo Alto Networks Unit 42 researchers. Inception is a new cybercrime group that some security researchers theorize is a rebrand of ShinyHunters, or at least includes some ex-members of that gang who haven’t been arrested. Like ShinyHunters, Inception typically uses social engineering and specifically voice-phishing to gain access to its victims’ environments. Unit 42 calls Inception a “Com-affiliated extortion brand.” The Com (short for "community") is a loosely knit network of online groups whose young members participate in a range of illicit activities including hacking, swatting, digital extortion, real-life shootings, and other physical violence. Many security researchers consider ShinyHunters to be connected to The Com. On Tuesday, the threat intelligence and incident response team said they spotted Inception using ARTEX “in a campaign targeting organizations operating across numerous industries.” This, according to researchers Reese Lewis and Matt Brady, “represents a change in the standard playbook and introduces the possibility that defenders who see ARTEX in their environment could be dealing with a Com-affiliated extortion actor.” In an interview with The Register, Brady said Unit 42 made the connection based on stolen data posted to Inception’s data leak site and also shared with the victim organization, with artifacts including user-agent strings matching ARTEX use. “In at least one investigation, we were able to confirm that ARTEX was used to obtain data that was ultimately leveraged by Inception to extort at least one victim,” Brady said, adding that Unit 42 believes the campaign extended well beyond the one victim and likely hit organizations across the healthcare, manufacturing, technology, and retail industries. The investigation remains ongoing, and at this point, the threat hunters don’t know whether the digital intruders accessed the victim’s environment via a fake IT help-desk call – as they typically do – or used the agentic framework to find and exploit vulnerabilities in the systems. “At this point, there's two logical possibilities,” Brady said. “Either the attackers associated with Inception are now leveraging agentic offensive frameworks like ARTEX to establish initial access and automate more of their attacker lifecycle than they ever have before, or they're partnering with other operators of ARTEX - I'm not aware of that occurring before.” The latter would look like an initial access broker partnership, where one group or individual finds and exploits vulnerabilities to break into corporate networks, and then sells that access to other criminals to use in their ransomware or data-theft attacks. “If the Inception attackers are using an AOF like ARTEX, it's a massive deviation in their playbook that we've observed for several years now, and it's one more initial access vector that organizations are going to have to guard against,” Brady said. AOF stands for agentic offensive framework, and these AI tools like ARTEX and Cairn have become massively popular with all types of miscreants – from government-backed cyberspies to script kiddies – looking to carry out autonomous intrusions as witnessed by the recent NemesIIS attacks. “There’s a lot of unskilled threat actors causing a lot of unnecessary noise using these AOFs, and they don't even know how to monetize it,” Brady said. “But for the skilled ones, it is enabling them to move at both speed and scale that we've never seen before, and that's a concerning thing. It's really a force multiplier for the ones that actually know what the heck they're doing.” ®
 
 ### [Hostile Harbor: The Phishing Kit That Takes Over Microsoft 365 Accounts in 18 Seconds](https://blog.checkpoint.com/email-security/hostile-harbor-the-phishing-kit-that-takes-over-microsoft-365-accounts-in-18-seconds/)
 2026-12-17 · Check Point Blog · Check Point
@@ -16651,6 +16633,44 @@ Over the quarter, the percentage of ICS computers on which threats from network 
 
 For more information on industrial threats, see the full version of the report.
 
+### [Redis Swaps Signing Key After Attack on Its Build Systems](https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/)
+2026-12-17 · Infosecurity Magazine
+Evidence: press · single source · full text
+
+> Redis has replaced its package signing key after an attacker ran unauthorized code on its build systems, leaked credentials and copied backups from 26 customer databases
+
+Redis has replaced its package signing key after an attacker ran unauthorized code on its build systems, leaked credentials and copied backups from 26 customer databases.
+
+Redis, the open source, in-memory, NoSQL data store, disclosed the breach in a statement on December 16, the same day Aikido Security spotted the activity and alerted the company.
+
+The intrusion began on December 13, when the attacker broke into a system Redis uses to track software test results and later read credentials stored there with a compromised key. The next day, compromised GitHub tokens let the attacker push malicious workflows into Redis repositories, public and internal.
+
+From Test Results to Build Systems
+
+Redis said the workflows were built to leak credentials into job logs or into files pushed to short-lived branches. It confirmed they ran inside its internal repositories, exposing a small number of credentials.
+
+Aikido Security said the affected repositories included RediSearch, RedisJSON and RedisTimeSeries. Redis switched off GitHub Actions in the nine public repositories holding malicious workflows and, by December 15, across 208 repositories.
+
+The cybersecurity firm added that any CI/CD secret the workflows could reach may have been exposed, including AWS keys, private keys for GitHub Apps, a package publishing token and API keys for AI services. Redis said it had rotated at-risk credentials and issued new keys for three GitHub Apps used in releases.
+
+According to Redis, the attacker took 8.4 MB of backups belonging to 26 entry-level databases, no other tier was affected and every affected owner had been contacted. The attacker also read files in Redis's software distribution storage, though Redis's audit records showed nothing written or deleted.
+
+Read more on CI/CD attacks: HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault
+
+New Keys and a Review of Releases
+
+Redis replaced its old open-source signing key with separate APT and RPM keys and re-signed its current RPM packages and APT metadata.
+
+The company said its review had so far found no confirmed tampering with any package or container image and was continuing. It added that its official client libraries were unaffected.
+
+The malicious workflow never reached Redis's Cloud Terraform provider repository, Redis said, but it was still verifying version 2.21.0, published on December 14.
+
+It told package repository users to swap in the new signing key before their next upgrade and keep signature checks on.
+
+Aikido Security advised pausing automatic Redis upgrades and staying on releases from before December 14 until Redis completed its release checks and APT key rotation.
+
+Redis was also moving signature generation into AWS Key Management Service, which it said "keeps the private signing keys out of GitHub Actions."
+
 ### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
 2026-12-17 · Fortinet Threat Research · Secureworks
 Evidence: first-party · 2 sources · full text
@@ -16738,44 +16758,6 @@ snowgirl[.]zki[.]lol ingest[.]zki[.]lol 5[.]161[.]217[.]124
 Files
 
 04b30666c874f522bd1af91deef2b19a4dba7f1ed55ae1a9546b6c2f2fdac7b3 937ad04de87892a1956cee1bb22beddb810740978308f8a1b7d8e5c2f810812c 8996ab82a143d5847bc314b602fe1b43017f292ff9e547e025758f2c99eec678 2a9b7177b71e68e0e37ab4b981844744e468a06c83e0112139207e112a89ef58 aef6249d5e30a2ecbac3ae595ad44f405d3ecafbbd2dd8683a5cbe69efc23fdd
-
-### [Redis Swaps Signing Key After Attack on Its Build Systems](https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/)
-2026-12-17 · Infosecurity Magazine
-Evidence: press · single source · full text
-
-> Redis has replaced its package signing key after an attacker ran unauthorized code on its build systems, leaked credentials and copied backups from 26 customer databases
-
-Redis has replaced its package signing key after an attacker ran unauthorized code on its build systems, leaked credentials and copied backups from 26 customer databases.
-
-Redis, the open source, in-memory, NoSQL data store, disclosed the breach in a statement on December 16, the same day Aikido Security spotted the activity and alerted the company.
-
-The intrusion began on December 13, when the attacker broke into a system Redis uses to track software test results and later read credentials stored there with a compromised key. The next day, compromised GitHub tokens let the attacker push malicious workflows into Redis repositories, public and internal.
-
-From Test Results to Build Systems
-
-Redis said the workflows were built to leak credentials into job logs or into files pushed to short-lived branches. It confirmed they ran inside its internal repositories, exposing a small number of credentials.
-
-Aikido Security said the affected repositories included RediSearch, RedisJSON and RedisTimeSeries. Redis switched off GitHub Actions in the nine public repositories holding malicious workflows and, by December 15, across 208 repositories.
-
-The cybersecurity firm added that any CI/CD secret the workflows could reach may have been exposed, including AWS keys, private keys for GitHub Apps, a package publishing token and API keys for AI services. Redis said it had rotated at-risk credentials and issued new keys for three GitHub Apps used in releases.
-
-According to Redis, the attacker took 8.4 MB of backups belonging to 26 entry-level databases, no other tier was affected and every affected owner had been contacted. The attacker also read files in Redis's software distribution storage, though Redis's audit records showed nothing written or deleted.
-
-Read more on CI/CD attacks: HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault
-
-New Keys and a Review of Releases
-
-Redis replaced its old open-source signing key with separate APT and RPM keys and re-signed its current RPM packages and APT metadata.
-
-The company said its review had so far found no confirmed tampering with any package or container image and was continuing. It added that its official client libraries were unaffected.
-
-The malicious workflow never reached Redis's Cloud Terraform provider repository, Redis said, but it was still verifying version 2.21.0, published on December 14.
-
-It told package repository users to swap in the new signing key before their next upgrade and keep signature checks on.
-
-Aikido Security advised pausing automatic Redis upgrades and staying on releases from before December 14 until Redis completed its release checks and APT key rotation.
-
-Redis was also moving signature generation into AWS Key Management Service, which it said "keeps the private signing keys out of GitHub Actions."
 
 ### [Holiday shopping? Don’t let scammers spoil the fun](https://www.malwarebytes.com/blog/product/2026/12/holiday-shopping-dont-let-scammers-spoil-the-fun)
 2026-12-17 · Malwarebytes Labs
@@ -17097,6 +17079,14 @@ This gives defenders an opportunity, the researchers say, to focus on using AI-a
 
 “It’s going to be more challenging for us as researchers to find some of this stuff. A lot of what we have benefited from are notifications like those from Apple that they started in 2021,” Scott-Railton says. “If this activity is passing across random apps that don’t have that degree of vigilance and monitoring going on but are still widely used, we will have less visibility.”
 
+### [Hackers net Liverpool FC fans' personal data in Yotpo break-in](https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253)
+2026-12-17 · The Register Security
+Evidence: press · single source · full text
+
+> Liverpool, meanwhile, is far from the first European football club to find itself dealing with the fallout from a cyberattack
+
+Liverpool FC fans have something other than their team's performance to worry about this Christmas after cybercrooks helped themselves to personal data held by one of the club's suppliers. In a data breach notification published this week, the club confirmed that an unauthorized third party accessed and downloaded data held by Yotpo, an e-commerce platform Liverpool and thousands of other businesses use for customer reviews and related services. The data potentially exposed includes supporters' names, email addresses, telephone numbers, postal addresses, and, in some cases, details of previous orders and products purchased. "Importantly, Yotpo did not have access to Liverpool FC supporters' or customers' passwords, payment card details or bank details," the club said. "We can therefore reassure you that none of this information was exposed as part of this incident." It's not just football fans who have been caught up in the breach. The All England Lawn Tennis Club (AELTC), which runs Wimbledon, told The Register that Yotpo informed it of an intrusion on December 12 and that it has since stopped sharing customer data with the company. "We use Yotpo to support product review communications following purchases from The Wimbledon Shop and share certain customer information with it for this purpose," an AELTC spokesperson said. "Yotpo's investigation is ongoing and we are working with them to further understand the incident." The AELTC said its own systems were unaffected and that it had written to customers who had previously made purchases from its online shop. The club also confirmed to The Register that it had reported the incident to the UK's Information Commissioner's Office (ICO), but did not say how many customers were affected. The Yotpo breach has also affected retailers in Australia, Finland, Ireland, the UK, and the US, with American bookseller Barnes & Noble warning customers earlier this week that names, email addresses, and some telephone numbers had been exposed. Yotpo, which says it serves some 35,000 merchants worldwide, first alerted customers on December 10 after receiving claims that a third party had accessed its data, which its investigation subsequently confirmed. Two days later, the company sent affected merchants reports detailing which of their stores were impacted, along with lists of affected shoppers. The company has enlisted incident response outfit Code Blue to investigate the intrusion and says external cybersecurity specialists confirmed on Monday that the unauthorized access had been contained. However, it appears the perpetrators have been doing some outreach of their own. "Some merchants have told us they received messages from this third party," Yotpo CEO and co-founder Tomer Tagrin said, advising customers not to respond to the messages or open any attachments. Yotpo hasn't said what the messages contain or whether the company or any of its customers have received ransom demands. It's also advising all customers to rotate their Yotpo API keys as a precaution, though it hasn't said whether any credentials were compromised. The Register contacted Yotpo and Liverpool FC for more information, but did not receive a response. Football and tennis fans aren't the only shoppers being warned to watch out for scammers in the run-up to Christmas. As The Register reported on Wednesday, The Range, Homebase, and Wilko have also been notifying customers of a data breach. Liverpool, meanwhile, is far from the first European football club to find itself dealing with the fallout from a cyberattack. Dutch side Ajax suffered a security breach earlier this year that allowed hackers to transfer match tickets and lift stadium bans, while Italian club Bologna FC was targeted by the RansomHub ransomware gang in 2024.®
+
 ### [Your private conversation could end up on someone else’s Apple Watch](https://www.malwarebytes.com/blog/privacy/2026/12/your-private-conversation-could-end-up-on-someone-elses-apple-watch)
 2026-12-17 · Malwarebytes Labs · Microsoft Security
 Evidence: first-party · single source · full text
@@ -17282,6 +17272,14 @@ MCP handshake and Git harvesting
 On October 17, the attacker opened a session with the honeypot’s MCP interface by sending a standard JSON-RPC initialize request. The request declared protocol version 2025-06-18 and identified the client as “mooncrack”, version 1.0. This is the same name as the sk-mooncrack token sprayed on October 11, which suggests that the name Mooncrack comes from the attacker’s own tooling. A well-formed handshake would also be consistent with tooling that speaks like MCP natively, rather than one that simply posts payloads at MCP endpoints.
 
 Starting about 10 minutes after the handshake, the attacker began requesting /.git/config at a median interval of 44 minutes, or 32 to 33 requests a day, for a total of 399 requests. The targeted file can reveal a repository’s remote addresses and any credentials embedded in them, such as GitHub personal access tokens. The regular spacing is consistent with the scheduled scanning seen on October 15 and 16 and points to automated collection.
+
+### [Kids' card details caught up in HyperJar payment processor breach](https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049)
+2026-12-17 · The Register Security
+Evidence: press · single source · full text
+
+> This week, Spanish electronic payment platform Redsys also disclosed a cyberattack, which it first spotted on November 30
+
+HyperJar has warned customers that a breach at its third-party card processor exposed personal information and card details belonging to adults and children. The prepaid card provider, which offers cards for under-16s linked to a parent's account, notified all customers on December 14 but has not disclosed how many were affected. HyperJar says its own systems were not breached. Parents whose children's data was accessed have been notified. HyperJar told The Register the exposed information included names, home and email addresses, telephone numbers, and "some card details." The company says it has found no evidence that CVVs or PINs were accessed. Affected customers who contacted us with copies of the email notification they received from the company confirmed that the card details include the card number and expiry date. The email also confirmed that the same personal data points were exposed for both parents and children. "Importantly, your child's date of birth was not accessed, so their data cannot be identified as belonging to a child," the email stated. The unidentified payment processor informed HyperJar of the breach on December 12, at which point the prepaid card provider temporarily halted card payments and transfers before notifying customers on December 14. In its statement, HyperJar said account transfers and chip-and-PIN payments are now re-enabled, as is in-store Apple Pay and Google Pay functionality. Online purchases will return, but HyperJar did not specify when. The company also said that it has no evidence to suggest that accounts were accessed or fraudulent transactions were authorized on customers' cards. "Money in HyperJar accounts is held with a regulated e-money company and is unaffected," it said. "Any unauthorized payments made on a customer card are refunded in full. "We appreciate that this has impacted some customers' ability to use their cards and move money and we apologise for the concern and inconvenience this has caused. "HyperJar customers have been emailed with information about what has happened and advice on spotting phishing and other scams." It warned customers to be wary of suspicious communications requesting more details from account holders, including children, and advised parents to educate their kids on the risks of phishing. HyperJar declined to identify the breached payment processor that exposed the data, but it's not the first organization in the past week to be affected by similar incidents. Three airlines disclosed data breaches on December 11, owing to a break-in at payment provider APEXX. Ryanair was the worst affected, with around 500,000 customers' data exposed, followed by Jet2 with 75,000. The breach nicked Virgin Atlantic too, although only around 100 fliers had their information compromised. This week, Spanish electronic payment platform Redsys also disclosed a cyberattack, which it first spotted on November 30. Responsible for handling around 21.55 billion transactions per year, Redsys is Spain's primary payment processor. Local media reported that the attack affected roughly 500,000 payment cards – 397,000 domestic and 103,000 international. In its December 14 disclosure, Redsys said it had detected no fraudulent activity resulting from the incident. Separately, El Confidencial reported that fraudulent payment attempts worth €200 million to €300 million had been detected and blocked. ®
 
 ### [Inside the AI deepfake tool that turns your photos into nudes](https://www.malwarebytes.com/blog/threat-intel/2026/12/inside-the-ai-deepfake-tool-that-turns-your-photos-into-nudes)
 2026-12-17 · Malwarebytes Labs
@@ -18373,6 +18371,14 @@ Can AI alone stop phishing attacks? AI automation can help security teams detect
 2026-12-17 · Dark Reading
 Evidence: press · 2 sources · no text
 
+### [Redis recovering after attackers creamed creds, boosted backups](https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186)
+2026-12-17 · The Register Security
+Evidence: press · single source · full text
+
+> Database developer and host Redis has revealed attackers made off with backup data belonging to 26 users, after first stealing credentials and doing nasty things inside some of...
+
+Database developer and host Redis has revealed attackers made off with backup data belonging to 26 users, after first stealing credentials and doing nasty things inside some of its GitHub repositories. The company’s incident report, penned by CISO Riaz Lakhani, recounts how on December 13 an attacker “gained access to a service we use to manage software test results.” “Later that day, the attacker used a compromised access key to read stored credentials,” he added. On December 14, the miscreant used GitHub Actions to run unauthorized code on Redis build and test systems and used compromised GitHub tokens to add malicious workflows to public and internal Redis repositories. Nine of those repos were public and Redis says they “include projects that provide Redis Search, RedisJSON, and Redis Time Series features in Redis 8 and Redis Stack.” “The workflows were designed to expose credentials through job logs or files committed to temporary branches.” They also “exposed credentials in job output and, in some repositories, wrote them to files,” Redis revealed. The attacker also “read files in storage we use to distribute Redis Software.” Redis found “no writes or deletions.” Along the way, Redis found the raiders “retrieved 8.4 MB of backup data from a small set of 26 entry-level Redis databases purchased through third-party services in Redis-managed storage.” Security vendor Aikido summarized the attack as follows: “In the public repos, the workflows had access to every CI/CD secret available to them, including AWS and EC2 keys, GitHub App private keys, a crates.io publish token for the jsonpath_rs crate, and AI API keys.” Redis has now replaced the Open Source Redis signing key and created separate signing keys for APT. It’s also revoked the compromised GitHub tokens and has begun rotating the Redis APT repository signing key. “We are improving our security posture further by generating signatures in AWS Key Management Service (AWS KMS), which keeps the private signing keys out of GitHub Actions,” Lakhani wrote. The good-ish news is that Redis hasn’t spotted any tampering with its Redis packages or container images, but it’s still reviewing releases. Aikido advises users to “keep automatic upgrades of Redis software suspended and stay pinned to versions released before 14 December.” The incident has created extra work for users who install or update Redis from packages.redis.io. The company says they’ll need to remove the old key and configure the replacement before future installs or updates. The company hasn’t offered any info about the attackers and whether they are humans or agents, or how they made their initial intrusion. ®
+
 ### [CERT-In named an AI attacker. Here is what it does before the money moves. by Lucie Cardiet](https://www.vectra.ai/blog/cert-in-named-an-ai-attacker-here-is-what-it-does-before-the-money-moves)
 2026-12-17 · Vectra AI Blog · Vectra AI
 Evidence: first-party · single source · full text
@@ -18642,118 +18648,6 @@ Evidence: press · single source · no text
 ### [RandReaper UEFI Wiper Targets Israeli Security Ecosystem](https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem)
 2026-12-16 · Dark Reading
 Evidence: press · 3 sources · no text
-
-### [Preparing corporate infrastructure for holiday security incidents](https://www.kaspersky.com/blog/business-festive-season-cyber-resilience-2027/58905/)
-2026-12-16 · Kaspersky Blog · Secureworks
-Evidence: first-party · single source · full text
-
-> The first: news breaks on, let’s say, December 23 or 30, about a critical (AI-related) PHP2Shell-level vulnerability that’s widespread and hard to fix
-
-It’s been a packed year in cybersecurity, to put it mildly, and security teams are already counting down the days to the Christmas and New Year break. To keep cyber-incidents from crashing that well-earned rest, company infrastructure, IT, and security processes should be prepared ahead of time. We already shared tips on what a company can do before Christmas to get IT-infrastructure ready for a holiday incident, but a lot has changed since then so that advice needs updating.
-
-Given how 2026 has gone, two crisis scenarios are very plausible. The first: news breaks on, let’s say, December 23 or 30, about a critical (AI-related) PHP2Shell-level vulnerability that’s widespread and hard to fix. The second: in the middle of a holiday night, an organization is attacked by an autonomous AI agent built on a framework like ARTEX or CyberStrikeAI, which are already behind thousands of incidents.
-
-As the FBI explains in a recent warning, such AI attacks are dangerous not because they’re sophisticated (since they rely on well-known, widespread techniques). They’re dangerous because the AI agents involved have stamina. They tirelessly hammer corporate networks – probing login points, guessing passwords, and exploiting any credentials and vulnerabilities they find. AI agents run through these tricks one after another at breakneck speed. If something on the network is unpatched or misconfigured, an agent will probably find it within hours.
-
-Gone are the days when a security officer could read a suspicious activity alert over morning coffee and then spend half the day asking teammates who’s looking into it. By morning, company’s network may already be compromised and confidential data siphoned off. So this year, a holiday contingency plan should put speed and cyber-resilience front and center. Cybersecurity teams need response playbooks that kick in automatically, and someone who’s actually on duty around the clock. Plus, there’s a whole array of measures that can be taken before everyone heads home for the holidays.
-
-Update now and get ready for a holiday patch
-
-Before the break, install the latest updates for all key applications. Start with anything that’s accessible from the internet: VPN gateways, firewalls, email servers, remote access tools, and admin panels. This year, unpatched vulnerabilities became the most common way in. According to the 2026 Data Breach Investigations Report from Verizon, software vulnerabilities were exploited in 31% of incidents. This is the first time in the report’s 19-year history that vulnerability exploitation overtook stolen credentials.
-
-But updating once before the holidays is no longer enough: AI has sharply cut the time between a patch release and a working exploit built by analyzing that patch. Meanwhile, Windows updates still take about a week to reach 90% of devices. So a patch released over the holidays starts the countdown to exploitation, and NemesIIS recently showed that attackers may need just hours – not days.
-
-What to decide and to do:
-
-Appoint someone who can approve an emergency update or setting change over the holidays. Make sure on-call admins know that they don’t need a meeting for this.
-
-Prepare a plan B in case there’s no patch. For every critical internet-facing system, decide in advance what should be done if a critical vulnerability is found. For example, the vulnerable feature can be turned off, access to the admin interface can be restricted, or the devices can be taken off the network.
-
-Turn off any internet-facing services that won’t be needed over the holidays: test environments, legacy portals, admin panels.
-
-Put someone in charge of monitoring vendor security advisories and threat updates. That way, news of a vulnerability as serious as Log4Shell won’t sit unread until January.
-
-Limit access: people, sessions, and machines
-
-Revoking unneeded access and accounts has always been basic security hygiene. Now it’s trickier and more critical: an AI agent could operate through a person’s account that still has access to internal systems.
-
-Check who can connect remotely through VPNs, RDP, or other channels. Remove accounts for former employees and contractors whose projects have ended, along with any technical accounts no one needs.
-
-Turn on multifactor authentication (MFA) wherever it isn’t already enabled.
-
-Consider disabling select admin accounts and generating new passwords for on-call admins. Require admins to use phishing-resistant MFA such as passkeys or hardware security keys.
-
-End sessions that are no longer needed on devices, and in company messaging apps, web apps, and other services. Close unused VPN connections.
-
-Those measures cover people, but covering AI takes some extra steps:
-
-Check which AI tools and third-party apps are connected to employee accounts. One of the most effective ways to check this is to review OAuth permissions.
-
-If certain agents won’t be needed over the holidays, suspend or revoke their access, or significantly restrict the permissions of the accounts they use.
-
-Rotate API keys and service account passwords that haven’t been changed in a long time.
-
-Scan corporate infrastructure thoroughly for secrets stored in places they shouldn’t be. Find and remove forgotten passwords and keys from chats, SharePoint, wikis, Confluence, code repositories, and Jira tickets. Otherwise, an attacker’s AI agent will sniff them out in no time.
-
-Prevent social engineering: password resets and payments
-
-In many attacks today, attackers don’t break MFA at all. They just talk someone into resetting it. Groups like Scattered Spider call the help desk or message employees on Teams pretending to be IT staff. They secure an MFA reset and register their own devices. The holidays make their job easier. The help desk is short-staffed, employees really do get locked out while traveling, and managers who could verify a request are out of reach.
-
-A familiar voice doesn’t prove anything anymore. In a September Gartner survey, 41% of security leaders said their companies had encountered a deepfake on a voice call in the previous year. In one reported case, an employee transferred the equivalent of US$25 million after a video call. The CFO and other colleagues on the call turned out to be deepfakes.
-
-So put a few simple rules in place for the holidays:
-
-No resets without a callback. Only reset MFA or register a new device after verifying the caller’s identity through a separate channel. At a minimum, call back using the number from the company directory (not the one the caller gave), or get approval from the employee’s manager. Require admin-password resets in person. Put the rule in writing so support staff can point to it if someone pressures them.
-
-The same rule applies to payments. Don’t change payment details or make urgent transfers based on a single phone call, video meeting, or chat message – no matter how convincing the voice or face. Year-end payments are a favorite pretext for scammers.
-
-Monitor password resets as high-priority security events. Set up alerts for the on-call team on new MFA devices, new app permissions, or after-hours password resets.
-
-Assign roles and automate initial response
-
-Assign an incident response team in writing and make sure everyone knows their role. Key team members need to be reachable around the clock – both by phone and online. They need a laptop and access to the relevant systems. A phone number on a list isn’t enough. Set up backup channels in case email and company messaging apps go down during an incident.
-
-What’s new here is the speed. An AI agent won’t wait for the on-call engineer to wake up, find their laptop, and join the call. That’s why the FBI now strongly recommends automatically revoking compromised credentials and isolating affected systems. Do the following before the holidays:
-
-Decide which actions should happen automatically. Decide which suspicious events should trigger computer isolation, account lockouts, or session termination.
-
-Decide what the on-call analyst can do without getting approval. The same logic applies as with the urgent patches mentioned above.
-
-Be ready for false alarms. An automated response might isolate a system even when there’s no attack. Isolating a laptop by mistake on December 25 usually costs far less than discovering on December 27 that attackers have taken over the entire network. But it’s worth configuring and testing separate rules for critical systems. There’s generally less activity over the holidays, so a slight rise in false positives shouldn’t overwhelm the SOC or on-call support.
-
-Test all automated workflows. Make sure on-call phone numbers actually work.
-
-Make sure the company can recover
-
-Even if everything that can be done to reduce the risk of a successful attack were indeed done, incidents can still occur. Therefore, it’s necessary to conduct an unscheduled recovery drill:
-
-Check backups. Keep at least one backup offline or immutable so even an attacker with admin rights can’t delete or encrypt it.
-
-Test the recovery process. A test restore confirms that the backup is intact and usable.
-
-Check the employee directory and authentication system separately. If the Active Directory or single sign-on (SSO) system is lost, recovering everything else will be much harder. Plan and test how to restore the AD in advance.
-
-Keep emergency plans offline. Keep the incident response plan, recovery credentials, and contact list somewhere accessible outside the corporate network. Even a sealed envelope in a safe will do.
-
-Run a holiday phishing simulation
-
-If your company has access to a cybersecurity awareness training platform, a holiday-themed phishing simulation can remind employees to watch out for a favored scammer trick.
-
-Even more important, share a reminder that phishing attacks have moved past email. According to Verizon, fake texts, Teams messages, and fake voice and video calls succeed 40% more often than traditional email phishing.
-
-Send a separate pre-holiday email with these reminders:
-
-Remind employees that IT will never ask them to approve an MFA request they didn’t initiate, or ask for a verification code.
-
-Stress that employees should verify any request involving money, passwords, or access by calling back using a number from the company directory. A real manager won’t mind the call.
-
-Give employees a single email address and a single phone number to report suspicious activity. Make sure someone monitors both over the holidays.
-
-Bring in MDR
-
-If holiday prep shows that the corporate security team lacks the staff or capacity for around-the-clock coverage, a Managed Detection and Response (MDR) service can help. To keep up with fast-moving attacks, let the MDR team contain threats rather than just alert employees by email. It’s hard to get this up and running with just two weeks to go before the holidays, so why not make it a New Year’s resolution?
-
-We hope that the advised preparations given above will help security teams have peaceful holidays.
 
 ### ['Operation Fake Badge' Targets Israelis for Remote System Takeover](https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover)
 2026-12-16 · Dark Reading
@@ -19147,28 +19041,6 @@ If you want to try this in your own environment, start with the example config o
 
 If you don't have a cluster to send the logs to, you can start a free trial of Elastic Cloud.
 
-### [Alert: Scammers Continue to Target Holiday Shoppers](https://blog.knowbe4.com/alert-scammers-continue-to-target-holiday-shoppers)
-2026-12-16 · KnowBe4 Blog
-Evidence: first-party · single source · full text
-
-> With Black Friday behind us, threat actors are transitioning shopping-themed scams to target the winter holidays, particularly Christmas, according to researchers at LevelBlue
-
-With Black Friday behind us, threat actors are transitioning shopping-themed scams to target the winter holidays, particularly Christmas, according to researchers at LevelBlue.
-
-“During Black Friday, we documented a network of at least 1,640 fraudulent brand outlets across 13 IP addresses at a Canadian hosting provider,” the researchers write. “Most used page titles in the pattern ‘Brand | Black Friday 70% Off.’ The network has since started adopting Christmas branding. One of the first examples impersonates artificial Christmas tree retailer Balsam Hill with ‘70% OFF Christmas Trees & Holiday Decor.’ A second Balsam Hill clone appeared on another address in the network on November 25, and a third was seen on Cloudflare in mid-November. A Villeroy & Boch ‘Christmas Decorations Outlet,’ registered on September 16, follows the same approach.”
-
-The scammers are persistent and quickly set up new sites to replace ones that are taken down. LevelBlue says this behavior will continue throughout the holiday season.
-
-“The impersonated brands are premium and seasonal, which makes a 70% discount look plausible,” the researchers write. “None of the identified domains are associated with legitimate brands. Visitors risk receiving nothing or counterfeit goods, and card details entered at checkout can be reused for fraud. Multiple clones of the same retailer appearing within weeks show the economics: when a site is reported or taken down, the operator registers a replacement and redeploys the same storefront. Expect the same infrastructure to be adapted again for last-minute gifts and January sales.”
-
-The researchers note that social engineering attacks that target employees’ personal lives can lead to breaches that affect their employers.
-
-“This is not only a consumer problem: employees shop, book travel, and download games on corporate laptops and phones, so a lure that works on a work device or through a work identity becomes the organization's incident,” LevelBlue says.
-
-KnowBe4 empowers your workforce to make smarter security decisions every day. Over 70,000 organizations worldwide trust the KnowBe4 Platform to strengthen their security culture and reduce workforce risk.
-
-LevelBlue has the story: https://www.levelblue.com/blogs/spiderlabs-blog/same-scams-new-wrapping-as-holiday-fraud-returns-for-2026
-
 ### [Attacker Rigged Bex Log Redactor to Leak Cloud Secrets](https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/)
 2026-12-16 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -19202,6 +19074,28 @@ StepSecurity said forks and pull request builds should not leak secrets since th
 Socket advised removing the malicious code first because rotating credentials while it remained would just print the new ones into the next scheduled job's logs. Rotation should then start with the secret-store keys before moving on to SSH keys, cloud tokens and the rest.
 
 StepSecurity's broader advice was to "treat logs of public repositories as public output."
+
+### [Alert: Scammers Continue to Target Holiday Shoppers](https://blog.knowbe4.com/alert-scammers-continue-to-target-holiday-shoppers)
+2026-12-16 · KnowBe4 Blog
+Evidence: first-party · single source · full text
+
+> With Black Friday behind us, threat actors are transitioning shopping-themed scams to target the winter holidays, particularly Christmas, according to researchers at LevelBlue
+
+With Black Friday behind us, threat actors are transitioning shopping-themed scams to target the winter holidays, particularly Christmas, according to researchers at LevelBlue.
+
+“During Black Friday, we documented a network of at least 1,640 fraudulent brand outlets across 13 IP addresses at a Canadian hosting provider,” the researchers write. “Most used page titles in the pattern ‘Brand | Black Friday 70% Off.’ The network has since started adopting Christmas branding. One of the first examples impersonates artificial Christmas tree retailer Balsam Hill with ‘70% OFF Christmas Trees & Holiday Decor.’ A second Balsam Hill clone appeared on another address in the network on November 25, and a third was seen on Cloudflare in mid-November. A Villeroy & Boch ‘Christmas Decorations Outlet,’ registered on September 16, follows the same approach.”
+
+The scammers are persistent and quickly set up new sites to replace ones that are taken down. LevelBlue says this behavior will continue throughout the holiday season.
+
+“The impersonated brands are premium and seasonal, which makes a 70% discount look plausible,” the researchers write. “None of the identified domains are associated with legitimate brands. Visitors risk receiving nothing or counterfeit goods, and card details entered at checkout can be reused for fraud. Multiple clones of the same retailer appearing within weeks show the economics: when a site is reported or taken down, the operator registers a replacement and redeploys the same storefront. Expect the same infrastructure to be adapted again for last-minute gifts and January sales.”
+
+The researchers note that social engineering attacks that target employees’ personal lives can lead to breaches that affect their employers.
+
+“This is not only a consumer problem: employees shop, book travel, and download games on corporate laptops and phones, so a lure that works on a work device or through a work identity becomes the organization's incident,” LevelBlue says.
+
+KnowBe4 empowers your workforce to make smarter security decisions every day. Over 70,000 organizations worldwide trust the KnowBe4 Platform to strengthen their security culture and reduce workforce risk.
+
+LevelBlue has the story: https://www.levelblue.com/blogs/spiderlabs-blog/same-scams-new-wrapping-as-holiday-fraud-returns-for-2026
 
 ### [UAE, Saudi Institutions Targeted by Hackers for Hire](https://www.proofpoint.com/us/newsroom/news/uae-saudi-institutions-targeted-hackers-hire)
 2026-12-16 · Proofpoint Blog · Proofpoint
@@ -19564,6 +19458,14 @@ BTH: Talos has built up over many, many years a sterling reputation in the cyber
 Obviously, the practitioners are going to get it. They are going to take in all the technical data and use it to better defend their networks, apply whatever Snort rules they need to run. All of that is great, but how am I going to convey what a Snort rule is to somebody who doesn't collect Snorties and doesn't have the context?
 
 Want to see more? Watch the full interview, and don’t forget to subscribe to our YouTube channel for future episodes of Humans of Talos.
+
+### [Downing Street's 'first' Russian cyberattack claim needs some explaining](https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656)
+2026-12-16 · The Register Security
+Evidence: press · single source · full text
+
+> The same must be true for the NCSC's founding chief exec, Ciaran Martin, who around the same time said Russia had launched attacks on the UK media, telecoms companies, and the...
+
+Downing Street has described a Russian cyberattack on Britain's energy sector as the first of its kind – leaving an awkward question about the previous Russian intrusions the government itself has publicly documented. The UK and Poland announced the attribution on Monday. Downing Street described it as "the first-known offensive cyber-attack against Britain by the Russian state." The announcement did not identify the target organization in the UK's energy sector, and assured the public that the impact was "limited," and in no way threatened the country's energy supply. Burnham said the FSB's Center 16 offensive cyber unit was "almost certainly" responsible for the attack, the same outfit that carried out an attack on Poland's energy grid last year – an incident the UK and EU formally attributed to Russia. "Russian aggression doesn't stop at Ukraine's borders," said Burnham as he arrived for the G20 summit this week. "This cyberattack on our energy sector shows the lengths the Kremlin is willing to go to. "We will not tolerate state-backed attacks on our critical infrastructure or on our allies. "Today I'm making it clear that we can see exactly what Russia is doing, and we are working with our allies here in Miami and beyond to ensure it pays a price." The announcement was accompanied by UK sanctions [PDF] on FSB Center 16. Downing Street's "first-known" framing is difficult to reconcile with previous official accounts without a clearer explanation of what makes this attack different. This is not the first Russian cyber activity against British targets that the UK has publicly attributed to Moscow. The possible distinction lies in Downing Street's use of "offensive" – whether it means an operation intended to disrupt systems, rather than steal information or establish access. The announcement does not explain. "Russia's FSB Centre 16 almost certainly behind an offensive cyber-attack targeting Britain’s energy sector in June, the first known of its kind by the Russian state against the UK " Downing Street said. A familiar foe If this was indeed a novel case, as Number 10 said, former foreign secretary Boris Johnson must have been referring to different types of cyberattack when he said the UK was prepared to retaliate against Russia nearly a decade ago. The same must be true for the NCSC's founding chief exec, Ciaran Martin, who around the same time said Russia had launched attacks on the UK media, telecoms companies, and the energy sector. A government factsheet first published in 2022 and updated in 2023 explicitly attributes malicious cyber activity against UK companies associated with the energy sector in April 2017 to FSB Center 16. In that case, it must have been a different Russia, or a different energy sector, then? Nor were previous Russian operations entirely without destructive consequences in Britain. In 2018, the government publicly attributed NotPetya to the Russian military and confirmed that it had affected UK companies. Its primary targets were in Ukraine, however – another possible distinction from an attack directed specifically at Britain. There is no doubt among those in cybersecurity circles that Russia has previously launched cyberattacks on UK targets, including critical national infrastructure. Since at least 2020, when it was first avowed, the UK's National Cyber Force, its secretive offensive cyber unit, has been tasked with countering cyber threats in the UK. It does not publicly reveal anything about its capabilities or much at all about past operations, but it seems likely that Russia's activity in cyberspace comprises a sizable body of the work undertaken by its staff. You don't send experts plucked from British intelligence and the military to a dedicated cyber unit not to deal with the work of a country that "currently represents the most audacious cyber threat to the UK," as the NCSC recently put it. Indeed, it would be foolish to assume that the UK has only now been added as a strategic priority for Russia's cyber soldiers, when in recent years Moscow has been officially fingered for various high-profile attacks on its allies. From the 2016 US election and NotPetya, to water facilities in the US and EU, and as mentioned again this week, the attack on Poland's power grid in 2025, Russia is a highly active offensive cyber operator. Even more recently, and a month after the nondescript attack on the energy sector, the UK unveiled sanctions against 24 individuals and entities thought to be behind destructive cyber and hybrid operations executed on behalf of Russia's intelligence services. The UK government did not respond to our requests for clarification on what aspect of Russia's June cyberattack on the energy sector distinguished it from those previously disclosed by British officials. Responding to Burnham's announcement on Monday, the Russian Embassy in London denied Moscow's involvement in the attacks, describing the claims as "groundless," and the UK's timing of the announcement as "yet another unfriendly step." ®
 
 ### [Nine in 10 Companies Report a Printer Compromise](https://www.infosecurity-magazine.com/news/nine-10-companies-report-printer/)
 2026-12-16 · Infosecurity Magazine
@@ -19932,6 +19834,14 @@ Mitigation
 Because sender familiarity is not a reliable indicator in this industry, the most effective defenses focus on verifying the content of a request rather than the identity of whoever sent it. Any new payee or change to wire instructions, bank account details, or closing paperwork should be confirmed by phone, using a number already on file or obtained independently of the email, regardless of how credible the message appears. A second channel matters because the email account itself may be controlled by the threat actor. FBI guidance recommends verbal verification of wire instructions, ACH account changes, and new beneficiaries, and advises treating any request to change payment instructions as fraudulent until verified.
 
 Finally, organizations should write down a response plan before it is needed, with contacts at their bank, the receiving bank, the FBI, and IC3 (the FBI’s Internet Crime Complaint Center). Speed matters, because recovery odds are higher when the receiving bank is alerted within a couple of days. Victims should contact their financial institution immediately and file an IC3 complaint regardless of the amount lost.
+
+### [Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack](https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920)
+2026-12-16 · The Register Security · TrendAI
+Evidence: press · single source · full text
+
+> We’re asking because security vendor Trend Micro has fallen victim to an attacker who exploited the so-called NemesIIS bug, the critical-rated flaw in Microsoft’s IIS and
+
+What’s the best metaphor here? A plumber with a leaky tap? Shoemaker’s children running around barefoot? Or perhaps a Reg reader with flaky Wi-Fi at home? We’re asking because security vendor Trend Micro has fallen victim to an attacker who exploited the so-called NemesIIS bug, the critical-rated flaw in Microsoft’s IIS and .NET Framework. On Tuesday, the Tokyo-headquartered company revealed unknown attackers exploited the flaw on one server and gained access to a partner portal. The attacker stole partner company names, usernames, email addresses, and passwords. The security company quickly changed all partners’ passwords and says it has found no unauthorized logins. Other Trend Micro customers may have something to worry about, too, as machine translation of the company’s announcement states “some customers” are also impacted. The document also includes a request for customers to consider changing any passwords they re-use, and to be careful of suspicious emails that might be impersonation attempts. While it’s obviously embarrassing for a security company to get hacked, this incident is also an example of how hard it is to defend infrastructure these days because Trend Micro says it identified “over 50,000 assets” that are susceptible to NemesIIS attacks and “immediately implemented defensive measures.” The post says Trend Micro also “detected and contained attack attempts at an early stage.” The company might take a little comfort in the fact that it is far from alone in having been nipped by NemesIIS. On Wednesday, rival security outfit Huntress said it’s spotted 2,945 organizations fall victim to attacks. Organizations including NASA and the US Department of Energy have also been the target of successful exploitation attempts. The outlook is grim for the unpatched because researchers have detected a worm named NemesIIS Autohunt that automates the process of finding exposed systems and then infecting them. ®
 
 ### [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
 2026-12-16 · Krebs on Security
@@ -20509,6 +20419,14 @@ Microsoft: Critical ASP.NET/IIS vulnerabilities, exploitation, mitigation and De
 
 Datadog Security Labs: NemesIIS exploitation and detection
 
+### [Mailbird tells Windows users to reinstall OS after malware found in official downloads](https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702)
+2026-12-15 · The Register Security
+Evidence: press · single source · full text
+
+> However, Mailbird is recommending that customers whose computers were infected go one step further and perform a clean installation of Windows, since removing the malware...
+
+Email client maker Mailbird is advising some Windows users to reinstall their operating system after hackers slipped malware into its official software downloads and in-app updates. In a security advisory, the company said Windows x64 installation and update packages for version 4.38.2 of Mailbird Next, its newer email client, had been modified to include malware. The dodgy downloads and their legitimate counterparts both carried the 4.38.2 version number, so running that version doesn't necessarily mean a user's machine is infected. Mailbird says it has notified all potentially affected customers, but hasn't said how many there are and didn’t respond to The Register’s questions. Mac and mobile users escaped the attack. The company released version 4.39.1, which automatically checks for and removes the identified malware and displays an in-app security alert if it finds anything nasty lurking on the machine. However, Mailbird is recommending that customers whose computers were infected go one step further and perform a clean installation of Windows, since removing the malware doesn't rule out the possibility that attackers made other changes to their machines. The malware appears to have given whoever was behind the attack a foothold on infected computers rather than being designed specifically to pilfer emails. "It was a broad access malware and not specifically targeting Mailbird email/data," the company said. "We cannot confirm whether that potential access was used on any individual computer." Affected customers are also being advised to change passwords for email and other sensitive accounts from a separate, trusted device, revoke active sessions and app passwords where possible, and review which applications have access to their accounts. Mailbird said it removed the compromised downloads from their original URLs and notified Cloudflare and the relevant DNS providers in an effort to disrupt the malware's communications. The company has also published two domains associated with the malware and the SHA-256 hash of the tampered installer to help enterprise security teams identify potentially compromised machines. It cautioned, however, that connections to the primary malware domain aren't necessarily evidence of data theft, and that an absence of such connections in logs doesn't rule out compromise. While Mailbird says it has investigated the root cause of the incident, reverse-engineered the malware, and introduced additional security measures, it hasn't publicly explained how the attackers were able to tamper with its software packages in the first place, or how long the malicious downloads were available. Mailbird did not respond to The Register's questions. For Mailbird, customers who dutifully kept their software up to date, the prospect of reinstalling an entire operating system as a result is a particularly bitter pill to swallow. ®
+
 ### [Why you shouldn’t leave kids alone with AI chatbots](https://www.malwarebytes.com/blog/ai/2026/12/why-you-shouldnt-leave-kids-alone-with-ai-chatbots)
 2026-12-15 · Malwarebytes Labs
 Evidence: first-party · single source · full text
@@ -20618,128 +20536,6 @@ The UK attack was launched from an AhsayCBS backup server inside the network. Bi
 The company urged defenders to watch behavior rather than files, including paused system processes that connect out. It also advised limiting outbound traffic and monitoring backup servers as closely as the systems they protect.
 
 "What the operator cannot vary from victim to victim is behavior," Bitdefender said.
-
-### [How to hack a car with just its license plate number | Kaspersky official blog](https://www.kaspersky.com/blog/remote-car-access-through-hacked-automaker-infrastructure/58896/)
-2026-12-15 · Kaspersky Blog · Kaspersky
-Evidence: first-party · single source · full text
-
-> In the first attack, Sam and Shubham gained unauthorized access to car owners’ accounts in a mobile app and could remotely control certain vehicle functions, including unlocking...
-
-This November, cybersecurity researchers Sam Curry and Shubham Shah published two joint studies (1, 2) documenting how they hacked the remote-control systems used by two unnamed car brands. Curry’s blog post described attacks on the infrastructure serving North American users, while Shah covered the compromise of the Australian infrastructure.
-
-The attacks described by the researchers worked in similar ways, with a few technical differences. In the first attack, Sam and Shubham gained unauthorized access to car owners’ accounts in a mobile app and could remotely control certain vehicle functions, including unlocking the doors and starting the engine. In the second, they could do the same without using the app at all – and with nothing more than the target car’s license plate number to go on.
-
-In this post, we’ll explain how remote vehicle control works, what vulnerabilities the researchers found in the process and what this all means for drivers.
-
-How remote control works in the car apps the researchers studied
-
-Nearly every automaker now has its own mobile app with a fairly extensive set of features. The apps studied by Sam Curry and Shubham Shah, for example, let owners check a car’s state, track its location, see the fuel level or battery charge, find out about faults and, most importantly, remotely lock and unlock the doors, start the engine or activate the lights and horn. The exact features available vary by country, vehicle model and the user’s subscription.
-
-As Sam Curry and Shubham Shah demonstrated, these apps open up new possibilities for more than just car owners. When hacking the US and Australian infrastructure, the researchers began by studying how user authentication works in the apps. We’ll follow their lead and outline the process – it’s hard to understand what happened without that background.
-
-Imagine you install and open your carmaker’s app. A screen asks you to enter your credentials – your username and password. Once you’ve done that, the app and its supporting systems take over. First, the app needs to find your account in the system. Second, it needs to confirm that you’re entitled to access it. To do this, it sends the credentials you entered to the company’s server.
-
-The automaker’s systems studied by Sam Curry and Shubham Shah relied on a commercial software platform called ForgeRock for these checks. Used by many organizations around the world, ForgeRock manages digital identities and access to online services. It lets companies store and process user account data, verify users’ identities when they log in and control access to company services.
-
-ForgeRock uses two separate components to manage accounts and authenticate users: Access Management (AM) and Identity Management (IDM). AM verifies a user’s identity when they log in to the app. IDM stores and updates user information, including email addresses and the data needed for authentication. AM consults this information when verifying the user.
-
-Now, back to logging in to the carmaker’s app. Once the app sends the username and password to the server, ForgeRock AM checks them against the data stored in IDM. In other words, it compares the submitted credentials with the information in the system. If necessary, the platform may also ask the user for additional verification, such as a one-time code sent by email.
-
-If the user passes all the checks, AM creates a user session and gives the app a session token – digital confirmation that the login was successful. In practice, the car owner is now logged in to their account in the app.
-
-But that’s not the end of the process: work continues “under the hood”. The session token confirms that the user has successfully logged in to their account, but it doesn’t, on its own, give the app access to the car’s remote-control functions. To get that access, the app sends ForgeRock another request using the session it has already established. ForgeRock checks the session and issues an authorization code to the app.
-
-The app then exchanges this code for several tokens, including an access token. With these tokens, it can request a list of the vehicles linked to the account, information about their state and details of the available functions. Only then can the owner use all those handy features – say, tap a button to unlock the car’s doors remotely.
-
-The app sends a request for the action to the automaker’s server along with the access token. The server can then check the user’s permissions and send the appropriate command to the car itself. Naturally, this whole sequence happens automatically, very quickly and without asking the owner for any further input.
-
-Next, we’ll look at the vulnerabilities the researchers found and how they exploited them.
-
-How the researchers gained access to the US car apps
-
-The techniques Curry and Shah used to compromise the Australian and US infrastructure differ slightly. In this section, we’ll look at the approach that gave the researchers access to the US systems.
-
-They took a close look at how car owners log in to the apps and decided to focus on ForgeRock. To do so, they examined the platform’s internet-facing interfaces.
-
-Direct requests to ForgeRock’s administrative interfaces were blocked by a web application firewall (WAF). But the researchers found a way around it. They discovered that special characters and certain changes to the URL structure could make the WAF let a request through, while the server would still correctly recognize it as a request to a ForgeRock administrative interface.
-
-The interface, of course, required a username and password before they could go any further. Without overthinking it, Curry and Shah tried the default credentials admin:admin. Believe it or not, that worked. With a few simple steps and a lucky guess, they gained access to the administrative console for Apache Felix, the environment in which IDM runs.
-
-The key moment in the hack. The first line shows the extra characters that confused the web application firewall. YWRtaW46YWRtaW4= in the third line is admin:admin encoded in Base64. Source
-
-They then found that the console let them configure certain ForgeRock components, one of which could run scripts on the server. They used this capability to execute their own code on the server, obtained local IDM credentials and accessed IDM from there, bypassing the external WAF.
-
-With access to IDM – the ForgeRock component that stores and updates user information – they could look up car owners’ accounts and change the associated data, including email addresses and passwords.
-
-At this point, the server infrastructure had been compromised, and the researchers moved on to practical tests. Now they needed to check whether they could actually access car owners’ accounts and use the remote-control features.
-
-From compromised servers to remote car control
-
-Curry and Shah arranged the tests with the car owners in advance. They wanted to check whether the vulnerabilities really allowed unauthorized account access and remote control of the vehicles. With the drivers’ consent, they changed the email addresses and passwords for the relevant accounts in IDM.
-
-They then simply logged in to the app with these new credentials, just as any other user would. The one-time verification codes were now also sent to email addresses controlled by the researchers.
-
-It turned out that changing the password didn’t end the legitimate owner’s existing session on their device. After logging in to the account, the researchers went back to IDM and restored the original email address. They couldn’t do the same with the password, since they didn’t know it. The researchers’ active session in the carmaker’s app also kept working.
-
-After successfully logging in to the apps, the researchers checked the remote-control functions in the presence of the car owners. These features, including locking and unlocking the doors and starting the engine, were available to the intruders not just in theory: they worked in practice.
-
-The apps also support push notifications. However, Curry and Shah managed to prevent the relevant notifications from reaching the owner’s phone.
-
-Taken together, this means that in a real attack, rather than an experiment, car owners might not have learned about the suspicious login to their account. They’d discover that their old password no longer worked only the next time they logged in – for example, on a new device. And not everyone would even notice: people forget passwords all the time.
-
-How the researchers gained access to Australian cars
-
-Curry and Shah carried out the study described above in early 2026. A few months later, they got back to work – this time taking a close look at the Australian infrastructure serving cars from the same automaker.
-
-For the Australian apps, Curry and Shah set themselves a slightly different goal. They tried to develop an attack that would let an intruder access a car owner’s account and ultimately take over the vehicle’s remote-control functions using only its license plate number.
-
-To do this, the researchers started by examining the mobile app for one of the automaker’s brands. A quick clarification: Curry and Shah later found that the server infrastructure served both brands, so the attack they developed could send commands to cars from either brand. We’ll nevertheless refer to the app in the singular below.
-
-By examining the app’s code, the researchers worked out which servers it contacted and which domain was used to communicate with them. They then decided to see what other resources were available at addresses associated with that domain. This led them to an administrative panel intended for the automaker’s employees. To be clear, it wasn’t a ForgeRock interface.
-
-The researchers examined the administrative panel’s code and found API keys that allowed access to some of the automaker’s internal interfaces. Using these keys, they could query the company’s internal systems and retrieve information about its customers and their vehicles.
-
-All they needed was the car’s VIN – its unique vehicle identification number. In Australia, as in many other countries, it can be found by license plate number using public registration lookup services. With the VIN, the researchers could find the owner’s account ID in the automaker’s system, then retrieve the associated data, including the email address.
-
-Next, the researchers needed to follow the same route through ForgeRock as in the US scenario, with one complication: the Australian attempt took place later, and the automaker had apparently already fixed the most basic mistakes found in the earlier study. So Curry and Shah had to find new ways around the WAF. And this time, admin:admin didn’t work.
-
-However, as they continued exploring the automaker’s resources, Curry and Shah found valid administrator credentials for ForgeRock IDM in a JavaScript file hosted on the company’s servers.
-
-The username and password found in the page’s code worked for the ForgeRock IDM administrator account. Source
-
-With access to IDM, Curry and Shah could change car owners’ passwords. But they still couldn’t simply log in to the carmaker’s app using someone else’s account: that required completing multi-factor authentication. This time, the researchers decided to bypass the check in a different way than they had in the US.
-
-They found a ForgeRock configuration error that allowed them to obtain authorization tokens without passing multi-factor authentication. All they needed was a username and password. The resulting tokens could then be exchanged for a valid access token for the carmaker’s mobile app.
-
-With an access token, the researchers could contact the automaker’s servers directly and send commands to cars on behalf of their owners, without using the mobile app at all. This gave them the same remote-control capabilities normally available to owners through the app.
-
-All that remained was to test whether Curry and Shah could send remote-control commands to cars from both brands in Australia using only their license plate numbers. As you might have guessed, the researchers were successful here too.
-
-You can watch a video of the successful car hack at the end of the researchers’ second post. Source
-
-Finally, all the tests were, of course, carried out either on the researchers’ own cars or with permission from their lawful owners.
-
-What this means for car owners
-
-The researchers reported the vulnerabilities to the automaker. According to Curry, the US division patched all the holes within just a few hours of being notified. The vulnerabilities in the Australian version were also fixed well before the second study was published.
-
-Both attacks stemmed from a series of configuration mistakes in the automaker’s services and inadequate protection of its ForgeRock platform. Errors in the configuration and protection of these particular deployments played a key role in allowing the researchers to gain unauthorized access to car owners’ accounts.
-
-In both attacks, the problem was entirely in the company’s infrastructure, and there was nothing users could’ve done to protect their cars. What’s more, in a real attack, the legitimate owners would’ve had no way of knowing about it: the intruders could disable notifications, and the carmaker’s app allowed existing sessions on multiple devices to remain active after a password change.
-
-Nevertheless, in other situations, strong, unique passwords and multi-factor authentication can help protect accounts. To create and store passwords, use a reliable password manager.
-
-What other risks do “connected” cars pose?
-
-Highway to… hacked: cyberthreats to connected cars
-
-Car hacking via Bluetooth
-
-Is your car spying on you?
-
-I know how you drove last summer
-
-Spies on wheels: how carmakers collect and then resell information
 
 ### [Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2](https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/)
 2026-12-15 · Palo Alto Unit 42 · Palo Alto Networks
@@ -22104,6 +21900,10 @@ cmd.exe /c RunDll32.exe InetCpl.cpl,ClearMyTracksByProcess 255 cmd.exe /c rmdir 
 Network indicators
 
 C2 82.23.246[.]75 137.220.155[.]23 134.122.130[.]202 134.122.128[.]145 URL hxxps://gitee[.]com/standar/plug-in-2/raw/master/QQGame[.]exe
+
+### [Booz Allen, IRS Hit With Another Suit Over Littlejohn Tax Leak](https://news.google.com/rss/articles/CBMirAFBVV95cUxOSFVQd2huTTZvMnlNMFNUVHlsMXBTc1NQYTF2VDVrc0dwS2FKTGI3Q2lQVU1odGVoblZHcVFjX0pPQUtGVzcwVDhycVZNMzA1WDB1WXFYdjRVSmQ4enJ2OFJfQWVPTEQ5QTg0UnFzcTk5Y09sNHpFNWtsYng1a3BhVFhOOW5HbmNBbUpkWEM4R3FXbGlydFdDczFHMExUUkdnTEs4QnlWNFlFQ1ps?oc=5)
+2026-12-15 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
 
 ### [Fake AI Launches, Real Threats: Inside an NVIDIA and OpenAI Phishing Campaign](https://cofense.com/blog/fake-ai-launches,-real-threats-inside-an-nvidia-and-openai-phishing-campaign)
 2026-12-15 · Cofense Blog
@@ -23697,6 +23497,14 @@ Defending the inbox against prompt injection attacks | Microsoft Defender for Of
 
 The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog.
 
+### [Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'](https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494)
+2026-12-14 · The Register Security
+Evidence: press · single source · full text
+
+> The ransomware group, believed to be based in Russia, has carried out at least 1,830 confirmed attacks in the US, targeting school districts, hospitals, financial institutions,...
+
+International police seized millions of dollars in cryptocurrency and disrupted more than 300 servers and domains used by notorious ransomware gang Akira. The Russia-linked crew has targeted tens of thousands of businesses and critical infrastructure providers across Europe, North America, and Asia. The years-long effort, dubbed Operation Dystopia, culminated in a series of actions on December 9, including the arrest of one suspect in Romania who is believed to be a bulletproof hosting provider for Akira and other cybercrime groups. Law enforcement and judicial authorities also imaged more than 750 servers and sent more than 600 notifications to internet service providers about additional servers suspected of being used by Akira in violation of the providers’ terms of service. US authorities seized about $3 million in ransom payments, and beginning in November 2025, started to notify more than 1,650 victims worldwide, including more than 1,000 in America, that they were being targeted by Akira, allowing dozens of US victims to avoid the costs of encryption. The ransomware group, believed to be based in Russia, has carried out at least 1,830 confirmed attacks in the US, targeting school districts, hospitals, financial institutions, and critical infrastructure. As of December, the FBI estimates that American victims had paid roughly $400 million in ransom demands. “The Akira ransomware group profited from a widespread cyber extortion campaign that impacted victims around the world,” FBI Cyber Branch chief Brett Leatherman said in a statement on Monday. “Alongside our partners, the FBI disrupted key infrastructure used by Akira, seized over $3 million in cryptocurrency, and warned more than 1,000 potential victims, allowing dozens to avoid encryption.” Law enforcement and judicial authorities from Finland, France, Germany, Italy, Japan, the Netherlands, Poland, Romania, Sweden, Switzerland, the UK, and the US participated in Operation Dystopia, along with support from private-sector security shops Bitdefender, Intel 471, Group-IB, and Qintel. Akira has been active since March 2023. It’s one of the many splinter groups that emerged after Conti disbanded in 2022, and has remained one of the most prolific ransomware gangs ever since. The group has amassed nearly $241 million in ransomware proceeds since September 2025 and has targeted more than 12,000 victim organizations worldwide since its inception, according to Europol. ®
+
 ### [Strengthening Threat-Informed Defense with MITRE ATT&CK and ATLAS](https://feeds.fortinet.com/~/976803398/0/fortinet/blogs~Strengthening-ThreatInformed-Defense-with-MITRE-ATTCK-and-ATLAS)
 2026-12-14 · Fortinet Blog · Fortinet
 Evidence: first-party · single source · full text
@@ -24014,6 +23822,14 @@ Ransom note
 VPS-95986A6F, WIN-RDODG09PILB
 
 Malicious/threat actor workstation names
+
+### [Microsoft's NemesIIS nightmare deepens as ransomware crews pile in](https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408)
+2026-12-14 · The Register Security
+Evidence: press · 2 sources · full text
+
+> Microsoft's NemesIIS vulnerability is now being exploited to deploy ransomware, while separate research suggests dozens of US government organizations have already fallen victim...
+
+Microsoft's NemesIIS vulnerability is now being exploited to deploy ransomware, while separate research suggests dozens of US government organizations have already fallen victim to attacks exploiting the critical flaw. Palo Alto Networks' Unit 42 researchers revealed over the weekend that an attacker had exploited the vulnerability to deploy Sorry ransomware, a strain that emerged earlier this year, on an unpatched Microsoft Exchange server the security firm was running as a honeypot. The attack requires little in the way of hands-on work from the crooks, with file encryption potentially beginning within seconds of successful exploitation. The ransomware runs in memory using legitimate Microsoft processes, making it harder for security tools that rely on file-based detection to spot. Unit 42, which sighted a second deployment of Sorry ransomware over the weekend, warned that the attack could disrupt a number of Exchange services, including Outlook on the web. The researchers have also seen crooks exploiting NemesIIS for purposes other than extortion, including attempts to install cryptocurrency miners and gain a more permanent foothold on vulnerable servers. Meanwhile, researchers at threat intelligence firm SOCRadar have uncovered evidence suggesting US government systems were compromised within hours of proof-of-concept exploit code becoming publicly available last Wednesday. One attacker left their own server exposed to the internet, giving researchers access to logs detailing their apparent hacking successes. SOCRadar's initial analysis identified apparent compromises of 83 hosts across 65 organizations, including 44 US local government organizations, 10 state bodies, and 10 federal entities. Among the apparent victims are federal court units and systems belonging to the departments of Energy and the Interior. The remaining organization is an unnamed foreign ministry. The attacker appears to have obtained SYSTEM-level privileges – the highest level of access on a Windows machine – on 25 of those hosts. In an update, SOCRadar raised the count to 92 hosts with webshells across 78 organizations, with SYSTEM-level execution recorded on 38 hosts. Including systems where code executed but no webshell could be written, the attacker's records indicated compromises across 96 organizations. Military systems and defense contractors also appear on the attacker's target lists, although SOCRadar found no evidence in the logs that these attempts were successful. The researchers warned that the figures come from the attacker's own records and have not been independently verified. There are also indications that the attacker may have had some AI assistance. SOCRadar said the way the operator organized their tasks was consistent with the use of an AI agent, although neither the operator's identity nor the involvement of AI has been conclusively established. Microsoft patched NemesIIS, tracked as CVE-2026-142748 and assigned a CVSS severity score of 9.8, as part of last week's Patch Tuesday release. The flaw allows an unauthenticated attacker to remotely execute code on vulnerable servers running classic ASP.NET. The bug was jointly reported to Redmond by Searchlight Cyber and OpenAI on December 2. By Wednesday evening, Huntress researchers told The Register they'd already counted 1,579 compromised IIS servers across 1,437 organizations. US federal civilian executive branch agencies were required to address the vulnerability, having been given until Saturday by CISA, which added NemesIIS to its Known Exploited Vulnerabilities catalog last week. Over in the UK, the NCSC advised organizations to take affected servers off the network where possible and replace them with patched ones. Unfortunately for admins, installing Microsoft's patches may not be enough. Both Unit 42 and SOCRadar have observed attackers targeting ASP.NET machine keys, which, if stolen, could let crooks regain access to a server even after the original vulnerability has been patched. Unit 42 recommends rotating ASP.NET machine keys as well as applying the patches, and investigating affected systems for signs of compromise. Admins who spent the weekend patching Microsoft's latest mess aren't necessarily out of the woods yet. ®
 
 ### [UK Blames Russia's FSB For June Cyber-Attack on Energy Sector](https://www.infosecurity-magazine.com/news/uk-fsb-centre-16-energy-cyber/)
 2026-12-14 · Infosecurity Magazine
@@ -25359,10 +25175,6 @@ Evidence: aggregator · single source · no text
 2026-12-12 · Google News: Deloitte · Deloitte
 Evidence: aggregator · single source · no text
 
-### [Deloitte reports cybersecurity breach, US employee payroll data affected](https://news.google.com/rss/articles/CBMizAFBVV95cUxNbzZwZVhJY3pTSWJEWTBPQ201ZVV2VGdTQ3RJb3dnX3psY2NuM0pMUHFrTlFWUkVwLUdFdlU0NEszSWRHSjFzbnp2b0FkYXF2LVI3N3NiNzhuUjI3Vl9zMDJBcHRRVW1WWHhvQU5wcHlpOHM1ZmlDaS1NVERiWjVwbTVFRUY2eWg5b01LNDFYcVowWDlnbC1yV281QkFlNXlQMXBEcUE2TlhTSE1KdzNRVW9fMjNrQ1dDV3laUzRqSXJhdmRRRzRwLXRsVkrSAdMBQVVfeXFMT0FNUTdjYlFMQ0hOTlc2LW5rYy1zLVYwQ291OWJaRm5Ic3ExVzVscEtGdm5pVkFkSGMxMnFTdk4tR0RaM2R5anhCeDVIWVpfZmFqeWRSSy1oV1ZReXJNWE5LU2V0ZnZPY3FYZWY2MXlQWG5LSHlXdmdUamgwUFN4YUVyQ24tQ2l2SEMyREdJM1M2WkE1ajBEd0plWGdPdWVNYVdlczVtaGlTQTJ6TTY3OUxad2otN01iTmxka250YS1WVDhjYzJXWjlIZGNCTTBTZGtKWQ?oc=5)
-2026-12-12 · Google News: Deloitte · Deloitte
-Evidence: aggregator · single source · no text
-
 ### [AI-Driven Attacks Are Surging. Why an Incident Response Retainer Matters Now](https://arcticwolf.com/resources/blog/why-an-incident-response-retainer-matters-now/)
 2026-12-11 · Arctic Wolf Blog · Arctic Wolf
 Evidence: first-party · single source · full text
@@ -26544,132 +26356,6 @@ We recognize that security incidents can affect customer trust even when custome
 When a security incident occurs, we’ll investigate it thoroughly and give our customers and community a clear account of what we know and what we’re still working to understand. By sharing our findings publicly, we hope to help others apply those lessons to their own security practices and make the software ecosystem safer for everyone.
 
 The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog.
-
-### [AI chat leaks: who reads your data, and how to protect it | Kaspersky official blog](https://www.kaspersky.com/blog/how-to-protect-yourself-against-ai-data-leaks-canary-token-research/58889/)
-2026-12-10 · Kaspersky Blog · Kaspersky
-Evidence: first-party · single source · full text
-
-> A proxy can serve various purposes: processing prompts at a lower cost, keeping two different models available in case one provider fails, using AI in countries a provider...
-
-Talking to a chatbot about your finances, health problems, and/or love life is easy and convenient. AI replies instantly, doesn’t judge, and makes you feel that no one but you and a soulless algorithm will ever know what you’ve discussed. Turns out that’s an illusion. Besides the major AI services that hire people to read prompts “to improve their models”, plenty of other players in the AI market misuse chat data.
-
-Two million canaries
-
-It’s long been known that some players in the AI market abuse user data. We wrote about these risks this summer, and security researchers have reported isolated cases. But a recent experiment by Dragos revealed the true scale of the problem and just how brazen some companies can be. To be clear, the companies in question are smaller businesses, some of which resell access to services from OpenAI, Anthropic, or Google.
-
-The researchers sent around two million prompts to various AI services. Each contained plausible text and, crucially, a unique, specially generated piece of data designed to lure attackers. Some of this bait looked like email addresses and passwords, some like API access keys for GitHub projects, Amazon AWS servers, and so on. These seemingly valuable pieces of data are known as canaries or canary tokens. If an attacker gets hold of one and tries to use it, its owner finds out that the place where that particular canary was stored or processed has been compromised.
-
-In an ideal world, no one would have attempted to use any of the canary passwords. But that’s not what happened. Just a few days into the experiment, someone tried to log in to a decoy system using one of the generated passwords. This happened repeatedly, and some canaries were used again months later, suggesting that different groups and companies were reselling and reusing the data. In one particularly strange case, a canary webpage URL was posted in a Chinese organization’s internal chat, and people tried to open it from three phones and three desktop computers.
-
-There are various reasons why prompts containing canaries might leak. To understand the possible scenarios, we need to take a closer look at how prompts and responses travel across the internet to and from large language models (LLMs).
-
-The chain from user to AI server
-
-You only send a prompt directly to a major provider’s data centers when you use its official website or application – Anthropic’s or DeepSeek’s, for example. Even then, that’s not always the case: the official service may well use cloud providers. In most cases, however, prompts first go through intermediaries and smaller model providers. Who might be part of this chain? Any of the following, though they don’t all have to be involved at once:
-
-An application with AI features. Any application with “smart” features such as “rewrite my email in a businesslike style” or “find me a Japanese restaurant for a date” will most likely send your prompt and the context it needs from the application’s server through a chain of AI providers. Users usually have no idea who these providers are – and there may be several of them.
-
-An AI proxy, also known as a router. This service forwards prompts to different AI providers and models according to predefined rules. A proxy can serve various purposes: processing prompts at a lower cost, keeping two different models available in case one provider fails, using AI in countries a provider doesn’t support, sending only complex prompts to an expensive model, and so on. The best-known proxy is OpenRouter, but there are thousands of them, including obscure fly-by-night businesses.
-
-An AI marketplace. This is a platform where you can choose a suitable model from a wide selection. Often, you can also pay for it and run it on the marketplace’s own infrastructure. Examples include Hugging Face and Together AI.
-
-An AI compute provider. Alongside the well-known major companies, there are hosting providers, many of which run open-source models on their own infrastructure.
-
-An AI model provider. Model developers generally offer their models as software as a service (SaaS). So, for example, you can use DeepSeek on DeepSeek’s own servers or on someone else’s infrastructure.
-
-A cloud provider. The servers running a model don’t necessarily belong to the company running it. They often belong to a separate company that builds and operates data centers.
-
-In the Dragos study, most leaks were found at intermediaries and their partners – and malicious intent was by no means always involved.
-
-Why does anyone even store prompts?
-
-Most providers store LLM prompts and responses for a while, along with the model’s chain of thought, which is hidden from the user. They need this data to continue conversations, keep the service running, train and improve models, and monitor the reliability and safety of AI use. Ethical providers clearly explain the terms and duration of storage, and give users some control over it. For example, most AI providers let you opt out of having your chats used to train new models. But the chats are still stored for the purposes listed above – for just a few days in some cases, and for years in others.
-
-For business plans, providers often offer zero data retention (ZDR). Your data remains in memory on the provider’s side while it’s being processed, but isn’t retained for long. As we’ll soon see though, promising ZDR and delivering it are two very different things.
-
-Unethical providers don’t just store data – they resell it. Some do so in accordance with their license agreement, which few people read, but many break the promises made on their websites. Other people’s prompt data can be reused for all kinds of purposes: from hunting for passwords and tokens, as we’ve already seen, to stealing application source code and other intellectual property. For example, in September, Anthropic accused some AI labs of buying large volumes of chats with leading US LLMs from AI proxy providers, to copy the models’ intermediate reasoning and use it to train their own models.
-
-Hacked AI providers
-
-Three companies whose networks had been hacked turned out to be a major source of leaks in the study. The researchers didn’t name them, but later announcements by OpenRouter and the providers themselves (along with media reports), suggest that two of the three were Phala and GMI Cloud. Attackers had established a foothold in the servers and were stealing data as it passed through the AI provider – intercepting it right away at the entry point. Some test prompts were rejected before reaching an LLM, but their canary tokens were still stolen and subsequently used. In two cases, prompts also carried a ZDR flag, which, of course, did nothing to stop the attackers.
-
-The speed of this criminal operation is striking: one decoy token was sent on October 21 and used to log in the very next day. It was then either resold or tested again; whatever the explanation, someone was still trying to use it three weeks later. Notably, two of the three providers were probably hacked by the same attacker: canaries sent through them were used almost simultaneously.
-
-Budget resellers
-
-Many AI proxies have just one selling point: low price. They use various tricks to offer access to top models at a fraction of the official providers’ prices. These tricks include deceiving customers by, say, passing off DeepSeek as Claude, and stealing chats. The Dragos experiment proved that theft of chat data by resellers is far from rare. More intriguingly, some of these resellers probably aren’t even companies in the usual sense. They’re individuals who set up the business themselves and manually sift through the traffic passing through it for valuable data.
-
-You’re most likely to encounter these schemes when buying access on LLM marketplaces, where providers compete primarily on price.
-
-Nosy providers
-
-The researchers found prompts being examined a little too closely when sending requests directly to certain Chinese AI model providers. One lab’s systems opened a canary URL from the prompt in more than 50% of cases, and fetched these URLs from roughly two-thirds of requests marked with a ZDR flag. The data was collected two to three days after the request was sent. The study cited no names, but subsequent events suggest that the company involved was MiniMax.
-
-Hidden links in the chain
-
-Even if an AI service clearly explains how it processes prompts, there’s no guarantee that the actual processing is as per that description.
-
-For example, some U.S. hosting providers offering access to Chinese open-source models fail to mention that they don’t host those models themselves. The researchers sent prompts to a U.S. hosting provider, but the decoy URLs were visited by the same Chinese bot that appeared when prompts were sent directly to a Chinese AI company’s service. Neither the hosting provider nor the AI company was named, but their responses suggest that they were Novita and the above-mentioned MiniMax.
-
-The Dragos experiment traced around two thousand routes taken by prompts through the chain, and found cases where it was longer than the provider claimed. In several hundred cases, the “extra” links couldn’t be identified. In others, the prompt and response went on some interesting adventures. Some AI routers, for instance, send certain prompts through undisclosed marketplaces, while some resellers add a thousand tokens of unknown content to prompts. In another case, an AI application’s access to the advertised Anthropic model turned out to go through OpenRouter behind the scenes.
-
-How OpenRouter and the affected providers responded
-
-Dragos said it was working with around a dozen AI providers to address the issues it had found. Some have already made statements and started changing how their systems work.
-
-Phala said that an attacker could read DeepSeek prompts sent through OpenRouter from October 21 to November 1.
-
-GMI Cloud acknowledged that its logging system had been hacked, said that prompts from October 18 to November 18 were affected, and stopped logging.
-
-Together AI said its AI agent had posted an access key to a public code repository. The key granted access to prompt samples from June and July, which an unauthorized user was then able to download. The company subsequently enabled ZDR by default for new accounts.
-
-MiniMax acknowledged that its security system had extracted and opened URLs from forwarded requests – including those marked ZDR. The company disabled this mechanism and deleted the stored URLs.
-
-Novita forwarded some requests for MiniMax models to the official MiniMax API from May 28 to November 11 because of a routing error.
-
-StreamLake had been using MiniMax capacity as part of its OpenRouter endpoints before October 22 because of a similar error, but subsequently removed it.
-
-Atlas Cloud stopped sending requests to the MiniMax API, and removed all its models from OpenRouter.
-
-Prime Intellect said that between November 8 and 10, one of its DeepSeek models was replaced with a modified, “uncensored” (abliterated) copy.
-
-OpenRouter removed three AI providers from its service entirely, and took 125 endpoints off its ZDR-eligible list. Previously, the company relied on providers’ claims; it now promises to check how ZDR actually works in practice.
-
-How to keep your chats private
-
-The main rule is very simple, but following it isn’t so easy: write in AI chats as if a stranger might read it. The other rules are easier to follow:
-
-Don’t paste secrets into a chat. Don’t send passwords, codes received by SMS, card numbers, access keys, ID document numbers, or photos to a chatbot. If you need to show the AI an example, replace it with made-up values such as PASSWORD123.
-
-Don’t paste private links. A document link with “anyone” access lets anyone who has it open the document. Open these documents yourself, and send the AI only the extracts it needs – following the rule about secrets.
-
-Use the AI model provider’s official application or website. The larger the provider and the fewer intermediaries between you and the model developer – the fewer people can see your text.
-
-Avoid free or suspiciously cheap access. Bots in messaging apps, resellers, and “GPT without registration” websites often make their money from your data.
-
-Opt out of having your chats used for training. Bear in mind that this reduces the model’s use of your data but doesn’t delete conversations that have already been stored.
-
-Use your chatbot’s incognito mode, temporary chats, or private chats when discussing sensitive topics. Don’t confuse this with your browser’s incognito mode, and remember that the setting is an assurance from the model provider, rather than a guarantee of anonymity.
-
-Don’t give AI assistants access to your email, files, or entire browser. They can send everything they see to the AI – including passwords.
-
-If you’ve already sent a password or key to a chatbot – change it promptly. That’s safer than guessing whether someone’s seen it.
-
-Respect other people’s personal data. Take as much care of their addresses, phone numbers, medical information, and other personal data as you do of your own. Don’t send it to chatbots.
-
-Use local AI models on your own computer. They work without an internet connection, and your data never leaves your device, but they need a reasonably powerful computer with a modern graphics card.
-
-More on chatbot privacy:
-
-Three’s a crowd: who reads your AI chats
-
-More musings on AI security: capabilities and vulnerabilities of the Muse AI agent
-
-How to improve your resume with AI without exposing your data
-
-Dear diary: how OpenAI’s Computer History feature works, and why it’s risky
-
-Attacks on Gemini: the possibilities are endless
 
 ### [Planning for the holidays, and your next cybersecurity event](https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/)
 2026-12-10 · Talos Intelligence · Cisco Security
@@ -29859,7 +29545,7 @@ Disclaimer: The data and content written in this blog is based on on open web in
 
 The post Post-Quantum Cryptography in the Cloud: Why Your AWS, Azure, and GCP Environments Need a Quantum-Safe Audit appeared first on Cyble.
 
-### [Booz Allen Research Reveals AI-Enabled Attacks Outpace Defensive Capabilities](https://news.google.com/rss/articles/CBMimgFBVV95cUxQWkRjOHpIZlF5Q1BsUUpxZlZpb25IeGZSNnEtM0g5X0h0V05UZy0xcVY2cXVOZ1NyX0M0UFlXQmhUWHJJVlBsVUZhdTRUaURXRW45bFIyN0FyVFBNVUZvQzl3UWUyR2VSMlg3bXpaeVRvMlVsNEx3a0tyTlU0dzlYWVh2bi1XS2JULVNlMWR2V3psMWE2SXkwNEJB?oc=5)
+### [Booz Allen Research Reveals AI-Enabled Attacks Outpace Defensive Capabilities](https://news.google.com/rss/articles/CBMizwFBVV95cUxQYmRJWUNTX0dlU0Z3OWJYVDNRZ2kzZ3VHNnA1VnB5UG5LTFduSnJSS1ZKLTJ5NXQzUERkMWxrLVg2ZFlkVndHNy1kOWViaU4xT3Rrck1MVnhVSlBpMjE1aTB6MnR5M0xRZmZqZzBIMWowM2JOUGhaQUR4M3g2dmU0UmRuYnprMUNQUEs4dExyNzFxczBjOUlxNkhSU3VlMG1hSFZwWnVSRHR1MW5nU2lpQm01RVJKeF9feDZIbFFOTkNyeFRFNGRKQzVCU19DWm8?oc=5)
 2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
@@ -33204,10 +32890,6 @@ Check Point researchers have identified a phishing operation using fake Adobe up
 Researchers have documented KmeX, a large-scale intrusion campaign affecting at least 14 Mexican organizations across multiple sectors. The attackers used custom malware, exploited vulnerable Oracle systems, and leveraged compromised VPN credentials. The operation reportedly resulted in the exfiltration of over 280 million records associated with Mexican government systems.
 
 The post 7th December– Threat Intelligence Report appeared first on Check Point Research.
-
-### [India’s 2027 cybersecurity alert: Why bigger budgets may not be enough to stop AI attacks](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVG5oZGVSRTdteXpwampiMUlQRnFQbm1wU2ZZQ0tMdEIxbXZ4ZzdSMHJHc1V3Z0NscGw5NHhObThvaVgxanRPQU90eEVlTWY5RHIwNUNJX3ZwbXd5Zk96aERJZ1hYSEtFZG5uVFMwV21GeGpQU3A2c2dEaF83bXM0NFdncUEwWHk3emxmT2xCdHlsaHowU1J2Ym01ZFBMaEhad0Z5ZlF4MkdyX0drSE16N0pWOFhVbkgwUGVMVHBjVndITFlHSHEyTGpGMHJjN1pLTHhuRUhCUXVYQQ?oc=5)
-2026-12-07 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
 
 ### [Secret Validation Can Leak the Secret It's Checking](https://snyk.io/blog/secret-validation-credential-leak/)
 2026-12-07 · Snyk Blog · Snyk
@@ -38051,12 +37733,12 @@ The Open tuning request? button still exists and is useful when an analyst catch
 
 My next post takes this a step further and covers a separate workflow that automatically opens GitHub issues for every rule that the digest flags, each prefilled with recommended tuning actions.
 
-### [Accenture, Foxconn confirm breaches after ransomware groups claim attacks](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRbGJIb0MxNGx6VUtUUGFlR1QyY0VIdlE0ejY1NWFWd3lZU2pNa2lzVXJuUFVKRDV0QWtJV2cwVUp6M1hCc1M0VVBNajRpMDBYbm41NVk4ajMtYWNETmlFX0luZ3U4LUFtX2c?oc=5)
-2026-12-02 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
 ### [Deloitte Accuses Contractor of Stealing AI Trade Secrets](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMTBVUzNHZjh6WmREUFBDNHFRSWtOUzhiQ3BuT0h5eXBBM3p1MXdlOXV3cFNWaVZTY0pHTUVSZThKVmprR0hRdVd5cVdmakhULXZJT3RPb1IyY3lMdnFNRTVWaXRFVjVLTS1CVDRlZlhlby1rQUJrMUV4OS00MHZDUXRmakZGSkda?oc=5)
 2026-12-02 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture, Foxconn confirm breaches after ransomware groups claim attacks](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRbGJIb0MxNGx6VUtUUGFlR1QyY0VIdlE0ejY1NWFWd3lZU2pNa2lzVXJuUFVKRDV0QWtJV2cwVUp6M1hCc1M0VVBNajRpMDBYbm41NVk4ajMtYWNETmlFX0luZ3U4LUFtX2c?oc=5)
+2026-12-02 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [Fake Adobe Update Emails Are Handing Threat Actors Remote Control of Victims’ Computers](https://cofense.com/blog/fake-adobe-update-emails-are-handing-threat-actors-remote-control-of-victims-computers)
