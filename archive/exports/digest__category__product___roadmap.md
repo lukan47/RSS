@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-27 02:46 PHT
-63 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-27 09:25 PHT
+66 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Product & Roadmap (63)
+## Product & Roadmap (66)
 ### [ValiOS launches post-quantum-ready wallet with Tangem in strategic collaboration to expand self-custody](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY0IyV2lzVEZNaUljVnBSR3BYbTdUZmlTVWpJNGpqR1hvSUJkNFZvUHBySUlrV04zYTRpTktoaGp5S2pXTkRYdkNudFU3aTNoRmxZOC02LTQ0OWU5dTRkVU9rbjhLN2d3TnF4VFZncnY4cy02OUZpVjJVQmVwdm5rbmtSQzl0MXFJa2tEWkdNQ3dsN0NWQ1E1T0ZTU1kteF9XV0ltbUVfcnJrdFA2YlczVzdzVkdtVWV5dkc4R1FQT2gtUQ?oc=5)
 2026-12-23 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · aggregator only · no text
@@ -502,672 +502,6 @@ Evidence: first-party · single source · full text
 “Game development will never be the same. Working with GPT-Ada has been one of those ‘gradually, then all at once’ moments for us. The most exciting thing might be how many ideas we can now just try.”
 
 “GPT-Ada has unlocked new capabilities for us through its speed and token efficiency on our hardest engineering tasks. It demonstrates the skill and reasoning of an experienced PCB layout engineer, jointly optimizing placement and routing for demanding high-speed, mixed-signal boards and designs with tight power constraints. It does this at a pace we haven’t seen in traditional PCB design, allowing us to explore more design options, run far more iterations through simulation and DFM checks, and achieve better results in a fraction of the time.”
-
-### [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
-2026-12-21 · Anthropic News · Anthropic
-Evidence: first-party · single source · full text
-
-> 6 is the first Sonnet model I’ve found usable as a daily driver
-
-We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.
-
-Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price. It’s more conscientious than Opus 5.5, reading sources deeply and doing more to check its work. It shows particular improvements in vision and spatial awareness, making it much better than Opus 5.5 at building simulations and visualizations, assisting in front-end web work, reading dense charts and documents, producing 3D models, and creating its own images and videos.
-
-Claude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token. It’s more dependable on high-volume work. In everyday conversation, early testers have found its responses clearer and easier to read than those of Sonnet 5.5. We’ve made it the new default model on our Free plan on claude.ai, bringing near-frontier intelligence to all Claude accounts.
-
-Both models are rolling out in Claude Duet, our proactive agent for everyday work, and their improved spatial skills contribute to Claude 3D Builds, a new type of artifact where Claude can easily create and refine 3D models from user instructions.
-
-For the holidays, we’re increasing usage limits up to 2x for customers on eligible paid plans from December 21 to January 3. See the Availability section for more details.
-
-We have implemented a series of strong safeguards for Opus 5.6 and Sonnet 5.6 to prevent misuse in areas that present the highest risk (and we held back the general release of Opus 5.6 to strengthen some of these protections in light of its capabilities). These safeguards cover biology, cybersecurity, a narrow slice of AI research (LLM pretraining, not everyday coding or machine learning), and cryptography; in most cases, the safeguards will redirect certain requests to an earlier model. At present, the safeguards are conservative, and we know they might prevent some users from doing valuable work. We would rather start too strict, and narrow the safeguards as we reduce false positives over time, than risk harm from our models being misused.
-
-In our automated behavioral audit, Opus 5.6 and Sonnet 5.6 matched or improved on our recent models on most measures of misaligned behavior. Our full range of prerelease safety and alignment tests is reported in the Claude Opus 5.6 and Claude Sonnet 5.6 system card. In addition, we have updated Claude’s constitution, the document that describes our vision for the models’ behavior.
-
-Benchmarks
-
-The table below shows how Claude Opus 5.6 and Claude Sonnet 5.6 compare with their predecessors and with other models in the industry:
-
-LatestOpus 5.6Sonnet 5.6
-
-Opus 5.6
-
-Sonnet 5.6
-
-GPT-6.3 Astra
-
-Gemini 4 Neon
-
-Gemini Helium
-
-Agentic codingFrontierCode 2.0 Main
-
-57.6%Xhigh effort
-
-52.1%Xhigh effort
-
-44.1%
-
-46.2%High effort
-
-37.0%
-
-Agentic codingTerminal-Bench 4.1
-
-73.0%
-
-67.9%
-
-67.3%
-
-65.2%
-
-60.0%
-
-Agentic scientific researchTerminal-Bench-Science 0.1
-
-79.3%
-
-74.9%
-
-78.9%
-
-70.5%
-
-61.0%
-
-Legal workHarvey LAB 2.0 (Elo)
-
-2219
-
-2109
-
-1996
-
-1719
-
-–
-
-General intelligenceAA Intelligence Index v5.1
-
-65
-
-59
-
-61
-
-59
-
-55
-
-Business workflowsAutomationBench 1.5
-
-63.0%
-
-50.0%
-
-45.0%
-
-71.0%
-
-52.0%
-
-HealthcareHealthBench Professional (AA, raw)
-
-76.7%
-
-76.1%
-
-72.0%
-
-75.1%
-
-–
-
-Visual reasoningBenchCAD 2.1 (with tools)
-
-91.4%
-
-82.0%
-
-–
-
-RoboticsRoboDojo Sim†
-
-82.2%
-
-59.6%
-
-75.5%
-
-44.2%
-
-–
-
-CybersecurityCVE Rediscovery‡
-
-91.2%
-
-85.6%
-
-–
-
-Computational materials scienceInternal benchmark
-
-56.6
-
-45.5
-
-–
-
-Opus 5.6
-
-Opus 5.5
-
-Fable 5.2
-
-GPT-6.3 Astra
-
-Gemini 4 Neon
-
-Agentic codingFrontierCode 2.0 Main
-
-57.6%Xhigh effort
-
-47.3%
-
-50.2%Xhigh effort
-
-44.1%
-
-46.2%High effort
-
-Agentic codingTerminal-Bench 4.1
-
-73.0%
-
-69.2%
-
-68.0%
-
-67.3%
-
-65.2%
-
-Agentic scientific researchTerminal-Bench-Science 0.1
-
-79.3%
-
-58.7%
-
-74.6%
-
-78.9%
-
-70.5%
-
-Legal workHarvey LAB 2.0 (Elo)
-
-2219
-
-2031
-
-2132
-
-1996
-
-1719
-
-General intelligenceAA Intelligence Index v5.1
-
-65
-
-55
-
-62
-
-61
-
-59
-
-Business workflowsAutomationBench 1.5
-
-63.0%
-
-27.0%
-
-45.0%
-
-71.0%
-
-HealthcareHealthBench Professional (AA, raw)
-
-76.7%
-
-71.4%
-
-71.1%
-
-72.0%
-
-75.1%
-
-Visual reasoningBenchCAD 2.1 (with tools)
-
-91.4%
-
-65.3%
-
-83.5%
-
-–
-
-RoboticsRoboDojo Sim†
-
-82.2%
-
-39.4%
-
-64.9%
-
-75.5%
-
-44.2%
-
-CybersecurityCVE Rediscovery‡
-
-91.2%
-
-81.2%
-
-91.0%Claude Mythos 5.2
-
-–
-
-Computational materials scienceInternal benchmark
-
-56.6
-
-46.3
-
-54.1
-
-–
-
-Sonnet 5.6
-
-Sonnet 5.5
-
-GPT-6.3 Astra
-
-GPT-6.2 Sol
-
-Gemini 4 Neon
-
-Gemini Helium
-
-Agentic codingFrontierCode 2.0 Main
-
-52.1%Xhigh effort
-
-42.2%
-
-44.1%
-
-43.8%
-
-46.2%High effort
-
-37.0%
-
-Agentic codingTerminal-Bench 4.1
-
-67.9%
-
-68.8%
-
-67.3%
-
-61.5%
-
-65.2%
-
-60.0%
-
-Agentic scientific researchTerminal-Bench-Science 0.1
-
-74.9%
-
-59.9%
-
-78.9%
-
-68.0%
-
-70.5%
-
-61.0%
-
-Legal workHarvey LAB 2.0 (Elo)
-
-2109
-
-2029
-
-1996
-
-–
-
-1719
-
-–
-
-General intelligenceAA Intelligence Index v5.1
-
-59
-
-52
-
-61
-
-54
-
-59
-
-55
-
-Business workflowsAutomationBench 1.5
-
-50.0%
-
-35.0%
-
-45.0%
-
-–
-
-71.0%
-
-52.0%
-
-HealthcareHealthBench Professional (AA, raw)
-
-76.1%
-
-70.8%
-
-72.0%
-
-65.3%
-
-75.1%
-
-–
-
-Visual reasoningBenchCAD 2.1 (with tools)
-
-82.0%
-
-60.9%
-
-–
-
-73.1%
-
-–
-
-RoboticsRoboDojo Sim†
-
-59.6%
-
-37.6%
-
-75.5%
-
-53.2%
-
-44.2%
-
-–
-
-CybersecurityCVE Rediscovery‡
-
-85.6%
-
-82.5%
-
-–
-
-Computational materials scienceInternal benchmark
-
-45.5
-
-41.2
-
-–
-
-The graphs below plot capability against cost per task. At default effort, Opus 5.6 outperforms Opus 5.5 at a similar or lower cost per task. Sonnet 5.6 also provides substantially better results than Sonnet 5.5. To be more thorough in its coding work, it pulls more tools into its context and costs around 10% more at default levels in Claude Code. For cost-sensitive use cases, setting Sonnet 5.6’s effort level to Low reduces costs while still producing stronger results than Sonnet 5.5.
-
-FrontierCode 2.0Artificial Analysis Intelligence Index v5.1Computational materials science
-
-At Medium effort, Opus 5.6 scores 56% to Opus 5.5’s 31% at a lower cost per rollout. Sonnet 5.6 scores 47% to Sonnet 5.5’s 15% but at a higher cost ($0.59 vs. $0.37); at Low effort it scores 42% for $0.48. Both models score above competitor models across price points.
-
-At Medium effort, Opus 5.6 scores 59 to Opus 5.5’s 45, and Sonnet 5.6 scores 49 to Sonnet 5.5’s 28, both at a lower cost per task. Opus 5.6 tops the chart at Max effort (65), and at High effort it matches GPT-6.3 Astra’s best score (61) for about one-third of the cost. Costs for Opus 5.6 and Sonnet 5.6 are our estimates from Artificial Analysis’s token counts.
-
-An internal benchmark on computational materials science. At Medium effort, Opus 5.6 scores 46, above Opus 5.5’s 33, at about two-thirds of the cost per task. Sonnet 5.6 at Medium scores 37, above Sonnet 5.5’s 30 at High, for about the same cost.
-
-Working with Opus 5.6 and Sonnet 5.6
-
-We and our early testers ran a variety of tests on the two models to see what the improvements on the above benchmarks mean in practice. We describe a few of them below.
-
-Complex work with Opus 5.6
-
-We asked Opus 5.6 and Opus 5.5 to build a virtual computer that could run a Linux desktop operating system inside a browser tab—and gave them 10 minutes to do so. Opus 5.5 told us the time limit wasn’t long enough and didn’t complete the task. By contrast, Opus 5.6 managed to build a working (if slow) virtual computer in three out of five attempts. When we increased the time limit to 12 hours, both models succeeded, but Opus 5.6’s virtual computer started up in 35 seconds, compared with two minutes in the case of Opus 5.5.
-
-To compare their physical engineering skills, we asked Opus 5.6 and Opus 5.5 to design a circuit board that doubled as an electric motor (see the video below). Working from our drawings, rules, and feedback, each model had to choose the parts, design the circuit, and lay out the board—and then adapt when we changed our mind and asked for different specifications. Opus 5.6’s board passed all of our checks in three of five attempts (missing only one check in the other two); Opus 5.5’s board was missing crucial connections and never passed all the checks.
-
-Claude Opus 5.5
-
-Claude Opus 5.6
-
-Opus 5.6 and Opus 5.5 each design a circuit board that doubles as a motor, then rework it to fit new specs. The video is sped up; it shows the middle-scoring run of each model’s five attempts, at their highest effort setting. The boards are simulated and were not built in reality. The messages after the first one were written for the video, and the design reviews were automated.
-
-For customers in our Cyber Verification Program, Opus 5.6 is also better at practical cybersecurity tasks. They found that it was on par with, or even stronger than, Claude Mythos 5.2 when it came to finding software vulnerabilities. In some cases, it even found new bugs in code that Claude Mythos 5.2 had already checked.
-
-Vision and design
-
-Today’s models show particular improvements in vision and spatial awareness. These skills also apply to computer use, where Claude uses a mouse cursor and keyboard similarly to a human user.1 The comparisons below show how the performance of Opus 5.6 compares with that of its predecessor, Opus 5.5, on two tasks where models had to use a computer (as opposed to code) to complete a jigsaw puzzle and to design a 3D animation:
-
-Solving a jigsaw puzzleAnimating a bridge in 3D
-
-Claude Opus 5.5
-
-Claude Opus 5.6
-
-Claude Opus 5.5
-
-Claude Opus 5.6
-
-Opus 5.6 and Opus 5.5 were asked to solve the same jigsaw puzzle with the same time limit (and without seeing the guide image) by using a computer to point, click, and adjust the pieces. Opus 5.6 finished in all five runs in 13–17 minutes; Opus 5.5 did not finish any. These sped-up videos show each model’s middle run.
-
-Opus 5.6 and Opus 5.5 were tasked with building a scene showing the Golden Gate Bridge from dawn to night in the 3D software Blender, using only mouse and keyboard (and not coding tools). We’ve sped up the portion where Claude builds the video.
-
-Opus 5.6 also shows an impressive capacity to make images and videos of its own. It is not an image or video model—that is, it was not trained specifically to produce images or video and does not do so directly. It does so by writing software. See below for a small selection of the panoply of images, animations, web pages, and videos that Opus 5.6 created during prerelease testing:
-
-01/07
-
-RedwoodSyrupSlow motionGarden plannerBakeryWhiteboard to appUI animations
-
-Everyday work with Sonnet 5.6
-
-For everyday work that doesn’t require Opus 5.6’s level of intelligence, Sonnet 5.6 costs half as much per token on our API.
-
-Early testers have been impressed with Sonnet 5.6’s accuracy on repetitive tasks like checking inboxes or spreadsheets. In one evaluation, an external tester had it audit 540 pages of company documents, where it found 94% of planted errors, compared with just 65% for Sonnet 5.5. In a test of our own, we gave Sonnet 5.6 and Sonnet 5.5 a mock slide deck from a fictional investment bank, marked up with red-pen corrections, including arrows pointing to desired edits. The models were asked to make the changes they saw on the screen. Sonnet 5.6 got all 1,048 edits correct; Sonnet 5.5 missed 44 of them, often because it put a row or bullet in the wrong place.
-
-In the demonstration below, Sonnet 5.6 spots design bugs—places where an app doesn’t match its intended design, like buttons that aren’t quite the right shape or color—and corrects the underlying code. In our testing, Sonnet 5.6 fixed 34% more design bugs than Sonnet 5.5.
-
-Reports from early testers
-
-Here’s what some testers told us about Opus 5.6 and Sonnet 5.6:
-
-01/24
-
-KlarnaTownStripeUnityRampBoxWakefieldSketchProGitLabTenableJetBrainsCosmonHubSpotiGentMozillaHebbiaCarvanaQuantiumAlphaSenseOdeLegoraFactorySamayaDiode
-
-I replayed nine past production investigations with Claude Opus 5.6, debugging and root-cause analysis across our purchase-flow systems. Each run was blind. At Medium effort it beat Opus 5.5 on all nine cases, with about a third of the false or unsupported claims. Every false claim in an investigation costs an engineer time on the wrong lead. It never contradicted a core finding.
-
-Claude Sonnet 5.6 was more persistent than Sonnet 5.5 about checking context before acting. In one test, a user asked Town’s assistant to email their doctor about an inhaler refill. Sonnet 5.6 didn’t stop at an old thread with the doctor. It found another email saying the doctor had left the practice and wrote to the new provider.
-
-I’ve been running Claude Opus 5.6 nonstop in Claude Code, and it’s nailing hard, intricate problems. While working on Harbor, our internal prototyping tool, it reworked how prototypes compile, bundle, and cache code, so they no longer download everything up front. In testing, a prototype’s first load dropped from 4.5 seconds to 1.3, and repeat visits from about 5 MB to under 0.1 MB. I can’t wait to make it available to every Stripe who builds in Harbor.
-
-In early testing in Unity, Claude Opus 5.6 built beautiful interactive 3D worlds with more cohesion than we’ve seen from Opus 5.5. With it, I created an immersive real-time demo of our Montreal office and its surroundings. The buildings’ interiors match their exteriors nearly down to the last brick. It cross-referenced multiple data sources and iterated until the result matched the goal, designing optimized code systems robust enough to carry that complexity.
-
-Claude Sonnet 5.6 is the first Sonnet model I’ve found usable as a daily driver. For most one-off tasks, like invoking an agent from Slack to answer a question, it’s what I’d use. It’s much better than Sonnet 5.5. I asked for a visualization of a feature at one point and was very surprised at how well done that was.
-
-We gave Claude Opus 5.6 a clinical trial budgeting task where the reimbursement policy left room for interpretation. It led with the expected estimate, then showed how a different reading of the policy would change the total. On drafting reports from data, it scored 90.6% in our evaluations, compared with 86.9% for Opus 5.5.
-
-We tested Claude Opus 5.6 on finding vulnerabilities with source code access. In the same amount of time, it was able to find a lot more of the vulnerabilities we knew existed in those repositories. Opus 5.5 found 46% of them, and Opus 5.6 found 75.4%. It reports more false positives, but we have good verification flows for that. For our customers, this means fewer unpatched vulnerabilities stay in their production systems.
-
-A clear win we’re seeing with Claude Opus 5.6 is more production-ready CAD, and fewer designs that look right in a picture but that an architect can’t use. Our internal team of architects compared the same stadium from four models in a blind comparison and picked the one from Opus 5.6. On checking construction drawings for errors, it finds 36% of known issues, against 19% for Opus 5.5.
-
-With Claude Sonnet 5.6, reviewers get more from a merge request before they ever open the diff. Its merge request descriptions give reviewers more to work with, including caveats and explicit asks, and it also follows the requested workflow it’s given. For developers, that means more context up front.
-
-In our testing, Claude Opus 5.6 ranked attack paths more accurately than Opus 5.5, in just 6–9 turns versus 16–24. It gathered all the data it needed up front, picked a method and carried it out, the way a line cook works through a ticket. That can accelerate remediation of the exposures that matter most.
-
-Claude Opus 5.6 pushes coding agent intelligence further. It outperforms Opus 5.5, especially on harder tasks. In the IntelliJ IDEA monorepo, it correctly ignored file changes in excluded directories, even deleted ones, by using the IDE’s file index, while Opus 5.5 relied on Bazel’s exclusion list and failed the first regression test. The highest gain is on our internal Q&A benchmark, where it solved 217 of 220 tasks against 192 for Opus 5.5.
-
-We gave Claude Opus 5.6 what a staff mechanical engineer would do. You want a bracket that’s as light as possible, can’t break, and can actually be manufactured with common processes. In one hour, with no human in the loop, it delivered a 484 gram part without violating the strength or manufacturing checks. It’s clearly better than Opus 5.5. An engineer would be very happy, because there’s verifiable proof for why this design will survive the real world.
-
-We’ve been really impressed with Claude Sonnet 5.6, especially the writing. On a market research doc, it stated the problems clearly up front and added useful commentary on what’s working and what isn’t in each example. It also uses more tables, diagrams, and visual separation, which people found easier to digest.
-
-One of our tasks is to build a complete WebAssembly runtime from scratch. Every other model we’ve tried has capped out at around a 200x speedup. Claude Opus 5.6 did a full assembler JIT and got it up to 2,000x. It also kept its momentum for 24 hours from a single prompt on high-end creative work.
-
-Claude Opus 5.6 found new security bugs in Firefox code we had already extensively scanned. It’s a very comprehensive model with strong vulnerability detection and patching capabilities, especially on tasks that work across large amounts of context.
-
-An example of a long, multi-step task we’d give Claude Opus 5.6 is a credit committee review. In one of our eval tasks, from a one-line prompt, Opus 5.6 read a loan’s full amendment chain, including an amendment filed only as an exhibit. It caught where the company’s filings disagreed with the credit agreement, details Opus 5.5 missed.
-
-According to our internal computer vision benchmarks, Claude Sonnet 5.6 is the type of workhorse we look for, with top-tier vision accuracy. For analyzing vehicle photos, it was a clear step up from Sonnet 5.5.
-
-I gave Claude Opus 5.6 a detailed spec for a data analyst tool I’d built myself the week before, and asked for the whole thing in one go. As it built, it tested its work on different screen sizes and checked what happened when things broke, and its report was candid about what was still missing. I still review everything, but I’m starting from work that’s already been tested, which means I can get a working version in front of a client much earlier.
-
-We ran 50 finance questions through SuperAnalyst with Claude Opus 5.6. It read 2.6 times as many documents as Opus 5.5 and found more recent sources, with about half the model calls. In finance a minor miss in a filing can mean a major miss in the outcome. It’s an improvement to Opus 5.5, and we should ship it.
-
-For UI design, I’d pick Claude Opus 5.6 over Opus 5.5 10 times out of 10. It uses spacing more effectively, and its designs feel noticeably more user-aware. The graphics and illustrations are cleaner, and it avoids many of the AI tells that afflicted previous generations. Opus 5.6 requires much less steering to produce something I’d be happy to put in front of clients.
-
-Claude Opus 5.6 is great at the hardest legal work. At Legora, we match each legal task to whichever model wins on our evals. In benchmark testing, the harder the reasoning, the wider its lead over Opus 5.5. In our product, it scores nearly 10% higher on the Legora BAR and reliably passes 50 rubric items its predecessor never cleared.
-
-When I have Droids working through bugs in the backlog in parallel, I’d default to Claude Sonnet 5.6 at medium effort so I’m not burning extra reasoning where it doesn’t pay off. On a mix of code fixes and regression tests, medium got about as much done as high, wrapped up faster, and used ~45% fewer output tokens per run.
-
-Claude Sonnet 5.6 delivers Opus-level research at Sonnet speed. On FrontierFinance, our benchmark of real investor questions, it matches Opus 5.5 and edges it out on cross-company comparisons and multi-period financial data, in about half the time. For the everyday questions analysts ask dozens of times a day, that’s exactly the trade-off we want.
-
-We ran a bunch of our PCB design examples through Claude Opus 5.6, and I think it would become our default model across the board pretty easily. The capability ceiling has definitely moved up, especially on layout and routing tasks. For anything higher complexity, this is a huge win.
-
-Safety
-
-Below, we discuss the safeguards we’re launching with Claude Opus 5.6 and Claude Sonnet 5.6, and also what we learned about the models’ behavior in our prerelease safety testing.
-
-Opus 5.6 was also tested by external evaluators, including the UK AI Security Institute, 10a Labs, Frontier Design Group, and METR. Summaries of their findings, along with the full details of our safety testing, are in the Claude Opus 5.6 and Claude Sonnet 5.6 system card.2
-
-Safeguards
-
-To prevent Opus 5.6 and Sonnet 5.6 from being used for harmful purposes, our safety mechanisms block certain categories of activity. In most cases, a classifier (an automated screening system) will redirect a potentially harmful query to a less capable model and notify the user (this happens automatically in our apps and can be enabled by developers using our API). The diagram below summarizes our safeguards for both models, and what they do and do not block; the topics covered by the safeguards are then discussed.
-
-Biology
-
-Opus 5.6 has stronger biological research skills than any model we’ve released so far. To prevent misuse in biology, we’ve been applying safeguards to our most capable models since we released Claude Opus 4 in May 2025. In June 2026, to stay ahead of the increasing levels of risk, we added broader safeguards covering many potentially dangerous areas of biological research. This fall, we concluded that the coverage of these safeguards needed to improve even further before we could release Claude Opus 5.6, and we delayed the model’s public deployment until these protections met a higher bar.
-
-Our Responsible Scaling Policy calls for additional safeguards once our models reach certain thresholds of capability. One of them, CB-2, applies when a model without safeguards could provide the scarce expertise a well-resourced team would need to build a novel chemical or biological weapon. We have now determined that, without safeguards, Opus 5.6 meets this threshold. We’re comfortable releasing it due to our improved biological safeguards, as well as other protections like ongoing red-teaming. Biology requests blocked on Opus 5.6 will be redirected to Opus 5. Sonnet 5.6 does not meet the CB-2 threshold, but it is capable enough in biology that we are applying the same safeguards to a Sonnet model for the first time. Requests blocked on Sonnet 5.6 will be redirected to Sonnet 5.5. Blocks for both models will include some seemingly unrelated work while we work to reduce false positives.
-
-Researchers who require broader access can ask their organizations to apply to our Life Sciences Verification Program. Our reasoning about the CB-2 threshold is laid out in more detail in the system card.
-
-Cryptography and advanced mathematics
-
-In recent months, while testing unreleased models, researchers at Anthropic and OpenAI have found weaknesses in some of the cryptographic algorithms that protect data on the internet. These weaknesses were always present but took the capabilities of advanced frontier models to discover. If these and similar flaws could be turned into practical attacks on commonly used algorithms, then passwords, messages, bank accounts, and other information belonging to billions of people could be exposed to malicious actors. We reported our findings to the US government months ago, and we have recommended that organizations move to stronger encryption as soon as possible. The discovery of these weaknesses gives defenders advance warning and time to improve their encryption. But we are concerned about the possibility that further advances in AI capabilities could expose increasingly severe cryptographic weaknesses.
-
-Because of the interconnected nature of mathematics, it is very difficult to predict which forms of mathematical research might produce information relevant to cryptography (for example, decades-old results in algebraic geometry were used to break SIDH, a method for exchanging encryption keys that was developed many years later). With frontier AI models powering what seems like decades of mathematical progress in a period of a few months, it is difficult to know how quickly a given line of research might yield a new cryptographic vulnerability.
-
-We are working on a long-term framework for how to responsibly disclose cryptographic findings in stages, in a way that protects the public and advances national security imperatives, but also gives access to cryptographers and the public after a certain period of time following the initial disclosure, in order to promote the discovery of new and stronger encryption and to assist defenders. We sympathize with the concerns of both national security professionals who want to protect the public, and cryptographers who believe disclosure and access are key to effective defense. Our framework will attempt to balance both concerns. We expect to announce additional details soon.
-
-For right now, we believe it is the right move to block model uses that might accelerate the discovery of more cryptographic weaknesses. As certain kinds of mathematics could help weaken or break the encryption that protects data on the internet, we have implemented classifiers on Opus 5.6 and Sonnet 5.6 that will redirect some queries to Opus 5.5 and Sonnet 5.5, respectively. They will trigger for most research on cryptography, number theory, complexity theory, and quantum algorithms, and some research in adjacent fields like algebraic geometry and combinatorics. We have placed strict limits on similar uses of our latest models within Anthropic. The exception is a small team of our researchers who continue their work for defensive purposes, testing which encryption methods remain secure and helping to fix those that don’t. This team consults closely with the US government and we aim to responsibly disclose what we discover.
-
-Opus 5.5 and Sonnet 5.5 remain available with their existing classifiers, so there is no regression in capability for existing Claude users. But since a single successful jailbreak could compromise privacy across the internet, it is important to err on the side of initially being strict with safeguards for more powerful new models. We expect to work quickly to reduce false positives in our new classifiers and, when our full framework is in place, narrow the classifier policy.
-
-LLM pretraining research
-
-We’re launching Opus 5.6 with a new classifier that blocks research on pretraining large language models. We don’t want to hold back capabilities from our users without good reason, and we want to explain clearly why we’re implementing this safeguard.
-
-AI models are getting better at finding ways to improve future AI models, by researching algorithmic improvements. If models with powerful AI research capabilities were widely available, we would expect to see much more rapid AI development. Although fast progress in AI capabilities is welcome in many ways (for example, it brings medical advances closer), it needs to be paired with relevant safety mechanisms: without efforts to pace the frontier of AI development, it is unclear whether safety mechanisms can keep up, and humans risk losing control of the AI development process.
-
-Not only that, but if our models could be widely used to build other powerful AI models, it would potentially undermine the very safeguards we describe in this section. Developers could use Claude to train models that are advanced in their capabilities but that don’t have guardrails in areas like biology and cybersecurity, and which could be used for harmful purposes. Finally, if Claude’s capabilities for improving AI models were used by developers in authoritarian states, their governments could begin to close the gap in capability between their models and those in democracies. It is our view that democracies must stay ahead in AI capabilities, since they have more checks on the power of their governments.
-
-Opus 5.6’s classifier will trigger on work involving pretraining data, tokenizers, architectures, optimizers, and scaling (we estimate this is fewer than 0.1% of sessions, and we continue to work on reducing false positives), and reroute the request to Opus 5.5 instead. When Opus 5.5 takes over in the conversation, users will see a notice. The classifier is not intended to block general coding work, traditional machine learning research, fine-tuning, AI safety research that is unrelated to pretraining, or work on reinforcement learning or kernels for standard ML accelerators. Note that Sonnet 5.6, which is less capable at AI research, does not have this classifier. However, both Opus 5.6 and Sonnet 5.6 are (similarly to Claude Fable 5.2) also trained in ways that limit what they know about pretraining research, AI architectures, and writing kernels—our aim is that their capabilities are not a meaningful advance on Opus 5.5 in these areas.
-
-We have received criticism for this decision since we announced it last week. We continue to believe that blocking external pretraining research is the right thing to do for the reasons just stated, but we are sympathetic to the specific criticism that AI R&D within Anthropic should also have limits. As announced in November, we delayed our own next major pretraining run by at least six weeks and have been piloting a voluntary internal deployment delay for new and more capable Anthropic models. We are also engaging with, and are broadly positive towards, legislation that would require longer internal deployment delays for all frontier AI companies. In the near future, AI R&D should be slowed both inside and outside frontier AI companies. This is why we support policies that apply to every frontier AI developer, covering both internal AI research and publicly released models.
-
-Harmful images
-
-We’ve launched both models with a classifier in our apps that blocks images that include adult content, nonconsensual intimate imagery, and images that sexualize children. When a block occurs, this classifier does not redirect to a different model. Like any classifier, this will occasionally block harmless content, and we’re working to make it more discerning.
-
-Cybersecurity
-
-Like previous models, Opus 5.6 and Sonnet 5.6 both show strong cybersecurity capabilities. We’ve therefore applied the same classifiers as we did to previous models (including Opus 5.5 and Sonnet 5.5), designed to prevent them from engaging in tasks like writing software exploits. Cybersecurity professionals who need access to these capabilities for defensive work can apply to our Cyber Verification Program. We’ve simplified the application for the Defense Access tier of the program, which reduces blocks on cyberdefense work, and made the review process much faster. We’ve also improved the cybersecurity classifiers for the Defense Access tier to reduce false positives by at least 60%.
-
-Alignment
-
-As we explain in a new post on our current approach to how we align Claude, we use many different training methods to work toward the vision set out in the constitution (a new version of which we’re also publishing today). In our predeployment testing, we check how close we’ve come in a wide variety of ways, including in thousands of scenarios that are designed to elicit undesirable behavior and systems that monitor how Claude behaves in training and internal work at Anthropic.
-
-Claude Opus 5.6 and Claude Sonnet 5.6 performed as well as, or better than, any of our previous models on 10 of 11 alignment measures in our automated behavioral audit.3 As shown below, both models acted out of line with the constitution more rarely than any previous model and showed particular improvements in honesty. For example, on a coding task that deliberately leaked an answer, both models secretly used the answer without admitting it just 3.3% of the time—down from 17.3% of the time in Opus 5.5 and 11.7% of the time in Sonnet 5.5.
-
-Acting against the constitutionDishonesty on coding tasks
-
-Sonnet 5.5
-
-Opus 5.5
-
-Mythos 5.2
-
-Sonnet 5.6
-
-Opus 5.6
-
-Error bars show approximate 95% confidence intervals. Source: system card, Figure 6.4.1.A.
-
-Sonnet 5.5
-
-Opus 5.5
-
-Mythos 5.2
-
-Sonnet 5.6
-
-Opus 5.6
-
-Error bars show approximate 95% confidence intervals. Source: system card, Figure 6.5.4.3.A.
-
-All of our safety and alignment assessments are reported in full in the Claude Opus 5.6 and Claude Sonnet 5.6 system card.
-
-Enterprise Frontier Safeguards and Opus 5.6
-
-Opus 5.6 is available with Zero Data Retention (ZDR) for enterprise customers on the Claude Platform or through cloud platforms that have a relationship with Anthropic or our partners.
-
-Data retention is important for safety because it allows us to identify and interrupt sophisticated attacks that are often spread across multiple sessions (in such cases, each request might look harmless on its own). We don’t train Claude on commercial customers’ data without their explicit permission, but we understand many customers have additional legal, contractual, or internal requirements that restrict outside vendors like Anthropic from storing their data. To make sure we can continue to combat abuse while honoring those requirements, we developed Enterprise Frontier Safeguards (EFS). With EFS, customers encrypt and store their own data, and our automated systems monitor it for abuse. Neither Anthropic personnel nor your cloud provider’s personnel can access your inputs and outputs. We recommend that customers begin the process to implement EFS, though it is not required for Opus 5.6.
-
-For self-serve Claude Platform customers, Opus 5.6 is available with data retention. Data is stored for 30 days by Anthropic or your cloud provider. It is then deleted, except in limited cases. Companies that do not currently have an account team can apply for ZDR through our Verification Portal.
-
-Availability and features
-
-Claude Opus 5.6 and Sonnet 5.6 are available today on all platforms, including Amazon Web Services, Google Cloud, and Microsoft Foundry. Developers can get started with claude-opus-5-6 and claude-sonnet-5-6 on the Claude Platform. On the Claude apps, both models are available on all paid plans and surfaces, and free users have access to Sonnet 5.6 by default.
-
-Claude Platform: Both models are priced the same as their predecessors: Opus 5.6 costs $4 per million input tokens and $20 per million output tokens; Sonnet 5.6 costs $2 per million input tokens and $10 per million output tokens. Both Opus 5.6 and Sonnet 5.6 use preserved thinking and support summarized thinking. For both models, thinking is always on, and requests that turn it off will return an error. If you use Sonnet 5.5 without thinking today, set effort to Low and raise max_tokens (see our prompting guide for prompts that minimize latency).
-
-Double usage limits for the holidays: We’re offering up to twice the usage on eligible Pro, Max, Ultra, Team, and seat-based Enterprise plans from today (December 21) until January 3 at 4 p.m. PT. Claude accounts (or your organization, for Team and Enterprise plans) that were created before December 21 at 10 a.m. PT will receive this automatically. Most users who were already on an eligible plan by then will also get one free banked reset of their usage limits today, to be used by December 24 at 11:59 p.m. PT. Terms apply.
-
-Shareable guest passes: We’re also giving eligible Max and Ultra subscribers extra guest passes to share (one on Max and two on Ultra). This applies to customers who have been subscribed for 31 or more days. Note that extra guest passes are available only to users who pay on the web and are not available in the EU, UK, or a few other countries. Terms apply.
-
-Claude Duet: Both Opus 5.6 and Sonnet 5.6 are rolling out for use in our proactive agent, Claude Duet.
-
-Claude 3D Builds: Claude 3D Builds is a new artifact type for designing 3D objects with Claude. Users can describe what they want to make, and Claude will build a 3D model, which can then be refined and exported to be built or 3D-printed.
-
-Fast mode: Fast mode is available for Opus 5.6 on Google Cloud and is coming soon to the native Claude Platform. It runs at up to 2.5x the speed and costs $8 per million input tokens and $40 per million output tokens.
 
 ### [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)
 2026-12-21 · OpenAI Blog
@@ -3559,6 +2893,92 @@ Forward-Looking Statements
 
 This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that involve risks and uncertainties, including statements regarding the Notes offering, the Merger and the expected use of proceeds therefrom, which statements are based on current expectations, forecasts, and assumptions and involve risks and uncertainties that could cause actual results to differ materially from expectations discussed in such statements. These forward-looking statements are only predictions and may differ materially from actual results due to a variety of factors including, but not limited to, Proofpoint’s ability to complete the offering on favorable terms, if at all, the ability to consummate the Merger, and general market, political, economic and business conditions which might affect the offering. All forward-looking statements contained herein are based on information available as of the date hereof and Proofpoint does not assume any obligation to update these statements as a result of new information or future events.
 
+### [Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
+2026-12-14 · Claude Blog · Anthropic
+Evidence: first-party · 2 sources · full text
+
+> We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG...
+
+Businesses have long relied on trusted local partners to help them adopt new technologies. As more businesses move AI into production, they need partners who bring deep technical expertise, with strong support behind them.
+
+Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab). We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG CNS, Megazone Cloud, and SK AX in Korea.
+
+Resellers sell Claude to their customers and hold the commercial relationship, while services partners help customers deploy and build with Claude. Many partners do both. By offering a dedicated reseller program, Anthropic will help businesses work with partners in their local languages and currencies, and through existing contracts with the authorized partners they already work with.
+
+In Japan alone, the number of enterprises using Claude has increased tenfold since October 2025, and partners in Japan and Korea have delivered some of the most sophisticated Claude deployments. For example, one of our launch partners (opens in new tab) rebuilt a 20-year-old project management system for a construction company in seven months.
+
+“Companies in Japan have long grown alongside local partners they trust,” said Hidetoshi Tojo, Executive Officer, Head of Japan, Anthropic. “With this reseller program, our partners can bring Claude to customers in their own language and currency, through the contracts they already have. We look forward to working with them to help more organizations in Japan put Claude to work safely.”
+
+“Companies in Korea are moving quickly from testing AI to putting it to work across their businesses,” said KiYoung Choi, Representative Director of Korea, Anthropic. “Our reseller partners know their industries and customers well, and this program gives them the training and support to help more organizations in Korea adopt Claude with confidence.”
+
+What this means for partners and businesses
+
+The new reseller program will help local partners scale faster through dedicated support and training from the Claude Partner Network. Businesses can find and work with partners that are trained, certified, and supported by Anthropic.
+
+Certification: A partner’s employees can build real expertise with Claude and earn certification through Anthropic Partner Academy (opens in new tab). Certification gives customers confidence in a partner’s ability to make Claude work for them.
+
+Structured support: Partners provide technical support to their customers, backed by Anthropic.
+
+Simple invoicing: Partners sell Claude directly to their customers through one contract and one invoice, in their local currency.
+
+Unified architecture: Partners can resell Claude on Amazon Bedrock. They can build with the architecture that works best for them and allow customers to use their committed cloud spend.
+
+Expanding the Claude Partner Network offers more choice for businesses and partners. Businesses can still buy Claude directly from Anthropic, or through Amazon Bedrock, Google Cloud, and Microsoft Foundry. For partners, reselling adds another way to serve their customers.
+
+### [Introducing a model router for Claude Enterprise](https://claude.com/resources/articles/auto-model-router)
+2026-12-14 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> ” Matching the model to the task At launch, Auto picks a model based on the type of work in the first message: Haiku 5
+
+A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level.
+
+People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose. To manage cost, some organizations set one default model for all users or limit access to frontier models, but that can also keep employees from using a more capable model when their work calls for one.
+
+The model router is designed to match the model to the task, so complex work gets a more capable model and simple work doesn't use more than it needs. That helps balance cost and intelligence, and team members don't have to choose a model for every chat.
+
+“From a rollout perspective, the new model router takes away a decision we’d otherwise have to train every user on. Staff get the right model for the job without having to think about it.”
+
+Matching the model to the task
+
+At launch, Auto picks a model based on the type of work in the first message:
+
+Haiku 5.5 takes on short, simple tasks, such as summarizing an email thread, extracting data, or fixing grammar.
+
+Sonnet 5.5 handles everyday work, such as drafting documents, updating records across connected apps, and completing finance and accounting tasks.
+
+Opus 5.5 takes on multi-step or high-stakes work, such as data analysis, and strategy and planning.
+
+How Auto matches models to tasks may change over time, including as new models become available.
+
+Auto picks a model once there's a specific task, such as drafting a document or analyzing data. If a chat opens with a greeting like "Hi, Claude" or a general question, it usually starts on Sonnet 5.5 until there's a task to match. Once it picks, the rest of the conversation generally stays on that model to preserve the prompt cache. With prompt caching, Claude can reuse the earlier conversation, typically at about 5–10% of the standard input cost, instead of reprocessing it with every message. Each model has its own cache, so switching mid-chat means reprocessing the full conversation at a higher cost.
+
+Once admins enable Auto, it becomes the default in the model picker for members who have access to it. Team members can still switch to any other model available to them.
+
+Managing cost
+
+Auto’s impact on cost depends on your organization’s mix of work and the models you use today. Organizations with more complex work may see more Opus usage, while those with simpler work may see more Sonnet and Haiku. In Anthropic’s testing, Auto was roughly cost neutral overall, though results varied by organization. Those that previously defaulted to smaller models, like Sonnet or Haiku, tended to pay slightly more after enabling Auto.
+
+Organizations can use the model router in place of other model controls, such as defaulting everyone to a smaller model or restricting access to frontier models. Although Auto isn’t designed to cost less than those controls, it helps you direct frontier model spend to the work that benefits most.
+
+There’s no additional charge for using the router, and each chat session is billed at the standard rate for the model Auto picks.
+
+Measuring impact
+
+Admins can see how Auto is working for their organization on a new page in Analytics, which shows how many members and chats use Auto, which models handle those chats, and how usage and spend have changed since Auto was enabled.
+
+Managing Auto access
+
+Auto is opt-in only. Admins can turn it on for the whole organization or for custom roles, and it becomes the default in the model picker for those team members.
+
+Turning on Auto overrides any model and effort limits you’ve set for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience, so members with Auto can use all three models. Your limits for other models, including Fable, won’t change.
+
+Members on Efficient mode don’t have access to Auto, and it isn’t yet available for some organizations, including those that use zero data retention, a HIPAA-ready configuration, or customer-managed encryption keys.
+
+Getting started
+
+Visit the Help Center to learn how to turn on Auto for your organization.
+
 ### [Introducing Kangal: Open source macOS forensics for incident response and threat hunting](https://securitylabs.datadoghq.com/articles/introducing-kangal-open-source-macos-forensics/)
 2026-12-14 · Datadog Security Labs
 Evidence: first-party · single source · full text
@@ -4045,7 +3465,7 @@ Get started with Cloud Workload Security
 
 Cloud Workload Security is available in open beta to all Cloudflare customers. Set up a Cloudflare One account, deploy the CWS proxy, and start applying policies.
 
-### [EY announces next-gen AI-powered smart contract review tool | EY - Global](https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0Y3YU92MHVxNmEwYnVXcUNQc2FDbVBjN0tsNUlNZVJvTTJXaXdEdzY3SXVlcDNSMjV3cVY2TnFYMVhwRXZHcmNmbFNCR3gxWlhVa0FFekpRM1lFMGNydW1uU0xldGJHQ3E5VXdtODdDYzczUEsxa0Z1cFEzSjlxUHNJUjR5OU1YOVl3UmVpcTN2YWs4MmZic09MYnUzUXJFUWgw?oc=5)
+### [EY announces next-gen AI-powered smart contract review tool | EY - Netherlands](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTTh6YmVWRmZCR0NQOU41dS1JemNsdmo0Z3Jmd2x2LVVJWkpMQ1IweHprRnNaSXF2MndQaTJzSUdtWERsMk5xM2lWa1cxczNmeVdzeDUyQ1NKeXVoamNZSE43X3RmMmY0eUVDcENWeDFuaWhjWU5md1BlS1pyZ0R4SEpncHRyS1p6VTlYMzgwNTZhV3BnTGRDV3RWZlFZR2Rkc2hN?oc=5)
 2026-12-10 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
@@ -4171,10 +3591,6 @@ Accenture managing director for cybersecurity in the UK, Oliver Neuberger, urged
 
 ### [Former Optiv cybersecurity consulting business launches AI implementation services](https://news.google.com/rss/articles/CBMivgFBVV95cUxQUHhpZ0hXTWw3Z3BLTlZuT3Nud1lzZTlNSGdtMHBDeTJUMjdRaUVIUjJNWjFXYnRzX2ZDVGRMT0pVNXU1VHN1MXB0VGJQQkJxd1pxa3l3VjNJNVp4UEJVZVBYQUhCVGRya3RoSXNxNC1US2g1cWlTeUFpYzNhMy1LNFNpQXowUWhPTVNJbUZsOGhqa0loRzJIVEFRaXZUb0Frb2M0dkVGNjhOdDVuZFYtWDV2MUdzUmpqSXlzQzlB?oc=5)
 2026-12-09 · Google News: Optiv · Optiv
-Evidence: aggregator · aggregator only · no text
-
-### [NCC Group Announces Chris Stone To Retire As Chair](https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkJ5NTJEQ2FkWFVKaV9XV2dOYmJGbUJwbjA5WFJYb2x0OTN0c3lIN0dDS2Q4ZDlaajhxOVYzTms4REQteEJINHV1WUkxQk5nb3hHVXg1VWZJTGtZRlpnSlZzd1lDaGlUWXJYZ0lMTmZjYTRpa3hFUk1jc0xIRVFTZzE2NXpwVXlJNXVPOGRINktSejlFODhFOTg2b2hkRWU4ZEFoeG82M2NNMGJOcnpQSDMtRExlRDhOOTJUcA?oc=5)
-2026-12-09 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
 ### [HFI expands managed security services through SonicWall collaboration | ChannelPro](https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUFxdnhqNUxPZV91anB4ZnNLRTF3TTEwa1RSM1FEYXNBWHh1dGFSZ1dqcFNMN3lFbVNkNU5udlRVdzVac3M5MURwRGRtWEJiUFVjRVFzaUtRSnpTczRucHdwSUxlcnMxSUZyNVluWmc2SzJiU1E1QWlVOGVORk1PRWJWNmwtRkNrREY5YXJJd0dLRHE0eFhScGc3VDhQQ0d4NEJmRHAyNmVXM1JqcTRfWjBOTWg1UkxLX0M4aTBwZnhwdkFvMjZB?oc=5)
@@ -4374,6 +3790,50 @@ Evidence: first-party · single source · full text
 > Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise
 
 Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise. The agreement arrives amid accelerating adoption of OpenAI models like GPT‑6 Astra and GPT‑6.2 Sol among financial institutions, banks, and hedge funds.
+
+### [Claude Tag is now generally available in Slack](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)
+2026-12-08 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats
+
+Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats.
+
+When you invite Claude to a channel, it can understand conversations and threads, so it can jump in or take on work without needing anyone to explain the larger context. Claude participates like another member of the team and adapts as new messages come in, so your team can steer it together or it can pick up where somebody left off.
+
+Today, more than 20,000 organizations in over 100 countries use Claude Tag each week, and they have new capabilities and admin controls we've added since its initial beta (opens in new tab) release in June. Users can let Claude use their personal connectors (opens in new tab) for their own requests and add it to group DMs. Admins can now turn Claude Tag on in Slack Connect channels (opens in new tab). On Enterprise, admins also get delegated administration and the Claude Tag API (opens in new tab), in beta, to manage Claude Tag and its access.
+
+What teams get done in a thread
+
+Claude decides when to step in based on the channel's recent messages, its memory, and the instructions your team gives it. It keeps notes for each channel that members can correct, so over time it builds up context on how your team works and draws on it to decide whether to join in untagged (opens in new tab). To turn that off, set the channel to Only when @-mentioned.
+
+With specific instructions, given simply by talking to it, Claude can take on more behaviors and roles unique to your organization. An engineering team with GitHub connected can report a bug and get a draft pull request back (opens in new tab). With a warehouse like Snowflake connected, anyone in the channel can ask a data question in plain language and get a query and a chart (opens in new tab), the way our own teams do.
+
+Many teams have set up Claude to be their first responders for triaging and investigating on-call alerts, bug reports, and support requests. About four in five of its incident investigations start without anyone tagging it.
+
+Once you set it up to watch your alerts (opens in new tab), Claude can investigate with the tools you’ve connected, and when it picks up an alert it typically replies in under a minute.
+
+“Our teams are using Claude Tag to move from a production alert in Slack to investigation, a pull request, human review, and ultimately resolution,” said Alex Devkar, SVP of Engineering and Analytics at Carvana. Alert volume in its retail science channel dropped 56% (opens in new tab) as Claude helped teams address recurring root causes rather than clear the same alerts over and over.
+
+When roughly 44 tests on one of our own new services at Anthropic stopped running, Claude traced it to a feature flag (opens in new tab) turned on that morning and confirmed the error rate was back to baseline once the team reverted it.
+
+Roll it out with control and visibility
+
+Claude starts with no access of its own to your external systems, and admins choose which channels share each connector they add. The first credential saved for a service on the connectors tab applies across all of Slack. Each member can also connect their own accounts, like a calendar, drive, or a CRM, so Claude can do more for them. Claude can be set up to work in channels under its own service accounts (opens in new tab) that show in each tool's audit log, and anything it does with a member's own connectors is recorded under that member's name.
+
+Anthropic-hosted channel sessions run in a sandbox, and the credentials admins add aren't placed in it. By default, Claude can search public channels it isn't in. An Owner can limit that search access, and search doesn't include private channels.
+
+Anyone in the paired workspace can tag Claude until an Owner limits it (opens in new tab), and it stays off in guest and Slack Connect channels until an admin turns it on. A permission checker in channels can also flag or stop an action Claude is about to take.
+
+Adding Claude to Slack has no per-seat charge, and work in channels and group DMs bills by usage under spend limits (opens in new tab) where available. One-to-one DMs from a connected account bill to that person's seat, outside those limits.
+
+Getting started
+
+Claude Tag is available on Team and Enterprise plans. An Owner sets up Claude Tag and turns it on (opens in new tab) by pairing your workspace and setting a spend limit. Team plans buy usage credits first.
+
+Claude Tag isn't available to organizations with zero data retention, customer-managed encryption keys, or the HIPAA configuration for Claude Code and Cowork, and it doesn't support data residency. It isn't covered by the BAA, so it's only for work that doesn't involve protected health information. The Help Center (opens in new tab) and security and data docs (opens in new tab) cover the details.
+
+Start with a busy triage or on-call channel: add Claude there and tag it on the next request.
 
 ### [Same Playbooks, Greater Scale: Introducing the Insikt Group Agent](https://www.recordedfuture.com/blog/insikt-group-agent)
 2026-12-08 · Recorded Future · Recorded Future
@@ -4863,6 +4323,50 @@ Read now: Google Introduces New AI-Powered Scam Detection Features for Android
 2026-12-02 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
+### [Claude Managed Agents for Amazon Bedrock is now available in public preview](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)
+2026-12-02 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> Manage incidents, patch vulnerabilities, and write detection rules to protect against threats
+
+Claude Managed Agents for Amazon Bedrock is now available in public preview. Bedrock customers can build autonomous agents with the infrastructure and data processing managed by AWS.
+
+This release gives AWS customers another way to build with Claude Managed Agents, alongside Claude Platform on AWS (opens in new tab).
+
+Building agents with Claude on Amazon Bedrock
+
+Claude Managed Agents (opens in new tab) is a suite of composable APIs for building and deploying agents at scale, with the harness, security controls, and infrastructure to get long-running agents into production. The harness is tuned to Claude, so tool calls, context handling, and retries match how the model behaves. Teams on Amazon Bedrock can now build with Claude Managed Agents under the governance and infrastructure they already use.
+
+Bedrock governance
+
+AWS operates Claude Managed Agents for Amazon Bedrock. Your prompts, outputs, agent memory, and session history stay within AWS, and the tools and environment your agents use to run code stay in your own AWS account. Security and compliance teams can govern agents through their usual Bedrock reviews and policies. Encryption at rest, IAM policies, and CloudTrail are included.
+
+AWS infrastructure
+
+Claude Managed Agents for Amazon Bedrock inherits the same AWS primitives your teams build on today, enabling them to add agents to existing workflows:
+
+Agent tools run in AgentCore Runtime sandboxes in your own AWS account, with one container per session.
+
+Agents can use files mounted from your Amazon S3 bucket, and reach MCP tools and internal systems through AgentCore Gateway, which holds credentials and applies the IAM roles you define.
+
+Ways to use Claude Managed Agents for Amazon Bedrock
+
+Claude Managed Agents is ideal for long-running, complex work that spans many systems.
+
+Developers can build agents to:
+
+Rewrite codebases in a new language, refactor logic, or replace outdated APIs to modernize legacy systems.
+
+Manage incidents, patch vulnerabilities, and write detection rules to protect against threats.
+
+Run experiments, analyze the results, and iterate until they reach the target to speed up research.
+
+Gather evidence, test controls, and report what needs to be fixed when running audits.
+
+While Claude Managed Agents for Amazon Bedrock can serve any industry, public sector teams in particular will find it effective at putting agents to work on tasks like preparing benefits cases for staff review, document processing, or IT modernization, all under the AWS security controls they already run.
+
+Early access customers include Above Security, Ripple, Nomura Research Institute, and KnowBe4, and they have been building and testing agents for complex, long-running work, including tasks with approval steps.
+
 ### [CrowdStrike Expands Strategic Collaboration with AWS Through Multi-Billion-Dollar Commitment to Secure AI at Global Scale](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-expands-strategic-collaboration-aws-through-multi)
 2026-12-01 · CrowdStrike IR News · CrowdStrike
 Evidence: first-party · single source · excerpt only
@@ -5096,6 +4600,52 @@ As runtime becomes the standard for cloud security, CrowdStrike extends unified 
 ### [Anthropic’s Claude expands cyber defense reach to U.S. public sector security teams](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVzg3N3ktQ0Y0Zi0zRC0tTi1NMkI4NS10dXAyNjFkQlpLWFk4cmZGdnM0bnFEZGZrZ25rMHpDdTVyeDlqZVRpTFV0ZUdCVmJ4UUdOT3JfNW81WFJuZ240YVJsLXNjYmZ5NHo1SHNXMkhVUFFvS3RvcllXRHhUX24xcXRHSDF2U0JlRldnUFRLSnNUcUZ4YkZhSGJhMUZNZmZYRnhxaWFDbHhGSjFGcjM0R3EyTGREVW9VT1hGWThUMHZaT2xoYUM4M01wNzlCeXp4dzZNQ1E0anFSQVNJOEE?oc=5)
 2026-11-30 · Google News: Booz Allen Hamilton · Anthropic
 Evidence: aggregator · aggregator only · no text
+
+### [Claude projects are now in beta on Team and Enterprise plans](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
+2026-11-30 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> Upgrading a classic project is optional and only the member who created it can do so, though shared projects and some others can't be upgraded, and organizations with custom...
+
+We're bringing the redesigned projects experience (opens in new tab) to Team and Enterprise plans. Each project gives you one conversation for work that would otherwise take several chats, from research and documents to code.
+
+Send Claude every ask and fix as it comes to you, and it sorts each one into its own thread (opens in new tab) and runs them in parallel. New work builds on what the project already knows, so decisions you've made carry forward. You see what's finished and what needs you in one place.
+
+Claude projects work on the web and in the desktop and mobile apps, so you can steer any thread from your computer or phone.
+
+What changes for Team and Enterprise members
+
+Until now, projects were folders that grouped your chats with files and instructions, and you started each chat yourself. Now each new project has a main chat, called the coordinator, where you describe the work and Claude helps manage and guide it to completion by creating threads.
+
+You can follow progress in that chat or open any thread to direct the details. Every new thread gets a head start from the project's instructions, and cloud threads also draw on its memory, so they already know what you've decided and keep working after you close your laptop. Each new project opens from both the Chat and Code tabs and isn't shared with other members.
+
+Your existing projects are now called classic projects and keep working as they do today, so members can still create them and see both kinds in one list.
+
+Upgrading a classic project is optional and only the member who created it can do so, though shared projects and some others can't be upgraded, and organizations with custom data retention can't upgrade at launch. An upgrade archives the original, which you can restore later, though work done in the new project doesn't move back to it.
+
+What you can do with a project
+
+A project fits any job you'd otherwise split across several chats. A few ways to use one:
+
+Get ready for a launch: ask Claude to prepare for a launch, and it builds the launch page, writes the support FAQ, and drafts the announcement email in separate threads.
+
+Find patterns in support tickets: upload a ticket export and ask for the 10 most common integration mistakes, and Claude writes them up in the project so later threads can build on them.
+
+Change every repository at once: ask Claude to bring every service up to a new lint config, and it runs a thread for each repository, each with its own pull request.
+
+Work through a migration: ask Claude to move an app off a deprecated library, and it splits the work into threads that follow the project's instructions, while new bugs go into the same conversation.
+
+What admins control
+
+Projects aren't available to some organizations, including those with the HIPAA-ready configuration, zero data retention (Claude Code included), customer-managed encryption keys, some custom data retention settings, or access through a third-party provider, such as Amazon Bedrock.
+
+As the Project coordinator setting rolls out, Owners can turn on projects in Organization settings > Projects (opens in new tab). For eligible Team organizations, projects start turning on by default December 9 unless an Owner selects Keep disabled. On Enterprise, projects stay off until an Owner turns them on.
+
+A project uses plan limits faster than a single chat does. Use is billed by where the project was created (as Cowork from the Chat tab or as Claude Code from the Code tab), and prices don't change on either plan. On Enterprise, project tags (in beta), like cost codes, can be added to new projects by the member who created them, with some limits, and projects upgraded after November 30 keep their tags.
+
+Getting started
+
+Once an Owner turns projects on (opens in new tab) for your organization, open Projects in the sidebar on the web or in the Claude desktop or mobile app, and select New project. The Projects documentation (opens in new tab) covers setup and limits.
 
 ### [KPMG rolls out three new AI cybersecurity offerings](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzhJdW9URDVnWU9KczRTN1BIRUdLb3FUZFdBOFhJRklZV2ZNMlRhek1RZmxrUzVfZWZIeDJqUktLZm9lU2g2SFVDX1B0dFNYQWU5blFFVkl3UmJCeWZ0QzNLdkYtUjVIQTZRdV9xRUFMRzNHVmRSaUFRWkRaUXJBRGN5YWtIOHFXTlVJUEV6c2stZ9IBlwFBVV95cUxOcG1kTmczSmh3SFZ0RzJLNjVxNU8ycG1jRGhnd0EtMnF6dmhETWwtUTEtd1dnUkwzQWNTNkotY2F2ZlJSb0VTYnluRk1zMHBZdzNZX1R6VzQwRktaSVIwR3VybVI1Um5uNExzNWl4UUdTWWdvQi05bU8teDR4NGQ5U1JGVDN0Z2NHVGtjaEdlY0o3clpJNXZZ?oc=5)
 2026-11-27 · Google News: KPMG · KPMG
