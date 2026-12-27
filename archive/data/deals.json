@@ -1,7 +1,27 @@
 {
- "generated": "2026-12-27T01:28:31+00:00",
- "count": 24,
+ "generated": "2026-12-27T13:03:57+00:00",
+ "count": 25,
  "deals": [
+  {
+   "id": "1b3d0c921b",
+   "article_id": "4d0767b572c9",
+   "title": "Transmit Security Acquires RainGuard AI to Combat Autonomous Threats",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYlV0cXpYUEhPU2NrOHhTSnllRUlmNmE0aDhnQnMyVDNzcm5ueDN6NXFsZERUUFBIMm9XYjRGVlVfdTRvTW5GV0tGOC1pWm5wUmQ0OVpkSnpWR0h5Rk1UN19fMnN0OEs4UFQzTE8yRmFibjA2SV9NQXpHbllNZmt6Y3h0eUFfREVBTW45T25JeTF6VW03Z2tYSW5yOTdhMk0?oc=5",
+   "date": "2026-12-25T07:44:45+00:00",
+   "acquirer": "Transmit Security",
+   "target": "RainGuard AI",
+   "deal_type": "acquisition",
+   "deal_status": "announced",
+   "disclosed_value": "",
+   "value_usd": 0,
+   "capability_overlap": [],
+   "consolidation_theme": "Other / unclassified",
+   "acquirer_tracked": "",
+   "target_tracked": "",
+   "tracked": false,
+   "security_relevant": true,
+   "sources": 1
+  },
   {
    "id": "1134aecd88",
    "article_id": "d7ca17fffe09",

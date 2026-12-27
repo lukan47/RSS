@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T01:28:30.997660+00:00",
+ "generated": "2026-12-27T13:03:57.075338+00:00",
  "tracked": 86,
  "candidates": [
   {
@@ -232,6 +232,45 @@
    ]
   },
   {
+   "name": "Wireshark",
+   "score": 5,
+   "signals": [
+    "product news"
+   ],
+   "count": 5,
+   "sources": [
+    "SANS ISC"
+   ],
+   "first": "2026-07-11",
+   "last": "2026-12-27",
+   "articles": [
+    {
+     "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+     "link": "https://isc.sans.edu/diary/rss/33656",
+     "source": "SANS ISC",
+     "date": "2026-12-27T09:37:43+00:00"
+    },
+    {
+     "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+     "link": "https://isc.sans.edu/diary/rss/33578",
+     "source": "SANS ISC",
+     "date": "2026-12-06T21:21:01+00:00"
+    },
+    {
+     "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+     "link": "https://isc.sans.edu/diary/rss/33540",
+     "source": "SANS ISC",
+     "date": "2026-11-29T09:21:14+00:00"
+    },
+    {
+     "title": "Wireshark 4.6.8 Released",
+     "link": "https://isc.sans.edu/diary/rss/33248",
+     "source": "SANS ISC",
+     "date": "2026-08-16T21:31:00+00:00"
+    }
+   ]
+  },
+  {
    "name": "Nebius",
    "score": 5,
    "signals": [
@@ -418,45 +457,6 @@
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN3p4R2NIQTJ3MHh3bWxWSXhVU2tHdDNiYXRYOFh5WWtmQXliYngzbngxX3c3SmpUQ2ZSMXN0MTltUk5ZMlJsN0ZzaDAwNXBEcHZUWngzV1F3aWRyTE5IRjNDVmVyTDAwaG0tcjFNYkttNEp2SVBmaWFWVUdULTNmeXpWNVZiSmI4ZXVwaEtxZlhJSGdxYjBVNU8xc051LW9fSm1tQzBucGVIaXMwMG5Va2FB?oc=5",
      "source": "Google News: Accenture",
      "date": "2026-11-01T10:03:17+00:00"
-    }
-   ]
-  },
-  {
-   "name": "Wireshark",
-   "score": 4,
-   "signals": [
-    "product news"
-   ],
-   "count": 4,
-   "sources": [
-    "SANS ISC"
-   ],
-   "first": "2026-07-11",
-   "last": "2026-12-06",
-   "articles": [
-    {
-     "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
-     "link": "https://isc.sans.edu/diary/rss/33578",
-     "source": "SANS ISC",
-     "date": "2026-12-06T21:21:01+00:00"
-    },
-    {
-     "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
-     "link": "https://isc.sans.edu/diary/rss/33540",
-     "source": "SANS ISC",
-     "date": "2026-11-29T09:21:14+00:00"
-    },
-    {
-     "title": "Wireshark 4.6.8 Released",
-     "link": "https://isc.sans.edu/diary/rss/33248",
-     "source": "SANS ISC",
-     "date": "2026-08-16T21:31:00+00:00"
-    },
-    {
-     "title": "Wireshark 4.6.7 Released, (Sat, Jul 11th)",
-     "link": "https://isc.sans.edu/diary/rss/33146",
-     "source": "SANS ISC",
-     "date": "2026-07-11T09:07:00+00:00"
     }
    ]
   },
@@ -1842,6 +1842,55 @@
      "link": "https://www.bleepingcomputer.com/news/linux/kali-linux-20262-released-with-9-new-tools-nethunter-updates/",
      "source": "Bleeping Computer",
      "date": "2026-06-30T05:46:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Transmit Security",
+   "score": 2,
+   "signals": [
+    "product news"
+   ],
+   "count": 2,
+   "sources": [
+    "Google News: SonicWall",
+    "Help Net Security"
+   ],
+   "first": "2026-12-09",
+   "last": "2026-12-25",
+   "articles": [
+    {
+     "title": "Transmit Security Acquires RainGuard AI to Combat Autonomous Threats",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYlV0cXpYUEhPU2NrOHhTSnllRUlmNmE0aDhnQnMyVDNzcm5ueDN6NXFsZERUUFBIMm9XYjRGVlVfdTRvTW5GV0tGOC1pWm5wUmQ0OVpkSnpWR0h5Rk1UN19fMnN0OEs4UFQzTE8yRmFibjA2SV9NQXpHbllNZmt6Y3h0eUFfREVBTW45T25JeTF6VW03Z2tYSW5yOTdhMk0?oc=5",
+     "source": "Google News: SonicWall",
+     "date": "2026-12-25T07:44:45+00:00"
+    },
+    {
+     "title": "Transmit Security brings real-time AI agent authorization to existing CIAM stacks",
+     "link": "https://www.helpnetsecurity.com/2026/12/09/transmit-security-agent-identity-firewall/",
+     "source": "Help Net Security",
+     "date": "2026-12-09T11:55:32+00:00"
+    }
+   ]
+  },
+  {
+   "name": "RainGuard AI",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: SonicWall"
+   ],
+   "first": "2026-12-25",
+   "last": "2026-12-25",
+   "articles": [
+    {
+     "title": "Transmit Security Acquires RainGuard AI to Combat Autonomous Threats",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYlV0cXpYUEhPU2NrOHhTSnllRUlmNmE0aDhnQnMyVDNzcm5ueDN6NXFsZERUUFBIMm9XYjRGVlVfdTRvTW5GV0tGOC1pWm5wUmQ0OVpkSnpWR0h5Rk1UN19fMnN0OEs4UFQzTE8yRmFibjA2SV9NQXpHbllNZmt6Y3h0eUFfREVBTW45T25JeTF6VW03Z2tYSW5yOTdhMk0?oc=5",
+     "source": "Google News: SonicWall",
+     "date": "2026-12-25T07:44:45+00:00"
     }
    ]
   },
@@ -3313,27 +3362,6 @@
      "link": "https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/",
      "source": "Help Net Security",
      "date": "2026-12-09T12:17:15+00:00"
-    }
-   ]
-  },
-  {
-   "name": "Transmit Security",
-   "score": 1,
-   "signals": [
-    "product news"
-   ],
-   "count": 1,
-   "sources": [
-    "Help Net Security"
-   ],
-   "first": "2026-12-09",
-   "last": "2026-12-09",
-   "articles": [
-    {
-     "title": "Transmit Security brings real-time AI agent authorization to existing CIAM stacks",
-     "link": "https://www.helpnetsecurity.com/2026/12/09/transmit-security-agent-identity-firewall/",
-     "source": "Help Net Security",
-     "date": "2026-12-09T11:55:32+00:00"
     }
    ]
   },
