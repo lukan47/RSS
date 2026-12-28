@@ -1,8 +1,106 @@
-# CI Overwatch digest: 2026-12-28 10:03 PHT
-58 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-29 00:15 PHT
+60 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (58)
+## Policy, Legal & Compliance (60)
+### [INTERPOL ‘s Operation HAECHI VII Seizes USD 142 Million, Identifies 5,760 Suspects](https://securityaffairs.com/206725/security/interpol-operation-haechi-vii-seizes-usd-142-million-identifies-5760-suspects.html)
+2026-12-28 · Security Affairs
+Evidence: press · 2 sources · full text
+
+> “Transnational and highly organized scam networks pose a severe threat that no single nation can tackle alone
+
+INTERPOL’s HAECHI VII operation identified 5,760 suspects and seized $142 million in assets across 48 countries in five months.
+
+INTERPOL just put a number on five months of global policing against online scams, and it’s a big one. Operation HAECHI VII ran from July through November across 48 countries, going after voice phishing, romance scams, sextortion, investment fraud, illegal gambling money laundering, business email compromise and e-commerce fraud. The provisional tally: thousands of suspects identified and well over a hundred million dollars clawed back.
+
+“According to provisional results, authorities worldwide have identified 5,760 suspects and seized approximately USD 142 million in assets during a five-month law enforcement operation targeting transnational cyber-enabled financial crime.” reads the press release published by Interpol. “Operation HAECHI VII (July – November 2026) brought together 48 jurisdictions to focus on detecting and disrupting seven types of cyber-enabled financial crimes: voice phishing, romance scams, online sextortion, investment fraud, money laundering associated with illegal online gambling, Business Email Compromise (BEC) fraud and e-commerce fraud.”
+
+That’s not a small coordination exercise. That’s 48 governments agreeing on what to chase and actually chasing it together.
+
+The breakdown behind that total is where things get specific.
+
+During the operation, authorities blocked around 163,000 bank accounts and froze 50 cryptocurrency wallets. They seized about USD 132 million in cash and other traditional currencies, USD 8 million in cryptocurrencies, and USD 2 million in physical assets, including properties and cars.
+
+The fact that authorities seized cars and properties as well as cryptocurrency shows how widely these criminal networks spread and hide their money. During the operation, authorities also used Silver Notices, a relatively new INTERPOL tool designed to help trace assets linked to major fraud cases. These cases involved hundreds of victims and losses worth tens of millions of dollars.
+
+Several individual cases stand out. In Palau, authorities froze around USD 1.6 million in stablecoins linked to suspected scam centre activities. INTERPOL also helped local authorities improve their ability to trace cryptocurrency transactions.
+
+In Cambodia, police recovered nearly USD 13 million after a Singaporean company fell victim to a business email compromise (BEC) scam. Singaporean police reported the fraud, allowing INTERPOL to use its rapid stop-payment system to trace and recover the stolen money.
+
+Nigeria appeared twice in the report, with two different scams. Authorities arrested three people who ran a romance scam that convinced a victim in South Korea to invest more than USD 10,000 in a fake investment scheme. They also seized five domains used to run the operation from abroad.
+
+In a separate case, investigators uncovered a cryptocurrency escrow scam targeting people who held tokens that had lost much of their value. Criminals directed victims to fake platforms, stole their cryptocurrency using false payment confirmations and then demanded additional fees before releasing the funds.
+
+None of this ran on police work alone. Meta disabled more than 222,000 user accounts and 11,000 ad accounts tied to scam infrastructure, while Uppsala Security handled virtual asset tracing, both working as INTERPOL partners for the operation.
+
+INTERPOL’s Tomonobu Kaya framed the results as proof the model works.
+
+“This edition of Operation HAECHI underscores yet again the importance of coordinated police action in recovering the proceeds of fraud. INTERPOL’s secure channels and tools enable authorities to quickly stop fraudulent transfers and follow criminal assets across borders.” Tomonobu Kaya, Director of the INTERPOL Financial Crime and Anti-Corruption Centre, said. “With the General Assembly’s endorsement of the Silver Notice as a permanent capability, member countries now have another powerful means of tracing illicit funds.”
+
+Making the Silver Notice permanent is the part that outlasts this one operation.
+
+Korea, which funded the operation through its National Police Agency, had its own closing word.
+
+“Transnational and highly organized scam networks pose a severe threat that no single nation can tackle alone. Through Operation HAECHI, the Republic of Korea is taking a leading role in the global fight to dismantle these syndicates, tracing and freezing illicit proceeds while bringing masterminds to justice.” Kim Dong Kwon, Head of Korea’s INTERPOL National Central Bureau in Seoul said. “We remain steadfast in strengthening our partnership with INTERPOL and global law enforcement to eradicate organized scams and protect victims worldwide.”
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, HAECHI VII operation)
+
+### [Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns](https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/)
+2026-12-28 · SecurityWeek · Microsoft Security
+Evidence: press · 2 sources · full text
+
+> Meta also makes smart glasses in partnership with Oakley
+
+A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.
+
+Meta said it fundamentally disagreed with the findings and would appeal. Meta Ray-Bans, smart glasses that were rolled out in 2021, have swiftly grown in popularity around the world, with more than 7 million of the AI-powered devices being sold last year. Meta also makes smart glasses in partnership with Oakley.
+
+In a written summary of its findings in the case brought by Dutch privacy and consumer groups, the Amsterdam court said that it is “sufficiently plausible that the glasses are also used to record others unnoticed and that the glasses can thereby lead to large-scale and structural unlawful infringement of personal privacy.”
+
+It added that the choice of some people to wear Meta glasses means that others must consider the possibility “that any normal-looking pair of glasses might be Meta glasses.” The court said that means “people can no longer be themselves without inhibition. The spontaneity that is central to protecting personal privacy is thereby struck at its core.”
+
+The ruling banned Meta from selling the glasses in the Netherlands and also ordered it not to “process or use recordings of individuals residing in the Netherlands for the purpose of training AI models.”
+
+If Meta fails to comply, it faces fines of 100,000 euros ($107,000) per day, starting Jan. 18, up to a maximum of 10 million euros ($10.7 million).
+
+Advertisement. Scroll to continue reading.
+
+Privacy groups welcome ruling, Meta disagrees
+
+Robbert Hoving, executive director at Offlimits, one of the groups that brought the case, called the ruling “fantastic news for all of us. The court makes it very clear that tech companies are not above the law.”
+
+In a reaction emailed to The Associated Press, Meta vowed to appeal, saying the court’s findings were “based on an incorrect assessment of how our products and privacy protections work.”
+
+It added that the glasses “were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations,” including the European Union’s General Data Protection Regulation.
+
+Meta, the company behind Facebook, WhatsApp and Instagram, says it encourages respect for privacy and advises customers on how to use the glasses responsibly.
+
+Meta sees glasses and other wearables as future of interacting with tech
+
+Meta’s CEO Mark Zuckerberg believes that wearables such as glasses will eventually replace smartphones as the primary way people interact with technology.
+
+At the company’s annual Connect conference in September, Meta unveiled updates to its smart glasses and virtual reality goggles, which let people control their interfaces using their voice, eyes and hand and finger movements.
+
+Smart glasses raise concerns not just in the Netherlands
+
+In October, Norway’s government proposed that the nation’s parliament enact a temporary ban on Meta’s glasses in places like healthcare facilities, or fitness centers with changing rooms and showers. A major focus for Norwegian authorities is spaces where children gather — such as schools, kindergartens, playgrounds and youth clubs.
+
+The government, however, noted that it was not proposing a total ban such as the one imposed by the Dutch court and said such devices should still be allowed in some places and for private use.
+
+The government also said it was considering exceptions to a ban for vulnerable groups, so that “socially beneficial uses” of smart glasses could be permitted in some circumstances.
+
+One high-profile attempt to rein in the use of AI glasses faltered in the home of Silicon Valley when California Gov. Gavin Newsom vetoed legislation that would have penalized the use of smart glasses to record people without their permission in places such as changing rooms, doctor’s offices and other spaces people generally consider private.
+
+Newsom wrote in a letter explaining his decision that the bill’s definition of a wearable recording device was too broad. He noted that the state already bars people from recording someone without their consent in spaces generally considered private.One Dutch retailer had already suspended sales
+
+Hans Anders, a prominent eyewear retailer in the Netherlands, suspended sales of the Ray-Ban Meta glasses earlier this year, well before Thursday’s ruling.
+
+“This decision follows the ongoing public and political debate surrounding smart glasses and the questions being raised about the conditions under which this technology can be used,” Hans Anders said in a statement.
+
 ### [Computer Crime Penalties: Maximum Prison Terms for Hacking by Country](https://databreaches.net/2026/12/27/computer-crime-penalties-maximum-prison-terms-for-hacking-by-country/)
 2026-12-27 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -35,7 +133,7 @@ While Congress is supposed to act as a check on the executive branch, it hasn’
 
 ### [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
 2026-12-26 · The Hacker News
-Evidence: press · single source · full text
+Evidence: press · 2 sources · full text
 
 > "Victims transferred their cryptocurrency after receiving falsified proof of payment and were then asked to pay additional fees or provide personal information before funds...
 

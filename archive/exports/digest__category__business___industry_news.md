@@ -1,8 +1,116 @@
-# CI Overwatch digest: 2026-12-28 10:03 PHT
-55 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-29 00:15 PHT
+57 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (55)
+## Business & Industry News (57)
+### [CrowdStrike Named a Frost Radar™ Visionary Leader in Exposure Discovery, Assessment, and Prioritization](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-frost-radartm-visionary-leader-exposure)
+2026-12-28 · CrowdStrike IR News · CrowdStrike
+Evidence: first-party · 2 sources · excerpt only
+
+> As AI collapses the window between vulnerability and exploitation, CrowdStrike ranks highest of all vendors in Innovation, with Falcon Exposure Management prioritizing what...
+
+As AI collapses the window between vulnerability and exploitation, CrowdStrike ranks highest of all vendors in Innovation, with Falcon Exposure Management prioritizing what adversaries will actually exploit AUSTIN, Texas --(BUSINESS WIRE)--Dec. 28, 2026-- CrowdStrike (NASDAQ: CRWD) today announced
+
+### [2026: The year cybercriminals hired an AI workforce](https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce)
+2026-12-28 · Malwarebytes Labs
+Evidence: first-party · single source · full text
+
+> Attackers are now using AI to carry out cyberattacks themselves, rather than simply to write more convincing phishing emails
+
+In this article
+
+Cybercriminals are using AI to carry out complex cyberattacks with little human intervention
+
+AI can find and exploit overlooked security weaknesses at unprecedented speed and scale
+
+Stolen customer data could fuel more convincing scams, fraud, and attempts to break into your online accounts
+
+For years, security experts have warned that AI would change cybercrime. In 2026, those changes came faster and had a bigger effect than many of us expected.
+
+Attackers are now using AI to carry out cyberattacks themselves, rather than simply to write more convincing phishing emails. On December 16, CERT-EU, the cybersecurity service for EU institutions, said that since October it has been responding to a growing number of incidents in which attackers used AI to drive the attack. It called this a fundamental shift. AI is carrying out much of the hacking operation, with human operators likely overseeing the process.
+
+Consumers may never see one of these attacks taking place. But the data stolen in these attacks could fuel the next scam email you receive, the next fraudulent phone call, or the next attempt to break into your bank account. Here’s what changed and what it means for you.
+
+The techniques aren’t new, but the speed is
+
+The attacks aren’t magic. CERT-EU says the techniques aren’t new, but the speed and scale are. The way in is usually mundane: a default password, a forgotten internet-facing application, an unused account that still works, or an access token left where it shouldn’t be.
+
+What this means is that no weakness is too small, obscure, or tedious for it to be found and tried. These tools can chain several low-severity problems into one serious breach.
+
+The tools are called agentic offensive frameworks. Given a target and an objective, they can plan the attack, assess their progress, and adapt when one route fails. Names include ARTEX, CyberStrikeAI, Cairn, PentAGI, and HexStrike. The original ARTEX code repository was taken down in October, but copies and modified versions remain freely available.
+
+That makes the use of such powerful tools no longer limited to state-sponsored attackers. Capabilities that once required a highly skilled team are now accessible to a much wider range of attackers, including cybercriminals motivated purely by financial gain.
+
+When an AI agent breaks into a company, it doesn’t stop at one server. CERT-EU describes the tools stealing passwords, keys, and tokens, reusing them across systems, and planting backdoors to regain access later. The supply chain is a particular worry. Suppliers, contractors, and IT service providers with access to a company’s systems can also provide a way in for attackers. CERT-EU expects AI-driven supply chain attacks to increase.
+
+How this affects consumers
+
+For you, the fallout may be familiar, but the speed and scale of these attacks are cause for concern:
+
+Stolen customer data, such as names, email addresses, phone numbers, and order histories, from retailers, airlines, or other service providers.
+
+Targeted scams built using that stolen data. A message that quotes your real order number, your real account manager, or your recent purchase is much more convincing.
+
+Credential stuffing, where attackers try stolen usernames and passwords on your other accounts.
+
+Supply chain attacks can also make it harder to know whether your personal information has been compromised. A single attack can span multiple devices, accounts, cloud services, and code repositories, making it difficult for a company to establish the full extent of the breach.
+
+It may take time for a company to determine what was taken, so you may not hear immediately. And you may receive a breach notification from a company you’ve never heard of, let alone knew they had your personal information.
+
+CERT-EU expects AI-driven attacks to keep increasing in the coming weeks and says reduced staffing and slower response over Christmas and New Year are likely to create favorable conditions for attackers. As CERT-EU puts it:
+
+“AI agents don’t take holidays.”
+
+What do cybercriminals know about you?
+
+Use Malwarebytes’ free Digital Footprint scan to see whether your personal information has been exposed online.
+
+### [Proofpoint Completes Acquisition of Varonis](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis)
+2026-12-28 · Proofpoint Blog · Proofpoint
+Evidence: first-party · single source · full text
+
+> “Data is the fuel for AI, the crown jewel for businesses, and the foundation for collaboration between people and AI agents
+
+Combination creates third-largest pure-play cybersecurity software company globally, helping organizations adopt AI with greater confidence by protecting people, data and AI agents
+
+MIAMI, FL and SUNNYVALE, CA – December 28, 2026 – Proofpoint, Inc. (“Proofpoint”), a global leader in human and agent cybersecurity, today announced that it has completed its acquisition of Varonis Systems, Inc. (“Varonis”), a data and AI security leader, in an all-cash transaction valued at approximately $6.3 billion. The combination brings together Proofpoint’s expertise in protecting how people and AI agents interact with data and Varonis’ capabilities in discovering, governing and protecting data wherever it lives. As one platform, Proofpoint will help organizations understand what data they have, control what people and AI agents can access, and protect data as it moves across cloud, collaboration and AI workflows.
+
+Proofpoint now brings these complementary capabilities together at global scale, serving more than 16,000 enterprises and millions of organizations worldwide. The company will begin integrating the two businesses, aligning go-to-market efforts and accelerating delivery of the combined platform to customers.
+
+“Data has never been more valuable, or more vulnerable,” said Sumit Dhawan, CEO of Proofpoint. “Data is the fuel for AI, the crown jewel for businesses, and the foundation for collaboration between people and AI agents. With Varonis now part of Proofpoint, we can connect intelligence about data and access with deep knowledge about behavior and intent, helping customers secure data across its full lifecycle. By bringing our Data Security, AI Security, and Collaboration Security together under one portfolio, we are better positioned to help organizations adopt AI with confidence. We have continued to deliver double-digit year-over-year growth and with approximately $3.5 billion in ARR, Proofpoint is now the third-largest pure-play cybersecurity software company globally, giving us the scale and solutions to serve more customers around the world.”
+
+“This combination brings together two teams with a deep, shared commitment to building the security controls that allow organizations to connect AI to their most critical data,” said Yaki Faitelson, CEO, Co-Founder and Chairman of Varonis. “We built Varonis by relentlessly tackling the hardest security problems for our customers, and I’m energized to bring that same intensity to Proofpoint as we start this next chapter together.”
+
+Ontario Teachers’ Pension Plan and Lunate, an Abu Dhabi-based global investment firm, have acquired minority stakes in Proofpoint as part of the transaction, building on their long-standing partnerships with Thoma Bravo, Proofpoint’s majority owner.
+
+As a result of the completion of the transaction, Varonis common stock has ceased trading on the Nasdaq, and Varonis is now a privately held company.
+
+Advisors
+
+Goldman Sachs & Co. LLC served as exclusive financial advisor and Paul Hastings LLP served as legal counsel to Varonis.
+
+BofA Securities, Inc., Morgan Stanley & Co. LLC, J.P. Morgan Securities LLC, UBS Securities LLC, Mizuho Securities USA LLC, and Piper Sandler Companies served as financial advisors, and Kirkland & Ellis LLP served as legal counsel to Proofpoint.
+
+About Proofpoint, Inc.
+
+Proofpoint, Inc. is a global leader in human and agent cybersecurity, securing how people, data and AI agents connect across email, cloud and collaboration tools. Proofpoint is a trusted partner to over 80 of the Fortune 100, over 14,000 large enterprises, and millions of smaller organizations in stopping threats, preventing data loss, and building resilience across people and AI workflows. Proofpoint’s collaboration, data, and AI security platform helps organizations of all sizes protect their people, defend their data, and adopt AI securely and confidently. Learn more at www.proofpoint.com
+
+Connect with Proofpoint on LinkedIn
+
+Proofpoint is a registered trademark or tradename of Proofpoint, Inc. in the U.S. and/or other countries. All other trademarks contained herein are the property of their respective owners.
+
+About Varonis
+
+Varonis secures AI and the data that powers it. The Varonis platform gives organizations automated visibility and control over their critical data wherever it lives and helps ensure safe and trustworthy AI from code to runtime. Backed by 24x7x365 managed detection and response, Varonis gives thousands of organizations worldwide the confidence to adopt AI, reduce data exposure, and stop AI-powered threats.
+
+Contacts
+
+For Proofpoint, Inc.Mediapr@proofpoint.com
+
+For VaronisMediaFGS GlobalVaronis@fgsglobal.com
+
+InvestorsTim Perz+1 646-640-2112investors@varonis.com
+
 ### [The hidden risks of system integration. (Encore) (T-Minus: Space-Cyber Briefing)](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/732/notes)
 2026-12-27 · CyberWire Daily
 Evidence: press · single source · full text
@@ -40,44 +148,6 @@ Evidence: first-party · single source · excerpt only
 > Organizations will be able to continuously identify exposures, reveal real-world risk and remediate attack paths at machine speed
 
 Organizations will be able to continuously identify exposures, reveal real-world risk and remediate attack paths at machine speed. SANTA CLARA, Calif., Dec. 23, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced its intent to acquire Terra
-
-### [AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe](https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/)
-2026-12-23 · SecurityWeek
-Evidence: press · single source · full text
-
-> While these point to a Chinese-speaking threat actor, the company has not attributed the attacks to a specific hacking group
-
-More than 130 organizations in the aerospace and defense sectors in the US and Europe were targeted in an AI-assisted campaign, Hunt.io reports.
-
-Between October and November, the cybersecurity firm identified four servers containing roughly 30,000 files that exposed the entire operation. It involved agents executing most of the workflows, and a human seeding the target lists and setting the scope.
-
-The attackers used four nodes with distinct operational roles, including a Hermes pipeline, the Artex framework (the largest of the four), a server for probing AI assistants, and a node for intelligence aggregation.
-
-Hunt.io says the infrastructure points to closely related activity, likely deployed by one operator or a linked group for reconnaissance, automated exploitation, and compromised data collection. The company shared its findings with CISA and the relevant national CERTs before publishing.
-
-On one workspace, Hunt.io found a census script referencing major aerospace/defense organizations, including Collins Aerospace, RTX, Raytheon, and UTC. A note on the server said no packets were sent to any target.
-
-On the intelligence node, the cybersecurity firm discovered a spreadsheet containing web URLs and non-web port entries, mostly associated with US government research bodies.
-
-Advertisement. Scroll to continue reading.
-
-The exposed data also pointed to the AI agents testing around 320 JFrog Artifactory servers and gaining administrative access to 138 of them. They also recorded command execution on dozens of instances, including one belonging to a European aerospace manufacturer.
-
-The Hermes AI pipeline enumerated 457 assets at a network test and measurement company. It also recorded 120 scanner results and the harvesting of 1,000 employee email addresses from public sources.
-
-Data on the Artex node revealed 130 target organizations, including 42 tested and 26 with findings. Hunt.io first observed the framework’s use on November 26.
-
-The node contained 22,950 items (files and directories) totaling 4.39 GB, and two claimed remote code execution (RCE) events involving PHP canary tests with a benign arithmetic result.
-
-“Targets included major defense primes, component suppliers, weapons manufacturers, and strategic policy institutions, with additional targets prioritized for follow-up,” the company notes.
-
-According to Hunt.io, the attackers ran Hermes on DeepSeek and Grok model backends and Artex on DeepSeek side-by-side against aerospace and defense targets.
-
-“We recovered eleven scripts aimed at a major US defense contractor’s internal AI assistant and a recording of its sign-in screen. The recording shows the application before authentication. It contains no evidence of access to chatbot conversations,” the company says.
-
-The attackers also identified and probed AI platforms at three US national laboratories. They discovered two exposed Open WebUI instances at one, while two other hits, including a password manager at a second laboratory, were scanner false positives.
-
-On all four nodes, Hunt.io found Chinese-language materials embedded in operational files, including automation scripts, internal documentation, and intelligence products. While these point to a Chinese-speaking threat actor, the company has not attributed the attacks to a specific hacking group.
 
 ### [Machine-Speed Attacks Need Machine-Speed Defense: Snyk Partners with CMU CyLab](https://snyk.io/blog/snyk-partners-with-cmu-cylab/)
 2026-12-23 · Snyk Blog · Snyk
@@ -635,6 +705,10 @@ Defending the inbox against prompt injection attacks | Microsoft Defender for Of
 
 The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first on Microsoft Security Blog.
 
+### [Booz Allen Hamilton awarded $85M Air Force VOLARE Digital Aerospace Systems Design IDIQ](https://news.google.com/rss/articles/CBMisAFBVV95cUxOQVpycURPQWpUY09sQUJmUlBEV2EwbThQemF2aVE5aGdGWDVqclRvTUVQMG5iNFIzd1pfUFlxZnRVc1FZLXRfUDNnbFNkQjNYeXdCaU9JV083NXM4NWtCeVozVnJKTDRjMUtKcm9CNk13MUR6cVhiSThuTXpTbTlSV093SkVWYjB5NHNra3J1d1JseUdYUV9lQjl3WDBHd2ctcURnVDFSMzhSX1cxQl9NVg?oc=5)
+2026-12-22 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
 ### [A new model for space sovereignty. (T-Minus: Space-Cyber Briefing)](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/737/notes)
 2026-12-20 · CyberWire Daily
 Evidence: press · single source · full text
@@ -1089,6 +1163,10 @@ Evidence: aggregator · aggregator only · no text
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
+### [Accenture Survey: 73% Travel leaders see AI as more beneficial to revenue growth than cost reduction](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQjFRTVdldFJDYkJ6dXRZT3JSLTB3NUFudzh1NUNkczBVRXJ1bEdycXpPeTF0cXVXU3VZbXMtam9ONEJlNGs2OVF5TWhRWkNnX05oN0NYbXNDQTBKNmJUXzZtSGdyZjJOV1lFc0tELVNXRVVhQng0Z250T01TMVNadTV3ZHBxUEVIVlBMUWhMSGh5TFBKNHQ0VWNmRXdnTnlNMHlydHRPdXhwQVNZV2tocHltR0tvcXp4TXdHcmpUVEU2OXNjTzY3bjZqdEVmZ1hjSlZvZ19QSFJMQQ?oc=5)
+2026-12-10 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
 ### [CrowdStrike Named a Market Shaper in the Inaugural Gartner® Emerging Market Quadrant™ for AI Trust, Risk, and Security Management (TRiSM) Services](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-market-shaper-inaugural-gartnerr-emerging)
 2026-12-09 · CrowdStrike IR News · CrowdStrike
 Evidence: first-party · 2 sources · excerpt only
@@ -1108,54 +1186,6 @@ Evidence: first-party · single source · excerpt only
 > 08, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (Nasdaq: FTNT), a global cybersecurity leader driving the convergence of networking and security, today announced that it will conduct a...
 
 SUNNYVALE, Calif., Dec. 08, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (Nasdaq: FTNT), a global cybersecurity leader driving the convergence of networking and security, today announced that it will conduct a webcast on OT (Operational Technology) Security with customer ExxonMobil for investors on Monday,
-
-### [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
-2026-12-08 · CrowdStrike Blog · CrowdStrike
-Evidence: first-party · single source · full text
-
-> AI-powered threats are identifying vulnerabilities, automating attacks, and executing at a speed no human team can match unassisted
-
-Attackers are not waiting for defenders to catch up. AI-powered threats are identifying vulnerabilities, automating attacks, and executing at a speed no human team can match unassisted. Closing the gap requires answering fundamental scientific questions about how autonomous defense systems should work. This requires academic and industry partners to build together.
-
-CrowdStrike is becoming a founding sponsor of Carnegie Mellon University's Cyber Autonomy Initiative, housed within the CyLab Security and Privacy Institute, one of the world's leading university security and privacy research institutes. By combining shared knowledge, research direction, and strategy, CMU and CrowdStrike aim to accelerate progress on problems neither could solve independently.
-
-Why Carnegie Mellon
-
-CMU's faculty includes influential researchers in both cybersecurity and computer science, and the Cyber Autonomy Initiative brings those disciplines together the way the current moment demands. CyLab consistently produces research that is critical to practitioners. Incalmo is a recent example of work that sits squarely at the intersection of AI and real-world cyber defense.
-
-"We've been impressed by the research coming out of the university and how closely it aligns with our own R&D and what we're seeing in the real world," said Sven Krasser, CrowdStrike's Chief Research Officer. "I'm very optimistic about what we can accomplish together."
-
-What CrowdStrike Brings
-
-CrowdStrike brings operational knowledge earned by protecting customers against real adversaries every day, alongside advanced AI capabilities purpose-built for cybersecurity. The CrowdStrike Cyber Superintelligence Lab, announced in September 2026, is where this research lives.
-
-CrowdStrike SafeMind, an AI factory producing post-trained models and purpose-built harnesses, uses adversarial co-evolution to continuously pit two specialized models against each other. Red Tempest simulates attacks and finds weaknesses. Blue Solano develops defensive responses. Each iteration makes both systems stronger.
-
-This operational depth helps CMU researchers ground their work in the constraints that determine whether emerging security technologies can be deployed: speed, accuracy, cost, and scalability.
-
-The Hard Problems Ahead
-
-What makes this partnership valuable is what neither organization can answer alone. The field still lacks consensus on foundational problems: What does a properly designed cyber range look like that is representative of real networks and their weaknesses? Which benchmarks measure progress in cyber defense, rather than convenient proxies? How should defensive AI systems approach recursive self-improvement?
-
-These are unsolved problems with direct consequences for how the next generation of defensive tools gets built. CyLab Cyber Autonomy Initiative co-director Lujo Bauer, a professor of Electrical and Computer Engineering at CMU, explains: "We need to understand how these systems behave in complex, real-world environments and how they can be deployed safely, reliably, and effectively."
-
-Vyas Sekar, the initiative's other co-director and the Tan Family Professor of Electrical and Computer Engineering, frames the shared goal: "One of our central goals is to move beyond isolated demonstrations of AI capabilities and understand how autonomous attackers and defenders interact in realistic, complex systems."
-
-Building What Defenders Need
-
-The cybersecurity industry needs longer-term foundational research guided by what is happening in the field. CrowdStrike sees this partnership as a way to do both: Contribute the operational grounding that makes academic research immediately relevant, and benefit from the scientific rigor that turns promising ideas into durable capabilities.
-
-"This isn't a problem that any one organization can solve alone," Krasser said. "It's a team effort."
-
-Additional Resources
-
-Learn more at the Cyber Superintelligence Lab Research Hub
-
-Recent research: How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale
-
-Recent research: Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models
-
-Additional research: When AI Guardrails Expose Vulnerabilities
 
 ### [Data centers in space. (T-Minus: Space-Cyber Briefing)](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/735/notes)
 2026-12-06 · CyberWire Daily
@@ -1487,9 +1517,5 @@ New cloud-delivered AI security, application threat detection, and native AWS co
 
 ### [Trellix Deepens Cyber Intelligence Partnership with Europol's European Cybercrime Centre](https://news.google.com/rss/articles/CBMizAFBVV95cUxPLWxibHFnamxtNDk2RndDVHBxNmpZQ0tMWjg0OVdEWWZRRzBsLVg1NzJzTll5M2tPMTlJS1VqdGRCMDNiU1JYdlNDMmxoMTdoX3VYQzBQR2Vqdjd6T0pvRmRneXAtc1RSdFpabktMNzdPanFJeWpmTDQ5c210MTNrelZFbEdCbEpPT09TalFrNENmRFE3LUlxSjYyd1ZneWJTbHBxbHJLUEhqekpvVWhFLUx2aGRKRGFfOXpCU25hWlRwbzhYZk5GMXVsN1k?oc=5)
 2026-11-30 · Google News: Trellix · Trellix
-Evidence: aggregator · aggregator only · no text
-
-### [World Wide Technology expands Mizzou partnership](https://news.google.com/rss/articles/CBMijwFBVV95cUxPRHZRWmUzUjJvTm1xZktZRmpwN3IwSUU4d2ZISWQ2TWxEMnJXZVByVzFVMnRQLWk0QzNCSm50elJScE5UTGY2RFZSeTZ1d3RYdFQ3ek8yQ2JRRzN3M2VDbkxEak42RGZuTjZVeXAwMnNER1NNRklnM20wdTRhekZBSjhQem55ZlMwTzRHc001cw?oc=5)
-2026-11-28 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 

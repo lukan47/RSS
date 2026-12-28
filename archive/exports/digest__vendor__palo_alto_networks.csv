@@ -1,4 +1,369 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+29077ea3ffcf,29077ea3ffcf,2026-12-28 15:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Endpoint Security; Threat Intelligence; Identity Security Posture Management,Article,Abuse with RMMs: The Needle in a Haystack,https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/,"To demonstrate our analytical framework in practice, we examined two intrusion sets from our 2026 telemetry that exemplify how different attackers exploit RMM tools","Executive Summary
+
+Across campaigns ranging from financially motivated cybercrime to espionage, we have observed attackers deploying remote monitoring and management (RMM) clients to obtain the same control as a remote access Trojan (RAT). An RMM tool is legitimate for authorized use. It is signed by a reputable vendor, its traffic is typically allowed by organizations, and it behaves the same way whether operated by an IT team or an attacker. This makes abuse with RMMs difficult to detect in practice, but a consistent analytical method we have developed allows defenders to tell the two apart.
+
+To demonstrate our analytical framework in practice, we examined two intrusion sets from our 2026 telemetry that exemplify how different attackers exploit RMM tools.
+
+First, we investigated an active, financially motivated campaign, tracked as CL-CRI-1313. The attackers behind this cluster of activity distribute trojanized downloads of popular software that silently install a rogue RMM client. The attackers used a rogue RMM client to deploy Digger, a previously unknown RAT that manages cryptominers and steals credentials.
+
+In a second intrusion, we identified an activity cluster tracked as CL-UNK-1332 where attackers compromised a government web server in Southeast Asia and installed an RMM client as a fallback channel into the network.
+
+Distinguishing legitimate use from misuse depends entirely on operational circumstances. Individual RMM artifacts are rarely malicious in isolation, so we evaluated both intrusions against a four-layer hunting model, focusing on context, delivery, hiding and impact. We provide practical hunting guidance for each layer, describing the artifacts that indicate misuse rather than routine administration.
+
+In both of these cases, we found no evidence of a new vulnerability or weakness in the various legitimate RMM products detailed in this article.
+
+Palo Alto Networks customers are better protected from the threats discussed above through the following products and services:
+
+Advanced WildFire
+
+Advanced URL Filtering, Advanced DNS Security and Advanced IP Defense
+
+Prisma Browser
+
+Cortex Agentic Endpoint Security
+
+Cortex XDR and XSIAM
+
+Idira Endpoint Privilege Manager (EPM)
+
+Idira Privileged Access Management (PAM)
+
+Idira Secrets Manager
+
+Unit 42 Threat Intel Services are designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions.
+
+If you think you might have been compromised or have an urgent matter, contact the Unit 42 Incident Response team.
+
+Related Unit 42 Topics
+
+Remote Access Tools (RATs), Cybercrime, RMM Abuse
+
+Abuse with RMMs — A Guide for the Uninitiated
+
+RMM tools, such as AnyDesk and ScreenConnect, allow administrators to monitor and operate computers remotely. Most of these products share a common design. A lightweight client runs on the managed endpoint, usually as a service so that it starts with each system restart. The client connects to a remote server, and the administrator reaches the endpoint through that relay.
+
+This architecture is intentional for legitimate administrative workflows. It allows any help desk technician to reach a laptop on a home network.
+
+However, for an attacker, the same design solves several operational challenges at once.
+
+Attackers need a method to run commands and move files, a way to return after a reboot or a password change, and a communication channel that will not draw any unwanted attention.
+
+These needs are often met by a RAT — a malicious program written specifically to give an attacker remote control of a computer. However, a RAT must be developed or purchased, protected against defender analysis, delivered without being detected, and kept running on a host where security products are actively looking for it. Each of these steps is costly and creates artifacts that defenders know how to detect.
+
+To bypass these hurdles, attackers increasingly rely on a living-off-the-land (LotL) approach, leveraging legitimate, pre-existing or trusted administrative tools rather than custom malware to blend into normal system activity. Attackers can use RMM tools as part of this strategy.
+
+Abuse with RMMs in Practice
+
+Two recent intrusion sets captured in our telemetry highlight how attackers are actively misusing legitimate RMM software. From an automated criminal operation targeting hundreds globally (CL-CRI-1313) to a precision hands-on-keyboard intrusion against a government entity (CL-UNK-1332), both operations relied on RMM tools as integral links in their attack chains.
+
+To identify malicious misuse of legitimate RMM software, we analyzed our telemetry using a four-layer model:
+
+Context: Is this tool expected on this host, for this user, in this organization?
+
+Delivery: Where did the tool come from and how was it installed?
+
+Hiding: How is the tool disguised or kept out of sight?
+
+Impact: What happened after the tool connected to the host?
+
+An isolated anomaly on one layer is common, but simultaneous anomalies on multiple layers rarely are. Our model helps to reveal, correlate and assess these layered threats.
+
+CL-CRI-1313: A Criminal Campaign Built on Rogue ScreenConnect Clients
+
+Since January 2026, the attackers behind CL-CRI-1313 have been operating a fake-download scheme that has infected hundreds of victims globally, to deploy a previously unknown mining-focused RAT we named Digger. The attackers misused RMM clients extensively for persistence and payload deployment. The lure choice and the end goal of GPU mining for financial gain suggest that the attackers are specifically targeting an audience with high-security endpoints. The attackers operate more than 100 look-alike domains impersonating about 40 popular utilities; none of the impersonated products were compromised or at fault in these attacks.
+
+While hunting for suspicious RMM activity, we identified a recurring pattern: a rogue ScreenConnect client masquerading as Microsoft Visual C++ runtime tools dropping ZIP archives into temporary directories.
+
+When we traced this activity back to its source, we found CL-CRI-1313’s mining operation. CERT Orange Polska reported on an earlier phase of this campaign in April 2026. Since then, the operator has changed its delivery chain, its ScreenConnect infrastructure and its set of lures. Below, we describe the current chain and document what happens once the attackers’ ScreenConnect connects: the deployment of Digger, a previously unknown RAT.
+
+For initial access, the attackers operate look-alike lure domains impersonating popular products. Figure 1 shows one of the lure domains used by the attackers.
+
+The landing page’s download button routes visitors through dynamic DNS redirectors to a ZIP archive hosted on cloud storage. The archive from our intrusion set contained an executable used to sideload a malicious DLL, an MSI installer and the legitimate software the user intended to download. Figure 2 shows the infection chain in our intrusion set, as seen in Cortex XDR.
+
+The MSI installs a genuine ScreenConnect client configured for the attacker’s relays. The installation is disguised as a Microsoft component by using a folder such as C:\Program Files (x86)\Microsoft Visual C++ 2017\ and registering its service under a name that resembles a Visual C++ version number, such as 14.16.27012.6.
+
+The RMM client binary also carries the operator’s configuration inside its Authenticode signature block. This technique, known as Authenticode stuffing, retains a vendor signature while carrying the attacker’s settings. The configuration is structured as shown in Figure 3.
+
+This code allows the attackers to silently set up a connection to their command-and-control (C2) server over ScreenConnect, while keeping the RMM client’s signature and validity.
+
+Shortly after each new connection, the operator pushes a two-step PowerShell script through ScreenConnect, with placeholders filled in automatically for each host:
+
+The first step weakens the host’s defenses and adds persistence through a Run key and a scheduled task.
+
+The second step downloads the payload and launches it through a one-time scheduled task. Because the task runs under the Task Scheduler service, this also breaks the process chain between ScreenConnect and the payload.
+
+As part of the hiding techniques used by the attackers, Digger was spawned from the scheduled task to break the process chain and remove context from Digger’s execution. Figure 4 shows the scheduled Digger execution in Cortex XDR.
+
+Compared to other crime operations, the attackers behind CL-CRI-1313 made special efforts to keep Digger hidden:
+
+Digger’s infection chain relies on causality chain breaking by using one-shot scheduled tasks.
+
+Digger’s PowerShell loader writes random bytes to the end of Digger for polymorphism.
+
+Digger is environment-aware: It checks whether a user is currently gaming or using their computer and matches mining output and efficiency to remain hidden.
+
+The lure sites invite visitors to check the SHA-256 hash of the legitimate software binary on VirusTotal, as Figure 5 shows.
+
+See Appendix A for a detailed technical analysis of Digger’s capabilities.
+
+When measured against our four-layer model, CL-CRI-1313 activity exhibited suspicious indicators across every single layer:
+
+Context: The attackers used a ScreenConnect client which was an unsanctioned RMM, installed without the organization’s involvement and first seen on each host at the moment of infection.
+
+Delivery: The RMM client came from the browser, as an archive downloaded from a look-alike site, and was installed by a side-loaded DLL through a LOLBin.
+
+Hiding: The RMM client was masquerading as a Microsoft Visual C++ runtime through its folder and service name, carried its configuration through Authenticode stuffing, and connected to an unknown relay that the organization did not operate.
+
+Impact: The RMM client’s first actions were defense tampering and payload delivery, carried out by PowerShell running as a LOLBin child of the ScreenConnect client.
+
+CL-UNK-1332: Misuse of AnyDesk as a Fallback Channel Into a Government Network
+
+In November 2026, we identified a targeted intrusion into a Southeast Asian government entity, as part of a cluster of activity that we track as CL-UNK-1332. While unattributed to a specific threat actor group, the activity suggests espionage: The attackers maintained access to a server hosting sensitive data for nearly four months, focusing on lateral movement, data collection and covering their tracks. Because we detected the intrusion in its early stages, we do not have further insights regarding the likely motive of the attackers.
+
+While the attackers behind CL-CRI-1313 automated RMM deployment across hundreds of victims, the attackers behind CL-UNK-1332 installed AnyDesk on a single, carefully chosen server.
+
+The targeted government entity operates a document upload portal on an internet-facing IIS server whose upload feature did not validate file types. It accepted server-side script files and ran them with SYSTEM privileges. This allowed the attackers to drop web shells on the server, including Godzilla web shells, command shells and password-protected file managers. Through these web shells, they ran host and network discovery, checked internet access and ping-swept the local subnet.
+
+Within the same session, the attackers downloaded the genuine AnyDesk installer from the vendor’s website along with curl.exe. They installed it silently as a service and set an unattended-access password from the command line as shown below in Figure 6.
+
+The attackers then initiated an interactive AnyDesk session from 58.187.49[.]229, an IP address assigned to a Vietnamese internet service provider. During the same session, the attackers attempted to download more RMM clients for persistence. Figure 7 shows the IIS worker process spawning AnyDesk and curl.exe.
+
+Next, the attackers ran AnyDesk’s uninstall command (--remove) and deleted their web shells. The AnyDesk service, however, kept running and stayed connected to AnyDesk relays for persistence. This channel complemented the attackers’ web shells rather than replacing them.
+
+After achieving persistence, the attackers shifted their focus to credential and data collection and lateral movement:
+
+Read the application’s document store and configuration files
+
+Recovered credentials for privileged database and administrator accounts
+
+Queried the domain and port-scanned the application's internal SQL server
+
+Queried the internal SQL server with SQLCMD using the recovered database credentials
+
+Enumerated installed security products and endpoint detection and response (EDR) services
+
+Comparing the actions in this campaign to the four-layer model, the AnyDesk installation stands out on every one:
+
+Context: AnyDesk was never seen on the server before the intrusion, and an internet-facing web server is an unlikely place for an interactive remote support tool.
+
+Delivery: A script host, the IIS worker process w3wp.exe, downloaded the RMM client with a LOLBin (curl.exe), and installed and configured it from the command line (--install --silent, --set-password). Furthermore, the attackers used several more RMM tools staged side by side.
+
+Hiding: The operator ran AnyDesk’s uninstall command and wiped their web shells, and the service kept running with a known unattended-access password. This established redundant persistence that was independent of the web upload vector.
+
+Impact: The installation occurred during a session of reconnaissance, collection of credentials from configuration files, database querying with SQLCMD, and lateral movement attempts against the internal SQL server. This activity ran through the web shells rather than the AnyDesk session, which is why we assess impact around the RMM — on the same host and in the same time window — and not only under its process tree.
+
+Hunting for Abuse with RMMs
+
+Hunting for abuse with RMMs is different from hunting malware. RMM tools are legitimate, so the evidence pointing to misuse can only be found in the activities that occur in relation to a given tool. In both intrusions, no single artifact was enough on its own to indicate malicious activity. What exposed the misuse was a number of weak signals across four categories in our weighted hunting model:
+
+Context
+
+Delivery
+
+Hiding
+
+Impact
+
+Figure 8 shows the four layers of the RMM-abuse detection framework with examples of suspicious artifacts for each layer.
+
+Rather than treating every anomaly equally, the model assigns higher weights to behaviors that strongly indicate malicious intent and lower weights to routine administrative activity. Activity is only considered a threat when cumulative risk crosses a certain threshold.
+
+Context: Does This RMM Belong Here?
+
+The first layer checks whether the RMM tool is expected in the environment at all. The most important question is whether this is the organization’s approved RMM product. Most organizations standardize on one or two remote management tools, so an unsanctioned RMM deserves attention, regardless of how it behaves. Maintaining an inventory of approved tools, and enforcing it through application control where possible, makes this layer far more effective.
+
+The context layer also checks how common the tool is, both within the organization and more broadly. A rarely used or obscure RMM product appearing on a single endpoint is more suspicious than a widely used one. However, popularity does not necessarily indicate that a tool is safe. Attackers favor popular products such as AnyDesk and ScreenConnect precisely because they blend in with expected network activity. A common tool lowers the weight of the context layer, but it is still necessary to examine the other layers. Figure 9 shows the context issue: In the 500 biggest networks that we view in our telemetry, we see multiple products per network, with the median being nine unique products.
+
+Two more key signals are checked in the context layer: first-time activation and unusual hours. An RMM client running on an endpoint for the first time warrants scrutiny; defenders should establish baseline RMM activity per host as well as per organization. RMM sessions outside the organization’s support hours or outside the host’s normal activity window also add weight — particularly on servers.
+
+Delivery: How Did the RMM Reach the Endpoint?
+
+Legitimate RMM deployments usually arrive through one of the following channels:
+
+Products already in the organization
+
+Pushed by GPO or software distribution systems
+
+MSP onboarding scripts
+
+An administrator installing the tool interactively
+
+These types of deployment have a minor impact on the attribution weight. Malicious deployments tend to arrive through processes that have no reason to install software. Artifacts that add weight include:
+
+LOLBins: installers fetched or run by built-in Windows utilities such as curl.exe, bitsadmin.exe or certutil.exe, or silently invoked via msiexec.exe with /qn or /quiet outside known deployment tooling.
+
+Email or Microsoft Office: RMM installers launched from an email attachment or by an Office application.
+
+Command line: RMM binaries run with install and configuration switches, such as AnyDesk’s --install, --silent and --set-password.
+
+Rogue script host: installers launched by a process that should never install software, such as the w3wp.exe IIS worker process.
+
+PowerShell script: installers downloaded and launched by PowerShell, for example with Invoke-WebRequest and Start-Process.
+
+Chained RMMs: an RMM installed from within another RMM’s session, or several remote access tools staged in the same session as backup channels.
+
+Browser: installers extracted from archives in user download folders, particularly when bundled with an unrelated application, downloaded from domains that impersonate legitimate software projects, or run through a signed executable that side-loads an unsigned DLL of the same name.
+
+Our telemetry shows that a clear majority of RMM clients are delivered from the browser, as Figure 10 shows.
+
+Hiding: Is the RMM Being Concealed?
+
+An RMM tool that an organization deploys has little reason to hide. Attackers, on the other hand, often take proactive steps to make their installation harder to notice or remove. Checks on this layer include:
+
+Where the tool is installed
+
+How the tool’s files and services are named
+
+Whether the tool’s signature matches what the vendor ships
+
+Where the tool connects
+
+Artifacts that add weight include:
+
+Authenticode stuffing: a vendor-signed RMM binary whose signature block carries extra configuration data, or whose certificate is revoked or differs from the vendor’s official build of the same version.
+
+Masquerading: RMM folders and service names that imitate system components, such as an RMM client service named like a Visual C++ version number.
+
+Unknown relay: For self-hosted products such as ScreenConnect, the relay address appears in the client’s command line and can be compared with the organization’s own instance. For vendor-hosted products such as AnyDesk, review IP addresses instead.
+
+Hiding in folders: RMM binaries in unusual folders, such as Music or Videos.
+
+Attempts to remove installation traces while the RMM service keeps running.
+
+Our telemetry shows that the most common install paths for RMM clients are located in normal application folders, as Figure 11 shows.
+
+Impact: How is the RMM Being Used?
+
+The final layer assesses what happens through or around the RMM: under its process tree, and on the same host within the same time window. After analyzing the context, delivery and hiding of an RMM tool, impact usually carries the most weight. While legitimate support sessions involve routine troubleshooting and software configuration, malicious sessions tend to follow a distinct pattern of defense tampering, reconnaissance and lateral movement. Artifacts that add weight include:
+
+Payload delivery: files downloaded and run through the RMM session
+
+Defense tampering: security tools disabled, exclusions added or logging reduced, often followed by extra persistence such as Run keys and scheduled tasks
+
+Exfiltration: file transfers through the RMM itself
+
+LOLBin children: cmd.exe, PowerShell and other tools spawned by the RMM client
+
+Lateral movement: connections from the endpoint to internal systems it does not normally communicate with, such as WinRM, SMB or RDP logins
+
+Database querying using command-line tools
+
+Collection: access to credential stores, browser data or configuration files.
+
+Reconnaissance: discovery such as queries for domain administrators, installed security products or network ranges
+
+Activity in the impact layer, combined with previous anomalies, adds detection weight. A PowerShell script run through an RMM client is routine for many IT teams. The same script, run through a ScreenConnect client that was side-loaded from a download folder, hidden under a Visual C++ folder name and connected to an unfamiliar relay, is not routine. Our telemetry illustrates how potential misuse manifests in the impact layer: Figure 12 highlights the top MITRE ATT&CK techniques associated with alert-generating RMM clients over a period of four weeks.
+
+Conclusion
+
+Abuse with RMMs succeeds because it exploits trust rather than a technical weakness; the software is legitimate, the vendors are reputable and the activity closely resembles routine IT operations. An attacker who installs an RMM client gains reliable, interactive and persistent access — without needing special malware to maintain that access — and the connection can outlive the cleanup of the intrusion that created it.
+
+The two intrusion sets that we investigated show different vectors that abuse with RMMs enables:
+
+A financially motivated operator used ScreenConnect to automate access to hundreds of endpoints and deploy a previously unknown RAT.
+
+Suspected espionage attackers installed AnyDesk as a covert persistence mechanism on a single government server.
+
+In both cases, the goals, skill levels and scale were entirely different, but both attacks relied on the same assumption: that a genuine, signed remote management tool would not raise suspicion.
+
+Defending against abuse with RMMs involves checking whether a remote tool’s presence and behavior make sense, rather than just determining that a file is malicious. The four-layer model provides a practical hunting guide:
+
+Context: Whether the tool belongs
+
+Delivery: How the tool arrived
+
+Hiding: Whether it is being concealed
+
+Impact: What was done with the tool
+
+Organizations should know exactly which RMM tools they use and restrict the rest. When potentially suspicious RMM use triggers alerts, defenders should weigh the evidence according to the four layers described. Together, these steps will help organizations to distinguish between abuse with RMMs and legitimate administrator actions.
+
+Palo Alto Networks Protection and Mitigation
+
+Palo Alto Networks customers are better protected from the threats discussed above through the following products and services:
+
+The Advanced WildFire machine-learning models and analysis techniques have been reviewed and updated in light of the indicators shared in this research.
+
+Advanced URL Filtering, Advanced DNS Security and Advanced IP Defense identify known domains and URLs associated with this activity as malicious.
+
+Prisma Browser is designed to prevent browser-based delivery chains like the one observed in CL-CRI-1313, blocking both access to look-alike sites through its Advanced URL Filtering integration and the malicious downloads themselves via its WildFire integration.
+
+Cortex Agentic Endpoint Security is designed to provide control over endpoint software and non-binary items such as RMM tools, while discovering AI artifacts and AI agent activity across the endpoint. It assesses risk, enforces prevention and runtime controls, and remediates violations. These controls block trojanized utility downloads and neutralize unauthorized payload execution and persistence.
+
+Cortex XDR and XSIAM are designed to help protect endpoints against the delivery, persistence, and post-exploitation activity described in this article. They combine the Malware Prevention Engine, Credential Gathering Protection, and Cortex Analytics to prevent known and unknown malware. Because RMM tools are legitimate software, both platforms also include Behavioral Threat Protection rules and analytics detectors focused on abuse with RMMs. These continuously evaluate how RMM tools are delivered, installed, configured, and used, helping defenders distinguish malicious activity from legitimate IT administration to detect and prevent these threats.
+
+Idira Endpoint Privilege Manager (EPM) is designed to help enable enterprises to reduce risk, satisfy compliance and streamline operations. It helps implement least privilege via policy-driven elevation and removal of standing admin rights, and blocks risky actions such as executing unvetted applications and access to memory of other processes, while providing audit-ready evidence and unified identity governance.
+
+Idira Privileged Access Management (PAM) can help unify privileged access across human, machine and agentic identities to secure cloud access across multi-cloud environments. Building on proven PAM, it delivers centralized secrets management alongside modern controls like just-in-time access and zero standing privileges. This enforces consistent least-privilege security across on-premises, cloud and SaaS targets.
+
+Idira Secrets Manager is designed to help secure and automate API keys and webhook tokens just-in-time to eliminate hard-coded credentials and prevent exfiltration.
+
+Unit 42 Threat Intel Services are designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions.
+
+If you think you may have been compromised or have an urgent matter, get in touch with the Unit 42 Incident Response team or call:
+
+North America: Toll Free: +1 (866) 486-4842 (866.4.UNIT42)
+
+UK: +44.20.3743.3660
+
+Europe and Middle East: +31.20.299.3130
+
+Asia: +65.6983.8730
+
+Japan: +81.50.1790.0200
+
+Australia: +61.2.4062.7950
+
+India: 000 800 050 45107
+
+South Korea: +82.080.467.8774
+
+Palo Alto Networks has shared these findings with our fellow Cyber Threat Alliance (CTA) members. CTA members use this intelligence to rapidly deploy protections to their customers and to systematically disrupt malicious cyber actors. Learn more about the Cyber Threat Alliance.
+
+Indicators of Compromise
+
+Malicious Files from CL-CRI-1313 Activity
+
+SHA-256 hash: f0b332ed4ff4f4dde04cf7463b6aba23d8cd3198bd763a627c5c196c2d775760 File size: 75,968 bytes File name: Wub_setup.exe, putty-setup.exe and other lure names File type: PE32+ executable (console) x86-64, for MS Windows File description: Legitimate, Microsoft-signed SqlSetupBootstrapper.exe, renamed to match the lure and misused to side-load the malicious SqlSetupBootstrapper.dll
+
+SHA-256 hash: c59e673c2960bdaa3f48d9ed4c9111503bfd53906e0883cf026596fce75832c7 File name: SqlSetupBootstrapper.dll File description: Malicious loader DLL from the Windows Update Blocker lure archive that decrypts and silently installs the ScreenConnect MSI package Run method: Side-loaded by the renamed SqlSetupBootstrapper.exe from the same folder
+
+SHA-256 hash: a6719d57611e189cc0f74a08337923534b0bda0f5be8694ab8bfbc58430b2958 File name: SqlSetupBootstrapper.dll File description: Malicious loader DLL, later variant delivered with the PuTTY lure Run method: Side-loaded by putty-setup.exe, a renamed SqlSetupBootstrapper.exe
+
+SHA-256 hash: 187eeee9e518011de1b87cfb0ed03e12ea551e9011f0c8defdd0e4535e672da2 File size: 961,600 bytes File location: redist\2022\vcomp140.dll inside the lure archive File type: PE32+ executable (GUI) x86-64, for MS Windows File description: Legitimate Windows Update Blocker 1.8, renamed and launched by the loader as a decoy
+
+SHA-256 hash: c934cc868a7e985753ccaaef66d3e0714819be1d5549d600e113e09c93142cb9 File size: 95,520 bytes File location: C:\Program Files (x86)\Microsoft Visual C++ 2017\ScreenConnect.ClientService.exe File type: PE32 executable (GUI) Intel 80386, for MS Windows File description: ScreenConnect client service configured to connect to the operator’s relays, signed with a revoked certificate Run method: Installed as a Windows service by the silent MSI installation
+
+SHA-256 hash: 1a287a7f08f184429e4b34834da50e8b8c6e21b680f417af520c9ffe19f71eac File size: 16,167 bytes File name: run.ps1 File description: PowerShell script that disables Microsoft Defender, logging and Windows Update, then downloads and launches Digger Run method: Pushed to the host through the ScreenConnect session and run by PowerShell
+
+SHA-256 hash: c5a23de2786d9984976938a9c73876c6642838b3f95ab62d866d4c6fe540d91c File location: C:\ProgramData\Microsoft\Windows\dk6nl.exe File description: Digger mining RAT, per-host copy with random bytes appended Run method: Launched by a one-time scheduled task named WU_<8 hex characters>
+
+SHA-256 hash: 4491af3af73e33d98da93c26c438ed8f28cc4635a8b41d5ede5e415a8be43c7f File location: C:\ProgramData\Microsoft\Windows\4kbrn.exe File description: Digger mining RAT, per-host copy with random bytes appended Run method: Launched by a one-time scheduled task named WU_<8 hex characters>
+
+SHA-256 hash: 8eecfde0514d6750e74c4866d9defd648d5c68d878f2b9ebe004ce78792eeaa3 File size: 1,308,672 bytes File location: hxxps[:]//pub-a8a710bcd7404550a1c98e9e9ee6c0c1.r2[.]dev/update.bin File type: PE32 executable (GUI) Intel 80386 Mono/.NET assembly, for MS Windows File description: Digger mining RAT (original filename WindowsHostService.exe)
+
+SHA-256 hash: 174c1065b52e870ae00bfcde4b30ccdd475da0800d54b1662e3b1dfa06b18230 File size: 1,310,240 bytes File name: WindowsHostService.exe File type: PE32 executable (GUI) Intel 80386 Mono/.NET assembly, for MS Windows File description: Digger mining RAT
+
+SHA-256 hash: 6d962885ba35313dc82a428cfe8f4a4bd704795b7c0864334a37c098f22f66f0 File size: 1,311,840 bytes File location: C:\ProgramData\Microsoft\Windows\Caches\C6133A08\ClrBase1AE9.exe File type: PE32 executable (GUI) Intel 80386 Mono/.NET assembly, for MS Windows File description: Digger mining RAT (original filename WindowsHostService.exe)
+
+SHA-256 hash: 26955ef5b97d2c3d5387dc692bf07a5e10117e85b96159b5ef102ab16f6e14d2 File size: 905 bytes File location: C:\ProgramData\Microsoft\Windows\Caches\C6133A08\wsc.ps1 File type: Unicode text, UTF-8 (with BOM) text, with CRLF line terminators File description: PowerShell script dropped by Digger that disables Microsoft Defender
+
+Malicious Files from CL-UNK-1332 Activity
+
+SHA-256 hash: 415955f5243168e87dd6c8b370b68b1ad874e506867a7f613fb080b4325b00c4 File size: 6,656 bytes File name: App_Web_b2xjuadr.dll File type: PE32 executable (DLL) (console) Intel 80386 Mono/.NET assembly, for MS Windows File description: ASP.NET-compiled DLL containing Godzilla .ashx and .asmx web shell loaders Run method: Compiled by IIS from uploaded web shell files and loaded by w3wp.exe
+
+SHA-256 hash: 530a49321712c3d94ebec914c077f52815c81a5f2aaa127d2d0b5b213db3f927 File description: ASP.NET-compiled DLL of a Godzilla .aspx web shell loader, uploaded in July 2026 Run method: Compiled by IIS from the uploaded web shell page and loaded by w3wp.exe
+
+URLs from CL-CRI-1313 Activity
+
+URL: hxxps[:]//pub-6a90252f6d70443d960d6ac029dbd446.r2[.]dev/Wub_setup.zip Description: URL hosting the trojanized Windows Update Blocker lure archive
+
+URL: hxxps[:]//pub-a8a710bcd7404550a1c98e9e9ee6c0c1.r2[.]dev/update.bin Description: Primary URL hosting Digger, contacted by run.ps1
+
+URL: hxxps[:]//enter.open-fast-ports[.]com/App_Extensions/d7103bd7-ca5d-4f74-8359-04cb04d6f829/Payload.ashx Description: Fallback URL hosting Digger on the ScreenConnect web server
+
+URL: hxxps[:]//fil [truncated for CSV - full text is in the JSON export]",first-party,1,full
 252527d184a1,252527d184a1,2026-12-24 10:45 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,CSO Online,AI Security; Vulnerability Management,Article,Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex,https://www.csoonline.com/article/4265164/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex.html,"Palo Alto Networks plans to acquire Terra Security, whose AI agents continuously attack an organization’s own live systems to show which vulnerabilities can be exploited, in a...","Palo Alto Networks plans to acquire Terra Security, whose AI agents continuously attack an organization’s own live systems to show which vulnerabilities can be exploited, in a deal that would bring offensive testing into its Cortex security operations platform.
 
 The acquisition is intended “to unite AI-powered offense and defense in one platform,” the company said in a statement. While the company did not disclose financial terms, reports valued the deal at $550 million.
@@ -44,25 +409,6 @@ Customers that use rival defenses should seek written assurance that Terra will 
 They should also check who pays if a test goes wrong. Damages for either side top out at 12 months of fees under Terra’s published terms. “A year’s fees can look small beside a day without a payments system,” Gogia said.
 
 The purchase adds to a run of deals. Palo Alto Networks agreed in November to buy Applied Compute for $4.5 billion, and rival CrowdStrike announced plans that month to acquire AI security testing company Dreadnode. The spree has raised questions about platform consolidation and vendor lock-in. Gogia advised CISOs to add a change-of-ownership clause to every testing contract at the next renewal, and to keep one tester that none of their defense suppliers owns.",press,1,full
-d7ca17fffe09,d7ca17fffe09,2026-12-24 08:59 UTC,General Security News,Palo Alto Networks,SecurityWeek,AI Security,Article,Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal,https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/,"The platform uses AI agents to simulate attacks, determining which weaknesses can be exploited and how exploits can be combined","Palo Alto Networks on Wednesday announced plans to acquire Israeli cybersecurity startup Terra Security to bolster its AI-powered offensive security capabilities.
-
-Financial terms have not been disclosed, but Israeli business publications Globes and Calcalist put the acquisition price at approximately $500 million and $550 million, respectively.
-
-Founded in 2024 by Shahar Peled (CEO) and Gal Malachi (CTO), Terra has raised $38 million. Its investors include Felicis, Dell Technologies Capital, SYN Ventures, and Underscore VC.
-
-Terra’s platform combines continuous penetration testing and red teaming with AI-driven validation of security weaknesses. Its technology covers networks, cloud infrastructure, identity systems, web applications, APIs, and AI systems.
-
-The platform uses AI agents to simulate attacks, determining which weaknesses can be exploited and how exploits can be combined. It can also apply virtual patches to prevent exploitation while permanent fixes are developed.
-
-Terra’s platform includes safeguards for production environments and lets security specialists supervise the agents before potentially risky actions are carried out.
-
-Advertisement. Scroll to continue reading.
-
-Terra’s technology is already available through Unit 42 and will be integrated into Palo Alto Networks’ Cortex security operations platform. The transaction is expected to close in the third quarter of fiscal year 2027.
-
-Less than a week ago, Palo Alto Networks announced plans to acquire AI agent identity security firm Clutch Security, reportedly for $500 million. In November, it unveiled a $4.5 billion deal to buy AI infrastructure company Applied Compute.
-
-The cybersecurity giant has completed several other acquisitions this year, including those of CyberArk, Chronosphere, Koi, Embrace, and Console.",press,1,full
 82566a72df7f,82566a72df7f,2026-12-23 23:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Threat Intelligence; AI Security; Vulnerability Management; Endpoint Security,Article,2026 Wrapped: Unit 42 Insights Edition,https://unit42.paloaltonetworks.com/2026-insights-wrapped/,The attacker did not rely on novel zero-day exploits or elite tradecraft,"Introduction
 
 2026 was a defining year for cybersecurity. AI-driven operations accelerated, identity-based attacks intensified and threats expanded across multiple attack surfaces. Due to these trends, security teams faced an increasingly complex threat landscape and workload.
@@ -2979,70 +3325,3 @@ Shellcode for creating a minidump-file (.dmp) of lsass.exe – lassehauballe
 Ghost in the PPL Part 1: BYOVDLL – SCRT Team Blog
 
 Ghost in the PPL Part 2: From BYOVDLL to Arbitrary Code Execution in LSASS – SCRT Team Blog",first-party,1,full
-ef37d2d9eb7e,ef37d2d9eb7e,2026-12-01 21:45 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,AI Security; Vulnerability Management,Article,Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions,https://unit42.paloaltonetworks.com/incident-response-tipping-point/,"In April 2026, Anthropic announced Project Glasswing to bring security and software vendors together to secure “critical software for the AI era","Introduction
-
-Organizations around the world are calling on incident responders at a pace we have never seen. Unit 42 is on track to handle more than 30% more incident response (IR) cases in 2026 than in 2025. October and November alone account for most of that growth.
-
-Cases are also more complex. Hours spent per case rose 63%, and about two-thirds of those extra hours come from cases where attackers used AI.
-
-What has changed? Attackers have reached a tipping point in adopting agentic attack frameworks, and today's open-weight AI models are capable enough to power them. Together, these give attackers of almost any skill level more speed and reach. Unit 42 expects this faster tempo to be the new normal.
-
-The good news is that defenders can keep pace. This requires three shifts: stop assessing vulnerabilities in isolation, use AI to remove bottlenecks in IR and predefine containment teams that can take action while the deeper investigation continues.
-
-What Changed: Frontier AI Meets Accessible Attack Tools
-
-Frontier AI has reshaped the software security model organizations rely on. In April 2026, Anthropic announced Project Glasswing to bring security and software vendors together to secure “critical software for the AI era.” With early access to the project, Unit 42 predicted that AI’s speed and scale would extend beyond vulnerability discovery to the full attack lifecycle.
-
-Discovery volume is already striking. Project partners logged just under 38,000 findings in seven months, according to VulnCheck’s Nov. 9, 2026 analysis. However, to date only two are linked to known exploitation in the wild.
-
-That is a significant noise-to-signal ratio for defenders to wade through. Despite the low numbers of confirmed exploits in the wild for Project Glasswing-linked vulnerabilities, 2026 has seen a dramatic increase in the response efforts concerning attacks on internet-facing systems.
-
-Response work on internet-facing systems rose sharply in 2026, from PHP2Shell and Citrix NetScaler Zero Days CVE-2026-88771 and CVE-2026-88772 to BeyondTrust CVE-2026-1731 and agentic e-commerce fraud.
-
-The real challenge is prioritization. Patch volume is surging across commercial and open-source software. Teams struggle to assess, prioritize and mitigate as fast as vulnerabilities are found.
-
-Meanwhile, the barrier to entry for attackers has dropped. Commoditized, open-source agentic offensive frameworks such as Cairn, ARTEX and CyberStrike AI give attackers with low-to-moderate skills far more capability. As models advance, attackers get better at using them.
-
-Why Cases Have Grown More Complex
-
-The 63% increase in hours dedicated to cases stems in part from the time it takes to investigate the volume of data produced by adversaries’ use of AI.
-
-Agentic offensive frameworks change what an intrusion looks like. They work by trial and error, iterating through attempts to break in, escalate privileges and move laterally, often across several system types at once.
-
-This try-everything approach produces far more events, forensic data and false starts. Investigators must validate and analyze each one. The result is more time across the IR lifecycle, from triage through recovery, with more responders needed per case for longer.
-
-More Cases on Every Front, and How AI Helps Responders Keep Up
-
-AI-driven attacks are only part of the picture. Unit 42 is seeing growth across every case type. Data theft cases without encryption are up three to five times in 2026. Com-affiliated groups and help desk vishing account for more than half of our data-theft related engagement hours this year.
-
-With more cases arriving and each one taking longer, incident responders must be as efficient and targeted as possible. This is where AI can work for defenders. Unit 42 built agentic capabilities that rapidly identify threat activity across large datasets. This is directly leading to an increase in the amount of findings for incident response engagements. For example, we project a 190% increase in threat hunt findings and customer notifications by the end of 2026.
-
-Security teams can take the same approach. Automate manual report generation to free analyst time, and use AI to remove the setup and log ingestion delays that routinely slow investigations.
-
-What Defenders Should Do Now
-
-Decision speed matters as much as detection speed. In many organizations, a risk committee meeting set for 9:00 a.m. the next morning is still the default. That cadence cannot keep pace with agentic attacks. The following steps can help leaders close the gap:
-
-Retire static patching cycles for edge systems. Patch edge infrastructure and applications as soon as possible by default. If that isn’t possible, take the system off the internet, for example by placing it behind a firewall or secure access service edge (SASE).
-
-Assume identity compromise. Enforce phishing-resistant MFA such as FIDO2. Make conditional access and hardware-backed authentication the corporate standard. Enforce just-in-time (JIT) authorization. Require another device-bound MFA approval for any lateral or vertical movement.
-
-Predefine containment. Remove human approval gates for well-defined containment actions. Where a human-in-the-loop is required, delegate decision authority in advance.
-
-Treat secrets as a primary attack surface. Centralize governance of machine identities and secrets. A useful benchmark: can you revoke and rotate any API key or session cookie globally within 15 minutes? That is the speed needed to contain an agentic breach.
-
-Conclusion
-
-Incident response has reached a tipping point. Agentic offensive frameworks and capable open-weight models let attackers move faster and probe more systems at once. Our case data shows the result: more incidents, each more complex.
-
-The path forward is clear. Security teams must make a structural shift to autonomous containment that matches the speed and scale of attacks, whatever their origin. That means using AI to speed investigations, predefining containment actions and delegating decisions in advance. Organizations that make these changes now will be ready for the pace that has become the new normal.
-
-Palo Alto Networks Products and Services
-
-Unit 42 Continuous Frontier AI Defense is an offensive security service designed to assist organizations with continuously discovering hidden and unknown exposures in dynamic environments, validate real-world exploitability across attack paths through agentic testing and expert analysis, and provide prioritized remediation and virtual patching guidance to accelerate risk mitigation.
-
-Unit 42 Threat Intel Services is designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions.
-
-Idira Privileged Access Management (PAM) can help unify privileged access across human, machine and agentic identities to secure cloud access across multi-cloud environments.
-
-Prisma SASE can help reduce exposure by placing edge infrastructure and applications behind it rather than directly on the internet.",first-party,1,full

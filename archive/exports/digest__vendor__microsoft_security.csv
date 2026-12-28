@@ -1,4 +1,124 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+1c3d9ffa0fde,1c3d9ffa0fde,2026-12-28 10:23 UTC,General Security News,Microsoft Security,Bleeping Computer,AI Security; Endpoint Security,Article,Anthropic removes Claude app system scanner after privacy backlash,https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/,The undocumented component scanned systems for more than 120 data points and was discovered after a Chinese software developer reverse-engineered Claude Desktop version 20,"Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch.
+
+The undocumented component scanned systems for more than 120 data points and was discovered after a Chinese software developer reverse-engineered Claude Desktop version 20.3155.1, the most recent Windows version at the time.
+
+Addy Osmani, a member of Anthropic's technical staff working on Claude Code, confirmed that the data collection module was present, but said it was enabled only for some accounts, as part of a test designed to identify Claude access resellers.
+
+Extensive data collection
+
+Wild Variable found that the scanning component (resources/umber-finch.bin) performed 153 native system queries and generated a report containing 136 data fields.
+
+The collected information extended well beyond conventional application telemetry, encompassing persistent machine identifiers, security software, and user session activity:
+
+Unique device identifiers, TPM public keys, and hardware and firmware specifications
+
+System language, region, time zone, Windows version, and license status
+
+IP addresses, listening ports, DNS and proxy settings, certificate anomalies, and hosts file modifications
+
+Keyboard and mouse activity counts, idle time, and screen lock status
+
+Usernames, account privileges, group memberships, and environment variables
+
+Security software, disk encryption, Secure Boot, and remote access configurations
+
+Virtual machine, sandbox, and cloud hosting indicators
+
+Application launch arguments, local data paths, loaded DLLs, and indicators of debugging, code injection, and tampering
+
+The researcher also found keyboard and mouse activity counters, but they saw no evidence of actual keystroke or mouse input recording.
+
+According to Chinese software developer Wild Variable, the Umber Finch component activated after user authentication and could be remotely controlled by Anthropic's servers to specify which types of data to collect from the system.
+
+According to a technical report published under the LiteLoaderCC repository on GitHub, Anthropic's device_check_token API endpoint returns a grant containing the key that unlocks a device-check program already bundled with Claude Desktop.
+
+The program collects system information, which the app sends to Anthropic as an encrypted payload, alongside other data reported directly.
+
+The researcher captured a live exchange on December 25, confirming that the client submitted 20 information fields in an 8,291-byte encrypted report.
+
+However, the researcher has noted that the scanner may not activate in third-party deployment mode or when data retention or data compliance policies prevent this sort of data collection activity.
+
+Data collection module removed
+
+Anthropic’s Addy Osmani confirmed the presence of the scanner on some Claude Desktop accounts, part of an experiment to block account resellers.
+
+Osmani also said that the mechanism did not read users' chats and the test has been terminated.
+
+“This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy,” Osmani explained.
+
+Anthropic's engineer promised to share more information on how the data collection module works if the company decided to make it part of its broader abuse-prevention strategy.
+
+Earlier today, the LiteLoaderCC project confirmed that version 20.3155.2 of the official Claude Desktop application no longer included the Umber Finch module.
+
+""It has now been confirmed that the device check module has been removed from both the Windows and macOS versions of Claude desktop client 20.3155.2,"" the project maintainer said, adding that it was not found in the Linux version.
+
+BleepingComputer has contacted Anthropic for more information on the deployment of the module and the number of accounts it was activated for, but we have not received a response from Anthropic by publication time.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Anthropic’s Claude Fable 5.2 blocks fewer security tasks, while Mythos gets better at finding bugs
+
+PaperCut NG, MF servers targeted in AI-assisted zero-day attacks
+
+AI-powered ARTEX attacks target US chipmakers, federal agencies
+
+Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware
+
+Learn Claude and ChatGPT in one $19.97 training bundle",press,1,full
+da0f1b6aa955,9dbf95acd7cb,2026-12-28 07:50 UTC,"Policy, Legal & Compliance",Microsoft Security,SecurityWeek,Other/General,Article,Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns,https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/,Meta also makes smart glasses in partnership with Oakley,"A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.
+
+Meta said it fundamentally disagreed with the findings and would appeal. Meta Ray-Bans, smart glasses that were rolled out in 2021, have swiftly grown in popularity around the world, with more than 7 million of the AI-powered devices being sold last year. Meta also makes smart glasses in partnership with Oakley.
+
+In a written summary of its findings in the case brought by Dutch privacy and consumer groups, the Amsterdam court said that it is “sufficiently plausible that the glasses are also used to record others unnoticed and that the glasses can thereby lead to large-scale and structural unlawful infringement of personal privacy.”
+
+It added that the choice of some people to wear Meta glasses means that others must consider the possibility “that any normal-looking pair of glasses might be Meta glasses.” The court said that means “people can no longer be themselves without inhibition. The spontaneity that is central to protecting personal privacy is thereby struck at its core.”
+
+The ruling banned Meta from selling the glasses in the Netherlands and also ordered it not to “process or use recordings of individuals residing in the Netherlands for the purpose of training AI models.”
+
+If Meta fails to comply, it faces fines of 100,000 euros ($107,000) per day, starting Jan. 18, up to a maximum of 10 million euros ($10.7 million).
+
+Advertisement. Scroll to continue reading.
+
+Privacy groups welcome ruling, Meta disagrees
+
+Robbert Hoving, executive director at Offlimits, one of the groups that brought the case, called the ruling “fantastic news for all of us. The court makes it very clear that tech companies are not above the law.”
+
+In a reaction emailed to The Associated Press, Meta vowed to appeal, saying the court’s findings were “based on an incorrect assessment of how our products and privacy protections work.”
+
+It added that the glasses “were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations,” including the European Union’s General Data Protection Regulation.
+
+Meta, the company behind Facebook, WhatsApp and Instagram, says it encourages respect for privacy and advises customers on how to use the glasses responsibly.
+
+Meta sees glasses and other wearables as future of interacting with tech
+
+Meta’s CEO Mark Zuckerberg believes that wearables such as glasses will eventually replace smartphones as the primary way people interact with technology.
+
+At the company’s annual Connect conference in September, Meta unveiled updates to its smart glasses and virtual reality goggles, which let people control their interfaces using their voice, eyes and hand and finger movements.
+
+Smart glasses raise concerns not just in the Netherlands
+
+In October, Norway’s government proposed that the nation’s parliament enact a temporary ban on Meta’s glasses in places like healthcare facilities, or fitness centers with changing rooms and showers. A major focus for Norwegian authorities is spaces where children gather — such as schools, kindergartens, playgrounds and youth clubs.
+
+The government, however, noted that it was not proposing a total ban such as the one imposed by the Dutch court and said such devices should still be allowed in some places and for private use.
+
+The government also said it was considering exceptions to a ban for vulnerable groups, so that “socially beneficial uses” of smart glasses could be permitted in some circumstances.
+
+One high-profile attempt to rein in the use of AI glasses faltered in the home of Silicon Valley when California Gov. Gavin Newsom vetoed legislation that would have penalized the use of smart glasses to record people without their permission in places such as changing rooms, doctor’s offices and other spaces people generally consider private.
+
+Newsom wrote in a letter explaining his decision that the bill’s definition of a wearable recording device was too broad. He noted that the state already bars people from recording someone without their consent in spaces generally considered private.One Dutch retailer had already suspended sales
+
+Hans Anders, a prominent eyewear retailer in the Netherlands, suspended sales of the Ray-Ban Meta glasses earlier this year, well before Thursday’s ruling.
+
+“This decision follows the ongoing public and political debate surrounding smart glasses and the questions being raised about the conditions under which this technology can be used,” Hans Anders said in a statement.",press,2,full
 068b47a22060,068b47a22060,2026-12-23 22:22 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,AI Security; Threat Intelligence,Article,Behind the prompts: What agentic attackers’ own conversations reveal,https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/,"Run playbooks with coordinated red, blue, and green team agents to assess exposure to threats like ARTEX and CyberStrikeAI, validate exploitable weaknesses in web apps, hunt for...","In this article
 
 Inside the operations of an agentic attack
@@ -2352,7 +2472,7 @@ C:\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup\
 Observed payload placement; check contents and policy registration
 
 zz_$COMPUTERNAME_ [truncated for CSV - full text is in the JSON export]",first-party,1,full
-92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Blog,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
+92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Security,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
 
 Our legal terms should reflect this new era and the way our customers increasingly use our services. So today we are publishing updates to our Enterprise Subscription Agreement (ESA), Self-Serve Subscription Agreement (SSA), and Privacy Policy to help us more clearly describe how we handle data, including to support our customers with solutions that react to threats in real time. For customers on our standard terms, the updates will take effect on January 15, 2027.
 

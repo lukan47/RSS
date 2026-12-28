@@ -1,4 +1,43 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+969421536b7b,969421536b7b,2026-12-28 06:00 UTC,Business & Industry News,Proofpoint,Proofpoint Blog,AI Security; Data Security Posture Management,Article,Proofpoint Completes Acquisition of Varonis,https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis,"“Data is the fuel for AI, the crown jewel for businesses, and the foundation for collaboration between people and AI agents","Combination creates third-largest pure-play cybersecurity software company globally, helping organizations adopt AI with greater confidence by protecting people, data and AI agents
+
+MIAMI, FL and SUNNYVALE, CA – December 28, 2026 – Proofpoint, Inc. (“Proofpoint”), a global leader in human and agent cybersecurity, today announced that it has completed its acquisition of Varonis Systems, Inc. (“Varonis”), a data and AI security leader, in an all-cash transaction valued at approximately $6.3 billion. The combination brings together Proofpoint’s expertise in protecting how people and AI agents interact with data and Varonis’ capabilities in discovering, governing and protecting data wherever it lives. As one platform, Proofpoint will help organizations understand what data they have, control what people and AI agents can access, and protect data as it moves across cloud, collaboration and AI workflows.
+
+Proofpoint now brings these complementary capabilities together at global scale, serving more than 16,000 enterprises and millions of organizations worldwide. The company will begin integrating the two businesses, aligning go-to-market efforts and accelerating delivery of the combined platform to customers.
+
+“Data has never been more valuable, or more vulnerable,” said Sumit Dhawan, CEO of Proofpoint. “Data is the fuel for AI, the crown jewel for businesses, and the foundation for collaboration between people and AI agents. With Varonis now part of Proofpoint, we can connect intelligence about data and access with deep knowledge about behavior and intent, helping customers secure data across its full lifecycle. By bringing our Data Security, AI Security, and Collaboration Security together under one portfolio, we are better positioned to help organizations adopt AI with confidence. We have continued to deliver double-digit year-over-year growth and with approximately $3.5 billion in ARR, Proofpoint is now the third-largest pure-play cybersecurity software company globally, giving us the scale and solutions to serve more customers around the world.”
+
+“This combination brings together two teams with a deep, shared commitment to building the security controls that allow organizations to connect AI to their most critical data,” said Yaki Faitelson, CEO, Co-Founder and Chairman of Varonis. “We built Varonis by relentlessly tackling the hardest security problems for our customers, and I’m energized to bring that same intensity to Proofpoint as we start this next chapter together.”
+
+Ontario Teachers’ Pension Plan and Lunate, an Abu Dhabi-based global investment firm, have acquired minority stakes in Proofpoint as part of the transaction, building on their long-standing partnerships with Thoma Bravo, Proofpoint’s majority owner.
+
+As a result of the completion of the transaction, Varonis common stock has ceased trading on the Nasdaq, and Varonis is now a privately held company.
+
+Advisors
+
+Goldman Sachs & Co. LLC served as exclusive financial advisor and Paul Hastings LLP served as legal counsel to Varonis.
+
+BofA Securities, Inc., Morgan Stanley & Co. LLC, J.P. Morgan Securities LLC, UBS Securities LLC, Mizuho Securities USA LLC, and Piper Sandler Companies served as financial advisors, and Kirkland & Ellis LLP served as legal counsel to Proofpoint.
+
+About Proofpoint, Inc.
+
+Proofpoint, Inc. is a global leader in human and agent cybersecurity, securing how people, data and AI agents connect across email, cloud and collaboration tools. Proofpoint is a trusted partner to over 80 of the Fortune 100, over 14,000 large enterprises, and millions of smaller organizations in stopping threats, preventing data loss, and building resilience across people and AI workflows. Proofpoint’s collaboration, data, and AI security platform helps organizations of all sizes protect their people, defend their data, and adopt AI securely and confidently. Learn more at www.proofpoint.com
+
+Connect with Proofpoint on LinkedIn
+
+Proofpoint is a registered trademark or tradename of Proofpoint, Inc. in the U.S. and/or other countries. All other trademarks contained herein are the property of their respective owners.
+
+About Varonis
+
+Varonis secures AI and the data that powers it. The Varonis platform gives organizations automated visibility and control over their critical data wherever it lives and helps ensure safe and trustworthy AI from code to runtime. Backed by 24x7x365 managed detection and response, Varonis gives thousands of organizations worldwide the confidence to adopt AI, reduce data exposure, and stop AI-powered threats.
+
+Contacts
+
+For Proofpoint, Inc.Mediapr@proofpoint.com
+
+For VaronisMediaFGS GlobalVaronis@fgsglobal.com
+
+InvestorsTim Perz+1 646-640-2112investors@varonis.com",first-party,1,full
 d4d6c2873ece,d4d6c2873ece,2026-12-16 14:22 UTC,"Attacks, Breaches & Threat Intel",Proofpoint,Proofpoint Blog,N/A,Article,"UAE, Saudi Institutions Targeted by Hackers for Hire",https://www.proofpoint.com/us/newsroom/news/uae-saudi-institutions-targeted-hackers-hire,,,first-party,2,none
 83ad1d1b825e,75891eaf76b4,2026-12-14 13:52 UTC,Product & Roadmap,Proofpoint,Proofpoint Blog,Compliance Management,Article,Proofpoint Announces Pricing of $320 million of Additional 8.500% Senior Secured Notes due 2031,https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-announces-pricing-320-million-additional-8500-senior-secured,"If the issue date occurs prior to the closing of the Merger, the Notes will be secured only by a first-priority security interest in the escrow account and all funds deposited...","SUNNYVALE, Calif., December 14, 2026 — Proofpoint, Inc. (“Proofpoint”) announced today that it priced a private offering of $320 million aggregate principal amount of additional 8.500% senior secured notes due 2031 (the “Notes”). The Notes will have a maturity date of December 1, 2031. The closing of the offering of the Notes is expected to occur on December 17, 2026, subject to customary closing conditions. The Notes will be issued at an issue price equal to 102.500% of the principal amount thereof, plus accrued interest from November 25, 2026 to, but excluding, the issue date. The Notes are being offered as additional notes under the indenture, dated as of November 25, 2026, pursuant to which Proofpoint previously issued $1,250 million in aggregate principal amount of 8.500% senior secured notes due 2031 (the “Original Notes”). Upon completion of the offering, the aggregate principal amount of outstanding notes of this series will be $1,570 million.
 

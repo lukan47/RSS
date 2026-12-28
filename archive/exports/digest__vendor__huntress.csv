@@ -1,4 +1,159 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+2e1cd43bdcd4,2e1cd43bdcd4,2026-12-28 00:00 UTC,Vulnerabilities & Patching,Huntress,Huntress Blog,Vulnerability Management; Endpoint Security; Identity Security Posture Management; Network Security,Article,"Public ""Halo2Shell"" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers",https://www.huntress.com/blog/halo2shell-halopsa,"On December 28 at 00:03 UTC, Halo announced they had found and patched the original vulnerability with a validated fix, though they were keeping clients offline as they...","Acknowledgements: Special thanks to Rich Mozeleski, Sharon Martin, Josh Springthorpe, Jamie Levy, and Susannah Matt for their contributions to this investigation and write-up.
+
+Background
+
+On December 27, 2026, an independent researcher publicly disclosed an exploit chain for HaloPSA, dubbed ""Halo2Shell,"" and published working proof-of-concept (POC) code on GitHub. HaloPSA is a ticketing and professional services automation (PSA) platform that managed service providers (MSPs) and internal IT teams use to run their service desks, billing, and client communications. Unlike a remote monitoring and management (RMM) tool, it doesn't push scripts to endpoints directly, but it integrates with nearly everything an IT team runs and stores the credentials those integrations need.
+
+At 21:39 UTC, Halo posted an incident notice confirming a ""zero day vulnerability"" in the /api/tickets endpoint. It applied Web Application Firewall (WAF) rules across its hosted platform and offered on-premises customers four WAF rules of their own (see mitigation guidance below). In a later comment on r/msp, a Halo representative went further, stating that on-premises customers should take HaloPSA down until further notice while a fix is developed.
+
+At 22:37 UTC, Halo announced that they had taken all clients offline as a precaution, stating they were working on a patch. An additional update at 23:56 UTC stated that they are investigating additional findings published by the researcher regarding potential vulnerabilities.
+
+On December 28 at 00:03 UTC, Halo announced they had found and patched the original vulnerability with a validated fix, though they were keeping clients offline as they continued to assess the impact.
+
+This exploit was publicized by the same researcher who disclosed the ""Able2Shell"" exploit chains for N-able N-central in November 2026, which led N-able to take its hosted N-central environment offline and ship several hotfixes. Two public, unauthenticated exploit chains for core MSP platforms in two months are a reminder that the tools MSPs use to manage their clients are high-value targets in their own right.
+
+We will update this post as we learn more.
+
+Update #1: 12/28 @ 9:30am ET
+
+As of December 28 at 6:25 UTC, Halo says it has patched all hosted instances (including trials and non-production instances) and brought all instances back online. Halo said that it also uploaded files for self-hosted customers with the new versions (Stable - 2.250.115 and Beta - 2.264.9) that include the fixes.
+
+On December 28, a representative posted to reddit that Halo has disabled Anonymous and Unauthenticated functionality for hosted instances and recommends that customers leave this disabled in configuration for now until further notice.
+
+On-premise customers are advised to enable the below settings in Self Service Portal configuration:
+
+Require Users to login to access the portal
+
+Require Users to Log in to Access the Knowledge Base
+
+Require Users to login when Approving/Rejecting Approval Processes and Quotations
+
+Who Is at Risk
+
+Organizations don't need to run HaloPSA to be affected. The risk reaches three groups:
+
+MSPs and IT providers that self-host HaloPSA. Their server is the direct target, and everything it connects to is exposed with it.
+
+Organizations whose internal IT team self-hosts HaloPSA. The same exploit applies, and the server typically holds credentials for the company's own Microsoft 365 tenant and IT tools.
+
+Businesses that outsource IT to a provider using HaloPSA. Most clients never see their provider's ticketing system, but it holds their contact details, device inventory, support history and, often, the credentials used to manage their environment.
+
+That last group is the easiest to overlook. PSA tools sit at the center of an IT provider's business, so a compromised server puts every client it serves at risk of the following:
+
+SYSTEM-level access to client environments. An attacker could deploy malware, turn off security controls, and pivot to other applications and environments on the same network.
+
+Credential theft. HaloPSA stores passwords, API keys and secrets for integrations such as Microsoft 365, RMM, and documentation tools. An attacker with the database or an admin API key can use those credentials to reach the businesses they unlock.
+
+Convincing phishing from a trusted sender. An administrator can send email from the provider's real ticketing system. A fake ""please reset your password"" ticket or updated invoice would come from an address clients already trust.
+
+Exposure of business data. The database holds contacts, asset inventories, and ticket history, which often includes sensitive details about a client's systems. Access to it may trigger breach-notification or contractual obligations for the provider and its clients.
+
+Actions on managed devices. Some RMM integrations let PSA events trigger scripts or runbooks on client devices. According to a post on the mspsintheuk Discord channel, NinjaOne is disabling its HaloPSA integration globally as a precaution.
+
+What Huntress Is Seeing
+
+As of this writing, Huntress has not observed exploitation of Halo2Shell in our partners' environments.
+
+Across those servers and the wider Huntress fleet, we found no sign of the exploit's code-execution stage. The earlier stages (database access, the admin API key and the password reset) do not start processes, so endpoint telemetry can't rule them out; only IIS logs and HaloPSA's API application list can.
+
+What this means for Huntress partners and customers
+
+If you self-host HaloPSA and the Huntress agent runs on that server, our SOC is watching it for signs of Halo2Shell exploitation. We've sent high-severity incident reports to the partners we identified as potentially vulnerable, with steps to take HaloPSA offline and check for compromise. If we see exploitation, we'll isolate the affected server and send an incident report with remediation steps.
+
+Technical Details
+
+Halo2Shell moves from an anonymous web request to code execution as NT AUTHORITY\SYSTEM, with no login, API key or admin session needed. The steps below combine the researcher's description with Huntress's static analysis of the published code; we have not yet run the POC in a lab.
+
+Bypassing the anonymous gate. An unauthenticated POST to /api/Tickets with HaloPSA's Slack-import flags (_importtype set to slack) gets past the check that normally limits what anonymous callers can do. Halo's WAF rules also cover /api/kbarticle/vote, which suggests a second entry point.
+
+SQL execution. A caller-supplied sqllookup runs attacker-controlled SQL as the IIS app pool's database login, giving read and write access to the HaloPSA database.
+
+Admin API key. The exploit uses that access to mint an administrator API key, registered as an API application named HALOPSA-OP-*.
+
+Optional admin password reset. The code can also reset an administrator's password, but doesn't have to.
+
+Code execution. With the admin key, the exploit stages files through HaloPSA's email storage, then injects a WebKit payload into an email template preview (POST /api/EmailTemplate/preview). HaloPSA renders the preview with its bundled wkhtmltoimage.exe, and the payload gets the renderer to launch cmd.exe and a staged PowerShell script.
+
+Escalation to SYSTEM. The exploit abuses the IIS app pool's SeImpersonatePrivilege to escalate to SYSTEM, then opens a reverse shell.
+
+Cleanup. The exploit deletes its own staged files.
+
+The resulting process tree on a compromised server:
+
+w3wp.exe └─ wkhtmltoimage.exe └─ cmd.exe └─ powershell.exe -File ...\Attachments\SentItems\<id>\r-*.ps1 └─ h-*.exe --reverse <host> <port> └─ powershell.exe -WindowStyle Hidden -EncodedCommand ... (SYSTEM)
+
+Mitigation Guidance
+
+If you run HaloPSA on premises, act now, even if you haven't received an alert from Huntress. We agree with Halo's latest guidance: take it offline. WAF rules match specific request patterns, and attackers routinely tweak public exploits to slip past them.
+
+Take HaloPSA offline. Stop the Halo site and its services, and block access from both the internet and your internal network. Do this for every instance, including test and UAT servers and servers without ""Halo"" in the name. Keep them offline until Halo releases a fixed version.
+
+If you can't take it offline yet, apply Halo's WAF rules as a stopgap. They block POST requests to /api/tickets and /api/kbarticle/vote that carry an _importtype of ""slack"", extra_actions, or sqllookup, plus bodies too large to inspect. The full rules are in Halo's incident notice.
+
+Preserve evidence before making changes. Snapshot the server and copy the IIS logs before you reboot, patch or clean up. The exploit deletes its own files.
+
+Check for signs of compromise using the IOCs below. Start with API applications you didn't create (especially HALOPSA-OP-*), administrator passwords that changed, and IIS log requests with the user agent Halo2Shell/1.0 or an anonymous POST /api/Tickets followed by POST /api/EmailTemplate/preview.
+
+Don't treat a clean check as proof. The password reset is optional, every name in the exploit is easy to change, and an attacker could stop after taking the database or an API key without starting a single process.
+
+If you find any of these signs, isolate the server and engage your incident response team. From a clean machine, rotate every password, API key and secret stored in HaloPSA, including Microsoft 365, RMM, and other integrations. Review those platforms for activity you didn't initiate, and warn clients to treat unexpected email from your ticketing system with caution.
+
+Before bringing HaloPSA back online, install Halo's fixed version once it's available and repeat the checks above.
+
+Halo says hosted customers are protected by WAF rules and that it is still monitoring traffic. Hosted HaloPSA customers should follow Halo's incident page for updates on the permanent fix.
+
+If your IT provider manages your systems, you can't patch their PSA, but you can limit the fallout:
+
+Ask your provider whether they use HaloPSA, whether it's self-hosted, and what they've done in response to this vulnerability.
+
+Verify unusual requests out of band. Treat unexpected password resets, payment changes or software installs that arrive through your provider's ticketing email with caution, and confirm them by phone using a number you already have.
+
+Review access your provider holds. Check Microsoft 365 sign-ins, admin accounts and app consents tied to your provider for activity that doesn't match work you requested.
+
+Indicators of Compromise (IOCs)
+
+These indicators come from static analysis of the published exploit code. None have been observed in the wild. All of them are easy for an attacker to change.
+
+Item
+
+Description
+
+User-Agent Halo2Shell/1.0
+
+Default user agent used by the exploit, recorded in IIS logs
+
+Anonymous POST /api/Tickets
+
+Initial unauthenticated request in the chain
+
+POST /api/kbarticle/vote with extra_actions or sqllookup in the body
+
+Possible alternative entry point, based on Halo's WAF rules [CONFIRM]
+
+POST /api/EmailTemplate/preview
+
+Request that triggers code execution through the HTML-to-image converter
+
+API application named HALOPSA-OP-* with description ""HALOPSA operator temporary API key""
+
+Admin API key the exploit creates in HaloPSA
+
+w3wp.exe > wkhtmltoimage.exe > cmd.exe > powershell.exe
+
+Process tree on a compromised HaloPSA server
+
+**...\Attachments\SentItems\\r-\*.ps1**
+
+Staged PowerShell script run by the exploit
+
+h-*.exe --reverse <host> <port>
+
+Reverse shell helper
+
+powershell.exe -WindowStyle Hidden -EncodedCommand running as SYSTEM
+
+Command run through the reverse shell",first-party,2,full
 38dc5f6d1a64,38dc5f6d1a64,2026-12-23 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Network Security,Article,When the Plan Becomes Real: An MSP's Incident Response Playbook,https://www.huntress.com/blog/an-msp-incident-response-playbook,"Attackers know that offices run lean around the holidays and long weekends, which makes this stretch of the year a smart moment to dust off your plan","Most MSPs have an incident response plan somewhere, in a binder or a shared folder. Far fewer have put it to work at 2 a.m., when an alert lands and a client's business hangs on the next few decisions.
 
 The gap between having a plan and running one is where most damage gets done. Attackers know that offices run lean around the holidays and long weekends, which makes this stretch of the year a smart moment to dust off your plan. The same logic applies whenever your team is out of the office.

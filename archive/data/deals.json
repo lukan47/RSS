@@ -1,7 +1,30 @@
 {
- "generated": "2026-12-28T02:08:16+00:00",
+ "generated": "2026-12-28T16:21:08+00:00",
  "count": 25,
  "deals": [
+  {
+   "id": "a2c6664ad4",
+   "article_id": "969421536b7b",
+   "title": "Proofpoint Completes Acquisition of Varonis",
+   "url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis",
+   "date": "2026-12-28T06:00:00+00:00",
+   "acquirer": "Proofpoint",
+   "target": "Varonis Systems",
+   "deal_type": "acquisition",
+   "deal_status": "completed",
+   "disclosed_value": "$6.3B",
+   "value_usd": 6300000000,
+   "capability_overlap": [
+    "AI Security",
+    "Data Security Posture Management"
+   ],
+   "consolidation_theme": "AI security",
+   "acquirer_tracked": "Proofpoint",
+   "target_tracked": "Varonis",
+   "tracked": true,
+   "security_relevant": true,
+   "sources": 7
+  },
   {
    "id": "1b3d0c921b",
    "article_id": "4d0767b572c9",
@@ -256,29 +279,6 @@
    "consolidation_theme": "AI security",
    "acquirer_tracked": "CrowdStrike",
    "target_tracked": "",
-   "tracked": true,
-   "security_relevant": true,
-   "sources": 6
-  },
-  {
-   "id": "43c32fe4b7",
-   "article_id": "a11778c076b2",
-   "title": "Proofpoint CEO Sumit Dhawan Speaks to $6.3 Billion Varonis Systems Acquisition",
-   "url": "https://www.proofpoint.com/us/newsroom/news/proofpoint-ceo-sumit-dhawan-speaks-63-billion-varonis-systems-acquisition",
-   "date": "2026-11-01T20:41:01+00:00",
-   "acquirer": "Proofpoint",
-   "target": "Varonis Systems",
-   "deal_type": "acquisition",
-   "deal_status": "announced",
-   "disclosed_value": "$6.3B",
-   "value_usd": 6300000000,
-   "capability_overlap": [
-    "AI Security",
-    "Data Security Posture Management"
-   ],
-   "consolidation_theme": "Platform consolidation",
-   "acquirer_tracked": "Proofpoint",
-   "target_tracked": "Varonis",
    "tracked": true,
    "security_relevant": true,
    "sources": 6

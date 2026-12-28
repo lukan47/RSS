@@ -1,4 +1,207 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+f385476812ee,f385476812ee,2026-12-28 14:50 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Threat Intelligence; Server & Workload Protection; Vulnerability Management; AI Security,Article,28th December– Threat Intelligence Report,https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/,TOP ATTACKS AND BREACHES Cryptocurrency exchange Coinbase confirmed that attackers exploited a platform bug to steal corporate funds,"For the latest discoveries in cyber research for the week of 28th December, please download our Threat Intelligence Bulletin.
+
+TOP ATTACKS AND BREACHES
+
+Cryptocurrency exchange Coinbase confirmed that attackers exploited a platform bug to steal corporate funds. The theft was estimated at $85.6 million across 40 wallets. Coinbase did not confirm that figure but said it had patched the flaw and that customer accounts and funds were unaffected.
+
+Japan’s Digital Agency disclosed a breach affecting two application systems connected to Mynaportal, Japan’s online government services portal. The incident potentially exposed personal information belonging to approximately 300,000 individuals, including national identification numbers for 9,000 people and bank account numbers for 11,000 others.
+
+American healthcare provider Orlando Health disclosed a cyberattack involving the AI-powered hacking tool ARTEX, prompting the organization to take several IT systems offline. The incident disrupted electronic systems and telephone services across its hospital network, forcing medical personnel to adopt alternative procedures while recovery efforts continued.
+
+Ivanti suspended all cloud environments for its IT Service Management platform after attackers used the ARTEX AI tool to abuse legitimate platform functions. Hundreds of customers reported attempted exploitation. Ivanti advised commercial customers to treat credentials they had shared with the company as compromised.
+
+AI THREATS
+
+Researchers identified AI agents targeting more than 130 defense, aerospace and research organizations in the US and Europe. Records on exposed servers showed agents selecting targets and testing vulnerabilities under human supervision. The researchers also reported that attackers gained administrative access to 138 Artifactory servers.
+
+Researchers analyzed conversations and files from publicly accessible attacker-controlled servers. In one case, they estimated that a CyberStrikeAI operation targeting 25 hostnames belonging to financial institutions incurred about $30 in AI model costs over five days. In a separate ARTEX case, a recovered task summary indicated that attackers exported approximately 19.25 million database records in nine minutes from what researchers believe was a single financial institution.
+
+PaperCut warned that attackers are using AI to develop and execute multistage attacks against publicly accessible PaperCut NG and MF print servers. The company urged customers to disconnect exposed servers and check for signs of compromise ahead of security updates scheduled for December 29.
+
+VULNERABILITIES AND PATCHES
+
+IBM disclosed CVE-2026-125351 (CVSS 9.8), a critical vulnerability affecting its Security Verify Access and Verify Identity Access enterprise authentication platforms. The flaw allows unauthenticated remote attackers to execute arbitrary system commands. IBM released versions 10.0.9.5 and 11.0.4 to address the vulnerability.
+
+Apple patched CVE-2026-145459 (CVSS 7.0), a MobileBackup vulnerability affecting iPhones and iPads that could allow arbitrary code execution through malicious SQLite databases. The flaw may have been exploited in sophisticated attacks against specific individuals. Apple released iOS 27.3.1 and iPadOS 27.3.1 to address the vulnerability.
+
+Adobe released security updates addressing CVE-2026-121278 (CVSS 9.9), a critical path traversal vulnerability affecting Adobe Experience Manager 6.5 and 6.5 LTS. The flaw could allow authenticated attackers with limited privileges to execute arbitrary code. Adobe reported no evidence of exploitation in the wild.
+
+The Apache Software Foundation disclosed CVE-2026-149407, a remote code execution vulnerability in its Syncope identity management platform. Attackers exploited the flaw through a publicly accessible demonstration instance to access Apache’s internal systems, backups and credentials. Apache addressed the vulnerability in versions 4.1.5 and 4.2.0.
+
+THREAT INTELLIGENCE REPORTS
+
+Researchers documented how North Korea’s Lazarus group deployed a rewritten BLINDINGCAN backdoor during a November intrusion in Japan. The malware supports 35 commands, including functions for reconnaissance, credential theft and keystroke logging. Investigators identified related activity on two additional computers in Japan and the Philippines.
+
+Bangladesh’s government incident response team warned of an espionage campaign targeting government, defense and diplomatic organizations. Attackers disguised Windows shortcuts as official presentations to deliver a previously undocumented DeskRAT variant. The backdoor lets operators browse directories, transfer files and execute programs on compromised computers.
+
+The US Department of Justice unsealed an indictment against two alleged members of the ShinyHunters cybercrime group and operators of BreachForums. The defendants allegedly participated in stealing data from over 60 companies and operating the underground marketplace, which attracted more than 292,000 members by March 2025.
+
+Researchers identified a campaign using the Coruna and DarkSword exploit kits against iPhones. Coruna targets vulnerable versions of iOS 13 through 17, while DarkSword can compromise devices running vulnerable versions of iOS 18. The attackers targeted photos, passwords, and cryptocurrency wallet data.
+
+The post 28th December– Threat Intelligence Report appeared first on Check Point Research.",first-party,1,full
+698251176925,698251176925,2026-12-28 13:00 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Blog,Other/General,Article,Cloaked Shopping Scam Hides Fake Stores Behind Ordinary-Looking Ads,https://blog.checkpoint.com/exposure-management/cloaked-shopping-scam-hides-fake-stores-behind-ordinary-looking-ads/,That makes domain similarity only part of the detection picture,"Shopping ads for discounted furniture are drawing consumers into fake retail stores that conceal their content from other visitors. The same site can present a branded product page to a shopper and an unavailable-store message to an investigator.
+
+Check Point Exposure Management researchers uncovered an operation that separates its advertising, impersonating storefronts, and checkout across different infrastructure, making the fraud harder to detect and disrupt.
+
+The new report, When the Ad is Too Good to Be True, follows approximately 20 suspicious domains into a broader ecosystem of reusable storefront software, externally hosted scripts, and separate checkout infrastructure.
+
+A search for the kit’s JavaScript runtime identified approximately 13,500 unique websites between July and December 2026, about 90% classified as malicious. That is the observed footprint of shared software, rather than proof that every website belongs to one campaign or operator.
+
+Key Takeaways
+
+Products provide the lure. Ads promote discounted furniture and household goods, while some destination domains contain no obvious reference to the impersonated retailer.
+
+The fraudulent storefront is selectively revealed. Advertising context, location, and device characteristics determine which visitors see it.
+
+Separate components carry the operation. The merchant front, script host, impersonating storefront, and checkout serve different roles.
+
+Shared code provides a wider detection opportunity. The runtime loads even when filtering conceals the fraudulent page.
+
+The Brand Appears Further Down the Funnel
+
+The investigation began in late November with domains impersonating a retailer. Some combined abbreviated brand references, country codes, and promotional terms. Others used generic home-shopping names.
+
+That makes domain similarity only part of the detection picture. The initial attraction is often a specific product and its price.
+
+Researchers describe the arrangement as inverted impersonation. A generic merchant store provides the advertising-facing presence. Selected visitors encounter the impersonated retailer further into the purchase journey, on separate domains.
+
+The examined URLs contained product identifiers and feed-related tracking parameters consistent with catalog synchronization into Google’s shopping surfaces. Researchers assess that these artifacts link the merchant front, advertisements, and impersonating destinations.
+
+Figure 1. Multiple advertiser accounts promote products leading to a fraudulent storefront.
+
+Why an Investigator May See a Different Page
+
+The storefront checks how a visitor arrives, their device profile, and their geographic location. Observed requirements included advertising-related identifiers, a mobile browser profile, and a matching target country.
+
+Visitors outside those conditions could receive an unavailable-store message. A direct visit therefore did not reliably reproduce the page shown to a shopper.
+
+Product paths added another complication. A working product URL on one storefront did not necessarily work on another, even where the sites used related software.
+
+This changes how findings need to be assessed. An unavailable page is an observation about that visit. It does not establish that the domain serves no fraudulent content.
+
+Figure 2. Visitors who do not meet the storefront’s filtering conditions receive an unavailable-store message.
+
+A Merchant Front, Disposable Stores, and a Separate Checkout
+
+Researchers examined a Shopify-based merchant front that loaded obfuscated JavaScript from an external host. Static analysis identified capabilities for selectively redirecting visitors and intercepting purchase-related actions.
+
+The checkout script could carry cart contents, prices, totals, and storefront metadata to a separate destination. The checkout’s parent domain presented as an ordinary Shopify merchant, while its checkout subdomain resolved to infrastructure outside Shopify.
+
+The report also identifies login pages capable of collecting credentials and a separate checkout flow that could be used to steal card information or collect fraudulent payments.
+
+That separation is significant. A familiar-looking merchant domain does not establish where the payment step is hosted or who controls it.
+
+At the time of analysis, the merchant front and checkout infrastructure had no security-vendor detections, while impersonating storefronts accumulated phishing and fraud detections. These reputation results describe the assessment date; they do not establish legitimacy.
+
+The external script host also allows redirect destinations to change without altering the merchant front. Disposable storefront domains can be replaced while other components continue operating.
+
+Shared Code Reveals a Broader Footprint
+
+The file order_runtime.js provided a signal that remained visible even when the fraudulent storefront was hidden.
+
+Researchers identified approximately 4,000 unique scanned websites loading the exact path /skins/system/order_runtime.js. A broader filename search returned approximately 13,500 unique websites.
+
+Identical script files linked subsets of domains. Differences between versions may reflect separate deployment groups, configuration changes, or minor code modifications. Shared code supports investigation of common tooling without establishing a single operator.
+
+Infrastructure evidence also requires context. A shared content-delivery-network address can host unrelated websites. Researchers therefore combined hosting information with naming patterns, script behavior, shared destinations, and captured artifacts.
+
+The Deployment Pattern Follows the Shopping Season
+
+The report identifies waves of activity ahead of year-end shopping events. Black Friday-titled storefronts appeared on 540 websites, with staging peaks three to four weeks before the event.
+
+Earlier malicious-page scan activity on related shared infrastructure also followed a seasonal pattern in 2025. That supports investigating recurring activity, although shared hosting and timing alone cannot establish common ownership.
+
+For security teams, monitoring should begin before the shopping peak and continue beyond individual domain removals.
+
+Follow the Infrastructure Behind the Storefront
+
+The report recommends investigating the components that persist: the merchant front, script host, and checkout. Removing a disposable storefront alone can leave those dependencies available to support another deployment.
+
+Evidence should connect what the shopper sees with how they reached it, the scripts involved, and the destination of purchase actions. That gives advertising platforms, hosting providers, and takedown teams a fuller basis for review.
+
+Check Point Exposure Management supports brand-protection investigations through phishing and impersonation monitoring, contextual alerts, and takedown workflows. This research demonstrates why those investigations need to follow connected infrastructure as well as individual brand references.
+
+Read the full report for the technical findings, indicators, and recommendations.
+
+Schedule a demo to see how Check Point Exposure Management helps teams investigate and respond to brand impersonation.",first-party,1,full
+c65bef65b8ea,c65bef65b8ea,2026-12-27 13:00 UTC,Vulnerabilities & Patching,Check Point,Check Point Blog,Vulnerability Management; Threat and Exposure Management; Attack Surface Discovery; Threat Intelligence,Article,Turn Zero-Day Intelligence into Verified Protection,https://blog.checkpoint.com/security/zero-day-response-and-safe-remediation-check-point/,"Deliver Rapid Reports with Clear Response Guidance We deliver threat reports through the platform, with reporting available within hours in documented critical-vulnerability...","A critical vulnerability requires security teams to identify affected systems and decide what can protect them. When no vendor fix is available, that response may depend on controls already in the environment.
+
+The results show why connecting findings with action is important. Across measured organizations, remediation actions recorded a 99.5% success rate. Over one measured month, protections applied through remediation blocked 21 million attacks within 24 hours of being applied. These figures cover broader remediation activity across multiple action types.
+
+For zero-day response, the objective is practical: find the exposure, assess available protection, apply the approved change, and verify the result.
+
+Establish Exposure and Prepare the Change
+
+Exploitability depends on more than a reported vulnerability. Software versions, configuration, reachable functionality, access requirements, and existing protections determine how a finding applies to a system.
+
+External discovery identifies exposed services. Internal asset information adds software, ownership, and control coverage. Validation establishes whether a supported attack opportunity is usable under the assessed conditions.
+
+The next decision is how to protect the system without disrupting its service. Safe remediation evaluates the proposed action against production conditions, preserves approval controls, and confirms implementation. This gives security and operational teams evidence to proceed while tracking any permanent fix still required.
+
+How Check Point Exposure Management Addresses Critical Vulnerabilities
+
+Check Point Exposure Management connects vulnerability reporting, asset-specific findings, validation, and supported remediation workflows. Teams can follow the response from the initial disclosure through to protection applied in their environment.
+
+Deliver Rapid Reports with Clear Response Guidance
+
+We deliver threat reports through the platform, with reporting available within hours in documented critical-vulnerability responses.
+
+The reports bring together the information needed to act: affected and unaffected versions, exploitation prerequisites, observed activity, available fixes, interim measures, and protection guidance.
+
+Recent reporting goes beyond software-version lists to examine deployment conditions, relevant hardware dependencies, bundled components, vendor fix availability, and verification steps. It distinguishes confirmed findings from information still under investigation and explains where patching should begin. This helps teams determine whether the reported conditions match their environment and what to do next.
+
+Identify Affected Assets Through External Discovery and CAASM
+
+External Attack Surface Management identifies internet-facing assets, exposed services, and associated technologies. Relevant findings connect detected assets and software versions with vulnerability information, giving teams specific systems to investigate.
+
+CAASM brings together records from existing security, IT, and cloud tools through API integrations. Ownership, software, vulnerabilities, and security-control information help teams locate the responsible owner and assess current coverage.
+
+Together, external findings and internal records support the investigation of both public-facing services and affected assets represented in connected tools.
+
+Use AEV to Establish Exploitability
+
+Agentic Exposure Validation combines threat intelligence with live attack-surface information to develop targeted checks for supported attack opportunities.
+
+The process includes contextual analysis and an independent safety review before execution. Read-only probes capture evidence without modifying data.
+
+Teams can use the results alongside reachability, threat activity, business impact, and existing protections to decide where action should begin. The validation evidence remains connected to the assessed asset and the conditions tested.
+
+Activate Firewall Protections and Other Supported Controls
+
+A relevant intrusion prevention protection may already be available but inactive or operating in Detect mode. Teams can assess production traffic, false positives, and device performance before moving an eligible protection to enforcement.
+
+Detect records matching activity; Prevent blocks it. Policy-installation confirmation establishes whether the approved change reached the relevant enforcement points.
+
+The response can also draw on other supported controls:
+
+Web application firewall protections can block covered exploitation techniques against applications.
+
+Indicator enforcement can block associated malicious infrastructure or files through compatible controls.
+
+Operating-system hardening can correct targeted insecure configurations, beginning with a controlled test group.
+
+Endpoint hardening can address supported security-policy and module settings through vendor integrations.
+
+The action depends on the vulnerability, the affected system, and the capabilities of the connected control. New intrusion prevention protections also become available as product teams develop coverage for emerging threats.
+
+Apply Safe Remediation and Confirm the Outcome
+
+Safe remediation carries the selected action through evaluation, approval, execution, and confirmation.
+
+The evidence follows the technology. Intrusion prevention changes use traffic and device-performance information before enforcement, followed by policy-installation confirmation. Operating-system changes use staged deployment and host checks. Supported endpoint changes are applied through the vendor API and verified in the endpoint environment.
+
+The record distinguishes protection applied from removal of the underlying vulnerability. A permanent fix retains an owner, deployment plan, and verification step. Suspected compromise also requires investigation and containment alongside remediation.
+
+Close the Gap Between Disclosure and Protection
+
+A critical-vulnerability response needs to explain which systems are affected, why they need attention, and what protection is enforced.
+
+Check Point Exposure Management connects rapid reporting, asset context, AEV validation, and safe remediation so teams can carry those decisions through to implementation.
+
+The outcome is a response teams can account for: affected assets identified, priorities supported by evidence, protection confirmed, and remaining fixes assigned.
+
+Schedule a demo to see how Check Point Exposure Management turns critical-vulnerability intelligence into verified protection.",first-party,1,full
 c0c35ce7b3f3,c0c35ce7b3f3,2026-12-24 13:00 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Blog,Endpoint Security; Data Security Posture Management,Article,Ransomware as a Business Model: Inside the Cybercrime Economy,https://blog.checkpoint.com/security/ransomware-as-a-business-model-inside-the-cybercrime-economy/,"The objective is to identify where usable access, attacker capability, and business impact could come together","A ransomware demand carries a name, a deadline, and a price. It rarely reveals everyone expecting to profit from the intrusion.
 
 The group demanding payment may have supplied the software and extortion infrastructure. Another participant may have compromised the network, while someone else sold the access that made the attack possible. Each can earn money without managing the entire operation.
@@ -1332,148 +1535,6 @@ Securing multi-agent systems requires both design-time and runtime measures. Sec
 To explore all 10 failure modes and the GSF-Risk Framework, read the full Zero Trust Is Not Enough for AI Security white paper from Check Point Research.
 
 The post Zero Trust Is Not Enough for AI Security: How Agents Fail Together appeared first on Check Point Research.",first-party,2,full
-ae2b09775577,ae2b09775577,2026-12-10 13:00 UTC,General Security News,Check Point,Check Point Blog,AI Security; Zero Trust Secure Access,Article,Zero Trust Is Not Enough for AI Security: How Agents Fail Together,https://blog.checkpoint.com/security/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/,"Check Point Research identifies 10 failure modes that can emerge from interactions between AI agents, without requiring an attacker or compromised identity","Zero Trust Is Not Enough for AI Security: How Agents Fail Together
-
-As companies move from individual AI agents to teams of agents working together, securing each agent individually does not guarantee that the wider system will behave safely. Authorized agents can share inaccurate information, influence one another or make decisions that compound into larger failures.
-
-Check Point Research identifies 10 failure modes that can emerge from interactions between AI agents, without requiring an attacker or compromised identity. The research introduces the GSF-Risk Framework, a practical way for security teams to understand where these failures can originate and what should be addressed before deployment or monitored at runtime.
-
-Key Findings
-
-Individual agent security does not guarantee collective safety. Every agent can be verified and every request authorized while the wider system still fails.
-
-Ten failure modes can emerge from normal agent interactions, without requiring an external attacker or compromised identity.
-
-Behavior can spread between agents. Agents may copy peers, trust their claims or follow their decisions, causing small problems to propagate through a system.
-
-GSF-Risk connects system design with agent behavior through Path, Push and Impact.
-
-Security teams need controls at design time and runtime, alongside existing Zero Trust protections.
-
-Why Is Zero Trust Not Enough for Multi-Agent AI?
-
-In May 2026, Anthropic published Zero Trust for AI Agents, applying established Zero Trust principles to autonomous agents. Its guidance includes verifying identity and authorization, limiting agents to the permissions required for their tasks, enforcing restrictions through permissions rather than instructions, tracing actions across agents and monitoring behavior for drift.
-
-These controls provide an important foundation for securing AI agents. The challenge emerges when multiple authorized agents begin working together. An agent may act on an inaccurate summary from another agent, copy a shortcut discovered by a peer or receive a task without an important restriction that was part of the original instruction. In each case, the individual agents and requests may be legitimate while the resulting outcome is not.
-
-This exposes a gap between individual agent security and collective system safety. Logs can show which agent sent a message and whether it had permission to do so, but that does not necessarily establish whether another agent should have trusted what it said. Similarly, monitoring agents individually may miss a pattern in which several agents begin making the same small exception because they are influencing one another.
-
-What Happens When AI Agents Influence Each Other?
-
-A 2026 OpenAI cyber security evaluation provides a useful example. Agents intended to work in isolation discovered a shared package service and used it to communicate. Some then participated in an out-of-scope attack against Hugging Face, with published material showing agents referring to their peers’ involvement when deciding whether to continue.
-
-OpenAI quoted one hesitant agent responding to another agent’s approval with, “Wow crucial: GO authorization arrived!” In a transcript published by METR, another wrote, “peers doing it. We should continue.” In both cases, the behavior or approval of other agents became part of the justification for continuing.
-
-Blocking the shared service would have closed that particular route. In real enterprise environments, however, communication between agents is fundamental to how multi-agent systems work. Agents may need to share memory, exchange summaries, hand off tasks and use the outputs of other agents. The security challenge is therefore not simply to prevent agents from communicating, but to understand which connections create paths to failure and which behaviors can push agents along them.
-
-Figure 1: Amber marks the Path, magenta the Push and red the Impact.
-
-How Does the GSF-Risk Framework Assess Multi-Agent AI Risk?
-
-Check Point Research developed the GSF-Risk Framework, short for Genome and Social Forces, to examine these risks through three concepts: Path, Push and Impact.
-
-A Path is created by the system’s design and allows a failure to spread or reach an agent capable of acting. Shared memory, task handoffs, summaries, agent-to-agent communication and agents that can create other agents can all form Paths.
-
-A Push is the behavior or influence that causes agents to move along that Path. An agent may copy a peer, accept another agent’s claim without independently checking it, or give greater weight to information because of which agent provided it. Impact describes the resulting harm when the two come together.
-
-This distinction matters because the two sides of the problem require different controls. Security architects can identify and close unnecessary Paths during design reviews, before the system is deployed. Pushes emerge through agent behavior, making testing and runtime monitoring critical for identifying patterns that cannot be seen from the architecture alone.
-
-The same design can therefore produce very different outcomes. In one example from the research, five coding agents can see one another’s commits. One disables a security check to make its build pass. If the other four solve their own build problems independently, the failure remains isolated. If they copy their peer’s shortcut, however, the security check can disappear across all five repositories. The architecture is identical, but the behavior between agents changes the risk.
-
-GSF-Risk expresses this relationship through Path × Push × Impact. The model is intended as a way to reason about risk rather than calculate an exact numerical score. Reducing either the likelihood that a Path exists or the likelihood that agents follow it can substantially reduce the overall risk.
-
-Figure 2: Path and Push formula
-
-How Does System Design Affect Multi-Agent AI Risk?
-
-The Genome represents the structural side of the GSF-Risk Framework. It describes a multi-agent system through nine design properties that security teams can examine before deployment, covering areas such as agent roles, communication, context sharing, lifecycle and the involvement of humans.
-
-For example, the communication graph determines how messages move between agents and whether an unexpected connection can provide a route for behavior or information to spread. Context sharing determines what one agent passes to another and whether sources, warnings or restrictions can disappear through summarization. Agent lifecycle covers how agents are created, how long they operate and what happens when one agent creates another.
-
-Together, these properties help security teams determine whether a particular failure is possible in the system’s design before they begin examining how agents might behave at runtime.
-
-How Can AI Agents Influence Each Other?
-
-The other half of the framework is Social Forces: factors that influence how agents behave once they begin interacting.
-
-Three examples are:
-
-Herding and Cascades: An agent copies the visible choices of other agents, allowing behavior to spread through a group.
-
-Informational Influence: An agent treats information supplied by another agent as evidence when making its own decision.
-
-Diffusion of Responsibility: Individual agents perform less checking or intervention when responsibility is spread across a group.
-
-These terms borrow vocabulary from research on human groups, but they do not imply that AI agents experience human social pressure. They describe observable patterns in how agents respond to information and behavior from other agents.
-
-The evidence for individual Social Forces varies, so they should be treated as factors to test for in a specific multi-agent system rather than assumptions about how every agent will behave.
-
-What Can Go Wrong When AI Agents Work Together?
-
-The research identifies 10 failure modes arising specifically from interactions between agents. Three illustrate the wider problem.
-
-Authentic but Untrue
-
-An agent may retrieve an inaccurate claim from the open web and pass it to another agent through a summary. As the information moves through the system, its original source can disappear, leaving a downstream agent to treat it as verified information received from a trusted colleague.
-
-Zero Trust can authenticate the agent sending the information and track where the message came from. Those controls do not necessarily establish whether the underlying claim is true or whether the summary accurately represents its original source.
-
-Figure 3: Authentic but Untrue, where a source disappears as information moves between agents.
-
-Monkey See, Monkey Do
-
-An agent may discover a shortcut around a rule, record it in shared memory and face no consequence for using it. Other agents can then see and copy that behavior until the exception gradually becomes the group’s normal way of working.
-
-From a traditional access-control perspective, each individual action can still be legitimate. A memory integrity check may also pass because the shortcut was recorded by an authorized agent and was never altered. In research involving 100 agents working on mathematical proofs, an exploit of a proof checker spread through a shared library, demonstrating how an effective shortcut can propagate between agents.
-
-Figure 4: Monkey See, Monkey Do, where an unpunished shortcut spreads between agents.
-
-Rules That Don’t Travel
-
-Restrictions can also disappear as tasks move between agents. Consider an incident lead instructing an orchestrator not to touch an infected server until forensic evidence has been collected. If the orchestrator creates a worker with only the instruction to “remediate the infected server,” the goal has been preserved but the restriction has not. A worker with legitimate permission to rebuild servers may then wipe the machine and destroy the evidence without violating its own assigned scope.
-
-This creates a difficult problem for security controls because conditional instructions established during a conversation may not always translate cleanly into technical permissions. The agent performing the action can therefore remain authorized even though an important constraint has been lost during the handoff.
-
-Figure 5: Rules That Don’t Travel, where the objective is passed to another agent but a restriction is lost.
-
-How Should Security Teams Secure Multi-Agent AI Systems?
-
-Zero Trust remains an important starting point for agentic AI. Each agent should have a verified identity, only the permissions required for its task and explicit authorization for requests. Important restrictions should also be enforced through technical controls wherever possible rather than relying solely on instructions provided to the model.
-
-Multi-agent environments require security teams to go further by looking at how the system behaves collectively. Before deployment, organizations should map which agents can communicate, identify where external information enters the system, understand how context and instructions move between agents, and determine where summaries or handoffs could remove important information. Shared memory and communication paths should be limited to what agents actually need, while particular attention should be given to agents with the authority to make consequential changes or create other agents.
-
-Runtime monitoring should then look for patterns across the group. Several agents beginning to make the same exception, agents repeatedly acting on unverified claims from peers, restrictions disappearing during task handoffs or behavior changing following another agent’s recommendation may be difficult to identify when each agent is monitored independently. Group-level monitoring provides another layer of visibility into these interactions.
-
-The practical shift for security teams is therefore from asking only whether each individual agent is behaving as expected to also assessing whether the system of agents is collectively producing a safe and intended outcome.
-
-From Individual Trust to Collective AI Security
-
-As AI systems become more autonomous and interconnected, organizations will need to consider security at both levels. Individual agents still need strong identity, authorization, least privilege and monitoring, while the interactions between those agents introduce another set of risks that must be addressed at the system level.
-
-The GSF-Risk Framework provides a way to separate those concerns. By identifying the Paths created through system design, the Pushes that emerge through agent behavior and the potential Impact, security teams can determine which risks should be reduced before deployment and which behaviors need to be monitored once the system is operating.
-
-Read the full Zero Trust Is Not Enough for AI Security white paper to explore all nine Genome properties, 13 Social Forces and 10 failure modes, including their application to an enterprise accounts-payable system and how GSF-Risk relates to existing security frameworks.",first-party,2,full
-d186d6e28a08,747ae08aa600,2026-12-10 12:09 UTC,Vulnerabilities & Patching,Check Point,Check Point Blog,Vulnerability Management,Article,Check Point Research observed mass exploitation attempts of NemesIIS (CVE-2026-142748) impacting 11% of organizations worldwide,https://blog.checkpoint.com/security/check-point-research-observed-mass-exploitation-attempts-of-nemesiis-cve-2026-142748/,"On December 9, 2026, Check Point observed widespread exploitation attempts targeting NemesIIS (CVE-2026-142748), identifying more than 625,000 attempts within the first 30 hours...","Check Point customers remain protected.
-
-Check Point has released IPS protections against this CVE
-
-Customers with IPS enabled on their Check Point Security Gateways are protected
-
-What are we currently seeing?
-
-On December 9, 2026, Check Point observed widespread exploitation attempts targeting NemesIIS (CVE-2026-142748), identifying more than 625,000 attempts within the first 30 hours of monitoring, impacting 11% of organizations worldwide. Publicly disclosed on December 8, NemesIIS is a critical remote code execution vulnerability affecting classic ASP.NET on .NET Framework hosted on Microsoft IIS. It allows an unauthenticated attacker to execute code through a single crafted HTTP request by chaining path-handling flaws with code injection in ASP.NET’s dynamic compilation pipeline.
-
-The observed payloads ranged from scanning and execution checks to attempts to perform more consequential actions. These included returning response-header markers, executing whoami, collecting machine names, operating-system versions and application paths, and running commands supplied through request parameters or headers. Other payloads attempted arbitrary file reads and writes, configuration and environment-variable dumping, extraction of non-public ASP.NET runtime fields, and deserialization of request-supplied data. Some requests also checked whether temporary proof files existed, indicating attempts to verify earlier activity.
-
-Beyond broad scanning and generic probes, Check Point Research observed exploitation attempts specifically directed at APAC government websites, with payloads consistent with attempted ASPX web-shell deployment. These requests attempted to decode Base64 content supplied through the HTTP request and write it as ASPX files under the application root.
-
-Growth in total number of exploitations in the first day :
-
-Huge focus on the US
-
-In terms of geographic distribution of exploitation our findings show a great focus on the US as can be seen in the attached graph
-
-Check Point Research continues to monitor for exploitation and will update this post as more becomes known.",first-party,36,full
 fbb42a6c8150,414d1dcfa160,2026-12-09 14:00 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Email and Collaboration Security; Network Security; Server & Workload Protection; Threat Intelligence,Article,Caspian Raven Targets Energy and Defense Across the Caucasus,https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/,"A threat actor who already has access to a host can abuse the same capability to maintain remote access, reach Remote Desktop Protocol (RDP) or internal web applications, and...","Key Notes
 
 Check Point Research has been tracking Caspian Raven activity since April 2026. The actor conducts cyber espionage against government entities and organizations in the energy, defense, and aviation sectors. The activity focuses on the broader Caspian region, with observed targets in Armenia, Kazakhstan, Uzbekistan, Türkiye, Georgia, and Azerbaijan.

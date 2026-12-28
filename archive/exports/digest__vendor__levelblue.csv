@@ -1,4 +1,109 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+0c49e789738f,0c49e789738f,2026-12-28 15:00 UTC,General Security News,LevelBlue,LevelBlue Blog,Vulnerability Management; Professional Services,Article,LevelBlue Wrapped 2026: The Year We Hit Our Stride,https://www.levelblue.com/blogs/levelblue-blog/levelblue-wrapped-2026-the-year-we-hit-our-stride,"This is ours: the research our readers found most interesting, the recognitions we earned, the partnerships that widened our offerings for clients, and the things throughout the...","The Spotify year-end ""wrapped"" reveals what you played on repeat, what artists you discovered, and what set the tone for your yearly soundtrack. This is ours: the research our readers found most interesting, the recognitions we earned, the partnerships that widened our offerings for clients, and the things throughout the year that we can look back on through a lens of nostalgic pride.
+
+Without further ado, let's recap LevelBlue's 2026.
+
+Top tracks: the research YOU liked most
+
+Across our thought leadership and technical blogs, there were a few pieces that resonated most with our readers throughout the year. From geopolitical threats, to CVEs, to research-backed recommendations, this is what our audience found the most interesting to read between meetings or over morning coffee:
+
+LevelBlue:
+
+Sydney SOC: new local analysts, same global firepower.
+
+The Exploit Window Collapse: what happens to incident response when ""patch soon"" stops being soon enough?
+
+Operation Epic Fury decoded: Iran's cyber playbook.
+
+11 essential cybersecurity controls: The controls that actually matter (coming from experts with 9,000+ incident investigations of experience).
+
+DITL of a cybersecurity director: what it looks like to turn threat intelligence into action.
+
+SpiderLabs:
+
+ClickFix → StealC: the copy-paste trick that keeps on working.
+
+Citrix NetScaler CVE-2026-88771: the hunt list you can use immediately.
+
+DragonForce: ransomware with cartel ambitions, minus the glamour.
+
+The Gentlemen’s alleged leak: a rare look behind a ransomware group's curtain.
+
+ErrTraffic v3: hide-and-seek on the blockchain, with ClickFix as the bait.
+
+Stay ahead of threats and protect your business with LevelBlue.
+
+Explore Services
+
+New collabs
+
+Please excuse us while we brag for just a moment. Since our launch in 2024 (spinning off from AT&T Cyber), we've been growing incredibly fast. 2025 saw the acquisition of Trustwave, Cybereason, and Stroz Friedberg – which cumulatively made us the largest pure-play MSSP in the world – and that momentum didn't slow down.
+
+Please join us as we scroll back through the 2026 timeline:
+
+In January, we acquired Fortra's Alert Logic, expanded vulnerability and exposure management capabilities for our MSSP partners with Tenable.
+
+Also in January, we teamed up with a partner that has massively improved our golf game, becoming the official cybersecurity provider to the PGA of America.
+
+From March through October, we significantly multiplied our partnership with SentinelOne, being named their global preferred partner for MDR and SIEM services (March), the premier remediation partner for Wayfinder Frontier AI Services (August), and becoming the global delivery partner for Wayfinder Services (October).
+
+In August, we made a multi-million-dollar investment in a local Security Operations Center (SOC) in Sydney, Australia, which provides access to onshore security analysts, local escalation pathways, and Australian regulatory expertise, backed by global 24/7 intelligence and coverage.
+
+The year that overflowed our trophy shelf
+
+But we didn't stop there. In addition to being the largest pure-play MSSP, LevelBlue is the most recognized cybersecurity leader.
+
+Let's take a look through the 2026 shelf of our trophy case, shall we?
+
+Analyst recognition:
+
+LevelBlue named the Frost & Sullivan Company of the Year: Global Managed Security Services in Best Practices
+
+LevelBlue named an Example Vendor in 2026 Gartner® Market Overview for Co-Managed Threat Detection Services
+
+LevelBlue named a Major Player in IDC MarketScape for Asia/Pacific (excluding Japan and China) Managed Security Services 2026
+
+LevelBlue recognized as a Representative Vendor in 2026 Gartner® Market Guide for Managed Detection and Response
+
+LevelBlue named a Major Player in the 2026 IDC MarketScape for Worldwide MDR/MXDR for the Enterprise
+
+LevelBlue recognized as a Representative Service Provider in Gartner® Market Guide for Cybersecurity Incident Response Retainer Services
+
+LevelBlue named a Representative Vendor in 2026 Gartner® Market Guide for Outsourced Managed Security Services
+
+LevelBlue named a Major Player in IDC MarketScape for Managed Security Service Edge
+
+LevelBlue named a Growth and Innovation leader in the Frost Radar™: Managed Security Services in the Americas
+
+Awards and accolades:
+
+Editor's Choice for Managed Detection and Response, Top InfoSec Innovators Awards
+
+Best Company to Work For Overall, U.S. News & World Report
+
+Best Company to Work For in Information Technology, U.S. News & World Report
+
+Best Company to Work For in the Midwest, U.S. News & World Report
+
+Cyber Security Consulting Services Provider of the Year, Cyber Insurance Awards by Intelligent Insurer
+
+No. 1 Managed Security Services Provider in the Top 250 MSSPs List for 2026, MSSP Alert
+
+Trailblazing Managed Security Service Provider, Global InfoSec Awards
+
+Market Disruptor in Threat Detection, Incident Response, Hunting, and Triage Platform, Global InfoSec Awards
+
+Top 100 Security MSP, CRN
+
+2026 Managed Service Provider of the Year, SentinelOne
+
+Rookie Partner of the Year, Fortra
+
+Cheers to 2026
+
+Now please excuse us while we ring in 2027 on a high-note and celebrate the successes, growth, and expertise that fueled 2026.
+
+Ultimately, all the wins across LevelBlue can be attributed to two things: the amazing, hard-working staff that powers us and the incredible clients that trust us. Thank YOU for a phenomenal 2026.",first-party,1,full
 16f613faafee,16f613faafee,2026-12-22 15:00 UTC,General Security News,LevelBlue,LevelBlue Blog,Vulnerability Management,Article,Cyber Resilience Becomes the Key Measure of Success | 2027 Predictions: Part 3,https://www.levelblue.com/blogs/levelblue-blog/cyber-resilience-becomes-the-key-measure-of-success-2027-predictions-part-3,"When detection sits with one vendor, incident response with another, and threat intelligence with a third, every seam between them is time the attacker gets for free","In the first two installments of our 2027 predictions series (part 1, part 2), our experts examined how AI is reshaping cybersecurity and how the threat landscape is evolving in response. One theme surfaced repeatedly across those predictions: attacks are accelerating, trust is becoming harder to verify, and operational disruption is emerging as a primary business risk.
 
 This shows a clear shift in how organizations will evaluate cybersecurity programs in 2027. Commonly – and understandably – security teams measure success through prevention (i.e., how many vulnerabilities were patched, how many threats were blocked, how many controls were deployed).

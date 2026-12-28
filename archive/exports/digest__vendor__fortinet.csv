@@ -1,4 +1,77 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+d8dcee5ca37b,d8dcee5ca37b,2026-12-28 14:00 UTC,General Security News,Fortinet,Fortinet Blog,Endpoint Security; AI Security; Data Security Posture Management,Article,Secure the Browser without Replacing the Browser,https://feeds.fortinet.com/~/978140300/0/fortinet/blogs~Secure-the-Browser-without-Replacing-the-Browser,"With FortiSASE Secure Browser, administrators can deploy a browser extension across supported browsers and apply distinct security profiles to different users or groups","The browser has become the new workspace. Employees use it to access SaaS applications, corporate resources, generative AI (GenAI) applications, AI agents, and sensitive data. Contractors and partners also use browsers on devices that IT may not manage. And much of the data an organization cares about can move in and out of a browser session without ever passing through a traditional corporate network. Phishing, malicious content, credential theft, and accidental data leakage can all happen within the browser session itself.
+
+This has created a new security question for enterprises: Should organizations deploy an entirely new enterprise browser, or can they secure the browsers employees already use?
+
+For many organizations, a plugin-based approach delivered through a browser extension can provide a simpler, more flexible path to browser security without requiring users to adopt a browser they don’t like or are unfamiliar with.
+
+Secure the Browser Your Users Already Know
+
+Requiring employees to use an enterprise browser offers a comprehensive approach to security. With controls built directly into the browser, IT can better manage the browsing environment. For organizations looking to standardize how users browse, this can be a powerful model.
+
+But there’s a practical consideration: Most employees already use a browser they know well every day. Chrome and Edge, for instance, are deeply woven into enterprise workflows, applications, identity systems, and user habits. Introducing another browser requires deploying another application, supporting a new user experience, and maintaining an additional browser environment for IT. It may also affect productivity and user satisfaction.
+
+A plugin-based model takes a different approach: Keep Chrome or Edge as the user’s browser and add security controls where they are needed. This approach can be particularly attractive when the objective is to address specific security risks, such as malicious websites, risky browsing activity, or the movement of sensitive information through web applications, without requiring a browser migration.
+
+With FortiSASE Secure Browser, administrators can deploy a browser extension across supported browsers and apply distinct security profiles to different users or groups. This lets organizations enhance browser security without changing the existing browsing experience.
+
+FortiSASE Secure Browser can extend protection to managed endpoints running FortiClient and to supported unmanaged endpoints. Administrators can apply controls for activities such as copying and pasting content, printing pages, and uploading or downloading files, and display watermarks to deter unauthorized sharing. These controls protect sensitive information directly within the browser. Browser-level visibility and dynamic page inspection can operate without deep SSL/TLS inspection at the network level, complementing the organization’s broader traffic inspection policies.
+
+The result is straightforward: Keep the browser. Strengthen what happens inside it.
+
+Extend Protection to Unmanaged and Third-Party Devices
+
+One of the biggest challenges with traditional endpoint security is that not every device accessing corporate data is managed by IT.
+
+Consider a contractor using a personal laptop, a partner accessing a corporate SaaS application, or a temporary employee who needs access for a limited period. These users may not have the organization’s endpoint agent installed, yet they may still have access to sensitive applications and data.
+
+A browser extension provides another way to apply security controls directly within the browser without requiring the IT team to fully manage the device.
+
+FortiSASE supports deploying its Secure Browser extension to supported unmanaged endpoints, as well as alongside existing FortiClient agent or agentless proxy deployments. This flexibility makes browser security particularly useful for third-party users and unmanaged-device scenarios.
+
+Add Browser-Level Controls without Replacing Existing SASE Controls
+
+The browser discussion becomes even more relevant when viewed through the lens of secure access service edge (SASE).
+
+Organizations have spent years adding security controls to protect users, devices, applications, and networks. Secure web gateway, Firewall-as-a-Service, cloud access security broker, data loss prevention, zero-trust network access, endpoint security, and secure SD-WAN all address important parts of the problem. But every additional security product can also introduce another console, another policy framework, and another vendor to manage. That is one reason SASE has gained so much attention.
+
+From that perspective, browser security should be evaluated as part of the broader security architecture. Its value increases when browser controls complement existing protections and can be managed within the organization’s SASE environment.
+
+With FortiSASE, Secure Browser complements traffic protection delivered through agent-based and agentless deployments. Browser controls are integrated into the organization’s broader Fortinet Unified SASE strategy, extending protection to user interactions within web applications.
+
+For organizations already using FortiSASE, this provides a practical way to add browser-level protection within the platform they already operate.
+
+Protect Data Where Users Actually Interact with It
+
+Browser security is about more than blocking malicious websites. Sensitive information can leave an organization through seemingly legitimate browser actions.
+
+Can an employee upload sensitive information to an unsanctioned SaaS application? Can corporate data be copied into a public GenAI service? Can a user download sensitive information onto an unmanaged device? Can a malicious website steal credentials or deliver harmful content?
+
+These questions extend beyond network traffic to the ways users interact with websites and applications.
+
+FortiSASE Secure Browser provides controls to monitor browser activity, block web-based threats, and help prevent data exfiltration. The browser becomes another point for applying security policies, including restrictions on uploads, downloads, copying and pasting, and printing.
+
+That becomes increasingly important as organizations embrace SaaS and GenAI applications, where employees can move corporate information into web applications with just a few clicks.
+
+Avoid Creating Another Security “Island”
+
+Perhaps the biggest strategic consideration is operational. The decision extends beyond the browser itself. Security teams are already working to reduce complexity by consolidating networking and security functions. Browser protection should support that effort.
+
+With a Unified SASE approach, organizations can secure branches with secure SD-WAN, protect remote users with security service edge capabilities and zero-trust access, protect access to web and SaaS applications, and extend security controls into the browser as part of a broader architecture.
+
+This is where the plugin-based approach fits naturally into Fortinet Unified SASE. Organizations can extend protection into browsers already in use while connecting browser security to their broader networking and security strategy.
+
+Fortinet Unified SASE brings networking and security together across secure SD-WAN and FortiSASE, while Secure Browser extends protection into the browser itself.
+
+A Practical Path to Browser Security
+
+Enterprise browsers can be the right answer for organizations that want to control and standardize the entire browsing environment. However, for organizations whose priority is to strengthen protection within Chrome or Edge, a browser extension offers a more practical path without the effort of deploying and adopting a new browser.
+
+FortiSASE Secure Browser preserves the browser users already know, extends protection to supported unmanaged devices, and integrates browser controls into Fortinet Unified SASE. Organizations can address browser-level risks while building on their existing security architecture.
+
+The future of browser security does not necessarily mean deploying a new enterprise browser. It simply requires stronger protection where users, applications, and sensitive data meet.
+
+Learn more about FortiSASE and how its Secure Browser extends protection to the browsers your employees already know and use.",first-party,1,full
 16ca6b7948d5,16ca6b7948d5,2026-12-24 07:50 UTC,General Security News,Fortinet,Google News: SonicWall,Network Security,Article,Beyond Fortinet: 10 Firewall Alternatives Compared for 2027,https://news.google.com/rss/articles/CBMiV0FVX3lxTE5leEcyS3hQUy03LU9rZ3I1V3NtVF9Xbk1WREVxYnp6M09YZGVhRWtGcFpVaHZGY2ppQW5oZTZreVFqTU9rNWc5SVE0dzQwaDBSbk1tSWNhVdIBXEFVX3lxTFBUR2w1WEd5UjV2UUZxOWR1N0JOSEhCTzdSZWF3bl9XYXllaDhPekJ6UTJOUTRvS2l1Y0dsVVhGZXhRbUlZMi1YSWk2cDgzV2MzUUxzU19qdjI1SlJk?oc=5,,,aggregator,0,none
 acc8df357adf,acc8df357adf,2026-12-23 18:14 UTC,General Security News,Fortinet,CSO Online,Network Security; AI Security,Article,Village Roadshow fortifies entertainment empire with AI-powered cybersecurity,https://www.csoonline.com/article/4265011/village-roadshow-fortifies-entertainment-empire-with-ai-powered-cybersecurity.html,Outdated security infrastructure was unable to counter modern-day threats,"Melbourne-based Village Roadshow Limited, a premier entertainment conglomerate, is no stranger to complex IT infrastructure and security challenges. Its subsidiary, Village Roadshow Theme Parks, operates major Gold Coast attractions like Warner Bros. Movie World and Sea World and manages Village Roadshow Studios, Village Cinemas, and Intencity.
 
@@ -466,23 +539,6 @@ EXE
 DLL
 
 e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b",first-party,3,full
-03bc06d82f4a,03bc06d82f4a,2026-12-09 16:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Identity Security Posture Management; AI Security; Server & Workload Protection,Article,Beyond Traditional Attack Tools: Investigating the Network Behavior of AI-Driven Attacks,https://feeds.fortinet.com/~/976385081/0/fortinet/blogs~Beyond-Traditional-Attack-Tools-Investigating-the-Network-Behavior-of-AIDriven-Attacks,"Finding 2: Autonomous troubleshooting and attack strategy adaptation The agent attempted remote execution using Server Message Block (SMB), Remote Procedure Call (RPC), Windows...","Finding 2: Autonomous troubleshooting and attack strategy adaptation
-
-The agent attempted remote execution using Server Message Block (SMB), Remote Procedure Call (RPC), Windows Management Instrumentation (WMI), and scheduled tasks. After each failed attempt, it reviewed the output, ran additional checks, and tried the next option. It eventually gained lateral access and executed commands through WMI.
-
-These techniques are well established. What stood out was the automated feedback loop: read the result, adjust, and try again.
-
-That matters because multistage attacks rarely produce a single obvious event. Failed logons, service operations, and remote execution attempts may be spread across protocols and hosts. Individually, many look like routine administrative activity. Seen together, however, especially following suspicious reconnaissance or credential access, they can reveal an attack sequence.
-
-Correlating activity across hosts, protocols, identities, and time provides a more complete picture than assessing each event in isolation. Identity enrichment adds context about users, service principals, and automated workloads, but it cannot always establish whether a person or an agent initiated the activity.
-
-Finding 3: Targeted credential access through LDAP reconnaissance
-
-The AS-REP roasting test demonstrated how little network activity a credential attack can generate. The agent used Lightweight Directory Access Protocol (LDAP) queries to identify an account with Kerberos pre-authentication disabled. It made a single Kerberos authentication request, received an AS-REP response, cracked the password offline, and used the credentials to log in to another system.
-
-The credential request involved no password spraying or burst of authentication failures. Detections that rely on volume thresholds would have little activity to assess against.
-
-A single request provides limited context, but it becomes stronger evidence of compromise when combined with LDAP reconnaissance targeting vulnerable account settings and followed by authentication to another system. We cannot conclude that the agent deliberately minimized its footprint. Still, this example shows why behavioral context matters when detecting low-volume attacks.",first-party,1,full
 fb61b911f9c7,fb61b911f9c7,2026-12-08 16:05 UTC,Business & Industry News,Fortinet,Fortinet IR News,Other/General,Article,Fortinet to Host OT Security Deep Dive Webcast for Investors,https://investor.fortinet.com/news-releases/news-release-details/fortinet-host-ot-security-deep-dive-webcast-investors,"08, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (Nasdaq: FTNT), a global cybersecurity leader driving the convergence of networking and security, today announced that it will conduct a...","SUNNYVALE, Calif., Dec. 08, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (Nasdaq: FTNT), a global cybersecurity leader driving the convergence of networking and security, today announced that it will conduct a webcast on OT (Operational Technology) Security with customer ExxonMobil for investors on Monday,",first-party,1,excerpt
 8c51f5c42365,8c51f5c42365,2026-12-02 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Other/General,Article,Fortinet and Crime Stoppers International Expand Partnership to Help Keep Students Safe Online Worldwide,https://investor.fortinet.com/news-releases/news-release-details/fortinet-and-crime-stoppers-international-expand-partnership,Collaboration brings together Crime Stoppers International’s global crime prevention mission and the Fortinet Training Institute’s free cybersecurity education for primary and...,"Collaboration brings together Crime Stoppers International’s global crime prevention mission and the Fortinet Training Institute’s free cybersecurity education for primary and secondary schools worldwide SUNNYVALE, Calif., Dec. 02, 2026 (GLOBE NEWSWIRE) -- News Summary Fortinet ® (NASDAQ: FTNT), a",first-party,1,excerpt
 2d5dde80d18e,2d5dde80d18e,2026-11-30 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Cloud Risk Management; AI Security,Article,Fortinet Advances AI and Cloud Security at AWS re:Invent 2026,https://investor.fortinet.com/news-releases/news-release-details/fortinet-advances-ai-and-cloud-security-aws-reinvent-2026,"New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif","New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT and OT networking",first-party,1,excerpt

@@ -1,4 +1,45 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+d0edc00541d5,d0edc00541d5,2026-12-28 10:04 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,The Hacker News,File Security; Identity Security Posture Management,Article,"Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html,"Only sandboxes created on November 3 and 4 and active during the attack could be reached, and nothing shared with Vibe after November 4 is affected","An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.
+
+The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe, and the content and history of their Vibe sessions.
+
+Only sandboxes created on November 3 and 4 and active during the attack could be reached, and nothing shared with Vibe after November 4 is affected.
+
+""We cannot confirm precisely what data was present in each sandbox or what was actually copied,"" the company wrote. As a precaution, it told affected users to revoke and replace any credentials or secrets that may have been stored in an affected sandbox, and to check their accounts for unusual activity.
+
+The company said yesterday that it contained the access within hours, revoked the stolen credentials, and shut down every affected sandbox. It described the credentials as ""system credentials,"" in comments carried in an AFP report, translated from French, and did not identify the systems they belonged to.
+
+The customer's email does not mention stolen credentials, stating only that the company revoked access that was unauthorized.
+
+The company has not published an advisory. Nothing about the incident appeared on its security advisories page or in its trust center updates as of Monday.
+
+An ""independent investigation was conducted with the relevant authorities,"" the company said in a statement reported by Bloomberg, without naming them.
+
+Certain features of Vibe Code, the coding agent, and Vibe Work, the office assistant, use the sandboxes. The company's sandbox documentation says that every session has its own isolated environment, which is deleted when the session ends, and that the session has no access to the user's own computer.
+
+For coding tasks, the sandbox includes a GitHub token that allows the agent to clone the user-selected repositories, read their files, push commits, and open pull requests in the user's name. The token's reach is capped at the narrower of the user's own repository permissions and the grants given to the Mistral GitHub App, according to the permissions guide, and it cannot bypass branch protections.
+
+That cloned copy is the evidence problem. Reading code that is already inside a sandbox needs no new request to GitHub, so no new entry appears in GitHub's logs, and a clean history there cannot rule out that the working copy was read.
+
+What Affected Teams Can Still Check
+
+The most direct records are already gone. GitHub's organization audit log documentation says Git events, which cover actions such as cloning and pushing, are kept for seven days, so entries from November 3 and 4 were gone from that log by mid-November, weeks before Mistral's email went out.
+
+Longer windows remain. Organization audit events other than Git activity are retained for 180 days in the web interface and for up to 7 months via the API. The personal security log lists account actions from the last 90 days, which still covers early November.
+
+Organizations that exported or streamed their logs elsewhere may also still hold November's Git events.
+
+Shutting down a sandbox does not take back the keys that were stored in it, because a password or API key issued by another service stays valid until that service revokes it. For teams that ran Vibe tasks in early November, the steps that remain are these:
+
+Map the exposure: list the tasks that ran in sandboxes created on November 3 and 4, and the repositories, uploaded files, and connected services each one touched.
+
+Replace, at the issuing service, every credential or secret those tasks could have used or stored, and review that service's logs for activity after November 4. GitHub's remediation guidance covers secrets tied to repositories.
+
+Review the Mistral GitHub App's access in GitHub's account settings, and remove repository grants and authorizations the assistant no longer needs.
+
+Save the log history that still exists before its windows close. Mistral's audit log reference lists what Enterprise customers can see, such as sign-ins and API key changes, though it does not mention records of sandbox file access.
+
+The company has not said when it discovered the intrusion, how the intruder got in, how many customers are affected, or whether any customer secret or GitHub token was among what the intruder could reach. As of Monday, nothing in the public record shows a stolen token being used or a repository being changed.",press,1,full
 071e3ba23bd6,071e3ba23bd6,2026-12-23 03:35 UTC,Business & Industry News,Bitdefender,Microsoft Security Blog,Identity Security Posture Management; Email and Collaboration Security; Container Security; Threat Intelligence,Article,Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access,https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/,"Run the Protect against a threat playbook using a threat analytics profile to evaluate relevant exposures, generate detection recommendations, and identify potential attack paths","In this article
 
 Attack chain overview

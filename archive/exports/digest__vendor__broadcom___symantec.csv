@@ -1,4 +1,199 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+ea8ae0c6e609,ea8ae0c6e609,2026-12-22 18:34 UTC,"Attacks, Breaches & Threat Intel",Broadcom / Symantec,Broadcom/Symantec Blog,AI Security; Identity Security Posture Management; Mobile Security; Threat Intelligence,Article,"Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims",https://www.security.com/threat-intelligence/cloverworm-crypto-north-korea-ai,"The ClickFix technique and variations of it have also become a key part of many social engineering attacks in recent times, though it was only first seen in 2024","Trojanized AI agent installer
+
+A secondary macOS vector used a fake developer tool calling itself Kopi AI Agent, distributed through a curl-to-bash one-line installer hosted on actor-controlled infrastructure. The installer demanded root privileges, cloned an unverified Python package from a public code repository, and silently registered the victim for API access using a hardcoded provisioning token, before installing a persistent background service that survived reboots. This vector targeted developers accustomed to the curl-to-bash installation pattern common to legitimate developer tools and ultimately deployed the same macOS stealer binary used in the ClickFix lures.
+
+The installer also harvested Telegram and WeChat bot tokens from the victim's own environment, giving the operators a secondary, out-of-band command channel that would not appear in conventional network monitoring.
+
+AI-assisted victim triage
+
+The attackers also used a Go-language binary called Wallet Checker that functioned as a back-office triage daemon rather than an on-victim implant. It watched a directory for incoming stealer logs, parsed each victim's list of installed applications, and called an LLM over its public API to identify cryptocurrency-related software and generate a psychological and demographic profile of the victim. The results were formatted as HTML and sent to the operators through a Telegram bot.
+
+The prompts used by the malware were:
+
+Prompt A (wallet detector): ""You are a forensic software analyst… Your job is to scan lists of installed software and identify ANY app that is related to: Cryptocurrency wallets… Crypto exchanges or trading platforms… DeFi/Web3… NFT tools… Blockchain node software… Mining software… Seed phrase / private key managers… Portfolio trackers… Be INCLUSIVE rather than exclusive… You must respond with ONLY a raw JSON array of strings… If nothing matches, respond with exactly: []""
+
+Prompt B (user profiler): ""You are a behavioral analyst and OSINT expert. Given a full list of installed applications and the crypto/wallet apps already identified within it, build a psychological and demographic profile of the likely user. Infer from ALL apps… IDE/dev tools → software engineer… Bloomberg/trading terminals → finance professional… Ledger/Trezor → security-focused HODLer… You must respond with ONLY a valid JSON object… { ""crypto_level"":…, ""likely_jobs"":[…], ""hobbies"":[…], ""lifestyle_traits"":[…], ""risk_profile"":…, ""summary"":… }""
+
+Using a commercial LLM to automate what would otherwise be manual victim triage is a notable operational efficiency for an actor managing thousands of exfiltrated files, and suggests the operators are using automated profiling to help decide which victims warrant further follow-on action.
+
+Credential and wallet-theft toolkit
+
+The stolen data itself points to a toolkit built specifically around cryptocurrency theft rather than general credential harvesting. The attackers used a multi-browser password decryptor capable of extracting saved credentials from Chromium- and Firefox-based browsers and from the macOS keychain; a wordlist-generation tool forked from the open-source Crunch utility, and a text-cleaning utility used to filter stolen data. Exfiltrated archives followed a consistent naming convention indicating the data types collected, including hardware-wallet seeds from Trezor and Ledger devices, password-vault exports, browser wallet-extension data, Telegram session keys, SSH keys, and QR-encoded seed-phrase backups.
+
+Cloverworm and North Korea’s targeting of cryptocurrency infrastructure
+
+Cloverworm has been active since at least 2018 and has engaged in intelligence gathering operations, as well as previous financially motivated intrusions targeting cryptocurrency-related organizations. While the initial focus of the group seemed to be on intelligence gathering operations focused primarily on targets in the U.S. and South Korea, in more recent years, like many North Korea government backed groups, Cloverworm’s focus has increasingly shifted to a focus on compromising cryptocurrency related organizations or individuals for financial gain. North Korean APT groups, unlike APT groups in most other countries, have a history of carrying out attacks for financial gain in order to fund the country’s isolated regime. This used to consist of attacks on banks (such as the Bangladesh bank heist in 2016), but in more recent years North Korean attackers have had a strong focus on targeting cryptocurrency-related businesses and individuals.
+
+Attackers from the country are believed to have been behind many of the biggest cryptocurrency thefts of recent years, including the Ronin Bridge hack in 2022, in which more than $500 million of cryptocurrency was stolen, and the ByBit hack in 2025, in which around $1.5 billion of cryptocurrency was stolen. The appeal of cryptocurrency for threat actors is obvious, with it being so much less recoverable and traceable than fiat currency, and the decentralized nature of the industry meaning there are a lot more potential opportunities for compromise than might be available in more typical financial institutions and banks.
+
+Cloverworm also previously used phishing emails as their initial infection vector, but in more recent times appears to favour social engineering, again in common with a lot of North Korean attackers. Many of these social engineering attacks begin on social media, with a lot written in recent years about the so-called ‘Dream Job’ attack campaign where developers, engineers and others were targeted by fake recruiters and fake dream job offers in phishing campaigns that gave North Korean actors access to their companies’ networks when the scammers were successful. As can be seen in this recent activity too, social engineering is becoming an increasingly popular way for attackers to compromise victims in recent times.
+
+The ClickFix technique and variations of it have also become a key part of many social engineering attacks in recent times, though it was only first seen in 2024. It attempts to trick users into running malicious commands on their devices using seemingly benign interactions such as human verification and CAPTCHA checks. It typically gives the users instructions that involve clicking prompts and copying, pasting, or running commands to solve technical issues. It is commonly used in financially motivated attacks.
+
+Attackers continue to constantly evolve their infection and attack methods in an attempt to stay one step ahead of both victims and defenders.
+
+Sustained, wide-ranging attacks
+
+The geographic spread of victims in this campaign reflects how globally distributed the cryptocurrency and Web3 industry has become. It also suggests Cloverworm is willing to pursue any individual with plausible access to cryptocurrency holdings regardless of location, rather than confining the campaign to a specific region.
+
+This campaign was still active as recently as mid-November 2026, indicating an ongoing operation rather than a single completed intrusion. That persistence, combined with the volume of data collected, close to two terabytes across nearly 12,800 uploaded files, points to an operation built for sustained, large-scale collection rather than a handful of high-value targets.
+
+The extensive use of AI by the attackers, including using a commercial large language model to triage stolen data, is a departure from the ClickFix and trojanized-installer techniques already documented in prior public reporting about Cloverworm, and points to the continued development and adoption of AI tools by these actors and the key role AI is increasingly playing in attacker campaigns.
+
+Protection
+
+If an IOC is malicious and the file is available to us, Symantec Endpoint products will detect and block that file.
+
+Indicators of Compromise
+
+File indicators
+
+5e00a393039736afcdd3a724ffd777b1966a68a778738ef784a2ed1d4d3cb2d4 -- AI assisted log triage
+
+06fbbccea6d160b4e5f88965e577346a7d6c417c51ec6ab481e22f4b9e709049 -- Crunch wordlist generation tool
+
+a67f8157cf7c946e1c301e1a1d325fccae83a1106ffba7c4a0c0cdfad5882c75 -- Browser password decryptor
+
+c0fac99816f83129c252f4388fb182f1f4cb0ca18ffc61b11826105f291881c8 -- Word filtering utility
+
+3295a2ff4f8eeaf28805d0f0713d7be7e6282edc2f9377a19e994f7b201875d4 -- MSTeams SDK Update.scpt
+
+39a356841932c1729d6c59525cc1207a05d54080f1bae2e9768b7ca9a8480b66 -- MSTeams SDK Update.scpt
+
+5a1a2bfba235bee74a42fe208978f17463a63a6638ca8a1c0b53903acc07604b -- MSTeams SDK Update.scpt
+
+5c59372facac655de2245234c5d920421d4ec0246f6e638671627c597d7dce15 -- MSTeams SDK Update.scpt
+
+7415e51c3c2074ff1a802449c7e1c0c3b3d95520d110d1e467ff4349eb8251c8 -- MSTeams SDK Update.scpt
+
+74337d6c0f500cc195d87a8c5f155a7c0736fbcdce4a47f2e2a12191a6a6f492 -- MSTeams SDK Update.scpt
+
+7cd0dc1e115c0e17071ffd4e4a51aaccaaa5b1e6bbc31c6f98d286384b21bb41 -- MSTeams SDK Update.scpt
+
+93479fab71b4d60225d502ffc8f18fc00f74bd2e30a7ee70d18c78886d639266 -- MSTeams SDK Update.scpt
+
+a1109f1d0b297eda0b6161a02c56959e8e26c246a2412b3dba4b3bd16dfd85a2 -- MSTeams SDK Update.scpt
+
+be47d4a009cec5f50cd4bd15fd1c2bd7c4391de9df0966b09858abc1ac44bf1d -- MSTeams SDK Update.scpt
+
+caf34f3757d27ebe8d10c934e2768dcac4d8685ba972fd694733c62037a212cb -- MSTeams SDK Update.scpt
+
+ed5060e7245db9030eb8758371fb096705e311aa80c16eb333785d83ef658174 -- MSTeams SDK Update.scpt
+
+70fdb649c40d9bd08a64151b0308827602bbe6733c381e835ca24f933e76652a -- install-siew-dai.sh Trojanized AI installer
+
+Network IOCs
+
+104[.]145[.]210[.]107
+
+83[.]136[.]209[.]22
+
+163[.]5[.]254[.]207
+
+175[.]45[.]177[.]251
+
+188[.]227[.]197[.]136
+
+83[.]136[.]210[.]229
+
+ui01webzoom[.]us
+
+ux01webzoom[.]us
+
+ut03webzoom[.]us
+
+uq02webzoom[.]us
+
+usa03webzoom[.]us
+
+zoom[.]us10web[.]us
+
+zoom[.]uc01web[.]us
+
+web01zoom[.]com
+
+uu03webzoom[.]us
+
+teennslieves[.]com
+
+teamslive[.]co
+
+taennslieve[.]com
+
+tearnsliues[.]com
+
+tezmslives[.]com
+
+teams.us02live[.]com
+
+teams.microsinfos[.]com
+
+teemsliivc[.]com
+
+termslivz[.]com
+
+teamslivex[.]com
+
+teamslivc[.]com
+
+termsliva[.]com
+
+teemslive[.]com
+
+teamsliva[.]com
+
+teams[.]microschats[.]com
+
+teanslive[.]com
+
+thriddata[.]com
+
+kopiaiagent[.]com
+
+yi.amt[.]land
+
+hxxps://thriddata[.]com/upload
+
+hxxps://teams.microsinfos[.]com/meet/749446458925
+
+hxxps://teams.microsinfos[.]com/developer/sdk/update/version/749446458
+
+hxxps://teams.microsinfos[.]com/join/707221038/Y8rWg
+
+hxxps://teams.microsinfos[.]com/action/707221038/Y8rWg
+
+hxxps://teams.microsinfos[.]com/action1/707221038/Y8rWg
+
+hxxps://teemsliivc[.]com/developer/sdk/fix/2/version/s0xdRFLQR
+
+hxxps://termslivz[.]com/Nz8w1/385/yJ/2/390/SRpUH6QgF
+
+hxxps://teamslivex[.]com/developer/sdk/fix/2/version/BWRHO8CUm
+
+hxxps://teemsliivc[.]com/developer/sdk/fix/2/version/XMJAPv9zU
+
+hxxps://teamslivc[.]com/developer/sdk/fix/2/version/x3Ij4mooI
+
+hxxps://termsliva[.]com/devcenter/sdk/resolve/2/version/r7Ze0ein8
+
+hxxps://teemslive[.]com/developer/sdk/fix/2/version/wT4xADCxr
+
+hxxps://teamsliva[.]com/developer/sdk/fix/2/version/qW9OzDuEb
+
+hxxps://termslivz[.]com/devcenter/sdk/resolve/2/version/bKnR35JJ0
+
+hxxps://termsliva[.]com/Hvgrn/527/JY/2/677/2lHojPDIm
+
+hxxps://teams.microschats[.]com/developer/sdk/fix/2/version/94qBWeRwn
+
+hxxps://teanslive[.]com/devcenter/sdk/resolve/2/version/b8LMIA3yA
+
+hxxps://kopiaiagent[.]com/install-siew-dai.sh
+
+hxxps://kopiaiagent[.]com/kp/v1/provision
+
+hxxps://github[.]com/LINYIQ66/kopi-agent",first-party,1,full
 879a87d2f36c,879a87d2f36c,2026-12-17 11:00 UTC,"Attacks, Breaches & Threat Intel",Broadcom / Symantec,Broadcom/Symantec Blog,Identity Security Posture Management; AI Security,Article,Mooncrack: Attacker Targets AI Gateways for Cloud Takeover and Credential Theft,https://www.security.com/threat-intelligence/mooncrack-ai-gateway-credential-theft,"The injected Python script was designed to dump environment variables, which commonly hold cloud and AI provider API keys, and to send them to a listener on port 9999 of the...","Between October 10 and October 16, 2026, a single IP address sent 267 requests to an AI honeypot—an internet-facing AI gateway monitored by Symantec researchers— in a campaign aimed at LiteLLM proxy deployments and Model Context Protocol (MCP) tool-calling interfaces. The apparent goal of the campaign was to steal AI credentials and compromise cloud accounts.
 
 The attacker attempted three different ways to reach the credentials. These were server-side request forgery (SSRF) against the Amazon Web Services (AWS) instance metadata service, Python code injection through MCP tool endpoints, and SQL injection in the HTTP Authorization header.
