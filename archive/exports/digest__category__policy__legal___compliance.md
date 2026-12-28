@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-29 00:15 PHT
-60 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-29 07:45 PHT
+62 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (60)
+## Policy, Legal & Compliance (62)
 ### [INTERPOL ‘s Operation HAECHI VII Seizes USD 142 Million, Identifies 5,760 Suspects](https://securityaffairs.com/206725/security/interpol-operation-haechi-vii-seizes-usd-142-million-identifies-5760-suspects.html)
 2026-12-28 · Security Affairs
 Evidence: press · 2 sources · full text
@@ -332,6 +332,10 @@ On this front, especially, governments are bracing for an onslaught as artificia
 ### [Alleged ShinyHunters Members, BreachForums Founders Indicted](https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted)
 2026-12-22 · Dark Reading
 Evidence: press · 3 sources · no text
+
+### [SOC 2 Trust Services Criteria: 2027 updates](https://news.google.com/rss/articles/CBMilwFBVV95cUxOclpiQU1KNU5lSl9TTjlyTkplcEg4aDVmeVAtampLYnlENU5Ed3BFZm5SZUdWZ2ZWdk5WMll0cDB0eGhmVGtVbDVJSjd1eGdBRGktTnNKU3QzM0JSQm8xY3hTWmpkd0xqZ0JyT29BdVVUVThud0NlTUdLSFJGbjRzNXlieDM5Mm5tazRqQUg3NUR4SzhHdkRv?oc=5)
+2026-12-22 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
 
 ### [U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies](https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html)
 2026-12-22 · The Hacker News
@@ -2996,6 +3000,10 @@ Read More
 Blog
 
 OMB M-26-14: Why Federal Logging Just Got Cheaper, Faster and Harder to Ignore
+
+### [NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems](https://news.google.com/rss/articles/CBMiggJBVV95cUxPVVF2QTd2UUprbzhmOW0tbzY2aWl0cUJIbkM0MVVUUGl3YjBWb1JQOF9xcmJQSXJOVG11bkhvM3dDa3RqR2R3VFVVS3Q3dXdYTkdHTkV2dXdhSUNTRHpuek5vV3cwQ1ZqakREN0IwaHZ6aTlleDNKWFkzb0ItM1dySE5qX1BINzlSVXQtNmpBblM5MzZxSHdYZjZXYWdBTTBLWjRKMXo2VnZ3Q1UtSkJKaWtVUklGSjdZTnh5MHVfbk1IcmlBLW1Dbi05Z1pGTHRPNng0cFlCbGoybEdRVVAzZTVOeXExU25aT3p4Mm5hQlhPdV9ZcGhvTG5BUHBPWi1jdUE?oc=5)
+2026-12-02 · Google News: PwC · PwC
+Evidence: aggregator · 10 sources · no text
 
 ### [CISA Just Warned About Agentic Offensive Frameworks: Here's What It Takes To Run One Safely](https://snyk.io/blog/agentic-offensive-frameworks-ai-pentester-safety/)
 2026-12-02 · Snyk Blog · Snyk

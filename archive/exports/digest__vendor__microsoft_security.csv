@@ -2743,43 +2743,6 @@ Admins can now use the Admin API and Compliance API to see how each connector in
 Getting started
 
 Label blocking is generally available for Claude Enterprise, while file checks, label IDs in the Compliance API, and connector visibility are in beta, with availability varying by organization.",first-party,1,full
-f9d1237832c5,f9d1237832c5,2026-12-08 20:18 UTC,General Security News,Microsoft Security,Bitdefender Business Insights,Threat Intelligence; Endpoint Security,Article,Bitdefender Threat Debrief | December 2026,https://businessinsights.bitdefender.com/bitdefender-threat-debrief-december-2026,Threat actors may also execute strategic attacks that unfold during geopolitical conflicts or periods of social unrest,"Other Notable Ransomware News
-
-Now, let’s explore the notable news and findings since the last Threat Debrief.
-
-NoName057 publishes search for dissenters of Russian government: Activity by NoName057, a hacktivist group distinct from the ransomware group NoName, can be traced back to 2022. Their cybercriminal network and the impact of the group’s DDoS attacks led to Europol’s Operation Eastwood nearly two years ago that disrupted 100 of NoName057’s servers and the arrest of two members. Over the past two months, the hacktivist group has claimed 4 victims. The threat actor maintains a listing of individuals “hostile to the Russian Federation” and their targets have included entities supporting Ukraine and law enforcement authorities based in Europe.
-
-Cybercriminals with connections to Conti Ransomware staff are arrested in Ukraine: Joint law enforcement efforts launched by Ukrainian forces and the United States FBI have led to the arrest of several cybercriminals. They are suspected of serving a broader network and accumulating more than $40 million in ransom payments. The network has connections to former Conti staff; more than 60 members have been identified in the course of the investigation which remains in progress. And, members have been identified in Russia, Kazakhstan, and the Ukraine. The four arrested individuals could face maximum sentences of 15 years in prison.
-
-BYOD group amplifies pressure on victims: BYOD ransomware, recently known for claiming a multitude of victims in the healthcare industry and causing health clinics to close, is moving away from the use of text-based ransom notes. Recently, the group has run audio messages on target systems to notify victims of the compromise. BYOD continues to claim victims, with a higher number of those victims represented in healthcare. However, many claims remain unverified.
-
-LostTrust ransomware is identified as a previous iteration of Eclipse: LostTrust, a group with activity dating back to September 2023, reportedly ceased activity in the years that followed. However, the cessation of activity did not result from the group’s disbandment. Researchers identified indicators and infrastructure, including a command-and-control server from Eclipse that overlapped with LostTrust’s infrastructure. Eclipse is, in fact, a rebrand. The group has leveraged different recruitment efforts, setting a $300 entry fee and offering affiliates 100% of profits in their first successful campaign.
-
-Top 10 Ransomware Families
-
-Bitdefender's Threat Debrief analyzes data from ransomware data leak sites, where groups publicize their claimed number of compromised organizations. This approach provides valuable insights into the overall activity of the RaaS market. However, there is a trade-off: while it reflects attackers' self-proclaimed success, the information comes directly from criminals and may be unreliable. Additionally, this method captures the number of victims claimed, not the actual financial impact of these attacks.
-
-The Top 10 ransomware groups in November include N0n, The Gentlemen, Qilin, and INC Ransom, in addition to emerging groups such as PixelLeaks and SoulGroup. Note that due to several indicators of N0n misrepresenting their operations and victims, N0n’s stance as a leading group able to compete with the likes of The Gentlemen and Qilin carries little weight.
-
-Top 10 Most Attacked Regions
-
-Ransomware gangs prioritize targets where they can potentially squeeze the most money out of their victims. In many cases, this means focusing on developed countries with higher projected growth rates. Threat actors may also execute strategic attacks that unfold during geopolitical conflicts or periods of social unrest.
-
-Mexico maintains rank in Top 10 Regions: Mexico ranked in 10th place in November; and ransomware groups including The Gentlemen, Qilin, and PixelLeaks claimed victims in this region. The manufacturing, financial services, technology, healthcare, and transportation industries continue to make up a significant portion of Mexico’s ransomware victim demographic.
-
-Top 10 Most Attacked Industries
-
-Ransomware gangs may target organizations in critical infrastructure sectors, select organizations that offer consumer-facing services, or attack organizations that fall into both categories. Understanding the trends and ramifications associated with specific industries and how specialized services and clientele are impacted is crucial for assessing risk. Here are the Top 10 industries affected by ransomware attacks.
-
-Healthcare maintains rank and transportation falls from the Top Industries: In November, there was an increase in the number of victim organizations represented in the manufacturing and healthcare industries. Healthcare maintained the second rank as multiple groups claimed victims in the sector, including The Gentlemen, INC Ransom, Vortex, and Curious Worm, and Soul Group. The transportation industry fell from the Top 10 Industries with fewer groups claiming transportation victims in November.
-
-About Bitdefender Threat Debrief
-
-The Bitdefender Threat Debrief (BDTD) is a monthly series analyzing threat news, trends, and research from the previous month. Don’t miss the next BDTD release, subscribe to the Business Insights blog, and follow us on Twitter. You can find all previous debriefs here.
-
-Bitdefender provides cybersecurity solutions and advanced threat protection to hundreds of millions of endpoints worldwide. More than 180 technology brands have licensed and added Bitdefender technology to their products or services. This vast OEM ecosystem complements telemetry data already collected from our business and consumer solutions. To give you some idea of the scale, Bitdefender Labs discover 400+ new threats each minute and validate 30 billion threat queries daily. This gives us one of the industry’s most extensive real-time views of the evolving threat landscape.
-
-We would like to thank Bitdefenders Stefan Hanu, Mihai Leonte, Gabriel Macovei, and Andrei Mogage for their help with putting this report together.",first-party,1,full
 8760bdb0a8dc,8760bdb0a8dc,2026-12-07 14:00 UTC,General Security News,Microsoft Security,Huntress Blog,Threat Intelligence; AI Security; Endpoint Security,Article,ARTEX Intrusions: Noisy Signs Defenders Can Spot | Huntress,https://www.huntress.com/blog/detecting-artex-intrusions,"ARTEX was designed to be a pentesting framework, and it works by building a graph of discovered assets and then exploring multiple potential attack paths in parallel","Acknowledgements: Special thanks to Harlan Carvey, Adam Brown, Michael Tigges, Andrew Brandt, Laura Baginska, Alex Aguilar, Josh Allman, Dray Agha, and Peter Moote for their contributions to this investigation and writeup.
 
 Background
