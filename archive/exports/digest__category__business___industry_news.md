@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-28 02:49 PHT
-57 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-28 10:03 PHT
+55 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (57)
+## Business & Industry News (55)
 ### [The hidden risks of system integration. (Encore) (T-Minus: Space-Cyber Briefing)](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/732/notes)
 2026-12-27 · CyberWire Daily
 Evidence: press · single source · full text
@@ -635,10 +635,6 @@ Defending the inbox against prompt injection attacks | Microsoft Defender for Of
 
 The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first on Microsoft Security Blog.
 
-### [Booz Allen Hamilton awarded $85M Air Force VOLARE Digital Aerospace Systems Design IDIQ](https://news.google.com/rss/articles/CBMisAFBVV95cUxOQVpycURPQWpUY09sQUJmUlBEV2EwbThQemF2aVE5aGdGWDVqclRvTUVQMG5iNFIzd1pfUFlxZnRVc1FZLXRfUDNnbFNkQjNYeXdCaU9JV083NXM4NWtCeVozVnJKTDRjMUtKcm9CNk13MUR6cVhiSThuTXpTbTlSV093SkVWYjB5NHNra3J1d1JseUdYUV9lQjl3WDBHd2ctcURnVDFSMzhSX1cxQl9NVg?oc=5)
-2026-12-22 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
 ### [A new model for space sovereignty. (T-Minus: Space-Cyber Briefing)](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/737/notes)
 2026-12-20 · CyberWire Daily
 Evidence: press · single source · full text
@@ -931,6 +927,10 @@ Evidence: aggregator · aggregator only · no text
 2026-12-15 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
+### [Bitsight Appoints Beth Cartier as Chief Information Security Officer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdG5wRElDWGxpQWtiX001bTN2ZktJRjZLNnZJZTREZHFzRm8xYU5qV3N6LTZ2c2tub291d3U1aTFkWlpoZGtaX2RiQ2djSWw5MklrdV9ENVhhdlR2WVhlSkRrT2ZQZG1WRmVkYUZuNDY2eXBUeHB3T1NQd1hzaUlwenR6X29pZE8zRTBkQm1PQjJJMXZWZW1yZnpIS2EtN3dQN1g1MUxxR2pkYjg?oc=5)
+2026-12-15 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
 ### [AI hacking agents can be derailed by a game of Tetris, researchers find](https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris)
 2026-12-14 · Graham Cluley
 Evidence: press · single source · full text
@@ -1085,10 +1085,6 @@ Evidence: aggregator · aggregator only · no text
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [NCC Group H2 Earnings Call Highlights](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEttdmtrdzRveUNybEZKTmZaUUwwdnFrMGlWYjltaEN1QWpreUJNUGtsTDhaQmc3QXVjRmdBZEZSSUoydi00UUVJVHkzM2VMNjVvblZVeUdUZm5TcnBRcTM4cDUwNGk5OERTZURMakk5VThDVW5KeUpEV001N2hxcmI0eEgyXzZReUgwTXFGLWlCc1UtcHc?oc=5)
-2026-12-10 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
 ### [NCC Group shares slump as revenue falls and dividend set to decline](https://news.google.com/rss/articles/CBMitgFBVV95cUxNUHpNZFlEaDZvRkVKcGJ6THJfSzZITzVMTmRKOVprM0tHUjliVlctOThrcXNVVmdmYjJzdjl4UjZndDNaRC10ZEwwNDl1b2tINGNSa3NIbFpmOUdPdDlrY3BSNGhfLVNnMFBEdE1FbGlBaFFNRDl4a28tUTBPTlBsOFVQMkc3WllLdjRSQmhGOWRRNmctR0I1RlFIRF9PakN2Y0M1cVg1VjZyaXJPdkl0bWxnd3QzZw?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
@@ -1160,10 +1156,6 @@ Recent research: How CrowdStrike SafeMind Decision Models Catch Malicious Prompt
 Recent research: Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models
 
 Additional research: When AI Guardrails Expose Vulnerabilities
-
-### [News - teissAwards2027 shortlist announced](https://news.google.com/rss/articles/CBMiekFVX3lxTE5Od2NPWlE0cTZHZWE3djNSYlc0MndPVFQ5N2RENGFHUTdkLXFlWWlWZjZ3ellHRzZsVXVGWkNZa0lwTGFDcTR6NFdBc0NoUW9yekNObENxRGRGS2hSYmlUU1g5UkMzWTBudlN4bjktU01MRFcxcEVRNVVn?oc=5)
-2026-12-07 · Google News: SonicWall · SonicWall
-Evidence: aggregator · aggregator only · no text
 
 ### [Data centers in space. (T-Minus: Space-Cyber Briefing)](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/735/notes)
 2026-12-06 · CyberWire Daily
