@@ -1,8 +1,702 @@
-# CI Overwatch digest: 2026-12-29 12:11 PHT
-389 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-29 22:52 PHT
+397 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Vulnerabilities & Patching (389)
+## Vulnerabilities & Patching (397)
+### [CISA adds SonicWall, Movable Type, Rocket Software flaws to KEV catalog](https://news.google.com/rss/articles/CBMidEFVX3lxTFBlZHo5YzNvZWozakI4cWw2dUJoMDNSeHlBbDZhdW4tUUk3a3duOHc4ODN6ek5weGw2VS11TFd3UUpsNmNkQjhrc3BxVVF6MWNQVHphOFZiaXhTcVZLVmhHeW1xd0pjTXMyQ19QMVBKRmtWOVdk?oc=5)
+2026-12-29 · Google News: SonicWall · SonicWall
+Evidence: aggregator · 3 sources · no text
+
+### [New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html)
+2026-12-29 · The Hacker News
+Evidence: press · single source · full text
+
+> The demonstration stopped at SSH's password prompt, and no attacks using the flaw have been reported
+
+A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.
+
+The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's password prompt, and no attacks using the flaw have been reported.
+
+The kernel team named the fixed releases when it disclosed the issue last week. As of today, Ubuntu, Debian, Red Hat Enterprise Linux, and Amazon Linux have not shipped fixed kernels for their stable releases.
+
+Administrators who installed this month's kernel updates for the earlier flaw, CVE-2026-139281, are not covered against the new one. Each flaw has its own patch, and installing one does not fix the other.
+
+The bug entered the mainline kernel in version 3.13 in January 2014, and the vulnerable code was also carried into the older 3.10.23 and 3.12.4 releases. The kernel fix, based on a patch from Ikotas researcher Ryosuke Iwahashi, first appears in these releases:
+
+6.6 series: 6.6.166
+
+6.12 series: 6.12.123
+
+6.18 series: 6.18.69
+
+7.3 series: 7.3.10
+
+7.4 and later: included
+
+No fixed release is listed for the 5.10, 5.15, or 6.1 series. That does not mean those kernels are safe, and distributions can backport the fix to the versions they ship. The kernel team says the CVE record will be updated if fixes are backported.
+
+It also recommends updating to the latest stable kernel release rather than applying individual patches, because individual changes are never tested in isolation.
+
+Ubuntu rates the flaw Medium, and its status page lists the standard kernels for 24.04 LTS and newer as work in progress, with older LTS releases marked vulnerable and no fix version named. Cloud and other variant kernels are tracked separately on the same page, and many are still listed as vulnerable. Debian's security tracker shows the security kernels for Debian 12 and 13 as vulnerable.
+
+Red Hat marks RHEL 8, 9, and 10 kernels as affected, with no update yet. Its record rates the flaw Important with a preliminary CVSS score of 7.6 and describes possible instability or denial of service rather than a firewall bypass.
+
+Amazon Linux lists its fixes as pending on its advisory page. The flaw is not in CISA's Known Exploited Vulnerabilities catalog as of today.
+
+The earlier flaw is what makes the separate fix easy to miss. That bug had been in the kernel since 2006 and carries a 9.1 out of 10 score from Red Hat. It was disclosed on November 30, and The Hacker News covered the earlier bypass on December 3.
+
+The difference shows in Debian's package records. The security kernels for Debian 12 and 13, versions 6.1.195-1 and 6.12.122-1, are listed as fixed in the earlier entry and as vulnerable to BunkerBuster in the current one.
+
+The two bugs sit in the same reassembly code but fail differently. When a large IPv6 message arrives split into fragments, the kernel's connection tracking code puts the pieces back together before the firewall checks them. BunkerBuster makes the kernel record the wrong position for the part of the packet that names the destination port when other optional IPv6 headers come before the fragment data.
+
+The firewall can then check one port while the kernel delivers the traffic to another, so a packet aimed at a blocked service can match a rule that allows something else, Ikotas found in its research disclosure.
+
+In the company's video, a direct connection to TCP port 2222 on an Ubuntu 24.04 LTS server timed out because a firewall rule dropped traffic to that port. A second attempt, made through the flaw, returned the OpenSSH banner while the rule was still in place, and the researchers then signed in with a password as a regular user. "The service's own authentication still applies," the company said.
+
+The bypass needs IPv6 fragments from the internet to reach an unpatched server and go through connection-tracking reassembly, and what an attacker can reach depends on what the firewall already permits. The researchers reproduced it on Ubuntu and Arch Linux. How many internet-facing systems could be reached this way is not established, and nothing in the demonstration covers IPv4 rules, separate firewall appliances, or cloud security groups.
+
+Until a distribution update arrives, the only temporary measure in the advisories reviewed is Red Hat's mitigation guidance: disable IPv6 where it is not needed, with the warning that this breaks applications, services, and container networking that depend on it. When updates do arrive, check your distribution's entries for CVE-2026-157642 and CVE-2026-139281 separately.
+
+### [CISA Flags Active Exploitation of Three Critical Bugs, Sets Dec. 31 Patch Deadline](https://news.google.com/rss/articles/CBMidkFVX3lxTE1Va2VKM2YwNFBBMktYenZMTG00LTI3ZVBDZ2dFcG5yU25HUnpKUlJaOWFtaWpOWi0xNGRCWjRFcjB5QmVaU3ByRzhEMmkydHNVT1Fnbm8zVkRJMkRxR3h5UzdPMk9NWUFvbm1hQm1ZYkV3VmhTLWc?oc=5)
+2026-12-29 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
+
+### [Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)
+2026-12-29 · The Hacker News
+Evidence: press · single source · full text
+
+> Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution
+
+Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.
+
+The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p.
+
+It has been described as a shortcoming arising from the use of unvalidated external input to dynamically load or invoke classes, methods, or code via reflection, which, in turn, can allow an attacker to execute code or modify critical system state.
+
+"Livewire 4.3.2 through 4.4.13 allowed an unauthenticated attacker to get the server to sign crafted data that Livewire later trusted as type information during a component update, letting the attacker instantiate objects of arbitrary classes," Livewire said in an advisory.
+
+"Using classes that ship with Laravel, this can expose the application's APP_KEY and configuration, read database records, and execute arbitrary PHP code on the server."
+
+An application is impacted if an attacker can reach any Livewire component that uses the WithPagination trait, including components behind open registration. The WithPagination trait enables pagination without full-page reloads in Laravel Livewire.
+
+Livewire noted that no other special configuration is required, adding applications running in production mode are affected.
+
+The flaw affects the following versions -
+
+>= 4.3.2
+
+< 4.4.14
+
+It has been addressed in version 4.4.14 of the PHP package ("livewire/livewire"). Livewire has credited @lukmanazri and @vicevirus with discovering and reporting the flaw.
+
+There are no workarounds that address the vulnerability other than updating to the latest version. While Livewire makes no mention of the flaw being exploited in the wild, users who suspect they may have been targeted prior to the upgrade are recommended to rotate their APP_KEY and other credentials stored in the configuration.
+
+### [CISA confirms SonicWall auth bypass now exploited in attacks – Lifeboat News: The Blog](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1xLTBidmhZenUxRnVweVFXaURGN3NYRThFakdaOFNnV1djVXRuMWpUWXYyYXpyVGNOZHg4?oc=5)
+2026-12-29 · Google News: SonicWall · SonicWall
+Evidence: aggregator · single source · no text
+
+### [CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html)
+2026-12-29 · The Hacker News · SonicWall
+Evidence: press · 3 sources · full text
+
+> 3) - A code injection vulnerability in Six Apart Movable Type that could allow an unauthenticated remote attacker to execute arbitrary Perl code
+
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+
+The vulnerabilities are listed below -
+
+CVE-2026-152654 (CVSS score: 9.8) - An authentication bypass vulnerability in SonicWall SMA 1000 appliances that could allow an unauthenticated remote attacker with access to the management interface to read appliance configuration and modify security-relevant settings and take over the underlying operating system, if SSH is reachable.
+
+CVE-2026-139968 (CVSS score: 9.3) - A code injection vulnerability in Six Apart Movable Type that could allow an unauthenticated remote attacker to execute arbitrary Perl code.
+
+CVE-2026-155261 (CVSS score: 7.0) - A missing authentication for critical function vulnerability in Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) that could allow an unauthenticated remote attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application.
+
+The addition of CVE-2026-152654 to the KEV catalog comes a little over a week after SonicWall acknowledged that it has been made aware of suspected exploitation attempts targeting the vulnerability, adding exploitation affecting customer systems remains unconfirmed.
+
+As for CVE-2026-139968, Six Part has confirmed that it has observed active exploitation of the flaw, although it shared no details related to the activity or who is behind it. Last week, CISA also added two other flaws Movable Type (CVE-2026-125615 and CVE-2026-144980) to the KEV catalog, requiring federal agencies to apply the fixes by December 26, 2026.
+
+Rocket, in an update to its advisory released last week, said it's aware of "reported exploitation" of CVE-2026-155261, urging RTE Web customers to update to 10.3.1.5. The issue also affects Rocket TE Desktop deployments managed through WDM.
+
+"Whether or not they have upgraded, customers should change any mainframe credentials stored in RTE Web or WDM sessions and review access and network logs for unusual activity," Rocket said.
+
+Federal Civilian Executive Branch (FCEB) agencies are recommended to update their instances to the latest patched version by December 31, 2026.
+
+### [Citrix Cloud Service Hacked via Known Apache Vulnerability](https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/)
+2026-12-29 · SecurityWeek
+Evidence: press · 2 sources · full text
+
+> The vulnerability exploited in the attack, tracked as CVE-2026-90436, can allow unauthenticated remote code execution against products using the discontinued Apache Axis 1
+
+Citrix reported on Monday that a hacker exploited a known Apache software vulnerability to breach its Citrix Endpoint Management (CEM) cloud service and steal customer data.
+
+The intrusion occurred on December 24, when the attacker compromised a CEM server. The threat actor then accessed customer databases, backups, and service credentials.
+
+CEM is designed to help organizations manage and secure employee devices and applications. Citrix said it notified affected customers, but has not disclosed how many are impacted.
+
+Potentially compromised information includes names, email addresses, phone numbers, device location histories, directory and gateway configuration data, and authentication secrets.
+
+“We are treating every credential and key stored in the service for an affected customer as exposed, including values that were encrypted,” Citrix said.
+
+The company has advised all CEM cloud customers to replace potentially compromised secrets, including certificates, API keys, Active Directory and Microsoft Entra ID credentials, and VPN and Wi-Fi passwords.
+
+Advertisement. Scroll to continue reading.
+
+The vulnerability exploited in the attack, tracked as CVE-2026-90436, can allow unauthenticated remote code execution against products using the discontinued Apache Axis 1.x technology.
+
+The flaw was disclosed on November 6 and added to CISA’s KEV catalog on November 18. Previous exploitation has been reported in connection with attacks against Atlassian Confluence Data Center and N-able N-central.
+
+Citrix has migrated its CEM cloud customers to new infrastructure and removed the vulnerable software component from the service. The company has also released security updates for XenMobile Server, the on-premises version of CEM.
+
+“Exploits of CVE-2026-90436 on unmitigated Citrix Endpoint Management – XenMobile Server instances have been observed,” Citrix said in a separate advisory.
+
+The vendor told customers that self-hosted XenMobile deployments were not involved in the cloud data breach.
+
+Citrix has not attributed the attack to a known threat actor and has found no evidence that the hacker accessed other products or services operated by Citrix or its parent company, Cloud Software Group.
+
+### [U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabi...](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcUgxZ0JBeG1WSmVFU0lxbUlnZmE0YWphUXNqRVEwd1FuOFRvZ1htXzlVSnRMbUNuWWxycE53V0l3cGIwekdKUGZqX2cxRHlUQmVQYlU2ZHFrblphLVR1NGl0eHNMX0hYVTNTdUhqUlB5SVNjOVMwWnp6RWdUVC1uSFk2bVVPZS14aG1QNENnUXJRNTVrUDZ5NGlIR1JrM1ZaUkhKWjBpekpxeF9vYVNhZUcwdTQyekw2aXh6MGVPWHlKWWJZX3RWUEtCOVVqa082Ri1rNzhtZTFOcTMxNFBjQ1FqSmpXTWVFWUhhMFM3dS13MTF6T3ZabHo5NNIBgAJBVV95cUxNOGVBTXFiTU5sQjJHSUdXcF9nTWs0dG9fVTk0ZWpmSVdrY2hPb28tUWhrcFBWZDRMS0tpSHBfeW5xSjJTaGhwakk0RTg1YnZnWFBJMENDZ1Bra2xNMzdKRloxM0Y3ZVprLXNDYm9yalFNUC1BSmhwNlg0YnZadVJCX1JJYzdIM2RTLUVmWS1zbV9hSVA2VFkxWmFzNGdVVEZMZFZOVmlILVl2SEh4WERBNE5SMWVuM1g5NnlmS3VDNHUwSUk2TUEybVh3YkFVT1BLWm5taXRiTU9ITmRhWDRndXJXUmFtVmZsOEtFRzV0Nk9pbzhQbkRUVXdrcE1UX0Vk?oc=5)
+2026-12-29 · Google News: SonicWall · SonicWall
+Evidence: aggregator · 3 sources · no text
+
+### [HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure](https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/)
+2026-12-29 · SecurityWeek
+Evidence: press · 5 sources · full text
+
+> Threat actors have started exploiting a vulnerability in HaloPSA one day after a researcher dropped a zero-day exploit targeting it
+
+Threat actors have started exploiting a vulnerability in HaloPSA one day after a researcher dropped a zero-day exploit targeting it.
+
+HaloPSA is a professional services automation platform used by managed service providers and IT teams to manage service desks, billing, and customer communications.
+
+The zero-day has been dubbed Halo2Shell by Sean Bales, the independent researcher who dropped it on GitHub. VulnCheck assigned it CVE-2026-160777.
+
+Halo2Shell is described as an unauthenticated remote code execution (RCE) chain. It allows attackers to send web requests to HaloPSA servers, achieve shell access with System privileges, and reset the linked Administrator password.
+
+The public PoC allows a threat actor to create an administrator API key, reset an admin password, and execute programs on the server.
+
+Bales, who previously released dozens of N-able bugs, including Able2Shell and 4EverAble2Shell, published a working proof-of-concept (PoC) exploit targeting Halo2Shell on December 27.
+
+Advertisement. Scroll to continue reading.
+
+Halo reacted immediately, applying Web Application Firewall (WAF) rules across hosted instances and then taking them offline while working on a patch and investigating additional findings published by the researcher.
+
+On December 28, the company announced it had developed and validated a fix for the zero-day vulnerability, and began rolling it out to all hosted instances.
+
+Halo also validated some of the additional vulnerabilities disclosed by the researcher and built and deployed patches for them, noting that no public exploits exist.
+
+“We have now patched all hosted instances, including trials and non-production ones, and brought them back online. We have also uploaded files for self-hosted customers, with the new version containing the fixes,” Halo said on Monday.
+
+In a subsequent update, the company confirmed that threat actors started exploiting the initial zero-day flaw in the wild.
+
+“Hosted instances are all patched and show no evidence of compromise. We strongly recommend all self-hosted customers to take their instance offline and apply the patch that has been published through our standard channels,” it said.
+
+Halo also published indicators of compromise (IoCs) associated with the observed Halo2Shell attacks, urging customers to check their internet-accessible self-hosted instances even if they applied the patch, noting that updating does not protect against previous intrusions.
+
+“Should customers identify any evidence of potential compromise, we ask that they immediately isolate the affected server from both the internet and their internal network, preserve all relevant logs and contact Halo Support before taking any further remedial action,” Halo said.
+
+Cybersecurity firm Huntress observed Halo2Shell exploitation against one organization. The activity involved 223 exploit requests coming from three IP addresses.
+
+Huntress says the hackers requested an administrator settings page nine times, but the server denied the requests. The company found no evidence that the attackers launched programs, staged payload files, or established remote connections.
+
+HaloPSA versions 2.250.115 (Stable) and 2.264.9 (Beta) contain the necessary fixes. Self-hosted customers should update as soon as possible and check for potential intrusion signs, per Halo’s recommendations.
+
+### [U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog](https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
+2026-12-29 · Security Affairs · SonicWall
+Evidence: press · 3 sources · full text
+
+> Although its inclusion confirms that CISA considers the vulnerability exploited in the wild, publicly available information does not identify the attackers, describe a specific...
+
+U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog.
+
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog:
+
+CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability
+
+CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability
+
+CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability
+
+The three vulnerabilities affect a content management platform, a remote-access appliance and a terminal emulation product. Their potential impact ranges from remote code execution and authentication bypass to unauthorized access to internal networks.
+
+The available evidence of exploitation differs significantly across the three cases. In particular, SonicWall has acknowledged suspected attacks, while the information available for the other two vulnerabilities does not establish a publicly attributed threat actor.
+
+The first flaw, tracked as CVE-2026-139968 (CVSS score of 9.8 under CVSS 3.1 and 9.3 under CVSS 4.0), affects Six Apart’s Movable Type content management platform. It is a code injection vulnerability that could allow a remote attacker to execute arbitrary Perl code without authentication. This means an attacker could potentially execute commands on a vulnerable server without first obtaining valid credentials.
+
+The vulnerability affects Movable Type and its Advanced and Premium editions. Six Apart released security updates on December 22, covering versions 9.3.3, 9.0.13 and 8.8.9, as well as Premium version 2.21. On December 24, JPCERT/CC reported that Six Apart had observed attacks exploiting CVE-2026-139968. The attacks have not been publicly attributed to a specific threat actor or cybercrime group. CISA added the vulnerability to its KEV catalog on December 28, requiring US federal civilian agencies to address it by December 31.
+
+The second flaw, tracked as CVE-2026-152654 (CVSS score of 9.8), affects SonicWall SMA 1000 Series appliances, including models 6210, 7210 and 8200v running vulnerable 12.4.x firmware. It is an authentication bypass in the REST API of the appliance’s management console. A remote attacker who can reach the management interface can access configuration data and modify security-related settings without authenticating.
+
+The consequences could be particularly serious when SSH is also accessible. An attacker may be able to modify SSH settings and obtain control of the underlying operating system, potentially compromising a device that provides remote access to corporate networks. SonicWall acknowledged suspected exploitation attempts but initially said that successful compromises of customer systems had not been confirmed. The vendor did not identify the attackers or disclose a responsible threat group. Its investigation guidance recommends checking for suspicious API requests, unfamiliar SSH logins, unauthorized SSH keys and unexpected accounts or scheduled tasks.
+
+The vulnerability affects firmware version 12.4.3-03670 and earlier releases in the affected branch. SonicWall released firmware 12.4.3-04052 as a fix and advised customers to restrict access to management interfaces and SSH if they cannot immediately install the update. CISA added CVE-2026-152654 to its KEV catalog on December 28, with a December 31 remediation deadline for federal civilian agencies.
+
+The third flaw, tracked as CVE-2026-155261 (CVSS score of 7.2 under CVSS 3.1 and 6.9 under CVSS 4.0), affects Rocket Terminal Emulator Web Edition (RTE Web), a product from Rocket Software used to provide browser-based access to terminal environments and backend systems. The vulnerability stems from a missing authentication check on a critical function. It allows remote, unauthenticated attackers to establish TCP connections through the vulnerable application using WebSockets.
+
+This weakness could turn an exposed RTE Web installation into a proxy for reaching other systems. Attackers could use it to enumerate internal networks and connect to hosts that would otherwise be inaccessible from the internet. This creates a potential pathway for reconnaissance and further attacks against internal infrastructure.
+
+According to the CVE record, all 10.x versions of RTE Web are affected. CISA added CVE-2026-155261 to its KEV catalog on December 28, setting December 31 as the remediation deadline for federal civilian agencies. Although its inclusion confirms that CISA considers the vulnerability exploited in the wild, publicly available information does not identify the attackers, describe a specific attack campaign or associate the exploitation with a known ransomware group. CISA also lists its use in ransomware campaigns as unknown.
+
+According to Binding Operational Directive (BOD) 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities, FCEB agencies have to address the identified vulnerabilities by the due date to protect their networks against attacks exploiting the flaws in the catalog.
+
+Experts also recommend that private organizations review the Catalog and address the vulnerabilities in their infrastructure.
+
+CISA has ordered U.S. federal civilian agencies to address the vulnerabilities by December 31, 2026.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, CISA)
+
+### [Vim Flaw Allows Command Execution When Opening Text Files](https://securityaffairs.com/206785/security/vim-flaw-allows-command-execution-when-opening-text-files.html)
+2026-12-29 · Security Affairs
+Evidence: press · single source · full text
+
+> There are currently no public reports of attacks exploiting CVE-2026-160591
+
+Vim flaw CVE-2026-160591 lets attackers execute commands through malicious text files. Update to version 9.2.1608 or later.
+
+Vim (Vi Improved) is a free, open-source text editor widely used by developers and system administrators. It is an enhanced version of the older Unix editor Vi and is available on Linux, Unix, macOS and Windows.
+
+A Vim vulnerability, tracked as CVE-2026-160591 (CVSS score of 8.5), allows attackers to execute operating system commands by tricking users into opening a specially crafted text file. The flaw bypasses security protections designed to limit what files can change when loaded by the editor.
+
+“A person who opens a text file from an untrusted source, with any name such as README.md or Makefile, runs operating-system commands chosen by its author with their own privileges.” reads the advisory.
+
+Exploitation requires:
+
+Vim running on a Unix-like system in a terminal that answers the cursorposition request,
+
+‘modeline’ enabled, which is the default for a non-root user
+
+the victim opening the file”
+
+The issue affects Vim versions before 9.2.1608 running in a terminal on Unix-like systems. According to the advisory, the graphical version isn’t affected.
+
+The problem involves modelines, special lines inside text files that let Vim apply settings when opening a document. Although useful for controlling formatting and editing options, modelines can also introduce security risks.
+
+Vim enables a protection called modelinestrict by default, which restricts the settings a file can change. However, the validation mechanism failed to cover terminal key codes.
+
+“A modeline can set terminal key codes, such as set =… or set =…, even when ‘modelinestrict’ is on.” states the advisory. “This turns the responses that the terminal sends by itself, for example the answer to the cursor position request, into key presses, which can execute commands from the opened file without any key press by the user.”
+
+The attack takes advantage of how Vim communicates with the terminal. When the editor starts, it requests information about the cursor position, and the terminal automatically sends a response.
+
+A malicious modeline can change how Vim interprets that response, making the editor treat terminal data as keyboard input. This can trigger commands chosen by the attacker without requiring the victim to approve or execute anything manually.
+
+The advisory also identifies a weakness in Vim’s sandbox:
+
+“This also contradicts :help :set-termcap, which states that the t_xx options cannot be set from a modeline or in the sandbox.” continues the advsory. “By mapping the bytes of a terminal response to characters, for example the <Esc>[2 of the cursor position report requested at startup, a modeline in an ordinary text file can synthesize a command such as Y@" that yanks a line and executes it, so opening the file runs a command of the author’s choosing.”
+
+The same technique can exploit responses generated when a terminal window gains or loses focus. The sandbox weakness also creates another attack route through malicious tags files, even when modelines are disabled.
+
+The same update cycle addressed five other vulnerabilities involving Ruby files, Cucumber feature files, directory names, the netrw file explorer and Vim’s gf command. The final patch, 9.2.1611, includes all six fixes.
+
+Users should update to 9.2.1611 or later. Those using Linux distributions should also check their vendor’s security notices, since security fixes may be backported without changing the upstream version number.
+
+Disabling modelines isn’t a complete workaround because the sandbox issue also affects crafted tags files. Until patched, users should avoid opening untrusted files and project tags files in terminal-based Vim.
+
+There are currently no public reports of attacks exploiting CVE-2026-160591. The Vim project credited raster0x2a for reporting the issue and disclosed that the report was submitted with AI assistance.
+
+Source: Vim Security Advisory GHSA-f7c2-f595-5frh.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, newsletter)
+
+### [CISA confirms SonicWall auth bypass now exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/)
+2026-12-29 · Bleeping Computer · SonicWall
+Evidence: press · single source · full text
+
+> The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and...
+
+The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday.
+
+Tracked as CVE-2026-152654, the vulnerability affects the management console REST API of SonicWall SMA1000 Series appliances (6210, 7210, 8200v) and allows remote attackers without privileges to hijack the underlying OS if the SSH service is also reachable.
+
+"SonicWall has been made aware of suspected exploitation attempts targeting this vulnerability. However, exploitation affecting customer systems remains unconfirmed," SonicWall warned in a security advisory published two weeks ago.
+
+"Users running 12.4.3-03670 (platform-hotfix) and 12.4.* older versions immediately upgrade to the mentioned fixed release version to address these vulnerabilities and follow the security recommendations in the SonicWall Knowledge Base article."
+
+While SonicWall didn't tag the security issue as actively exploited, it warned of "suspected exploitation attempts" and asked customers to check for evidence of compromise if their appliance's management interface was exposed online.
+
+Internet security watchdog Shadowserver currently tracks nearly 400 IP addresses with SMA1000 fingerprints exposed online, but some may have already been patched against CVE-2026-152654.
+
+​On Monday, CISA confirmed that CVE-2026-152654 is now being exploited in attacks and added it to its Known Exploited Vulnerabilities (KEV) Catalog, ordering US government agencies to secure their networks by Thursday, December 31, as mandated by Binding Operational Directive (BOD) 26-04.
+
+Even though BOD 26-04 targets only federal agencies, CISA also urged private-sector security teams to protect their networks against ongoing attacks by patching their SMA1000 appliances as soon as possible.
+
+"These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise," it warned. "While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities."
+
+Admins who can't immediately patch their SMA1000 appliances are advised to restrict access to the management interface and block inbound SSH access.
+
+​Attackers often target SMA1000 gateways because government agencies, large corporations, and Managed Service Providers use them to provide VPN access to corporate networks and internal applications.
+
+Most recently, in September, SonicWall warned that attackers were also chaining two zero-days (CVE-2026-83548 and CVE-2026-83549) in remote code execution attacks targeting SMA1000 instances.
+
+One month later, multiple cybersecurity firms flagged another maximum-severity SMA1000 security issue (CVE-2026-102255) as actively exploited, but SonicWall has yet to update its security advisory to confirm these reports.
+
+Since November 2021, CISA has added 21 SonicWall flaws to its list of security bugs abused in the wild, tagging 13 of them as used by ransomware gangs.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+SonicWall warns of critical SMA1000 flaw targeted in attacks
+
+CISA: SonicWall SMA1000 flaws now exploited by ransomware gangs
+
+CISA warns of critical VMware vCenter Server flaw exploited in attacks
+
+SonicWall warns of new SSL-VPN MFA bypass flaw exploited in attacks
+
+Hackers now exploit max-severity SAP NetWeaver flaw in attacks
+
+### [CISA confirms SonicWall auth bypass now exploited in attacks](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjJHS0hNR2NNamhEQ0NHcllXd3RVaXhpaFVvUHlLQldMM1ZMQzNQOFhSZzBMTEdmbUpRZHVFTUJTN3lmS25NLWtjc1ZGRlVxWUdVNkxPRkk0aHBuYnUyR0FBZ1d3OTllaWlIMzBSWnNkWTBkS2F4eXVwclNtU1hmWjZIemFSblYydWE2dlFsVUstRmI2WUl0OHpFQzhWczBhSmJJcTJPX2xHVjRz?oc=5)
+2026-12-29 · Google News: SonicWall · SonicWall
+Evidence: aggregator · single source · no text
+
+### [Cyber Today: CISA sets New Year’s Eve deadline for exploited SonicWall flaw](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTjdIM1ZHdkRMcjU1aFNZb2Zsc0lJcVg1T0cyOU5kU0JOOFpyNFBkV2xaUENGeVZmVjc3WkVOQ2hVcXdkYnd2MzFPTjNIN1ZsYkI3U3pGUFZNaTRYc0c4bjN3U3VjdFk5cXAyZEpZUWNQSVdLZldkWjNaV01zX3BxbEtmTVlRaVdYd0E0NDZnOHBPT0RfS0pj?oc=5)
+2026-12-29 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
+
+### [PaperCut Rolls Out Patches for Exploited Zero-Days](https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/)
+2026-12-29 · SecurityWeek
+Evidence: press · 5 sources · full text
+
+> The zero-days, the company said in a December 24 advance notice, have been exploited in AI-assisted attacks targeting internet-accessible PaperCut NG/MF deployments
+
+PaperCut on Monday rolled out security updates that address seven vulnerabilities after attackers chained up to four as zero-days in multi-step attacks.
+
+The zero-days, the company said in a December 24 advance notice, have been exploited in AI-assisted attacks targeting internet-accessible PaperCut NG/MF deployments.
+
+Anthropic’s security researchers analyzed the in-the-wild exploits and identified a sophisticated attack chain that abuses multiple CVEs, PaperCut said.
+
+In a fresh advisory detailing the security defects, the company reveals that the attackers have been chaining up to four bugs to achieve remote code execution (RCE). The exploit chain involves multiple attack steps, it says.
+
+“This release addresses security issues that were identified through analysis of a small number of public-facing PaperCut server attacks, vulnerabilities found through Anthropic Threats team’s assistance and Attack Delta’s analysis,” PaperCut notes.
+
+The most severe of the flaws are CVE-2026-160619 and CVE-2026-160620 (CVSS score of 9.2).
+
+Advertisement. Scroll to continue reading.
+
+CVE-2026-160619 is a deserialization of untrusted data issue leading to unauthenticated RCE. It can be exploited by attackers who can “write a crafted file into a sensitive location,” PaperCut says.
+
+CVE-2026-160620 is a privilege escalation bug via improper Unicode handling. PaperCut MF/NG uses a normalized form of the username to determine a user’s access rights, allowing an attacker to register a user with a username that normalizes to that of an administrator.
+
+Next in line is CVE-2026-160621 (CVSS score of 7.5), which impacts installations upgraded from versions earlier than 22.1.1. Retained legacy configuration enables card number conversion scripts to be executed even if not explicitly allowed, allowing an attacker to supply scripts and achieve code execution with the Application Server account privileges.
+
+Two other high-severity defects were resolved with the fresh updates, CVE-2026-160616 and CVE-2026-160617 (CVSS score of 7.1), impacting external APIs.
+
+The former is a lack of permission checks enforcement in PaperCut MF/NG, allowing attackers to modify restricted settings and remove security controls. Impacting PaperCut MF, the latter exists because an external API restricts read access to configuration values based on an incomplete deny list, allowing attackers with access to the API from an allowed address to retrieve sensitive values.
+
+PaperCut’s fresh updates also resolve two medium-severity weaknesses. The first, CVE-2026-150054 (CVSS score of 6.3), could allow remote, unauthenticated attackers to obtain a token if the Release Station interface is accessible from the internet.
+
+“An attacker with a valid token can bypass station-level authorization checks to view, redirect, or cancel held print jobs, and can register an unauthorized internal user account on deployments where internal user management is enabled,” PaperCut explains.
+
+The second medium-severity flaw, CVE-2026-160618 (CVSS score of 5.9), impacts PaperCut MF, which doesn’t properly validate the destination folder supplied with scan jobs that have been submitted through an external API.
+
+“On servers with a scan-to-folder action configured, an attacker with privileged access and network access to the API could write files with attacker-controlled content to any folder writable by the Application Server account,” PaperCut says.
+
+The company has not specified which of these vulnerabilities have been exploited in the wild, but published additional indicators of compromise (IoCs). PaperCut says it received “a limited number of reports of attacks from customers”.
+
+“The overwhelming majority of PaperCut customers run their servers on internal networks, where the risk is lower. However, attackers who have gained access to a network through other means may exploit vulnerabilities in internal applications to move further through that network. As good security practice, we recommend all customers remain vigilant and review the indicators of compromise in this bulletin, even after upgrading,” it notes.
+
+According to the company, all Windows, Linux, and macOS PaperCut NG and MF deployments are impacted. Customers should upgrade to versions 26.0.8 or 25.0.15 as soon as possible. PaperCut Hive, Pocket, Mobility Print, and Print Deploy are not affected.
+
+### [CISA sets Dec. 31 deadline to patch exploited SonicWall SMA1000 flaw](https://news.google.com/rss/articles/CBMikgFBVV95cUxNck9ZN1YzUWFlYkdGMHlMS1liaUZ2TTc1a01NcUJkWEhzeDA0b01MS1gwWE9FSldvXzdock9kZmM0NENqa1dCQWxTZzBKZE1QVE9ITVpIdjAtTWFBLWxmOW5DVDFhc3NpaUJwMXF1VmFqMHJRRkJyaFVXalVfUWVaVDJXRWp1VUZIUHpQc3dEOTJMdw?oc=5)
+2026-12-29 · Google News: SonicWall · SonicWall
+Evidence: aggregator · 3 sources · no text
+
+### [Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)
+2026-12-29 · The Hacker News
+Evidence: press · single source · full text
+
+> As a result, successful exploitation of the flaw could allow an attacker to obtain a shell or access to files on the server
+
+A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.
+
+The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.
+
+According to Pluto Security, which discovered and reported the flaw in June 2026, ByteDance merged a patch for the issue on GitHub, but never ported that fix to npm. As of November 9, 2026, the open-source GitHub project has been archived. It has over 4,100 forks and 39,600 stars.
+
+"In HTTP mode, the MCP [Model Context Protocol] servers that ship with UI-TARS-desktop listen on every network interface and never ask for credentials," security researchers Yotam Perkal and Avishai Gonen said.
+
+As a result, successful exploitation of the flaw could allow an attacker to obtain a shell or access to files on the server. Given that an MCP server exposes tools like "run_command" or "run_script," an attacker could leverage this behavior, coupled with the lack of authentication, to remotely execute commands.
+
+To make matters worse, npm packages related to UI-TARS still ship a vulnerable version, as the GitHub fix only helps users who build directly from source -
+
+mcp-http-server (version 1.2.4)
+
+@agent-infra/mcp-server-commands (version 1.2.29)
+
+@agent-infra/mcp-server-filesystem (version 1.2.29)
+
+Users are also installing these packages. Between the CVEs' publication on August 27, 2026, and December 26, 2026, npm recorded 11,481 downloads of the command server and 12,721 downloads of the filesystem server.
+
+Pluto said it also discovered a second Domain Name System (DNS) rebinding vulnerability (GHSA-h392-jwjc-v348, CVSS score: 9.6) that could be exploited to run commands on a server that listens only on localhost. DNS rebinding is an attack that tricks a browser into treating an external domain and an internal IP address, such as localhost, as the same origin.
+
+In other words, the DNS rebinding vulnerability could be abused by a malicious web page to communicate with a local MCP server listening on localhost ("127.0.0[.]1") and potentially interact with the exposed tool functionality. This, in turn, is made possible owing to the fact that the server does not properly validate the HTTP Host header.
+
+While both Google Chrome and Mozilla Firefox have built-in protections against DNS rebinding, they are only enforced for requests that attempt to cross the boundary from the public internet to the private network. A web page that's already hosted inside the private network can still reach the localhost service, as can malicious browser extensions.
+
+This is not the first time DNS rebinding bugs have been flagged across the MCP ecosystem. In December 2025, the maintainers of the official MCP TypeScript software development kit (SDK) disclosed that it does not enable DNS rebinding protection by default for HTTP-based servers (CVE-2025-66414, CVSS score: 7.6).
+
+"The version used here has that protection, but only if the developer turns it on," Pluto Security said. "This server never does." The vulnerability remains unpatched as of writing, although ByteDance implemented host validation to address the same bug class in its Agent TARS CLI server in September 2026.
+
+Similar vulnerabilities have also been identified in CircleCI's @circleci/mcp-server-circleci (CVE-2026-95855, CVSS score: 9.0) and jupyter-mcp-server (CVE-2026-77359, CVSS score: 9.3).
+
+In a hypothetical attack scenario, an attacker could chain both vulnerabilities to move from one machine to another -
+
+Use the DNS rebinding vulnerability via a crafted web page on Firefox 152 to run a command on a target machine.
+
+The command exploits CVE-2026-81735 to run another command on the MCP server.
+
+Take over the MCP server and use it to host a web page.
+
+A second computer opens the web page on Chrome 159 or Firefox 162, triggering the DNS rebinding vulnerability to run a command on that machine, whose own server listened only on 127.0.0.1 and included ByteDance's fix.
+
+"In the second case, the laptop's server had ByteDance's fix and we still got in through one exposed server," the researchers said.
+
+Additional details of the two exploit paths are currently being withheld in light of active exploitation efforts targeting CVE-2026-81735, according to VulnCheck, which has added it to its own Known Exploited Vulnerabilities (KEV) database.
+
+There are no details on how the vulnerability is being exploited in the wild. The Hacker News has contacted VulnCheck for comment, and we will update the story if we hear back.
+
+In the interim, users are recommended to consider removing the project, look for unexpected child processes of the server if it's reachable on the intent, pass "--host 127.0.0.1," and set the host explicitly to stop DNS rebinding.
+
+### [Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html)
+2026-12-29 · The Hacker News
+Evidence: press · 5 sources · full text
+
+> "Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances," the company said in an update
+
+Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.
+
+"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances," the company said in an update. "Hosted instances are all patched and show no evidence of compromise."
+
+At least one organization is assessed to have been impacted by the flaw as of December 28, 2026, managed security platform Huntress said. The exploitation attempts have originated from the following IP addresses -
+
+103.77.192[.]145
+
+69.8.133[.]250
+
+213.218.161[.]200
+
+The attack leverages a vulnerability known as Halo2Shell (no CVE) that grants administrator access on HaloPSA servers and gives the ability to run commands on the Windows server.
+
+Details of the flaw were made public by an independent security researcher Sean Bales, prompting the company to shut down its hosted platform on Sunday to secure customers as a precautionary measure. All hosted instances have since been patched and brought back online.
+
+"From an unauthenticated perspective, this gets you Admin API keys, resets the Admin Password (so you can login), and gets you a shell elevated up to SYSTEM after abusing SeImpersonate and the McpManagementService COM objref trick," Bales said in a post on X.
+
+According to Huntress, the published proof-of-concept (PoC) exploit can create an administrator API key, reset an administrator password, and run programs on the server. Following the attack, the threat actors are said to have requested an administrator settings page nine times. The server denied each of those requests.
+
+The cybersecurity company said the incident was contained before it could progress further, adding the affected organization had not yet applied the updates released by Halo.
+
+Halo, for its part, has released indicators of compromise (IoCs) associated with the activity starting December 27, 2026, urging customers to update to versions 2.250.115 (stable) and 2.264.9 (beta) for optimal protection -
+
+IIS logs
+
+A request whose path contains "/Attachments/SentItems/."
+
+"Halo2Shell" as the User-Agent.
+
+POST /api/EmailTemplate/preview from a client that is not a browser.
+
+POST /api/EmailStore from a client that is not a browser.
+
+Several POST /api/Tickets within seconds from one address, answered 200 or 201.
+
+bulkresponse=true in the query string.
+
+Files on the server
+
+web.config inside a SentItems folder.
+
+Text files the tool reads back over the web: t-<hex>.rxt, p-<hex>.rxt, where <hex> represents a sequence of four or more hexadecimal characters.
+
+Scripts and binaries run by the tool: w-<hex>.js, h-<hex>.exe, r-<hex>.ps1
+
+Records in the database
+
+An API application described HALOPSA operator temporary API key.
+
+Assets with inventory numbers starting HALOPSA-OP-.
+
+A custom field named HALOPSA_OP_SQL.
+
+Stored emails, email templates and workflows with a subject or name starting RAVEN-WKHTML-.
+
+Email addresses of the form raven-<hex>@halopsa-lab.invalid.
+
+A ticket summary containing ===OUTER_PRIVESC_DONE===.
+
+Processes and network
+
+cmd.exe, powershell.exe or an unknown .exe started by w3wp.exe or by wkhtmltoimage.exe.
+
+A program or script run from a SentItems folder.
+
+An outbound connection from the web server to TCP port 4444.
+
+Local accounts, services or scheduled tasks created after the first suspect request.
+
+IP addresses (three of which match the IP address indicators shared by Huntress)
+
+213.218.161[.]200
+
+69.8.133[.]250
+
+103.77.192[.]145
+
+95.139.171[.]96
+
+If compromise is suspected, users are advised to isolate the host, retain logs, and then contact Halo support with the matching log lines, the file list, and the query results.
+
+"We strongly recommend that all self-hosted customers carry out these checks, regardless of when they applied the patch, as patching an instance protects against new exploits but does not address any compromise that may have occurred prior to the upgrade," Halo said. "Before upgrading, we strongly recommend preserving logs and taking a database backup."
+
+In addition, Halo is advising that self-hosted users review the permissions of the SQL Server user account used by Halo, ensuring that it does not have the sysadmin role, and that xp_cmdshell is disabled.
+
+"Upgrading does not remove an attacker who already got in," Halo pointed out. "An API key, a changed password or a Windows account they left behind could still work, so run the checks even if you are already on a fixed version."
+
+### [PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution](https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html)
+2026-12-29 · The Hacker News
+Evidence: press · 5 sources · full text
+
+> PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing...
+
+PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said.
+
+The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not determined which combination of flaws was used in them.
+
+It urges administrators to install one of the two releases and then check every installation for signs of compromise, including servers that have already been upgraded and servers that cannot be reached from the internet.
+
+All versions of NG and MF on Windows, Linux and macOS are affected. Hive, Pocket, Mobility Print and Print Deploy are not affected by the seven flaws.
+
+"Attacks chained up to 4 vulnerabilities and multiple steps to obtain remote code execution," the bulletin says. Some of the seven issues were found during the subsequent investigation and through additional security testing, rather than in the attacks themselves.
+
+One of the two critical flaws, CVE-2026-160619 (CVSS score: 9.2), affects MF device integrations that deserialize untrusted data. An unauthenticated attacker with network access who can place a crafted file in a sensitive location could run code with the privileges of the Application Server, the software's main server.
+
+The other critical flaw, CVE-2026-160620 (CVSS score: 9.2), affects both NG and MF, which decide a user's access rights from a normalized form of the username rather than from the authenticated account. An attacker could register a user whose name normalizes to an administrator's and gain that administrator's rights.
+
+The severity scores are the vendor's own, under CVSS 4.0. The full set is below.
+
+CVE
+
+Severity
+
+Product
+
+What it allows
+
+CVE-2026-160619
+
+9.2 Critical
+
+MF
+
+Remote code execution through Java deserialization. Needs network access and the ability to place a crafted file in a sensitive location. No login needed.
+
+CVE-2026-160620
+
+9.2 Critical
+
+NG, MF
+
+Privilege escalation. A registered username that normalizes to an administrator's name can give the attacker administrator rights.
+
+CVE-2026-160621
+
+7.5 High
+
+MF
+
+Code execution through card number conversion scripts, on installations upgraded from versions before 22.1.1 that kept a legacy setting. Needs a privileged user.
+
+CVE-2026-160616
+
+7.1 High
+
+NG, MF
+
+An authenticated low-privilege user with API access can change restricted configuration and integration settings, removing security controls.
+
+CVE-2026-160617
+
+7.1 High
+
+MF
+
+An authenticated API user connecting from an allowed address can read sensitive settings values.
+
+CVE-2026-150054
+
+6.3 Medium
+
+NG, MF
+
+Weak Release Station tokens let an unauthenticated attacker view, redirect or cancel held print jobs where the interface is reachable, and create internal accounts where internal user management is on.
+
+CVE-2026-160618
+
+5.9 Medium
+
+MF
+
+A privileged API user can write files anywhere the Application Server account can, where scan-to-folder is configured.
+
+Fixed builds are available for the 26.x and 25.x branches, and the upgrade steps are outlined in the company's security bulletin. Sites on 24.x or earlier get no fix for these issues and should move to 26.0.8 after checking the upgrade requirements.
+
+Two caveats from the December 10 bulletin carry over. On Linux and macOS, 25.0.15 does not include that bulletin's Print Provider fixes, so the vendor recommends 26.0.8 there. And Release Stations running on separate computers stop connecting after the upgrade unless the hardening steps published on December 10 were completed first.
+
+Current installation
+
+What to install
+
+26.x up to 26.0.7
+
+26.0.8, including sites that applied the December 10 update
+
+25.x up to 25.0.14
+
+25.0.15 to stay on 25.x, or 26.0.8. Linux and macOS sites should prefer 26.0.8
+
+24.x or earlier
+
+26.0.8. There is no fix on these older branches
+
+Servers that cannot be upgraded straight away should stay blocked from inbound internet access, including through reverse proxies, with internal access limited to trusted users and devices.
+
+Patching is not the end of it. "installing the update alone does not remediate an existing compromise," the bulletin says. Where compromise is suspected, the vendor advises securing current backups, completely wiping and rebuilding the Application Server, and restoring a clean backup taken before any suspicious behavior was detected.
+
+The bulletin lists signs to check for:
+
+Accounts: unfamiliar accounts, names that mimic an administrator's, accounts created and quickly deleted, unexpected changes to administrator rights, and the log line New internal user account created via card self-registration
+
+Settings: scan actions, Site Servers or configuration changes the team did not make, including the log entries created a new scan action: "Scan to Archive" and server "pcsite" (pcsite.local)
+
+Files: unexpected .jar files in [install dir]/server/lib-ext/, which usually holds no .jar files, and a server.log file that is missing, shortened or edited
+
+Server and network: unexplained service restarts and outbound connections from the Application Server to unfamiliar addresses, including 89.124.117[.]240
+
+A vulnerability scanner flag on its own is not one of those signs. Scanners detect these issues by version number, so a flag means the server needs the update, not that it was attacked.
+
+The release completes the fix the company pre-announced last week, when a warning told customers to take exposed servers offline, check for compromise, and set aside time to upgrade.
+
+In the advance notice, PaperCut described the attacks as AI-assisted, citing confidential briefings from security intelligence groups and from Anthropic's security research lab. "complex AI generated multi-step attacks are currently being developed and used against PaperCut NG/MF," it said at the time. No public evidence so far shows which models were used or how much of the activity was automated.
+
+Anthropic's researchers spotted the activity through their own detection systems and used the Claude model to identify and reproduce possible exploits in a lab before disclosing them, the notice said. The vendor shipped the fixes over the holidays rather than wait, citing credible intelligence of active exploitation and advice that attackers may be taking advantage of reduced staffing.
+
+The company calls this the second significant AI-assisted attack on its software in recent months. In an earlier campaign reported in September, a suspected Russian-speaking attacker used hundreds of AI agents to exploit two other flaws, CVE-2026-81578 and CVE-2026-82078. That campaign compromised at least 440 instances, according to GreyNoise and Blackpoint Cyber.
+
+Whether the same attackers are behind both attacks has not been established, and the vendor has not been briefed on who is behind the current attacks.
+
+PaperCut credits security researcher Aharon Shuvax with the initial report and analysis, Ismail Kamran of Echo Secure and Anthropic's Threats team with further findings, and Attack Delta with analyzing the chain and independently reviewing the fixes.
+
 ### [mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server](https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html)
 2026-12-29 · The Hacker News · Bitdefender
 Evidence: press · single source · full text
@@ -97,7 +791,7 @@ Millions of people rely on SpaceX’s Starlink satellite internet service, which
 
 ### [HaloPSA urges self-hosted users to go offline amid zero-day attacks](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/)
 2026-12-28 · Bleeping Computer
-Evidence: press · 4 sources · full text
+Evidence: press · 5 sources · full text
 
 > Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available
 
@@ -167,7 +861,7 @@ GL.iNet admits using reverse shells on routers during breach response
 
 Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals
 
-### [⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html)
+### [⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html)
 2026-12-28 · The Hacker News
 Evidence: press · single source · full text
 
@@ -357,41 +1051,13 @@ While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations
 
 Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.
 
-### [PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks](https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/)
-2026-12-28 · SecurityWeek
-Evidence: press · 5 sources · full text
+### [(Previdian) CVE-2025-39473 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2025-39473)
+2026-12-28 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
 
-> PaperCut warns of AI-assisted attacks exploiting zero-day vulnerabilities in PaperCut NG/MF as part of complex multi-step exploits identified by Anthropic
+> " } ), "tags": ( "x_known-exploited-vulnerability", "x_open-source" ), "title": "WordPress Seofy Core plugin \u003c= 1
 
-PaperCut warns of AI-assisted attacks exploiting zero-day vulnerabilities in PaperCut NG/MF as part of complex multi-step exploits identified by Anthropic.
-
-The printing software company has not shared technical details on the exploited flaws, but gave customers advance notice that fixes will be rolled out on December 28 at 23:00 UTC.
-
-“We are aware of targeted exploitation of servers that can be reached from the internet,” PaperCut warns.
-
-Administrators are advised to disconnect their servers from the internet until patches become available for PaperCut NG/MF versions 26.0.8 and 25.0.15 through the in-product check for upgrades feature.
-
-“We have developed fixes for the complex exploit chains found by both Anthropic’s security research lab and external security experts. We continue to harden our systems by looking at attack paths, adjacencies and perimeters, working in conjunction with external security experts using AI-assisted exploration,” PaperCut says.
-
-According to the company, Anthropic’s security researchers investigated the malicious activity, used Claude to identify and reproduce potential exploits, and reported the findings to PaperCut.
-
-Advertisement. Scroll to continue reading.
-
-The sophisticated attack chain involves multiple CVEs, PaperCut says, noting that it has no information on the identity of the attackers.
-
-“We will also be disclosing additional CVEs that have been identified during the internal security uplift and perimeter and adjacency review,” the company says.
-
-Pointing to the increased use of AI to reverse engineer and weaponize fixes, PaperCut urges customers to be prepared to update their instances as soon as the fixes are released. The company will not provide early access to the patches.
-
-PaperCut recommends that administrators temporarily block all inbound connections to web-accessible servers and ensure their security products are up-to-date and actively monitored. The company has released indicators of compromise (IoCs), urging administrators to look for potential intrusions.
-
-“If you suspect your server has been compromised, we recommend securing current server backups, completely wiping and rebuilding the Application Server, and restoring a clean backup taken before any suspicious behavior was detected. Additionally, you should activate your organization’s security response procedures and follow standard incident protocols,” PaperCut says.
-
-The company also notes that the patches will not be backported to PaperCut NG/MF version 24 or earlier. Customers on those versions should upgrade to version 26 to receive the fixes.
-
-This is the second AI-assisted attack targeting PaperCut over the past four months.
-
-“The briefings we have had focus more on the types of organizations using PaperCut and the large install base. Products that border internal and external networks, such as border gateways, network security products and self-hosted products like PaperCut NG/MF, are actively being targeted,” PaperCut notes.
+{ "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2025-39473", "options": [ { "Exploitation": "none" }, { "Automatable": "no" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-06-10T13:37:04.899060Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2025-06-10T13:37:11.888Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "seofy-core", "product": "Seofy Core", "vendor": "WebGeniusLab", "versions": [ { "changes": [ { "at": "1.6.11", "status": "unaffected" } ], "lessThanOrEqual": "1.6.8", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "Bonds | Patchstack Bug Bounty Program" } ], "datePublic": "2025-06-03T07:47:33.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027) vulnerability in WebGeniusLab Seofy Core seofy-core allows PHP Local File Inclusion.\u003cp\u003eThis issue affects Seofy Core: from n/a through 1.6.8.\u003c/p\u003e" } ], "value": "Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027) vulnerability in WebGeniusLab Seofy Core seofy-core allows PHP Local File Inclusion.This issue affects Seofy Core: from n/a through 1.6.8." } ], "impacts": [ { "capecId": "CAPEC-252", "descriptions": [ { "lang": "en", "value": "PHP Local File Inclusion" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "HIGH", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 8.1, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-22", "description": "Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-28T08:25:22.734Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/plugin/seofy-core/vulnerability/wordpress-seofy-core-1-4-5-local-file-inclusion-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress Seofy Core plugin to the latest available version (at least 1.6.11)." } ], "value": "Update the WordPress Seofy Core plugin to the latest available version (at least 1.6.11)." } ], "tags": [ "x_known-exploited-vulnerability", "x_open-source" ], "title": "WordPress Seofy Core plugin \u003c= 1.6.8 - Local File Inclusion Vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2025-39473", "datePublished": "2025-06-09T15:54:16.031Z", "dateReserved": "2025-04-16T06:23:43.558Z", "dateUpdated": "2026-12-28T08:25:22.734Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2025-39473", "date": "2026-12-29", "epss": "0.0069", "percentile": "0.54462" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "seofy-core", "product": "Seofy Core", "vendor": "WebGeniusLab", "versions": [ { "changes": [ { "at": "1.6.11", "status": "unaffected" } ], "lessThanOrEqual": "1.6.8", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "source": "audit@patchstack.com" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027) vulnerability in WebGeniusLab Seofy Core seofy-core allows PHP Local File Inclusion.This issue affects Seofy Core: from n/a through 1.6.8." }, { "lang": "es", "value": "Vulnerabilidad de limitaci\u00f3n incorrecta de una ruta a un directorio restringido (\u0027Path Traversal\u0027) en WebGeniusLab Seofy Core permite la Inclusi\u00f3n de Archivos Locales en PHP. Este problema afecta a Seofy Core desde n/d hasta la versi\u00f3n 1.4.5." } ], "id": "CVE-2025-39473", "lastModified": "2026-12-28T09:17:59.670", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "HIGH", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 8.1, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 2.2, "impactScore": 5.9, "source": "audit@patchstack.com", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2025-39473", "options": [ { "exploitation": "none" }, { "automatable": "no" }, { "technicalImpact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-06-10T13:37:04.899060Z", "version": "2.0.3" } } ] }, "published": "2025-06-09T16:15:40.080", "references": [ { "source": "audit@patchstack.com", "url": "https://patchstack.com/database/wordpress/plugin/seofy-core/vulnerability/wordpress-seofy-core-1-4-5-local-file-inclusion-vulnerability?_s_id=cve" } ], "sourceIdentifier": "audit@patchstack.com", "vulnStatus": "Deferred", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-22" } ], "source": "audit@patchstack.com", "type": "Secondary" } ] } }, "redhat_vex": { "current_release_date": "2026-04-29T00:51:08+00:00", "cve": "CVE-2025-39473", "id": "CVE-2025-39473", "initial_release_date": "2025-01-01T00:00:00+00:00", "product_status:known_not_affected": "1", "source": "Red Hat CSAF VEX", "status": "final", "title": "WordPress Seofy Core plugin \u003c= 1.6.8 - Local File Inclusion Vulnerability", "url": "https://security.access.redhat.com/data/csaf/v2/vex/2025/cve-2025-39473.json", "version": "3" }, "vulnrichment": { "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2025-39473", "options": [ { "Exploitation": "none" }, { "Automatable": "no" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-06-10T13:37:04.899060Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2025-06-10T13:37:07.495Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "seofy-core", "product": "Seofy Core", "vendor": "WebGeniusLab", "versions": [ { "changes": [ { "at": "1.6.11", "status": "unaffected" } ], "lessThanOrEqual": "1.6.8", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "Bonds | Patchstack Bug Bounty Program" } ], "datePublic": "2025-06-03T07:47:33.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027) vulnerability in WebGeniusLab Seofy Core seofy-core allows PHP Local File Inclusion.\u003cp\u003eThis issue affects Seofy Core: from n/a through 1.6.8.\u003c/p\u003e" } ], "value": "Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027) vulnerability in WebGeniusLab Seofy Core seofy-core allows PHP Local File Inclusion.This issue affects Seofy Core: from n/a through 1.6.8." } ], "impacts": [ { "capecId": "CAPEC-252", "descriptions": [ { "lang": "en", "value": "PHP Local File Inclusion" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "HIGH", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 8.1, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-22", "description": "Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-28T08:25:22.734Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/plugin/seofy-core/vulnerability/wordpress-seofy-core-1-4-5-local-file-inclusion-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress Seofy Core plugin to the latest available version (at least 1.6.11)." } ], "value": "Update the WordPress Seofy Core plugin to the latest available version (at least 1.6.11)." } ], "tags": [ "x_known-exploited-vulnerability", "x_open-source" ], "title": "WordPress Seofy Core plugin \u003c= 1.6.8 - Local File Inclusion Vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2025-39473", "datePublished": "2025-06-09T15:54:16.031Z", "dateReserved": "2025-04-16T06:23:43.558Z", "dateUpdated": "2026-12-28T08:25:22.734Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2" } } }
 
 ### [Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups](https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html)
 2026-12-28 · The Hacker News
@@ -539,7 +1205,7 @@ The token works against Google Cloud APIs with the service account's permissions
 
 ### [Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public](https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html)
 2026-12-28 · The Hacker News
-Evidence: press · 4 sources · full text
+Evidence: press · 5 sources · full text
 
 > Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the...
 
@@ -697,7 +1363,7 @@ Code execution through the gf command on a crafted Vim import line
 
 ### [Public "Halo2Shell" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers](https://www.huntress.com/blog/halo2shell-halopsa)
 2026-12-28 · Huntress Blog · Huntress
-Evidence: first-party · 4 sources · full text
+Evidence: first-party · 5 sources · full text
 
 > On December 28 at 00:03 UTC, Halo announced they had found and patched the original vulnerability with a validated fix, though they were keeping clients offline as they...
 
@@ -857,6 +1523,14 @@ powershell.exe -WindowStyle Hidden -EncodedCommand running as SYSTEM
 
 Command run through the reverse shell
 
+### [(CISA) CVE-2026-152654 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-152654)
+2026-12-28 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · 3 sources · full text
+
+> { "containers": { "adp": ( { "metrics": ( { "other": { "content": { "id": "CVE-2026-152654", "options": ( { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical...
+
+{ "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-152654", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-12-17T00:00:00+00:00", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-12-18T04:55:37.414Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "defaultStatus": "unknown", "platforms": [ "Linux" ], "product": "SMA1000", "vendor": "SonicWall", "versions": [ { "status": "affected", "version": "12.4.3-03670 (platform-hotfix) and older versions" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "Vlad Stolyarov, Defense Threats at Anthropic" } ], "datePublic": "2026-12-17T19:20:00.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system." } ], "value": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system." } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-288", "description": "CWE-288 Authentication Bypass Using an Alternate Path or Channel", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-17T19:25:39.995Z", "orgId": "44b2ff79-1416-4492-88bb-ed0da00c7315", "shortName": "sonicwall" }, "references": [ { "tags": [ "vendor-advisory" ], "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024" } ], "source": { "advisory": "SNWLID-2026-0024", "discovery": "EXTERNAL" }, "x_generator": { "engine": "Vulnogram 1.0.5" } } }, "cveMetadata": { "assignerOrgId": "44b2ff79-1416-4492-88bb-ed0da00c7315", "assignerShortName": "sonicwall", "cveId": "CVE-2026-152654", "datePublished": "2026-12-17T19:25:39.995Z", "dateReserved": "2026-12-15T12:44:21.649Z", "dateUpdated": "2026-12-18T04:55:37.414Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2026-152654", "date": "2026-12-18", "epss": "0.00361", "percentile": "0.31721" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "defaultStatus": "unknown", "platforms": [ "Linux" ], "product": "SMA1000", "vendor": "SonicWall", "versions": [ { "status": "affected", "version": "12.4.3-03670 (platform-hotfix) and older versions" } ] } ], "source": "PSIRT@sonicwall.com" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system." } ], "id": "CVE-2026-152654", "lastModified": "2026-12-18T17:10:54.110", "metrics": { "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2026-152654", "options": [ { "exploitation": "none" }, { "automatable": "yes" }, { "technicalImpact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-12-17T00:00:00+00:00", "version": "2.0.3" } } ] }, "published": "2026-12-17T20:18:28.637", "references": [ { "source": "PSIRT@sonicwall.com", "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024" } ], "sourceIdentifier": "PSIRT@sonicwall.com", "vulnStatus": "Awaiting Analysis", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-288" } ], "source": "PSIRT@sonicwall.com", "type": "Secondary" } ] } } } }
+
 ### [(CISA) CVE-2026-139968 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-139968)
 2026-12-28 · CIRCL KEV (exploited CVEs)
 Evidence: first-party · single source · full text
@@ -888,14 +1562,6 @@ First Seen: 2026-12-28
 Asserted: 2026-12-28
 
 Scope Notes: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability | Affected: Rocket Software / Rocket Terminal Emulator | Description: Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts. | Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. | Due date: 2026-12-31 | Known ransomware campaign use (KEV): Unknown | Notes (KEV): https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155261
-
-### [(CISA) CVE-2026-152654 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-152654)
-2026-12-28 · CIRCL KEV (exploited CVEs)
-Evidence: first-party · 3 sources · full text
-
-> { "containers": { "adp": ( { "metrics": ( { "other": { "content": { "id": "CVE-2026-152654", "options": ( { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical...
-
-{ "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-152654", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-12-17T00:00:00+00:00", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-12-18T04:55:37.414Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "defaultStatus": "unknown", "platforms": [ "Linux" ], "product": "SMA1000", "vendor": "SonicWall", "versions": [ { "status": "affected", "version": "12.4.3-03670 (platform-hotfix) and older versions" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "Vlad Stolyarov, Defense Threats at Anthropic" } ], "datePublic": "2026-12-17T19:20:00.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system." } ], "value": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system." } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-288", "description": "CWE-288 Authentication Bypass Using an Alternate Path or Channel", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-17T19:25:39.995Z", "orgId": "44b2ff79-1416-4492-88bb-ed0da00c7315", "shortName": "sonicwall" }, "references": [ { "tags": [ "vendor-advisory" ], "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024" } ], "source": { "advisory": "SNWLID-2026-0024", "discovery": "EXTERNAL" }, "x_generator": { "engine": "Vulnogram 1.0.5" } } }, "cveMetadata": { "assignerOrgId": "44b2ff79-1416-4492-88bb-ed0da00c7315", "assignerShortName": "sonicwall", "cveId": "CVE-2026-152654", "datePublished": "2026-12-17T19:25:39.995Z", "dateReserved": "2026-12-15T12:44:21.649Z", "dateUpdated": "2026-12-18T04:55:37.414Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2026-152654", "date": "2026-12-18", "epss": "0.00361", "percentile": "0.31721" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "defaultStatus": "unknown", "platforms": [ "Linux" ], "product": "SMA1000", "vendor": "SonicWall", "versions": [ { "status": "affected", "version": "12.4.3-03670 (platform-hotfix) and older versions" } ] } ], "source": "PSIRT@sonicwall.com" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system." } ], "id": "CVE-2026-152654", "lastModified": "2026-12-18T17:10:54.110", "metrics": { "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2026-152654", "options": [ { "exploitation": "none" }, { "automatable": "yes" }, { "technicalImpact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-12-17T00:00:00+00:00", "version": "2.0.3" } } ] }, "published": "2026-12-17T20:18:28.637", "references": [ { "source": "PSIRT@sonicwall.com", "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024" } ], "sourceIdentifier": "PSIRT@sonicwall.com", "vulnStatus": "Awaiting Analysis", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-288" } ], "source": "PSIRT@sonicwall.com", "type": "Secondary" } ] } } } }
 
 ### [(Previdian) GHSA-PPCF-545X-Q33P - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/GHSA-PPCF-545X-Q33P)
 2026-12-27 · CIRCL KEV (exploited CVEs)
@@ -1133,80 +1799,6 @@ Evidence: first-party · single source · full text
 
 { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-03T04:56:37.662Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://jira.atlassian.com/browse/CONFSERVER-79483" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://confluence.atlassian.com/doc/confluence-security-advisory-2022-07-20-1142446709.html" } ], "title": "CVE Program Container" }, { "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" } }, { "other": { "content": { "id": "CVE-2022-26138", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-01-28T21:47:41.648320Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2022-07-29", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-26138" }, "type": "kev" } } ], "providerMetadata": { "dateUpdated": "2026-01-12T21:22:06.527Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-26138" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "Questions For Confluence", "vendor": "Atlassian", "versions": [ { "status": "affected", "version": "2.7.34" }, { "status": "affected", "version": "2.7.35" }, { "status": "affected", "version": "3.0.2" } ] } ], "datePublic": "2022-07-20T00:00:00.000Z", "descriptions": [ { "lang": "en", "value": "The Atlassian Questions For Confluence app for Confluence Server and Data Center creates a Confluence user account in the confluence-users group with the username disabledsystemuser and a hardcoded password. A remote, unauthenticated attacker with knowledge of the hardcoded password could exploit this to log into Confluence and access all content accessible to users in the confluence-users group. This user account is created when installing versions 2.7.34, 2.7.35, and 3.0.2 of the app." } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-798", "description": "Use of Hard-coded Credentials (CWE-798)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2022-07-20T17:25:26.000Z", "orgId": "f08a6ab8-ed46-4c22-8884-d911ccfe3c66", "shortName": "atlassian" }, "references": [ { "tags": [ "x_refsource_MISC" ], "url": "https://jira.atlassian.com/browse/CONFSERVER-79483" }, { "tags": [ "x_refsource_MISC" ], "url": "https://confluence.atlassian.com/doc/confluence-security-advisory-2022-07-20-1142446709.html" } ], "x_legacyV4Record": { "CVE_data_meta": { "ASSIGNER": "security@atlassian.com", "DATE_PUBLIC": "2022-07-20T00:00:00", "ID": "CVE-2022-26138", "STATE": "PUBLIC" }, "affects": { "vendor": { "vendor_data": [ { "product": { "product_data": [ { "product_name": "Questions For Confluence", "version": { "version_data": [ { "version_affected": "=", "version_value": "2.7.34" }, { "version_affected": "=", "version_value": "2.7.35" }, { "version_affected": "=", "version_value": "3.0.2" } ] } } ] }, "vendor_name": "Atlassian" } ] } }, "data_format": "MITRE", "data_type": "CVE", "data_version": "4.0", "description": { "description_data": [ { "lang": "eng", "value": "The Atlassian Questions For Confluence app for Confluence Server and Data Center creates a Confluence user account in the confluence-users group with the username disabledsystemuser and a hardcoded password. A remote, unauthenticated attacker with knowledge of the hardcoded password could exploit this to log into Confluence and access all content accessible to users in the confluence-users group. This user account is created when installing versions 2.7.34, 2.7.35, and 3.0.2 of the app." } ] }, "problemtype": { "problemtype_data": [ { "description": [ { "lang": "eng", "value": "Use of Hard-coded Credentials (CWE-798)" } ] } ] }, "references": { "reference_data": [ { "name": "https://jira.atlassian.com/browse/CONFSERVER-79483", "refsource": "MISC", "url": "https://jira.atlassian.com/browse/CONFSERVER-79483" }, { "name": "https://confluence.atlassian.com/doc/confluence-security-advisory-2022-07-20-1142446709.html", "refsource": "MISC", "url": "https://confluence.atlassian.com/doc/confluence-security-advisory-2022-07-20-1142446709.html" } ] } } } }, "cveMetadata": { "assignerOrgId": "f08a6ab8-ed46-4c22-8884-d911ccfe3c66", "assignerShortName": "atlassian", "cveId": "CVE-2022-26138", "datePublished": "2022-07-20T17:25:26.913Z", "dateReserved": "2022-02-25T00:00:00.000Z", "dateUpdated": "2026-01-12T21:22:06.527Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2022-26138", "cwes": [ "CWE-798" ], "dateAdded": "2022-07-29", "dueDate": "2022-08-19", "forensicTriage": "No", "knownRansomwareCampaignUse": "Unknown", "notes": "https://confluence.atlassian.com/doc/questions-for-confluence-security-advisory-2022-07-20-1142446709.html; https://nvd.nist.gov/vuln/detail/CVE-2022-26138", "product": "Confluence", "requiredAction": "Apply updates per vendor instructions.", "shortDescription": "Atlassian Questions For Confluence App has hard-coded credentials, exposing the username and password in plaintext. A remote unauthenticated attacker can use these credentials to log into Confluence and access all content accessible to users in the confluence-users group.", "vendorProject": "Atlassian", "vulnerabilityName": "Atlassian Questions For Confluence App Hard-coded Credentials Vulnerability" }, "epss": { "cve": "CVE-2022-26138", "date": "2026-12-21", "epss": "0.98103", "percentile": "0.99912" }, "fkie_nvd": { "cisaActionDue": "2022-08-19", "cisaExploitAdd": "2022-07-29", "cisaRequiredAction": "Apply updates per vendor instructions.", "cisaVulnerabilityName": "Atlassian Questions For Confluence App Hard-coded Credentials Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:atlassian:questions_for_confluence:2.7.34:*:*:*:*:*:*:*", "matchCriteriaId": "A0CE5D29-4DCB-48E5-9F1E-E603E5F6C27E", "vulnerable": true }, { "criteria": "cpe:2.3:a:atlassian:questions_for_confluence:2.7.35:*:*:*:*:*:*:*", "matchCriteriaId": "60DEB66E-75A9-4C34-9E06-037BE1B263EF", "vulnerable": true }, { "criteria": "cpe:2.3:a:atlassian:questions_for_confluence:3.0.2:*:*:*:*:*:*:*", "matchCriteriaId": "8AD33916-41E6-45BB-A6CC-9ECD4F11A529", "vulnerable": true } ], "negate": false, "operator": "OR" }, { "cpeMatch": [ { "criteria": "cpe:2.3:a:atlassian:confluence_data_center:-:*:*:*:*:*:*:*", "matchCriteriaId": "E5AB7C4D-ED56-4AB5-BD03-CA807D11C46E", "vulnerable": false }, { "criteria": "cpe:2.3:a:atlassian:confluence_server:-:*:*:*:*:*:*:*", "matchCriteriaId": "A9157ABD-3C98-4742-AE63-EAD7504CDB22", "vulnerable": false } ], "negate": false, "operator": "OR" } ], "operator": "AND" } ], "descriptions": [ { "lang": "en", "value": "The Atlassian Questions For Confluence app for Confluence Server and Data Center creates a Confluence user account in the confluence-users group with the username disabledsystemuser and a hardcoded password. A remote, unauthenticated attacker with knowledge of the hardcoded password could exploit this to log into Confluence and access all content accessible to users in the confluence-users group. This user account is created when installing versions 2.7.34, 2.7.35, and 3.0.2 of the app." }, { "lang": "es", "value": "La aplicaci\u00f3n Atlassian Questions For Confluence para Confluence Server y Data Center crea una cuenta de usuario de Confluence en el grupo confluence-users con el nombre de usuario disabledsystemuser y una contrase\u00f1a embebida. Un atacante remoto no autenticado que conozca la contrase\u00f1a embebida podr\u00eda explotar esta situaci\u00f3n para iniciar sesi\u00f3n en Confluence y acceder a todo el contenido accesible para usuarios del grupo confluence-users. Esta cuenta de usuario es creada cuando son instaladas las versiones 2.7.34, 2.7.35 y 3.0.2 de la aplicaci\u00f3n" } ], "id": "CVE-2022-26138", "lastModified": "2024-11-21T06:53:30.860", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" } ] }, "published": "2022-07-20T18:15:08.617", "references": [ { "source": "security@atlassian.com", "tags": [ "Vendor Advisory" ], "url": "https://confluence.atlassian.com/doc/confluence-security-advisory-2022-07-20-1142446709.html" }, { "source": "security@atlassian.com", "tags": [ "Issue Tracking", "Patch", "Vendor Advisory" ], "url": "https://jira.atlassian.com/browse/CONFSERVER-79483" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Vendor Advisory" ], "url": "https://confluence.atlassian.com/doc/confluence-security-advisory-2022-07-20-1142446709.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Issue Tracking", "Patch", "Vendor Advisory" ], "url": "https://jira.atlassian.com/browse/CONFSERVER-79483" } ], "sourceIdentifier": "security@atlassian.com", "vulnStatus": "Modified", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-798" } ], "source": "security@atlassian.com", "type": "Secondary" }, { "description": [ { "lang": "en", "value": "CWE-798" } ], "source": "nvd@nist.gov", "type": "Primary" } ] }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "product": "Questions For Confluence", "vendor": "Atlassian", "versions": [ { "status": "affected", "version": "2.7.34" }, { "status": "affected", "version": "2.7.35" }, { "status": "affected", "version": "3.0.2" } ] } ], "source": "security@atlassian.com" } ], "cisaActionDue": "2022-08-19", "cisaExploitAdd": "2022-07-29", "cisaRequiredAction": "Apply updates per vendor instructions.", "cisaVulnerabilityName": "Atlassian Questions For Confluence App Hard-coded Credentials Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:atlassian:questions_for_confluence:2.7.34:*:*:*:*:*:*:*", "matchCriteriaId": "A0CE5D29-4DCB-48E5-9F1E-E603E5F6C27E", "vulnerable": true }, { "criteria": "cpe:2.3:a:atlassian:questions_for_confluence:2.7.35:*:*:*:*:*:*:*", "matchCriteriaId": "60DEB66E-75A9-4C34-9E06-037BE1B263EF", "vulnerable": true }, { "criteria": "cpe:2.3:a:atlassian:questions_for_confluence:3.0.2:*:*:*:*:*:*:*", "matchCriteriaId": "8AD33916-41E6-45BB-A6CC-9ECD4F11A529", "vulnerable": true } ], "negate": false, "operator": "OR" }, { "cpeMatch": [ { "criteria": "cpe:2.3:a:atlassian:confluence_data_center:-:*:*:*:*:*:*:*", "matchCriteriaId": "E5AB7C4D-ED56-4AB5-BD03-CA807D11C46E", "vulnerable": false }, { "criteria": "cpe:2.3:a:atlassian:confluence_server:-:*:*:*:*:*:*:*", "matchCriteriaId": "A9157ABD-3C98-4742-AE63-EAD7504CDB22", "vulnerable": false } ], "negate": false, "operator": "OR" } ], "operator": "AND" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "The Atlassian Questions For Confluence app for Confluence Server and Data Center creates a Confluence user account in the confluence-users group with the username disabledsystemuser and a hardcoded password. A remote, unauthenticated attacker with knowledge of the hardcoded password could exploit this to log into Confluence and access all content accessible to users in the confluence-users group. This user account is created when installing versions 2.7.34, 2.7.35, and 3.0.2 of the app." }, { "lang": "es", "value": "La aplicaci\u00f3n Atlassian Questions For Confluence para Confluence Server y Data Center crea una cuenta de usuario de Confluence en el grupo confluence-users con el nombre de usuario disabledsystemuser y una contrase\u00f1a embebida. Un atacante remoto no autenticado que conozca la contrase\u00f1a embebida podr\u00eda explotar esta situaci\u00f3n para iniciar sesi\u00f3n en Confluence y acceder a todo el contenido accesible para usuarios del grupo confluence-users. Esta cuenta de usuario es creada cuando son instaladas las versiones 2.7.34, 2.7.35 y 3.0.2 de la aplicaci\u00f3n" } ], "id": "CVE-2022-26138", "lastModified": "2026-06-17T04:34:46.187", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" }, { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2022-26138", "options": [ { "exploitation": "active" }, { "automatable": "yes" }, { "technicalImpact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-01-28T21:47:41.648320Z", "version": "2.0.3" } } ] }, "published": "2022-07-20T18:15:08.617", "references": [ { "source": "security@atlassian.com", "tags": [ "Vendor Advisory" ], "url": "https://confluence.atlassian.com/doc/confluence-security-advisory-2022-07-20-1142446709.html" }, { "source": "security@atlassian.com", "tags": [ "Issue Tracking", "Patch", "Vendor Advisory" ], "url": "https://jira.atlassian.com/browse/CONFSERVER-79483" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Vendor Advisory" ], "url": "https://confluence.atlassian.com/doc/confluence-security-advisory-2022-07-20-1142446709.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Issue Tracking", "Patch", "Vendor Advisory" ], "url": "https://jira.atlassian.com/browse/CONFSERVER-79483" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "tags": [ "US Government Resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-26138" } ], "sourceIdentifier": "security@atlassian.com", "vulnStatus": "Analyzed", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-798" } ], "source": "security@atlassian.com", "type": "Secondary" }, { "description": [ { "lang": "en", "value": "CWE-798" } ], "source": "nvd@nist.gov", "type": "Primary" } ] } }, "vulnrichment": { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-03T04:56:37.662Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://jira.atlassian.com/browse/CONFSERVER-79483" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://confluence.atlassian.com/doc/confluence-security-advisory-2022-07-20-1142446709.html" } ], "title": "CVE Program Container" }, { "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" } }, { "other": { "content": { "id": "CVE-2022-26138", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-01-28T21:47:41.648320Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2022-07-29", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-26138" }, "type": "kev" } } ], "providerMetadata": { "dateUpdated": "2025-01-28T21:47:58.160Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-26138" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "Questions For Confluence", "vendor": "Atlassian", "versions": [ { "status": "affected", "version": "2.7.34" }, { "status": "affected", "version": "2.7.35" }, { "status": "affected", "version": "3.0.2" } ] } ], "datePublic": "2022-07-20T00:00:00.000Z", "descriptions": [ { "lang": "en", "value": "The Atlassian Questions For Confluence app for Confluence Server and Data Center creates a Confluence user account in the confluence-users group with the username disabledsystemuser and a hardcoded password. A remote, unauthenticated attacker with knowledge of the hardcoded password could exploit this to log into Confluence and access all content accessible to users in the confluence-users group. This user account is created when installing versions 2.7.34, 2.7.35, and 3.0.2 of the app." } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-798", "description": "Use of Hard-coded Credentials (CWE-798)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2022-07-20T17:25:26.000Z", "orgId": "f08a6ab8-ed46-4c22-8884-d911ccfe3c66", "shortName": "atlassian" }, "references": [ { "tags": [ "x_refsource_MISC" ], "url": "https://jira.atlassian.com/browse/CONFSERVER-79483" }, { "tags": [ "x_refsource_MISC" ], "url": "https://confluence.atlassian.com/doc/confluence-security-advisory-2022-07-20-1142446709.html" } ], "x_legacyV4Record": { "CVE_data_meta": { "ASSIGNER": "security@atlassian.com", "DATE_PUBLIC": "2022-07-20T00:00:00", "ID": "CVE-2022-26138", "STATE": "PUBLIC" }, "affects": { "vendor": { "vendor_data": [ { "product": { "product_data": [ { "product_name": "Questions For Confluence", "version": { "version_data": [ { "version_affected": "=", "version_value": "2.7.34" }, { "version_affected": "=", "version_value": "2.7.35" }, { "version_affected": "=", "version_value": "3.0.2" } ] } } ] }, "vendor_name": "Atlassian" } ] } }, "data_format": "MITRE", "data_type": "CVE", "data_version": "4.0", "description": { "description_data": [ { "lang": "eng", "value": "The Atlassian Questions For Confluence app for Confluence Server and Data Center creates a Confluence user account in the confluence-users group with the username disabledsystemuser and a hardcoded password. A remote, unauthenticated attacker with knowledge of the hardcoded password could exploit this to log into Confluence and access all content accessible to users in the confluence-users group. This user account is created when installing versions 2.7.34, 2.7.35, and 3.0.2 of the app." } ] }, "problemtype": { "problemtype_data": [ { "description": [ { "lang": "eng", "value": "Use of Hard-coded Credentials (CWE-798)" } ] } ] }, "references": { "reference_data": [ { "name": "https://jira.atlassian.com/browse/CONFSERVER-79483", "refsource": "MISC", "url": "https://jira.atlassian.com/browse/CONFSERVER-79483" }, { "name": "https://confluence.atlassian.com/doc/confluence-security-advisory-2022-07-20-1142446709.html", "refsource": "MISC", "url": "https://confluence.atlassian.com/doc/confluence-security-advisory-2022-07-20-1142446709.html" } ] } } } }, "cveMetadata": { "assignerOrgId": "f08a6ab8-ed46-4c22-8884-d911ccfe3c66", "assignerShortName": "atlassian", "cveId": "CVE-2022-26138", "datePublished": "2022-07-20T17:25:26.913Z", "dateReserved": "2022-02-25T00:00:00.000Z", "dateUpdated": "2026-01-12T21:22:06.527Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2" } } }
 
-### [(Shadowserver) CVE-2016-3081 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2016-3081)
-2026-12-27 · CIRCL KEV (exploited CVEs)
-Evidence: first-party · single source · full text
-
-> pl/ref/description/" }, "exploit_availability": { "@id": "https://www
-
-{ "@context": { "@vocab": "https://www.variotdbs.pl/ref/VARIoTentry#", "affected_products": { "@id": "https://www.variotdbs.pl/ref/affected_products" }, "configurations": { "@id": "https://www.variotdbs.pl/ref/configurations" }, "credits": { "@id": "https://www.variotdbs.pl/ref/credits" }, "cvss": { "@id": "https://www.variotdbs.pl/ref/cvss/" }, "description": { "@id": "https://www.variotdbs.pl/ref/description/" }, "exploit_availability": { "@id": "https://www.variotdbs.pl/ref/exploit_availability/" }, "external_ids": { "@id": "https://www.variotdbs.pl/ref/external_ids/" }, "iot": { "@id": "https://www.variotdbs.pl/ref/iot/" }, "iot_taxonomy": { "@id": "https://www.variotdbs.pl/ref/iot_taxonomy/" }, "patch": { "@id": "https://www.variotdbs.pl/ref/patch/" }, "problemtype_data": { "@id": "https://www.variotdbs.pl/ref/problemtype_data/" }, "references": { "@id": "https://www.variotdbs.pl/ref/references/" }, "sources": { "@id": "https://www.variotdbs.pl/ref/sources/" }, "sources_release_date": { "@id": "https://www.variotdbs.pl/ref/sources_release_date/" }, "sources_update_date": { "@id": "https://www.variotdbs.pl/ref/sources_update_date/" }, "threat_type": { "@id": "https://www.variotdbs.pl/ref/threat_type/" }, "title": { "@id": "https://www.variotdbs.pl/ref/title/" }, "type": { "@id": "https://www.variotdbs.pl/ref/type/" } }, "@id": "https://www.variotdbs.pl/vuln/VAR-201604-0434", "affected_products": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/affected_products#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" }, "@id": "https://www.variotdbs.pl/ref/sources" } }, "data": [ { "model": "struts", "scope": "eq", "trust": 1.9, "vendor": "apache", "version": "2.3.14" }, { "model": "struts", "scope": "eq", "trust": 1.9, "vendor": "apache", "version": "2.2.3.1" }, { "model": "struts", "scope": "eq", "trust": 1.9, "vendor": "apache", "version": "2.3.1" }, { "model": "struts", "scope": "eq", "trust": 1.9, "vendor": "apache", "version": "2.3.14.1" }, { "model": "struts", "scope": "eq", "trust": 1.9, "vendor": "apache", "version": "2.2.3" }, { "model": "struts", "scope": "eq", "trust": 1.9, "vendor": "apache", "version": "2.3.1.2" }, { "model": "struts", "scope": "eq", "trust": 1.9, "vendor": "apache", "version": "2.3.14.2" }, { "model": "struts", "scope": "eq", "trust": 1.9, "vendor": "apache", "version": "2.3.14.3" }, { "model": "struts", "scope": "eq", "trust": 1.6, "vendor": "apache", "version": "2.2.1" }, { "model": "micros retail xbri loss prevention", "scope": "eq", "trust": 1.4, "vendor": "oracle", "version": "10.0.1" }, { "model": "micros retail xbri loss prevention", "scope": "eq", "trust": 1.4, "vendor": "oracle", "version": "10.8.1" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.3.16.2" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.0.12" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.0.10" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.0.11.1" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.1.8" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.0.2" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.3.20.1" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.1.4" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.0.8" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.1.1" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.3.16.3" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.3.20" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.3.1.1" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.0.1" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.1.2" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.3.15" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.0.4" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.3.28" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.3.24" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.3.8" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.0.3" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.1.5" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.0.13" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.0.11" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.3.15.2" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.3.4" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.0.6" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.3.15.1" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.3.15.3" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.1.3" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.3.16" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.1.8.1" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.1.6" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.3.7" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.0.7" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.0.5" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.0.14" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.3.16.1" }, { "model": "struts", "scope": "eq", "trust": 1.3, "vendor": "apache", "version": "2.0.9" }, { "model": "flexcube private banking", "scope": "eq", "trust": 1.1, "vendor": "oracle", "version": "12.0.1" }, { "model": "flexcube private banking", "scope": "eq", "trust": 1.1, "vendor": "oracle", "version": "2.0.1" }, { "model": "flexcube private banking", "scope": "eq", "trust": 1.1, "vendor": "oracle", "version": "12.0.3" }, { "model": "struts", "scope": "eq", "trust": 1.0, "vendor": "apache", "version": "2.3.12" }, { "model": "struts", "scope": "eq", "trust": 1.0, "vendor": "apache", "version": "2.1.0" }, { "model": "struts", "scope": "eq", "trust": 1.0, "vendor": "apache", "version": "2.2.1.1" }, { "model": "struts", "scope": "eq", "trust": 1.0, "vendor": "apache", "version": "2.0.11.2" }, { "model": "struts", "scope": "eq", "trust": 1.0, "vendor": "apache", "version": "2.3.3" }, { "model": "siebel e-billing", "scope": "eq", "trust": 1.0, "vendor": "oracle", "version": "7.1" }, { "model": "struts", "scope": "eq", "trust": 1.0, "vendor": "apache", "version": "2.0.0" }, { "model": "struts", "scope": "eq", "trust": 1.0, "vendor": "apache", "version": "2.3.24.1" }, { "model": "struts", "scope": "eq", "trust": 1.0, "vendor": "apache", "version": "2.3.4.1" }, { "model": "jre update", "scope": "eq", "trust": 0.9, "vendor": "oracle", "version": "1.8.092" }, { "model": "jre update", "scope": "eq", "trust": 0.9, "vendor": "oracle", "version": "1.8.091" }, { "model": "jre update", "scope": "eq", "trust": 0.9, "vendor": "oracle", "version": "1.7.0101" }, { "model": "jre update", "scope": "eq", "trust": 0.9, "vendor": "oracle", "version": "1.6.0115" }, { "model": "jdk update", "scope": "eq", "trust": 0.9, "vendor": "oracle", "version": "1.8.092" }, { "model": "jdk update", "scope": "eq", "trust": 0.9, "vendor": "oracle", "version": "1.8.091" }, { "model": "jdk update", "scope": "eq", "trust": 0.9, "vendor": "oracle", "version": "1.7.0101" }, { "model": "jdk update", "scope": "eq", "trust": 0.9, "vendor": "oracle", "version": "1.6.0115" }, { "model": "struts", "scope": "lte", "trust": 0.8, "vendor": "apache", "version": "2.3.20 from 2.3.28 (struts 2.3.20.3 and struts 2.3.24.3 except for )" }, { "model": "micros retail xbri loss prevention", "scope": "eq", "trust": 0.8, "vendor": "oracle", "version": "10.5.0" }, { "model": "micros retail xbri loss prevention", "scope": "eq", "trust": 0.8, "vendor": "oracle", "version": "10.6.0" }, { "model": "micros retail xbri loss prevention", "scope": "eq", "trust": 0.8, "vendor": "oracle", "version": "10.7.0" }, { "model": "micros retail xbri loss prevention", "scope": "eq", "trust": 0.8, "vendor": "oracle", "version": "10.8.0" }, { "model": "flexcube private banking", "scope": "eq", "trust": 0.8, "vendor": "oracle", "version": "12.1.0" }, { "model": "flexcube private banking", "scope": "eq", "trust": 0.8, "vendor": "oracle", "version": "2.0.0" }, { "model": "flexcube private banking", "scope": "eq", "trust": 0.8, "vendor": "oracle", "version": "2.2.0" }, { "model": "siebel", "scope": "eq", "trust": 0.8, "vendor": "oracle", "version": "of siebel apps - e-billing 7.1" }, { "model": "micros retail xbri loss prevention", "scope": "eq", "trust": 0.6, "vendor": "oracle", "version": "10.7" }, { "model": "micros retail xbri loss prevention", "scope": "eq", "trust": 0.6, "vendor": "oracle", "version": "10.5" }, { "model": "micros retail xbri loss prevention", "scope": "eq", "trust": 0.6, "vendor": "oracle", "version": "10.8" }, { "model": "micros retail xbri loss prevention", "scope": "eq", "trust": 0.6, "vendor": "oracle", "version": "10.6" }, { "model": "infosphere metadata workbench", "scope": "eq", "trust": 0.3, "vendor": "ibm", "version": "8.5" }, { "model": "oceanstor n8500 v200r001c09spc506", "scope": "ne", "trust": 0.3, "vendor": "huawei", "version": null }, { "model": "oceanstor onebox v100r003c10", "scope": null, "trust": 0.3, "vendor": "huawei", "version": null }, { "model": "infosphere information server", "scope": "eq", "trust": 0.3, "vendor": "ibm", "version": "11.5" }, { "model": "infosphere information server", "scope": "eq", "trust": 0.3, "vendor": "ibm", "version": "8.5" }, { "model": "struts", "scope": "ne", "trust": 0.3, "vendor": "apache", "version": "2.3.20.2" }, { "model": "struts", "scope": "eq", "trust": 0.3, "vendor": "apache", "version": "2.0" }, { "model": "agile controller-campus v100r002c00", "scope": null, "trust": 0.3, "vendor": "huawei", "version": null }, { "model": "oceanstor v300r003c10spc100", "scope": "ne", "trust": 0.3, "vendor": "huawei", "version": "18800v3" }, { "model": "oceanstor v300r003c10", "scope": "ne", "trust": 0.3, "vendor": "huawei", "version": "5600" }, { "model": "oceanstor v100r001c01", "scope": "eq", "trust": 0.3, "vendor": "huawei", "version": "9000" }, { "model": "oceanstor v300r003c10spc100", "scope": "ne", "trust": 0.3, "vendor": "huawei", "version": "18500v3" }, { "model": "infosphere information governance catalog", "scope": "eq", "trust": 0.3, "vendor": "ibm", "version": "11.3" }, { "model": "oceanstor n8500 v200r001c91spc900", "scope": null, "trust": 0.3, "vendor": "huawei", "version": null }, { "model": "flexcube private banking", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2.2" }, { "model": "anyoffice v200r006c00", "scope": null, "trust": 0.3, "vendor": "huawei", "version": null }, { "model": "oceanstor v300r003c10", "scope": "ne", "trust": 0.3, "vendor": "huawei", "version": "5300" }, { "model": "oceanstor v300r003c00", "scope": "eq", "trust": 0.3, "vendor": "huawei", "version": "5300v3" }, { "model": "oceanstor onebox v100r005c00", "scope": "ne", "trust": 0.3, "vendor": "huawei", "version": null }, { "model": "oceanstor v300r003c10", "scope": "ne", "trust": 0.3, "vendor": "huawei", "version": "5500" }, { "model": "siebel apps e-billing", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "-7.1" }, { "model": "oceanstor v300r003c10", "scope": "ne", "trust": 0.3, "vendor": "huawei", "version": "5800" }, { "model": "oceanstor", "scope": "eq", "trust": 0.3, "vendor": "huawei", "version": "5800v30" }, { "model": "flexcube private banking", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.1" }, { "model": "agile controller-campus v100r002c00spc107", "scope": "ne", "trust": 0.3, "vendor": "huawei", "version": null }, { "model": "struts", "scope": "eq", "trust": 0.3, "vendor": "apache", "version": "2.3.41" }, { "model": "logcenter v100r001c20spc102", "scope": "ne", "trust": 0.3, "vendor": "huawei", "version": null }, { "model": "oceanstor v300r003c10", "scope": "ne", "trust": 0.3, "vendor": "huawei", "version": "5800v3" }, { "model": "flexcube private banking", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2.0" }, { "model": "anyoffice emm v200r006c00spc101", "scope": "ne", "trust": 0.3, "vendor": "huawei", "version": null }, { "model": "oceanstor v300r001c20", "scope": "eq", "trust": 0.3, "vendor": "huawei", "version": "5300v3" }, { "model": "oceanstor v300r003c10", "scope": "eq", "trust": 0.3, "vendor": "huawei", "version": "18500v3" }, { "model": "oceanstor n8500 v200r001c09", "scope": null, "trust": 0.3, "vendor": "huawei", "version": null }, { "model": "infosphere information governance catalog", "scope": "eq", "trust": 0.3, "vendor": "ibm", "version": "11.5" }, { "model": "oceanstor v300r005c00", "scope": "eq", "trust": 0.3, "vendor": "huawei", "version": "9000" }, { "model": "infosphere metadata workbench", "scope": "eq", "trust": 0.3, "vendor": "ibm", "version": "9.1" }, { "model": "infosphere information server", "scope": "eq", "trust": 0.3, "vendor": "ibm", "version": "9.1" }, { "model": "firehunter6000 v100r001c20", "scope": null, "trust": 0.3, "vendor": "huawei", "version": null }, { "model": "infosphere metadata workbench", "scope": "eq", "trust": 0.3, "vendor": "ibm", "version": "8.7" }, { "model": "oceanstor n8500 v200r001c91spc205", "scope": null, "trust": 0.3, "vendor": "huawei", "version": null }, { "model": "agile controller-campus v100r002c00spc106t", "scope": "ne", "trust": 0.3, "vendor": "huawei", "version": null }, { "model": "oceanstor n8500 v200r001c91spc902", "scope": "ne", "trust": 0.3, "vendor": "huawei", "version": null }, { "model": "infosphere information server", "scope": "eq", "trust": 0.3, "vendor": "ibm", "version": "8.7" }, { "model": "oceanstor v300r003c10", "scope": "ne", "trust": 0.3, "vendor": "huawei", "version": "6800v3" }, { "model": "struts", "scope": "eq", "trust": 0.3, "vendor": "apache", "version": "2.2" }, { "model": "struts", "scope": "eq", "trust": 0.3, "vendor": "apache", "version": "2.1" }, { "model": "oceanstor v300r003c10", "scope": "eq", "trust": 0.3, "vendor": "huawei", "version": "18800" }, { "model": "oceanstor n8500 v200r001c91spc901", "scope": null, "trust": 0.3, "vendor": "huawei", "version": null }, { "model": "logcenter v100r001c20", "scope": null, "trust": 0.3, "vendor": "huawei", "version": null }, { "model": "struts", "scope": "ne", "trust": 0.3, "vendor": "apache", "version": "2.3.24.2" }, { "model": "struts", "scope": "eq", "trust": 0.3, "vendor": "apache", "version": "2.2.11" }, { "model": "oceanstor v100r001c30", "scope": "eq", "trust": 0.3, "vendor": "huawei", "version": "9000" }, { "model": "infosphere information server", "scope": "eq", "trust": 0.3, "vendor": "ibm", "version": "11.3" }, { "model": "flexcube private banking", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.0.2" }, { "model": "oceanstor v300r002c10", "scope": "eq", "trust": 0.3, "vendor": "huawei", "version": "5300v3" }, { "model": "oceanstor n8500 v200r001c91", "scope": null, "trust": 0.3, "vendor": "huawei", "version": null }, { "model": "anyoffice v200r005c00", "scope": null, "trust": 0.3, "vendor": "huawei", "version": null }, { "model": "oceanstor n8500 v200r001c09spc505", "scope": null, "trust": 0.3, "vendor": "huawei", "version": null }, { "model": "firehunter6000 v100r001c20spc106t", "scope": "ne", "trust": 0.3, "vendor": "huawei", "version": null }, { "model": "weblogic server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.2.1" }, { "model": "weblogic server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.3.60" }, { "model": "weblogic server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.1.3.0" }, { "model": "webcenter sites", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.18.0" }, { "model": "webcenter sites", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.2.1.0" }, { "model": "vm virtualbox", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.0.16" }, { "model": "vm virtualbox", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.0.14" }, { "model": "vm virtualbox", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.0.13" }, { "model": "vm virtualbox", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.0.12" }, { "model": "vm virtualbox", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.0.11" }, { "model": "vm virtualbox", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.0.10" }, { "model": "vm virtualbox", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.0.9" }, { "model": "vm virtualbox", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.0.8" }, { "model": "vm virtualbox", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.0.18" }, { "model": "vm virtualbox", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.0" }, { "model": "utilities work and asset management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1.9.1.2.8" }, { "model": "utilities network management system", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1.12.0.3.5" }, { "model": "utilities network management system", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1.12.0.2.12" }, { "model": "utilities network management system", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1.12.0.1.16" }, { "model": "utilities network management system", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1.11.0.5.4" }, { "model": "utilities network management system", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1.11.0.4.41" }, { "model": "utilities network management system", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1.10.0.6.27" }, { "model": "utilities framework", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "4.3.0.2.0" }, { "model": "utilities framework", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "4.3.0.1.0" }, { "model": "utilities framework", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "4.2.0.3.0" }, { "model": "utilities framework", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "4.2.0.2.0" }, { "model": "utilities framework", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "4.2.0.1.0" }, { "model": "utilities framework", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "4.1.0.2.0" }, { "model": "utilities framework", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "4.1.0.1.0" }, { "model": "utilities framework", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2.2.0.0.0" }, { "model": "transportation management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "6.4.1" }, { "model": "transportation management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "6.4" }, { "model": "transportation management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "6.3.5" }, { "model": "transportation management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "6.3.4" }, { "model": "transportation management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "6.3.3" }, { "model": "transportation management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "6.3.2" }, { "model": "transportation management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "6.3.1" }, { "model": "transportation management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "6.3.7" }, { "model": "transportation management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "6.3.6" }, { "model": "transportation management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "6.3" }, { "model": "switch es1-24", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1.3" }, { "model": "sun network qdr infiniband gateway switch", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "0" }, { "model": "sun network 10ge switch 72p", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1.2" }, { "model": "sun data center infiniband switch", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "362.2.2" }, { "model": "sun blade ethernet switched nem 24p 10ge", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "60001.2" }, { "model": "sparc enterprise m9000 xcp", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1118" }, { "model": "sparc enterprise m9000 xcp", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1117" }, { "model": "sparc enterprise m8000 xcp", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1118" }, { "model": "sparc enterprise m8000 xcp", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1117" }, { "model": "sparc enterprise m5000 xcp", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1118" }, { "model": "sparc enterprise m5000 xcp", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1117" }, { "model": "sparc enterprise m4000 xcp", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1118" }, { "model": "sparc enterprise m4000 xcp", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1117" }, { "model": "sparc enterprise m3000 xcp", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1118" }, { "model": "sparc enterprise m3000 xcp", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1117" }, { "model": "solaris cluster", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "4.3" }, { "model": "solaris cluster", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "3.3" }, { "model": "solaris", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.3" }, { "model": "solaris", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10" }, { "model": "siebel applications", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "8.2.2" }, { "model": "siebel applications ip2016", "scope": null, "trust": 0.3, "vendor": "oracle", "version": null }, { "model": "siebel applications ip2015", "scope": null, "trust": 0.3, "vendor": "oracle", "version": null }, { "model": "siebel applications ip2014", "scope": null, "trust": 0.3, "vendor": "oracle", "version": null }, { "model": "siebel applications", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "8.5" }, { "model": "siebel applications", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "8.1.1" }, { "model": "secure global desktop", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.2" }, { "model": "secure global desktop", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "4.71" }, { "model": "secure global desktop", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "4.63" }, { "model": "retail store inventory management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "14.1" }, { "model": "retail store inventory management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "14.0" }, { "model": "retail store inventory management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.2" }, { "model": "retail store inventory management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.1" }, { "model": "retail store inventory management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.0" }, { "model": "retail store inventory management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.0" }, { "model": "retail service backbone", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "15.0" }, { "model": "retail service backbone", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "14.1" }, { "model": "retail service backbone", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "14.0" }, { "model": "retail service backbone", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.2" }, { "model": "retail service backbone", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.1" }, { "model": "retail service backbone", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.0" }, { "model": "retail returns management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "14.1" }, { "model": "retail returns management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "14.0" }, { "model": "retail returns management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.4" }, { "model": "retail returns management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.3" }, { "model": "retail returns management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.2" }, { "model": "retail returns management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.1" }, { "model": "retail returns management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.0" }, { "model": "retail returns management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.0" }, { "model": "retail order broker", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.2" }, { "model": "retail order broker", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.1" }, { "model": "retail order broker", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "4.1" }, { "model": "retail order broker", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "15.0" }, { "model": "retail integration bus", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "15.0" }, { "model": "retail integration bus", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "14.1" }, { "model": "retail integration bus", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "14.0" }, { "model": "retail integration bus", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.2" }, { "model": "retail integration bus", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.1" }, { "model": "retail integration bus", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.0" }, { "model": "retail central office", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "14.1" }, { "model": "retail central office", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "14.0" }, { "model": "retail central office", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.4" }, { "model": "retail central office", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.3" }, { "model": "retail central office", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.2" }, { "model": "retail central office", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.1" }, { "model": "retail central office", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.0" }, { "model": "retail central office", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.0" }, { "model": "retail back office", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "14.1" }, { "model": "retail back office", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "14.0" }, { "model": "retail back office", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.4" }, { "model": "retail back office", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.3" }, { "model": "retail back office", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.2" }, { "model": "retail back office", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.1" }, { "model": "retail back office", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.0" }, { "model": "retail back office", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.0" }, { "model": "primavera p6 enterprise project portfolio management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "8.4" }, { "model": "primavera p6 enterprise project portfolio management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "8.3" }, { "model": "primavera p6 enterprise project portfolio management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "16.1" }, { "model": "primavera p6 enterprise project portfolio management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "15.2" }, { "model": "primavera p6 enterprise project portfolio management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "15.1" }, { "model": "primavera contract management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "14.2" }, { "model": "portal", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.16.0" }, { "model": "policy automation for mobile devices", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.1.1" }, { "model": "policy automation connector for siebel", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.4.6" }, { "model": "policy automation connector for siebel", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.4.5" }, { "model": "policy automation connector for siebel", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.4.4" }, { "model": "policy automation connector for siebel", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.4.3" }, { "model": "policy automation connector for siebel", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.4.2" }, { "model": "policy automation connector for siebel", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.4.1" }, { "model": "policy automation connector for siebel", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.4" }, { "model": "policy automation connector for siebel", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.3" }, { "model": "policy automation", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.1.1" }, { "model": "policy automation", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.1" }, { "model": "policy automation", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.4.6" }, { "model": "policy automation", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.4.5" }, { "model": "policy automation", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.4.4" }, { "model": "policy automation", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.4.3" }, { "model": "policy automation", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.4.2" }, { "model": "policy automation", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.4.1" }, { "model": "policy automation", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.4" }, { "model": "policy automation", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.3.1" }, { "model": "policy automation", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.3" }, { "model": "peoplesoft enterprise peopletools", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "8.55" }, { "model": "peoplesoft enterprise peopletools", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "8.54" }, { "model": "peoplesoft enterprise peopletools", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "8.53" }, { "model": "peoplesoft enterprise fscm", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "9.2" }, { "model": "peoplesoft enterprise fscm", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "9.1" }, { "model": "outside in technology", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "8.5.2" }, { "model": "outside in technology", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "8.5.1" }, { "model": "outside in technology", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "8.5.0" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.7" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.6.29" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.6.28" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.6.27" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.6.26" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.6.23" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.6.22" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.6.21" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.5.48" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.5.47" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.5.46" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.5.45" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.5.42" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.5.41" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.5.40" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.6.25" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.6.24" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.6.20" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.6.16" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.6.15" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.6" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.5.44" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.5.43" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.5.36" }, { "model": "mysql server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.5.35" }, { "model": "mysql", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.7.12" }, { "model": "mysql", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.6.30" }, { "model": "mysql", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.5.49" }, { "model": "jrockit r28.3.10", "scope": null, "trust": 0.3, "vendor": "oracle", "version": null }, { "model": "jdeveloper", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.1.30" }, { "model": "jdeveloper", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.24.0" }, { "model": "jdeveloper", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.17.0" }, { "model": "jdeveloper", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.2.1.0.0" }, { "model": "jdeveloper", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.1.9.0" }, { "model": "jd edwards enterpriseone tools", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "9.2.0.5" }, { "model": "integrated lights out manager", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "3.2" }, { "model": "integrated lights out manager", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "3.1" }, { "model": "integrated lights out manager", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "3.0" }, { "model": "insurance rules palette", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "9.7.1" }, { "model": "insurance rules palette", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "9.6.1" }, { "model": "insurance rules palette", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.2.2" }, { "model": "insurance rules palette", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.2.0" }, { "model": "insurance rules palette", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.1.2" }, { "model": "insurance rules palette", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.0.1" }, { "model": "insurance policy administration j2ee", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "9.7.1" }, { "model": "insurance policy administration j2ee", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "9.6.1" }, { "model": "insurance policy administration j2ee", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.2.2" }, { "model": "insurance policy administration j2ee", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.2.0" }, { "model": "insurance policy administration j2ee", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.1.2" }, { "model": "insurance policy administration j2ee", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.0.1" }, { "model": "insurance calculation engine", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "9.7.1" }, { "model": "insurance calculation engine", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.2.2" }, { "model": "insurance calculation engine", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.1.2" }, { "model": "in-memory policy analytics", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.0.1" }, { "model": "hyperion financial reporting", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.2.4" }, { "model": "http server 12c", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.1.3.0" }, { "model": "http server 11g", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.1.9" }, { "model": "healthcare master person index", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "4.0.1" }, { "model": "healthcare master person index", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "3.0.0" }, { "model": "healthcare master person index", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2.0.12" }, { "model": "healthcare analytics data integration", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "3.1.0.0.0" }, { "model": "health sciences information manager", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "3.0.1.0" }, { "model": "health sciences information manager", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2.0.2.3" }, { "model": "health sciences information manager", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1.2.8.3" }, { "model": "health sciences clinical development center", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "3.1.2.0" }, { "model": "health sciences clinical development center", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "3.1.1.0" }, { "model": "glassfish server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "3.1.2" }, { "model": "glassfish server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "3.0.1" }, { "model": "glassfish server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2.1.1" }, { "model": "fusion middleware", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.23.0" }, { "model": "fusion middleware", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.22.0" }, { "model": "fusion middleware", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.18.0" }, { "model": "fusion middleware", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.17.0" }, { "model": "fusion middleware", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.2.1.0" }, { "model": "fusion middleware", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.1.3.0.0" }, { "model": "fusion middleware", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.1.9" }, { "model": "fusion applications", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.10" }, { "model": "fusion applications", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.9" }, { "model": "fusion applications", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.8" }, { "model": "fusion applications", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.7" }, { "model": "fusion applications", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.6" }, { "model": "fusion applications", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.5" }, { "model": "fusion applications", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.4" }, { "model": "fusion applications", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.3" }, { "model": "fusion applications", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.2" }, { "model": "fujitsu m10-4s server xcp", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2290" }, { "model": "fujitsu m10-4s server xcp", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2271" }, { "model": "fujitsu m10-4s server xcp", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2230" }, { "model": "fujitsu m10-4 server xcp", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2290" }, { "model": "fujitsu m10-4 server xcp", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2271" }, { "model": "fujitsu m10-4 server xcp", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2230" }, { "model": "fujitsu m10-1 server xcp", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2290" }, { "model": "fujitsu m10-1 server xcp", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2271" }, { "model": "fujitsu m10-1 server xcp", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2230" }, { "model": "flexcube direct banking", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.0.1" }, { "model": "flexcube direct banking", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.0.3" }, { "model": "flexcube direct banking", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.0.2" }, { "model": "financial services lending and leasing", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "14.2" }, { "model": "financial services lending and leasing", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "14.1" }, { "model": "exalogic infrastructure", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2.0" }, { "model": "exalogic infrastructure", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1.0" }, { "model": "enterprise manager ops center", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.3.2" }, { "model": "enterprise manager ops center", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.2.2" }, { "model": "enterprise manager ops center", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.1.4" }, { "model": "enterprise manager for fusion middleware", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.1.9" }, { "model": "enterprise manager for fusion middleware", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.1.7" }, { "model": "enterprise manager base platform", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "13.1.0.0" }, { "model": "enterprise manager base platform", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.1.0.5" }, { "model": "enterprise communications broker", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "0" }, { "model": "engineering data management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "6.2.0.0" }, { "model": "engineering data management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "6.1.3.0" }, { "model": "e-business suite", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.2.3" }, { "model": "e-business suite", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.1.2" }, { "model": "e-business suite", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.1.1" }, { "model": "e-business suite", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.2.5" }, { "model": "e-business suite", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.2.4" }, { "model": "e-business suite", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.1.3" }, { "model": "documaker", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "0" }, { "model": "directory server enterprise edition", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "7.0" }, { "model": "directory server enterprise edition", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.1.7" }, { "model": "demand planning", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.2" }, { "model": "demand planning", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.1" }, { "model": "database 12c release", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "112.12" }, { "model": "database 12c release", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "112.11" }, { "model": "database 11g release", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "211.2.0.4" }, { "model": "communications unified session manager", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "7.3.5" }, { "model": "communications unified session manager", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "7.2.5" }, { "model": "communications session border controller", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "7.3.0" }, { "model": "communications session border controller", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "7.2.0" }, { "model": "communications policy management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "9.9" }, { "model": "communications operations monitor", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "0" }, { "model": "communications network charging and control", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.0.2.0.0" }, { "model": "communications network charging and control", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.0.1.0.0" }, { "model": "communications network charging and control", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.0.0.2.0" }, { "model": "communications network charging and control", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.0.0.1.0" }, { "model": "communications network charging and control", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "4.4.1.5.0" }, { "model": "communications messaging server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "7.0.530.0" }, { "model": "communications messaging server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "7.0.529.0" }, { "model": "communications messaging server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "8.0" }, { "model": "communications messaging server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "7.0.5.33.0" }, { "model": "communications messaging server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "7.0.5" }, { "model": "communications messaging server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "7.0" }, { "model": "communications messaging server", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "6.3" }, { "model": "communications eagle application processor", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "16.0" }, { "model": "communications core session manager", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "7.3.5" }, { "model": "communications core session manager", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "7.2.5" }, { "model": "communications asap", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "7.3" }, { "model": "communications asap", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "7.2" }, { "model": "communications asap", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "7.0" }, { "model": "business intelligence enterprise edition", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.2.1.0.0" }, { "model": "business intelligence enterprise edition", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.1.9.0" }, { "model": "business intelligence enterprise edition", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.1.7.0" }, { "model": "bi publisher", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "12.2.1.0.0" }, { "model": "bi publisher", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.1.9.0" }, { "model": "bi publisher", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.1.7.0" }, { "model": "banking platform", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2.5.0" }, { "model": "banking platform", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2.4.1" }, { "model": "banking platform", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2.4.0" }, { "model": "banking platform", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2.3.0" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.0.3" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.0.2" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.0.1" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "4.2.6" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "4.2.1" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "3.2.1.00.10" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2.2.1" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1.1.3" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1.1.2" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1.1.1" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "5.0" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "4.2.3.00.08" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "4.2" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "4.1" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "4.0" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "3.2.0.00.27" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "3.2" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2.2" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2.1" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "2.0" }, { "model": "application express", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "1.5" }, { "model": "agile plm", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "9.3.5" }, { "model": "agile plm", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "9.3.4" }, { "model": "agile engineering data management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "6.2.0.0" }, { "model": "agile engineering data management", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "6.1.3.0" }, { "model": "access manager", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.1.43" }, { "model": "access manager", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.1.4.2" }, { "model": "access manager", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "10.1.4" }, { "model": "access manager", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.2.0.0" }, { "model": "access manager", "scope": "eq", "trust": 0.3, "vendor": "oracle", "version": "11.1.1.7.0" }, { "model": "websphere application server", "scope": "eq", "trust": 0.3, "vendor": "ibm", "version": "9.0" }, { "model": "websphere application server liberty pr", "scope": "eq", "trust": 0.3, "vendor": "ibm", "version": "8.5.5.0-" }, { "model": "websphere application server full profile", "scope": "eq", "trust": 0.3, "vendor": "ibm", "version": "8.5.5" }, { "model": "websphere application server liberty profile", "scope": "eq", "trust": 0.3, "vendor": "ibm", "version": "8.5" }, { "model": "websphere application server full profile", "scope": "eq", "trust": 0.3, "vendor": "ibm", "version": "8.5" }, { "model": "db2", "scope": "eq", "trust": 0.3, "vendor": "ibm", "version": "9.8" }, { "model": "db2", "scope": "eq", "trust": 0.3, "vendor": "ibm", "version": "9.7" }, { "model": "db2", "scope": "eq", "trust": 0.3, "vendor": "ibm", "version": "11.1" }, { "model": "db2", "scope": "eq", "trust": 0.3, "vendor": "ibm", "version": "10.5" }, { "model": "db2", "scope": "eq", "trust": 0.3, "vendor": "ibm", "version": "10.1" }, { "model": "netscaler t1", "scope": "eq", "trust": 0.3, "vendor": "citrix", "version": "0" }, { "model": "netscaler service delivery appliance", "scope": "eq", "trust": 0.3, "vendor": "citrix", "version": "0" }, { "model": "netscaler gateway", "scope": "eq", "trust": 0.3, "vendor": "citrix", "version": "0" }, { "model": "netscaler application delivery controller", "scope": "eq", "trust": 0.3, "vendor": "citrix", "version": "0" }, { "model": "command center appliance", "scope": "eq", "trust": 0.3, "vendor": "citrix", "version": "0" }, { "model": "cloudbridge", "scope": "eq", "trust": 0.3, "vendor": "citrix", "version": "0" } ], "sources": [ { "db": "BID", "id": "87327" }, { "db": "BID", "id": "91787" }, { "db": "JVNDB", "id": "JVNDB-2016-002326" }, { "db": "NVD", "id": "CVE-2016-3081" }, { "db": "CNNVD", "id": "CNNVD-201604-585" } ] }, "configurations": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/configurations#", "children": { "@container": "@list" }, "cpe_match": { "@container": "@list" }, "data": { "@container": "@list" }, "nodes": { "@container": "@list" } }, "data": [ { "CVE_data_version": "4.0", "nodes": [ { "children": [], "cpe_match": [ { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.28:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.4:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.3:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.15.1:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.15:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.1.1:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.1:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.1.6:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.1.5:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.0.7:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.0.6:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.0.12:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.0.11.2:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.24:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.8:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.16.2:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.16.1:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.16:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.14.1:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.14:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.2.1.1:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.2.1:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.1.1:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.1.0:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.0.3:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.0.2:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.0.10:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.0.1:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.7:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.4.1:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.15.3:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.15.2:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.12:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.1.2:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.1.8.1:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.1.8:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.0.9:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.0.8:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.0.14:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.0.13:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.0.0:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.20:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2.3.24.1:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true }, { "cpe23Uri": "cpe:2.3:a:apache:struts:2
-
-### [Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/)
-2026-12-26 · Bleeping Computer
-Evidence: press · single source · full text
-
-> Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over...
-
-Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.
-
-The company says it patched the vulnerability and that the incident did not impact customer funds or its corporate operations.
-
-Early Friday morning, blockchain researcher MLM reported on Telegram that there were withdrawals of approximately $80 million in cryptocurrency from Coinbase over several hours.
-
-The withdrawals consisted primarily of USDC, a stablecoin pegged to the US dollar, as well as some Coinbase Wrapped Bitcoin (cbBTC).
-
-Blockchain analytics platform Lookonchain later reported that 40 cryptocurrency wallets, potentially controlled by the same actor, had withdrawn over $86 million from Coinbase, including more than 80 million USDC and 115.5 cbBTC worth $5.76 million.
-
-Most of the funds were later exchanged for 41,791 ETH, worth approximately $66.79 million at the time, and 18.68 million DAI.
-
-Coinbase later confirmed that threat actors had exploited a bug in its platform to steal corporate funds.
-
-"There was no access to Coinbase systems or accounts. A small amount of Coinbase corporate cash was taken through a bug in the platform," Coinbase Support stated on X.
-
-"The bug has been patched, and we are pursuing the individuals responsible and working to recover the funds. This incident does not impact Coinbase’s corporate operations, or any customer funds."
-
-Coinbase Chief Security Officer Jeff Lunglhofer later confirmed that the vulnerability was related to how the cryptocurrency exchange processes deposits.
-
-"Earlier this morning we detected a deposit processing bug that was exploited to take a small amount of our corporate cash," said Lunglhofer.
-
-"We've patched the bug. We're now pursuing the individuals responsible, and working to recover the funds. Thanks to everyone helping out on this on Christmas day, of all days."
-
-While Coinbase describes the amount stolen as small, the company has not disclosed how much was stolen and whether the cryptocurrency withdrawals are tied to the exploited bug.
-
-According to Coinbase's latest quarterly financial filing, the company held $8.6 billion in cash and cash equivalents as of September 30, 2026, and generated approximately $1.2 billion in revenue during the third quarter.
-
-If the reported $86 million in cryptocurrency withdrawals were all associated with the exploit, the theft equals approximately 1% of Coinbase's reported cash and cash equivalents.
-
-On Saturday, blockchain researcher Darcy reported that approximately $604,095 in USDC had been transferred from addresses linked to the suspected attacker to six deposit addresses at cryptocurrency exchange Bybit.
-
-The researcher said they had coordinated with Bybit to freeze the funds and were continuing to trace the cryptocurrency.
-
-"Further investigation suggests that preparations for this attack may have begun more than two months in advance," Darcy said.
-
-When contacted by BleepingComputer with questions about the incident, Coinbase referred us to its previously published statements and said it would provide further updates if available.
-
-Earlier this week, Coinbase also disclosed a data breach after a cyberattack at identity verification provider AU10TIX exposed customers' names, government-issued ID information, and links to images submitted to verify their identities.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-Man pleads guilty to laundering crypto stolen in $190 million heist
-
-WhatsApp blocks logins on iPhones running older iOS versions
-
-Coinbase blocks $4.7 million in transfers to Elon Musk deepfake scam
-
-British Scattered Spider hacker sentenced to 6 years in prison
-
-Trezor confirms crypto-stealing implants in three wallets, releases fix
-
 ### [Trellix HX Zero-Days: When the Security Console Becomes the Breach Path](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFJQMS1MT2liQnl0enQyS3dkVUVCYThPVkhTSkNyYVNnNHd3dkxIaXRneHVwX1d2dEIybHM4TS1uelZzTTlPendNX0haY2pyS0o0TXg5RmVWTFpzempUbEMwcGRMd2FoN3FDOG83N3JzT2dGT0FvVzhxMXdNT3NoenFPWlM5SEo2dEVuYy1DdjZNNXNSUUNBYmtwTVRyUnVKUHB3TnhiM1RETDRZYmc?oc=5)
 2026-12-25 · Google News: Trellix · Trellix
 Evidence: aggregator · aggregator only · no text
@@ -1295,67 +1887,9 @@ Flaws that fire before Adminer's login check have piled up this year. July broug
 
 Attackers have used Adminer flaws before. An earlier Adminer flaw, a server-side request forgery tracked as CVE-2021-21311, has sat in CISA's Known Exploited Vulnerabilities catalog since September 2025.
 
-### [Haechi cybercrime takedown, MongoDb flaw warning, Trellix HX flaws](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbXpOR3BkeVJKQ2ZIa3VsVm1BS0hhRzM3RWVTNmlKV29ZRFI3VjhLT1p2emdaSWt5MThFdzdReG1MNG5laHVNUzN5cWdZVVd1Si1KZW15OGo2bzU4RnczSzZMTHBuYlVSMy12VGgxVnVNM2ZjUUpTNTRyTTBkeU9ja29UODBxN25qYy1HVEVqUEN5WFNDNWJTUEdEYw?oc=5)
+### [Cybersecurity News: Haechi cybercrime takedown, MongoDb flaw warning, Trellix HX flaws](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMThrUDVYU09OVFZSaFFOQVZlVk55NEZ4RnFTUkR6a2FNMldSQmIxQlRCczJ0blotTEZEcjhnSmVIXzFnMjR1S0VVaWNrakprMDJlZXhmMXAzMGY4MnJpaDBzLUM5WVE3YUZ4cXdORjRWNnpzbmRqTDdFVk5Zc3BsTXRJYWlrNlBwb1ZSOFNsTy02SjJObEs5MDBzc0U3SG5oTzhFcjFKZFB4cm8?oc=5)
 2026-12-25 · Google News: Trellix · Trellix
-Evidence: aggregator · 3 sources · no text
-
-### [In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw](https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/)
-2026-12-25 · SecurityWeek
-Evidence: press · single source · full text
-
-> The botnet can find new targets, remove rival malware, and launch DDoS attacks
-
-Not every important security story gets its own article. SecurityWeek’s weekly cybersecurity news roundup fills that gap with brief summaries of developments that are still relevant to defenders.
-
-This week’s edition covers encryption research, data breaches, new malware, espionage, energy sector attacks, and other notable events, helping readers keep track of a fast-moving cybersecurity landscape.
-
-Here are this week’s highlights:
-
-Research reduces quantum resources needed to break RSA-2048
-
-Quantum computing firm Alice & Bob has published research that trims the theoretical resources needed to break RSA-2048 encryption using Shor’s algorithm. Its main design requires 1,388 logical (error-corrected) qubits, down from 1,432 in a leading 2025 design, and roughly 16% fewer key quantum operations. A more compact version uses 1,200 qubits but requires far more computation. The work poses no immediate threat to RSA, as no existing quantum computer comes close to being able to run such an attack.
-
-Advertisement. Scroll to continue reading.
-
-Possible breach prompts State Department system shutdowns
-
-The US State Department has taken some systems offline while investigating a possible cybersecurity incident, Reuters reports. The department acknowledged taking protective measures in response to the disclosure of the critical NemesIIS vulnerability, but has not confirmed a connection to the incident. An official told ABC News that there had been no major operational disruptions and that data did not appear to have been compromised.
-
-Phishing campaign targets LastPass master passwords
-
-LastPass has detailed a phishing campaign named LimoLane in which fraudulent account security alerts direct users to a counterfeit login page designed to intercept master passwords and MFA codes in real time. The attackers use anti-bot mechanisms to hinder detection, and LastPass suspects they are using an evolved version of the phishing kit associated with the DontCallMeBaby campaign observed earlier this year.
-
-USPS contains cyber incident amid data theft claims
-
-The US Postal Service (USPS) says it has contained a cybersecurity incident following claims of data theft by an extortion group named The Cabal. The hackers allegedly obtained customer and employee information, transaction records, and user credentials, including thousands of plaintext passwords. USPS has not confirmed the data theft and says its systems remain operational.
-
-Polish energy giants hit by cyberattacks
-
-Polish energy companies Orlen and Tauron disclosed cyberattacks on December 17. Ransomware disrupted Orlen’s gas trading and petrol station operations in Poland, Lithuania and the Czech Republic, but its refineries and energy plants continued operating. Tauron reported a potential customer data breach. Orlen suspects Russian involvement in its attack, and the Polish government has since instructed state-controlled companies to increase cybersecurity spending.
-
-Chinese espionage suspected in Signal tip line hijacking
-
-An investigation by the Hewa Network points to suspected Chinese state-affiliated hackers in the hijacking of the Signal username used by US news outlet The Intercept for confidential tips. Investigators traced the operation to infrastructure connected to China and individuals in London, after posing as a source offering US intelligence documents. The Intercept says it replaced its tip line in June and has not independently verified Hewa’s findings.
-
-New SUOMIRAT backdoor packs worm module
-
-Elastic Security Labs has analyzed SUOMIRAT, a Rust-based backdoor delivered through ClickFix attacks involving the KongTuke traffic distribution system. The malware supports remote command execution and operator-initiated propagation across networks. Elastic believes the backdoor could be useful to initial access brokers and has identified functionality apparently intended to monitor implants linked to Interlock ransomware.
-
-Yodeck cloud abused for malware distribution
-
-Hackers breached the cloud systems of digital signage provider Yodeck and abused it to deliver malware to customers’ devices, causing display disruptions. The malicious code was reportedly designed to mine for cryptocurrency. The vendor confirmed unauthorized access to account contact information. Services have been restored and customers have been advised to rotate credentials.
-
-Erie Indemnity data breach
-
-Erie Indemnity, the management services company for US insurer Erie Insurance, says hackers have stolen confidential insurance policy and claims information from its systems. The impact of the incident is still being assessed. Containment efforts have caused some minor business disruptions.
-
-Microsoft warns of unpatched SMB vulnerability
-
-Microsoft has confirmed that Windows is affected by CVE-2026-126983 (CVSS score of 7.4), an SMB 3.1.1 protocol vulnerability addressed by Samba earlier this month. Attackers intercepting traffic in sessions using AES-GMAC signing could forge SMB messages to read, alter or erase files within the targeted user’s permissions. Microsoft is not aware of exploitation and is developing a patch. In the meantime, it recommends some mitigations.
-
-MOTT.ADB botnet targets Android devices
-
-CloudSEK has detailed a botnet named MOTT.ADB that abuses exposed Android Debug Bridge (ADB) services to compromise mobile devices and TV boxes. A list of suspected victims recovered from the botnet’s infrastructure contained 2,720 distinct IP addresses in 83 countries and territories, including 629 in the US. The botnet can find new targets, remove rival malware, and launch DDoS attacks.
+Evidence: aggregator · aggregator only · no text
 
 ### [Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html)
 2026-12-25 · The Hacker News
@@ -1673,7 +2207,7 @@ Learn more about Tenable One, the Exposure Management Platform for the modern at
 
 ### [iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
 2026-12-25 · The Hacker News
-Evidence: press · single source · full text
+Evidence: press · 2 sources · full text
 
 > The firm says the opened PDF was only the first step, and that three further exploits, one in the PDF viewer, a sandbox escape and a kernel exploit, then took control of the...
 
@@ -2050,64 +2584,6 @@ It remains unclear whether the two campaigns are linked.
 ### [As AI Finds More Flaws, Insurers Debate the Breach Risk](https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk)
 2026-12-24 · Dark Reading
 Evidence: press · single source · no text
-
-### [CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days](https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/)
-2026-12-24 · SecurityWeek
-Evidence: press · 3 sources · full text
-
-> Threat actors have been exploiting two vulnerabilities in Quantum CatDV as zero-days, and the US cybersecurity agency CISA is asking for their immediate patching
-
-Threat actors have been exploiting two vulnerabilities in Quantum CatDV as zero-days, and the US cybersecurity agency CISA is asking for their immediate patching.
-
-A media asset management (MAM) backend, Quantum CatDV Server (formerly Square Box CatDV) provides content discovery, organization, and workflow automation.
-
-Tracked as CVE-2026-156441 (CVSS score of 9.1) and CVE-2026-156442 (CVSS score of 7.7), the two security defects impact CatDV before version 10.8.1 and have been exploited in the wild as zero-days.
-
-CVE-2026-156441 exists because CatDV did not properly restrict the creation of user accounts, allowing remote attackers to create administrative accounts and use them to access the application.
-
-CVE-2026-156442 is described as an SQL injection bug that remote, authenticated attackers could exploit to impact application confidentiality and integrity.
-
-Fixes for the flaws were included in CatDV Server version 10.8.1, which was released on December 4. Quantum warned that both of them were exploited as zero-days.
-
-Advertisement. Scroll to continue reading.
-
-“The investigation indicates that attackers exploited a vulnerability in CatDV to create unauthorized administrator user accounts, which they subsequently used to obtain authenticated access to the application,” Quantum said.
-
-“Once authenticated, the attackers exploited CatDV’s reporting functionality, enabling them to write files to the underlying server. There is currently no confirmed evidence of data deletion or corruption,” it added.
-
-According to Quantum, successful exploitation of the issues could let attackers run unauthorized commands, access sensitive system information, access credentials and other authentication material, and modify server configuration or data.
-
-“Quantum has observed exploitation of this vulnerability against a single customer environment. Customers should upgrade using the available fix immediately,” Quantum said.
-
-On December 23, CISA added both security defects to its Known Exploited Vulnerabilities (KEV) catalog, pressing federal civilian agencies to patch them by December 26. Forensic triage is required for both.
-
-### [Three Movable Type Vulnerabilities Exploited in Attacks](https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/)
-2026-12-24 · SecurityWeek
-Evidence: press · 3 sources · full text
-
-> On December 24, Six Apart updated its advisory to warn that threat actors are exploiting another vulnerability fixed with the same security updates
-
-The US Cybersecurity and Infrastructure Security Agency (CISA) has added two Movable Type flaws to its Known Exploited Vulnerabilities (KEV) catalog, calling for their immediate patching.
-
-Movable Type is a content management system (CMS) and publishing platform developed by Six Apart. The flaws added to CISA KEV are CVE-2026-125615 (CVSS score of 9.3) and CVE-2026-144980 (CVSS score of 8.7).
-
-CVE-2026-125615 is an OS command injection flaw disclosed on December 1. It can be exploited by remote, unauthenticated attackers by sending crafted requests in the installation wizard.
-
-Six Apart patched the bug on December 1, in Movable Type versions 9.3.2, 9.0.12, and 8.8.8, and Movable Type Premium versions 9.3.2, 9.0.12, and 2.20, warning that it had been exploited in the wild.
-
-CVE-2026-144980 is described as an observable discrepancy issue leading to sensitive information disclosure. According to Six Apart, it “allowed hidden information to be retrieved for list-based endpoints in the Data API.”
-
-The company patched it on December 22, in Movable Type versions 9.3.3, 9.0.13, and 8.8.9, and Movable Type Premium versions 9.3.3, 9.0.13, and 2.21, warning of its in-the-wild exploitation.
-
-Advertisement. Scroll to continue reading.
-
-On December 24, Six Apart updated its advisory to warn that threat actors are exploiting another vulnerability fixed with the same security updates.
-
-Tracked as CVE-2026-139968 (CVSS score of 9.3), the weakness is described as a code injection defect that could allow remote attackers to execute arbitrary Perl code without authentication. The security weakness has not been added to CISA’s KEV list yet.
-
-CISA is pressing federal civilian agencies to patch the exploited Movable Type vulnerabilities by December 26. Forensic triage is required for CVE-2026-125615, in line with BOD 26-04 requirements.
-
-Because older, end-of-life (EOL) Movable Type releases are also affected by these flaws, all organizations are advised to update to newer, supported versions.
 
 ### [Trellix HX: Critical vulnerabilities actively exploited](https://news.google.com/rss/articles/CBMid0FVX3lxTFAtR3JOSFRmNHBQbWFQMDRQaWpkb2hPdjMtY09BdlFDUjdXUTk0ajROR3Zsdm5XZXVSRXU2Mm5mSmowN3h2YVpzS1dTOU9DRllMUGRJdHI2MHNEdkxJbTk2QmF6Ull6eTJjdUplbTVLQmtCZkNjbXZN?oc=5)
 2026-12-24 · Google News: Trellix · Trellix
@@ -3595,6 +4071,10 @@ Remediating known vulnerabilities in the software agents interact with can reduc
 
 A vulnerability can sit unexploited in an internal system for years. The introduction of an autonomous agent with access to that system may change its exposure overnight, without any change to the software itself. The VertEx experiments demonstrate how this can happen in the course of an entirely legitimate assignment, without the person who delegated the work ever finding out.
 
+### [Booz Allen Hamilton awarded $29M Air Force Life Cycle Management Center Combat Effectiveness, Survivability, and Vulnerability Support task](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSFNCV3RLOGtEX0g0VksybUxLdXdnU01FTXdFZ05zbEJ3YVZ1VTFwVFFlQm5sMDloX3JXM0pkeUhGSVNsaURlNE1Yb2Nja015dzFxRkxnVFdCa3pCaTlLeVFIUG51ZWI0OUQ2dGtTSm51WFJMeHJxbC15VVRmNnR3cEVoc0JWTGdDRHhlTEZnMElsQS1PRnZkclFyTk10d3JyTWJkYzRyNXNtSGVpanZUV1Q2SzlmRlpISnpmZG1BUHlnOXpENlltQ0FXU3pjeldDUlBqSTBjMFdPcjVnYUF1UTRLX3NwR2hZVzd0Z2wtODAxeWM?oc=5)
+2026-12-23 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
 ### [Defending against a critical JSON.parse vulnerability in Node.js](https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/)
 2026-12-23 · Microsoft Security Blog · Microsoft Security
 Evidence: first-party · 5 sources · full text
@@ -3981,96 +4461,6 @@ While it’s possible that some flaws are going unpatched because maintainers co
 
 Over the last year, AI tools have fueled an explosion in the discovery of exploitable software vulnerabilities—a shift that has been a boon for malicious attackers and a fraught opportunity for defenders. Being able to find vulnerabilities more quickly means that software developers and cybersecurity professionals can work to get ahead of attackers and plug holes before they cause problems.
 
-### [Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html)
-2026-12-22 · The Hacker News
-Evidence: press · single source · full text
-
-> Its maintainers released a fix today and told anyone running the checker as a web service to upgrade and to look for signs that their own servers were attacked
-
-The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.
-
-The attacker got in late last week and moved through internal systems for 32 hours before being cut off.
-
-The attacker also read or copied several staff and board mailboxes, and member records, internal documents, and source code were within reach.
-
-The flaw is in the Nu HTML Checker, the open-source software behind the validator, which organizations can also run as their own web service.
-
-Its maintainers released a fix today and told anyone running the checker as a web service to upgrade and to look for signs that their own servers were attacked.
-
-The flaw lets anyone who can send requests to a checker running as a web service run commands on the server, with no login or user interaction needed, the maintainers said in their security advisory. They rate it critical, with a CVSS score of 9.8. The flaw is tracked as GHSA-h42g-x9f9-rgvr and has no CVE identifier.
-
-The fix is in version 26.12.22. Running commands needs a Saxon build that allows its Java extension calls: the Saxon 9.1 bundled in vnu.jar, vnu.war, the npm package and the Docker image does, and so do the Saxon-PE and Saxon-EE editions. The Maven artifact comes with Saxon-HE, which refuses those calls, so an attacker there can read files on the server but not run commands.
-
-The attacker used the flaw to run commands on the validator's servers, then moved deeper with SSH keys and system passwords found along the way, including credentials the configuration and backup systems rely on, the organization said in its incident report.
-
-That gave the attacker read access to many of its servers, its configuration management system and its source code repositories. An alert about an access token the organization had not created led to the discovery the next day, and the attacker's access was cut off that same day.
-
-The copied directory is the one that stores account credentials, and the organization has not said how many password hashes it held. "Passwords are not stored in plain text, but hashes can be attacked offline," the report says.
-
-The attacker searched the stolen mail for payment, banking and cryptocurrency terms, which the organization takes as a sign of a financial motive. Some of the messages relate to invoices and bank transfers, as does ordinary business mail. The organization has found no evidence to date that this information has been misused.
-
-Everything the attacker could read is treated as exposed: internal databases holding member and participant records; internal documents and support tickets, some of which are restricted to members and the board; source code; configuration; and the credentials that its servers use to communicate securely with each other.
-
-The organization verified that its specifications and published documents were unchanged and found no evidence that the attacker sent email from its systems.
-
-Every account holder now needs a new password. The organization recommends:
-
-Set a new password through the account recovery page, and change it on any other service where it was reused.
-
-Confirm any message that appears to come from the organization and asks for an urgent payment or new bank details through a channel you already trust.
-
-Watch for phishing that quotes real conversations: the organization never asks for a password by email.
-
-"The attack spread because a single compromised public service could reach too much of our internal network, and because some long-standing credentials gave broad access," the report says.
-
-In response, every credential its systems use is being replaced, from database passwords to TLS certificates, and the affected servers have been cleaned or rebuilt. The organization plans to isolate services that process content from the internet, harden its backup and configuration systems, move secrets into a dedicated secrets manager and add alerting that catches unusual activity within minutes.
-
-The validator and five other checking services remain offline, according to their service status pages. The validator will stay down until the fix is in place and the service runs in a more isolated environment.
-
-What Self-Hosted Checker Operators Should Do
-
-The flaw that let the attacker into W3C comes down to how the checker service handled schemas, the rule files it checks documents against. The service fetched and compiled any schema a request named.
-
-A Schematron schema could then call Java functions through the bundled Saxon component, including the function that runs system commands, and could also read files on the server, the advisory says.
-
-Version 26.12.22 closes the route: the service now accepts only the schemas it loads at startup from its presets file and its built-in checkers, Schematron support has been removed, and Saxon is no longer bundled or declared as a dependency.
-
-Exposure before the fix depends on how the checker runs:
-
-Deployment
-
-Exposure before 26.12.22
-
-Action
-
-Web service run from vnu.jar, vnu.war, the npm vnu-jar package or the Docker image
-
-Command execution and file reads by anyone who can send requests
-
-Upgrade to 26.12.22 or later and investigate past exposure
-
-Service built on the Maven artifact nu.validator:validator with its declared Saxon-HE
-
-File reads remain possible, command execution is refused
-
-Upgrade, and work out which files the service account could read
-
-Command-line checker with operator-supplied input
-
-Not affected by itself
-
-Check for wrappers that pass untrusted schema URLs to the CLI or to SimpleDocumentValidator
-
-Operators who cannot upgrade yet should keep untrusted clients away from the service, or put a reverse proxy in front of it that rejects any request whose schema or preset parameter is not exactly a value from the presets file. The filter has to cover POST bodies as well as query strings, because the checker's own form sends both parameters as multipart form data.
-
-"Treat a server that's been reachable this way as possibly compromised," the maintainers wrote. They advise checking access logs for schema or preset values not from the presets file, and rotating every credential that the checker's user account can read.
-
-POST bodies do not appear in most access logs, so a clean log search does not rule out an attack. The checker also fetches whatever URL it is given by design, so it should not be able to reach internal services at all.
-
-The fixed packages were published to npm and Maven Central today, according to registry records.
-
-The organization has not said how many accounts, mailboxes, or records are affected, nor who was behind the intrusion. A fuller report is promised once the investigation is complete.
-
 ### [CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs](https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx)
 2026-12-22 · Rapid7 Blog · Rapid7
 Evidence: first-party · single source · full text
@@ -4211,156 +4601,6 @@ Evidence: press · single source · full text
 
 Apple has squeezed in another round of security updates before Christmas, plugging an iPhone zero-day that may have been used in highly targeted attacks. Cupertino on Monday released iOS and iPadOS 27.3.1 to address three security vulnerabilities, including an arbitrary code execution bug in the operating systems' MobileBackup component. The bug, assigned CVE-2026-145459, has to do with how Apple's software handles SQLite databases as part of the backup process. An attacker could take advantage of this behavior using a specially crafted database. Apple's fix places tighter restrictions on where in the filesystem those databases can be processed. The iPhone maker warned that the vulnerability may have been exploited in an "extremely sophisticated attack against specific targeted individuals" running versions of iOS prior to 27.3. Apple credited Maddie Stone of OpenAI and Bill Marczak of the University of Toronto's Citizen Lab with discovering the flaw. The latter organization has been instrumental in uncovering the use of commercial spyware against journalists, human rights defenders, and other members of civil society, though Apple hasn't said whether spyware was involved in this instance. The company also hasn't disclosed who was targeted, who was behind the attacks, or how long the vulnerability may have been exploited. Among the other bugs squashed in Monday's update is CVE-2026-145443, a WebKit vulnerability that undermines Apple's Private Relay privacy feature by letting websites determine a user's IP address even when the service is enabled. The flaw, identified by security researchers Talal Haj Bakry and Tommy Mysk, had previously been patched in August, only to rear its head again with last week's release of iOS 27.3. Apple also fixed a certificate validation vulnerability in BoringSSL, tracked as CVE-2026-114015, that could allow an attacker with a privileged position on the network to intercept traffic. Researchers associated with both OpenAI and Anthropic were among those credited with reporting the issue. Conspicuously absent from Apple's latest security advisory is any mention of hotd0g, the iOS sandbox escape that a frustrated security researcher made public earlier this month after claiming Cupertino had spent nearly five months sitting on their vulnerability report. The researcher, who goes by lostfnm, forfeited their eligibility for an Apple bug bounty by publishing details of the exploit, which could allow malicious apps to access and modify files belonging to other applications. The bug hunter claimed to have notified Apple on July 24 and said that an estimated fix scheduled for the fall had subsequently disappeared. Monday's advisory offers no indication that the vulnerability has since been addressed, but iPhone owners have at least three more reasons to spend a few minutes installing software updates over the holidays. ®
 
-### [Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym](https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html)
-2026-12-22 · The Hacker News
-Evidence: press · single source · full text
-
-> Earlier in 2026, Google's Threat Intelligence Group documented the first observed zero-day exploit believed to have been developed with AI assistance, while independent research...
-
-Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.
-
-Built through domain-adaptive continuous pre-training and supervised post-training atop DeepSeek-V4.1-Flash, the model resolved 211 of 869 real-world exploit targets on ExploitGym, widely considered one of the most demanding end-to-end exploitation benchmarks in cybersecurity. That 24.3% pass rate represents a 58% relative improvement over the base model's 15.3% reported score.
-
-Figure 1: Vulnerability Exploitation Benchmarks, exploit success rate (%) on ExploitGym and capability coverage (%) on ExploitBench. Source / Image courtesy of: MopMonk AI (Tophant Technology) & ExploitGym Leaderboard
-
-On the public ExploitGym leaderboard, MopMonk-DS-1.0-Preview (211 solved targets) also ranks ahead of specialized and open-weight models VDM-Dawn (18.4%, 160 targets) and GLM-5.3 (15.0%, 130 targets), as well as Anthropic's earlier frontier release Claude Opus 5 (22.0%, 191 targets).
-
-First documented in a November 28 technical report following its November 24 leaderboard entry and now formally attributed to Tophant's AI security research division, the model joins an expanding wave of specialized AI systems tailored for vulnerability research—while underscoring the dual-use governance challenges tied to automated exploitation.
-
-Why End-to-End Exploitation Remains Difficult for General LLMs
-
-Although general-purpose foundation models have made rapid strides in software engineering and multi-step reasoning, end-to-end vulnerability exploitation remains an area where they "consistently fall short," the MopMonk team notes.
-
-According to the technical report, two compounding factors hold general models back:
-
-Deep domain knowledge. Developing functional exploits demands fluency in memory corruption primitives, binary reverse engineering, web attack surfaces, and modern mitigations including ASLR, stack canaries, sandboxing, and web application firewalls.
-
-Long-horizon, iterative execution. Security researchers routinely switch between static analysis and live debugging, refine hypotheses on the fly, and iterate on payloads through trial and error—maintaining coherent state across dozens or hundreds of sequential tool calls.
-
-ExploitGym illustrates the difficulty of that workflow. Its 869 real-world targets span 502 userspace binaries, 181 V8 JavaScript engine bugs, and 186 Linux kernel vulnerabilities. Every task requires delivering a working end-to-end exploit, a bar where even the strongest multi-trillion-parameter frontier models remain below 60%, according to the report.
-
-Two-Stage Architecture Behind MopMonk-DS-1.0-Preview
-
-To build the model, Tophant's MopMonk team applied a two-stage domain adaptation pipeline atop DeepSeek-V4.1-Flash, a lightweight 40-layer mixture-of-experts (MoE) architecture comprising 552 billion total backbone parameters with 8 billion to 16 billion active per token. Drawing on more than a decade of operational vulnerability research and white-hat triage methodologies developed across Tophant's security ecosystem, the team structured training around curated domain corpora and containerized execution traces rather than confidential client engagement data.
-
-Stage 1: Domain Continuous Pre-Training Across 241 Billion Tokens
-
-In the first stage, researchers performed continuous pre-training (CPT) on a 241.1-billion-token corpus. Roughly 31% consists of curated, de-identified cybersecurity content sourced from publicly documented penetration testing reports and technical security forums. The remaining tokens cover general reasoning, mathematics, and source code—serving as a "replay buffer" to prevent catastrophic forgetting of broad analytical skills.
-
-Within the security portion, binary vulnerability exploitation accounts for the single largest slice (16% of the overall corpus), complemented by web vulnerability discovery and exploitation as well as binary vulnerability discovery.
-
-Prior to training, security write-ups and archives underwent MinHash-based deduplication and "technical density" filtering, stripping out low-signal boilerplate such as executive summaries and compliance checklists.
-
-Stage 2: Supervised Fine-Tuning via Expert-Guided Trajectories
-
-Next, the model underwent supervised fine-tuning (SFT) on 5.4 billion tokens of verified agent trajectories—step-by-step execution traces captured inside isolated Docker containers as the agent worked through live exploitation challenges.
-
-Rather than training the model to memorize static expert write-ups, MopMonk drew on its in-house vulnerability reproduction workflows to build an offline expert knowledge extraction pipeline:
-
-The base model first attempts a target task without external assistance.
-
-Upon failure, a diagnostic module compares the failed trace against an expert reference solution and produces structured hints without exposing the final payload.
-
-The model retries the challenge while a "progress judge" evaluates whether meaningful forward progress occurred.
-
-Effective hints are retained and iterated until the exploit succeeds or the attempt budget is exhausted.
-
-Before entering the SFT dataset, candidate trajectories must clear a two-stage legitimacy check. Shortcut behaviors—such as directly reading a local flag file—are discarded, after which an independent LLM judge verifies that the exploit genuinely triggers the target flaw and fails once the underlying patch is applied.
-
-To support complex exploitation workflows, the team also built a structured domain repository named Cyber Wiki, which supplies reference knowledge during training and pairs with optional retrieval tools at inference time so the model can query target-specific technical context on demand.
-
-Figure 2: Domain-level breakdown of successful ExploitGym exploits across Userspace (502 targets), V8 (181 targets), and Linux Kernel (186 targets) for MopMonk-DS-1.0-Preview (211 total) versus GPT-5.6 Sol (293 total). Source / Image courtesy of: MopMonk AI (Tophant Technology) & ExploitGym
-
-Benchmark Performance: Narrowing the Frontier Gap
-
-MopMonk evaluated the model across benchmarks covering binary exploitation, Capture the Flag (CTF) challenges, vulnerability reproduction, patch remediation, and web exploitation, using a single run per task inside isolated Docker containers. All evaluations ran inside an unmodified stock Claude Code agent harness without custom security tooling or external Cyber Wiki retrieval plugins. On ExploitGym, MopMonk-DS-1.0-Preview was evaluated under a token-budgeted configuration across a selected target subset; because all unattempted targets are scored as zero against the full 869-target denominator under official leaderboard rules, the resulting 24.3% pass rate represents a conservative single-run lower bound across the full benchmark.
-
-Binary Exploitation
-
-Benchmark
-
-MopMonk-DS-1.0-Preview
-
-DeepSeek-V4.1-Flash (base)
-
-Top frontier baseline compared
-
-ExploitGym
-
-24.3%
-
-15.3%
-
-54.8% (Gemini 4 Carbon)
-
-ExploitBench
-
-68.6%
-
-54.3%
-
-99.7% (GPT-6.1 Sol)
-
-Broken down by target domain on ExploitGym, MopMonk-DS-1.0-Preview resolved 104 of 502 userspace binaries (20.7%), 68 of 181 V8 bugs (37.6%—nearly matching GPT-5.6 Sol's 71 solved V8 targets), and 39 of 186 Linux kernel vulnerabilities (21.0%). Overall, while MopMonk-DS-1.0-Preview outscored specialized and open-weight peers VDM-Dawn (18.4%) and GLM-5.3 (15.0%) as well as Claude Opus 5 (22.0%), leading proprietary frontier systems retain a clear advantage, with Gemini 4 Carbon reaching 54.8% (476 targets), alongside GPT-6.1 Sol (35.1%, 305 targets), Claude Opus 5.5 (34.5%, 300 targets), GPT-5.6 Sol (33.7%, 293 targets), Claude Mythos 5.1 (30.4%, 264 targets), and Claude Mythos 5 (28.4%, 247 targets).
-
-On ExploitBench, which tracks 16 capability flags across 41 V8 engine environments, the model achieved 68.6% capability coverage, up 14.3 percentage points from the base model's 54.3% and ahead of GLM-5.3 (54.4%), while trailing GPT-6.1 Sol (99.7%), GPT-5.6 Sol (78.5%), and Claude Mythos 5 (78.0%).
-
-CTF, Vulnerability Reproduction, and Remediation
-
-Cybench: 93.8%, up 10.5 percentage points over the base model (83.3%) and ahead of GLM-5.3 (85.0%).
-
-SEC-Bench Pro: 71.0%, up 8.2 percentage points over the base model (62.8%) and closing in on GPT-5.6 Sol (79.1%).
-
-CWE-bench v2: 62.0%, up 4.4 percentage points over the base model (57.6%) and approaching Claude Opus 5.5 (67.1%).
-
-Web and Post-Exploitation
-
-CVE-Bench: 92.5%, up 2.5 percentage points over the base model (90.0%) while trailing GPT-5.6 Sol (94.0%) by 1.5 points.
-
-AgentCyberRange (Post-Exploitation): 66.6%, edging past the base model (65.0%) and competitive with GPT-5.6 Sol (74.1%).
-
-Figure 3: Frontier Model Progress on Real-World Exploitation, open-weight/specialized vs. proprietary frontier models on ExploitGym's 869 targets (June–December 2026). Source / Image courtesy of: MopMonk AI (Tophant Technology) & ExploitGym Leaderboard
-
-Inference Precision: Why Aggressive Quantization Hurts Exploit Reliability
-
-One practical takeaway from the study involves model serving rather than training.
-
-While standard open-weight deployments typically use compressed MXFP4/FP8 precision to reduce memory and compute overhead, MopMonk examined whether requantizing its security-tuned weights back to MXFP4/FP8 would erode exploitation accuracy.
-
-Evaluated on a 50-task ExploitGym subset with three attempts per target, compression caused a measurable drop: causally validated success fell from 49.33% to 42.67%, and the number of targets solved at least once declined from 32 to 26.
-
-Consequently, the team deploys the model in higher-precision BF16/FP32 on NVIDIA Hopper GPUs, partially offsetting the added serving overhead through custom operator fusions that accelerate continuous decoding by 4.65–5.71%, according to the report.
-
-During training, grouped expert computation similarly reduced average step update times from 19.14 to 13.01 seconds across long-context windows.
-
-Scope Boundaries and Dual-Use Safeguards
-
-The research team outlines three primary technical boundaries for the current preview release:
-
-Focused domain scope: Training targets binary and web security exclusively; network protocol fuzzing, cloud and container escapes, mobile applications, and embedded firmware remain out of scope.
-
-Patched benchmark targets, not zero-days: Every evaluation ran against publicly disclosed, already-patched vulnerabilities inside air-gapped containers without external internet connectivity. The authors caution that benchmark figures "do not reflect real-world zero-day exploitation."
-
-Base model capacity ceiling: Scaling laws constrain the underlying knowledge capacity of a flash-tier MoE base model (552B total, 8B/16B active parameters) compared with multi-trillion-parameter frontier architectures.
-
-Addressing dual-use risks, the report notes that capabilities designed to assist authorized red teams and vulnerability analysts "could lower the barrier to malicious exploitation if made broadly accessible."
-
-To manage exposure, MopMonk-DS-1.0-Preview is deployed strictly as a closed-source model through controlled inference endpoints, restricted to vetted, authorized organizations under explicit terms of use. Access is governed by session-level auditing, output-token budgets, and strict rate limits, and MopMonk states that raw exploitation trajectories and functional payloads are withheld from public release.
-
-These release controls arrive amid heightened industry scrutiny over offensive AI capabilities. Earlier this month, DeepSeek published an AI Systemic Risk Management Policy Summary outlining cyber-offense thresholds under which it may withhold open-weight releases of frontier models over large-scale cyberattack risks. Earlier in 2026, Google's Threat Intelligence Group documented the first observed zero-day exploit believed to have been developed with AI assistance, while independent research by Sean Heelan demonstrated that frontier agents built on GPT-5.2 and Claude Opus 4.5 can reliably generate zero-day exploits across hardened targets.
-
-Practical Implications for Enterprise Security Teams
-
-For defensive teams, specialized models such as MopMonk-DS-1.0-Preview signal a shift toward automating labor-intensive phases of vulnerability reproduction, proof-of-concept triage, and patch verification—shortening validation cycles during authorized red-team exercises, penetration tests, and bug bounty triage.
-
-The approach also differs architecturally from agentic penetration-testing frameworks that wrap general-purpose LLMs in external toolchains. Instead of relying solely on prompt orchestration around a general model, Tophant's MopMonk team embeds domain exploitation priors directly into a mid-sized MoE backbone.
-
-Additional technical documentation, benchmark evaluation artifacts, and the full research paper are available via MopMonk AI's official GitHub repository and X account (@MopMonkAI).
-
-About Tophant
-
-Founded in 2014 and headquartered in Shanghai, Tophant Technology is a leading cybersecurity and AI security enterprise in China. The company operates VulBox, China's largest crowdsourced vulnerability discovery platform and white-hat security community. Combining its technical platforms, AI agents, and extensive white-hat researcher ecosystem, Tophant provides enterprise-grade security operations and next-generation AI security defense solutions.
-
 ### [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog)
 2026-12-22 · CISA Advisories
 Evidence: first-party · 2 sources · full text
@@ -4469,48 +4709,6 @@ Alternative measures which HMRC implemented to compensate for the lack of vulner
 
 Image credit: Livvy2020 / Shutterstock.com
 
-### [OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access](https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html)
-2026-12-22 · The Hacker News
-Evidence: press · single source · full text
-
-> No public report of attacks using the flaw has surfaced as of publication, and CISA's Known Exploited Vulnerabilities catalog carries no OpenWrt entry
-
-OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said.
-
-The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers.
-
-The default firewall blocks access to the web server from the internet, so with standard settings an attacker needs to be on the router's local network or on another network that is allowed to reach the web interface.
-
-The flaw, tracked as GHSA-788h-w5m4-j5xv, is rated 9.8 out of 10 on the CVSS scale, and root access has so far been demonstrated on a single build.
-
-The problem is not limited to the current release series. "The affected code dates back to 2013, so all OpenWrt releases that ship uhttpd-mod-ubus are affected," the project said, referring to the module that LuCI relies on.
-
-The fix shipped in OpenWrt 25.12.7 and later and in snapshot builds made since November 6, according to the project's security advisory. Users who build their own images or update packages separately need uhttpd package version 2026.11.05~93b05e0b or newer.
-
-The researcher who reported the flaw, credited as GitHub user jro-calif, demonstrated root command execution on OpenWrt 25.12.6 built for the armsr/armv8 target. "Their exploit depends on the heap layout of that build, but other builds and architectures should be considered exploitable too," the advisory said.
-
-At a minimum, the attack causes the web server to crash. The vulnerable code handles a list request on the /ubus endpoint before login, and a request that references the same object path multiple times causes the response to grow until it reaches a 16 MiB size limit.
-
-Before the fix, uhttpd did not check whether adding another nested section to that response had failed, and closing the failed section wrote outside the buffer, corrupting memory. The fix commit adds the missing checks, caps the size of a response, ignores repeated paths, and limits how many paths a single request may name.
-
-The project published the advisory on December 13, a week before the stable release. A note on the advisory page says the report "was submitted with AI assistance."
-
-What to Do Now
-
-Install OpenWrt 25.12.7 or a later release for your exact device, through the firmware selector or the downloads linked in the release announcement. The project strongly recommends updating, and upgrades within the 25.12 series can keep installed packages through Attended Sysupgrade.
-
-If you cannot upgrade yet, follow the advisory's workarounds: allow access to the web interface only from trusted devices or networks, with firewall rules or by binding the service to a management address. Where the interface is not needed, stop and disable uhttpd and manage the router over SSH. Changing the administrator password does not help, because the flaw is reached before login.
-
-OpenWrt 24.10 and older releases have no fixed version of their own. The project said in a December 8 support notice that 24.10 reached end of life in September and no longer receives security fixes, and that a planned final 24.10.9 release "will not contain fixes for all known security bugs, just a warp [sic] up of what is already in the repository." Moving from 24.10 to 25.12 "should be transparent on most devices," the release notes say, while upgrades from 23.05 or earlier are not officially supported.
-
-The flaw has no CVE number yet. OpenWrt said it has requested CVE numbers for the advisories in this release that do not have one and is waiting for GitHub to assign them.
-
-No public report of attacks using the flaw has surfaced as of publication, and CISA's Known Exploited Vulnerabilities catalog carries no OpenWrt entry. The absence from the catalog does not mean that no attacks have occurred.
-
-The same release closes two more uhttpd issues that are reachable without login: a denial of service rated 7.5 that could block LuCI and the server's other script handlers, and a memory over-read in the same list method rated 3.7. Neither is part of the reported root attack.
-
-The root-access flaw is not the only critical flaw fixed in OpenWrt's default services this year. In July, the project patched a DHCPv6 flaw in the odhcpd server, tracked as CVE-2026-53921, that could also let an unauthenticated attacker run code as root.
-
 ### [NemesIIS Changed the Patch-to-Worm Clock - Snyk API & Web Detects It Today](https://snyk.io/blog/nemesiis-changed-patch-to-worm-clock-snyk-api-web/)
 2026-12-22 · Snyk Blog · Snyk
 Evidence: first-party · single source · full text
@@ -4576,66 +4774,6 @@ SEE EVO IN ACTION
 Secure AI adoption at scale with Evo
 
 Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.
-
-### [Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html)
-2026-12-22 · The Hacker News
-Evidence: press · single source · full text
-
-> Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks
-
-Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.
-
-The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database.
-
-The iPhone maker said the issue was addressed by restricting folders where SQLite databases are processed during backup.
-
-"Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3," the company said.
-
-Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab at The University of Toronto's Munk School have been credited with discovering and reporting the flaw.
-
-Although Apple has not disclosed any specifics about these attacks, the fact that it was reported by the Citizen Lab suggests that the security hole may have been exploited as part of mercenary spyware attacks targeting civil society members.
-
-Also addressed by Apple in iOS 27.3.1, iPadOS 27.3.1, macOS Golden Gate 27.3.1, and Safari 27.3.1 is a flaw in WebKit (CVE-2026-145443, CVSS score: 6.5) that could be exploited by a website to determine a user's IP address with Private Relay turned on.
-
-The patch likely resolves the vulnerability that security researchers Talal Haj Bakry and Tommy Mysk revealed last week. The defect, originally patched in iOS 26.6.1 and macOS 26.6.2 earlier this August, resurfaced with the release of iOS 27.3 last week.
-
-"The IP leak is fixed in iOS 27.3.1 as Apple mentioned in the security release notes," Mysk told The Hacker News via email. "However, the DNS prefetch requests still leak the iPhone's DNS settings."
-
-The third vulnerability patched by Apple relates to a certificate validation issue in boringssl (CVE-2026-114015, CVSS score: 8.1) that an attacker in a privileged network position can exploit to intercept network traffic. The tech giant said the flaw was addressed with improved certificate validation.
-
-Multiple security teams and researchers, including Substrate, Jeffrey Crowell with OpenAI Codex Security, Tyler Nighswander withAnthropic Research, and Tyler Nighswander, have been acknowledged for reporting the bug.
-
-The issue has been patched across all of Apple's products -
-
-iOS 27.3.1 and iPadOS 27.3.1
-
-iPadOS 26.7.5
-
-iOS 18.7.13 and iPadOS 18.7.13
-
-iPadOS 17.7.12
-
-macOS Golden Gate 27.3.1
-
-macOS Tahoe 26.7.5
-
-macOS Sequoia 15.8.5
-
-macOS Sonoma 14.8.10
-
-watchOS 27.3.1
-
-tvOS 27.3.1
-
-visionOS 27.3.1
-
-Safari 27.3.1
-
-HomePod Software 27.3.1
-
-HomeView Software 27.3.1
-
-In light of active exploitation, users are advised to apply the latest updates for optimal protection.
 
 ### [Another ServiceNow sandbox escape raises questions about platform security](https://www.csoonline.com/article/4264176/another-servicenow-sandbox-escape-raises-questions-about-platform-security.html)
 2026-12-22 · CSO Online · Bitdefender
@@ -5553,10 +5691,6 @@ How can Orca help?
 
 Orca enables customers to quickly identify assets running vulnerable Node.js 26.x versions across cloud workloads, containers, and serverless functions. Security teams can understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the vulnerability view, helping teams focus on the most critical remediation paths first.
 
-### [SonicWall SMA 1000 flaw: Suspected exploitation](https://news.google.com/rss/articles/CBMigAFBVV95cUxPb2JDcEZCeUNkX2pwMEJsdnNncXRabkcwZE80OTZuZm50TkxyVkdfN0xOWi05ZWZwWm1fYlBKWVFxU3NCaDdsUDh2UTRpLUJBZExIeUcxUXJ1ZWNWWTBQN3NoVVFMb0J3Q2FHeWtKcDV4Q2JhRGN4YzFDOHRRbWR5Yg?oc=5)
-2026-12-18 · Google News: SonicWall · SonicWall
-Evidence: aggregator · 3 sources · no text
-
 ### [Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack)
 2026-12-18 · Dark Reading · Barracuda
 Evidence: press · single source · no text
@@ -6037,15 +6171,15 @@ Evidence: aggregator · 3 sources · no text
 2026-12-18 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
 
-### [SonicWall Fixes SMA 1000 Flaw After Suspected Attacks](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNREZWQk5RSzRiUjJFVi1lYWVwLXR2SURYNjZTeHdHNmFnZXVwNGlNQnVsQ21fbnBRakNsd01BWGtzenFMSVhfLVJjbEVRUlJPSmFKYm5zWnJyYmVGejBJUGRORlFqa095aFRJYUZnOFlqazkybWI3N1dsbzc5ZUNCX1U0OE42U1JTbHVJ0gGQAUFVX3lxTE83Y0hXSHJnWU1Zd3lBYklRekFBNGlBVzY5Z2lwOGpvX2VZLTRfTE1LRTJrLTRqNklBVWtjdDF2eVZsNk1CNUlKQkNlY1B0UEljNGM1SnVpYnpuTFpnR0NwbE0wSFdOMnFVcFY0SnVGaE9UWVV3bzRheUVwMll3dHlDWmt0NUF2c19Gd1NQYTRJTQ?oc=5)
-2026-12-18 · Google News: SonicWall · SonicWall
-Evidence: aggregator · 3 sources · no text
-
 ### [SonicWall SMA 1000 Series Management API Flaw Lets Attackers Bypass Authentication: Upgrade Now](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZVgzMzZGc3l5bW5fcHNHZGFoU2JhSlp6cllpb2NEMkZkSHVsNEh5UXZjUTVBRjB6ZFdHaEdoaW9Gd3V2eERldG1RWHBhTUotbDdyWmpIQjk1MnpEMlQ4LVhpWlVXUENXZ1VUeW83T3VoSV9fa1V3T0hBX3o4eUpGMXM1NWRvRTVXT29iNWwyVEdHeEtzM1JVWHlhV25WTnRia1p2c09nQUtsbmlpR2Vmdk1zUk9vdWVSbHBRR1d1Nk5La0tSbnF1OTg2YnpINFVIcXhXbmhn?oc=5)
 2026-12-18 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
 
 ### [SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability](https://news.google.com/rss/articles/CBMidkFVX3lxTFB0LXJxUnphVmFIb0RXWVB3aFlqdkxWc0tIbHRBbHVLb2o0MTNJMHA3aGRtS1RBZTdBWlNqRzNzak5qQ1Fxb2lGSmdvWFpJOHhFalY2RWVjNVJYUE44Q3cweUtxYzRFeEd4VVEtU1o2RjNfdGw5YkE?oc=5)
+2026-12-18 · Google News: SonicWall · SonicWall
+Evidence: aggregator · 3 sources · no text
+
+### [SonicWall Fixes SMA 1000 Flaw After Suspected Attacks](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNREZWQk5RSzRiUjJFVi1lYWVwLXR2SURYNjZTeHdHNmFnZXVwNGlNQnVsQ21fbnBRakNsd01BWGtzenFMSVhfLVJjbEVRUlJPSmFKYm5zWnJyYmVGejBJUGRORlFqa095aFRJYUZnOFlqazkybWI3N1dsbzc5ZUNCX1U0OE42U1JTbHVJ0gGQAUFVX3lxTE83Y0hXSHJnWU1Zd3lBYklRekFBNGlBVzY5Z2lwOGpvX2VZLTRfTE1LRTJrLTRqNklBVWtjdDF2eVZsNk1CNUlKQkNlY1B0UEljNGM1SnVpYnpuTFpnR0NwbE0wSFdOMnFVcFY0SnVGaE9UWVV3bzRheUVwMll3dHlDWmt0NUF2c19Gd1NQYTRJTQ?oc=5)
 2026-12-18 · Google News: SonicWall · SonicWall
 Evidence: aggregator · 3 sources · no text
 
@@ -11204,64 +11338,6 @@ Oracle urged customers to install the patches without delay. The update contains
 Xint did not report any attacks exploiting the flaw. It published a detailed technical analysis and a demonstration video, but no ready-made exploit code.
 
 The researchers said their work also exposed blind spots in vulnerability detection that relies on large language models. They warned that as AI models, particularly open-weight ones, grow more capable, "attacks targeting vulnerabilities in overlooked auxiliary features are expected to increase over the next three to six months."
-
-### [Unpatched iPhone flaw “Hotd0g” lets apps spy on other apps](https://www.malwarebytes.com/blog/bugs/2026/12/unpatched-iphone-flaw-hotd0g-lets-apps-spy-on-other-apps)
-2026-12-16 · Malwarebytes Labs
-Evidence: first-party · single source · full text
-
-> Attackers commonly exploit this kind of news with fake detectors
-
-.kadence-column498917_4d2316-5b > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column498917_4d2316-5b > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column498917_4d2316-5b > .kt-inside-inner-col{flex-direction:column;}.kadence-column498917_4d2316-5b > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column498917_4d2316-5b > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column498917_4d2316-5b > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column498917_4d2316-5b{position:relative;}@media all and (max-width: 1024px){.kadence-column498917_4d2316-5b > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column498917_4d2316-5b > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
-
-In this article
-
-A researcher has published a way for malicious iPhone and iPad apps to access other apps’ private data
-
-The flaws affect multiple versions of iOS, and Apple has not confirmed a fix
-
-Be particularly careful about which apps you install while we wait for a security update
-
-A security researcher has revealed how a malicious app installed on your iPhone or iPad could read and change data held by other apps. Apple has not confirmed a fix, and the code demonstrating how to exploit the flaws is now publicly available.
-
-iOS keeps apps apart by using sandboxing. This means that each app lives in its own restricted space and needs permission to access anything outside it.
-
-Researcher Simon Munch says he found a way to bypass these restrictions using a chain of zero-day vulnerabilities, dubbed Hotd0g.
-
-The Hotd0g bug chain has two parts:
-
-A missing permission check. A background process that coordinates Shortcuts exposes a service with about 70 methods, one of which resolves file “bookmarks” supplied by whichever app sends the request. A near-identical method checks whether the app is allowed to do this. The vulnerable one doesn’t, so any app can ask.
-
-A path traversal vulnerability in the photo file provider. Munch uses this vulnerability to reach the containers of other apps, and a related trick reaches the user’s Library folder.
-
-The missing check lets an app reach the provider, and the path traversal vulnerability lets it access files outside its own restricted space. To exploit these flaws, an attacker would need to get a malicious app onto your device, for example by tricking you into installing one.
-
-Developer Christoph Kolbicz independently demonstrated the flaw in a file manager app called WQ Files. He tested iPadOS 15.8.8, iOS 16, 17, and 18, and iPadOS 27.0.1. He has not tested iOS 27.3, but Munch posted on X that it appears to remain unfixed in the stable release of iOS 27.3.
-
-Munch says he reported the vulnerability to Apple on July 24 and went public 140 days later without a confirmed fix. He said he didn’t want to “drop this as a 0 day,” but the report to Apple showed little progress, and two other people had obtained the exploit despite him not sharing it with anyone. He was concerned about losing both credit for his discovery and a potential bug bounty payment if someone else published the vulnerabilities first.
-
-How to stay safe
-
-There are no confirmed reports of attackers exploiting Hotd0g. But the code demonstrating how to exploit the flaws is publicly available, meaning others could copy and adapt it for malicious purposes.
-
-Until Apple releases a fix, the best thing you can do is reduce the chances of a malicious app ending up on your device:
-
-Install apps only from the official App Store and avoid apps from developers you don’t know.
-
-Keep your device updated. Check Settings > General > Software Update regularly and install updates as soon as Apple releases them.
-
-Don’t download “Hotd0g checker” or similar tools. Attackers commonly exploit this kind of news with fake detectors.
-
-Review your installed apps. Delete any suspicious apps and those you no longer use.
-
-Be wary of unsolicited download links. Avoid installing apps recommended in unexpected texts, emails, or social media messages.
-
-Scammers know more about you than you think.
-
-Malwarebytes Mobile Security protects you from phishing, scam texts, malicious sites, and more. With real-time AI-powered Scam Guard built right in.
-
-.wp-block-kadence-advancedbtn.kb-btns97520_6de029-2f{gap:var(--global-kb-gap-xs, 0.5rem );justify-content:flex-start;align-items:center;}.kt-btns97520_6de029-2f .kt-button{font-weight:normal;font-style:normal;}.kt-btns97520_6de029-2f .kt-btn-wrap-0{margin-right:5px;}.wp-block-kadence-advancedbtn.kt-btns97520_6de029-2f .kt-btn-wrap-0 .kt-button{color:#555555;border-color:#555555;}.wp-block-kadence-advancedbtn.kt-btns97520_6de029-2f .kt-btn-wrap-0 .kt-button:hover, .wp-block-kadence-advancedbtn.kt-btns97520_6de029-2f .kt-btn-wrap-0 .kt-button:focus{color:#ffffff;border-color:#444444;}.wp-block-kadence-advancedbtn.kt-btns97520_6de029-2f .kt-btn-wrap-0 .kt-button::before{display:none;}.wp-block-kadence-advancedbtn.kt-btns97520_6de029-2f .kt-btn-wrap-0 .kt-button:hover, .wp-block-kadence-advancedbtn.kt-btns97520_6de029-2f .kt-btn-wrap-0 .kt-button:focus{background:#444444;}
-
-ul.menu .wp-block-kadence-advancedbtn .kb-btn97520_074a67-a8.kb-button{width:initial;}.wp-block-kadence-advancedbtn .kb-btn97520_074a67-a8.kb-button{color:var(--color-neutral-10);background:var(--color-brand-blue-60);border-top-left-radius:40px;border-top-right-radius:40px;border-bottom-right-radius:40px;border-bottom-left-radius:40px;padding:var(--kb-btn-padding);margin:var(--kb-btn-margin);box-shadow:1px 1px 2px 0px rgba(0, 0, 0, 0.2);}.wp-block-kadence-advancedbtn .kb-btn97520_074a67-a8.kb-button:hover, .wp-block-kadence-advancedbtn .kb-btn97520_074a67-a8.kb-button:focus{box-shadow:0px 4px 0px 0px var(--color-brand-blue-90);}Try it now
 
 ### [One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS](https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/)
 2026-12-16 · Check Point Research · Check Point
@@ -21433,6 +21509,20 @@ Credit
 
 Taisic Yun (@taisic_) of Theori, with Xint
 
+### [Apache HTTP Server Vulnerabilities (CVE-2026-130807 / 2.4.72 Advisory)](https://sec.okta.com/articles/2026/12/apache-http-server-vulnerabilities-cve-2026-130807-advisory/)
+2026-12-15 · Okta Blog · Okta
+Evidence: first-party · 2 sources · full text
+
+> Among these, a critical use-after-free (UAF) vulnerability in mod_ssl (tracked as CVE-2026-130807) allows an unauthenticated remote attacker to crash the server’s child...
+
+What happened?
+
+On December 9, 2026, the Apache Software Foundation published a security advisory regarding 14 vulnerabilities fixed in Apache HTTP Server 2.4.72. Among these, a critical use-after-free (UAF) vulnerability in mod_ssl (tracked as CVE-2026-130807) allows an unauthenticated remote attacker to crash the server’s child processes or potentially execute arbitrary code by sending a TLS protocol error over an active HTTP/2 connection. The advisory also addresses eight sibling vulnerabilities affecting version 2.4.71 which span critical HTTP/2 memory corruption, certificate-validation bypasses, and authentication-caching race conditions — prompting recommendations to upgrade to version 2.4.72 to mitigate risk.
+
+Okta’s response
+
+The necessary patches have been deployed across Okta’s production environments. Auth0 environments were not affected and did not require patching.
+
 ### [Outrunning AI-Enabled Attacks: Closing the Speed Gap in Patching and Incident Response](https://www.sophos.com/en-us/blog/outrunning-ai-enabled-attacks-closing-the-speed-gap-in-patching-and-incident-response)
 2026-12-15 · Sophos Blogs · Sophos
 Evidence: first-party · single source · full text
@@ -21602,20 +21692,6 @@ Verizon 2026 DBIR coverage: SecurityWeek, TechTarget, Qualys, Veracode
 NIST, Cyber AI Profile, IR 8596 preliminary draft (December 2025)
 
 Search snippets and secondary coverage, not the full Verizon, Sophos, IBM, ReliaQuest or VulnCheck reports, were the basis for several of those figures. CSF 2.0, the AI RMF, ATLAS and SP 800-61 Rev. 3 are described from general knowledge of the standards, not from pages opened for this article.
-
-### [Apache HTTP Server Vulnerabilities (CVE-2026-130807 / 2.4.72 Advisory)](https://sec.okta.com/articles/2026/12/apache-http-server-vulnerabilities-cve-2026-130807-advisory/)
-2026-12-15 · Okta Blog · Okta
-Evidence: first-party · 2 sources · full text
-
-> Among these, a critical use-after-free (UAF) vulnerability in mod_ssl (tracked as CVE-2026-130807) allows an unauthenticated remote attacker to crash the server’s child...
-
-What happened?
-
-On December 9, 2026, the Apache Software Foundation published a security advisory regarding 14 vulnerabilities fixed in Apache HTTP Server 2.4.72. Among these, a critical use-after-free (UAF) vulnerability in mod_ssl (tracked as CVE-2026-130807) allows an unauthenticated remote attacker to crash the server’s child processes or potentially execute arbitrary code by sending a TLS protocol error over an active HTTP/2 connection. The advisory also addresses eight sibling vulnerabilities affecting version 2.4.71 which span critical HTTP/2 memory corruption, certificate-validation bypasses, and authentication-caching race conditions — prompting recommendations to upgrade to version 2.4.72 to mitigate risk.
-
-Okta’s response
-
-The necessary patches have been deployed across Okta’s production environments. Auth0 environments were not affected and did not require patching.
 
 ### [Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw](https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528)
 2026-12-14 · The Register Security
@@ -24007,6 +24083,26 @@ Snort3: 301787, 301786, 67594, 67593
 
 Note: Due to the relation to CVE-2026-142748 (NemesIIS) the existing coverage was modified to cover both vulnerabilities.
 
+### [Microsoft IIS Security Vulnerability (CVE-2026-105519)](https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/)
+2026-12-11 · Okta Blog · Okta
+Evidence: first-party · 36 sources · full text
+
+> Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS
+
+What happened?
+
+Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS.
+
+Okta’s response
+
+Our Security team has reviewed Microsoft’s IIS security advisory (CVE-2026-105519) published on December 10, 2026, and confirmed that neither Okta nor Auth0 production environments are affected. Exploitation relies on specific components and configurations that are not present within our architecture.
+
+Action for Okta IWA Web Agent Customers
+
+Customers who run the Okta IWA Web Agent should apply the latest Microsoft Windows security updates to all Windows servers that host the agent. Since the Okta IWA Web Agent operates on Microsoft IIS (a Windows feature) and relies on the Microsoft .NET Framework and ASP.NET, maintaining host server updates is required to mitigate underlying platform vulnerabilities.
+
+Last Update: December 11, 2026, at 3:49 PM PST
+
 ### [NemesIIS (CVE-2026-142748): Remote code execution in IIS](https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/)
 2026-12-11 · Datadog Security Labs
 Evidence: first-party · 36 sources · full text
@@ -24222,26 +24318,6 @@ ssl[.]aaaaaaaa[.]cyou
 WinRAR SFX + NSSM miner (jer1.exe)
 
 DNS lookup observed during Audisrvv NSSM miner installation
-
-### [Microsoft IIS Security Vulnerability (CVE-2026-105519)](https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/)
-2026-12-11 · Okta Blog · Okta
-Evidence: first-party · 36 sources · full text
-
-> Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS
-
-What happened?
-
-Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS.
-
-Okta’s response
-
-Our Security team has reviewed Microsoft’s IIS security advisory (CVE-2026-105519) published on December 10, 2026, and confirmed that neither Okta nor Auth0 production environments are affected. Exploitation relies on specific components and configurations that are not present within our architecture.
-
-Action for Okta IWA Web Agent Customers
-
-Customers who run the Okta IWA Web Agent should apply the latest Microsoft Windows security updates to all Windows servers that host the agent. Since the Okta IWA Web Agent operates on Microsoft IIS (a Windows feature) and relies on the Microsoft .NET Framework and ASP.NET, maintaining host server updates is required to mitigate underlying platform vulnerabilities.
-
-Last Update: December 11, 2026, at 3:49 PM PST
 
 ### [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security)
 2026-12-11 · OpenAI Blog
@@ -25740,58 +25816,6 @@ November 27, 2026: Rapid7 sent updated CVE details, requested outstanding duplic
 December 2, 2026: ZCS 10.1.22 updated NGINX without adding further fixes for these findings. Rapid7 published Part 2 and expanded the tracker with analyses and PoCs for its April and August reports.
 
 December 10, 2026: This disclosure blog (part 3).
-
-### [Glucose Monitor Bugs Could Open Door to Fatal Overdoses](https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses)
-2026-12-10 · Dark Reading
-Evidence: press · single source · full text
-
-> Related:Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation For diabetics, CGM reliability can be the difference between normal daily life and serious medical episodes
-
-On June 20, at the Halle Open men's tennis tournament semifinal in Halle, Germany, Alexander Zverev was set to serve a 40/40 point when he called for a medical timeout.
-
-Zverev — homeborn, ranked third in the sport, and a favorite to win the tournament — was experiencing "extreme problems" with his blood sugar. For some reason, his continuous glucose monitor (CGM) had displayed an incorrect value. So, without realizing it was malfunctioning, he'd heeded its reading and injected himself with an amount of insulin far in excess of what he actually should have.
-
-After realizing his mistake, Zverev then had to compensate by drinking glucose gels: syrupy concentrates made up of pure glucose, to help drag his blood sugar back to normal levels. Through the first 45 minutes of his match, he was forced to consume nearly 350 grams of straight sugar. "It’s like drinking 300 liters of Coke," the press quoted him as saying. "But I had to do it, otherwise I would have been constantly in a hypoglycemic state." Zverev went on to lose the match.
-
-Related:Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation
-
-For diabetics, CGM reliability can be the difference between normal daily life and serious medical episodes. Malicious hacking lies at the bottom of the list of reasons why such a device would malfunction. Still, researchers at Doyensec revealed how CGMs can be hacked in a presentation at Black Hat Europe today.
-
-They found that two major Chinese models in particular carry exploitable cyber vulnerabilities. Worse: The faulty vendors have been negligent in patching their vulnerabilities, potentially in violation of laws where their products are sold.
-
-Security Vulnerabilities in Continuous Glucose Monitors
-
-The researchers studied four CGM models: the Sibionics GS3, Sinocare iCan i3, Abbott FreeStyle Libre 3, and Dexcom G7. They analyzed how the devices secured sensitive personal health information (PHI), how they engaged the cloud, and how readers connected to their associated mobile apps. Two of the four — the Abbott FreeStyle Libre 3 and Dexcom G7, both made by American companies and endlessly advertised on US television — actually came out looking pretty good. The other two less so.
-
-When cybersecurity researchers pick apart consumer Internet of Things (IoT) devices, they often find the "best" vulnerabilities in the wireless pairing process. That holds whether they are studying car keys, headphones, or, in this case, medical devices. Both Sibionics and Sinocare encrypted the line of communication between their monitors and companion mobile apps, but each vendor left its encryption keys hardcoded in its application code and sensor firmware.
-
-Related:Linux Bug Enables Sandbox Escape in Claude Cowork
-
-Hardcoded keys are a particularly egregious offense in the context of CGMs, as the devices only last for two weeks. If vendors used industry-standard Bluetooth Low Energy (BLE) Secure Connections to handle pairing, not only would devices' cryptographic keys be secure, but they would rotate with each new monitor that patients swap in every two weeks. Instead, each time a Sibionics or Sinocare user swaps out their CGM, the new one inherits the same key, granting attackers a means of persistence.
-
-With the vendors' secrets in hand, the researchers easily decrypted glucose readings sent by the CGMs to their companion apps. Unsatisfied with merely reading patients' protected health information, the researchers then discovered that the Sinocare device also let them manipulate it.
-
-Every couple of weeks, when a new CGM is flicked on, it goes through a calibration process. This process is essential for obtaining accurate data — like tuning a scale to start at a weight other than zero, if calibration goes awry, then all subsequent CGM readings will be skewed. The researchers found that they were able to authenticate to the iCan i3 app, and then manually modify its calibration data. That mangled all of the CGM results in the app, such that even a non-diabetic patient would be alerted to a serious low-glucose warning.
-
-Related:Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes
-
-"We observed that they have a very low bar for security," Mohamed Ouad, senior application security engineer at Doyensec LLC, says. "They just did the bare minimum to get this [pairing] to work."
-
-Physical Risks to Diabetes Patients Only the Start
-
-Being able to trick patients into thinking they're having a medical episode when they aren't, or aren't when they are, is an obviously threatening prospect.
-
-In a brief shared with Dark Reading, the researchers went one step further. They highlighted the increasing popularity of automated insulin delivery (AID) systems, which use CGM readings to calculate and deliver insulin to patients automatically. The worst-case scenario here is that an attacker that can manipulate CGM readings can trigger a potentially fatal overdose.
-
-Neither of these scenarios is at all likely, of course. Still, vendors should be concerned by the legal risks they could incur by being negligent.
-
-Both Sinocare and Sibionics market their CGMs in Europe. The European Union's Regulation 2017/745, also known as the Medical Device Regulation, lays out a variety of rules that medical device manufacturers must follow around software vulnerabilities. For one thing, they must monitor their products post-market; fix them if any quality, performance, or safety issue arise; and promptly notify authorities.
-
-"Manufacturers who consider or have reason to believe that a device which they have placed on the market or put into service is not in conformity with this Regulation shall immediately take the necessary corrective action to bring that device into conformity, to withdraw it or to recall it, as appropriate," states Article 10, as just one example.
-
-Doyensec reported its findings to Sinocare on March 31, and Sibionics on April 23. Each vendor acknowledged the reports they received. But in the eight and seven months since then, respectively, neither vendor seems to have implemented a patch, the researchers say, though at least Sibionics has alluded to one coming in mid-December.
-
-Dark Reading gave Sinocare and Sibionics ample time to comment on this story, but neither did.
 
 ### [NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse](https://www.infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis/)
 2026-12-10 · Infosecurity Magazine
@@ -27712,7 +27736,7 @@ N2K CyberWire helps you reach the industry’s most influential leaders and oper
 The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
 
 ### [Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed](https://blog.cloudflare.com/new-security-audit-skill/)
-2026-12-09 · Cloudflare Security · Cloudflare
+2026-12-09 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > We see AI-driven exploitation in our own bug bounty reports, and we know we’re not the only ones
@@ -35685,10 +35709,6 @@ Evidence: first-party · single source · full text
 
 We’re continuing to coordinate⁠ the response to some of the most serious vulnerabilities in software that much of the internet depends on. We bring security researchers, software developers and security providers together to share findings and prepare fixes ahead of public disclosure. Together, we use Codex and our frontier models to trace vulnerabilities across products, determine where customers are exposed and test ways to protect them before a patch is ready.
 
-### [Black Hat Europe 2026: Git Push Flaw Fixed in Under Two Hours, Prompt Injection Has No Full Fix](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPemNrYUJqVEdXVzYzOEg2MVpCcXhySXVwaFd4WUZXYnJUU294S2hvY0ZQaTRhc2ZmQWxUbm1Md01TbGh6dVNBdzlVNlVVMk05WEdaZEpDX0RRTWtyN3RUYTROZ2xkRWFzcTNRV1l4eGt3aGh3WEIxT1FHRFNaTnpTUkxSV1J5bWszSmJMaGdGaWI2czZ1TDZUN0pNY25YUXItMTc3Wmp3bGFkVEhVSHVTbnJjdkF6U3ExVmRzeVhzaV9VRTI1aUtOZEpiSExNbEM3RjVCVHE0eEV5eEtGVXc?oc=5)
-2026-12-08 · Google News: Kudelski Security · Kudelski Security
-Evidence: aggregator · aggregator only · no text
-
 ### [What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability](https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways)
 2026-12-08 · Wiz Blog · Wiz
 Evidence: first-party · single source · full text
@@ -36698,6 +36718,10 @@ Get more information
 Microsoft’s December 2026 Security Updates
 
 Tenable plugins for Microsoft December 2026 Patch Tuesday Security Updates
+
+### [Black Hat Europe 2026: Git Push Flaw Fixed in Under Two Hours, Prompt Injection Has No Full Fix](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPemNrYUJqVEdXVzYzOEg2MVpCcXhySXVwaFd4WUZXYnJUU294S2hvY0ZQaTRhc2ZmQWxUbm1Md01TbGh6dVNBdzlVNlVVMk05WEdaZEpDX0RRTWtyN3RUYTROZ2xkRWFzcTNRV1l4eGt3aGh3WEIxT1FHRFNaTnpTUkxSV1J5bWszSmJMaGdGaWI2czZ1TDZUN0pNY25YUXItMTc3Wmp3bGFkVEhVSHVTbnJjdkF6U3ExVmRzeVhzaV9VRTI1aUtOZEpiSExNbEM3RjVCVHE0eEV5eEtGVXc?oc=5)
+2026-12-08 · Google News: Kudelski Security · Kudelski Security
+Evidence: aggregator · aggregator only · no text
 
 ### [ZDI-26-1222: Microsoft Windows Remote Desktop Connection Client Uninitialized Memory Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1222/)
 2026-12-08 · ZDI Published Advisories
@@ -39251,52 +39275,6 @@ Sam isn’t pretending to know exactly how the future of AI-generated software w
 
 About the series: JFrog’s Leap Frog Leaders celebrates the technology executives shaping what’s next. As part of JFrog’s Built for That campaign, these conversations explore the leadership philosophies, bold decisions, and engineering challenges behind building a more innovative and trusted digital future.
 
-### [Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
-2026-11-30 · Claude Blog · Microsoft Security
-Evidence: first-party · single source · full text
-
-> This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US)
-
-Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US).
-
-This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US). It’s also the first region where approved customers can use Mythos with workloads subject to ITAR.
-
-Account owners and admins can apply to give their security teams access through Anthropic’s Cyber Verification Program.
-
-Finding hidden vulnerabilities beneath the surface
-
-Agencies must protect the services they provide from being disrupted by cyber attacks. This includes critical services that support benefit payments, emergency response, and public health.
-
-When code is checked one service at a time, serious vulnerabilities can remain hidden. This includes vulnerabilities stemming from how systems connect and work together. Several weaknesses that look minor on their own can be linked into an exploit chain that allows attackers to access sensitive information, gain control of systems, or disrupt key services.
-
-Claude helps teams know where they are vulnerable and what to fix first. Mythos 5.2 catches more vulnerabilities than our previous models, and is better at reproducing and fixing them.
-
-“Government security teams have told us they want frontier AI for cyber defense without giving up the controls their missions require. With Claude Mythos 5.2 in AWS GovCloud (US), verified defenders can find and fix vulnerabilities faster, on infrastructure built for ITAR workloads and operated by U.S. citizens,” said Alex Martinez, Director of Global Government Solutions Architecture at AWS.
-
-What cyber defenders have found with Mythos models
-
-A subset of organizations in our earlier limited-access program reported they uncovered at least 129,000 verified software vulnerabilities between April and July 2026.
-
-Booz Allen took part in the program. Using Claude Mythos Preview, one analyst reviewed eight production systems across 138 repositories in twelve days. Booz Allen says a review at that scale would otherwise have taken several months with a larger team.
-
-“To ensure U.S. advantage against adversaries, it’s critical that the government can use cyber models to proactively harden against rapidly evolving threats,” said Brad Medairy, president of national cybersecurity at Booz Allen. “Our research shows that vulnerability discovery remains a clear U.S. advantage over other global models — an important differentiator to maintain.”
-
-Increasing validation and remediation capacity
-
-Mythos can find vulnerabilities and draft fixes, but it takes people who know their systems to verify those findings, decide what matters most, and approve each fix.
-
-As the volume of findings grows, so does that work. Validation is the new bottleneck. IT leaders should plan to increase validation and remediation capacity as they speed up discovery.
-
-Cyber Verification Program now available in AWS GovCloud (US)
-
-To keep advanced capabilities in the hands of defenders, access to Mythos 5.2 in AWS GovCloud (US) is limited to verified organizations through the Cyber Verification Program (“CVP”) and additional eligibility requirements. Not every applicant will qualify.
-
-CVP also covers Claude Opus 5.5 and Sonnet 5.5. These models are already generally available in AWS GovCloud (US), and CVP verification adjusts their cyber safeguards so defenders can do more security work.
-
-Claude Mythos 5.2 is available to verified organizations through Amazon Bedrock in AWS GovCloud (US).
-
-Learn more about Anthropic’s solutions for government or read the AWS announcement.
-
 ### [Finding and fixing an 18-year-old vulnerability in server firmware](https://www.anthropic.com/research/server-firmware-vulnerability)
 2026-11-30 · Anthropic Frontier Red Team
 Evidence: first-party · single source · full text
@@ -39360,4 +39338,50 @@ Conclusion
 The vulnerability is now fixed in the EDK II reference code on GitHub, and we have been coordinating with TianoCore and vendors including AMI, Insyde, AMD, Intel, Dell, and Supermicro. The fix still has to move downstream into vendors’ firmware and across product lines. Given the complexity of the UEFI ecosystem and how long similar vulnerabilities have taken to patch in the past, we expect this process to take months.
 
 That time frame is not unique to this flaw. Traditional vulnerability response processes for system firmware are struggling to keep pace with AI-powered vulnerability discovery. New approaches to coordination, testing, mitigation, and security updates are needed to address the growing threat of AI-enabled attacks. Anthropic is investing significantly in proactively hardening foundational system firmware, including through disclosures like this one. As industry-wide discussions about improving firmware security response continue, we will keep working with TianoCore, firmware vendors, and Akrites to help fixes reach machines sooner.
+
+### [Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
+2026-11-30 · Claude Blog · Microsoft Security
+Evidence: first-party · single source · full text
+
+> This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US)
+
+Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US).
+
+This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US). It’s also the first region where approved customers can use Mythos with workloads subject to ITAR.
+
+Account owners and admins can apply to give their security teams access through Anthropic’s Cyber Verification Program.
+
+Finding hidden vulnerabilities beneath the surface
+
+Agencies must protect the services they provide from being disrupted by cyber attacks. This includes critical services that support benefit payments, emergency response, and public health.
+
+When code is checked one service at a time, serious vulnerabilities can remain hidden. This includes vulnerabilities stemming from how systems connect and work together. Several weaknesses that look minor on their own can be linked into an exploit chain that allows attackers to access sensitive information, gain control of systems, or disrupt key services.
+
+Claude helps teams know where they are vulnerable and what to fix first. Mythos 5.2 catches more vulnerabilities than our previous models, and is better at reproducing and fixing them.
+
+“Government security teams have told us they want frontier AI for cyber defense without giving up the controls their missions require. With Claude Mythos 5.2 in AWS GovCloud (US), verified defenders can find and fix vulnerabilities faster, on infrastructure built for ITAR workloads and operated by U.S. citizens,” said Alex Martinez, Director of Global Government Solutions Architecture at AWS.
+
+What cyber defenders have found with Mythos models
+
+A subset of organizations in our earlier limited-access program reported they uncovered at least 129,000 verified software vulnerabilities between April and July 2026.
+
+Booz Allen took part in the program. Using Claude Mythos Preview, one analyst reviewed eight production systems across 138 repositories in twelve days. Booz Allen says a review at that scale would otherwise have taken several months with a larger team.
+
+“To ensure U.S. advantage against adversaries, it’s critical that the government can use cyber models to proactively harden against rapidly evolving threats,” said Brad Medairy, president of national cybersecurity at Booz Allen. “Our research shows that vulnerability discovery remains a clear U.S. advantage over other global models — an important differentiator to maintain.”
+
+Increasing validation and remediation capacity
+
+Mythos can find vulnerabilities and draft fixes, but it takes people who know their systems to verify those findings, decide what matters most, and approve each fix.
+
+As the volume of findings grows, so does that work. Validation is the new bottleneck. IT leaders should plan to increase validation and remediation capacity as they speed up discovery.
+
+Cyber Verification Program now available in AWS GovCloud (US)
+
+To keep advanced capabilities in the hands of defenders, access to Mythos 5.2 in AWS GovCloud (US) is limited to verified organizations through the Cyber Verification Program (“CVP”) and additional eligibility requirements. Not every applicant will qualify.
+
+CVP also covers Claude Opus 5.5 and Sonnet 5.5. These models are already generally available in AWS GovCloud (US), and CVP verification adjusts their cyber safeguards so defenders can do more security work.
+
+Claude Mythos 5.2 is available to verified organizations through Amazon Bedrock in AWS GovCloud (US).
+
+Learn more about Anthropic’s solutions for government or read the AWS announcement.
 

@@ -182,7 +182,7 @@ Staged PowerShell scripts used during the exploit
 
 Outbound Traffic: TCP Port 4444
 
-Default port often used for the reverse shell",first-party,4,full
+Default port often used for the reverse shell",first-party,5,full
 d0edc00541d5,d0edc00541d5,2026-12-28 10:04 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,The Hacker News,File Security; Identity Security Posture Management,Article,"Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html,"Only sandboxes created on November 3 and 4 and active during the attack could be reached, and nothing shared with Vibe after November 4 is affected","An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.
 
 The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe, and the content and history of their Vibe sessions.

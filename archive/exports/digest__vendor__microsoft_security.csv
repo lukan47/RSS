@@ -1,4 +1,53 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+4bc08736b717,0bec8ee8a3a6,2026-12-29 05:56 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Bleeping Computer,Endpoint Security; Mobile Security; Network Security; Vulnerability Management,Article,Microsoft Defender fails to block malicious sites on iPhones,https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/,IT administrators use Endpoint Web Protection to protect corporate devices from web-based attacks by restricting access to malicious or unwanted websites,"Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection.
+
+IT administrators use Endpoint Web Protection to protect corporate devices from web-based attacks by restricting access to malicious or unwanted websites.
+
+However, as Microsoft warned customers in a Microsoft 365 Message Center alert issued on Christmas Eve, these blocks are bypassed by Apple's Connectivity Assist, a feature introduced in iOS 27 that automatically switches to cellular data on weak or unusable Wi-Fi connections.
+
+""On iOS 27, websites blocked by Microsoft Defender for Endpoint Web Protection may still open in the browser. This behavior is associated with Apple's new Connectivity Assist feature, which can switch website requests from Wi-Fi to cellular data, and open a website blocked by Web Protection,"" Microsoft said.
+
+""Under these conditions, phishing, malicious, or organization-blocked websites may remain accessible despite Defender reporting them as blocked.""
+
+While Microsoft has yet to share a fix timeline, it provided a temporary workaround that requires users to disable the Connectivity Assist on affected devices.
+
+Since this is a device-level configuration change, IT admins have to ask users to manually turn off this iOS 27 feature by going through the following steps:
+
+Open Settings on their devices.
+
+Tap Wi-Fi.
+
+Turn off Connectivity Assist for the device-level setting on this page.
+
+Then tap the ⓘ next to each connected Wi-Fi network.
+
+Turn off Connectivity Assist for each Wi-Fi network.
+
+""This is a security behavior advisory about an Apple iOS 27 platform feature (Connectivity Assist) that can bypass Microsoft Defender for Endpoint Web Protection blocks,"" the company added.
+
+""No new customer data is stored or processed by Microsoft as part of this change; the recommended mitigation (disabling Connectivity Assist) is a device-level configuration performed by end users/admins outside Microsoft 365 services.""
+
+Earlier this year, Microsoft also confirmed that Outlook mobile was crashing or freezing when launched on iPad devices due to a coding error and asked iPhone users to sign in again to regain access to their Outlook and Hotmail accounts via the default Mail app after a widespread outage that affected Outlook.com users worldwide in April.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Apple patches MobileBackup zero-day flaw exploited in attacks
+
+Hackers use n-day exploits in zero-click attacks on iOS, Android devices
+
+Microsoft: Users may need to reinstall Windows to fix update failures
+
+Microsoft fixes Windows Hello issues caused by December updates
+
+Microsoft warns of freezes, performance issues on PCs without TPM",press,2,full
 1c3d9ffa0fde,1c3d9ffa0fde,2026-12-28 10:23 UTC,General Security News,Microsoft Security,Bleeping Computer,AI Security; Endpoint Security,Article,Anthropic removes Claude app system scanner after privacy backlash,https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/,The undocumented component scanned systems for more than 120 data points and was discovered after a Chinese software developer reverse-engineered Claude Desktop version 20,"Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch.
 
 The undocumented component scanned systems for more than 120 data points and was discovered after a Chinese software developer reverse-engineered Claude Desktop version 20.3155.1, the most recent Windows version at the time.
@@ -2472,7 +2521,7 @@ C:\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup\
 Observed payload placement; check contents and policy registration
 
 zz_$COMPUTERNAME_ [truncated for CSV - full text is in the JSON export]",first-party,1,full
-92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Security,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
+92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Blog,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
 
 Our legal terms should reflect this new era and the way our customers increasingly use our services. So today we are publishing updates to our Enterprise Subscription Agreement (ESA), Self-Serve Subscription Agreement (SSA), and Privacy Policy to help us more clearly describe how we handle data, including to support our customers with solutions that react to threats in real time. For customers on our standard terms, the updates will take effect on January 15, 2027.
 

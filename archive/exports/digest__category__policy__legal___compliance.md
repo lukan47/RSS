@@ -1,8 +1,20 @@
-# CI Overwatch digest: 2026-12-29 12:11 PHT
-59 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-29 22:52 PHT
+63 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (59)
+## Policy, Legal & Compliance (63)
+### [An Alleged ShinyHunters Leader: What the FBI Claimed, What the Dutch Allege, and What the Defense Says](https://databreaches.net/2026/12/29/an-alleged-shinyhunters-leader-what-the-fbi-claimed-what-the-dutch-allege-and-what-the-defense-says/)
+2026-12-29 · Databreaches.net
+Evidence: press · single source · excerpt only
+
+> Dutch prosecutors have charged Pepijn van der Stap with participation in ShinyHunters and incitement to murder
+
+Dutch prosecutors have charged Pepijn van der Stap with participation in ShinyHunters and incitement to murder. In an exclusive interview with DataBreaches, his defense lawyer discusses the charges in the preliminary indictment and issues raised in the December 21 pro forma hearing in Rotterdam District Court. Note on sources: This article draws in significant part...
+
+### [CISA Confirms SonicWall SMA 1000 Security Attacks](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZGFyRGlUQ3QxYmRCMXduR1YteUpNdVBWSUVaQnphMktHNnNESU13NF8wdTJrbEVvSDJ5ZndiUDBDWk5hR0N6VDB6SWh5STRpVHlBdlYyZ0RUcV9TTWF4V2FUQTlWNUpnTzhGNENKdGNtQU5ldkVtNVo3aTFGOWtnay1uOVBVSGVwOHNRSFNWcVA1SnUxTTg2QTZ4akNQenBBTTM3bHRXZW9qckNpbXo2cjRpUkQ4TTNoU2E2WkFB?oc=5)
+2026-12-29 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
+
 ### [INTERPOL ‘s Operation HAECHI VII Seizes USD 142 Million, Identifies 5,760 Suspects](https://securityaffairs.com/206725/security/interpol-operation-haechi-vii-seizes-usd-142-million-identifies-5760-suspects.html)
 2026-12-28 · Security Affairs
 Evidence: press · 2 sources · full text
@@ -309,6 +321,10 @@ Coordinated police action across borders is vital to recover the proceeds of fra
 
 “Interpol’s secure channels and tools enable authorities to quickly stop fraudulent transfers and follow criminal assets across borders,” he added. “With the General Assembly's endorsement of the Silver Notice as a permanent capability, member countries now have another powerful means of tracing illicit funds.”
 
+### [NIS2: From implementation to supervisor readiness](https://news.google.com/rss/articles/CBMikgFBVV95cUxNODd6Ni1ySFN3dVR2dEVfRXNzX0M0YlVuekduNkFpc2l0Sl8zelZyd0RfdmoxTzFRb1RSNENnOXZ5OVBmeGZ6SEc0WmxIeDVudDlJN0NFWkJtNE9pWFJvOWlmMlI3VDlPSWQ5a1NfNXRNNTVYeV9Wa21NWGNPUlRXYnExbk1YR0JqbEJOU0gwZWY1dw?oc=5)
+2026-12-23 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
 ### [Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place](https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/)
 2026-12-23 · Wired Security
 Evidence: press · single source · full text
@@ -332,58 +348,6 @@ Evidence: press · 3 sources · no text
 ### [SOC 2 Trust Services Criteria: 2027 updates](https://news.google.com/rss/articles/CBMilwFBVV95cUxOclpiQU1KNU5lSl9TTjlyTkplcEg4aDVmeVAtampLYnlENU5Ed3BFZm5SZUdWZ2ZWdk5WMll0cDB0eGhmVGtVbDVJSjd1eGdBRGktTnNKU3QzM0JSQm8xY3hTWmpkd0xqZ0JyT29BdVVUVThud0NlTUdLSFJGbjRzNXlieDM5Mm5tazRqQUg3NUR4SzhHdkRv?oc=5)
 2026-12-22 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
-
-### [U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies](https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html)
-2026-12-22 · The Hacker News
-Evidence: press · 2 sources · full text
-
-> Not only did El Mainy lie to companies to obtain ransom payments, he also stole from other hackers by lying about the amount of ransom payments and keeping more than his agreed-...
-
-The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.
-
-The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two counts of conspiracy and conspiracy to commit wire fraud. El Mainy has also been charged with two counts of aggravated identity theft and five counts of wire fraud.
-
-El Mainy and Lenoir are accused of participation in a scheme to break into and siphon sensitive data from over 60 companies, including many American companies, between 2020 and 2021. In addition, El Mainy is said to have extorted at least 30 hacking victims between 2023 and 2025, demanding more than $30 million. He was allegedly paid over $6.9 million.
-
-The two defendants also allegedly operated the BreachForums cybercrime forum from 2023 to 2025 to purchase and sell stolen information in order to fuel further fraud. They were arrested in France in June and September 2025, respectively, as part of a close cooperation between the U.S. and French authorities.
-
-"In 2020 and 2021, these two defendants were key participants in the ShinyHunters hacking group, which stole data and demanded ransoms from more than 60 companies, including some in the Western District of Washington," said Acting U.S. Attorney Neil Floyd for the Western District of Washington.
-
-"Then, El Mainy adopted ShinyHunters as his individual moniker and continued extorting hacking victims between 2023 and 2025. Not only did El Mainy lie to companies to obtain ransom payments, he also stole from other hackers by lying about the amount of ransom payments and keeping more than his agreed-upon share."
-
-According to Brett Leatherman, Operations Director of the U.S. Federal Bureau of Investigation's (FBI) Cyber Branch, El Mainy and Lenoir played a crucial role in the ShinyHunters hacking group and the operation of BreachForums.
-
-"In some instances, El Mainy is alleged to have hacked or participated in hacking the victims, while in other instances, El Mainy allegedly handled the extortion after other cybercriminals had committed the hacks," the DoJ said.
-
-"While El Mainy allegedly claimed he would destroy the data if the ransom was paid, at times he did not actually destroy the data. El Mainy also allegedly misrepresented to some victims that stolen data had been stolen by ShinyHunters when in fact El Mainy was only providing extortion as a service, which bolstered the reputation of the ShinyHunters moniker."
-
-In addition, El Mainy is alleged to have lied to co-conspirators in some cases about the amount of ransom he was paid so that he could retain a larger chunk of ransom payments to himself.
-
-The defendant, representing himself as the owner of BreachForums, also advertised stolen data on the forum. He reportedly sold a database containing 70 million customer records, including Social Security numbers, siphoned from a telecommunications company.
-
-To confuse law enforcement officials and give the impression that he was not behind the criminal acts, El Mainy is believed to have shared access to accounts identified with the ShinyHunters moniker so that others could step in and continue the acts, thereby making them question "whether they had the correct 'ShinyHunters' in custody."
-
-ShinyHunters was formed in January 2020 as a financially motivated operation that hacked into private companies and stole confidential and proprietary information. The group then advertised the data for sale on underground dark web forums, like RaidForums.
-
-Originally consisting of mostly French criminal actors, ShinyHunters has since evolved into a loose-knit network that operates under a common alias, while teaming up with members of rival gangs like Scattered Spider and LAPSUS$ to target a broad range of sectors using sophisticated social engineering attacks.
-
-According to cybersecurity journalist Brian Krebs, infighting among the group's members led to the official ShinyHunters Telegram account posting photos and personal details of El Mainy and Lenoir in June 2025, around the same time the former was arrested.
-
-In addition to El Mainy and Lenoir, three other members of ShinyHunters have been previously charged in the U.S., with one of them, Sebastien Raoult (aka Sezyo Kaizen), extradited to the U.S. in January 2023 and sentenced to three years in prison a year later. Raoult was arrested in 2022 in Morocco.
-
-The development comes as a suspected ShinyHunters member Pepijn van der Stap, who was arrested in September 2026, is also facing charges in the Netherlands for allegedly hatching a murder-for-hire scheme targeting two people: El Mainy and Austin Larsen, a former security researcher at Google who now heads threat intelligence at mobile security firm iVerify.
-
-In a court appearance on Monday, van der Stap denied the murder-for-hire allegations, stating that the threats were "not meant to be taken seriously." He also testified that he carried out maintenance on the group's infrastructure and worked as a "digital handyman."
-
-Earlier this year, Larsen also revealed how Google used bogus hacker personas to break into the inner circle of TeamPCP, a cybercrime group responsible for a disproportionate number of software supply chain attacks targeting the open-source ecosystem over the past year.
-
-This enabled the tech giant to gain visibility into the TeamPCP internal operations, finding that "someone within the group's core circle was, distinct from the group's supply chain hacking, using an AI tool to develop a zero-day exploit" in an unspecified open-source system administration tool to bypass two-factor authentication (2FA).
-
-Continued monitoring also uncovered that TeamPCP invited other cybercriminal groups, including ShinyHunters, to collaborate with it, giving them access to the stolen credentials in exchange for a cut of the extortion payments they managed to extract from victims.
-
-However, ShinyHunters went back on its partnership by conducting extortion operations using credentials procured by TeamPCP, but without giving the group their share of the payments, eventually prompting TeamPCP to close ranks and narrow its inner circle.
-
-In the process, the ShinyHunters group would go on to share intelligence with Google that helped the company follow a trail of operational security errors made by TeamPCP leaders and identify them, leading to their arrest in August 2026.
 
 ### [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/)
 2026-12-21 · Krebs on Security
@@ -648,6 +612,10 @@ David Doodson, interim head of investigations at the ICO, urged health, educatio
 “Behind every piece of information stolen in this attack is a person who trusted the NHS to keep their details safe. For many, that included deeply sensitive information about their physical and mental health, which they would never expect to see exposed online,” he argued.
 
 “This attack shows why basic cybersecurity measures cannot be treated as optional. We recognise that organizations will continue to face determined cyber-attacks, but they must make themselves a harder target.”
+
+### [Akira Ransomware Takedown: Halcyon on Why It Matters](https://news.google.com/rss/articles/CBMidkFVX3lxTE5DRkZnVG9RODZWOGQ1OEJLWWowSnAxUWlJTldBVk5NVGVHZnByTUxNY1FqWU9Ed003Q3NZaThqdVlWVDlxYmhVc3FuaDZONlFaNUVyS0JzY1hjZ0J0X0tZRkdIZFBmRVV6aDhDTFpQS0NCRDhPbFE?oc=5)
+2026-12-17 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
 
 ### [France Widens Cybersecurity Rules to More Than 15,000 Organizations as Resilience Bill Clears Parliament](https://cyble.com/blog/france-national-assembly-cybersecurity-bill/)
 2026-12-17 · Cyble
@@ -1868,6 +1836,10 @@ The ICO claimed that changes it forced several high-profile platform developers 
 Created after an extensive industry consultation process, the Children’s code features 40 measures that website and app providers must implement in order to prevent children seeing harmful content, better support those who have, and provide kids with greater control over their online experience.
 
 The regulator is currently looking at mobile gaming sector and has signalled its intent to go after smaller platforms as well as the industry’s biggest names.
+
+### [From compliance to confidence: Why cyber governance is becoming a growth imperative for CEOs in India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM3RtTEwwUTVBaWc2V081SHJneDlQZ08wVFRub09XaFRlQjNIdURIcVFmQ0pzdGVHdThCcjAzT1gtU211M3J0Q0pNczdBbVZTc01NZ3h6blA1aHUzVVprT1NPeDFNYU13ZnBPejUxQlM5UHphRk5ieUVMU2ZVVzJGQ2djVzdvbzNYZ1I5VFBRMlQ0RDFEVDhTck5wNEFPVVlzaFhXblNSTkx6X2xjYlkzQkdkbTNWbEQ0YnVBemNScGdMbS1JMl9vU2w2cW5NWHBfSjBOeGZENXE2Zw?oc=5)
+2026-12-07 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [Answering the NSA's Post-Quantum Call | How SentinelOne Helps Customers Find Weak Encryption](https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption/)
 2026-12-04 · SentinelOne Blog · SentinelOne

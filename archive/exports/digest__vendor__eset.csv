@@ -1,4 +1,67 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+50fedfeb3903,3e756c2d1872,2026-12-29 14:52 UTC,"Attacks, Breaches & Threat Intel",ESET,CSO Online,Data Security Posture Management; Server & Workload Protection; Cloud Risk Management; Identity Security Posture Management,Article,"Citrix cloud breach exposes customer data, triggers widespread credential reset warning",https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html,"Known vulnerability opens the door The attackers exploited CVE-2026-90436, a critical deserialization vulnerability affecting Apache Axis 1","Attackers have breached production environment of Citrix Endpoint Management cloud service and stolen customer data, including potentially sensitive authentication information. Citrix is now urging customers to rotate credentials to mitigate risks.
+
+The intrusion occurred on December 24 and exploited CVE-2026-90436, a vulnerability in Apache Axis 1.4 that allows unauthenticated attackers to compromise vulnerable systems, the company said in a statement. Citrix disclosed the incident on Monday, saying the attackers initially gained control of one cloud server before accessing service credentials, customer databases and backup data.
+
+The company said only some customers were affected but recommended credential rotation across its entire cloud customer base, including organizations that had not received breach notifications.
+
+“We are treating every credential and key stored in the service for an affected customer as exposed, including values that were encrypted,” Citrix said in a blog post.
+
+Known vulnerability opens the door
+
+The attackers exploited CVE-2026-90436, a critical deserialization vulnerability affecting Apache Axis 1.4, an older framework used for Java-based web services.
+
+The flaw allows specially crafted Apache SOAP messages to trigger unauthorized operations on vulnerable systems without requiring authentication.
+
+Apache disclosed the vulnerability on November 6. The US Cybersecurity and Infrastructure Security Agency (CISA) subsequently added it to its Known Exploited Vulnerabilities catalog on November 18, following reports of exploitation involving other enterprise products.
+
+The vulnerability was therefore publicly known and associated with active attacks more than a month before the Citrix intrusion.
+
+Citrix has not explained why the vulnerable component remained accessible in its cloud environment.
+
+The company said it has since blocked the attacker’s access, isolated compromised servers for forensic analysis, and rebuilt the Endpoint Management cloud service on new infrastructure.
+
+It has also replaced Citrix-managed credentials, keys and certificates, and removed the vulnerable component.
+
+Citrix said it had found no evidence that other Citrix or Cloud Software Group products were accessed. The company has not identified the attacker(s) or disclosed how many customers were affected.
+
+Credential exposure creates wider enterprise risks
+
+The potentially compromised information varies according to how customers configured Citrix Endpoint Management.
+
+It could include user names, email addresses, mobile numbers, device information, location history, directory settings and gateway configurations, the company said.
+
+Although Citrix has not confirmed that attackers decrypted protected credentials, it is advising customers to replace them as a precaution.
+
+The warning reflects a broader concern about vulnerabilities affecting enterprise infrastructure with privileged access to other systems.
+
+Another Citrix security challenge
+
+The latest incident follows a series of security warnings involving Citrix products throughout 2026, although the Endpoint Management compromise is separate from the vulnerabilities affecting NetScaler appliances.
+
+In September, Citrix disclosed two critical remote code execution vulnerabilities in NetScaler ADC and NetScaler Gateway that were already being exploited.
+
+Further vulnerabilities followed in October, including memory overflow flaws affecting NetScaler deployments.
+
+The latest Endpoint Management incident involves a different product and attack path, but similarly illustrates the consequences of vulnerabilities in systems that hold sensitive enterprise configuration and authentication information.
+
+What enterprises should do
+
+Citrix has recommended several immediate steps for customers using its cloud-hosted Endpoint Management service.
+
+These include rotating API keys and access tokens, renewing certificates, resetting Active Directory and Microsoft Entra ID credentials, and changing Wi-Fi and VPN passwords distributed through device policies.
+
+Administrators should also investigate unfamiliar devices and accounts, reviewing activity dating back to December 24.
+
+Citrix has warned that stolen user contact information could be used in phishing attacks and advised organizations to assess whether the incident creates regulatory notification obligations.
+
+Separately, Citrix has warned that attackers are exploiting the same Apache Axis vulnerability against unpatched, customer-managed XenMobile Server deployments.
+
+The company has released fixes for XenMobile Server 10.15 and 10.16 and urged affected organizations to install the relevant hotfixes immediately.
+
+For enterprises, the immediate priority is determining which credentials were stored in Citrix Endpoint Management and whether those credentials could provide access to other corporate systems.
+
+The broader lesson is that a vulnerability in a single infrastructure component can expose authentication information used across multiple services, leaving organizations with significant remediation work even after the original entry point has been closed.",press,2,full
 d2f117ad995c,d2f117ad995c,2026-12-23 21:39 UTC,Vulnerabilities & Patching,ESET,The Hacker News,Identity Security Posture Management; Vulnerability Management,Article,Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords,https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html,"A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most...","A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.
 
 MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default.

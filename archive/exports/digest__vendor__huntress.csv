@@ -1,4 +1,939 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+29d8e31c3d68,29d8e31c3d68,2026-12-29 05:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,AI Security; Data Security Posture Management; Email and Collaboration Security,Article,2027 Cybercrime Report,https://www.huntress.com/blog/cybercrime-trends-2027,"If attackers stole sensitive files and threatened to leak them, more than half of IT pros (52%) say their company would likely pay the ransom, while only 17% have a policy...","All eyes are on AI infrastructure security right now. Major AI-related security breaches, such as the Hugging Face attack in July 2026 and government website incidents announced in September 2026, sparked concerns that AI could make it easier to carry out major cyberattacks or that AI agents could go rogue.
+
+According to our latest survey, IT teams spent much of 2026 adapting their security to AI. Half (51%) rolled out AI-related security awareness training, 43% wrote or updated an AI-use policy, and 47% added new monitoring or data-protection controls.
+
+But those efforts seem to have only kept some attackers away, since nearly 1 in 5 organizations (19%) saw attacks on their AI infrastructure in the past year and 8 in 10 (80%) dealt with at least one cybercrime in that time.
+
+To track these and other cybercrime trends, Huntress surveyed 501 US IT and security pros in October 2026 from companies with 2,500 or fewer employees to see how the state of AI-related cybersecurity has changed since our 2025 Cybercrime Report. The nine trends below point to where attackers are aiming next and how IT teams can get ahead of it.
+
+1. Attacks on AI infrastructure (19%) now rival website defacement and DoS attacks
+
+Attackers appear to have embraced AI tools about as quickly as businesses adopted them. 19% of IT pros say their organization’s AI infrastructure has been attacked in the last 12 months.
+
+Such attacks could target many AI tools used by most companies today, from AI agents to cloud resources to MCP servers. One widely discussed type is a prompt injection attack, in which attackers insert malicious prompts that will be carried out by AI agents.
+
+The problem is that unless a company has created or operates its own AI model, it may lack the visibility to detect an attack on its AI infrastructure before it happens. Many US companies rely heavily on frontier LLMs like ChatGPT, Claude, and Gemini. It's not currently possible to internally monitor for attacks like prompt injection on these, which may put some companies at risk.
+
+The risks don't stop with AI. Phishing (41%) and malware (32%) still sit at the top of the list of most common cybercrimes, above attacks on AI systems. Business email compromise (23%) and abuse of legitimate remote access or IT tools (22%) are close behind.
+
+Less than 1 in 5 companies have experienced website defacement or denial of service (DoS) attacks (19%), credential stuffing (15%), or extortion demands after data theft (15%).
+
+The prevalence of AI-related attacks doesn't mean they're more or less dangerous than other attacks, though, just that they're becoming relatively common. Our Tragic Quadrant breaks down the cyber tactics that are causing major damage to companies, and which are mostly hot air.
+
+Because AI tools are becoming as ubiquitous as email and other daily workhorse software, it's important they have the security solutions to match.
+
+2. More than half of IT pros confirm or suspect sensitive data went into unapproved AI tools
+
+In the past year, 33% of IT pros say sensitive company data has been entered into or exposed through an AI tool their IT team hadn't approved. Another 23% suspect this has happened.
+
+Entering sensitive company data into an unapproved AI tool is risky, but in theory, it doesn't always mean the data has been compromised. Among companies that use sensitive company data in an unapproved tool, 35% of IT pros say there have also been attacks on AI infrastructure. A similar percentage (37%) at organizations that have created or updated an AI-use policy say sensitive data has been used or exposed at their company.
+
+These rates may partly reflect visibility. Organizations with policies and monitoring in place are better positioned to detect leaks and spot attacks that others might miss.
+
+Many leaks likely start as well-meant shortcuts, like pasting a contract into a chatbot for a TL;DR. A written AI policy is a good first step toward better cybersecurity, but leaks still happen at organizations with one. Organizations need additional measures in place, like regular audits of internal AI use and an IT or cybersecurity team trained on AI-related attacks.
+
+3. Just 37% of IT pros feel very confident they can catch advanced attacks, down from 57% in 2025
+
+Back in 2025, 57% of IT pros felt very confident their security could catch advanced multi-stage attacks that skip traditional malware signatures.
+
+Today, only 37% are very confident their current security measures are sufficient to detect and mitigate advanced tradecraft. Another 51% are somewhat confident in their security measures.
+
+In practice, security breaches can be very subtle, though. More than 1 in 5 professionals (22%) say their organization has watched attackers abuse legitimate remote access or IT management tools this year.
+
+These attacks can blend in with normal admin work, and they tend to slip by without someone watching around the clock. Facing increased stealth, IT pros may not feel as sure they'll catch a security breach in time.
+
+Huntress' own internal threat data shows this shift to subtler methods. Abuse of remote monitoring and management (RMM) tools rose 277% year over year in 2025 and accounted for 24% of the incidents Huntress observed.
+
+4. 52% of organizations would likely pay to keep stolen data from leaking
+
+Data-theft extortion puts organizations in a tough spot. If attackers stole sensitive files and threatened to leak them, more than half of IT pros (52%) say their company would likely pay the ransom, while only 17% have a policy against paying ransom or extortion demands. Willingness to pay climbs to 84% among organizations that have already confirmed an AI data leak.
+
+Paying can feel like the fastest way to make an extortion threat go away. Without a no-pay policy in place, most organizations would make that decision under pressure. And for 15% of IT pros, this threat isn't theoretical: Their organization actually dealt with data theft followed by an extortion demand in the past year.
+
+Spotting data theft attempts early, before files leave the network, means fewer teams ever have to make that call.
+
+5. Only 39% say leadership is very prepared for a major cyber incident
+
+In 2025, 64% of IT pros said they believe that their non-IT leadership, such as the C-suite and board, was very prepared to understand and respond to a significant cyber incident.
+
+This year, the share who say that non-IT leadership is very prepared fell to 39%, with another 49% calling leadership only somewhat prepared.
+
+A major incident quickly translates to business decisions about downtime, disclosure, and payment. The drop in perceived leadership preparedness suggests many IT pros are less sure their executives could make those calls quickly and confidently.
+
+Notably, organizations that confirmed an AI data leak were the most likely to call their leaders prepared (60%), possibly because they've already been through an incident. Tabletop exercises that include executives are one way to build cyberattack readiness before a real incident forces those calls.
+
+6. Deepfake worries doubled since 2025, yet only 38% feel very confident employees could spot one
+
+Twice as many IT pros now name deepfakes as their top unanticipated social engineering risk (12%, up from 6% in 2025), and 13% say their organization has actually dealt with a deepfake voice or video impersonation in the past year. But at the same time, only 38% of IT pros feel very confident their employees could recognize a deepfake of an executive or IT staffer.
+
+AI-powered social engineering is still the risk IT pros name most often, at 19%, down from 38% in 2025, though this year's list added additional responses, which affected the spread.
+
+Fake IT help desk calls, with or without AI behind them, worry IT pros just as much as deepfakes do (12%), a reminder that plain old human impersonation still ranks high. A cloned voice on a rushed phone call can sound convincing, which may explain why fewer than 4 in 10 feel very confident employees would catch it. Simple verification habits, like calling back to a known number before acting on an urgent request, are still important.
+
+7. Phishing now tops the list of threats at 41% as malware hits fall to 32%
+
+Malware infections dropped from 54% in 2025 to 32% this year, while phishing held fairly steady (44% to 41%). That makes phishing the most common type of cybercrime.
+
+Phishing is also one of the most common ways into a company network. 30% of IT professionals at organizations that experienced a cybersecurity incident say attackers gained access via phishing. Compare that to compromised vendors (13%), abuse of legitimate IT tools (13%), or compromised logins, like stolen credentials, MFA bypass, and stolen session tokens (14%).
+
+Reported rates fell across nearly every attack type compared with 2025, partly because this year's survey offered more answer options and a different company-size mix. Even so, phishing held close to its 2025 level, while malware dropped further than most. Phishing's staying power makes sense; it relies on human error, and you can't fix human error with a software patch.
+
+8. Malicious insiders rank as the second-biggest threat at 19%
+
+28% of IT professionals say organized criminal groups pose the greatest risk to their organization (up slightly from 26% in 2025), with malicious insiders in second at 19% (roughly flat from 18% in 2025).
+
+Organized criminal groups are in headlines all the time, but a significant threat is often already inside the house (or company). Insiders already have access, which makes them harder to guard against than outside attackers.
+
+Low-skill attackers using AI tools now draw as much concern as hacktivists, or hackers motivated by ideological causes, with 12% of IT pros naming each as their biggest threat. The concern about low-skill attackers hints at a broader worry that AI lowers the bar for people who once lacked the skills to launch convincing attacks.
+
+9. 45% of organizations lose $100K or more a year to cybercrime
+
+Cyberattacks are costly. Nearly half of organizations (45%) lose $100K or more per year to cybercrime, and 21% report losses of $500K or more.
+
+This has remained steady over the last year. The $100K to $500K bracket barely moved from 2025: from 26% to 24%.
+
+Looking ahead, two-thirds of IT pros (66%) expect attacks on their organization to increase in 2027. IT teams that hunt for threats early can keep them from turning into costly recovery efforts.
+
+How to protect against cybercrime in 2027
+
+Despite the new technology at play, one of the most effective ways to protect against cybercrime tomorrow is still to prepare your staff today.
+
+Set clear rules for AI tools, then watch how they're used. A policy sets expectations, and monitoring shows where company data ends up once employees start using AI tools day-to-day.
+
+Watch identities around the clock. Stolen logins give attackers a quiet way into the network, so unusual sign-ins and session activity warrant attention at any hour.
+
+Train people to spot phishing, deepfakes, and fake help desk calls. Short, regular training on new tricks, plus a simple rule to verify urgent requests through a second channel, helps employees pause before acting.
+
+Plan your extortion response in advance. Decide who makes the call, and when, before an attacker ever sends a demand.
+
+Get 24/7 eyes on endpoints. Abuse of legitimate tools looks like routine IT work, so someone needs to be watching when it happens.
+
+Catch attacks early with continuous, managed detection and response
+
+Looking across all of this year's cybercrime trends, many of the biggest risks start small, with a file pasted into the wrong AI tool, a password entered on a fake login page, or an admin tool in the wrong hands. No policy stops every leak or attack, so catching problems early is what keeps a bad day from turning into a six-figure loss or an extortion demand.
+
+These threats can seem overwhelming, but with Huntress's in-depth understanding of how threat actors think, we know what to look for. Huntress' Agentic Security Platform gives you access to AI-powered responses to common threats, backed by human cybersecurity analysts to tackle advanced activity. No matter your needs, you get 24/7 support from security experts ready to respond to threats.
+
+FAQs
+
+What are the biggest cybercrime trends for 2027?
+
+According to a 2026 Huntress study, the biggest cybercrime trends in 2027 are the increasingly common attacks against AI infrastructure, sensitive data flowing into unapproved AI tools, phishing overtaking malware as the most common cybercrime, and attackers abusing legitimate remote access and IT tools.
+
+Is cybercrime increasing?
+
+Yes. Over 1 million cybercrime complaints were made in 2025, according to the Federal Bureau of Investigation (FBI), up from about 860,000 in 2024. Looking ahead, two-thirds of IT pros (66%) in our survey expect attacks on their organization to increase in 2027. If you're interested in learning more about how organized cybercrime affected companies in 2026, sign up now for Huntress' live Business of the Year livestream.
+
+How much does cybercrime cost organizations?
+
+Nearly half of organizations (45%) lose $100K or more a year to cybercrime, according to our survey. Cybercrime losses reported to the FBI Internet Crime Complaint Center totaled nearly $20.9 billion in 2025, up 26% from 2024.
+
+Methodology
+
+The survey was conducted via Centiment for Huntress on October 15 to 16, 2026. 501 US IT and security professionals at organizations with 2,500 or fewer employees were polled. Data are unweighted, and the margin of error is approximately ±4.4% for the overall sample at a 95% confidence level. Comparisons to the 2025 survey (542 US IT professionals, fielded May 27 to 28, 2025) are directional, since company size groups, some answer options, and some question wording changed.",first-party,1,full
+1aecb96745eb,1aecb96745eb,2026-12-28 17:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Identity Security Posture Management; Threat Intelligence; Email and Collaboration Security; Endpoint Security,Article,What Is Cookie Hijacking? Attacks & Prevention,https://www.huntress.com/blog/why-hackers-don't-need-passwords-anymore,"Attackers now use infostealer malware to harvest browser session tokens and authentication cookies: digital keys that grant unauthorized access to email, cloud services,...","Cookie hijacking is when an attacker steals the session cookie your browser stores after you log in, then uses it to get into your account as you. Because the site already treats that session as verified, the attacker skips your password and MFA. Most stolen cookies today come from infostealer malware and adversary-in-the-middle phishing.
+
+Your password is strong. MFA is turned on. And a threat actor just logged in as you anyway.
+
+Criminals have moved on from stealing usernames and passwords to a more dangerous threat: cookie hijacking, where they can gain access to accounts without ever needing login credentials.
+
+Attackers now use infostealer malware to harvest browser session tokens and authentication cookies: digital keys that grant unauthorized access to email, cloud services, developer platforms, and critical infrastructure without passwords or triggering multi-factor authentication (MFA). In one year’s worth of infostealer data, NordVPN researchers found more than 52.3 billion stolen cookie records.
+
+These session tokens and employee credentials are sold on dark web black markets. Then the stolen data is replayed using automation tools, which lets attackers bypass security controls, move laterally, and launch ransomware, extortion, or IP theft campaigns in under an hour.
+
+Traditional defenses like MFA and perimeter security aren’t enough. Organizations must treat session data as privileged access and monitor for sketchy behaviors. Below, we’ll cover what cookie hijacking is and how to stop it.
+
+What is cookie hijacking?
+
+When you log in to a service, your browser saves a file (a session cookie or token) that proves you’re authenticated. Cookie hijacking (also called session cookie hijacking) happens when attackers steal that file, letting them skip your login page completely and get inside as if they were you.
+
+A stolen session token is like holding an active key to the victim’s account. Once authenticated, the attacker doesn’t need the original password, and because many services treat session cookies as valid proof of identity, MFA isn’t re-prompted, and no login alerts are triggered.
+
+Think of it like losing your hotel key card: the thief doesn’t need to know your name or reservation number. The card itself is the access.
+
+Here's the scary truth. Attackers are way smarter at getting initial access these days. That's the new reality we're facing with session hijacking. Hi. I'm Amelia, and I'm a security operations analyst within the Huntress SOC. So what is session hijacking? Session hijacking is a stealthy initial access technique that uses stolen tokens to gain unauthorized access to users' accounts on websites or applications. It's a game changer because it means easier and faster access to targets. What are session tokens? When you log in to a service, your browser saves a file, like a cookie or a token, that proves you're authenticated. These are session tokens, and they're valuable to cybercriminals. Attackers have stolen session tokens. What does this mean for defenders? Session tokens give attackers full access to an account as long as the session is still active. Servers acknowledge session tokens as valid proof of identity, so password login alerts or MFA prompts aren't triggered. And if a user resets their password, it doesn't really matter because lots of session tokens are still valid unless they're explicitly revoked or expired by security policies. Let's see how a session hijacking attack works. Step one, a threat actor buys stolen session token from a dark web forum or steals tokens directly through phishing. Step two, here's when the session hijacking goes down. The attacker uses session replay, a technique that simulates an access request to the server that originally authenticated the stolen token. This swaps the attacker's session token with the stolen one from the infostealer logs. The attacker wants the server to think the activity is from the legitimate user. Step three, it does. Unfortunately, this attacker just scored a win. The server recognizes the token as the legitimate user in the same active session it was already authenticated. Login and authentication to the targeted account are completely bypassed, giving the attacker full access to your account. In less than an hour, session hijacking gives attackers initial access to all kinds of environments, opening the door to silently roam your system and networks, steal your data, and launch bigger attacks like ransomware. Summing things up, session hijacking is a stealthy initial access tactic. Attackers use stolen tokens to hijack user sessions, bypassing password logins and MFA. Session hijacking is sneakier and faster than traditional credential theft tactics, like phishing. Active sessions and stolen tokens are keys that unlock access to the victim's account and environment for a dangerous window of assistance. And that's how attackers hijack your sessions for initial access to your environment.
+
+Cookie hijacking vs. session hijacking vs. pass-the-cookie
+
+Cookie hijacking, session hijacking, and a pass-the-cookie attack are closely related threats, but they aren't interchangeable. While all three can allow attackers to gain unauthorized access to accounts without knowing a user's password, they differ in how the attack works and what gets compromised.
+
+Here's how they compare:
+
+Cookie hijacking
+
+Session hijacking
+
+Pass-the-cookie
+
+What it is
+
+Stealing the session cookie a site saves in your browser after you log in, then using it to act as you
+
+The broader attack of taking over someone’s active, logged-in session, by any method
+
+The replay step: using a stolen session cookie in the attacker’s own browser to impersonate the user
+
+What’s targeted
+
+Browser session cookies for web apps like email, SaaS tools, and banking portals
+
+Any session identifier, including cookies, tokens, session IDs in URLs, and TCP connections
+
+Authenticated session cookies for cloud and SaaS apps like Microsoft 365 and Google Workspace
+
+How it works
+
+Infostealer malware, AiTM phishing proxies, cross-site scripting (XSS), network sniffing, or session fixation
+
+Cookie or token theft, AiTM phishing proxies, network sniffing, XSS, session fixation, or TCP sequence prediction
+
+The attacker loads an already-stolen cookie into their own browser with developer tools or a cookie editor extension
+
+When it happens
+
+After the user logs in and the site issues a session cookie
+
+After authentication, while the session is still active
+
+After the cookie is stolen, until the session expires or gets revoked
+
+Bypasses MFA?
+
+Yes. The cookie is issued after MFA, so a replayed cookie never triggers a prompt
+
+Usually. Most methods take over the session after MFA is already complete
+
+Yes. That’s the point of the attack, since the cookie already proves MFA was passed
+
+Who’s at risk
+
+Anyone who signs in to web apps, especially on devices exposed to infostealer malware
+
+Any user or organization with active web or network sessions
+
+Organizations using cloud identity platforms like Microsoft 365 and Google Workspace
+
+Detection difficulty
+
+High. The theft is usually silent, and a replayed cookie looks like a normal sign-in
+
+High, since the attacker holds a valid, active session
+
+Moderate to high. Replay can leave clues like impossible travel, new devices, and sign-ins from hosting provider IPs
+
+Prevention
+
+Secure, HttpOnly, and SameSite cookie flags, HTTPS, short sessions, device-bound sessions (DBSC), and endpoint protection against infostealers
+
+HTTPS/TLS everywhere, new session IDs at login, short timeouts, and monitoring for session anomalies
+
+Conditional access and token protection, phishing-resistant MFA, revoking sessions, and identity threat monitoring
+
+Cookie hijacking vs. cookie stuffing
+
+Cookie stuffing is a different scam: a type of affiliate fraud (sometimes called ad hijacking) where a site secretly drops affiliate tracking cookies into a visitor’s browser to earn commission on purchases it never referred. It doesn’t give anyone access to your accounts.
+
+How does cookie hijacking work?
+
+Most cookie hijacking attacks follow three steps:
+
+Steal the cookie with infostealer malware, a phishing page, or by buying it on a dark web market
+
+Load it into the attacker’s browser with a cookie editor extension or replay tool
+
+Act as the user until the session expires or gets revoked
+
+But here’s another realistic attack path with no phishing or exploits:
+
+Buy a log with credentials of the targeted organization
+
+Run a replay session via automated tools
+
+Skip MFA, since the app already treats the session as verified
+
+Browse internal systems or drop malware for persistence
+
+Escalate to ransomware, extortion, or IP theft
+
+And even if a user resets their password, many session tokens remain valid unless explicitly revoked or expired by security policies, giving attackers a dangerous window of persistence. On its own, endpoint detection and response (EDR) may not flag a replayed session, since the attacker replays a valid cookie from their own machine instead of running malware on the victim’s device.
+
+That’s what makes cookie hijacking so dangerous: it exploits the very trust mechanisms modern authentication was designed to streamline.
+
+5 common cookie hijacking methods
+
+Attackers have several ways to get their hands on a session cookie. Two of them, infostealers and adversary-in-the-middle (AiTM) phishing, are behind most cookie theft today. The rest are older web app tricks that still show up.
+
+1. Infostealer malware
+
+As demand for stolen credentials surged over the past several years, driven by ransomware affiliates, initial access brokers, and even corporate espionage, infostealer developers rapidly adapted.
+
+Today, infostealers are the biggest source of stolen cookies. Malware families like Lumma and Vidar copy the browser’s saved cookies, passwords, and tokens straight off the device, so protections like HTTPS and HttpOnly cookie flags don’t help. These infostealers are usually installed through fake software downloads, malicious ads, fake CAPTCHA, or ClickFix lures that trick people into pasting a command into their own computers. Some work like a cookie logger, quietly collecting cookies and sending them to the attacker.
+
+Hackers now often use infostealer malware to grab tokens from browsers and apps. Instead of just collecting saved passwords, infostealers catch:
+
+Session cookies from Google Workspace, Microsoft 365, Slack, and more
+
+Developer tokens for GitHub, AWS, or CI/CD systems
+
+Vault exports from password managers
+
+2. Adversary-in-the-middle (AiTM) phishing
+
+In an adversary-in-the-middle (AiTM) attack, the victim lands on a phishing page that quietly passes everything through to the real login page. They type their password and approve MFA like normal, and the proxy keeps the session cookie the real site sends back. Since that cookie is issued after MFA, the attacker never has to pass MFA themselves.
+
+We’ve seen how fast this moves. Between July 14 and September 22, 2026, Huntress tracked a token replay campaign that leveraged stolen Microsoft 365 sessions across 79 organizations, resulting in 497 successful sign-ins. In one case, the hijacked session showed up from attacker infrastructure just 12 minutes after the victim reached the MFA prompt.
+
+This campaign also used device code phishing, a close cousin of cookie hijacking. Instead of a fake login page, the victim enters a code on Microsoft’s real sign-in page and unknowingly hands the attacker valid tokens.
+
+3. Cross-site scripting (XSS)
+
+If a website has a cross-site scripting (XSS) flaw, such as a comment field that allows malicious scripts to run in a visitor’s browser, an attacker can run their own script in the victim’s browser and send the session cookie to a server they control. Setting the HttpOnly flag on session cookies blocks scripts from reading them, which is a big reason XSS is now less common for cookie theft than infostealers and AiTM phishing.
+
+4. Network sniffing and sidejacking
+
+On unencrypted connections, like some public wifi networks, anyone on the same network can capture cookies as they travel between the browser and the site. This is called sidejacking. HTTPS on every page has made it rare, but it can still happen on sites that send cookies over plain HTTP.
+
+5. Session fixation
+
+In a session fixation attack, the attacker gets the victim to log in using a session ID the attacker already knows, then uses that same ID to get into the account. Sites block this by issuing a brand-new session ID every time someone logs in.
+
+Cookie hijacking tools attackers use
+
+Attackers rely on specialized cookie hijacking tools, each with distinct capabilities, to extract and exploit log data. They use tools like OpenBullet, StealyBot, or custom replay scripts to simulate logins, bypassing authentication in under an hour. This process enables rapid access to enterprise systems, often escalating to ransomware or data theft.
+
+Most cookie hijacking tools fall into three groups:
+
+Cookie editor browser extensions: Free, legitimate extensions that let anyone load a stolen cookie into their own browser in seconds
+
+Phishing kits: Ready-made kits that capture sessions or tokens while the victim signs in, like Kali365, a phishing-as-a-service kit built to steal Microsoft 365 tokens
+
+Replay and automation tools: Tools like OpenBullet and StealyBot that test and replay stolen logs at scale
+
+Why stolen cookies are worth so much
+
+Stolen cookies are cheap to buy and valuable to resell, and there’s no shortage of supply. In a year’s worth of infostealer data, NordVPN researchers found more than 52.3 billion stolen cookie records, with Lumma, RedLine, and Vidar accounting for about 80% of them. Those are records, not people, since one infected device can hold thousands of cookies.
+
+What’s worse, the average cost of entry is cheap.
+
+Typical infostealer logs vary from around $5 to $25 each. There are several factors that determine the price:
+
+Quality of the data; newer data sells for a premium
+
+Geolocation of the victim
+
+Data type; VPN, admin panels, and cloud content cost more
+
+Logs containing Fortune 500 employee credentials, valid Microsoft 365 sessions, or tokens for tools like Slack, Okta, or AWS can sell for $100 to over $500, depending on exclusivity.
+
+Top-tier initial access brokers (IAB) act as elite middlemen in cybercrime, obtaining high-value stolen credentials through infostealers or direct intrusions. They resell this curated access, often to ransomware affiliates, extortion groups, or espionage clients, for thousands of dollars per credential.
+
+What is the infostealer add-on market?
+
+The infostealer and access economy has grown into a powerful ecosystem of modular tools and data packs ready for upsell, designed to maximize profit. Once a stealer log or compromised machine is harvested, sellers can bolt on additional services, tools, or specialized data dumps to scale their operations, deepen access, or tailor attacks to high-value targets.
+
+Common add-ons include:
+
+Discord tokens: $5-$20 (depending on Nitro status or moderator/admin role)
+
+Slack/Mattermost tokens: $25-$75
+
+Google Workspace / Microsoft 365 Cookies: $50-$200+
+
+GitHub Personal Access Tokens (PATs): $50-$300
+
+AWS IAM session tokens: $100-$500
+
+Cloudflare / Okta / PingIdentity session keys: $100-$800+
+
+Browser fingerprint bundles to replay sessions without triggering security challenges (Price varies based on data)
+
+Developer/DevOps environment extracts include:
+
+.env dumps from Node.js or React apps: $25 per file
+
+Jenkins credential files: $100+
+
+.npmrc and .pypirc (with publish tokens): $50-$100
+
+.git-credentials, .aws/config, SSH private keys: $50-$300
+
+Full .git folders (entire repo + commit history): $100+
+
+Password manager vaults include:
+
+1Password export JSONs: $300-$1,000
+
+Bitwarden vaults: $200-$700
+
+KeePass databases (.kdbx): $100-$500
+
+Browser vault exports (Chrome, Edge): $25-$75
+
+Automation and verification services include:
+
+Log checkers (RedLine/Stealy validators): $100-$300
+
+RDP scanner bots (auto-test credentials across IP ranges): $50/month
+
+OpenBullet configs (pre-built for Shopify, AWS, GitHub, etc.): $20-$150 each
+
+Stealer deployment panels + crypting services: $200-$600 monthly
+
+Telegram bots that sort logs into access types: ~$100
+
+Company lookups (Clearbit-style): tags logs with domain reputation or industry
+
+Geo-IP enrichments: locates the target geography
+
+Credential health checks: flags MFA/2FA protection or recent login timestamps
+
+Dark web cross-reference Tools: identify if the target appears in other breaches
+
+Attackers don't just watch your passwords anymore. They're buying all sorts of stolen access on the dark web to speak into your accounts. My name is Adrian. I've been in the Huntress SOC for two years. I am a security operation analyst. What is Infostealer malware? Infostealer malware is a type of malicious software that collects credentials, financial information, and sensitive data from victims endpoints. Historically, threat actors used the infostealers to steal email and bank credentials, but the infostealer ecosystem is a lot more complex these days. Targeting a wide range of credentials, We're talking about fast, sneaky access that bypasses login and MFA prompts in corporate environments, tokens, API keys, MFA keys, crypto wallets, and the list goes on. What are infostealer logs? Infostealer logs are the raw bulk data collected by the malware. They're sold on underground marketplaces and private telegram channels. The cost of the infostealer data varies depending on data quality, the victim's geolocation, and the data type. Typical logs go from five to twenty five dollars. But logs with Fortune five hundred domain credentials, valid Microsoft 365 sessions, Slack or Okta tokens, or access to developer tools range from a hundred to five hundred dollars. What does this mean for defenders? Here's a look at some, but not all, hands on keyboard things threat actors can do with stolen infostealer data. They use stolen passwords for credential stuffing. They know people reuse passwords across accounts, so a ten dollar set of credentials to one account might easily open the door to several others. They use stolen tokens to launch session-hijacking attacks, a form of dangerous persistent access. They target developer environments for immediate and deep access to corporate environments. They sell bundles of stolen credentials or add on services and tools to other threat actors to increase their profit margin. Summing this up, infostealer malware is an initial access technique that supports bigger attacks, including ransomware, extortion, and data theft. It collects credentials, financial information, and sensitive data from victims. Infostealer data often lets attackers bypass credential logins and MFA, especially in corporate environments, creating an unwanted window of persistence. And that's how Infostealer malware exploits your endpoints and identities for profit and unauthorized access.
+
+Upselling infostealer logs
+
+IABs look to maximize their data and profits. A typical upsell flow example looks something like this:
+
+The broker purchases a raw infostealer log for about $10. It would likely be an unsorted and unverified dump containing Chromium browser history, cookies, saved passwords, localStorage data, autofill, and clipboard contents. These will come from infostealer groups or phishing-as-a-service groups.
+
+Then they’ll run this through an automated or semi-automated system to parse the data, where they might find interesting content like these automated tooling tags:
+
+Valid Slack token
+
+.env file with PostgreSQL + Stripe keys
+
+GitHub PAT (Personal Access Token)
+
+.aws/credentials file with active IAM role
+
+Session cookies for Google Workspace and Jira
+
+The access broker may choose to sell for a $200 to $400 profit at this point. Or they might continue evaluating the data, which could have login access, leading to even more unauthorized access, or merge it with data from other dumps they have purchased or accessed.
+
+For example, let's say they gain access to a 1Password Export Vault with the following items:
+
+CRM (HubSpot)
+
+SFTP server
+
+Corporate email
+
+Dev credentials and tokens
+
+Now the initial access broker can package this into a ""developer access bundle"" with the following items:
+
+GitHub token
+
+AWS session
+
+CRM + email creds
+
+Vault export
+
+Valid Slack token
+
+The target buyer audience is ransomware affiliates, extortion crews, and groups. The final resale price is over $1,000, which is a 10,000% ROI!
+
+Cookie hijacking prevention for website and app owners
+
+Cookie hijacking prevention happens in two places: the website that issues the cookie, and the people and devices that use it. To defend against cookie hijacking and replay attacks, here are the strategies that work best with detailed guidance on how to effectively mitigate specific attacker tools.
+
+Website and app owners can reduce the risk of cookie hijacking by strengthening session security and limiting how attackers can access or exploit stolen cookies.
+
+Short session lifetimes
+
+Why it works: Shorter sessions give an attacker less time to use a stolen token. If the session expires quickly, even if the attacker captures the token (e.g., via OpenBullet or StealyBot), it might already be invalid by the time they try to replay it.
+
+Mitigated attacker tools:
+
+OpenBullet: reduces the window for session replay
+
+StealyBot: limits the usability of stolen browser profiles and custom scripts by shortening the effective period for replay attacks
+
+Effectiveness: Research suggests this is highly effective against automated tools, as it forces attackers to act quickly, often before they can fully exploit the data.
+
+Secure cookies
+
+Why it works: Setting the Secure flag ensures cookies are only sent over HTTPS, preventing interception over unencrypted connections. The HttpOnly flag blocks client-side scripts from accessing cookies, mitigating Cross-site scripting (XSS) attacks.
+
+The SameSite flag limits when cookies get sent along with requests from other sites. This aligns with OWASP recommendations for session security, which are a good starting point for any team working on OWASP session hijacking and cookie theft risks. One catch: HttpOnly does nothing against infostealers, which read the browser’s cookie store directly.
+
+Mitigated attacker tools:
+
+OpenBullet: prevents cookie theft via insecure channels
+
+Effectiveness: Highly effective against tools relying on cookie theft, especially in environments with mixed HTTP/HTTPS usage.
+
+HTTPS everywhere and new session IDs at login
+
+Why it works: Forcing HTTPS on every page with HTTP Strict Transport Security (HSTS) stops browsers from ever sending cookies over plain HTTP, which shuts down sidejacking. Issuing a new session ID every time someone logs in blocks session fixation, since any ID the attacker planted becomes useless.
+
+Effectiveness: Highly effective against network sniffing and session fixation, and a baseline every site should have in place.
+
+Device-bound session credentials (DBSC)
+
+Why it works: DBSC ties a session cookie to the device it was issued on, using hardware-backed keys that can’t leave the machine. A copied cookie expires quickly and can’t be renewed anywhere else. Google rolled DBSC out to Windows users in Chrome 146 in April 2026, with macOS support planned.
+
+Effectiveness: One of the few defenses aimed squarely at infostealer cookie theft. The catch is that websites have to add DBSC support on their end before it protects their users.
+
+Cookie hijacking prevention for IT and security teams
+
+IT and security teams can strengthen their defenses against cookie hijacking by combining access controls, proactive threat monitoring, and employee education to detect suspicious activity and prevent unauthorized access.
+
+MFA
+
+Why it works: While we discussed how MFA can be bypassed, it still provides a foundation for security. MFA adds an additional verification layer, like a mobile code or biometric data, making it harder for attackers to gain access with stolen passwords.
+
+Standard MFA won’t stop a replayed cookie, since the cookie is issued after MFA is complete. But phishing-resistant MFA, like passkeys and FIDO2 security keys, stops AiTM phishing pages from capturing a cookie in the first place, because it won’t complete a sign-in on a fake domain.
+
+Mitigated attacker tools:
+
+OpenBullet: requires additional factors beyond stolen passwords
+
+AiTM phishing kits: phishing-resistant MFA keeps them from capturing a usable session
+
+Effectiveness: Considered essential, as it significantly raises the bar for attackers.
+
+Conditional access and token protection
+
+Why it works: Conditional access policies can block sign-ins from unknown or noncompliant devices, and token protection (where supported) limits sessions to the device they were issued on. That means a replayed cookie from an attacker’s machine gets turned away.
+
+Mitigated attacker tools:
+
+OpenBullet: blocks replay from attacker-controlled infrastructure
+
+StealyBot: flags replay of stolen browser profiles from unmanaged devices
+
+Effectiveness: Highly effective when set up correctly. In the token replay campaign Huntress reported on, one attacker address logged 1,052 blocked sign-ins, all from four organizations with conditional access doing its job. In the 29 organizations where that address got in, nothing stood in the way.
+
+Anomalous behavior monitoring
+
+Why it works: Detects unusual patterns, like impossible travel, a new device or browser showing up on an existing session, and sign-ins from hosting provider IP ranges, and identifies potential hijacking attempts. This allows for immediate action, like forcing a logout or requiring re-authentication, as recommended by cybersecurity experts. Managed identity threat detection and response (ITDR) watches for these signals around the clock.
+
+Mitigated attacker tools:
+
+OpenBullet: detects credential stuffing patterns
+
+StealyBot: identifies unusual device fingerprint mismatches and custom scripts by flagging scripted login attempts
+
+Effectiveness: Effective for real-time detection, especially in environments with advanced security information and event management (SIEM) systems.
+
+User education
+
+Why it works: Users aware of phishing tactics and security practices are less likely to fall victim to attacks that lead to cookie hijacking, like clicking malicious links or downloading infected attachments. That includes AiTM phishing pages and ClickFix lures that ask people to paste a command into their computer. Managed security awareness training (SAT) shows people what these lures actually look like.
+
+Mitigated attacker tools: Prevents initial compromise through social engineering tactics, which is often the first step in obtaining session tokens or credentials.
+
+Effectiveness: Critical for reducing the attack surface, especially in environments with remote workforces
+
+Canary credentials
+
+Why it works: Canary credentials are fake or decoy credentials placed in systems to detect unauthorized access. If an attacker uses these credentials, it triggers an alert, indicating a breach. They catch attackers testing stolen logs, but they won’t flag replay of a real user’s stolen cookie.
+
+Mitigated attacker tools:
+
+OpenBullet: detects credential testing
+
+StealyBot: flags unauthorized profile use and custom scripts by identifying scripted attempts with Canary data
+
+Effectiveness: Highly effective for early detection, especially in environments with high credential exposure risks
+
+Endpoint and identity monitoring together
+
+Why it works: Most stolen cookies start with an infostealer on a device, and end with a strange sign-in on an identity. Pairing EDR with identity monitoring lets you correlate endpoint and identity alerts, so a detection of an infostealer on a laptop can trigger session revocation for that user before the cookie is replayed.
+
+Effectiveness: Highly effective, since it covers both theft and replay rather than just one.
+
+Last but not least, keep Chrome and other browsers updated, so protections like DBSC apply as more sites support them.
+
+What to do if you suspect a stolen cookie
+
+If you think someone’s using a stolen session cookie, how fast you respond matters. Here’s the order to work in:
+
+Revoke every active session for the account. A password reset alone doesn’t end existing sessions in many apps, so start here.
+
+Reset the password. Do this right after revoking sessions, not instead of it.
+
+Check for persistence. Look for newly registered MFA methods, unfamiliar devices, and inbox rules that hide or forward mail. In the token replay campaign Huntress reported on, attackers wiped victims’ MFA methods and registered their own within three hours in 19 organizations.
+
+Scan the user’s device for infostealer malware. If an infostealer is still running, it’ll grab the next cookie too.
+
+Stop cookie hijacking before it turns into a breach
+
+Cookie hijacking works because a stolen session cookie looks exactly like a real user who already passed MFA. Huntress saw that play out across 79 organizations in a single token replay campaign this year.
+
+Passwords aren’t the main prize anymore, cookies are. Attackers don’t need to trick your employees into handing over credentials when they can just buy or steal their way in.
+
+Organizations can stay ahead of this threat if they treat cookie data as sensitive, enforce shorter-lived tokens, use phishing-resistant MFA and device-bound sessions, and monitor for anomalies around the clock.
+
+We understand what threats like credential theft and unauthorized access mean for your business, and we’re here to help. Huntress has you covered with managed identity threat detection and response (ITDR), watching for signs of cookie hijacking like impossible travel and sign-ins from suspicious infrastructure, while our 24/7 SOC revokes compromised sessions and kicks attackers out.
+
+Interested in a deeper dive into infostealers and session hijacking? Check out The Rise of Infostealers and Session Hijacking.
+
+FAQ
+
+Is cookie hijacking the same as session hijacking?
+
+Cookie hijacking is a type of session hijacking. Session hijacking is the broader attack of taking over someone’s logged-in session by any method. Cookie hijacking is the most common way it happens, since most web apps store the session ID in a cookie.
+
+Does MFA stop cookie hijacking?
+
+Standard MFA doesn’t stop a replayed cookie, because the site issues the cookie after MFA is complete. Phishing-resistant MFA, like passkeys and FIDO2 security keys, can stop AiTM phishing pages from capturing a cookie, but it won’t help if an infostealer copies the cookie straight off your device.
+
+Does logging out stop cookie hijacking?
+
+Logging out usually stops cookie hijacking if the site ends the session on its servers when you log out. Some apps only clear the cookie from your browser, so a stolen copy keeps working until it expires. Revoking all active sessions from your account settings is the safer move.
+
+Can a VPN prevent cookie hijacking?
+
+VPNs only partly prevent cookie hijacking. A VPN encrypts traffic between your device and the VPN server, which helps against sniffing on public wifi. It won’t stop infostealer malware or AiTM phishing, the two most common ways cookies get stolen today.
+
+Is cookie hijacking illegal?
+
+Yes, cookie hijacking is illegal. Using a stolen session cookie to get into someone else’s account without permission is unauthorized access, which is illegal in most countries, including under the Computer Fraud and Abuse Act (CFAA) in the US.",first-party,1,full
+7540f5960a35,7540f5960a35,2026-12-28 17:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Data Security Posture Management; Endpoint Security; Threat Intelligence,Article,90+ Data Breach Statistics for 2027 (+ What They Mean),https://www.huntress.com/blog/data-breach-statistics,"Schools and universities are seeing more attacks, and bigger ones: Threat actors targeting education most often used malicious scripts (24%), followed by infostealers (16%),...","The big one is coming. And no, we don’t mean an earthquake.
+
+Most security leaders in regulated industries think a cyberattack is coming. In a recent Huntress survey, 93% said they expect one in the next 12 months, and nearly half have already had a major attack, like ransomware or a data breach.
+
+The data breach statistics below back those concerns up. Breach notices in the first half of 2026 already topped the total for all of 2025, and the average breach now costs a record $4.99 million.
+
+Threat actors are putting AI to work, too. More than one in four organizations hit by a malicious attack say AI played a role, and those breaches cost about $1 million more on average.
+
+We’ve pulled together the latest numbers on what’s causing breaches, which industries get hit hardest, what breaches cost, and what you can do to lower your risk.
+
+The top data breach statistics businesses should know
+
+The Identity Theft Resource Center (ITRC) defines a data breach as “when unauthorized individuals access and/or remove personal information from the place where it is stored.” In other words, it’s any time someone gets into data they shouldn’t have access to, usually with malicious intentions.
+
+Recent data breaches show threat actors still rely on familiar ways in, like phishing and stolen logins. They’re also moving faster on unpatched systems and using AI to scale up their attacks.
+
+Below are key cybersecurity statistics that show where data breaches stand heading into 2027.
+
+Nearly half (49%) of organizations in regulated industries don’t have a dedicated internal cybersecurity team. That includes 47% of organizations with budgets of $10 million or more. (Huntress)
+
+Half of security leaders in regulated industries say a breach or cyber incident disrupted their organization, and about a third (34%) report a direct financial loss. (Huntress)
+
+US organizations reported 1,803 data compromises in the first half of 2026, putting the year on pace for about 3,600. That would beat 2025’s total of 3,321 and set a new record. (ITRC)
+
+Victim notices reached about 471.2 million in the first half of 2026, more than the 297.5 million sent in all of 2025. (ITRC)
+
+The global average cost of a data breach hit a record $4.99 million in 2026, up 12% from the year before. (IBM)
+
+Exploiting software vulnerabilities is now the most common way attackers get in, at 31% of breaches. That’s ahead of stolen credentials for the first time. (Verizon)
+
+More than one in four organizations hit by a malicious attack say AI played a role, up 56% from the year before. (IBM)
+
+The impact and cost of a data breach
+
+Data breaches hurt organizations long after the initial attack. Downtime and lost data cost money right away. Lost contracts, stretched security teams, and compliance pressure keep costing long after systems are back up.
+
+Here’s what breaches are costing organizations right now, from lost revenue and contracts to ransom payments.
+
+Compliance demands come with their own costs. Over the past year, 37% of IT leaders saw security team burnout or turnover, and 21% lost a contract or business opportunity due to compliance work. (Huntress)
+
+For 27% of organizations, cyberattacks cost between $100,001 and $500,000 per year. (Huntress)
+
+Cyber insurance policies most commonly cover data recovery (81%), data breaches (80%), and ransomware (63%). (Huntress)
+
+In the US, the average cost of a data breach reached $11.5 million in 2026. (IBM)
+
+Breaches involving AI-driven attacks cost about $1 million more than average, pushing them past $6 million. (IBM)
+
+Slow response is expensive. Breaches that took more than 200 days to identify and contain cost $5.65 million on average, compared with $4.32 million for faster ones. (IBM)
+
+The median ransomware payment dropped to $139,875, down from $150,000, and 69% of victims refused to pay. (Verizon)
+
+See the true cost of a cyberattack for a closer look at where the money goes after a breach.
+
+Most common causes of data breaches: Frequency and risk factors
+
+Most breaches start with ordinary oversights that attackers know how to find. Someone reuses a password, a patch sits uninstalled, or a security task gets bumped for something seemingly more urgent. Every unpatched system or forgotten account adds to your attack surface, and attackers only need one way in.
+
+AI adds a newer layer of risk. Employees are pasting work data into AI tools their company doesn’t manage, often without training on what’s safe to share. Attackers are also finding ways to trick AI chatbots into handing over data they shouldn’t. Good cyber hygiene now has to cover AI use, too.
+
+Here’s what’s driving breaches right now and the risk factors that make them more likely.
+
+A quarter of workers say they’d paste a client contract into a personal AI account to get a quick summary, and 9% wouldn’t redact sensitive details first. (Huntress)
+
+Most workers (74%) couldn’t tell that a public-facing AI chatbot could be vulnerable to prompt injection, and 43% say their employer hasn’t given them any formal AI training. (Huntress)
+
+Security often gets pushed down the list. Nearly half (45%) of IT and security leaders in regulated industries say security tasks are repeatedly deprioritized, and about half don’t require basics like multi-factor authentication (MFA) or security awareness training. (Huntress)
+
+Employee use of unapproved “shadow AI” tools jumped to 45%, up from 15%, and 67% of AI access happens through personal accounts. (Verizon)
+
+Among organizations that had an AI-related security incident, 92% lacked proper AI access controls. (IBM)
+
+Credential abuse shows up in 39% of breaches, keeping weak, common passwords among the top risks. (Verizon)
+
+Human error directly caused 23% of breaches, compared with 55% from malicious attacks and 22% from IT failures. (IBM)
+
+Data breach statistics by industry
+
+Data breaches can happen in any industry. Financial services, healthcare, education, and manufacturing face some of the highest risk, whether because of the sensitive data they hold or how costly downtime is for them. Third-party data breach statistics show the risk doesn’t stop at one company, either. A single compromised vendor can expose every organization it works with.
+
+Below is an overview of how data breaches affect different industries.
+
+Healthcare data breaches
+
+Cybersecurity threats in healthcare are massive, both in their impact and frequency. Healthcare accounts for many of the biggest attacks each year, compromising millions of people’s personal data.
+
+Hospitals, clinics, and the vendors that support them hold some of the most sensitive data, so healthcare cybersecurity must protect both patient safety and data.
+
+Here’s what the latest healthcare data breach statistics show:
+
+Over a third (39%) of healthcare organizations surveyed have had a major cyberattack, such as ransomware or a data breach. (Huntress)
+
+A third of cybersecurity professionals in healthcare rate data breaches as the most common cyber threat. (Huntress)
+
+Phishing is the most common threat, with 40% of healthcare organizations experiencing it in the past year, followed by data breaches at 20%. (Huntress)
+
+Disruption of patient care is the biggest concern for healthcare IT professionals, with 52% rating it as the most significant impact cyber threats have on their organization. (Huntress)
+
+Healthcare data breaches cost an average of $6.64 million, the highest of any industry for the 13th year in a row. (IBM)
+
+Healthcare organizations reported 281 data compromises in the first half of 2026, reversing a slight downward trend. (ITRC)
+
+The largest healthcare data breach reported so far in 2026 hit DentaQuest, affecting 15 million people. (HealthExec)
+
+The biggest healthcare data breach of all time was the Change Healthcare incident in 2024, which impacted 190 million individuals. (HIPAA Journal)
+
+At least 61.6 million people had health data exposed or improperly disclosed in 2025, down 78.7% from 2024. (Healthcare Innovation)
+
+Hacking is the leading cause of healthcare cyber incidents. (HIPAA Journal)
+
+It takes an average of 3.69 months to report data breaches in healthcare, the shortest industry average. (Comparitech)
+
+Data breaches in education
+
+Education is an equally high-value target. Schools store large volumes of personal information that attackers are eager to access for various reasons, like selling it on the dark web or ransoming it for money.
+
+That risk now extends to the platforms schools use every day, which is why education cybersecurity has to cover vendors and classroom tools, not just school networks.
+
+Schools and universities are seeing more attacks, and bigger ones:
+
+Threat actors targeting education most often used malicious scripts (24%), followed by infostealers (16%), malware (13%), and ransomware (7%). (Huntress)
+
+The year’s biggest breach hit an education platform. An attack on Instructure, the company behind the Canvas learning platform, produced about 275 million victim notices, or 58% of all notices in the first half of 2026. (ITRC)
+
+Instructure confirmed that names, email addresses, student ID numbers, and messages between users were exposed. The threat group ShinyHunters claimed the stolen data came from nearly 9,000 schools worldwide. (BleepingComputer)
+
+Educational institutions have the longest reporting time, taking an average of 4.84 months to report data breaches. (Comparitech)
+
+Most data breaches in education (62%) come from external threat actors, and organized crime groups are behind 59% of those. (Verizon)
+
+Manufacturing data breaches
+
+Manufacturing has quickly become one of the industries attackers target most, and breaches in manufacturing hit operations hard. Because manufacturing processes are so interconnected, often involving highly specialized machinery with systems that rely on one another, even a minor disruption can snowball into major delays, financial losses, and reputational damage.
+
+Strong manufacturing cybersecurity starts with protecting the IT systems and endpoints that keep production running. Recent numbers show how quickly manufacturing has climbed the target list:
+
+Manufacturing made up about 17% of cyberattacks in 2025, nearly double its 9% share in 2024. (Huntress)
+
+Manufacturing breaches generated 74 million victim notices in the first half of 2026, up from 1.97 million in all of 2025. (ITRC)
+
+Data breaches in the industrial sector cost an average of $5.50 million. (IBM)
+
+Manufacturing accounts for 28% of denial-of-service (DoS) attacks. (Verizon)
+
+Financial services data breaches
+
+Financial information is a primary target for threat actors. Stolen bank logins, account details, and payment data can be sold on the dark web or used for fraud, which makes financial services cybersecurity a constant priority.
+
+Financial services saw more data compromises than any other industry, and the costs add up fast:
+
+Over half (51%) of banking and financial services organizations surveyed have had a major cyberattack, such as ransomware or a data breach. (Huntress)
+
+Financial services reported 387 data compromises in the first half of 2026, more than any other industry. (ITRC)
+
+Data breaches in financial services cost an average of $6.29 million, second only to healthcare. (IBM)
+
+Third-party vendors were involved in 34% of financial services breaches. (American Banker)
+
+The finance sector accounts for 35% of denial-of-service (DoS) attacks. (Verizon)
+
+State and local government data breaches
+
+State and local governments hold a lot of sensitive information, and strict compliance rules haven’t kept them safe from data breaches. Huntress data shows that government environments continue to be heavily targeted by infostealers and malicious scripts, even as defenses against other attack methods improve.
+
+Strong government cybersecurity has to account for both. Recent numbers show where governments are most exposed:
+
+Public administration organizations had 2,410 confirmed data breaches in the latest reporting period. Most (69%) were financially motivated, and a third (33%) involved espionage. (Verizon)
+
+Exploiting vulnerabilities was the most common way into government organizations, at 40% of breaches. (Verizon)
+
+State and local governments are the most likely to pay a ransom. Among those whose data was encrypted, 72% paid, compared with 48% across all sectors. (Sophos)
+
+In January 2026, the Illinois Department of Human Services disclosed that a privacy-setting error exposed data on about 705,000 people. (Security Affairs)
+
+That same month, Minnesota’s Department of Human Services notified about 304,000 people of a breach at one of its vendors. (GovInfoSecurity)
+
+Government agencies take an average of 4.13 months to report data breaches. (Comparitech)
+
+Types of data most commonly compromised
+
+Data breaches frequently expose personally identifiable information (PII), like names, addresses, Social Security numbers, and dates of birth, which are highly sought after for identity theft. Beyond individual information, corporate intellectual property and sensitive internal documents are often compromised, leading to major business disruption and competitive disadvantages.
+
+AI tools have opened another path for that data to leave the building. As the common causes above show, employees are already pasting sensitive work documents into personal AI accounts, where IT has no visibility.
+
+The latest numbers show which data attackers walk away with most often:
+
+Customer PII is the most commonly compromised type of data, showing up in 52% of breaches. (IBM)
+
+More than half (53%) of breached organizations said their sensitive data wasn’t encrypted, at rest or in transit, when the breach happened. (IBM)
+
+Source code is the most common type of data employees send to unapproved AI tools, followed by images and other structured data. (Verizon)
+
+Research and technical documents showed up in 3.2% of data loss prevention (DLP) policy violations involving unapproved AI tools. (Verizon)
+
+Internal company data, such as plans, reports, and emails, is the most compromised data type across industries. It appeared in 81% of manufacturing breaches, 65% of healthcare breaches, 64% of education breaches, and 53% of financial services breaches. (Verizon)
+
+Personal data appeared in 43% of financial services breaches, 41% of education breaches, and 37% of healthcare breaches. (Verizon)
+
+Credentials were compromised in about a quarter of breaches in manufacturing (26%), financial services (26%), and healthcare (25%). (Verizon)
+
+In June 2026, researchers found an unsecured database holding about 24 billion records, most of them stolen in earlier breaches and still circulating. (ITRC)
+
+Leading causes of data breaches: Attack vectors and breach types
+
+Bad actors use many different types of attack vectors, or methods of entry, to get access to systems. Exploiting unpatched vulnerabilities has overtaken stolen credentials as the most common way in, but attackers are also leaning harder on trusted tools and social engineering that’s harder to spot.
+
+The numbers below show how attackers are getting in and staying hidden:
+
+Abuse of legitimate remote monitoring and management (RMM) tools jumped 277% in 2025 and now accounts for 24% of all incidents Huntress observed. (Huntress)
+
+As attackers shifted to trusted tools, their use of traditional hacking tools dropped by 53%. (Huntress)
+
+ClickFix scams, which trick people into running malicious commands (often behind a fake CAPTCHA), made up 53.2% of all malware loader activity. (Huntress)
+
+Pretexting, where attackers manipulate people over live phone calls or texts, was the way in for 6% of breaches. (Verizon)
+
+In IBM’s research, phishing was the most common initial attack vector for the fourth year in a row, followed by supply chain compromises. (IBM)
+
+Breaches that started with voice phishing (vishing) or text phishing (smishing) cost the most, at an average of $5.29 million. (IBM)
+
+14 zero-day attacks were publicized in the first half of 2026, nearly matching the 17 recorded in all of 2025. (ITRC)
+
+Only 24% of breach notices in the first half of 2026 said how the attack happened, the lowest rate the ITRC has recorded. (ITRC)
+
+Data breach response statistics
+
+Data breach response matters almost as much as prevention. Attackers often move from first access to ransomware within hours, while many breaches go undetected for months.
+
+These stats show where response slows down and what helps organizations move faster:
+
+Over two in five (42%) organizations in regulated industries don’t monitor for threats 24/7, leaving nights and weekends open for attackers. Managed endpoint detection and response (EDR) backed by a security operations center (SOC) means someone’s watching around the clock. (Huntress)
+
+Most IT leaders (70%) feel very confident they’d pass a third-party security audit tomorrow, but only 22% say they’d need no extra prep time. (Huntress)
+
+The average time from initial access to ransomware activity increased from 17 hours in 2024 to 20 hours in 2025, as attackers traded speed for stealth. (Huntress)
+
+When a remote access trojan (RAT) was the way in, 25% of attacks escalated to ransomware within the same hour, and more than half did within 12 hours. (Huntress)
+
+Breaches take an average of 247 days to identify and contain. (IBM)
+
+Organizations that make extensive use of security AI and automation save an average of $1.93 million per breach and shorten the breach lifecycle by 65 days. (IBM)
+
+The median time to fully fix known exploited vulnerabilities rose to 43 days, and only 26% were fully fixed. (Verizon)
+
+On average, it takes organizations 4.1 months to report a data breach after ransomware attacks. (Comparitech)
+
+Data breach reporting periods averaged 3.9 months in states with specific reporting timeframes, compared to 4.2 months in states without the same regulations. (Comparitech)
+
+Each US state also has its own response and reporting laws that organizations must follow. (CISA)
+
+Once CISA finalizes its incident reporting rule under CIRCIA, covered critical infrastructure organizations will have to report major cyber incidents within 72 hours and ransom payments within 24 hours. As of October 2026, the rule wasn’t final yet. (CISA, Brandefense)
+
+Data breach trends for 2027
+
+While there are consistencies year over year when it comes to data breaches, like the human aspect of breaches and financial motivations, things also change.
+
+Heading into 2027, the biggest shifts involve AI, identity attacks, and the vendors and insiders organizations already trust. Here’s what’s changing:
+
+According to the Huntress Tragic Quadrant report, roughly 70% of the active intrusions caught by Huntress's SOC start with adversaries authenticating through VPN access. (Huntress)
+
+In 2025, 23.8% of driver abuse was traced back to one tool, Throttlestop/RWDriver. (Huntress)
+
+Four ransomware groups (Akira, Medusa, Qilin, and RansomHub) were behind more than half of all ransomware incidents Huntress saw in 2025, as attackers shifted their focus to data theft and extortion. (Huntress)
+
+Attackers are increasingly logging in rather than breaking in. Access policy and trust boundary violations made up 37.2% of identity-based threat activity, followed by mailbox manipulation and persistence at 19.0%. (Huntress)
+
+Security leaders worry more about AI than malicious insiders, with 45% concerned about AI-enhanced attacks and only 29% about insider threats. (Huntress)
+
+Malicious insider incidents jumped about sevenfold, with 21 events in the first half of 2026 compared with three in all of 2025. (ITRC)
+
+Almost a quarter (24%) of IT professionals rate cloud security breaches as one of the emerging threats they’re most concerned about. (Huntress)
+
+Financial gain (27%) and data theft (23%) are considered the most common motivations for threat actors. (Huntress)
+
+AI is involved in more than a quarter of malicious attacks, which is up 56% from the year before. (IBM)
+
+Ransomware showed up in 48% of breaches, up from 44%. (Verizon)
+
+Third parties were involved in 48% of breaches, up from 30%. (Verizon)
+
+Supply chain attacks produced 280.6 million victim notices in the first half of 2026, all from just 38 initial breaches that affected 206 organizations. (ITRC)
+
+Data loss prevention: How to protect against data breaches
+
+Most data breaches start with something preventable, like an unpatched system or sensitive data pasted somewhere it shouldn’t go.
+
+Use these steps as a checklist to protect your organization’s data from breaches and other cyberattacks:
+
+Set clear rules for AI use: Give employees an approved, company-managed AI tool, and spell out what data can and can’t go into it.
+
+Train employees on AI risks, too: Regular security awareness training should still cover phishing, social engineering, and reporting suspicious activity. Include safe AI use, like how to spot AI-generated phishing and deepfake voice or video impersonation.
+
+Lock down the AI tools you run: Limit what information chatbots and AI agents connected to company data can access, and test public-facing chatbots for prompt injection before launch.
+
+Patch fast: Prioritize internet-facing systems and edge devices, since they’re the easiest for attackers to find. Run regular audits, too, instead of saving them for compliance deadlines.
+
+Monitor around the clock with EDR: EDR solutions continuously monitor endpoint activity and catch threats that traditional antivirus can miss. That only works if someone’s paying attention, though. With managed EDR, SOC analysts review alerts and act on real threats, so your team isn’t sorting through them alone.
+
+Use passkeys and MFA: Passkeys move authentication off passwords people can forget, reuse, or get phished for, and onto the device itself. Where passkeys aren’t an option yet, require MFA everywhere.
+
+Implement least privilege, for people and AI: Follow the principle of least privilege so employees, service accounts, and AI agents can only reach the data and systems they need. Review access regularly, and revoke it when roles change, or people leave.
+
+Vet your vendors: Ask vendors how they protect your data, limit what they can access, and include them in your incident response plan.
+
+Have an incident response plan: Put an incident response plan in place before you need one. It should cover assessing damage, locking down and backing up accounts, handling data-theft extortion demands, and reporting through the right channels, such as the Internet Crime Complaint Center.
+
+Stop data breaches before they start
+
+The data breach statistics we’ve shared here show how frequently data breaches occur, why they happen, and where many organizations are falling short. While it can be scary to see the sheer number of breaches happening every year, there’s a lot organizations can do to help prevent them.
+
+Threats can seem overwhelming, but with our in-depth understanding of how threat actors think, we know what to look for. Huntress gives you fully managed EDR, backed by a 24/7 SOC of security experts ready to respond to threats. And as AI changes how attackers work, our security awareness training helps your team use AI safely and spot AI-powered scams.
+
+FAQ
+
+What’s the average cost of a data breach?
+
+The global average cost of a data breach hit a record $4.99 million in 2026. In the US, it’s $11.5 million, more than double the global average.
+
+Are most data breaches caused by human error?
+
+Not directly. People play a part in most breaches, through things like clicking a phishing link, reusing a password, or sending data to the wrong person. But IBM attributes just 23% of breaches directly to human error, compared with 55% to malicious attacks and 22% to IT failures.
+
+How many data breaches are there each year?
+
+US organizations reported 3,321 data compromises in 2025. The first half of 2026 alone saw 1,803, putting the year on pace for about 3,600, a new record.
+
+What are the odds of a data breach?
+
+High. In a Huntress survey, 93% of security leaders in regulated industries said they expect a cyberattack in the next 12 months, and 48% have already had a major one, like ransomware or a data breach.
+
+What is the #1 cause of data breaches?
+
+Exploiting unpatched vulnerabilities is now the most common way attackers get in, at 31% of breaches. It overtook stolen credentials for the first time. In IBM’s research, phishing is the most common starting point. Either way, people play a role in most breaches, which is why patching and training both matter.
+
+Can using AI tools cause a data breach?
+
+Yes. A quarter of workers say they’d paste a client contract into a personal AI account, where that data leaves the company’s control, and 74% couldn’t spot that a public-facing AI chatbot could be vulnerable to prompt injection.
+
+How long does it take to detect a data breach?
+
+On average, organizations take 247 days to identify and contain a breach. Breaches that last more than 200 days cost about $1.3 million more to resolve, which is why round-the-clock monitoring matters.",first-party,1,full
 2e1cd43bdcd4,2e1cd43bdcd4,2026-12-28 00:00 UTC,Vulnerabilities & Patching,Huntress,Huntress Blog,Vulnerability Management; Endpoint Security; Identity Security Posture Management; Network Security,Article,"Public ""Halo2Shell"" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers",https://www.huntress.com/blog/halo2shell-halopsa,"On December 28 at 00:03 UTC, Halo announced they had found and patched the original vulnerability with a validated fix, though they were keeping clients offline as they...","Acknowledgements: Special thanks to Rich Mozeleski, Sharon Martin, Josh Springthorpe, Jamie Levy, and Susannah Matt for their contributions to this investigation and write-up.
 
 Background
@@ -153,7 +1088,7 @@ Reverse shell helper
 
 powershell.exe -WindowStyle Hidden -EncodedCommand running as SYSTEM
 
-Command run through the reverse shell",first-party,4,full
+Command run through the reverse shell",first-party,5,full
 38dc5f6d1a64,38dc5f6d1a64,2026-12-23 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Network Security,Article,When the Plan Becomes Real: An MSP's Incident Response Playbook,https://www.huntress.com/blog/an-msp-incident-response-playbook,"Attackers know that offices run lean around the holidays and long weekends, which makes this stretch of the year a smart moment to dust off your plan","Most MSPs have an incident response plan somewhere, in a binder or a shared folder. Far fewer have put it to work at 2 a.m., when an alert lands and a client's business hangs on the next few decisions.
 
 The gap between having a plan and running one is where most damage gets done. Attackers know that offices run lean around the holidays and long weekends, which makes this stretch of the year a smart moment to dust off your plan. The same logic applies whenever your team is out of the office.
