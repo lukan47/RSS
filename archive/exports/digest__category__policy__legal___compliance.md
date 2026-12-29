@@ -1,4 +1,4 @@
-# CI Overwatch digest: 2026-12-29 22:52 PHT
+# CI Overwatch digest: 2026-12-30 05:09 PHT
 63 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
@@ -60,58 +60,6 @@ Follow me on Twitter: @securityaffairs and Facebook and Mastodon
 Pierluigi Paganini
 
 (SecurityAffairs – hacking, HAECHI VII operation)
-
-### [Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns](https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/)
-2026-12-28 · SecurityWeek · Microsoft Security
-Evidence: press · 2 sources · full text
-
-> Meta also makes smart glasses in partnership with Oakley
-
-A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.
-
-Meta said it fundamentally disagreed with the findings and would appeal. Meta Ray-Bans, smart glasses that were rolled out in 2021, have swiftly grown in popularity around the world, with more than 7 million of the AI-powered devices being sold last year. Meta also makes smart glasses in partnership with Oakley.
-
-In a written summary of its findings in the case brought by Dutch privacy and consumer groups, the Amsterdam court said that it is “sufficiently plausible that the glasses are also used to record others unnoticed and that the glasses can thereby lead to large-scale and structural unlawful infringement of personal privacy.”
-
-It added that the choice of some people to wear Meta glasses means that others must consider the possibility “that any normal-looking pair of glasses might be Meta glasses.” The court said that means “people can no longer be themselves without inhibition. The spontaneity that is central to protecting personal privacy is thereby struck at its core.”
-
-The ruling banned Meta from selling the glasses in the Netherlands and also ordered it not to “process or use recordings of individuals residing in the Netherlands for the purpose of training AI models.”
-
-If Meta fails to comply, it faces fines of 100,000 euros ($107,000) per day, starting Jan. 18, up to a maximum of 10 million euros ($10.7 million).
-
-Advertisement. Scroll to continue reading.
-
-Privacy groups welcome ruling, Meta disagrees
-
-Robbert Hoving, executive director at Offlimits, one of the groups that brought the case, called the ruling “fantastic news for all of us. The court makes it very clear that tech companies are not above the law.”
-
-In a reaction emailed to The Associated Press, Meta vowed to appeal, saying the court’s findings were “based on an incorrect assessment of how our products and privacy protections work.”
-
-It added that the glasses “were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations,” including the European Union’s General Data Protection Regulation.
-
-Meta, the company behind Facebook, WhatsApp and Instagram, says it encourages respect for privacy and advises customers on how to use the glasses responsibly.
-
-Meta sees glasses and other wearables as future of interacting with tech
-
-Meta’s CEO Mark Zuckerberg believes that wearables such as glasses will eventually replace smartphones as the primary way people interact with technology.
-
-At the company’s annual Connect conference in September, Meta unveiled updates to its smart glasses and virtual reality goggles, which let people control their interfaces using their voice, eyes and hand and finger movements.
-
-Smart glasses raise concerns not just in the Netherlands
-
-In October, Norway’s government proposed that the nation’s parliament enact a temporary ban on Meta’s glasses in places like healthcare facilities, or fitness centers with changing rooms and showers. A major focus for Norwegian authorities is spaces where children gather — such as schools, kindergartens, playgrounds and youth clubs.
-
-The government, however, noted that it was not proposing a total ban such as the one imposed by the Dutch court and said such devices should still be allowed in some places and for private use.
-
-The government also said it was considering exceptions to a ban for vulnerable groups, so that “socially beneficial uses” of smart glasses could be permitted in some circumstances.
-
-One high-profile attempt to rein in the use of AI glasses faltered in the home of Silicon Valley when California Gov. Gavin Newsom vetoed legislation that would have penalized the use of smart glasses to record people without their permission in places such as changing rooms, doctor’s offices and other spaces people generally consider private.
-
-Newsom wrote in a letter explaining his decision that the bill’s definition of a wearable recording device was too broad. He noted that the state already bars people from recording someone without their consent in spaces generally considered private.One Dutch retailer had already suspended sales
-
-Hans Anders, a prominent eyewear retailer in the Netherlands, suspended sales of the Ray-Ban Meta glasses earlier this year, well before Thursday’s ruling.
-
-“This decision follows the ongoing public and political debate surrounding smart glasses and the questions being raised about the conditions under which this technology can be used,” Hans Anders said in a statement.
 
 ### [Computer Crime Penalties: Maximum Prison Terms for Hacking by Country](https://databreaches.net/2026/12/27/computer-crime-penalties-maximum-prison-terms-for-hacking-by-country/)
 2026-12-27 · Databreaches.net
@@ -347,6 +295,10 @@ Evidence: press · 3 sources · no text
 
 ### [SOC 2 Trust Services Criteria: 2027 updates](https://news.google.com/rss/articles/CBMilwFBVV95cUxOclpiQU1KNU5lSl9TTjlyTkplcEg4aDVmeVAtampLYnlENU5Ed3BFZm5SZUdWZ2ZWdk5WMll0cDB0eGhmVGtVbDVJSjd1eGdBRGktTnNKU3QzM0JSQm8xY3hTWmpkd0xqZ0JyT29BdVVUVThud0NlTUdLSFJGbjRzNXlieDM5Mm5tazRqQUg3NUR4SzhHdkRv?oc=5)
 2026-12-22 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
+### [Chief Ethics and Compliance Officer Survey 2026](https://news.google.com/rss/articles/CBMigAFBVV95cUxOeU8wWmNMcElybGV6M2FlNk0wWFQxclh6WTNYMmZtNS1HWXBLckxKOEN2SkFrTkRpWmxQekFVa3V6RFp6MlM5QTdHeDF4cGVJZzk4eG91WVlPV1JUZHR5NXhxa29uc3Rfa21kd0NUMFd6cnBwVXRXeGZ6OXhDdno2RA?oc=5)
+2026-12-22 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
 ### [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/)
@@ -1541,10 +1493,6 @@ Read now: New Zealand Orders Review of Manage My Health Breach Affecting 100,000
 2026-12-11 · Dark Reading
 Evidence: press · single source · no text
 
-### [To the Point - FASB proposes guidance on transfers and lending of digital assets](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGRfTVNDd1h2UmxCQVZOanEyNmd4WlVwcHBuN0E5Q1dYLU5reTk4Z1pvQVpFWmJMbFdCRGpZbXhTaEp6QkJ4UDE3NEVZMjhIT3k2bG5LUDBwN3ZxRC1vREZCUmlIajdxUlJZaHRRZERSUXc4OWNoZDZkaHMyeWlucFQyRElyMTJLczE3VUI3T2ZIUHZzZThTUXkyZURqa2ZsR2JuaWpiUnpvNEhuXzQzRkpZd2YzWTNHaVZmNFE2eDBHUzZhMmhj?oc=5)
-2026-12-11 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
 ### [Turning Early Signals into Operational Resilience and Regulatory Readiness, Microsoft and AWS Outage Case Studies](https://www.catonetworks.com/blog/turning-early-signals-into-operational-resilience-and-regulatory-readiness-microsoft-and-aws-outage-case-studies/)
 2026-12-11 · Cato Networks Blog · Cato Networks
 Evidence: first-party · single source · full text
@@ -2506,6 +2454,10 @@ Nicholas DiCola, chief AI security and customers officer at Zero Networks, warne
 "I don't think organizations will be able to run out and replace all cryptography tomorrow. That doesn't mean they can't enact a plan to get there in the near future,” he said. “I think the rumor that AI had cracked RSA 2048 spawned this and rather than wait for that to happen, the NSA is trying to help organizations think about getting ahead of the issue."
 
 The timeline for PQC migration from the National Cyber Security Centre (NCSC) urges large organizations to have a migration plan ready by 2028 and to complete migration by 2035.
+
+### [Booz Allen Hamilton (NYSE:BAH) Jumps 12% as NSA Urges Swift Move to Post-Quantum Cryptography](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0c4TXhVbDBFNjBNT1Exd21PY0NIclVTcm9YZWNnSlR4TXdqR0tNU3NuZU52WEN1UllzX3V3eld2OGlLVURDQjZsbm1CUU5XN0REMkhycXM2b2wxRy12RExOSS0wMTd3Z18wT2w5ZjQzaGExYlcwaGVzUk9WQmNqYkVFV3dwSDl4NE9UYUVBNEh6TFZ3d3lGTDN3OUJuX04zZ2haak5WVWlvUXdGa0FpNGhHYm4taWUwdkJlbzVSU0tJM2s?oc=5)
+2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · 10 sources · no text
 
 ### [ARTEX is being used by attackers: What the FBI alert means for your Identity Security](https://www.silverfort.com/blog/artex-is-being-used-by-attackers-what-the-fbi-alert-means-for-your-identity-security/)
 2026-12-03 · Silverfort Blog

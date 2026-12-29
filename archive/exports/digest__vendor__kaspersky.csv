@@ -1,4 +1,95 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+bccb35d8411a,bccb35d8411a,2026-12-29 15:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Kaspersky Blog,AI Security; Vulnerability Management,Article,How to spot – and – stop an AOF cyberattack | Kaspersky official blog,https://www.kaspersky.com/blog/securing-against-autonomous-hacking-artex-cyberstrikeai-pentagi-2027/58966/,"What makes autonomous hackers dangerous In most of the reported attacks, AI doesn’t invent fundamentally new intrusion techniques, exploit zero-day vulnerabilities, or write...","Many companies are of late bracing for major business disruption: they’re making print copies of their most important documents, reviewing and expanding their cyber-insurance, and hiring incident-response specialists in advance. Meanwhile, those same responders are so swamped that some have stopped taking new clients and hiked their rates. And what’s behind all this? A wave of incidents led by AI agents known as autonomous offensive frameworks (AOFs). Between July and November, these incidents surged a hundredfold. No one has the full picture, but publicly reported incidents alone have affected thousands of organizations.
+
+The biggest risk with AI-powered hacking is that any organization is now more likely to come under attack in the first place. An attacker used to be able to target one or two companies at a time: exploring each victim’s network, and carrying out each step by hand. With AI, one person can oversee 20 to 30 attacks at once. “No one will notice us” and “Who would target us?” no longer hold up.
+
+How offensive AI frameworks operate
+
+Several competing AOFs emerged and caught on over the past year. Until recently, all of them were open source; modified versions are circulating now as well. On paper, they were all built to automate penetration testing, but they went straight into attackers’ arsenals. Attackers most often use ARTEX, CyberStrikeAI, Cairn, HexStrike, and PentAGI, but they all work in much the same way.
+
+The framework itself, or “harness”, runs on the attacker’s servers, and follows a standard agent loop: gather data, analyze and plan, act, check the result, then stop or loop back. For the “thinking” part, the AOF calls on whichever large language model (LLM) is specified in its settings. Some attackers run open-source models locally. Others use cloud models – resorting to disguises when they need to convince the model that their activity is legitimate. The model gets the full toolkit of developers, administrators, and penetration testers: from ssh, curl, and Python, to mimikatz, BloodHound, and Tiny Shell. The model can also write and run its own scripts and code.
+
+Preloaded skills cover common scenarios for every stage of a cyberattack, from initial reconnaissance and phishing to lateral movement, persistence, and extraction of valuable data. The operator doesn’t need to have deep technical knowledge. All the operator has to do is set a general direction, provide some starting information (such as an employee’s credentials, if available, or the names of a few servers), and leave the agent to work for several hours. Using its loop and skills, the AOF will try various attack paths on its own, piece together what it finds, and decide how to push the intrusion further. In short, it keeps going until it reaches its goal.
+
+What an AI-powered attack looks like from the victim’s perspective
+
+AI tools usually don’t run anywhere in the targeted company’s infrastructure, so the intruder’s activity looks much like a conventional, human-operated attack. External servers launch login attempts, scan accessible assets, bruteforce passwords, and try to exploit known vulnerabilities. Once an attempt succeeds, internal reconnaissance tools run, privileges are escalated, and the rest of the ATT&CK matrix follows. The key difference is the speed and volume of these otherwise ordinary events – plus the autonomous attacker’s persistence.
+
+What makes autonomous hackers dangerous
+
+In most of the reported attacks, AI doesn’t invent fundamentally new intrusion techniques, exploit zero-day vulnerabilities, or write sophisticated malware. Here’s what makes it dangerous:
+
+The high speed of the attacks
+
+The huge volume of security-related events AI can generate, such as login attempts
+
+The range of tactics it can try, its ability to adapt, and its persistence in pursuing a goal
+
+The ability to attack many victims in parallel: AOFs are cheap to run and demand little of their human operators
+
+Depending on how the network is set up and how the agent is configured, multiple stages of an attack can take just minutes. In one incident Kaspersky experts investigated, attackers used the CyberStrikeAI framework to access databases, compromise additional hosts, and harvest credentials — all in under 40 minutes. In the fastest publicly known cases, the initial compromise took just four minutes in one attack, while in another only 12 minutes passed between initial access and data exfiltration.
+
+At that speed, the number of events inevitably climbs. Agents can try hundreds of SQL injection variants or thousands of account logins in parallel, leaving tens if not hundreds of thousands of security events in the logs.
+
+Sometimes sheer quantity becomes quality: by chaining together a long series of minor vulnerabilities and misconfigurations, an agent fully compromises its target. In publicly reported cases, agents pulled access tokens from little-known partner portals and publicly available archived copies of victims’ websites. They also wrote malicious pull requests for tools that victims used internally and had previously released as open source.
+
+An agent can also do things human attackers rarely have the time or patience for: dig through the code of homegrown systems, find a vulnerability in some obscure piece of legacy hardware, or methodically attack abandoned or test servers. Most attacks hit several environments at once – such as a victim’s AWS infrastructure and its office computers.
+
+Even when the victim’s defenses respond well – blocking some attacks and escalating others to a human SOC analyst – the AOF doesn’t stop; it adapts. If one of its tools gets blocked, the agent swaps in a script written around what it already knows about the infrastructure; if defenders block the attacker’s IP addresses, the agent comes back through another proxy. Where human attackers take hours or days to adjust to the defenders’ moves, an agent does it in minutes. If suspicious activity isn’t triaged by a human for several hours, the whole intrusion may be over with the data stolen by then.
+
+With so many attack variations, detection based on static indicators of compromise (IoCs) gets much harder, since an agent can quickly switch scripts, IP addresses, and other tools and resources. Parallelism lets attackers try several strategies against any single organization, and target many companies at once. As a result, time, cost, and attacker attention no longer act as constraints.
+
+When AI attacks fail
+
+Estimates vary, but between 50% and 90% of attacks that use these frameworks fail to achieve their objective. Sometimes the network is protected well enough that the first attempts fail, and the operator decides the tokens would be better spent on a softer target. Sometimes the language model “hallucinates” and reports successes that never happened. Sometimes the agent seems to get results, but they turn out to be useless. In one case, the attacker stole more than 300 certificates, but only three were valid.
+
+What matters is that the agent is almost always noisy and leaves traces that make it easy to spot, such as creating accounts named “pwned”.
+
+How to defend against AOF attacks
+
+Autonomous “AI hackers” raise the bar for security hygiene, and force organizations to rethink incident response. Here are the main points to consider when updating your defenses:
+
+Expose fewer systems to the internet.
+
+Put internal tools, admin consoles, CI/CD, backup and virtualization management systems behind zero-trust network access (ZTNA), or move them to a separate subnet accessible only through a dedicated VPN. Require phishing-resistant MFA for access to these network segments.
+
+Apply the principle of least privilege.
+
+Beyond traditional passwords and employee accounts, apply the principle of least privilege to service accounts, API keys, and machine identities in general. Limit what every account can do, and where they can be used from.
+
+Search for secrets more thoroughly.
+
+Go beyond repositories and container images: search the file systems on employees’ computers, corporate chats, and any other communication channels. Be sure to rotate every secret you find in any of these places.
+
+Limit application permissions.
+
+Assume that all public-facing applications will one day be compromised, and implement segmentation to isolate them all from your identity infrastructure and administration systems. Restrict all applications’ permissions on their host servers and, where possible, block those servers ability to use administrative protocols and services. Examples:
+
+Prevent DBMS accounts from running OS commands or writing files
+
+Prevent web-server and DBMS processes from launching shells
+
+Allow outbound traffic only to approved addresses
+
+Deploy endpoint detection and response (EDR) solutions everywhere – including all servers – and enable automated response.
+
+Automate incident containment with pre-approved playbooks. When correlated, high-confidence alerts fire, isolate hosts and block accounts immediately. When you cut off the attacker’s network access, terminate their sessions and revoke their tokens at the same time.
+
+Respond to incidents and clean up thoroughly.
+
+For every incident, run an in-depth threat hunt and make sure the attacker has been fully evicted. Before reconnecting systems to the network, rotate every secret the attacker could even theoretically have reached, including signing keys, session keys, and application secrets. Find and eliminate the initial access vector, along with any persistence mechanisms established later.
+
+Limit the business functions attackers can access.
+
+This means limiting the rate of API requests, capping the number of recipients, and setting thresholds for bulk data exports, account creation, and privilege changes. Make error messages in business applications less detailed so agents can’t use them to fine-tune their next attempts.
+
+Make wide use of behavioral detection.
+
+Agents give themselves away mainly through anomalous behavior and pace – not specific attack tools. Profile every important account – including its typical sign-in addresses and locations, data volumes, and external data recipients. Use these profiles to build detection rules that flag sign-ins from new sources, spikes in admin activity, mass data reads, and connections to new external services. Correlate identity, cloud service, host and network activity logs so you can investigate the chain of events as a single incident.
+
+Plant decoys (honeypots and honeytokens).
+
+Agents eagerly try any promising credentials and services they find, so decoy-based detection works very well against them.",first-party,1,full
 52a109819881,52a109819881,2026-12-28 20:29 UTC,General Security News,Kaspersky,Kaspersky Blog,AI Security; Mobile Security; Data Security Posture Management,Article,End-to-end encryption and homomorphic encryption for AI chats | Kaspersky official blog,https://www.kaspersky.com/blog/homomorphic-encryption-for-ai-chatbots/58955/,The math behind the encryption guarantees that only the people taking part in a conversation can decrypt it,"People routinely share some of their most personal information with AI – from photos of a rash in a rather private spot to their financial records. It’s easy to see why. Chatting with a bot feels a lot like messaging a virtual personal assistant. The trouble is – it gives you a completely false sense of privacy.
 
 The privacy problem in the age of AI
@@ -2881,48 +2972,3 @@ If you’re using ready-made solutions for your IoT device, scan the downloaded 
 If you don’t have the skills to review the code, you can ask AI to look for security issues as an extra check. But it can still miss a well-hidden malicious payload, or even fall for malicious agent instructions secretly planted in the repository’s files.
 
 Monitor the device after modifying it. Start by recording its original state: traffic volume and the domains it contacts, temperature, and interface speed. You can assess network traffic through your router’s statistics panel or with Pi-hole. After the modification, watch for increased traffic (especially outgoing) and also suspicious activity at night when no one is using the device. Other warning signs include overheating, slowdowns, and unfamiliar applications. Where possible, check processor load and memory usage to make sure the gadget is behaving normally after the changes. And repeat these checks after each manufacturer update, which may turn back on whatever you disabled.",first-party,1,full
-d7f0675212f2,d7f0675212f2,2026-12-08 13:19 UTC,General Security News,Kaspersky,Kaspersky Blog,AI Security; Network Security; Cloud Risk Management; Endpoint Security,Article,Cybersecurity trends 2027: what large businesses need to know,https://www.kaspersky.com/blog/cybersecurity-trends-2027/58871/,"The key threats include: (i) attacks that exploit AI system vulnerabilities, and (ii) unauthorized access to, and leaks of, corporate data","What enterprise cybersecurity trends should you factor in when planning your security strategy and budget for 2027? A new Kaspersky report tackles that question. Drawing on research we conducted in 2026, our experts have identified five key trends that will shape the industry throughout the year ahead. Below, we look at each one, and explain what they mean for businesses.
-
-Cybersecurity becomes a strategic priority
-
-In 2027 it will be especially important for company management to involve security professionals when adopting new technologies. That way, security requirements and related costs are factored in at the planning stage, so teams don’t have to revisit decisions later because of risks nobody accounted for. SOC expertise would be especially valuable in cases like these:
-
-Migrating infrastructure to the cloud. It pays to assess in advance how such a move would affect the storage, protection, and access management of corporate data.
-
-Adopting AI tools. It’s important to determine what data new systems would be able to access, and how they’d process and transfer that data.
-
-Acquisitions or vendor onboarding. The security team should help assess the risks that come with granting third-party users and systems access to corporate infrastructure.
-
-Businesses move to integrated cybersecurity management
-
-Companies will keep moving away from fragmented cybersecurity tools toward integrated platforms. Experience shows that effectively protecting large-scale infrastructure without integrated platforms is nearly impossible.
-
-Firewalls, cloud security solutions, endpoint protection, and network traffic analysis tools all collect and classify data differently, and each needs its own configuration and extra integrations. As a result, security professionals managing a company’s cybersecurity have to manually cross-reference data from each standalone product.
-
-An integrated platform lets security teams coordinate their actions, merge data from different systems, and monitor threats centrally – while specialized tools stay in place to protect individual infrastructure components. For example, Kaspersky Next XDR Expert combines EPP, EDR, XDR, and SIEM capabilities for maximum visibility and faster threat detection.
-
-Investments focus on expertise, technology, and resilience
-
-Corporate cybersecurity spending will keep growing. A major driver is the adoption of AI and automation, which calls for additional security controls. Investment is also being increased to cover cloud migration, growing volumes of confidential data, and the cost of recovering from cyber-incidents.
-
-Organizations will spend the extra investment on hiring more security professionals, deploying technologies to protect data, networks, and cloud infrastructure, and improving threat detection and incident response systems. Organizations will also pay particular attention to employee training and to making their infrastructure more resilient to cyberattacks.
-
-AI becomes a serious cybersecurity threat
-
-AI-related risks will keep emerging no matter how a company adopts the technology: through cloud services, on-premises models, or in-house solutions. The key threats include: (i) attacks that exploit AI system vulnerabilities, and (ii) unauthorized access to, and leaks of, corporate data.
-
-Shadow AI compounds the problem: these are tools the security team hasn’t approved. Employees may access these tools through personal accounts – including free ones – moving confidential data outside the organization’s controlled perimeter.
-
-AI governance: from adoption to control
-
-In 2027, control over AI use will become especially important for large companies. Businesses will need to draw up a list of approved AI tools, and set rules for how those tools handle corporate data. Enforcing these rules will require technical restrictions, monitoring of AI service usage, and additional staff training.
-
-Before developing new rules, it’s important to find out which AI tools the company already uses and for what tasks. Kaspersky experts say that’s where building an AI oversight program should start.
-
-“The first step is always observability and taking an inventory of the AI tasks and workloads in the company, which becomes the base for the subsequent decision: what to allow, what to restrict, and how to enforce it. Both traditional and emerging AI-specific cybersecurity solutions are relevant when you need to support such an AI transformation in a safe way.”
-
-Vladislav Tushkanov, Group Manager at the Kaspersky AI Technology Research Center
-
-What large businesses should prepare for in 2027
-
-In the coming year, companies will need to focus on integrating security solutions, developing their security teams, and controlling AI use. To learn more about these and other corporate cybersecurity trends, read the full report: Five cybersecurity trends shaping enterprises in 2027.",first-party,1,full

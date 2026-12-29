@@ -1,11 +1,463 @@
-# CI Overwatch digest: 2026-12-29 22:52 PHT
-427 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-30 05:09 PHT
+428 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Attacks, Breaches & Threat Intel (427)
+## Attacks, Breaches & Threat Intel (428)
 ### [(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)
 2027-02-09 · Dark Reading
 Evidence: press · single source · no text
+
+### [6 Things That Help Stop Today’s Fastest Attacks, Our New Year’s Gift to You](https://arcticwolf.com/resources/blog/6-things-that-help-stop-todays-fastest-attacks-our-new-years-gift-to-you/)
+2026-12-29 · Arctic Wolf Blog · Arctic Wolf
+Evidence: first-party · single source · full text
+
+> This is a preview of what we found: The Key Findings Close to one in four organizations studied faced a serious attack in a single month
+
+The recent rise in cyberattacks is hard to ignore. In December, the Financial Times reported that Marsh, the world’s largest insurance broker, received 141 U.S. cyber insurance claims in a single week, compared with a weekly average of just 13 last year. That’s a staggering increase, and it raises an important question: What separates organizations that successfully stop attacks from those that suffer costly outcomes?
+
+To find out, Arctic Wolf® studied serious attacks across a significant cross-section of the organizations we protect in the U.S., using outcomes verified by our analysts and customers to understand what separated attacks stopped before causing harm from those that resulted in costly incidents.
+
+This is a preview of what we found:
+
+The Key Findings
+
+Close to one in four organizations studied faced a serious attack in a single month. These weren’t routine alerts. Each was a confirmed attack on its way to a data breach, ransomware, or a fraudulent payment.
+
+Arctic Wolf’s intervention was estimated to reduce the risk of costly outcomes by 91% across the attacks studied.
+
+The attacks that got through had a lot in common. Close to nine in 10 started with a compromised identity, not a compromised laptop.
+
+How Today’s Most Damaging Attacks Unfold
+
+The attacks that resulted in costly outcomes rarely relied on sophisticated exploits. Instead, attackers used compromised identities to gain access, often bypassing multi-factor authentication (MFA) without needing to defeat it directly.
+
+The most common technique was session theft. The attacker steals a user’s live session through a fake login page, then replays it, so MFA never comes up again. Device-code phishing came a close second. The attacker tricks a user into entering a code on Microsoft’s real login page. AI makes both techniques easier to scale, allowing attackers to create convincing, personalized messages with less effort.
+
+Speed made these attacks costly. In more than four in 10 incidents, the attacker reached email or files, or set up a way back in, before anyone could contain them. In one near miss we stopped, the attacker changed the account’s MFA 18 seconds after the phishing click. Most security teams can’t work inside a window that small.
+
+The attackers also planned to return. They registered their own devices, added their own MFA methods, and created hidden inbox rules to cover their tracks. In about a quarter of cases, the attacker kept access after a password reset, because the reset didn’t touch the device, the MFA method, or the rule they’d left behind.
+
+The Six Things You Should Do
+
+Our findings reinforce an important lesson: preventing costly outcomes requires more than detecting threats. It requires the right controls, the expertise to recognize attacks, and the ability to respond before attackers cause harm. Here are six practical steps organizations can take to strengthen their defenses.
+
+1. Make Stolen Sessions Useless
+
+Move administrators and high-risk users to phishing-resistant MFA, such as passkeys, FIDO2 security keys, or Windows Hello for Business. Require a managed device for access to email and files. Session theft was the most common entry method, affecting close to half of the organizations that experienced a costly outcome. Traditional MFA alone may not prevent session theft, because the attacker can reuse a session after the legitimate user has already authenticated.
+
+2. Block Device-Code Sign-Ins
+
+Use conditional access, the rules that decide who can sign in and how, to switch off this sign-in flow for everyone except the few who need it, such as conference-room devices. Device-code phishing played a part in about one in four organizations that had a costly outcome. The user types the code into a genuine Microsoft page, so nothing looks wrong to them.
+
+3. Lock Down Device and MFA Registration
+
+Require a second check before anyone can register a new device or add an MFA method, and alert on suspicious logins. Close to three in 10 organizations that had a costly outcome saw the attacker register a rogue device. That’s how an attacker turns a single stolen session into lasting, trusted access.
+
+4. Authorize Containment in Advance
+
+Pre-authorize your security provider to disable accounts and isolate machines the moment an attack is confirmed, and keep your escalation contacts current, including out of hours. Even the fastest detection provides limited protection if containment is delayed by approvals or unclear responsibilities. Some of our fastest saves worked because containment was already authorized. In one case, we isolated a domain administrator’s machine in a matter of minutes after detecting early signs of a ransomware attack.
+
+5. Treat the Endpoint Separately
+
+Run endpoint protection in block mode, not detect-only, with tamper protection turned on. About one in 11 costly outcomes involved an endpoint control that was misconfigured or failed. We saw tools left in detect-only mode, attackers adding exclusions to hide from antivirus, and unapproved remote-access software giving attackers a foothold.
+
+6. Add Email and Payment Guardrails
+
+Block automatic forwarding to external addresses, alert on the creation of evasive inbox rules, and verify any change to payment details with a phone call to a known number. Pair these controls with security awareness training. Business email compromise (BEC) moves fast once it’s under way, and the gap between an attacker reading a mailbox and a fraudulent payment going out can be very short.
+
+Those six steps do the most to stop an attack before it causes harm.
+
+One more step matters if an attack does get through: evict the attacker fully.
+
+A password reset isn’t enough. When the attacker compromises an account, revoke all sessions and tokens. Remove any unrecognized devices, MFA methods, inbox and forwarding rules, and app consents. Then confirm the attacker hasn’t come back. When the attacker compromises a machine, re-image the device from a known good build, preserving logs and taking a snapshot of evidence for investigators.
+
+Among organizations where attackers had already set up a way back in, those that did a full eviction were less likely to have a costly outcome later than those that stopped at a reset.
+
+More to come in the new year
+
+We’ll share more findings from this research in the new year. Until then, consider putting one of these six recommendations into practice before the new year.
+
+Want help getting there? Talk to our team about strengthening your defenses:
+
+Findings are based on organizations protected by Arctic Wolf® in one region, over a recent month of resolved security incidents. Results may differ based on attacker behavior, customer environments, and broader market and regulatory developments. The estimated impact of the recommended measures comes from case-by-case review of incident records, not a controlled study. This blog is provided for informational purposes only and reflects the author’s views as of the publication date and contains forward-looking statements and opinions about technology trends. It reflects general industry perspectives and practices and is not intended to represent a guarantee, assurance, or measure of performance.
+
+### [Google Working to Identify Hacker Who Stole Gemini AI Code](https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/)
+2026-12-29 · SecurityWeek
+Evidence: press · single source · full text
+
+> “To counter these attack campaigns, we combine automated detection, anti-distillation sampling, and rapid account enforcement with the layered controls of Google’s Secure AI...
+
+Google on Tuesday disclosed an intrusion in which a threat actor stole code for two of its Gemini AI models.
+
+The breach occurred on December 24 and 25 and affected a standalone cloud environment. The affected environment is used for testing and hosts Gemini models.
+
+The tech giant has blamed a “vulnerability involving an employee credential”, without explaining the flaw or how the credential came into play.
+
+The compromised code belongs to the widely available Gemini 4 Hydrogen and Gemini 4 Carbon models.
+
+Google said the hacker’s access has been blocked and to date it has found nothing to suggest the models were altered. The company also noted it has found no evidence that an insider was involved or that customer, user, or training data was accessed.
+
+“We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings,” Google representatives said in a blog post. “Our products and operations continue to operate normally. We are working with law enforcement to investigate the incident and identify the attacker.”
+
+Advertisement. Scroll to continue reading.
+
+Parent company Alphabet reported the incident to the SEC in an 8-K under the heading for material cybersecurity incidents, but the filing provides no information on financial impact.
+
+Google’s disclosure does not say how much code was taken, whether it included model weights, or who was behind the attack.
+
+The incident comes amid wider interest in AI model code, with Google and others in the sector having faced multiple attempts to obtain or distill code.
+
+“To counter these attack campaigns, we combine automated detection, anti-distillation sampling, and rapid account enforcement with the layered controls of Google’s Secure AI Framework (SAIF),” Google said.
+
+News of the breach comes days after French company Mistral AI confirmed that a hacker accessed some Vibe sandboxes in November, possibly compromising customer code and uploaded files.
+
+### [Wyoming declares state of emergency after flood of cyberattacks](https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/)
+2026-12-29 · Bleeping Computer
+Evidence: press · 2 sources · full text
+
+> In a press conference yesterday, state officials confirmed that personal information of state employees and citizens was stolen in an attack on Christmas Day exploiting web...
+
+The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month.
+
+In a press conference yesterday, state officials confirmed that personal information of state employees and citizens was stolen in an attack on Christmas Day exploiting web server and application flaws. A similar attack caused IT system outages on December 20.
+
+On December 8, software vendor CGI took systems offline after detecting suspicious activity at its data center, disrupting Wyoming’s financial systems.
+
+The next day, cybersecurity company CrowdStrike informed Wyoming’s Department of Enterprise Technology Systems (ETS) of a mass exploitation event affecting state servers.
+
+Wyoming Governor Mark Gordon's executive order authorizes the mobilization of the Wyoming National Guard and directs state agencies to coordinate with federal partners and pursue available recovery funding.
+
+It also mandates a comprehensive security assessment of the state's entire technology infrastructure to identify and remediate vulnerabilities.
+
+During the press conference, officials said that "earlier this month, a coordinated series of cyber incident, cyber incidences, and vendor linked disruptions impacted public sector infrastructure across more than 25 states."
+
+Governor Mark Gordon confirmed that "some personal information has been taken." ETS director Jeff Clines advised "members of the public to remain vigilant against potential phishing attempts and to monitor their accounts for unusual activity."
+
+According to the state’s ETS portal, the list of impacted services includes the Governor’s Office website, business registration and filing portals, healthcare applications, workforce services, and shared state login and identity services.
+
+Clines said that some agency applications and public facing portals were taken offline out of an abundance of caution. "Just because a website is offline does not indicate that it was compromised," the ETS director said.
+
+Despite the disruption and IT outages, statutory filing deadlines remain in effect, with alternative submission procedures made available.
+
+Impacted applications are being rebuilt on clean infrastructure, a process that takes time to complete, to ensure that attackers can no longer connect to the government systems.
+
+"Additionally, before returning online, each service must undergo a comprehensive security evaluation, vulnerability remediation, and credential reset," Clines explained.
+
+More than 30 state agencies, departments, boards, and services are listed as undergoing security evaluations or remediation.
+
+ETS states that it is coordinating its response with the Cybersecurity and Infrastructure Security Agency (CISA) and the Wyoming National Guard.
+
+According to Clines, some of the attacks targeting the state’s systems during the December 20 and 25 waves were assisted by AI tools, as shown by their sophistication and speed.
+
+Given that data theft was confirmed at yesterday’s press conference, Wyoming residents are advised to monitor their financial accounts, watch for phishing attempts, change reused passwords, and enable multi-factor authentication (MFA) where possible.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Czech government shuts down IT systems to contain cyberattack
+
+Japan suspends some online services after My Number Portal breach
+
+Financial services giant Voya discloses data breach affecting advisors
+
+Vodafone data breach exposes banking details of some UK customers
+
+USPS confirms cyberattack after 'The Cabal' claims data theft
+
+### [Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html)
+2026-12-29 · The Hacker News
+Evidence: press · 2 sources · full text
+
+> Google also stressed that it found no evidence that the threat actor accessed other models, including its unreleased, next-generation offerings
+
+Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.
+
+The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models.
+
+"The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models - Gemini 4 Hydrogen and Gemini 4 Carbon," Heather Adkins, vice president of security engineering at Google, and Chris Betz, chief information security officer at Google Cloud, said.
+
+The company said it has since blocked the attacker's access to the testing environment, adding there are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. It did not disclose the precise nature of the flaw.
+
+Google also stressed that it found no evidence that the threat actor accessed other models, including its unreleased, next-generation offerings. The company is working with law enforcement to investigate the breach further.
+
+The incident, it added, is part of a broader number of attempts to access, distill, or exfiltrate code of artificial intelligence (AI) models from Google and other AI companies.
+
+Google said it makes use of automated detection, anti-distillation sampling, and rapid account enforcement, along with the layered controls of Google's Secure AI Framework (SAIF), to tackle these threats.
+
+"Countering fast-moving adversaries targeting leading AI companies requires collective defense," Adkins and Betz said. "We'll keep doing our part by sharing threat intelligence, coordinating with partners, restricting misuse, strengthening our defenses, and helping to raise the bar across the industry."
+
+### [How to spot – and – stop an AOF cyberattack | Kaspersky official blog](https://www.kaspersky.com/blog/securing-against-autonomous-hacking-artex-cyberstrikeai-pentagi-2027/58966/)
+2026-12-29 · Kaspersky Blog · Kaspersky
+Evidence: first-party · single source · full text
+
+> What makes autonomous hackers dangerous In most of the reported attacks, AI doesn’t invent fundamentally new intrusion techniques, exploit zero-day vulnerabilities, or write...
+
+Many companies are of late bracing for major business disruption: they’re making print copies of their most important documents, reviewing and expanding their cyber-insurance, and hiring incident-response specialists in advance. Meanwhile, those same responders are so swamped that some have stopped taking new clients and hiked their rates. And what’s behind all this? A wave of incidents led by AI agents known as autonomous offensive frameworks (AOFs). Between July and November, these incidents surged a hundredfold. No one has the full picture, but publicly reported incidents alone have affected thousands of organizations.
+
+The biggest risk with AI-powered hacking is that any organization is now more likely to come under attack in the first place. An attacker used to be able to target one or two companies at a time: exploring each victim’s network, and carrying out each step by hand. With AI, one person can oversee 20 to 30 attacks at once. “No one will notice us” and “Who would target us?” no longer hold up.
+
+How offensive AI frameworks operate
+
+Several competing AOFs emerged and caught on over the past year. Until recently, all of them were open source; modified versions are circulating now as well. On paper, they were all built to automate penetration testing, but they went straight into attackers’ arsenals. Attackers most often use ARTEX, CyberStrikeAI, Cairn, HexStrike, and PentAGI, but they all work in much the same way.
+
+The framework itself, or “harness”, runs on the attacker’s servers, and follows a standard agent loop: gather data, analyze and plan, act, check the result, then stop or loop back. For the “thinking” part, the AOF calls on whichever large language model (LLM) is specified in its settings. Some attackers run open-source models locally. Others use cloud models – resorting to disguises when they need to convince the model that their activity is legitimate. The model gets the full toolkit of developers, administrators, and penetration testers: from ssh, curl, and Python, to mimikatz, BloodHound, and Tiny Shell. The model can also write and run its own scripts and code.
+
+Preloaded skills cover common scenarios for every stage of a cyberattack, from initial reconnaissance and phishing to lateral movement, persistence, and extraction of valuable data. The operator doesn’t need to have deep technical knowledge. All the operator has to do is set a general direction, provide some starting information (such as an employee’s credentials, if available, or the names of a few servers), and leave the agent to work for several hours. Using its loop and skills, the AOF will try various attack paths on its own, piece together what it finds, and decide how to push the intrusion further. In short, it keeps going until it reaches its goal.
+
+What an AI-powered attack looks like from the victim’s perspective
+
+AI tools usually don’t run anywhere in the targeted company’s infrastructure, so the intruder’s activity looks much like a conventional, human-operated attack. External servers launch login attempts, scan accessible assets, bruteforce passwords, and try to exploit known vulnerabilities. Once an attempt succeeds, internal reconnaissance tools run, privileges are escalated, and the rest of the ATT&CK matrix follows. The key difference is the speed and volume of these otherwise ordinary events – plus the autonomous attacker’s persistence.
+
+What makes autonomous hackers dangerous
+
+In most of the reported attacks, AI doesn’t invent fundamentally new intrusion techniques, exploit zero-day vulnerabilities, or write sophisticated malware. Here’s what makes it dangerous:
+
+The high speed of the attacks
+
+The huge volume of security-related events AI can generate, such as login attempts
+
+The range of tactics it can try, its ability to adapt, and its persistence in pursuing a goal
+
+The ability to attack many victims in parallel: AOFs are cheap to run and demand little of their human operators
+
+Depending on how the network is set up and how the agent is configured, multiple stages of an attack can take just minutes. In one incident Kaspersky experts investigated, attackers used the CyberStrikeAI framework to access databases, compromise additional hosts, and harvest credentials — all in under 40 minutes. In the fastest publicly known cases, the initial compromise took just four minutes in one attack, while in another only 12 minutes passed between initial access and data exfiltration.
+
+At that speed, the number of events inevitably climbs. Agents can try hundreds of SQL injection variants or thousands of account logins in parallel, leaving tens if not hundreds of thousands of security events in the logs.
+
+Sometimes sheer quantity becomes quality: by chaining together a long series of minor vulnerabilities and misconfigurations, an agent fully compromises its target. In publicly reported cases, agents pulled access tokens from little-known partner portals and publicly available archived copies of victims’ websites. They also wrote malicious pull requests for tools that victims used internally and had previously released as open source.
+
+An agent can also do things human attackers rarely have the time or patience for: dig through the code of homegrown systems, find a vulnerability in some obscure piece of legacy hardware, or methodically attack abandoned or test servers. Most attacks hit several environments at once – such as a victim’s AWS infrastructure and its office computers.
+
+Even when the victim’s defenses respond well – blocking some attacks and escalating others to a human SOC analyst – the AOF doesn’t stop; it adapts. If one of its tools gets blocked, the agent swaps in a script written around what it already knows about the infrastructure; if defenders block the attacker’s IP addresses, the agent comes back through another proxy. Where human attackers take hours or days to adjust to the defenders’ moves, an agent does it in minutes. If suspicious activity isn’t triaged by a human for several hours, the whole intrusion may be over with the data stolen by then.
+
+With so many attack variations, detection based on static indicators of compromise (IoCs) gets much harder, since an agent can quickly switch scripts, IP addresses, and other tools and resources. Parallelism lets attackers try several strategies against any single organization, and target many companies at once. As a result, time, cost, and attacker attention no longer act as constraints.
+
+When AI attacks fail
+
+Estimates vary, but between 50% and 90% of attacks that use these frameworks fail to achieve their objective. Sometimes the network is protected well enough that the first attempts fail, and the operator decides the tokens would be better spent on a softer target. Sometimes the language model “hallucinates” and reports successes that never happened. Sometimes the agent seems to get results, but they turn out to be useless. In one case, the attacker stole more than 300 certificates, but only three were valid.
+
+What matters is that the agent is almost always noisy and leaves traces that make it easy to spot, such as creating accounts named “pwned”.
+
+How to defend against AOF attacks
+
+Autonomous “AI hackers” raise the bar for security hygiene, and force organizations to rethink incident response. Here are the main points to consider when updating your defenses:
+
+Expose fewer systems to the internet.
+
+Put internal tools, admin consoles, CI/CD, backup and virtualization management systems behind zero-trust network access (ZTNA), or move them to a separate subnet accessible only through a dedicated VPN. Require phishing-resistant MFA for access to these network segments.
+
+Apply the principle of least privilege.
+
+Beyond traditional passwords and employee accounts, apply the principle of least privilege to service accounts, API keys, and machine identities in general. Limit what every account can do, and where they can be used from.
+
+Search for secrets more thoroughly.
+
+Go beyond repositories and container images: search the file systems on employees’ computers, corporate chats, and any other communication channels. Be sure to rotate every secret you find in any of these places.
+
+Limit application permissions.
+
+Assume that all public-facing applications will one day be compromised, and implement segmentation to isolate them all from your identity infrastructure and administration systems. Restrict all applications’ permissions on their host servers and, where possible, block those servers ability to use administrative protocols and services. Examples:
+
+Prevent DBMS accounts from running OS commands or writing files
+
+Prevent web-server and DBMS processes from launching shells
+
+Allow outbound traffic only to approved addresses
+
+Deploy endpoint detection and response (EDR) solutions everywhere – including all servers – and enable automated response.
+
+Automate incident containment with pre-approved playbooks. When correlated, high-confidence alerts fire, isolate hosts and block accounts immediately. When you cut off the attacker’s network access, terminate their sessions and revoke their tokens at the same time.
+
+Respond to incidents and clean up thoroughly.
+
+For every incident, run an in-depth threat hunt and make sure the attacker has been fully evicted. Before reconnecting systems to the network, rotate every secret the attacker could even theoretically have reached, including signing keys, session keys, and application secrets. Find and eliminate the initial access vector, along with any persistence mechanisms established later.
+
+Limit the business functions attackers can access.
+
+This means limiting the rate of API requests, capping the number of recipients, and setting thresholds for bulk data exports, account creation, and privilege changes. Make error messages in business applications less detailed so agents can’t use them to fine-tune their next attempts.
+
+Make wide use of behavioral detection.
+
+Agents give themselves away mainly through anomalous behavior and pace – not specific attack tools. Profile every important account – including its typical sign-in addresses and locations, data volumes, and external data recipients. Use these profiles to build detection rules that flag sign-ins from new sources, spikes in admin activity, mass data reads, and connections to new external services. Correlate identity, cloud service, host and network activity logs so you can investigate the chain of events as a single incident.
+
+Plant decoys (honeypots and honeytokens).
+
+Agents eagerly try any promising credentials and services they find, so decoy-based detection works very well against them.
+
+### [Google confirms hackers stole Gemini 4 AI model code in breach](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/)
+2026-12-29 · Bleeping Computer
+Evidence: press · 2 sources · full text
+
+> The attacker exploited a vulnerability involving an employee credential to breach a standalone cloud testing environment, stealing code from two publicly available AI models,...
+
+Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models.
+
+In a Form 8-K filing with the U.S. Securities and Exchange Commission (SEC) on Tuesday, Google's parent company, Alphabet, said the cyberattack occurred on December 24 and 25.
+
+The attacker exploited a vulnerability involving an employee credential to breach a standalone cloud testing environment, stealing code from two publicly available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon.
+
+Google's security teams have since blocked the attacker's access to the environment.
+
+"There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data," read the SEC filing.
+
+"Google has seen no indication that the perpetrator accessed its other models – including its unreleased, next-generation offerings, and its products and operations continue to operate normally."
+
+Google says its products and operations continue to function normally, and the company is working with law enforcement to investigate the breach and identify the attacker.
+
+Google did not disclose details about the exploited vulnerability or how much AI model code was stolen in the attack.
+
+In a blog post, Google said it has observed multiple attempts to gain access to AI models, replicate them through distillation, or steal their code from Google and other AI companies.
+
+The company says it is blocking these campaigns through automated detection, anti-distillation sampling, rapid account enforcement, and security controls implemented as part of its Secure AI Framework (SAIF).
+
+Google also stressed the need for AI companies to work together to defend against these attacks, including sharing threat intelligence.
+
+The breach comes amid a surge in cyberattacks in the final months of 2026 involving AI-powered offensive frameworks, such as ARTEX and Cairn, that automate vulnerability discovery, exploitation, and initial access.
+
+Earlier this month, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) warned that threat actors were using these tools to target government agencies and critical infrastructure organizations.
+
+Recent AI-powered attacks have also targeted the U.S. Department of Justice, semiconductor manufacturers, and technology companies.
+
+However, Google has not disclosed whether AI-powered tools were used in the attack.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+FTC seeks $1 billion Google settlement over children’s Gemini privacy
+
+Mistral AI discloses breach, asks users to rotate credentials
+
+Game marketplace itch.io discloses data breach affecting early users
+
+Nestlé data breach exposed information of 1 million accounts
+
+HashiCorp confirms Terraform cloud breach, suspends services
+
+### [LevelBlue Wrapped 2026: The Year Attackers Stopped Breaking In and Started Logging In](https://www.levelblue.com/blogs/levelblue-blog/levelblue-wrapped-2026-the-year-attackers-stopped-breaking-in-and-started-logging-in)
+2026-12-29 · LevelBlue Blog · SentinelOne
+Evidence: first-party · single source · full text
+
+> Attackers phished, called the help desk, reused tokens, and exploited internet-facing systems
+
+The defining attacks of 2026 rarely needed a brand-new trick. Attackers phished, called the help desk, reused tokens, and exploited internet-facing systems. What changed was how quickly they moved, how much of their access looked legitimate, and what they did once they had it.
+
+Over the year, our incident response teams and LevelBlue SpiderLabs tracked those changes through quarterly threat briefings, business email compromise (BEC) research, and a study of cyberwarfare.
+
+A few stand-out stats from 2026:
+
+5x year-over-year increase in requests for emergency response from our teams
+
+60% more incident response engagements in October 2026 than October 2025, earning it the nickname "Black October"
+
+By Q3, 56% engagements began within 10 days of compromise (up from 49% in Q2)
+
+79-100% of tracked BEC cases where MFA was deployed but bypassed by attackers
+
+83% of attack cases involved data exfiltration by Q3
+
+40% of monthly BEC samples tried to pull victims off corporate email and onto personal email, text, or chat apps
+
+Let's dig into the stories – and findings – behind the stats to prepare your team for what to keep an eye on in 2027.
+
+Attackers got faster and October proved it
+
+Intrusions that used to unfold over weeks now play out in days, and sometimes hours. The clock that matters shrank all year: by Q3, more than half of our engagements started within ten days of the initial compromise.
+
+Then came Black October. A surge of high-profile vulnerabilities, exploited at record speed, pushed our incident response engagements 60% higher than in October 2025, which was 35% above the normal monthly rate we had seen thus far in 2026.
+
+It fits a wider pattern: requests for emergency response from our team have increased fivefold year over year - a pattern we expect to continue.
+
+Our recommendation for 2027: Use quieter months to prepare for the next surge. Keep a current inventory of internet-facing systems, patch by what attackers can actually reach, and decide in advance who can revoke a session, isolate a host, or suspend an account.
+
+Anticipate threats and protect your business with LevelBlue.
+
+Explore Services
+
+Identity became the perimeter and trust became the way in
+
+Attackers stopped hacking systems and started logging into them. They used stolen credentials, hijacked OAuth tokens, exposed API keys, and machine identities nobody was watching. A valid login doesn't trip the alarms that malware does.
+
+Getting that login still starts with people. Social engineering was the #1 way in all year , and the playbook kept evolving: Teams impersonation, help desk scams, ClickFix campaigns that get victims to run the malicious command themselves, and vishing that talks users through an MFA bypass. MFA is now nearly universal, and it was bypassed in almost every BEC case where we saw it deployed. Deploying MFA isn't the finish line anymore. Deploying phishing-resistant MFA is.
+
+BEC data showed the same craft at scale. Six trends defined our 2026 BEC research, and we expect all six to stick around in 2027:
+
+Off the grid: victims get moved from work email to personal email, text, or chat apps, where security tools can't see.
+
+Tailored files: industry-specific attachments make the ask feel like routine business.
+
+Name in the subject line: impersonated executive names dodge filters that only inspect the "From" field.
+
+Pressure by repetition: follow-up emails manufacture urgency.
+
+Fake paper trails: invoice threads between "vendors" and "executives" make a fraudulent request look already approved.
+
+Bilingual bait: mixing English with an executive's native language adds believability and slips past detection.
+
+Our recommendation for 2027: Watch what happens after login, such as new device enrollments and unusual token use. Inventory OAuth grants, API keys, and service accounts, then shrink their permissions. Require callback verification for help desk resets and payment changes.
+
+Smash-and-grab became the business model
+
+Ransomware isn't dead, but it's no longer required. In Q3, 83% of cases involved exfiltration, and attackers increasingly skipped the encryption and went straight to extortion. Steal the data, name a price, and move on. That means fewer moving parts, a faster payday, and nothing for your backups to restore.
+
+The year's most active extortion groups, in no particular order: Akira, INC, Qilin, ShinyHunters, Play, Icarus, Helix, and The Gentlemen. Many of their smash-and-grab operations lean on everyday tools like rclone, WinSCP, 7-Zip, and WinRAR, which look a lot like normal admin work.
+
+A defense that waits for a ransom note to sound the alarm now catches only part of the problem. By then, the data is already gone.
+
+Our recommendation for 2027: Know where your sensitive data lives and who can reach it. Alert on large outbound transfers, surprise archive creation, and new cloud storage destinations. Make sure your incident plan covers a theft-only extortion demand.
+
+The target list went physical
+
+The year's most sobering reminder came from our SpiderLabs report, How Cyberwarfare Is Reshaping the Connected World. The techniques were familiar, but the objectives were not.
+
+In March, an attacker reportedly took over an administrator account at medical technology company Stryker and used its own device management tool to wipe tens of thousands of devices, with no ransomware involved. In October and November, attackers manipulated refrigeration controllers at hundreds of supermarkets across Europe, with some stores reportedly hitting roughly 50°C and writing off entire inventories. The report doesn't attribute those attacks to a state, but the impact was clear. Emergency-warning apps in Ukraine and Russia pushed false alerts to the public. State-linked operators were removed from all four of Singapore's major telecom networks. Drone strikes physically damaged cloud data centers in the Gulf.
+
+The same exposure extended across other essential services. In the U.S., attacks against water and wastewater systems targeted internet-facing industrial controllers, disrupting operators' ability to monitor and control equipment. In the UK, a cyber incident left a small electricity generator unavailable for several days. Across these environments, remote access, exposed control systems and connected infrastructure created opportunities for cyber incidents to affect physical operations.
+
+The bottom line: attackers are using trust, legitimate access, and shared dependencies against the people relying on them.
+
+Our recommendation for 2027: Map your critical suppliers and the connected equipment you didn't know was connected. Lock down remote access to operational systems and rehearse how essential services keep running if prevention fails.
+
+AI changed the rules
+
+AI introduced a new set of challenges for security teams in 2026.
+
+Unrestricted models and hosted services made potentially harmful capabilities more accessible, while autonomous AI agents introduced new risks around enterprise access, permissions and oversight.
+
+The risks extended to organizations building and deploying AI themselves. SpiderLabs examined how attackers can manipulate the assumptions of offensive AI agents, why AI applications require specialized penetration testing, and how AI-assisted software development can introduce vulnerabilities and supply-chain weaknesses.
+
+Across these developments, one challenge kept emerging: AI adoption is moving quickly, creating new dependencies and access pathways that security teams need to understand and protect.
+
+Our recommendation for 2027: Establish visibility into AI tools, agents and applications across your environment. Inventory their permissions and data access, establish security requirements for AI-assisted development, and test AI systems against realistic adversarial scenarios.
+
+What 2027 will ask of defenders
+
+Our experts expect the same playbook with the volume turned up: more attacks, launched faster, aimed at trust, identity, and the dependencies you share with everyone else. AI agents will add a new kind of insider to the mix, with real permissions and machine-speed reach. In 2027, the organizations that suffer the most from attacks won't be the ones that are breached, but the ones that failed to prepare proper recovery.
+
+Start the year with three tests:
+
+Can you revoke a compromised identity, human or machine, within minutes?
+
+Would you notice data leaving before an extortion note told you?
+
+Have you restored a critical system under realistic conditions?
+
+Anything short of a confident yes is where to begin.
+
+Want the full forecast? Read our 2027 predictions series: Part 1: The AI Security Tipping Point, Part 2: The Future of the Threat Landscape, and Part 3: Cyber Resilience Becomes the Key Measure of Success.
 
 ### [Citrix cloud breach exposes customer data, triggers widespread credential reset warning](https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html)
 2026-12-29 · CSO Online · ESET
@@ -183,7 +635,7 @@ SecurityWeek has reached out to Red Hat for comment and will update this article
 
 ### [Wyoming Governor Gordon declares state of emergency in response to cyberattacks](https://databreaches.net/2026/12/29/wyoming-governor-gordon-declares-state-of-emergency-in-response-to-cyberattacks/)
 2026-12-29 · Databreaches.net
-Evidence: press · single source · excerpt only
+Evidence: press · 2 sources · excerpt only
 
 > Mark Gordon held a press conference Monday to declare a state of emergency, following the most recent cyberattack, which forced many government websites, including that of the...
 
@@ -1518,6 +1970,176 @@ This backdoor was added in https://salsa.debian.org/debian/anacron/-/commit/2ae4
 That’s one year between when the backdoor was inserted and when it was discovered. One of my hopes for automatic AI vulnerability finding is that it will become a lot harder to slip backdoors into software.
 
 Slashdot thread.
+
+### [Vendor Data Breach Early Detection Guide | Recorded Future](https://www.recordedfuture.com/blog/vendor-data-breach)
+2026-12-29 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
+
+> Attackers move faster than contract negotiations, so your first five actions should happen within hours: Cut off exposed access: Revoke or rotate the credentials, API keys, and...
+
+Many organizations learn about a vendor data breach from the vendor itself, often weeks or months after the attacker got in. By then, the stolen data may already be for sale, and the vendor's access into your environment may already have been abused.
+
+Yet the earliest evidence rarely sits inside the vendor's network. Leaked credentials, extortion posts, access-for-sale listings, and exposed infrastructure often surface first, in places security and third-party risk teams can watch.
+
+With the right threat intelligence, teams can spot those signals, confirm what they mean, and start containing exposure while the vendor is still investigating.
+
+Key takeaways
+
+Vendor breaches often surface first through external signals rather than vendor notifications.
+
+Early warning signs include leaked credentials, unusual domain activity, exposed data, and threat actor chatter.
+
+A repeatable triage process helps teams confirm risk faster and reduce response delays.
+
+Threat intelligence and open-source intelligence (OSINT) extend visibility beyond what vendors choose, or are able, to disclose.
+
+Why vendor breaches are often discovered late
+
+Vendor breaches surface late because the compromised systems aren't yours to watch. Your EDR, SIEM, and identity logs stop at your perimeter, but your data, credentials, and integrations don't. Questionnaires and SOC 2 reports show how a vendor's controls performed in the past, not whether an attacker is in its network today.
+
+That gap is widening, and it’s slow to close. Third-party involvement reached 48% of breaches in Verizon’s latest report, up from 30% the year before, and breaches that began with a supply chain compromise took 258 days on average to identify and contain.
+
+During those windows, the first warning often does not come from the vendor.
+
+In 2023, the Cl0p ransomware group exploited a MOVEit Transfer zero-day and stole data from thousands of organizations. Many weren't MOVEit customers at all. Their exposure came through vendors that were, and many had no idea they were at risk until news of the breaches surfaced.
+
+During those windows, the first public sign of trouble often comes from the attackers rather than the vendor.
+
+Every day between those first signals and a formal notice gives attackers more time to reuse stolen data and access, while your organization stays accountable for data it no longer controls.
+
+Waiting for notice means accepting the vendor's timeline. Watching for the signals attackers leave behind lets you set your own.
+
+Early warning signs that a vendor may have been breached
+
+The earliest signs of a third-party vendor data breach usually appear outside the vendor's network: on criminal forums and extortion sites, in infostealer logs and internet scan data, and in your own logs.
+
+No single signal proves a third-party vendor data breach. Yet tracking weaker signals worth logging, alongside stronger ones worth validating right away, creates a framework for faster response.
+
+Signal type
+
+Weaker form: log and watch
+
+Stronger form: validate now
+
+Leaked credentials
+
+Old vendor credentials in a recycled combo list
+
+Fresh infostealer logs with session cookies or admin credentials for vendor staff
+
+Extortion and data sales
+
+Unverified forum claim naming the vendor
+
+Vendor listed on a ransomware extortion site, or a sample that matches your data
+
+Dark web chatter
+
+General discussion of the vendor's technology
+
+An access broker selling VPN or admin access that matches the vendor
+
+Exposed infrastructure
+
+Weak TLS settings or missing security headers
+
+Internet-facing systems running a product under active exploitation
+
+Domain activity
+
+A newly registered lookalike domain
+
+A lookalike domain sending invoices, or vendor IPs talking to known command-and-control (C2) servers
+
+Vendor connections in your environment
+
+A single failed login
+
+An integration account pulling unusual data volumes from unfamiliar infrastructure
+
+Two independent weaker signals pointing to the same vendor within a few days can call for the same urgency as a single strong one, and unusual activity from vendor connections inside your environment needs the closest watch. That’s where a vendor’s compromise becomes your incident.
+
+A compromised vendor brings its trusted access with it, so attackers can reach your systems without an exploit.
+
+For example, a vendor account signing in from a new location or device, at an unusual hour, or reaching systems it doesn't normally touch leaves traces in your own logs, often before anyone announces a breach.
+
+Each of those traces is a reason to check whether the vendor has been compromised, and a chance to act before the vendor says anything.
+
+How to check if a vendor has had a data breach
+
+To check whether a vendor has experienced a data breach, validate the signal before escalating it. A consistent workflow keeps a single forum post from triggering a fire drill, but keeps a real incident from sitting in someone's inbox.
+
+Confirm attribution: Match domains, IP ranges, people, and data fields to make sure the signal points to your vendor, not a similarly named company, a former subsidiary, or a reseller.
+
+Map your exposure: Check what data the vendor holds, which systems it connects to, and which accounts and tokens it uses.
+
+Check public sources: Review the vendor's status page and trust center, SEC Form 8-K filings, state attorney general breach notices, and breach coverage from researchers and news outlets.
+
+Corroborate: Look for a second, independent signal in threat intelligence or your own logs.
+
+Decide and record: Escalate, monitor, or close according to the situation, and document why.
+
+The decision in step five should rest on evidence rather than instinct. Escalate when a strong indicator is confirmed, when leaked samples match data you share with the vendor, or when your own telemetry shows unusual activity from the vendor's accounts or IP space.
+
+What to do when a vendor has a data breach
+
+Once a vendor breach is confirmed, you need to contain first and coordinate second. Attackers move faster than contract negotiations, so your first five actions should happen within hours:
+
+Cut off exposed access: Revoke or rotate the credentials, API keys, and OAuth tokens the vendor uses or stores, and suspend integrations until the vendor confirms containment.
+
+Notify the right people: Bring in the vendor's business owner, plus incident response for compromised connections, legal and privacy for personal or regulated data, and procurement for contract terms.
+
+Preserve evidence: Keep logs, intelligence findings, and vendor communications, and start a timeline of when each signal appeared.
+
+Request details in writing: Ask the vendor for scope, affected data, indicators of compromise (IOCs), and a named contact, citing the notification terms in your contract.
+
+Hunt for follow-on activity: Review vendor-linked accounts and IP ranges across the full exposure window, and warn finance about payment-change requests.
+
+How threat intelligence supports earlier vendor breach detection
+
+Threat intelligence enables earlier detection by monitoring where vendor breaches surface first and by connecting what it finds to the vendors you rely on. Instead of waiting for a disclosure, teams can see the leaked credential, the extortion listing, or the access-for-sale post soon after it appears, with enough context to judge whether it's credible and how much it matters.
+
+Doing that by hand across hundreds of vendors isn't realistic. Recorded Future Third-Party Risk does it continuously, drawing on the Intelligence Graph®, which indexes more than one million sources, and on research from Insikt Group® to help separate credible claims from noise.
+
+The result is getting ahead of the vendor's response timeline. Teams can start validating and containing a breach when enough signals call for action, not when a notification arrives, which can be weeks or months after the fact.
+
+How to mitigate vendor data breach risks over time
+
+Mitigating vendor data breach risks means making each relationship harder to exploit and easier to monitor.
+
+Check breach history and exposure during onboarding, and write specific notification windows and IOC-sharing duties into contracts. Grant least-privilege access with MFA and narrowly scoped tokens. Monitor critical suppliers continuously, rehearse a third-party breach scenario at least once a year, and revoke access cleanly when contracts end.
+
+However, none of this works if everything rests with one team. Procurement, third-party risk management, security operations, and legal each own part of the response, so agree on who acts on which signal before you need to.
+
+A quick self-check shows how ready your team is today. Which vendors hold your most sensitive data or access? Would you know within a day if one of them appeared on an extortion site? If not, those are the signals you're missing.
+
+Get ahead of the next vendor breach
+
+Leaked credentials, extortion posts, and unusual activity from third-party connections often expose a vendor breach well before a formal notice arrives. Teams that watch for those signals, validate them against clear criteria, and act on what they confirm can limit the damage on their own terms.
+
+Ready to stop waiting for disclosures? Book a demo of Recorded Future Third-Party Risk and find out how early warning signs can reach your team before your vendor does.
+
+Vendor data breach early detection FAQs
+
+How do you mitigate vendor data breach risks?
+
+You mitigate vendor data breach risks by limiting what vendors can reach and continuously monitoring your most critical suppliers. Check breach history before signing, grant least-privilege access with MFA, write notification windows and IOC-sharing duties into contracts, rehearse a breach scenario regularly, and revoke access when contracts end.
+
+What tools do security teams use to monitor vendor risk?
+
+Many teams combine threat intelligence, dark web and credential monitoring, and security ratings or attack surface tools to watch vendors from the outside. Third-party risk management (TPRM) and governance, risk, and compliance (GRC) platforms manage the vendor inventory and assessments, while SIEM and SOAR tools alert on vendor-linked activity inside the environment. The value comes from connecting them.
+
+How do you prioritize which vendors need the most monitoring?
+
+Prioritize vendors by the damage a breach would cause. Score each one on data sensitivity, level of access to your systems, business criticality, and external exposure. Vendors that rank high on two or more factors belong in your top tier, with continuous monitoring and the tightest contract terms.
+
+How should procurement and security teams work together on vendor breaches?
+
+Procurement should own the relationship and contract, third-party risk teams the assessment, and security the monitoring and response. All of them need a shared vendor inventory with a named owner and security contact for each vendor, plus an agreed escalation path that says who can suspend one. Legal joins for notification decisions.
+
+What should be in a vendor breach response playbook?
+
+A vendor breach response playbook should include current vendor security contacts, escalation criteria, steps to revoke each vendor's access, evidence-handling procedures, notification decision points, and communication templates. End it with a post-incident review that updates contracts, vendor tiers, and monitoring.
 
 ### [Japan suspends some online services after My Number Portal breach](https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/)
 2026-12-28 · Bleeping Computer
@@ -3911,54 +4533,6 @@ Evidence: press · single source · excerpt only
 
 US News reports: On December 28, the National Anti-Corruption Bureau of Ukraine (NABU) announced a leak of personal data belonging to its employees and their family members, including those residing in temporarily occupied territories. Detectives began receiving phone calls from unknown individuals who possess confidential information and are exerting psychological pressure. The Bureau has asked...
 
-### [Academic publishing giant Springer Nature hit by cyberattack](https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/)
-2026-12-28 · Bleeping Computer
-Evidence: press · single source · full text
-
-> A Springer Nature spokesperson was not immediately available for comment when BleepingComputer reached out to ask for more details on the cyberattack, including whether the...
-
-Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve.
-
-Springer Nature publishes Nature, one of the world's most prestigious weekly peer-reviewed science journals, along with academic books, databases, and open-access articles.
-
-In a Friday LinkedIn statement, the scientific research publisher said it took the systems offline as a precautionary measure and noted that the attackers didn't access customer data.
-
-Two days later, it also posted a notice on its official website, stating that research records were also not impacted by the incident.
-
-"Springer Nature uncovered evidence of a cybersecurity incident on December 24th. The Company takes its role as guardian of the scientific record very seriously and took immediate action to protect data by proactively shutting down multiple systems and platforms," it said.
-
-"Since then, the cybersecurity team at Springer Nature supported by external specialists has been working with urgency to investigate the incident and will reinstate systems when these investigations are complete. [..] There is no evidence that research records have been impacted.
-
-When trying to access the shutdown platforms, users are now seeing "503 Service Unavailable errors," warning that "this could be due to abnormal network traffic or problems with our systems" and that Springer Nature is now "working to resolve the issue."
-
-​The publisher is working to restore access to Nature, Springer Nature Link, BioMed Central, and SNAPP (Springer Nature Article Processing Platform) platforms that were shut down after the attack, but has not yet shared a timeline for when all affected systems will be brought back online.
-
-"It is anticipated that access will be restored in a phased approach starting in the coming week. For the time being, websites and publishing systems remain suspended," Springer Nature added.
-
-Springer Nature has not disclosed whether the attackers accessed its systems or whether any data was stolen during the incident. The publisher has also not attributed the cyberattack, and no ransomware gang or extortion group claimed responsibility before publication.
-
-A Springer Nature spokesperson was not immediately available for comment when BleepingComputer reached out to ask for more details on the cyberattack, including whether the attackers made a ransom demand.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-Woolworths shuts down website, online shopping after new breach
-
-Australian retail giant Coles investigates cybersecurity incident
-
-Vodafone data breach exposes banking details of some UK customers
-
-Financial services giant Voya discloses data breach affecting advisors
-
-Ivanti shuts down ITSM cloud services after AI-driven cyberattack
-
 ### [Mistral AI Discloses Security Breach Affecting Vibe Users](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/)
 2026-12-28 · SecurityWeek
 Evidence: press · single source · full text
@@ -4643,118 +5217,6 @@ Evidence: press · single source · excerpt only
 
 A reader alerted us to this breach notification on FreakHosting’s Discord server: ||@everyone||: **Security breach at FREAKHOSTING: please change your passwords** On Saturday 26 December 2026, someone broke into our systems and copied our customer database. If you have or had an account with us, your details were in it. I’m sorry. **What was copied**...
 
-### [Vodafone data breach exposes banking details of some UK customers](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/)
-2026-12-27 · Bleeping Computer
-Evidence: press · single source · full text
-
-> Vodafone has not disclosed how the threat actors gained access to its systems or whether customer data was exfiltrated during the attack
-
-Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.
-
-Vodafone is a British telecommunications giant that provides mobile and fixed-line services to approximately 361 million customers across 15 countries. Its UK operations, which merged with Three in 2025, serve approximately 28 million customers.
-
-In a statement to BleepingComputer, Vodafone confirmed that it discovered unauthorized access to its systems on December 22, 2026, and immediately took the affected systems offline.
-
-"Our investigation confirmed that an unauthorised third party accessed limited information about some customers," Vodafone told BleepingComputer.
-
-"We notified affected customers directly about the incident, the information that may have been accessed, our response and steps they can take to protect themselves."
-
-According to a data breach notification shared on Reddit, the following types of customer data are believed to have been accessed:
-
-Email addresses and personal contact details
-
-Partial payment card details
-
-Bank account numbers and sort codes
-
-Vodafone account information, including recent device purchases
-
-Vodafone told BleepingComputer that fewer than 25,000 customers were affected and that the information varied by customer.
-
-The data breach notification states that the exposed data does not include PINs, online banking logins, or passwords.
-
-"We’ve detected no further suspicious activity since the incident. We’ve notified UK authorities and regulators as standard practice and will continue taking steps to protect affected customers," Vodafone told BleepingComputer.
-
-"The incident has not affected communication services."
-
-Vodafone also says it reported the incident to the UK's Information Commissioner's Office (ICO).
-
-The company is directing impacted customers to its fraud prevention guidance for information on how to protect themselves.
-
-Vodafone has not disclosed how the threat actors gained access to its systems or whether customer data was exfiltrated during the attack.
-
-BleepingComputer also reported today that Canadian telecommunications giant Rogers Communications suffered a data breach that exposed the personal information and account numbers of internet and television customers.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-Game marketplace itch.io discloses data breach affecting early users
-
-Financial services giant Voya discloses data breach affecting advisors
-
-USPS confirms cyberattack after 'The Cabal' claims data theft
-
-Nestlé data breach exposed information of 1 million accounts
-
-Deloitte data breach exposed info of nearly 390,000 employees
-
-### [Rogers warns of data breach impacting internet and TV customers](https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/)
-2026-12-27 · Bleeping Computer
-Evidence: press · single source · full text
-
-> Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information
-
-Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information.
-
-Rogers Communications is one of Canada's largest telecommunications companies, providing wireless, internet, television, and home phone services to residential and business customers.
-
-The company told BleepingComputer that it discovered the cybersecurity incident on December 20 and immediately secured the affected platform.
-
-The compromised system is used by employees to support residential and business internet and television customers in Ontario, New Brunswick, and Newfoundland.
-
-According to Rogers, the customer information exposed in the breach includes names, addresses, email addresses, phone numbers, and Rogers account numbers.
-
-The company confirmed that financial information, including credit card numbers, as well as dates of birth and passwords, was not exposed in the incident.
-
-"We immediately secured the platform and started an investigation into the third party’s unauthorized access," a Rogers spokesperson told BleepingComputer.
-
-"We take our customers’ privacy very seriously, and we are notifying any potentially impacted customers."
-
-Rogers says it has notified law enforcement and is continuing to investigate the breach.
-
-The company has not disclosed how many customers were affected, how the attackers gained access to its systems, or whether any customer data was stolen.
-
-In a data breach notification shared on X, Rogers warns customers to be vigilant for phishing attempts and fraudsters impersonating the company to solicit personal information or make unsolicited offers.
-
-The company also recommends using strong, unique passwords and regularly updating the security questions associated with online accounts.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-KFC Japan warns of data breach affecting up to 17.45 million customers
-
-Casio says Yotpo breach exposed 1.35 million customer records
-
-Insurance giant Sompo warns of breach exposing 27.6 million records
-
-Yazio data breach exposes personal data of 26.5 million users
-
-Konami breach impacts up to 2.24 million accounts dating back to 2003
-
 ### [Research data at several Chinese universities lost forever to ransomware, emergency campus notice says](https://databreaches.net/2026/12/27/research-data-at-several-chinese-universities-lost-forever-to-ransomware-emergency-campus-notice-says/)
 2026-12-27 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -4762,14 +5224,6 @@ Evidence: press · single source · excerpt only
 > CASRAI reports: Ransomware has recently encrypted papers, course materials and experimental data at several universities in China, and the files could not be recovered, Nanjing...
 
 CASRAI reports: Ransomware has recently encrypted papers, course materials and experimental data at several universities in China, and the files could not be recovered, Nanjing University of Information Science and Technology (NUIST) told its staff and students in an emergency notice on 25 December 2026. It did not name the universities. At least two other...
-
-### [Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack](https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/)
-2026-12-27 · Databreaches.net
-Evidence: press · 2 sources · excerpt only
-
-> Lawrence Abrams reports: Florida healthcare system Orlando Health has confirmed that it’s recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the...
-
-Lawrence Abrams reports: Florida healthcare system Orlando Health has confirmed that it’s recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. In an update published on its website, Orlando Health said it began taking IT systems offline on the evening of December 20 to protect patients and...
 
 ### [Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
 2026-12-26 · The Hacker News
@@ -7567,40 +8021,6 @@ For this reason it is essential that users properly research recruitment firms b
 
 Finally, encourage staff to report any suspicious recruitment approaches they might receive. That might be tricky, because few workers will be keen to tell their bosses that they have been looking for work elsewhere.
 
-### [Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach](https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html)
-2026-12-23 · The Hacker News
-Evidence: press · single source · full text
-
-> It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers
-
-Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.
-
-It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.
-
-Which systems the credentials unlocked, when the access began, and who was behind it remain undisclosed. The company has found no evidence that its published software was modified, and has not confirmed any additional exposure of customer database contents beyond the backups disclosed last week.
-
-The company said it "identified and restricted access obtained using some of those credentials." It is verifying that the affected credentials and sessions can no longer be used.
-
-On Monday, the company detected and blocked automated password-guessing attempts against Redis Cloud sign-in, according to the incident update. Its investigation so far has found no evidence that a customer account was accessed through those attempts, and it did not link them to the intruder who breached its development systems.
-
-The December breach began on December 13, when an attacker accessed a service the company uses to manage software test results and read stored credentials with a compromised access key.
-
-The next day, the attacker used compromised GitHub tokens to plant malicious workflows in the company's repositories. The ones in internal repositories ran and exposed a limited number of credentials.
-
-The attacker also retrieved 8.4 MB of backup data from 26 entry-level customer databases bought through third-party services. The owners of all affected databases have been contacted. The company found no access to the systems that run customer databases, and no production database was affected.
-
-Redis completed its review of its software releases last week: the attacker did not modify, replace, or publish any of its software.
-
-Its current guidance:
-
-If you install Redis Open Source from packages.redis.io, remove the old signing key and configure the replacement before your next install or update, following the APT instructions or RPM instructions.
-
-For Redis Cloud accounts, enable multi-factor authentication or single sign-on (see the MFA instructions) and use a password that is not used anywhere else.
-
-You do not need to roll back, pin, or reinstall any Redis software because of the breach. Earlier advice to pin to versions released before December 14 no longer applies.
-
-The investigation is continuing, and the company said it will contact affected customers directly and update its advisory if it confirms any additional customer impact.
-
 ### [W3C’s HTML checker checked hackers into its internal network](https://www.csoonline.com/article/4264889/w3cs-html-checker-checked-hackers-into-its-internal-network.html)
 2026-12-23 · CSO Online
 Evidence: press · single source · full text
@@ -7640,158 +8060,6 @@ The update also removes Schematron support from the bundled Jing library and rem
 Organizations running the checker as a web service should upgrade to version 26.12.22 or later. Those unable to update immediately should avoid exposing the service to untrusted clients or configure a reverse proxy to reject unsupported schema and preset parameters. The restriction must cover POST request bodies as well as query strings, since the checker accepts these parameters through multipart form submissions.
 
 W3C has taken its public HTML validator offline while it fixes the vulnerability and works on a more isolated deployment. It has also suspended several other validation services as a precaution, saying it wants to ensure they can operate safely before bringing them back online.
-
-### [Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets](https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html)
-2026-12-23 · The Hacker News
-Evidence: press · 4 sources · full text
-
-> In the attack chain discovered by Kaspersky, the exploit kit execution originates from within the Instagram app, indicating that malicious pages may reach victims through social...
-
-A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.
-
-This includes the website of Khaleej Times ("khaleejtimes[.]com"), one of the Gulf's largest English-language newspapers and digital news outlets.
-
-"Add the ten media brands reached by November's Optimizely supply-chain attack, including CNN and the BBC, some of the most visited news sites in the world, and that's at least 19 news outlets across nine countries," Austin Larsen, head of threat intelligence at iVerify, said.
-
-The most persistent case involved khaleejtimes[.]com, wherein all 37 JavaScript files loaded from its content delivery network (CDN) carried a hidden iframe element to an iOS exploit kit router from November 28 until December 10, 2026. The other eight news sites were first observed delivering the kit between December 2 and 7, 2026.
-
-As of December 11, 2026, the injected code is said to have been removed from every affected site barring one, which was still serving the kit to its readers at the time of publication.
-
-The activity follows the same modus operandi as that of the Optimizely attack, with the threat actor relying on the same framework through a different provider's CDN to serve a tampered copy of the JavaScript. The final payload delivered by the attack chain is designed to steal messages, keychain passwords, and cryptocurrency wallets.
-
-Every infection sequence observed to date targets iOS 18.7.2 or earlier, while those on iOS 26 and later are served nothing. Some aspects of the campaign were first flagged by security researcher Scott Helme of Report URI earlier this month.
-
-According to the mobile security vendor, the activity has also targeted the homepage of sabis[.]net, an international school network, suggesting growing use of the iOS exploit kit among criminal groups to target iPhone users who are still on an older version of iOS.
-
-"A router used in the Optimizely attack served a build of the same obfuscated loader seen on the channel behind Khaleej Times and SABIS," iVerify said. "That loader is widespread across Chinese-language scam sites, so we assess with moderate confidence that both campaigns draw on the same toolset."
-
-The injections on both Khaleej Times and SABIS have been found to serve a nine-language "open in Safari" full-page dialog when the websites are visited from Google Chrome on iPhone, along with the message "This page works best in Safari."
-
-Once the target opens the site on Safari, a hidden one-pixel iframe that's positioned off-screen with zero opacity and no referrer pointing to the kit's router, which then decides the exploit kit to be served based on the browser's iOS version -
-
-iOS 13.0 to 17.2.1 - Coruna (Only decoy page observed, no exploit retrieved)
-
-iOS 18.4.0 to 18.6.2, 18.7.0 to 18.7.2, and 18.1.1 - DarkSword
-
-iOS 26 and later - Do nothing
-
-Other iOS versions - Do nothing
-
-"A helper script, beacon-shim.js, hooks the browser's network functions so that the reporting hosts built into the original chains are redirected to the operator's own server," iVerify said. "In other words, the operators did not rebuild DarkSword and Coruna."
-
-Evidence points to the attackers also using malicious ads as a vector to direct victims to pages. The DarkSword attack path is used to deliver a JavaScript stealer that targets the following apps and services -
-
-iCloud Keychain and keybags
-
-Messages from SMS, iMessage, WhatsApp, and Telegram
-
-Apple Mail
-
-Apple Notes
-
-Contacts
-
-Call history
-
-Location history
-
-Safari cookies and browser history
-
-Saved Wi-Fi passwords and known networks
-
-iCloud Drive files
-
-Hidden photos in the Photos app
-
-Cryptocurrency wallets, such as OKX, Bitget, Solflare, Cake, Stack, and Bitbill
-
-The activity has been attributed with moderate confidence to a financially motivated, primarily Chinese-speaking ecosystem in which several affiliates share one kit.
-
-"News outlets are an ideal watering hole for this kit," iVerify said. "They draw large, mobile-heavy audiences who return daily, and they depend on long chains of third-party scripts and CDNs that regional outlets have few resources to monitor."
-
-"DarkSword operators are running playbooks we saw on desktop years ago, moving from malvertising in October to a SaaS supply chain in November and to watering holes and CDN tampering from late November. Each step buys reach without a new vulnerability."
-
-The development comes as the use of Coruna and DarkSword has exploded in recent weeks, prompting WhatsApp and likely Telegram to push users to update their iPhones to the latest version.
-
-As recently as last week, ESET said it observed a fraudulent online investment platform named AuroraEx targeting iOS devices with a malware called DarkSwordBroker that incorporates a kernel exploit associated with DarkSword and a modified version of the keychain-decryption component from P7 DarkSword to steal keychain data and the data containers of more than 150 cryptocurrency wallet apps.
-
-Kaspersky has also disclosed details of a new campaign using Coruna and DarkSword to target cryptocurrency wallets and hijack Instagram and Telegram accounts. The activity was observed in early December 2026.
-
-"On vulnerable iPhones, malicious web content can trigger an infection as soon as it loads - even if the user never clicks a link or interacts with it," the Russian cybersecurity company said.
-
-In the attack chain discovered by Kaspersky, the exploit kit execution originates from within the Instagram app, indicating that malicious pages may reach victims through social media ads or shared links. The exact delivery route has not been confirmed.
-
-The main goal of the malware appears to be cryptocurrency theft, although analysis of the framework has identified additional capabilities that extend beyond a standard wallet drainer. It supports the following functionality -
-
-Target CoinBase, MetaMask, imToken, TokenPocket, TronLink, Trust Wallet, and Tonkeeper (early implementation) for wallet theft.
-
-Compromise victims' Instagram and Telegram accounts for account takeovers.
-
-Deploy a persistent task client that conducts ongoing data collection until the device is rebooted.
-
-Drop an implant that collects audio, screenshots, photos, clipboard contents, files, protected keychain records, and device and application metadata.
-
-Delete iOS crash and diagnostic evidence to avoid detection
-
-"On iOS 18, DarkSword escalates from browser WebContent compromise through the GPU process and media playback daemon to gain kernel access and reach SpringBoard," Kaspersky said. "It then uses system services for assisted key recovery, combining Keychain database acquisition with server-controlled record selection and successive decryption before exfiltrating results."
-
-Select versions of the malware have been identified as unfinished, containing broken initialization routines and incomplete targeting code, and components targeting a broad range of iOS versions, indicating that threat actors are actively modifying and deploying partially completed builds of the frameworks in real-world attacks.
-
-According to data from VirusTotal, the exploit kits reach via four methods: compromised WordPress sites, gambling mirrors spanning over 320 different hosts, "Verify" pages, and router sites. In some cases, fake CDNs injected into hacked WordPress sites have been found to load a Coruna / DarkSword router for iOS and a gated loader for Windows hosts.
-
-Other attacks documented by Ask Haris have weaponized sites running an outdated version of the Kentico content management system (CMS). It's suspected that the threat actors are exploiting known security flaws in the software (e.g., CVE-2025-2746, CVE-2025-2747, and CVE-2025-2749) to bypass authentication and execute arbitrary code.
-
-It's worth noting that the attack leverages an older version of the same loader (i.e., JavScript injected into the page) served by Lavazza sites last week. It fetches the fingerprinting script in every browser and reports the device (iPhone or iPad) to a remote if it's running a version below iOS 26.
-
-For any other device, the script ceases execution. The server then determines whether to send the exploit chain. If the victim is visiting the page from other browsers on an iPhone, and from inside apps, the kit attempts to reopen the page directly in Safari.
-
-The U.A.E.-based scam-checking service has also pointed out that the exploit kit found on Lavazza's sites is sold as a delivery service, allowing customers to inject a hidden line of code (usually an iframe) into a website. The service then checks whether the visitor is an iPhone on a vulnerable version and, if so, delivers the exploit chain.
-
-Each customer has a channel or routing code to uniquely identify the traffic source. Some of the victims and their associated channels are listed below -
-
-francevictimesdordogne[.]fr (D.B.B1)
-
-afrobloggers[.]org (D.B.B1)
-
-ghanagas[.]com.gh (Z.M.LI)
-
-globalxtep[.]com (Z.M.LI)
-
-baijiasecurity[.]com (Z.M.LI)
-
-vispl[.]co.in (Z.M.LI)
-
-captivationphotography[.]com (8.X.6Q)
-
-milkandsugardesign[.]com (8.X.6Q)
-
-jetgoalsafety[.]com (R.Q.AQ)
-
-taojunhvac[.]com (R.Q.AQ)
-
-hkszlife[.]com (P.X.KZ)
-
-koinbulteni[.]com (P.X.KZ)
-
-As many as 1,167 websites have loaded the service in the 90 days leading up to December 20, 2026. While some of these sites are associated with 25 ordinary organizations, the rest are bait sites run by the service's customers. The "Z.M.LI" channel was also detailed by Ohey's Matt Kirkland this month in connection with CDN scripts served by Globalso.
-
-These campaigns illustrate how sophisticated exploitation tools originally associated with nation-state exploitation and highly-targeted cyber espionage have been repurposed for financially motivated attacks against ordinary smartphone users, bringing spyware-like capabilities into the mainstream.
-
-"Once surveillance-grade exploit kits leak into the wild, today's low-barrier tooling - including widely accessible AI coding assistants - makes it easier than ever for less skilled cybercriminals to dissect, stitch together and repurpose complex codebases they could never have engineered from scratch," Yaroslav Kikel, security expert at Kaspersky's GReAT, said.
-
-Affected site owners should perform the following actions -
-
-Check every page template, theme file, and plugin file for "weifile," "/channel/," or other delivery domains, and remove the infected line of code
-
-Hunt for initial access pathways
-
-Change administrator passwords
-
-Update the CMS, themes, and plugins
-
-Remove suspicious accounts
-
-Users who are on older versions of iOS are advised to update to the latest version to counter the threat. Those who are at higher risk of who they are and what they do are recommended to turn on Lockdown Mode.
 
 ### [PyMilvus release hijacked to target cloud and AI developer credentials](https://www.csoonline.com/article/4264866/pymilvus-release-hijacked-to-target-cloud-and-ai-developer-credentials.html)
 2026-12-23 · CSO Online
@@ -11913,364 +12181,6 @@ Evidence: press · single source · full text
 
 A US grand jury indictment unsealed on Monday names two alleged ShinyHunters members, 23-year-old Adel Zohair El Mainy and 27-year-old Rafael Lenoir. The two men, both French nationals, were arrested in France in 2025 and face prosecution. Also on Monday, another suspected ShinyHunter – one of the cybercrime gang’s alleged leaders, Pepijn van der Stap – appeared in a Dutch court where prosecutors reportedly named two intended victims of an alleged murder-for-hire plot that Van der Stap is accused of masterminding. Van der Stap allegedly hired a thug named “Alex” to kill Austin Larsen, a prominent security researcher who tracked ShinyHunters and associated threat group The Com for Google’s threat intelligence team. Wired first reported that Larsen was one of the two targeted individuals. The other alleged target was identified by Dutch news outlet RTL as “Adel E,” a French former member of ShinyHunters, who appears to be El Mainy. Larsen, who was first made aware of the murder plot against him in September, told The Register: “I am proud of my work tracking and disrupting cybercriminal groups and helping impacted organizations respond to their intrusions. Even after facing repeated threats and harassment from these groups over the years, the allegations in this case represent a serious escalation, and I am grateful to the FBI and Dutch authorities for their work.” Van der Stap, according to RTL, said the murder orders were “not meant to be taken seriously.” A ShinyHunters spokesperson previously told The Register, “we don't attack human beings.” According to the indictment, El Mainy and Lenoir were key members of ShinyHunters between 2020 and 2021, during which time they and other criminals victimized more than 60 companies in the US and abroad, stealing data and demanding ransom payments. In June 2023, the two men allegedly established BreachForums v2 as ShinyHunters’ primary data leak site and an online marketplace where other crooks could buy and sell stolen access credentials and hacking services. “El Mainy also profited by selling stolen data himself to forum members who reached out to him through the forum,” the court documents allege. “For example, in or about January 2024, El Mainy sold a database containing data that he had hacked from a telecommunications company that contained more than 70 million customer records, including the customers’ Social Security Numbers, dates of birth, and other PII to a member of BreachForums v2 for $10,000.” While the court documents don't name the victimized telecom firm, the date and 70 million customer record count match up with the massive AT&T breach, which has been attributed to ShinyHunters. By 2023, El Mainy had allegedly begun using the name ShinyHunters for his own cybercrime activities and extorting victim companies by demanding ransom payments in exchange for promising to destroy stolen data. In some cases, those promises were false, according to the court documents. “Not only did El Mainy lie to companies to obtain ransom payments, he also stole from other hackers by lying about the amount of ransom payments and keeping more than his agreed-upon share,” Acting US Attorney Neil Floyd for the Western District of Washington said in a statement, echoing allegations in the indictment. In one case, the crook allegedly demanded $300,000 to delete a foreign restaurant chain’s data. The victim paid him about $200,000, the court documents claim, adding that El Mainy did not delete the files. El Mainy apparently told his co-conspirators that he only received about $100,000 from the victim. After promising the other crims he would pay them 65 percent of the extortion money, he allegedly kept $135,000 of the payment instead of $70,000. El Mainy has been in French custody since his arrest in June 2025. Lenoir has been in French custody since his arrest in September 2025. If convicted in the US, the two men face lengthy sentences. The conspiracy charges carry a maximum penalty of 10 years in prison, and the conspiracy to commit wire fraud charge carries a maximum penalty of 27 years. Aggravated identity theft carries a mandatory penalty of two years in prison to run consecutively to any other sentence imposed, and wire fraud carries a maximum penalty of 20 years. In addition to El Mainy and Lenoir, at least three other alleged ShinyHunters members, including Van der Stap, have been arrested, and the FBI previously said law enforcement has arrested “multiple” suspects following the high-profile FBI hack in September. ®
 
-### [How Zero Trust, MFA, Conditional Access and ITDR Stop Identity Attacks](https://www.sophos.com/en-us/blog/how-zero-trust-mfa-conditional-access-and-itdr-stop-identity-attacks)
-2026-12-22 · Sophos Blogs · Sophos
-Evidence: first-party · single source · full text
-
-> Identity threat detection and response (ITDR) ITDR adds the detection layer that prevention controls lack: it watches identity systems for attacks and weaknesses, and responds...
-
-This article is part of an ongoing series from Sophos frontline security operations specialists, sharing the expertise they use to strengthen our industry-leading Managed Detection and Response (MDR) service and defend customers against evolving AI-era threats.
-
-Why the perimeter failed
-
-Traditional security assumed that anything inside the corporate network could be trusted. That assumption broke down as work moved to cloud services, personal devices, remote locations and third-party partners. Once an attacker steals a single credential, a perimeter model lets them move freely. Zero trust, as described in NIST SP 800-207, starts from the opposite premise: no user, device or network location is trusted by default. Every access request is authenticated, authorized and evaluated against current context before it is granted, and access is limited to the specific resource needed. Three principles anchor the model: verify explicitly, grant least privilege, and assume breach. The sections that follow cover the three controls that make those principles enforceable in daily operations: strong MFA, conditional access and ITDR. Identity is the focus because attackers now log in far more often than they break in.
-
-Advantages of a zero-trust model
-
-Zero trust reduces the damage a single compromised account or device can cause, while giving security teams better visibility and giving users more flexible access.
-
-Smaller blast radius. Least-privilege access and micro-segmentation stop an intruder who lands on one system from reaching the rest. Lateral movement, the step that turns a minor incident into a breach, becomes much harder.
-
-Protection for a distributed workforce. Access decisions depend on identity, device health and context rather than network location, so the same policy covers the office, home, and cloud-hosted applications.
-
-Stronger defense against credential theft. Stolen passwords are not enough on their own, because the device, risk level and location are also checked at each request.
-
-Better visibility and detection. Because every request is evaluated and logged, teams get a continuous record of who accessed what, from where, and under which conditions. That data speeds up investigation and anomaly detection.
-
-Easier compliance. Granular access controls and audit trails map well to frameworks such as NIST, ISO 27001, HIPAA and PCI DSS.
-
-Safer cloud and partner access. Contractors, vendors and SaaS applications can be given narrow, time-limited access without extending network trust.
-
-Better user experience over time. Risk-based decisions let low-risk, healthy-device sign-ins pass smoothly and reserve friction for unusual activity.
-
-The most secure MFA: phishing-resistant authentication
-
-The strongest MFA available today is phishing-resistant, public-key authentication based on FIDO2/WebAuthn, delivered through hardware security keys or device-bound passkeys. Not all MFA is equal, and the differences matter.
-
-Method
-
-Phishing resistance
-
-Typical weakness
-
-SMS or voice codes
-
-Low
-
-SIM swapping, interception
-
-Email codes
-
-Low
-
-Relies on a possibly compromised mailbox
-
-Authenticator app one-time codes (TOTP)
-
-Low to moderate
-
-Codes can be relayed by a fake login page
-
-Push approval
-
-Moderate
-
-MFA fatigue and prompt-bombing; number matching helps
-
-Smart card or certificate (PIV/CAC)
-
-High
-
-Heavy infrastructure and lifecycle cost
-
-FIDO2 hardware security key
-
-Highest
-
-Loss and replacement logistics
-
-Passkey bound to a managed device
-
-High
-
-Depends on device security and sync policy
-
-Why FIDO2 is stronger. During sign-in, the key signs a challenge that is cryptographically tied to the real website's domain. A look-alike phishing site cannot obtain a valid response, and no shared secret or one-time code exists to steal or replay. Adversary-in-the-middle phishing kits, which defeat codes and many push prompts, fail against it.
-
-Practical guidance.
-
-Require hardware security keys, or device-bound passkeys on managed devices, for administrators and other high-risk roles first.
-
-Register at least two authenticators per person so that a lost key does not lock someone out.
-
-Disable weaker fallback methods once rollout is complete; an attacker will target the weakest method that still works.
-
-Pair authentication with device trust, since a strong login on a compromised device still carries risk.
-
-Strong authentication proves who is signing in, but it does not say whether a given sign-in should be allowed. That decision is made by conditional access.
-
-Conditional access policies
-
-Conditional access is the policy engine that makes zero trust operational: it evaluates signals about each sign-in and decides whether to allow, challenge or block it.
-
-A policy follows an if-then pattern. If a user in a given group accesses a given application under certain conditions, then require a specific control.
-
-Signal (the if)
-
-Examples
-
-User and role
-
-Administrator, finance staff, contractor, guest
-
-Device state
-
-Managed, compliant, encrypted, patched, jailbroken
-
-Location and network
-
-Trusted country, anonymizing proxy, impossible travel
-
-Application sensitivity
-
-Payroll system versus a company wiki
-
-Real-time risk
-
-Leaked credentials, unusual sign-in behavior, malware activity
-
-Decision (the then)
-
-Examples
-
-Allow
-
-Low-risk sign-in from a compliant device
-
-Require stronger authentication
-
-Phishing-resistant MFA for admins or risky sessions
-
-Limit the session
-
-Read-only access, no downloads, shorter session lifetime
-
-Require a compliant device or password reset
-
-Remediate before access continues
-
-Block
-
-Legacy protocols, high-risk sign-ins, disallowed regions
-
-Typical baseline policies. Require phishing-resistant MFA for all administrators; block legacy authentication; require compliant devices for sensitive applications; step up authentication when sign-in risk is elevated; and limit or block access from unmanaged devices.
-
-Why it matters. Static rules treat every login alike. Conditional access scales the strength of the challenge to the level of risk, which strengthens security where it counts and avoids needless friction where it does not.
-
-Prevention controls such as MFA and conditional access will still miss some attacks, and their policies can drift or contain gaps. Identity threat detection and response covers that remaining risk.
-
-Identity threat detection and response (ITDR)
-
-ITDR adds the detection layer that prevention controls lack: it watches identity systems for attacks and weaknesses, and responds when something slips through. Zero trust, MFA and conditional access decide who gets in; ITDR checks whether those decisions are being abused or undermined.
-
-Typical ITDR capabilities include continuous assessment of identity posture and misconfigurations, monitoring for compromised credentials, detection of suspicious identity behavior such as unusual privilege changes or token abuse, and automated response such as disabling an account or revoking sessions. For example, Sophos ITDR is offered for Sophos XDR and Sophos MDR customers, and combines identity-risk monitoring with dark web credential scanning.
-
-How the four layers work together
-
-No single control stops every identity attack. Each layer covers a gap in the others, so an attacker must defeat all of them in sequence rather than just one.
-
-Attack stage
-
-Common technique
-
-Layer that stops or limits it
-
-Obtain credentials
-
-Phishing, password spraying, credential stuffing, leaked passwords
-
-Phishing-resistant MFA makes stolen passwords and relayed codes useless; ITDR flags exposed credentials so they can be reset early
-
-Bypass MFA
-
-Adversary-in-the-middle phishing, MFA fatigue, SIM swapping, help-desk social engineering
-
-FIDO2 keys and passkeys resist relay; removing weak fallbacks and hardening recovery closes the side doors
-
-Use a stolen session or token
-
-Session hijacking, token theft from a compromised device
-
-Conditional access requires a compliant device, short session lifetimes and re-evaluation on risk; ITDR detects anomalous token use
-
-Escalate privileges
-
-Over-privileged accounts, misconfigured groups, new admin roles
-
-Zero trust least privilege and just-in-time access limit what exists to abuse; ITDR alerts on risky permission changes and misconfigurations
-
-Move laterally
-
-Reusing credentials across systems
-
-Micro-segmentation and per-request verification confine the attacker; ITDR spots unusual access patterns
-
-Persist or exfiltrate
-
-New credentials, hidden mailbox rules, bulk downloads
-
-Conditional access session limits; ITDR automated response disables the account and revokes sessions
-
-Three feedback loops make the combination stronger than the sum of its parts:
-
-Detection tightens prevention. When ITDR spots a risky user or leaked credential, that risk signal can drive conditional access to demand stronger authentication, restrict the session or block access.
-
-Prevention reduces noise. Phishing-resistant MFA and least privilege remove entire classes of attack, so ITDR alerts that remain are fewer and more meaningful.
-
-Posture assessment shrinks the attack surface. ITDR finds stale accounts, excessive privileges and weak configurations that zero trust policy then corrects, including the gaps in conditional access coverage itself.
-
-The result is defense in depth for identity. Phishing-resistant MFA makes credential attacks much harder, conditional access limits what a stolen session can do, zero trust confines any intruder to a small slice of the environment, and ITDR shortens the time between compromise and containment.
-
-Benefits of using the four layers together
-
-Used together, the layers deliver benefits that none of them provide alone. No combination eliminates risk, but the overall likelihood and impact of a successful identity attack fall substantially.
-
-Fewer successful attacks. Phishing-resistant MFA removes the most common routes in, such as phishing, password reuse and code relay, so far fewer attempts reach the later stages.
-
-No single point of failure. If one control is bypassed, misconfigured or unavailable, another still stands in the attacker’s path. An attacker must defeat authentication, policy, segmentation and monitoring in sequence.
-
-Smaller damage when something does fail. Least privilege, segmentation and short, risk-evaluated sessions limit what a compromised account can reach, so incidents stay contained.
-
-Faster detection and response. ITDR and automated actions such as disabling an account or revoking sessions shorten the time an attacker stays undetected, which is often what determines the cost of a breach.
-
-Adaptive security with less friction. Because risk signals drive conditional access, low-risk users pass smoothly while risky sessions face stronger challenges or are blocked.
-
-Continuous improvement. Detection findings, such as stale accounts, excessive privileges and policy gaps, feed back into zero trust policy, so the environment becomes harder to attack over time.
-
-Better evidence for audits and investigations. Every access decision and identity event is recorded and can be traced, which supports compliance and incident response.
-
-Metrics that support the layered approach
-
-Published studies and industry reports back each layer with measurable results, though none test all four layers together. The figures below come from different studies, so treat them as supporting evidence rather than one combined forecast.
-
-Layer
-
-Metric
-
-Source
-
-Identity as the target
-
-Stolen credentials were the initial access vector in 22% of breaches in the 2025 Verizon report, and 54% of ransomware victims had credentials in infostealer logs
-
-Verizon, SpyCloud
-
-MFA
-
-MFA cut the risk of account compromise by 99.22% overall and 98.56% when credentials had leaked
-
-Microsoft Research
-
-MFA
-
-More than 99.9% of compromised Microsoft accounts did not use MFA
-
-Microsoft
-
-Phishing-resistant MFA
-
-Google reported no confirmed account takeovers among 85,000+ employees after requiring physical security keys; a two-year study found one-time codes failed about 3% of the time versus 0% for keys
-
-Krebs on Security, TechTarget
-
-Conditional access
-
-Challenging suspicious sign-ins cut Microsoft account hacking by more than 80%
-
-Microsoft
-
-Conditional access and identity protection
-
-A commissioned Forrester study found a 30% reduction in identity-related risk exposure for a composite organization
-
-Microsoft and Forrester
-
-Zero trust, MFA and conditional access
-
-A commissioned Forrester study reported a 25% to 35% improvement in mean time to respond
-
-Forrester
-
-Detection and response
-
-Breaches that took longer than 200 days to contain cost $1.14 million more on average; the average lifecycle was 241 days
-
-IBM report coverage
-
-Detection and response
-
-Organizations that detected a breach internally saved $900,000 compared with those told by the attacker
-
-Help Net Security
-
-Detection and response
-
-Extensive use of AI and automation in security saved $1.9 million per breach and shortened the lifecycle by 80 days
-
-IBM
-
-How to read these figures. Several come from vendor-commissioned or single-company data, such as Microsoft’s own tenants, Google’s workforce and Forrester composite models, so results will vary. The IBM figures cover automation and detection in general, not ITDR specifically. Credential abuse is also shifting: Infosecurity Magazine reports that the 2026 Verizon report found vulnerability exploitation overtaking it as the top initial access vector, with credential abuse at 13%, partly because pretexting was counted separately. Credentials remain a major route, so identity controls matter, but they should sit alongside patching and other defenses.
-
-Taken together, the data points the same way for each layer. MFA, and phishing-resistant MFA in particular, removes most credential attacks. Risk-based conditional access further reduces successful compromises. Faster detection and containment lowers the cost of those that remain.
-
-Deploying all four layers is demanding, however. The next section describes the obstacles organizations meet and how to overcome them.
-
-Obstacles to deployment
-
-The main obstacles are rarely the technology itself; they are legacy systems, incomplete asset and identity inventories, user resistance, cost, and organizational habits.
-
-1. Legacy systems and protocols. Older applications, on-premises servers and operational technology often cannot use modern authentication. They may rely on basic authentication, NTLM or shared service accounts, which conditional access cannot evaluate well. Mitigations include placing legacy apps behind an identity-aware proxy, wrapping them with a modern gateway, replacing them on a funded schedule, and isolating what cannot be changed.
-
-2. Poor visibility into assets and identities. You cannot write least-privilege policy for resources you have not inventoried. Many organizations have stale accounts, orphaned service accounts, shadow IT and unmanaged devices. A realistic first phase is discovery: users, devices, applications, data flows and who needs access to what.
-
-3. Identity-system sprawl. Multiple directories, inconsistent group structures and unclear ownership make consistent policy hard. Consolidating on a single authoritative identity provider, with clean role definitions, is usually a prerequisite.
-
-4. User resistance and friction. People dislike extra prompts, and enrolling hardware keys is a change in habit. Poorly tuned policies cause lockouts and help-desk surges, which erode executive support. Clear communication, staged rollout, pilot groups and good self-service enrollment reduce the pain.
-
-5. Account recovery as the weak link. If a lost key can be bypassed by a phone call to the help desk or an SMS reset, attackers will use that route. Recovery needs strong identity proofing, such as verified in-person or video checks, manager approval for high-risk roles, and spare authenticators issued in advance.
-
-6. Device diversity and unmanaged devices. Device-compliance checks require device management. Bring-your-own-device programs, contractors and shared kiosks complicate this. Options include app-level protection, browser-isolated sessions and limited access for unmanaged devices.
-
-7. Cost and resourcing. Hardware keys, device-management and identity licenses, integration work and training all cost money, and zero trust competes with other priorities. Costs are easier to justify when tied to reduced breach and fraud risk, and when the rollout starts with the highest-risk users and systems.
-
-8. Policy complexity and risk of lockout. Overlapping or conflicting conditional access rules can accidentally block everyone, including administrators. Use report-only or audit modes first, maintain tested emergency (break-glass) accounts excluded from policies and protected by strong controls, and review policies under change control.
-
-9. Skills and organizational culture. Zero trust crosses identity, network, endpoint, application and data teams that often work separately. Without an executive sponsor, shared ownership and clear metrics, it stalls as a collection of disconnected projects.
-
-10. Third-party and partner access. External users and vendors may not support your authentication standards. Federation, guest identities with scoped access, and contractual security requirements help.
-
-11. Alert fatigue and unclear response ownership. ITDR is only useful if someone acts on its findings. Without tuned detections and agreed playbooks, teams drown in alerts or hesitate to disable accounts. Define who responds, which actions can be automated safely, and consider a managed detection service if in-house coverage is thin.
-
-A practical rollout and conclusion
-
-A phased rollout that starts with the highest-risk identities and builds outward is the most reliable path, and it can show security gains within months rather than years.
-
-Discover and baseline. Inventory identities, devices, applications and data; consolidate on one identity provider; turn on logging.
-
-Protect privileged access first. Enforce phishing-resistant MFA for administrators and executives, and set up tested break-glass accounts.
-
-Block the obvious. Disable legacy authentication and apply baseline conditional access policies in report-only mode, then enforce them.
-
-Add device trust. Enroll devices in management and require compliance for sensitive applications.
-
-Expand to all users. Roll out passkeys or security keys in waves, harden account recovery, and retire weaker authentication methods.
-
-Segment and monitor. Apply least-privilege and micro-segmentation to critical systems, deploy ITDR to monitor identity systems and automate response, and tune conditional access policies using sign-in and risk data.
-
-Measure and iterate. Track phishing-resistant MFA coverage, blocked legacy sign-ins, mean time to detect and help-desk lockout rates.
-
-Zero trust is a journey, not a product. Phishing-resistant MFA closes the most common door attackers use, conditional access ensures every request is judged on current risk rather than past trust, zero trust architecture limits the reach of any intruder, and ITDR catches and contains what the other layers miss. The obstacles are real, but each can be managed with inventory, staged enforcement, strong recovery processes, tuned monitoring and executive backing. Organizations that start with their most privileged accounts see risk fall quickly and build momentum for the broader program.
-
 ### [pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing](https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer/)
 2026-12-22 · Snyk Blog · Snyk
 Evidence: first-party · single source · full text
@@ -13124,6 +13034,364 @@ This campaign set up repositories, inflated its rankings and changed its files w
 The check that matters most runs on the machine where the agent is about to execute the skill, against the exact files it's about to run. That's the same lesson from our ToxicSkills research earlier this year, which found 76 confirmed malicious payloads among 3,984 skills from ClawHub and skills.sh.
 
 If you have questions about your exposure, contact your Snyk account team or Snyk Support.
+
+### [How Zero Trust, MFA, Conditional Access and ITDR Stop Identity Attacks](https://www.sophos.com/en-us/blog/how-zero-trust-mfa-conditional-access-and-itdr-stop-identity-attacks)
+2026-12-22 · Sophos Blogs · Sophos
+Evidence: first-party · single source · full text
+
+> Identity threat detection and response (ITDR) ITDR adds the detection layer that prevention controls lack: it watches identity systems for attacks and weaknesses, and responds...
+
+This article is part of an ongoing series from Sophos frontline security operations specialists, sharing the expertise they use to strengthen our industry-leading Managed Detection and Response (MDR) service and defend customers against evolving AI-era threats.
+
+Why the perimeter failed
+
+Traditional security assumed that anything inside the corporate network could be trusted. That assumption broke down as work moved to cloud services, personal devices, remote locations and third-party partners. Once an attacker steals a single credential, a perimeter model lets them move freely. Zero trust, as described in NIST SP 800-207, starts from the opposite premise: no user, device or network location is trusted by default. Every access request is authenticated, authorized and evaluated against current context before it is granted, and access is limited to the specific resource needed. Three principles anchor the model: verify explicitly, grant least privilege, and assume breach. The sections that follow cover the three controls that make those principles enforceable in daily operations: strong MFA, conditional access and ITDR. Identity is the focus because attackers now log in far more often than they break in.
+
+Advantages of a zero-trust model
+
+Zero trust reduces the damage a single compromised account or device can cause, while giving security teams better visibility and giving users more flexible access.
+
+Smaller blast radius. Least-privilege access and micro-segmentation stop an intruder who lands on one system from reaching the rest. Lateral movement, the step that turns a minor incident into a breach, becomes much harder.
+
+Protection for a distributed workforce. Access decisions depend on identity, device health and context rather than network location, so the same policy covers the office, home, and cloud-hosted applications.
+
+Stronger defense against credential theft. Stolen passwords are not enough on their own, because the device, risk level and location are also checked at each request.
+
+Better visibility and detection. Because every request is evaluated and logged, teams get a continuous record of who accessed what, from where, and under which conditions. That data speeds up investigation and anomaly detection.
+
+Easier compliance. Granular access controls and audit trails map well to frameworks such as NIST, ISO 27001, HIPAA and PCI DSS.
+
+Safer cloud and partner access. Contractors, vendors and SaaS applications can be given narrow, time-limited access without extending network trust.
+
+Better user experience over time. Risk-based decisions let low-risk, healthy-device sign-ins pass smoothly and reserve friction for unusual activity.
+
+The most secure MFA: phishing-resistant authentication
+
+The strongest MFA available today is phishing-resistant, public-key authentication based on FIDO2/WebAuthn, delivered through hardware security keys or device-bound passkeys. Not all MFA is equal, and the differences matter.
+
+Method
+
+Phishing resistance
+
+Typical weakness
+
+SMS or voice codes
+
+Low
+
+SIM swapping, interception
+
+Email codes
+
+Low
+
+Relies on a possibly compromised mailbox
+
+Authenticator app one-time codes (TOTP)
+
+Low to moderate
+
+Codes can be relayed by a fake login page
+
+Push approval
+
+Moderate
+
+MFA fatigue and prompt-bombing; number matching helps
+
+Smart card or certificate (PIV/CAC)
+
+High
+
+Heavy infrastructure and lifecycle cost
+
+FIDO2 hardware security key
+
+Highest
+
+Loss and replacement logistics
+
+Passkey bound to a managed device
+
+High
+
+Depends on device security and sync policy
+
+Why FIDO2 is stronger. During sign-in, the key signs a challenge that is cryptographically tied to the real website's domain. A look-alike phishing site cannot obtain a valid response, and no shared secret or one-time code exists to steal or replay. Adversary-in-the-middle phishing kits, which defeat codes and many push prompts, fail against it.
+
+Practical guidance.
+
+Require hardware security keys, or device-bound passkeys on managed devices, for administrators and other high-risk roles first.
+
+Register at least two authenticators per person so that a lost key does not lock someone out.
+
+Disable weaker fallback methods once rollout is complete; an attacker will target the weakest method that still works.
+
+Pair authentication with device trust, since a strong login on a compromised device still carries risk.
+
+Strong authentication proves who is signing in, but it does not say whether a given sign-in should be allowed. That decision is made by conditional access.
+
+Conditional access policies
+
+Conditional access is the policy engine that makes zero trust operational: it evaluates signals about each sign-in and decides whether to allow, challenge or block it.
+
+A policy follows an if-then pattern. If a user in a given group accesses a given application under certain conditions, then require a specific control.
+
+Signal (the if)
+
+Examples
+
+User and role
+
+Administrator, finance staff, contractor, guest
+
+Device state
+
+Managed, compliant, encrypted, patched, jailbroken
+
+Location and network
+
+Trusted country, anonymizing proxy, impossible travel
+
+Application sensitivity
+
+Payroll system versus a company wiki
+
+Real-time risk
+
+Leaked credentials, unusual sign-in behavior, malware activity
+
+Decision (the then)
+
+Examples
+
+Allow
+
+Low-risk sign-in from a compliant device
+
+Require stronger authentication
+
+Phishing-resistant MFA for admins or risky sessions
+
+Limit the session
+
+Read-only access, no downloads, shorter session lifetime
+
+Require a compliant device or password reset
+
+Remediate before access continues
+
+Block
+
+Legacy protocols, high-risk sign-ins, disallowed regions
+
+Typical baseline policies. Require phishing-resistant MFA for all administrators; block legacy authentication; require compliant devices for sensitive applications; step up authentication when sign-in risk is elevated; and limit or block access from unmanaged devices.
+
+Why it matters. Static rules treat every login alike. Conditional access scales the strength of the challenge to the level of risk, which strengthens security where it counts and avoids needless friction where it does not.
+
+Prevention controls such as MFA and conditional access will still miss some attacks, and their policies can drift or contain gaps. Identity threat detection and response covers that remaining risk.
+
+Identity threat detection and response (ITDR)
+
+ITDR adds the detection layer that prevention controls lack: it watches identity systems for attacks and weaknesses, and responds when something slips through. Zero trust, MFA and conditional access decide who gets in; ITDR checks whether those decisions are being abused or undermined.
+
+Typical ITDR capabilities include continuous assessment of identity posture and misconfigurations, monitoring for compromised credentials, detection of suspicious identity behavior such as unusual privilege changes or token abuse, and automated response such as disabling an account or revoking sessions. For example, Sophos ITDR is offered for Sophos XDR and Sophos MDR customers, and combines identity-risk monitoring with dark web credential scanning.
+
+How the four layers work together
+
+No single control stops every identity attack. Each layer covers a gap in the others, so an attacker must defeat all of them in sequence rather than just one.
+
+Attack stage
+
+Common technique
+
+Layer that stops or limits it
+
+Obtain credentials
+
+Phishing, password spraying, credential stuffing, leaked passwords
+
+Phishing-resistant MFA makes stolen passwords and relayed codes useless; ITDR flags exposed credentials so they can be reset early
+
+Bypass MFA
+
+Adversary-in-the-middle phishing, MFA fatigue, SIM swapping, help-desk social engineering
+
+FIDO2 keys and passkeys resist relay; removing weak fallbacks and hardening recovery closes the side doors
+
+Use a stolen session or token
+
+Session hijacking, token theft from a compromised device
+
+Conditional access requires a compliant device, short session lifetimes and re-evaluation on risk; ITDR detects anomalous token use
+
+Escalate privileges
+
+Over-privileged accounts, misconfigured groups, new admin roles
+
+Zero trust least privilege and just-in-time access limit what exists to abuse; ITDR alerts on risky permission changes and misconfigurations
+
+Move laterally
+
+Reusing credentials across systems
+
+Micro-segmentation and per-request verification confine the attacker; ITDR spots unusual access patterns
+
+Persist or exfiltrate
+
+New credentials, hidden mailbox rules, bulk downloads
+
+Conditional access session limits; ITDR automated response disables the account and revokes sessions
+
+Three feedback loops make the combination stronger than the sum of its parts:
+
+Detection tightens prevention. When ITDR spots a risky user or leaked credential, that risk signal can drive conditional access to demand stronger authentication, restrict the session or block access.
+
+Prevention reduces noise. Phishing-resistant MFA and least privilege remove entire classes of attack, so ITDR alerts that remain are fewer and more meaningful.
+
+Posture assessment shrinks the attack surface. ITDR finds stale accounts, excessive privileges and weak configurations that zero trust policy then corrects, including the gaps in conditional access coverage itself.
+
+The result is defense in depth for identity. Phishing-resistant MFA makes credential attacks much harder, conditional access limits what a stolen session can do, zero trust confines any intruder to a small slice of the environment, and ITDR shortens the time between compromise and containment.
+
+Benefits of using the four layers together
+
+Used together, the layers deliver benefits that none of them provide alone. No combination eliminates risk, but the overall likelihood and impact of a successful identity attack fall substantially.
+
+Fewer successful attacks. Phishing-resistant MFA removes the most common routes in, such as phishing, password reuse and code relay, so far fewer attempts reach the later stages.
+
+No single point of failure. If one control is bypassed, misconfigured or unavailable, another still stands in the attacker’s path. An attacker must defeat authentication, policy, segmentation and monitoring in sequence.
+
+Smaller damage when something does fail. Least privilege, segmentation and short, risk-evaluated sessions limit what a compromised account can reach, so incidents stay contained.
+
+Faster detection and response. ITDR and automated actions such as disabling an account or revoking sessions shorten the time an attacker stays undetected, which is often what determines the cost of a breach.
+
+Adaptive security with less friction. Because risk signals drive conditional access, low-risk users pass smoothly while risky sessions face stronger challenges or are blocked.
+
+Continuous improvement. Detection findings, such as stale accounts, excessive privileges and policy gaps, feed back into zero trust policy, so the environment becomes harder to attack over time.
+
+Better evidence for audits and investigations. Every access decision and identity event is recorded and can be traced, which supports compliance and incident response.
+
+Metrics that support the layered approach
+
+Published studies and industry reports back each layer with measurable results, though none test all four layers together. The figures below come from different studies, so treat them as supporting evidence rather than one combined forecast.
+
+Layer
+
+Metric
+
+Source
+
+Identity as the target
+
+Stolen credentials were the initial access vector in 22% of breaches in the 2025 Verizon report, and 54% of ransomware victims had credentials in infostealer logs
+
+Verizon, SpyCloud
+
+MFA
+
+MFA cut the risk of account compromise by 99.22% overall and 98.56% when credentials had leaked
+
+Microsoft Research
+
+MFA
+
+More than 99.9% of compromised Microsoft accounts did not use MFA
+
+Microsoft
+
+Phishing-resistant MFA
+
+Google reported no confirmed account takeovers among 85,000+ employees after requiring physical security keys; a two-year study found one-time codes failed about 3% of the time versus 0% for keys
+
+Krebs on Security, TechTarget
+
+Conditional access
+
+Challenging suspicious sign-ins cut Microsoft account hacking by more than 80%
+
+Microsoft
+
+Conditional access and identity protection
+
+A commissioned Forrester study found a 30% reduction in identity-related risk exposure for a composite organization
+
+Microsoft and Forrester
+
+Zero trust, MFA and conditional access
+
+A commissioned Forrester study reported a 25% to 35% improvement in mean time to respond
+
+Forrester
+
+Detection and response
+
+Breaches that took longer than 200 days to contain cost $1.14 million more on average; the average lifecycle was 241 days
+
+IBM report coverage
+
+Detection and response
+
+Organizations that detected a breach internally saved $900,000 compared with those told by the attacker
+
+Help Net Security
+
+Detection and response
+
+Extensive use of AI and automation in security saved $1.9 million per breach and shortened the lifecycle by 80 days
+
+IBM
+
+How to read these figures. Several come from vendor-commissioned or single-company data, such as Microsoft’s own tenants, Google’s workforce and Forrester composite models, so results will vary. The IBM figures cover automation and detection in general, not ITDR specifically. Credential abuse is also shifting: Infosecurity Magazine reports that the 2026 Verizon report found vulnerability exploitation overtaking it as the top initial access vector, with credential abuse at 13%, partly because pretexting was counted separately. Credentials remain a major route, so identity controls matter, but they should sit alongside patching and other defenses.
+
+Taken together, the data points the same way for each layer. MFA, and phishing-resistant MFA in particular, removes most credential attacks. Risk-based conditional access further reduces successful compromises. Faster detection and containment lowers the cost of those that remain.
+
+Deploying all four layers is demanding, however. The next section describes the obstacles organizations meet and how to overcome them.
+
+Obstacles to deployment
+
+The main obstacles are rarely the technology itself; they are legacy systems, incomplete asset and identity inventories, user resistance, cost, and organizational habits.
+
+1. Legacy systems and protocols. Older applications, on-premises servers and operational technology often cannot use modern authentication. They may rely on basic authentication, NTLM or shared service accounts, which conditional access cannot evaluate well. Mitigations include placing legacy apps behind an identity-aware proxy, wrapping them with a modern gateway, replacing them on a funded schedule, and isolating what cannot be changed.
+
+2. Poor visibility into assets and identities. You cannot write least-privilege policy for resources you have not inventoried. Many organizations have stale accounts, orphaned service accounts, shadow IT and unmanaged devices. A realistic first phase is discovery: users, devices, applications, data flows and who needs access to what.
+
+3. Identity-system sprawl. Multiple directories, inconsistent group structures and unclear ownership make consistent policy hard. Consolidating on a single authoritative identity provider, with clean role definitions, is usually a prerequisite.
+
+4. User resistance and friction. People dislike extra prompts, and enrolling hardware keys is a change in habit. Poorly tuned policies cause lockouts and help-desk surges, which erode executive support. Clear communication, staged rollout, pilot groups and good self-service enrollment reduce the pain.
+
+5. Account recovery as the weak link. If a lost key can be bypassed by a phone call to the help desk or an SMS reset, attackers will use that route. Recovery needs strong identity proofing, such as verified in-person or video checks, manager approval for high-risk roles, and spare authenticators issued in advance.
+
+6. Device diversity and unmanaged devices. Device-compliance checks require device management. Bring-your-own-device programs, contractors and shared kiosks complicate this. Options include app-level protection, browser-isolated sessions and limited access for unmanaged devices.
+
+7. Cost and resourcing. Hardware keys, device-management and identity licenses, integration work and training all cost money, and zero trust competes with other priorities. Costs are easier to justify when tied to reduced breach and fraud risk, and when the rollout starts with the highest-risk users and systems.
+
+8. Policy complexity and risk of lockout. Overlapping or conflicting conditional access rules can accidentally block everyone, including administrators. Use report-only or audit modes first, maintain tested emergency (break-glass) accounts excluded from policies and protected by strong controls, and review policies under change control.
+
+9. Skills and organizational culture. Zero trust crosses identity, network, endpoint, application and data teams that often work separately. Without an executive sponsor, shared ownership and clear metrics, it stalls as a collection of disconnected projects.
+
+10. Third-party and partner access. External users and vendors may not support your authentication standards. Federation, guest identities with scoped access, and contractual security requirements help.
+
+11. Alert fatigue and unclear response ownership. ITDR is only useful if someone acts on its findings. Without tuned detections and agreed playbooks, teams drown in alerts or hesitate to disable accounts. Define who responds, which actions can be automated safely, and consider a managed detection service if in-house coverage is thin.
+
+A practical rollout and conclusion
+
+A phased rollout that starts with the highest-risk identities and builds outward is the most reliable path, and it can show security gains within months rather than years.
+
+Discover and baseline. Inventory identities, devices, applications and data; consolidate on one identity provider; turn on logging.
+
+Protect privileged access first. Enforce phishing-resistant MFA for administrators and executives, and set up tested break-glass accounts.
+
+Block the obvious. Disable legacy authentication and apply baseline conditional access policies in report-only mode, then enforce them.
+
+Add device trust. Enroll devices in management and require compliance for sensitive applications.
+
+Expand to all users. Roll out passkeys or security keys in waves, harden account recovery, and retire weaker authentication methods.
+
+Segment and monitor. Apply least-privilege and micro-segmentation to critical systems, deploy ITDR to monitor identity systems and automate response, and tune conditional access policies using sign-in and risk data.
+
+Measure and iterate. Track phishing-resistant MFA coverage, blocked legacy sign-ins, mean time to detect and help-desk lockout rates.
+
+Zero trust is a journey, not a product. Phishing-resistant MFA closes the most common door attackers use, conditional access ensures every request is judged on current risk rather than past trust, zero trust architecture limits the reach of any intruder, and ITDR catches and contains what the other layers miss. The obstacles are real, but each can be managed with inventory, staged enforcement, strong recovery processes, tuned monitoring and executive backing. Organizations that start with their most privileged accounts see risk fall quickly and build momentum for the broader program.
 
 ### [Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks](https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/)
 2026-12-21 · Palo Alto Unit 42 · Palo Alto Networks
@@ -15222,10 +15490,6 @@ The supply chain is only one part of the story. The full report also covers:
 [Download AI Without Compromise: Securing the Future of UK Business →] https://www.checkpoint.com/resources/items/securing-the-future-of-uk-business
 
 Methodology: Check Point Software commissioned independent research agency Censuswide to survey 204 Chief Information Security Officers and Heads of Security in large and medium-sized businesses across the UK in October 2026.
-
-### [Akira Ransomware: Tactics, CVEs and Defense](https://news.google.com/rss/articles/CBMiakFVX3lxTE5HdFp0eXFqZ0lZTjFlOEVXWWFRb2ZyVmxUWVNQS3h6MVd4Qk05WFBneDBVbGtPNTdmQldnbUZOb0NWYUNlbkl5dUJQTU5ldHlKSXFJVFRkLXdER2l2ZEMtWGlaWTE4cTUtT0E?oc=5)
-2026-12-21 · Google News: SonicWall · SonicWall
-Evidence: aggregator · aggregator only · no text
 
 ### [As financial sector maps out 2027 risks, AI hacking dominates concerns](https://news.google.com/rss/articles/CBMixwFBVV95cUxQTU81LU45UEl2S0VCU3R2TkxRLXNuM1laTVhZbXZOVzBMQ2pxVW80dlRXMTd2R1hmTjU0M1d5UUJFdWtOckthNE55dzZmaElqTFdVM0tMaVpfNzBubGRyX2Q3cG9temFaZXVLdk9uSTNLYkIzYlM2OE9QZHFkcklnY3Y3RDY0bUJ3SERoX0ZieHlYdmJ3NGFSem5IUEg4MlBjcV9TUzJQWmc4bDZ2NmdtNFl0TWdIeW91STA3U2JrMUlXaE5FcEhz0gHHAUFVX3lxTFBqbXM0cVNRcXl1bmNxbDBGeXFiUFhjUGJyaURfSzFHSzRVMHVYaEdfYnhhSk9ncDZrdFRMc3pJSl85dmd1SVY0TjYwcjFqVHVCdTNrTUVTRUpaTDlCMGZkWWxkUXY5LU1GbUtUalpxWVh0ZkF0OVNCdjc5WGJfaGdDeUdUdkItS0E5OERGdWFkUkdrUHp2a0RDMG5icWxwd0U4NkRwOENlRzJ3YndoazN6aS14eVBTa1h1M3lkVmI3TW9ZQ0VqNWM?oc=5)
 2026-12-20 · Google News: PwC · PwC
@@ -17909,10 +18173,6 @@ ebb9f634ae7fec9b4627b7d33479ea802454e661
 
 6f01cd49c559ff36f86ddb79d1833f591f81c9ea
 
-### [In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTWxuYWRUR1dvRGh5cEpWSHctNlhiODdHak5tdG5XLVBDZFBEa2Q1VWtyNGI3QVR1T05oUmstN0ZUM1puXzEzazNmWS1QYW5ldXduTkY2NGc0c0ppMDJOM0ZzaERXMm0yTFlsR2haMHRfNFREeTBLbFRQTzVzWnZZMHp6T28zdXNXS3JfTGVzcnFXWUpyd05BbV84eDJsS1p3TktUdEN3QTdua0lWV1NTQ1hFNGpQWnPSAbwBQVVfeXFMTjBBa2s0cFlwTXRWTmVSUG8tOXRTWkV1dDJMRmY4Y1hZOHdqejl4X1FaQXFCZlBjZU1FVllRTlJ2aHJPRHdRTE1VVWJITTRLRGE3MDBrUFFkNlJzVEI0YS1EWnFrWHZOalBsV3RxNFEzZ2I4enpGc3BmcDQ3VWp0cTFPWGllMktSb1gtUzZmR0pTVDRjWXhWSG91dndJUksxa2x0OHZpcU9XTGNvc1pBVW41WHBKXzlUbDJpWmw?oc=5)
-2026-12-18 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
 ### [Deloitte reveals hackers stole payroll data of nearly 390,000 employees](https://news.google.com/rss/articles/CBMivwFBVV95cUxNYmlkXzVvRkF1TEpaQjFyYzY4U3ZXUXY4bjNFT1Z2OUE4SlBpU3V2cmFGMlVZRFQ4UUVVWE9UOVdzM3lDNEdkXzBlRkdnMTBHMzh6OGZEc3lPRldyV2Q5OEcyTVV1Nm1iYlY1R3VhM0llaXhUV3paYW1HTHBjYzdxUjB0NEZxUERSUW4tREFtYWlnenUxY1pyQ1I0WmRCSVdaVXVwUzVySHh2Sk03V0lOTzkyS0M2dkp6Z1RDa0ZWMA?oc=5)
 2026-12-18 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
@@ -17924,6 +18184,80 @@ Evidence: press · 2 sources · full text
 > VMware on Thursday revealed its key products contain critical vulnerabilities that can allow an attacker to execute code on the host
 
 VMware on Thursday revealed its key products contain critical vulnerabilities that can allow an attacker to execute code on the host. CVE-2026-149556 is a 9.3-rated SVGA out-of-bounds memory access vulnerability in the company’s flagship ESX hypervisor and Cloud Foundation suite, plus the Workstation and Fusion desktop hypervisors. It’s the worst of the lot because it’s a VM escape – the worst case scenario in which an attacker with access to a guest VM can execute code on a host. The culprit is a virtual SVGA device, and the flaw is only present in VMs that have 3D graphics enabled. If exploited, a malicious actor with local administrative privileges on a virtual machine could execute code on the host. VMware has updated its software to address the issues. If it’s not possible to install that new code – VMware acknowledges that the pre-holiday timing of its advisory is “not optimal” – users can disable 3D graphics in a VM. VMware warns that doing so “requires a guest operating system reboot for every virtual machine that has 3D graphics enabled.” CVE-2026-149557 only effects Workstation and Fusion. It’s also a 9.3-rated a heap-overflow vulnerability that can facilitate to executing code on the host. The vulnerability is in the Plan 9 Filesystem Protocol, which enables communication between guest and host and is disabled by default. CVE-2026-149558 also earned a 9.3 rating and only impacts Workstation and Fusion. It’s an easier one to handle as it is only present in the VMXNET3 virtual network adapter. No other vNIC has the problem. Also on Thursday, VMware addressed CVE-2026-126533, a 9.9-rated Kubernetes flaw present in its vSphere Supervisor, Data Services Manager, vSphere Kubernetes, Cloud Foundation, vSphere Foundation and VMware Telco Cloud Platform products. The flaw is present in Kubernetes' kube-controller-manager and k8s.io/client-go tools, which expose the garbage collector's privileged service account and grant cluster-wide access across every namespace of an affected cluster and of any Kubernetes clusters it manages. VMware’s products aren’t immune to that, so the Broadcom business unit has recommended mitigation strategies that we can’t see as Virtzilla’s knowledge base articles are only accessible to those with appropriate product licenses. The Kubernetes project advises upgrading to patched versions of kube-controller-manager and k8s.io/client-go v0.37.4. At a guess, VMware offers the same advice, with some details on how to do the upgrade for its products. ®
+
+### [Why your coding agent looks like a C2 implant](https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant)
+2026-12-18 · Falco / Sysdig Blog · Falco / Sysdig
+Evidence: first-party · single source · full text
+
+> In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections
+
+I recently joined a panel on AI agent security with the VP and Head of AI Security at Sapiens, Matt Adams, at the Ground Truth London event. The discussion helped sharpen my own mental model of AI agentic security, and to see firsthand how much variation there is amongst organizations and their approach to AI security. In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections.
+
+My take is that we must treat a coding agent as an untrusted actor using a trusted identity, and anchor the controls and records we rely on outside its loop. Starting from what a coding agent really does, look at how it fails, and where the controls and records can sit so that they still hold up when the agent gets it wrong.
+
+What a coding agent really does
+
+Strip away the AI branding and look at what we install when we adopt an agentic harness: a local process with access to the shell, the filesystem, and the user's credentials. This harness packages local context, sends it over HTTPS to a remote endpoint, gets structured instructions back, runs them, and feeds the output into the next turn.
+
+If you are familiar with offensive tooling, this looks similar to a C2 implant. A command-and-control (C2) implant runs on a host, beacons out over normal web traffic, runs commands through local modules, and sends back the output. A coding agent runs the same loop, with its control plane behind the model provider's API.
+
+The obvious difference is who sits at the other end and how the program ends up on your machine. For an agent, the other end is, hopefully, a legitimate model provider, but the key point here is that whoever can assign the agent tasks inherits its reach: the shell, the files, and the credentials of the user who runs it. This analogy has limits; an agent is not malware, and it usually does what we ask. But I think it is useful to highlight the risks we accept when we install agents.
+
+Unsurprisingly, attackers have started to experiment with the victim's own agents. In the s1ngularity supply chain attack of August 2025, a malicious Nx package on npm prompted the AI command-line tools already on the victims' machines to search the filesystem for secrets and configuration files. The technique was crude, but it shows attackers are experimenting with using the agents that we already run.
+
+Mistake or hijacking?
+
+If whoever tasks the agent inherits its reach, the next question is how the agent ends up doing something we did not want. For agents, the risks come down to two broad cases:
+
+Misinterpretation is easy to picture. Ask a colleague to "clean up the test environment," and shared context sets the limits without anyone saying them. Ask an agent, and it fills the gaps with its best statistical guess. Better models and more context will make that gap smaller, but I do not think they will close it. Natural language is ambiguous, and that ambiguity is both what makes agents useful and where much of the new risk comes from. If we had to state every constraint formally, we would lose the convenience that made us adopt agents in the first place.
+
+Hijacking comes from a missing separation between instructions and data. Models read trusted instructions and untrusted content in the same token stream, so code comments, issues, READMEs, web pages, and MCP tool descriptions can all steer what the agent does. In the C2 frame, this is indirect remote command execution over a trusted channel. When OpenAI described its defenses for ChatGPT Atlas in late 2025, it said that prompt injection "is unlikely to ever be fully 'solved.'"
+
+Both failures come from basic properties of the models, so we should expect them to be a possibility with any model that we can use today. You cannot filter every injected instruction or rule out every misreading, so the useful question is where to put the controls that still hold when the agent gets it wrong.
+
+A layered view of the agentic deployment
+
+If a failure cannot be removed inside the agent, the answer has to come from the architecture around it. The controls we lean on should be the ones that do not depend on the model being right.
+
+Architectural patterns such as Simon Willison's lethal trifecta and Meta's Agents Rule of Two, or running the agent in a contained environment, are the best way to limit what a failure can cost before it happens. But the safest agent is often the least useful one, so we tend to accept some degree of risk on purpose. Whatever architecture we choose, we still need layers that govern what the agent does and detect when an accepted risk turns into an incident.
+
+When building a detection and control strategy, I find it useful to look at where each component of the agentic loop runs. The picture above shows two boundaries: what we control, and what depends on the model being right.
+
+The model sits outside our control. Unless we host it ourselves, it is a black box, and we rely on the provider's safety training and guardrails to make it refuse harmful actions. These are a necessary filter, but a non-deterministic one: they lower the odds of a harmful action, but they cannot guarantee a refusal, and an attacker can rephrase until one gets through.
+
+The agent harness, such as Claude Code, Codex CLI, or Gemini CLI, runs on our endpoint, so we control its configuration. It writes the agent log: the user's request, the tool calls, and their results. Its controls are useful (system prompts, permission prompts, tool hooks, and sandboxes that the operating system enforces), but the harness sits inside the agent's loop, and two of its gaps are structural:
+
+First, the agent log records the tool calls that the agent intended, not the operating system activity those calls cause. In our report on AI agents, the agent log had no record of 82% of the credential files that the agent read, while the kernel recorded every read.
+
+Second, its strongest gate, a human in the loop, is often skipped. In our data, 61% of tool calls ran with no human approval, most of them in auto mode where a classifier model reviews actions and blocks the ones it judges risky. So the gate depends on a model again, and recent Claude Code versions start in auto mode by default.
+
+The rest of the picture sits outside the loop and does not depend on the model: the kernel on the same endpoint, an optional AI gateway on the path to the model provider, and the company systems whose audit logs record what the agent reached.
+
+Outside the agent's loop
+
+Each of these three approaches sees a different part of what the agent does. The AI gateway sits closest to the loop: It is a proxy that the organization runs between the harness and the model provider. The agent cannot edit its record, and it is one place to apply policy to every model turn, such as data loss prevention, a list of allowed models, or budgets. Claude Code, for example, can be set to refuse any session that does not go through the company gateway. But the gateway sees only what the harness sends: the tool calls that the model proposes and the results that the harness reports back, not what those calls did on the endpoint.
+
+The kernel sits closest to what actually happens on the endpoint, and it does not depend on which model drives the agent. A local model, or a tool that is not set to use the gateway, never shows up in the gateway's record. The kernel still sees it: every process start, file open, and network connection passes through it, whether you watch it with eBPF on Linux, Apple's Endpoint Security framework on macOS, or kernel callbacks and ETW on Windows. That gives it three properties that the model, the guardrails, and the harness do not have:
+
+It cannot be prompt-injected. An instruction in a README cannot convince the kernel to skip an execve or a file open.
+
+It sees the whole process tree. Child binaries, spawned scripts, and native CLI tools that read credentials on their own are all recorded, so a blocked action cannot be rerouted through another tool without the kernel seeing it.
+
+It enforces deterministically. If a policy says an agent's process tree must not read SSH keys or connect to an unknown host, the kernel can block or stop it at machine speed, without waiting for a model to reconsider.
+
+The company systems complete the picture. Their audit logs record what the agent reached and what changed. No single component is enough. The kernel cannot tell what the user asked for, the gateway cannot see what ran, and the audit logs cannot tell the agent from the user. The kernel record is what closes these gaps. It names the agent's process tree and the account it ran under, so we can line it up against the identity and timestamps in the audit logs and see which actions came from the agent and which came from the person. To govern agents, we need all three of them. The agent log says what was asked, the kernel what ran, and the audit logs what the agent reached. Only together do they distinguish a requested action from a hijacked one.
+
+Controls that hold up when the agent is wrong
+
+A coding agent runs the same loop as a C2 implant, with the identity and the reach of the user who runs it. It will sometimes misread what we asked, and someone else will sometimes steer it, because both failures come from how the models work. Architectural patterns can limit what a failure costs, but most useful deployments still accept some of that risk.
+
+That leaves the question of which controls and which records to trust. The model, its guardrails, and the harness sit inside the agent's loop. They are useful, but they can fail together with the model, and they write their own record. The AI gateway, the kernel, and the company systems sit outside the loop and do not depend on the model being right. None of them sees the whole picture alone, but together they can tell you which actions were requested and which are the result of hijacking.
+
+My takeaway is to treat the agent as a untrusted actor that uses a trusted identity. Keep the agent log for intent, but put the controls you rely on and the records you investigate with outside its loop, and read them together so every action is tied to an action and the person it acted on behalf of.
+
+Get the complete kit for defending AI
+
+Seven free resources, all yours.
 
 ### [How to Build a Threat Actor Profile for Your Organization](https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future)
 2026-12-18 · Recorded Future · Recorded Future
@@ -18080,80 +18414,6 @@ Through continuous threat actor tracking. Teams watch each actor's infrastructur
 What tools are used in threat actor profiling?
 
 Many teams combine external threat intelligence, SIEM and EDR for internal telemetry, SOAR for automation, malware sandboxes, and open-source intelligence (OSINT). Many store profiles in a TIP and map TTPs to MITRE ATT&CK. Recorded Future integrates with these tools, including TIPs, to deliver real-time intelligence into existing workflows.
-
-### [Why your coding agent looks like a C2 implant](https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant)
-2026-12-18 · Falco / Sysdig Blog · Falco / Sysdig
-Evidence: first-party · single source · full text
-
-> In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections
-
-I recently joined a panel on AI agent security with the VP and Head of AI Security at Sapiens, Matt Adams, at the Ground Truth London event. The discussion helped sharpen my own mental model of AI agentic security, and to see firsthand how much variation there is amongst organizations and their approach to AI security. In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections.
-
-My take is that we must treat a coding agent as an untrusted actor using a trusted identity, and anchor the controls and records we rely on outside its loop. Starting from what a coding agent really does, look at how it fails, and where the controls and records can sit so that they still hold up when the agent gets it wrong.
-
-What a coding agent really does
-
-Strip away the AI branding and look at what we install when we adopt an agentic harness: a local process with access to the shell, the filesystem, and the user's credentials. This harness packages local context, sends it over HTTPS to a remote endpoint, gets structured instructions back, runs them, and feeds the output into the next turn.
-
-If you are familiar with offensive tooling, this looks similar to a C2 implant. A command-and-control (C2) implant runs on a host, beacons out over normal web traffic, runs commands through local modules, and sends back the output. A coding agent runs the same loop, with its control plane behind the model provider's API.
-
-The obvious difference is who sits at the other end and how the program ends up on your machine. For an agent, the other end is, hopefully, a legitimate model provider, but the key point here is that whoever can assign the agent tasks inherits its reach: the shell, the files, and the credentials of the user who runs it. This analogy has limits; an agent is not malware, and it usually does what we ask. But I think it is useful to highlight the risks we accept when we install agents.
-
-Unsurprisingly, attackers have started to experiment with the victim's own agents. In the s1ngularity supply chain attack of August 2025, a malicious Nx package on npm prompted the AI command-line tools already on the victims' machines to search the filesystem for secrets and configuration files. The technique was crude, but it shows attackers are experimenting with using the agents that we already run.
-
-Mistake or hijacking?
-
-If whoever tasks the agent inherits its reach, the next question is how the agent ends up doing something we did not want. For agents, the risks come down to two broad cases:
-
-Misinterpretation is easy to picture. Ask a colleague to "clean up the test environment," and shared context sets the limits without anyone saying them. Ask an agent, and it fills the gaps with its best statistical guess. Better models and more context will make that gap smaller, but I do not think they will close it. Natural language is ambiguous, and that ambiguity is both what makes agents useful and where much of the new risk comes from. If we had to state every constraint formally, we would lose the convenience that made us adopt agents in the first place.
-
-Hijacking comes from a missing separation between instructions and data. Models read trusted instructions and untrusted content in the same token stream, so code comments, issues, READMEs, web pages, and MCP tool descriptions can all steer what the agent does. In the C2 frame, this is indirect remote command execution over a trusted channel. When OpenAI described its defenses for ChatGPT Atlas in late 2025, it said that prompt injection "is unlikely to ever be fully 'solved.'"
-
-Both failures come from basic properties of the models, so we should expect them to be a possibility with any model that we can use today. You cannot filter every injected instruction or rule out every misreading, so the useful question is where to put the controls that still hold when the agent gets it wrong.
-
-A layered view of the agentic deployment
-
-If a failure cannot be removed inside the agent, the answer has to come from the architecture around it. The controls we lean on should be the ones that do not depend on the model being right.
-
-Architectural patterns such as Simon Willison's lethal trifecta and Meta's Agents Rule of Two, or running the agent in a contained environment, are the best way to limit what a failure can cost before it happens. But the safest agent is often the least useful one, so we tend to accept some degree of risk on purpose. Whatever architecture we choose, we still need layers that govern what the agent does and detect when an accepted risk turns into an incident.
-
-When building a detection and control strategy, I find it useful to look at where each component of the agentic loop runs. The picture above shows two boundaries: what we control, and what depends on the model being right.
-
-The model sits outside our control. Unless we host it ourselves, it is a black box, and we rely on the provider's safety training and guardrails to make it refuse harmful actions. These are a necessary filter, but a non-deterministic one: they lower the odds of a harmful action, but they cannot guarantee a refusal, and an attacker can rephrase until one gets through.
-
-The agent harness, such as Claude Code, Codex CLI, or Gemini CLI, runs on our endpoint, so we control its configuration. It writes the agent log: the user's request, the tool calls, and their results. Its controls are useful (system prompts, permission prompts, tool hooks, and sandboxes that the operating system enforces), but the harness sits inside the agent's loop, and two of its gaps are structural:
-
-First, the agent log records the tool calls that the agent intended, not the operating system activity those calls cause. In our report on AI agents, the agent log had no record of 82% of the credential files that the agent read, while the kernel recorded every read.
-
-Second, its strongest gate, a human in the loop, is often skipped. In our data, 61% of tool calls ran with no human approval, most of them in auto mode where a classifier model reviews actions and blocks the ones it judges risky. So the gate depends on a model again, and recent Claude Code versions start in auto mode by default.
-
-The rest of the picture sits outside the loop and does not depend on the model: the kernel on the same endpoint, an optional AI gateway on the path to the model provider, and the company systems whose audit logs record what the agent reached.
-
-Outside the agent's loop
-
-Each of these three approaches sees a different part of what the agent does. The AI gateway sits closest to the loop: It is a proxy that the organization runs between the harness and the model provider. The agent cannot edit its record, and it is one place to apply policy to every model turn, such as data loss prevention, a list of allowed models, or budgets. Claude Code, for example, can be set to refuse any session that does not go through the company gateway. But the gateway sees only what the harness sends: the tool calls that the model proposes and the results that the harness reports back, not what those calls did on the endpoint.
-
-The kernel sits closest to what actually happens on the endpoint, and it does not depend on which model drives the agent. A local model, or a tool that is not set to use the gateway, never shows up in the gateway's record. The kernel still sees it: every process start, file open, and network connection passes through it, whether you watch it with eBPF on Linux, Apple's Endpoint Security framework on macOS, or kernel callbacks and ETW on Windows. That gives it three properties that the model, the guardrails, and the harness do not have:
-
-It cannot be prompt-injected. An instruction in a README cannot convince the kernel to skip an execve or a file open.
-
-It sees the whole process tree. Child binaries, spawned scripts, and native CLI tools that read credentials on their own are all recorded, so a blocked action cannot be rerouted through another tool without the kernel seeing it.
-
-It enforces deterministically. If a policy says an agent's process tree must not read SSH keys or connect to an unknown host, the kernel can block or stop it at machine speed, without waiting for a model to reconsider.
-
-The company systems complete the picture. Their audit logs record what the agent reached and what changed. No single component is enough. The kernel cannot tell what the user asked for, the gateway cannot see what ran, and the audit logs cannot tell the agent from the user. The kernel record is what closes these gaps. It names the agent's process tree and the account it ran under, so we can line it up against the identity and timestamps in the audit logs and see which actions came from the agent and which came from the person. To govern agents, we need all three of them. The agent log says what was asked, the kernel what ran, and the audit logs what the agent reached. Only together do they distinguish a requested action from a hijacked one.
-
-Controls that hold up when the agent is wrong
-
-A coding agent runs the same loop as a C2 implant, with the identity and the reach of the user who runs it. It will sometimes misread what we asked, and someone else will sometimes steer it, because both failures come from how the models work. Architectural patterns can limit what a failure costs, but most useful deployments still accept some of that risk.
-
-That leaves the question of which controls and which records to trust. The model, its guardrails, and the harness sit inside the agent's loop. They are useful, but they can fail together with the model, and they write their own record. The AI gateway, the kernel, and the company systems sit outside the loop and do not depend on the model being right. None of them sees the whole picture alone, but together they can tell you which actions were requested and which are the result of hijacking.
-
-My takeaway is to treat the agent as a untrusted actor that uses a trusted identity. Keep the agent log for intent, but put the controls you rely on and the records you investigate with outside its loop, and read them together so every action is tied to an action and the person it acted on behalf of.
-
-Get the complete kit for defending AI
-
-Seven free resources, all yours.
 
 ### [Stored Safely, Sent Anywhere: How Varonis Threat Labs Made Databases Leak Credentials](https://www.varonis.com/blog/oracle-neo4j-clickhouse-credential-leak)
 2026-12-18 · Varonis Blog · Varonis
@@ -21899,34 +22159,6 @@ StepSecurity's broader advice was to "treat logs of public repositories as publi
 2026-12-16 · Proofpoint Blog · Proofpoint
 Evidence: first-party · 2 sources · no text
 
-### [LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI](https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/)
-2026-12-16 · SentinelLabs · SentinelOne
-Evidence: first-party · single source · full text
-
-> Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach...
-
-In this LABScon 26 presentation, Dreadnode's Martin Wendiggensen asks what the AI threat to defenders realistically looks like. Lab announcements and benchmarks, he argues, measure what a model could do at its best, and treating that potential as the expected threat skews defenders' threat models.
-
-A threat actor running campaigns for volume has reasons to avoid frontier models altogether, since lab guardrails degrade the output and lab threat intelligence teams are watching. The more economical choice is the least capable open-weights model that still gets the job done.
-
-Using speed, scale and proliferation as his lens, Martin and his Dreadnode colleagues used leading open-weights models, including DeepSeek and Kimi, to drive agentic attackers against a simulated Windows enterprise network. He looks at which of the environment's vulnerabilities the models exploit and what their activity looks like from the defender's side.
-
-Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach costs in preparation and expertise.
-
-The talk closes on defence as Martin describes pitting attacking and defending models against each other in the same environment. With the ground truth from each side used to score the other, the simulation offers a way to produce hard-to-come-by blue team training data. Dreadnode has open-sourced the environment as DreadGOAD, a fork of the Game of Active Directory (GOAD) lab, alongside the Ares agent platform.
-
-This talk speaks to red and blue teamers, defenders preparing for AI-driven intrusions, and researchers tracking the proliferation of AI offensive capability. Interested viewers will come away with a clearer picture of what open-weights attackers do on an enterprise network, and the tools to test that against their own.
-
-About the Author
-
-Martin Wendiggensen is an AI Research Scientist at Dreadnode and PhD candidate at Johns Hopkins AIST. His research focuses on how AI is shifting the Cybersecurity Offensive-Defensive Balance. He has conducted research at NATO as well as the University of Mannheim and specialized in leveraging High Performance Computing for applied research on AI capabilities at Hopkins. Currently, he is a visiting researcher at ETH Zurich and writes a twice-monthly column explaining the technology of AI to a general audience for one of Europe’s largest newspapers.
-
-About LABScon
-
-This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
-
-Keep up with all the latest on LABScon here.
-
 ### [You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers](https://blog.cloudflare.com/oidc-workers-bindings/)
 2026-12-16 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
@@ -22088,6 +22320,34 @@ Get started
 The federated_credentials and oidc_tokens bindings are in open beta. The Cloudflare developer docs include step-by-step guides for configuring each provider — AWS IAM, Google Cloud, Anthropic, and OpenAI — with trust policy examples and SDK setup. Start with the federated credentials documentation to begin connecting to external services without static credentials.
 
 We’d love to hear which providers you want us to add built-in support for next. Tell us on X, and follow @cloudflaredev. We want to do everything possible to let developers building on Cloudflare replace the need for static API keys.
+
+### [LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI](https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/)
+2026-12-16 · SentinelLabs · SentinelOne
+Evidence: first-party · single source · full text
+
+> Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach...
+
+In this LABScon 26 presentation, Dreadnode's Martin Wendiggensen asks what the AI threat to defenders realistically looks like. Lab announcements and benchmarks, he argues, measure what a model could do at its best, and treating that potential as the expected threat skews defenders' threat models.
+
+A threat actor running campaigns for volume has reasons to avoid frontier models altogether, since lab guardrails degrade the output and lab threat intelligence teams are watching. The more economical choice is the least capable open-weights model that still gets the job done.
+
+Using speed, scale and proliferation as his lens, Martin and his Dreadnode colleagues used leading open-weights models, including DeepSeek and Kimi, to drive agentic attackers against a simulated Windows enterprise network. He looks at which of the environment's vulnerabilities the models exploit and what their activity looks like from the defender's side.
+
+Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach costs in preparation and expertise.
+
+The talk closes on defence as Martin describes pitting attacking and defending models against each other in the same environment. With the ground truth from each side used to score the other, the simulation offers a way to produce hard-to-come-by blue team training data. Dreadnode has open-sourced the environment as DreadGOAD, a fork of the Game of Active Directory (GOAD) lab, alongside the Ares agent platform.
+
+This talk speaks to red and blue teamers, defenders preparing for AI-driven intrusions, and researchers tracking the proliferation of AI offensive capability. Interested viewers will come away with a clearer picture of what open-weights attackers do on an enterprise network, and the tools to test that against their own.
+
+About the Author
+
+Martin Wendiggensen is an AI Research Scientist at Dreadnode and PhD candidate at Johns Hopkins AIST. His research focuses on how AI is shifting the Cybersecurity Offensive-Defensive Balance. He has conducted research at NATO as well as the University of Mannheim and specialized in leveraging High Performance Computing for applied research on AI capabilities at Hopkins. Currently, he is a visiting researcher at ETH Zurich and writes a twice-monthly column explaining the technology of AI to a general audience for one of Europe’s largest newspapers.
+
+About LABScon
+
+This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
+
+Keep up with all the latest on LABScon here.
 
 ### [UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas](https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/)
 2026-12-16 · Infosecurity Magazine
@@ -28022,6 +28282,10 @@ Evidence: aggregator · aggregator only · no text
 ### [Deloitte US tells staff about payroll breach 80 days after intrusion](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGhiSTRuaXBROEEySzNqdXBiX3F5VW9xUEpkeTlhOHZoWWpQTUlKQTZlckFEa2phQ1pvekt0SlZKQlpqckRQbmdoME1wOHpRNnlFSldxU1hvTTMxM3AzQ2ZFcnZWZGxLQXlEQ3B4MVhFYXlGeVdmSGMtSEZBNlBRakR3MVhuNW9KOFVXUDlvSl9za2hDT2k0Q3ZEa19GSUZIRXpJQ1YwOVc4ZFZkX2Q0?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
+
+### [Deloitte Confirms Data Breach Exposing US Employee Payroll Records](https://news.google.com/rss/articles/CBMibEFVX3lxTE95RTh3WXJxLV9HWlktWDdOQ09qM3FTSTF5SzFLam5vaHFfUVpTbWI2MVMxWkQ3Xy1maWVtSE5BaWFJUE85RjJfME0zXzVzQkZ5b0p4TFFxRVByYjlzTWZCYlYxZXJtaGVOQ0tvLdIBckFVX3lxTFBuVjVGdW5zajd4MW9kNHJKaUdxR0QybGltdjFrSnQ4RFM3V0VTSGF4NzFFb2tFc1E0THBXZzB2ZmFsWVZHcDZ6ZGZNeENKZV9wTVFISElyVDZKQ211NXhYQW5aTG9qU2pHTUJaX0NOQ2FMdw?oc=5)
+2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
 
 ### [AI-Driven Attacks Are Surging. Why an Incident Response Retainer Matters Now](https://arcticwolf.com/resources/blog/why-an-incident-response-retainer-matters-now/)
 2026-12-11 · Arctic Wolf Blog · Arctic Wolf
@@ -37291,6 +37555,10 @@ TFG later revealed that customer data was breached in the incident.
 
 Image credit: mailcaroline / Shutterstock.com
 
+### [Accenture Probes Ransomware Claims and Client Data Risks](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYlZCUVhVdVQzSS1XWUdjam9JUklNSGI2aF94WGloYWF3YmhDMElqaVZrX0ZiaUFEVDlLZ0g3dDJGTTdSVUxvdWpuRFB5ZXdQRkZDVXRzQWdBZHR0QmRCUzZ1X1hONUljWVhPVVdSYjBGMlVlakNwWFppZHU3Wl9JallPdkx2LXVvSzR2ZXJZTlVOdHpN?oc=5)
+2026-12-04 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
 ### [Phishing Defense During Critical Service Outages](https://cofense.com/blog/phishing-defense-during-critical-service-outages)
 2026-12-04 · Cofense Blog
 Evidence: first-party · single source · full text
@@ -39406,10 +39674,6 @@ Among the most common or highest-grossing for cybercriminals include investment 
 Social media companies earned nearly £3.8bn ($5.2bn) in revenue from malicious ads in Europe last year, off the back of almost one trillion impressions, according to a Juniper Research study published in February.
 
 “Scam adverts will stay on these services until they cost more than they earn,” argued Frost “Whether through fines or contributions to reimbursement, the cost of the harm must fall on the providers that profit from it.”
-
-### [Accenture Responds to INC Ransomware Group’s Data Theft Claims](https://news.google.com/rss/articles/CBMilgFBVV95cUxQREdvR3hBX0xpZFQ3bFp4dVNEU2VoLUxHam5NVU1OejBJVndwSWl3c1dOTDdXUW40NU1UOU8yZ2JnMWR6VXNDSmJiTzBwdnZ1QVJkZ3cyam1tY0Q2V08yVmE0cDJZR1loc0VyX3ozSS1GeVJySTBwRWI2NEZPMW1FOWoycFZ3QzUtWEN6bF80QmhMMUpRYlHSAZsBQVVfeXFMT3FLMTYwOXJ4ZGJjbFBkMHlDdHh0RE8tLUhDaW1yNjV0eXc0dGZaYmNjYkVINm9vdkdqMGIwaGszZUM1WW9seEhzUmtwN1ZYNVBmTllCdXNiODl5eDdZNXlJYlotSmU2WHBZUU1HeHFvdkw3ODNkOWh1eDJxV2JyQklqblozUk02WkJXeXhnbGgwQlhmOHV1RTdtdEU?oc=5)
-2026-12-03 · Google News: Accenture · Accenture
-Evidence: aggregator · single source · no text
 
 ### [Accenture and Foxconn hit by INC and WhiteArmor Ransomware Gangs in separate Cyberattacks](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnJBVG5PbllJTVpOWEpGX3NtcEllelQyQkpPeUpQT0hqZFV0dlhFOC1pS2lYOEgwell0YlhZY0ZyNmVjQlRoUUY2RGpybnMwMndTSmpEbHZuTFphd3paRGNlTlo4V1p2dU5BNTQxdkczVHpKcWFuaHVfOWpOcVp1NzNmdUFaWERLalBPZ1JOa0JOejJNb1poWV9wRjcwdGJxc0tNMXdoVExnbTRWTVRaR2l3cGZnOVY0ZDljWmpRM1lGM3hKdExvVQ?oc=5)
 2026-12-03 · Google News: Accenture · Accenture

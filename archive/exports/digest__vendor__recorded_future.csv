@@ -1,4 +1,167 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+e70d79e0f461,e70d79e0f461,2026-12-29 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Data Security Posture Management; Endpoint Security; Identity Security Posture Management; Threat Intelligence,Article,Vendor Data Breach Early Detection Guide | Recorded Future,https://www.recordedfuture.com/blog/vendor-data-breach,"Attackers move faster than contract negotiations, so your first five actions should happen within hours: Cut off exposed access: Revoke or rotate the credentials, API keys, and...","Many organizations learn about a vendor data breach from the vendor itself, often weeks or months after the attacker got in. By then, the stolen data may already be for sale, and the vendor's access into your environment may already have been abused.
+
+Yet the earliest evidence rarely sits inside the vendor's network. Leaked credentials, extortion posts, access-for-sale listings, and exposed infrastructure often surface first, in places security and third-party risk teams can watch.
+
+With the right threat intelligence, teams can spot those signals, confirm what they mean, and start containing exposure while the vendor is still investigating.
+
+Key takeaways
+
+Vendor breaches often surface first through external signals rather than vendor notifications.
+
+Early warning signs include leaked credentials, unusual domain activity, exposed data, and threat actor chatter.
+
+A repeatable triage process helps teams confirm risk faster and reduce response delays.
+
+Threat intelligence and open-source intelligence (OSINT) extend visibility beyond what vendors choose, or are able, to disclose.
+
+Why vendor breaches are often discovered late
+
+Vendor breaches surface late because the compromised systems aren't yours to watch. Your EDR, SIEM, and identity logs stop at your perimeter, but your data, credentials, and integrations don't. Questionnaires and SOC 2 reports show how a vendor's controls performed in the past, not whether an attacker is in its network today.
+
+That gap is widening, and it’s slow to close. Third-party involvement reached 48% of breaches in Verizon’s latest report, up from 30% the year before, and breaches that began with a supply chain compromise took 258 days on average to identify and contain.
+
+During those windows, the first warning often does not come from the vendor.
+
+In 2023, the Cl0p ransomware group exploited a MOVEit Transfer zero-day and stole data from thousands of organizations. Many weren't MOVEit customers at all. Their exposure came through vendors that were, and many had no idea they were at risk until news of the breaches surfaced.
+
+During those windows, the first public sign of trouble often comes from the attackers rather than the vendor.
+
+Every day between those first signals and a formal notice gives attackers more time to reuse stolen data and access, while your organization stays accountable for data it no longer controls.
+
+Waiting for notice means accepting the vendor's timeline. Watching for the signals attackers leave behind lets you set your own.
+
+Early warning signs that a vendor may have been breached
+
+The earliest signs of a third-party vendor data breach usually appear outside the vendor's network: on criminal forums and extortion sites, in infostealer logs and internet scan data, and in your own logs.
+
+No single signal proves a third-party vendor data breach. Yet tracking weaker signals worth logging, alongside stronger ones worth validating right away, creates a framework for faster response.
+
+Signal type
+
+Weaker form: log and watch
+
+Stronger form: validate now
+
+Leaked credentials
+
+Old vendor credentials in a recycled combo list
+
+Fresh infostealer logs with session cookies or admin credentials for vendor staff
+
+Extortion and data sales
+
+Unverified forum claim naming the vendor
+
+Vendor listed on a ransomware extortion site, or a sample that matches your data
+
+Dark web chatter
+
+General discussion of the vendor's technology
+
+An access broker selling VPN or admin access that matches the vendor
+
+Exposed infrastructure
+
+Weak TLS settings or missing security headers
+
+Internet-facing systems running a product under active exploitation
+
+Domain activity
+
+A newly registered lookalike domain
+
+A lookalike domain sending invoices, or vendor IPs talking to known command-and-control (C2) servers
+
+Vendor connections in your environment
+
+A single failed login
+
+An integration account pulling unusual data volumes from unfamiliar infrastructure
+
+Two independent weaker signals pointing to the same vendor within a few days can call for the same urgency as a single strong one, and unusual activity from vendor connections inside your environment needs the closest watch. That’s where a vendor’s compromise becomes your incident.
+
+A compromised vendor brings its trusted access with it, so attackers can reach your systems without an exploit.
+
+For example, a vendor account signing in from a new location or device, at an unusual hour, or reaching systems it doesn't normally touch leaves traces in your own logs, often before anyone announces a breach.
+
+Each of those traces is a reason to check whether the vendor has been compromised, and a chance to act before the vendor says anything.
+
+How to check if a vendor has had a data breach
+
+To check whether a vendor has experienced a data breach, validate the signal before escalating it. A consistent workflow keeps a single forum post from triggering a fire drill, but keeps a real incident from sitting in someone's inbox.
+
+Confirm attribution: Match domains, IP ranges, people, and data fields to make sure the signal points to your vendor, not a similarly named company, a former subsidiary, or a reseller.
+
+Map your exposure: Check what data the vendor holds, which systems it connects to, and which accounts and tokens it uses.
+
+Check public sources: Review the vendor's status page and trust center, SEC Form 8-K filings, state attorney general breach notices, and breach coverage from researchers and news outlets.
+
+Corroborate: Look for a second, independent signal in threat intelligence or your own logs.
+
+Decide and record: Escalate, monitor, or close according to the situation, and document why.
+
+The decision in step five should rest on evidence rather than instinct. Escalate when a strong indicator is confirmed, when leaked samples match data you share with the vendor, or when your own telemetry shows unusual activity from the vendor's accounts or IP space.
+
+What to do when a vendor has a data breach
+
+Once a vendor breach is confirmed, you need to contain first and coordinate second. Attackers move faster than contract negotiations, so your first five actions should happen within hours:
+
+Cut off exposed access: Revoke or rotate the credentials, API keys, and OAuth tokens the vendor uses or stores, and suspend integrations until the vendor confirms containment.
+
+Notify the right people: Bring in the vendor's business owner, plus incident response for compromised connections, legal and privacy for personal or regulated data, and procurement for contract terms.
+
+Preserve evidence: Keep logs, intelligence findings, and vendor communications, and start a timeline of when each signal appeared.
+
+Request details in writing: Ask the vendor for scope, affected data, indicators of compromise (IOCs), and a named contact, citing the notification terms in your contract.
+
+Hunt for follow-on activity: Review vendor-linked accounts and IP ranges across the full exposure window, and warn finance about payment-change requests.
+
+How threat intelligence supports earlier vendor breach detection
+
+Threat intelligence enables earlier detection by monitoring where vendor breaches surface first and by connecting what it finds to the vendors you rely on. Instead of waiting for a disclosure, teams can see the leaked credential, the extortion listing, or the access-for-sale post soon after it appears, with enough context to judge whether it's credible and how much it matters.
+
+Doing that by hand across hundreds of vendors isn't realistic. Recorded Future Third-Party Risk does it continuously, drawing on the Intelligence Graph®, which indexes more than one million sources, and on research from Insikt Group® to help separate credible claims from noise.
+
+The result is getting ahead of the vendor's response timeline. Teams can start validating and containing a breach when enough signals call for action, not when a notification arrives, which can be weeks or months after the fact.
+
+How to mitigate vendor data breach risks over time
+
+Mitigating vendor data breach risks means making each relationship harder to exploit and easier to monitor.
+
+Check breach history and exposure during onboarding, and write specific notification windows and IOC-sharing duties into contracts. Grant least-privilege access with MFA and narrowly scoped tokens. Monitor critical suppliers continuously, rehearse a third-party breach scenario at least once a year, and revoke access cleanly when contracts end.
+
+However, none of this works if everything rests with one team. Procurement, third-party risk management, security operations, and legal each own part of the response, so agree on who acts on which signal before you need to.
+
+A quick self-check shows how ready your team is today. Which vendors hold your most sensitive data or access? Would you know within a day if one of them appeared on an extortion site? If not, those are the signals you're missing.
+
+Get ahead of the next vendor breach
+
+Leaked credentials, extortion posts, and unusual activity from third-party connections often expose a vendor breach well before a formal notice arrives. Teams that watch for those signals, validate them against clear criteria, and act on what they confirm can limit the damage on their own terms.
+
+Ready to stop waiting for disclosures? Book a demo of Recorded Future Third-Party Risk and find out how early warning signs can reach your team before your vendor does.
+
+Vendor data breach early detection FAQs
+
+How do you mitigate vendor data breach risks?
+
+You mitigate vendor data breach risks by limiting what vendors can reach and continuously monitoring your most critical suppliers. Check breach history before signing, grant least-privilege access with MFA, write notification windows and IOC-sharing duties into contracts, rehearse a breach scenario regularly, and revoke access when contracts end.
+
+What tools do security teams use to monitor vendor risk?
+
+Many teams combine threat intelligence, dark web and credential monitoring, and security ratings or attack surface tools to watch vendors from the outside. Third-party risk management (TPRM) and governance, risk, and compliance (GRC) platforms manage the vendor inventory and assessments, while SIEM and SOAR tools alert on vendor-linked activity inside the environment. The value comes from connecting them.
+
+How do you prioritize which vendors need the most monitoring?
+
+Prioritize vendors by the damage a breach would cause. Score each one on data sensitivity, level of access to your systems, business criticality, and external exposure. Vendors that rank high on two or more factors belong in your top tier, with continuous monitoring and the tightest contract terms.
+
+How should procurement and security teams work together on vendor breaches?
+
+Procurement should own the relationship and contract, third-party risk teams the assessment, and security the monitoring and response. All of them need a shared vendor inventory with a named owner and security contact for each vendor, plus an agreed escalation path that says who can suspend one. Legal joins for notification decisions.
+
+What should be in a vendor breach response playbook?
+
+A vendor breach response playbook should include current vendor security contacts, escalation criteria, steps to revoke each vendor's access, evidence-handling procedures, notification decision points, and communication templates. End it with a post-incident review that updates contracts, vendor tiers, and monitoring.",first-party,1,full
 ee89df749ac5,ee89df749ac5,2026-12-18 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Threat Intelligence,Article,How to Build a Threat Actor Profile for Your Organization,https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future,"Turn each overlap into a detection, a hunt, or a patch priority, using exploitation data such as that from Vulnerability Prioritization to decide which patches come first","Most security teams are not short on adversary information. Threat reports, indicator feeds, and alerts arrive every day. What they lack is clear answers to two simple questions: who is most likely to target us, and how?
 
 Threat actor profiling helps answer both. It pulls scattered evidence into a structured view of an adversary's motives, methods, infrastructure, and targets, and then measures that view against the organization's own industry, technology, and exposure.

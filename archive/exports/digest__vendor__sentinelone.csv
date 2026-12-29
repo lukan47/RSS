@@ -1,4 +1,109 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+e4ea781c4c5c,e4ea781c4c5c,2026-12-29 15:00 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,LevelBlue Blog,Email and Collaboration Security; Identity Security Posture Management; Attack Surface Discovery,Article,LevelBlue Wrapped 2026: The Year Attackers Stopped Breaking In and Started Logging In,https://www.levelblue.com/blogs/levelblue-blog/levelblue-wrapped-2026-the-year-attackers-stopped-breaking-in-and-started-logging-in,"Attackers phished, called the help desk, reused tokens, and exploited internet-facing systems","The defining attacks of 2026 rarely needed a brand-new trick. Attackers phished, called the help desk, reused tokens, and exploited internet-facing systems. What changed was how quickly they moved, how much of their access looked legitimate, and what they did once they had it.
+
+Over the year, our incident response teams and LevelBlue SpiderLabs tracked those changes through quarterly threat briefings, business email compromise (BEC) research, and a study of cyberwarfare.
+
+A few stand-out stats from 2026:
+
+5x year-over-year increase in requests for emergency response from our teams
+
+60% more incident response engagements in October 2026 than October 2025, earning it the nickname ""Black October""
+
+By Q3, 56% engagements began within 10 days of compromise (up from 49% in Q2)
+
+79-100% of tracked BEC cases where MFA was deployed but bypassed by attackers
+
+83% of attack cases involved data exfiltration by Q3
+
+40% of monthly BEC samples tried to pull victims off corporate email and onto personal email, text, or chat apps
+
+Let's dig into the stories – and findings – behind the stats to prepare your team for what to keep an eye on in 2027.
+
+Attackers got faster and October proved it
+
+Intrusions that used to unfold over weeks now play out in days, and sometimes hours. The clock that matters shrank all year: by Q3, more than half of our engagements started within ten days of the initial compromise.
+
+Then came Black October. A surge of high-profile vulnerabilities, exploited at record speed, pushed our incident response engagements 60% higher than in October 2025, which was 35% above the normal monthly rate we had seen thus far in 2026.
+
+It fits a wider pattern: requests for emergency response from our team have increased fivefold year over year - a pattern we expect to continue.
+
+Our recommendation for 2027: Use quieter months to prepare for the next surge. Keep a current inventory of internet-facing systems, patch by what attackers can actually reach, and decide in advance who can revoke a session, isolate a host, or suspend an account.
+
+Anticipate threats and protect your business with LevelBlue.
+
+Explore Services
+
+Identity became the perimeter and trust became the way in
+
+Attackers stopped hacking systems and started logging into them. They used stolen credentials, hijacked OAuth tokens, exposed API keys, and machine identities nobody was watching. A valid login doesn't trip the alarms that malware does.
+
+Getting that login still starts with people. Social engineering was the #1 way in all year , and the playbook kept evolving: Teams impersonation, help desk scams, ClickFix campaigns that get victims to run the malicious command themselves, and vishing that talks users through an MFA bypass. MFA is now nearly universal, and it was bypassed in almost every BEC case where we saw it deployed. Deploying MFA isn't the finish line anymore. Deploying phishing-resistant MFA is.
+
+BEC data showed the same craft at scale. Six trends defined our 2026 BEC research, and we expect all six to stick around in 2027:
+
+Off the grid: victims get moved from work email to personal email, text, or chat apps, where security tools can't see.
+
+Tailored files: industry-specific attachments make the ask feel like routine business.
+
+Name in the subject line: impersonated executive names dodge filters that only inspect the ""From"" field.
+
+Pressure by repetition: follow-up emails manufacture urgency.
+
+Fake paper trails: invoice threads between ""vendors"" and ""executives"" make a fraudulent request look already approved.
+
+Bilingual bait: mixing English with an executive's native language adds believability and slips past detection.
+
+Our recommendation for 2027: Watch what happens after login, such as new device enrollments and unusual token use. Inventory OAuth grants, API keys, and service accounts, then shrink their permissions. Require callback verification for help desk resets and payment changes.
+
+Smash-and-grab became the business model
+
+Ransomware isn't dead, but it's no longer required. In Q3, 83% of cases involved exfiltration, and attackers increasingly skipped the encryption and went straight to extortion. Steal the data, name a price, and move on. That means fewer moving parts, a faster payday, and nothing for your backups to restore.
+
+The year's most active extortion groups, in no particular order: Akira, INC, Qilin, ShinyHunters, Play, Icarus, Helix, and The Gentlemen. Many of their smash-and-grab operations lean on everyday tools like rclone, WinSCP, 7-Zip, and WinRAR, which look a lot like normal admin work.
+
+A defense that waits for a ransom note to sound the alarm now catches only part of the problem. By then, the data is already gone.
+
+Our recommendation for 2027: Know where your sensitive data lives and who can reach it. Alert on large outbound transfers, surprise archive creation, and new cloud storage destinations. Make sure your incident plan covers a theft-only extortion demand.
+
+The target list went physical
+
+The year's most sobering reminder came from our SpiderLabs report, How Cyberwarfare Is Reshaping the Connected World. The techniques were familiar, but the objectives were not.
+
+In March, an attacker reportedly took over an administrator account at medical technology company Stryker and used its own device management tool to wipe tens of thousands of devices, with no ransomware involved. In October and November, attackers manipulated refrigeration controllers at hundreds of supermarkets across Europe, with some stores reportedly hitting roughly 50°C and writing off entire inventories. The report doesn't attribute those attacks to a state, but the impact was clear. Emergency-warning apps in Ukraine and Russia pushed false alerts to the public. State-linked operators were removed from all four of Singapore's major telecom networks. Drone strikes physically damaged cloud data centers in the Gulf.
+
+The same exposure extended across other essential services. In the U.S., attacks against water and wastewater systems targeted internet-facing industrial controllers, disrupting operators' ability to monitor and control equipment. In the UK, a cyber incident left a small electricity generator unavailable for several days. Across these environments, remote access, exposed control systems and connected infrastructure created opportunities for cyber incidents to affect physical operations.
+
+The bottom line: attackers are using trust, legitimate access, and shared dependencies against the people relying on them.
+
+Our recommendation for 2027: Map your critical suppliers and the connected equipment you didn't know was connected. Lock down remote access to operational systems and rehearse how essential services keep running if prevention fails.
+
+AI changed the rules
+
+AI introduced a new set of challenges for security teams in 2026.
+
+Unrestricted models and hosted services made potentially harmful capabilities more accessible, while autonomous AI agents introduced new risks around enterprise access, permissions and oversight.
+
+The risks extended to organizations building and deploying AI themselves. SpiderLabs examined how attackers can manipulate the assumptions of offensive AI agents, why AI applications require specialized penetration testing, and how AI-assisted software development can introduce vulnerabilities and supply-chain weaknesses.
+
+Across these developments, one challenge kept emerging: AI adoption is moving quickly, creating new dependencies and access pathways that security teams need to understand and protect.
+
+Our recommendation for 2027: Establish visibility into AI tools, agents and applications across your environment. Inventory their permissions and data access, establish security requirements for AI-assisted development, and test AI systems against realistic adversarial scenarios.
+
+What 2027 will ask of defenders
+
+Our experts expect the same playbook with the volume turned up: more attacks, launched faster, aimed at trust, identity, and the dependencies you share with everyone else. AI agents will add a new kind of insider to the mix, with real permissions and machine-speed reach. In 2027, the organizations that suffer the most from attacks won't be the ones that are breached, but the ones that failed to prepare proper recovery.
+
+Start the year with three tests:
+
+Can you revoke a compromised identity, human or machine, within minutes?
+
+Would you notice data leaving before an extortion note told you?
+
+Have you restored a critical system under realistic conditions?
+
+Anything short of a confident yes is where to begin.
+
+Want the full forecast? Read our 2027 predictions series: Part 1: The AI Security Tipping Point, Part 2: The Future of the Threat Landscape, and Part 3: Cyber Resilience Becomes the Key Measure of Success.",first-party,1,full
 28190214a8da,28190214a8da,2026-12-28 21:40 UTC,Vulnerabilities & Patching,SentinelOne,The Register Security,Vulnerability Management; Network Security,Article,Starlink praised for quick patch of RCE vuln in Dishy terminal,https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495,"The initial exploit was developed using a pair of first-gen Dishies, but was later found to work on the entire lineup of Starlink terminals","Millions of people rely on SpaceX’s Starlink satellite internet service, which, as you might expect, has made it a target for ne'er-do-wells looking to disrupt said access. This week at the Chaos Communication Congress in Hamburg, Germany, a pair of Vienna University of Technology researchers, Georg Felber and Johannes Berndorfer, demonstrated a remote full-chain exploit which enabled them to gain full control of a Starlink user terminal, which you may recognize by its nickname, Dishy. But before you get too concerned, the ISP patched it back in March after the researchers pointed it out confidentially. Exploiting the Starlink network, Berndorfer notes, is of particular interest to Russian and Chinese militaries, which have highlighted the strategic importance of the network. That’s hardly surprising given that both the US and Ukrainian militaries use the Elon-net for certain comms functions. The exploit was not trivial. Berndorfer, an embedded systems security researcher, and Felber, a binary and kernel exploit wizard, took months to find it. To start, they disassembled the dishes and extracted their firmware. Then they patched QEMU, a popular emulation platform, to run the firmware kernel. This, Felber says, took months of work on its own before they were able to get the kernel running. Eventually, they discovered a network service called sxtftpd running on the user terminal that delivers firmware updates to Starlink’s advanced power supply unit (APSU) – essentially a glorified PoE injector. Felber goes into gratuitous detail on the software exploit in his CCC presentation, which you can find here, but in a nutshell, by impersonating the file server’s client, the researchers were able to trigger a stack overflow, corrupting the terminal’s memory in such a way as to gain remote code execution. The exploit is notable in that it didn’t rely on physical access to the Dishy itself. Instead, hijackers needed direct network access to the terminal, either over Ethernet or through the supplied Starlink router operating in bypass mode. That’s a considerably lower barrier to entry than physically cracking open the dish, but simply gaining access to the target’s Wi-Fi network wouldn’t necessarily have been enough. The initial exploit was developed using a pair of first-gen Dishies, but was later found to work on the entire lineup of Starlink terminals. Felber and Berndorfer informed SpaceX when they discovered it – before they told the public – and SpaceX almost immediately issued a patch that closed the hole. Berndorfer offered high praise for the company's reaction. “That’s not normal. Colleagues of ours have reported flaws to other companies and those flaws stayed open for months,” he said in a university blog post this week. The duo say that, in addition to patching its Starlink terminals, the company invited them to discuss the exploit with its engineers, paid out a “substantial bug bounty,” and provided them with security hardware and research access in order to help identify and flag other vulnerabilities. ®",press,1,full
 c733da31183e,c733da31183e,2026-12-25 14:00 UTC,General Security News,SentinelOne,SentinelOne Blog,AI Security; Vulnerability Management; Email and Collaboration Security; Endpoint Security,Article,"The Best, the Worst and the Ugliest in Cybersecurity | 2026 Edition",https://www.sentinelone.com/blog/the-best-the-worst-and-the-ugliest-in-cybersecurity-2026-edition/,"At the network edge, Interlock ransomware exploited a Cisco FMC zero-day for 36 days before disclosure, CISA issued an emergency directive over a Cisco SD-WAN flaw, and a...","As 2026 draws to a close, we’re stepping back from our weekly The Good, the Bad and the Ugly roundup to look across the whole year. Agentic AI remained an undercurrent throughout our Good, Bad and Ugly stories, alongside a steady run of takedowns and extraditions and a string of critical flaws all exploited within hours of disclosure. Here are the stories that defined the best, the worst, and the ugliest moments in cybersecurity this year.
 
@@ -111,7 +216,6 @@ Help someone you loveSet up MFA or a password manager for a parent or grandparen
 If something goes wrong
 
 We all make mistakes from time to time, but taking prompt action can make all the difference in staying safe. Should you accidentally click a suspicious link or share sensitive details, simply update your passwords right away, reach out to your financial institution if money might be involved, and don't hesitate to inform someone you trust, as reporting an incident early helps mitigate damage and protects those around you.",first-party,1,full
-138cd313d270,138cd313d270,2026-12-23 07:46 UTC,General Security News,SentinelOne,Google News: SonicWall,Network Security,Article,Top 10 Firewalls for Startups in 2027,https://news.google.com/rss/articles/CBMiWEFVX3lxTE96RXI1MEN4LTNGOFgtWXQ4VUk3cXpFTWhpa0FyZzIwTDh5SDhKTl9tZDIwczRuWE8wVGJJZ2dXWVhMd1pCcnBWV0pFWDN3Y2dZWDNBa3pla1fSAVhBVV95cUxPekVyNTBDeC0zRjhYLVl0OFVJN3F6RU1oaWtBcmcyMEw4eUg4Sk5fbWQyMHM0blhPMFRiSWdnV1lYTHdaQnJwVldKRVgzd2NnWVgzQWt6ZWtX?oc=5,,,aggregator,0,none
 64ada571f1d0,64ada571f1d0,2026-12-21 16:00 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Infosecurity Magazine,Data Security Posture Management; Identity Security Posture Management; Mobile Security,Article,Eurostar Warns Travelers of Scams After Supplier App Incident,https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/,Eurostar has confirmed a security incident linked to a supplier app and warned passengers to watch for scam messages about their journeys,"Eurostar has confirmed a security incident linked to a supplier app and warned passengers to watch for scam messages about their journeys.
 
 The incident took place on December 17, and Eurostar disclosed it in a December 19 statement on its press site. The high-speed rail operator said customers' payment details, passport information and passwords had not been compromised.

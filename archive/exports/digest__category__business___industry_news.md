@@ -1,8 +1,16 @@
-# CI Overwatch digest: 2026-12-29 22:52 PHT
-56 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-30 05:09 PHT
+57 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (56)
+## Business & Industry News (57)
+### [Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data; Settlement Requires Security Improvements](https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/)
+2026-12-29 · Databreaches.net
+Evidence: press · single source · excerpt only
+
+> Another data breach enforcement action by New York’s Attorney General
+
+Another data breach enforcement action by New York’s Attorney General. Note the cybersecurity improvements required by the settlement. December 28, 2026 NEW YORK – New York Attorney General Letitia James today joined the attorneys general of Connecticut and Massachusetts in securing $7 million from Yale New Haven Health, an academic health system based in Connecticut,...
+
 ### [CrowdStrike Named a Frost Radar™ Visionary Leader in Exposure Discovery, Assessment, and Prioritization](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-frost-radartm-visionary-leader-exposure)
 2026-12-28 · CrowdStrike IR News · CrowdStrike
 Evidence: first-party · 2 sources · excerpt only

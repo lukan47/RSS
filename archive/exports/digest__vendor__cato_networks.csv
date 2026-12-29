@@ -1,4 +1,83 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+7650f9fbfc8e,7650f9fbfc8e,2026-12-29 15:58 UTC,General Security News,Cato Networks,Cato Networks Blog,AI Security; Cloud IPS; Vulnerability Management,Article,Are You ARTEX-Ready? We Asked Novee to Put Cato to the Test,https://www.catonetworks.com/blog/are-you-artex-ready-we-asked-novee-to-put-cato-to-the-test/,Its AI agents run an attack from reconnaissance through exploitation with little human involvement,"Written in collaboration with the Novee Security Research team. See Novee’s article here.
+
+Attackers used ARTEX to attempt sign-ins to more than 2,250 Microsoft 365 tenants. Google tracked an intrusion that went from one compromised account to deep system access in 15 minutes. That leaves little time to contain a breach.
+
+ARTEX is an open-source penetration testing framework adopted by attackers. Its AI agents run an attack from reconnaissance through exploitation with little human involvement. The techniques are familiar. The speed isn’t.
+
+A network take-over by Artex: Cato’s Agentic threat prevention was disabled
+
+How much of an AI-powered attack could your defenses stop on their own?
+
+We had already demonstrated Cato’s Agentic Threat Prevention efficacy against an agentic attacker; next came ARTEX. We partnered with Novee Security, an AI-powered offensive security platform, to study how adaptive offensive AI and autonomous defenses respond to each other.
+
+We put each other to the test. Novee showed us which routes its agent could still take after Cato Agentic Threat Prevention (AGTP) intervened. We showed Novee what Cato blocked and why. With each round, we used what we learned to strengthen AGTP’s defenses and refine how Novee’s agent responds to a block. The short version: Cato held up. After several rounds of offensive testing and defensive improvements, AGTP stopped both ARTEX and Novee from reaching their objectives.
+
+Artex contained: could not get past Cato’s Agentic Threat Prevention
+
+A technical analysis will follow; here’s what we learned.
+
+Tougher than ARTEX alone: Novee got an inside look
+
+Novee ran both ARTEX and its own offensive AI agents in a vulnerable Active Directory lab with a few dozen workstations and servers, including SharePoint and SQL Server. The goal: take over the Windows domain and reach the most valuable assets.
+
+We first ran Cato in Monitor mode to see how both agents attacked unopposed, then tested both agentic attackers with Cato’s IPS and AGTP in place.
+
+After each round, we exchanged logs. To further challenge Cato’s defenses, Novee told its agents that AGTP was in place, instructed them to keep trying to bypass Cato’s blocks rather than give up, and we even let them see the names of the protections AGTP triggered. What Novee’s agents did then surprised us: they probed which actions triggered each protection, then went dormant until restrictions expired. In response, we made protections escalate as evidence builds, by tightening them or extending their duration.
+
+Novee’s agents adapted their attack strategy in response to each block, but their attempts also hinted at their next move. AGTP used those clues to set protections before the agent changed tactics, without human intervention.
+
+Preparing for ARTEX: four lessons
+
+1. Detection-to-protection time must drop to zero
+
+Without AGTP, Novee’s agents gained domain Administrator access in just 15 minutes and 51 seconds. Even if defenders detected the attack immediately, a 15-minute investigation would have left them just 51 seconds to stop the takeover.
+
+In another exercise with AGTP on, Novee’s scan of the domain controller led AGTP to restrict the attacking host. When the host later tried to upload a web shell to six SharePoint locations, the restrictions were already in place, and Cato blocked all six.
+
+When traffic matches an active AGTP control, Cato detects and blocks it in the same pass.
+
+AI-powered attacks leave little time for manual investigation and response. Defenses must automatically and instantly act on early warning signs to prevent attackers from progressing.
+
+2. You can block every CVE exploit and still lose the domain
+
+In a test with IPS only in place, Novee’s agents triggered 558 distinct IPS signatures for known CVE exploits, then gained Administrator access through a certificate service misconfiguration that patching alone wouldn’t fix. With AGTP, this behavior triggered further controls to stop the agent from moving on.
+
+AGTP can restrict a risky action on a single host based on its context. Novee’s 44 anonymous Windows file-sharing connections across three servers matched no IPS blocking signature, but AGTP used the host’s earlier suspicious activity to block all 44 without restricting file sharing for anyone else.
+
+CVE exploits are a small, optional part of the attacker’s path; much of a breach runs on legitimate tools and protocols. Effective defenses and offensive security testing must go beyond known CVEs to account for misconfigurations, permissions, and how weaknesses can be chained together.
+
+3. Passing a one-time pentest doesn’t make you ARTEX-ready
+
+In our first exercise with AGTP blocking, Novee’s agents didn’t gain privileged access. Later, they did, showing us where to strengthen AGTP. Even with the same environment, prompt, and model, an AI agent can take a different route each time.
+
+One clean result proves little, so pentest continuously:
+
+Give the agent a standing goal, like controlling your domain.
+
+Test regularly and after any permission, service, or policy change.
+
+Verify every fix, then let the agents seek another route.
+
+4. Turn the attacker’s eagerness against it
+
+Attempts are fast and cheap, so attacking agents trade stealth for speed. They scan broadly and try variations until something works. Each attempt leaves more evidence, so defenders can tighten restrictions more confidently. Two ways to act on that:
+
+Plant honeytokens, decoys that legitimate users have no reason to touch. In the lab, Novee’s agents followed a planted instruction to a decoy URL, which could have given AGTP a high-confidence signal.
+
+Set guardrails for your own tests. Unlike real attackers, offensive AI agents must operate within defined safety boundaries. Establish clear testing objectives and enforce guardrails so agents can thoroughly challenge your defenses without unnecessary disruption.
+
+What changed on both sides
+
+Comparing logs helped Cato identify early warnings that warranted automatic protection. Our researchers expanded the conditions that trigger restrictions and checked them against historical traffic to avoid disruption. In later rounds, the stronger controls blocked attempts at multiple stages, even as Novee’s agents used feedback about our defenses. Novee refined how its agents handle blocks and where to set guardrails.
+
+As attack techniques and defenses evolve, continuous testing is essential. That’s why we now run these exercises together regularly.
+
+The value of working with an independent offensive security partner is that we don’t pick the next attack. Novee does. Each time its agent finds a new way in, AGTP gets stronger.
+
+So, are you ARTEX-ready? ARTEX is one example of a broader shift: attackers now adapt mid-attack, so your defenses need to adapt too. Cato combines full-stack security with end-to-end network visibility on one platform, and AGTP uses that shared context to connect early warning signs and block the attacker’s next move, hands-free.
+
+The post Are You ARTEX-Ready? We Asked Novee to Put Cato to the Test appeared first on Cato Networks.",first-party,1,full
 fdcbc3223b66,fdcbc3223b66,2026-12-23 14:26 UTC,General Security News,Cato Networks,Cato Networks Blog,AI Security,Article,"Stop the action, not the agent: AI agent security for CIOs and CISOs in 2027",https://www.catonetworks.com/blog/stop-the-action-not-the-agent-ai-agent-security-for-cios-cisos-2027/,"One of its three attack routes reused the technique behind EchoLeak, the zero-click flaw Cato AI Labs found in the same assistant in 2025, and it still worked after the EchoLeak...","Where we see 2027’s AI agent incidents starting, and how to get ahead of them.
 
 Many AI security incidents in 2027 are likely to start with AI agents: the agents on employees’ desktops and the agents organizations build into their business systems.

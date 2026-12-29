@@ -1,4 +1,71 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+81486b90911d,81486b90911d,2026-12-29 18:56 UTC,"Attacks, Breaches & Threat Intel",Arctic Wolf,Arctic Wolf Blog,Identity Security Posture Management; Email and Collaboration Security,Article,"6 Things That Help Stop Today’s Fastest Attacks, Our New Year’s Gift to You",https://arcticwolf.com/resources/blog/6-things-that-help-stop-todays-fastest-attacks-our-new-years-gift-to-you/,This is a preview of what we found: The Key Findings Close to one in four organizations studied faced a serious attack in a single month,"The recent rise in cyberattacks is hard to ignore. In December, the Financial Times reported that Marsh, the world’s largest insurance broker, received 141 U.S. cyber insurance claims in a single week, compared with a weekly average of just 13 last year. That’s a staggering increase, and it raises an important question: What separates organizations that successfully stop attacks from those that suffer costly outcomes?
+
+To find out, Arctic Wolf® studied serious attacks across a significant cross-section of the organizations we protect in the U.S., using outcomes verified by our analysts and customers to understand what separated attacks stopped before causing harm from those that resulted in costly incidents.
+
+This is a preview of what we found:
+
+The Key Findings
+
+Close to one in four organizations studied faced a serious attack in a single month. These weren’t routine alerts. Each was a confirmed attack on its way to a data breach, ransomware, or a fraudulent payment.
+
+Arctic Wolf’s intervention was estimated to reduce the risk of costly outcomes by 91% across the attacks studied.
+
+The attacks that got through had a lot in common. Close to nine in 10 started with a compromised identity, not a compromised laptop.
+
+How Today’s Most Damaging Attacks Unfold
+
+The attacks that resulted in costly outcomes rarely relied on sophisticated exploits. Instead, attackers used compromised identities to gain access, often bypassing multi-factor authentication (MFA) without needing to defeat it directly.
+
+The most common technique was session theft. The attacker steals a user’s live session through a fake login page, then replays it, so MFA never comes up again. Device-code phishing came a close second. The attacker tricks a user into entering a code on Microsoft’s real login page. AI makes both techniques easier to scale, allowing attackers to create convincing, personalized messages with less effort.
+
+Speed made these attacks costly. In more than four in 10 incidents, the attacker reached email or files, or set up a way back in, before anyone could contain them. In one near miss we stopped, the attacker changed the account’s MFA 18 seconds after the phishing click. Most security teams can’t work inside a window that small.
+
+The attackers also planned to return. They registered their own devices, added their own MFA methods, and created hidden inbox rules to cover their tracks. In about a quarter of cases, the attacker kept access after a password reset, because the reset didn’t touch the device, the MFA method, or the rule they’d left behind.
+
+The Six Things You Should Do
+
+Our findings reinforce an important lesson: preventing costly outcomes requires more than detecting threats. It requires the right controls, the expertise to recognize attacks, and the ability to respond before attackers cause harm. Here are six practical steps organizations can take to strengthen their defenses.
+
+1. Make Stolen Sessions Useless
+
+Move administrators and high-risk users to phishing-resistant MFA, such as passkeys, FIDO2 security keys, or Windows Hello for Business. Require a managed device for access to email and files. Session theft was the most common entry method, affecting close to half of the organizations that experienced a costly outcome. Traditional MFA alone may not prevent session theft, because the attacker can reuse a session after the legitimate user has already authenticated.
+
+2. Block Device-Code Sign-Ins
+
+Use conditional access, the rules that decide who can sign in and how, to switch off this sign-in flow for everyone except the few who need it, such as conference-room devices. Device-code phishing played a part in about one in four organizations that had a costly outcome. The user types the code into a genuine Microsoft page, so nothing looks wrong to them.
+
+3. Lock Down Device and MFA Registration
+
+Require a second check before anyone can register a new device or add an MFA method, and alert on suspicious logins. Close to three in 10 organizations that had a costly outcome saw the attacker register a rogue device. That’s how an attacker turns a single stolen session into lasting, trusted access.
+
+4. Authorize Containment in Advance
+
+Pre-authorize your security provider to disable accounts and isolate machines the moment an attack is confirmed, and keep your escalation contacts current, including out of hours. Even the fastest detection provides limited protection if containment is delayed by approvals or unclear responsibilities. Some of our fastest saves worked because containment was already authorized. In one case, we isolated a domain administrator’s machine in a matter of minutes after detecting early signs of a ransomware attack.
+
+5. Treat the Endpoint Separately
+
+Run endpoint protection in block mode, not detect-only, with tamper protection turned on. About one in 11 costly outcomes involved an endpoint control that was misconfigured or failed. We saw tools left in detect-only mode, attackers adding exclusions to hide from antivirus, and unapproved remote-access software giving attackers a foothold.
+
+6. Add Email and Payment Guardrails
+
+Block automatic forwarding to external addresses, alert on the creation of evasive inbox rules, and verify any change to payment details with a phone call to a known number. Pair these controls with security awareness training. Business email compromise (BEC) moves fast once it’s under way, and the gap between an attacker reading a mailbox and a fraudulent payment going out can be very short.
+
+Those six steps do the most to stop an attack before it causes harm.
+
+One more step matters if an attack does get through: evict the attacker fully.
+
+A password reset isn’t enough. When the attacker compromises an account, revoke all sessions and tokens. Remove any unrecognized devices, MFA methods, inbox and forwarding rules, and app consents. Then confirm the attacker hasn’t come back. When the attacker compromises a machine, re-image the device from a known good build, preserving logs and taking a snapshot of evidence for investigators.
+
+Among organizations where attackers had already set up a way back in, those that did a full eviction were less likely to have a costly outcome later than those that stopped at a reset.
+
+More to come in the new year
+
+We’ll share more findings from this research in the new year. Until then, consider putting one of these six recommendations into practice before the new year.
+
+Want help getting there? Talk to our team about strengthening your defenses:
+
+Findings are based on organizations protected by Arctic Wolf® in one region, over a recent month of resolved security incidents. Results may differ based on attacker behavior, customer environments, and broader market and regulatory developments. The estimated impact of the recommended measures comes from case-by-case review of incident records, not a controlled study. This blog is provided for informational purposes only and reflects the author’s views as of the publication date and contains forward-looking statements and opinions about technology trends. It reflects general industry perspectives and practices and is not intended to represent a guarantee, assurance, or measure of performance.",first-party,1,full
 2048bf74ff7c,2048bf74ff7c,2026-12-21 13:45 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security; Data Security Posture Management; Email and Collaboration Security,Article,Helping Organizations Adopt AI With Confidence,https://arcticwolf.com/resources/blog/helping-organizations-adopt-ai-with-confidence/,"The first comes from outside the organization, where attackers are using AI to move faster, scale their campaigns, and make phishing and impersonation far harder to detect","Security leaders are now being asked to manage AI on two fronts at once, and each one carries real consequences for the business.
 
 The first comes from outside the organization, where attackers are using AI to move faster, scale their campaigns, and make phishing and impersonation far harder to detect. The second is emerging from within, as employees, developers, and AI agents adopt new AI tools faster than most security teams can track or govern them.
@@ -1166,76 +1233,3 @@ Ultimately, the strongest AI SOC platforms will not necessarily be those that au
 The future SOC will not be defined by how many decisions AI can make independently, but by how confidently organizations can trust those decisions.
 
 To see how Arctic Wolf and other leading vendors compare across technology excellence and customer impact, read the full QKS Group SPARK Matrix™ for AI SOC Automation (AI SOC), Q4 2026",first-party,1,full
-de8f5f8f1158,12a9114c5574,2026-12-07 18:59 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security; Compliance Management,Article,Preparing for a Post-Quantum Cryptography World,https://arcticwolf.com/resources/blog/preparing-for-a-post-quantum-cryptography-world/,"Preparing for post-quantum cryptography should happen alongside efforts to reduce data exposure, strengthen asset inventories, and limit the amount of long-lived sensitive...","Last week offered a reminder of how quickly the conversation around quantum security is evolving. Rumors on X falsely suggested AI had cracked RSA-2048, a widely used public-key encryption and digital signature standard built on a 2,048-bit key. Anthropic also published four papers focused on post-quantum mathematics, and the National Security Agency (NSA) called on national security systems to “immediately accelerate” their transition to post-quantum cryptography.
-
-None of that means your encryption suddenly stopped working. Today, RSA remains secure, and Anthropic’s research focused instead on a theoretical quantum attack against the lattice mathematics that underpin ML-KEM and ML-DSA, the NIST standards selected to replace RSA and other public-key cryptography in a post-quantum future. Independent reviewers were quick to note the practical limitations of the work, describing the computational cost required to carry out the attack as “galactic.”
-
-Still, the week marked a turning point for Q-day, the day a quantum computer can break the public-key encryption most organizations rely on today. For years it lived on the conference slide everyone rolled their eyes at, and even though teams agreed it mattered in theory, few made it a priority.
-
-Now regulators and researchers are paying attention, alongside the public. The flurry of news and regulator focus this week should give security teams the opening they need to plan for a post-quantum future. Here’s what changed this week and the steps your team can take now to get ahead of Q-day:
-
-Theoretical Risk Doesn’t Mean it Isn’t Real Risk
-
-Calling the risk “theoretical” is accurate if we’re talking about immediate encryption failures, but that description can also be misleading. The question isn’t whether RSA or today’s post-quantum standards suddenly broke this week. It’s whether recent developments tell us something meaningful about the direction of travel, and there are growing signs that they do.
-
-In July, Anthropic demonstrated that one of its models could help researchers identify a weakness in HAWK, a candidate post-quantum signature scheme. Five months later, the company’s latest research produced new results against the lattice mathematics underlying the NIST standards themselves. At the same time, estimates for the quantum hardware required to break RSA-2048 have been moving in the opposite direction security teams would prefer, falling from roughly 20 million physical qubits in 2019 to fewer than one million in 2025.
-
-None of these developments means a practical attack is around the corner next week. What they do suggest is that two separate fields, AI capability and quantum computing, continue to advance faster than many forecasts anticipated. That matters because the strengths AI demonstrates repeatedly across domains are remarkably well aligned with the demands of cryptanalysis. AI models excel at searching vast problem spaces, testing hypotheses at scale, identifying useful patterns, and iterating continuously without the practical constraints that limit human researchers, and they’re only getting better.
-
-Risk as it applies to the average enterprise – attackers haven’t changed their standard playbooks
-
-Attackers don’t currently use quantum computers today because they don’t need them. Exploiting internet-facing vulnerabilities and phishing still works and still pays extremely well. Nobody running a successful crime business exploiting misconfigurations and vulnerabilities is pivoting to lattice cryptanalysis this quarter, because there is no financial motivation to do that. Quantum access is also scarce, and infrastructure costs remain high and expertise sits with a small number of organizations, so adoption will likely move more gradually than generative AI did.
-
-The mistake the security industry should avoid is to treat the absence of an imminent quantum-driven crisis as permission to wait.
-
-Migrating cryptographic systems can take years, particularly in large enterprises where encryption is embedded across applications, devices, networks, and third-party dependencies. Recent research does not change the timeline overnight, but it does reinforce the need to take that timeline seriously.
-
-The quantum threat that exists today is “harvest now, decrypt later,” with well-resourced adversaries collecting encrypted data today in anticipation of future advances that could make it readable. Organizations should already be identifying where sensitive data resides, inventorying cryptographic assets and keys, and understanding which information would still create risk years from now if it were exposed.
-
-This is not a hypothetical security problem. Organizations have already seen how advances in AI increased the value of previously stolen data, with threat actors using large language models to analyze huge collections of emails, documents, chat logs, and credentials at a speed that was previously impractical. Data stolen years earlier can be mined for new intelligence, potentially helping attackers identify high-value targets, uncover sensitive relationships, and develop more convincing extortion and social engineering campaigns.
-
-The same logic applies to quantum risk. If sensitive data is worth stealing today and is expected to remain valuable well into the future, adversaries have every reason to collect it now and wait for technology to improve. Preparing for post-quantum cryptography should happen alongside efforts to reduce data exposure, strengthen asset inventories, and limit the amount of long-lived sensitive information available to attackers in the first place.
-
-Anticipate your adversary, get proactive, and limit the attack surface that bad actors have to work with. This needs to be done in tandem with PQC preparations.
-
-What does PQC prep look like in December 2026?
-
-Security teams are already managing record CVE volume, patch backlogs, and constantly changing environments. PQC adds another major program to a list of priorities that is already longer than most teams can realistically execute.
-
-The NSA advisory lays out what that work entails: new certificate authorities, reissued certificates, re-signed software and firmware, and a close look at hardware roots of trust that may not be updatable. The harder problem may be the long tail of legacy systems. Attackers only need one weak link, so organizations that cannot fully patch, upgrade, or isolate older systems will continue to face exposure even after broader migration efforts are complete. In some cases, remediation isn’t a software project at all. It’s a hardware replacement project.
-
-The timelines are becoming real, particularly for government agencies and their suppliers. New national security system purchases must support CNSA 2.0 beginning January 1, 2027, while high-value federal systems face deadlines of 2030 for post-quantum key establishment and 2031 for digital signatures. For everyone else, the pressure is more likely to arrive through vendors, auditors, insurers, and customer security questionnaires.
-
-The challenge for security leaders is adding PQC preparation to the roadmap without losing focus on the weaknesses attackers continue to exploit every day. The FBI reinforced that message on December 5, warning that attackers have used AI-enabled tooling in campaigns targeting government and critical infrastructure organizations since at least October. The agency’s guidance highlights a familiar set of attack paths, including internet-facing applications, cloud services, and systems accessible to customers or suppliers. Those exposures aren’t new, but AI makes it easier for attackers to identify potential entry points, test them at scale, and move more quickly once they find a weakness.
-
-Why building visibility is key
-
-Most organizations don’t have a clear map of where cryptography lives in their environment, or which applications depend on vulnerable methods. Building that visibility takes time.
-
-The NSA’s first step is inventory: find every use of cryptography across TLS, SSH, certificates, code signing and identity. Step two is flagging what isn’t approved. For national security systems, that includes every elliptic curve except P-384 and P-521, which puts the defaults most of us deploy, P-256 and X25519, on the replace list.
-
-That’s the same philosophy we apply in exposure management. You can’t migrate crypto you haven’t found, and you can’t remediate exposures you don’t know about. In practice:
-
-Know your internet-facing assets, including the ones nobody registered.
-
-Put crypto debt in the risk register next to vulnerability debt, with owners and dates.
-
-Prioritize by exploitability and business impact, not headline volume. Actively exploited vulnerabilities come first. Long-lived sensitive data and hard-to-update hardware lead the PQC list.
-
-Ask vendors for their PQC roadmap now, while it’s a procurement question and not an incident.
-
-In 2027 quantum readiness is likely to become a planning priority instead of a research topic. Teams that start now will have more room to choose how and when they migrate, and ultimately, quantum readiness and exposure management start in the same place: knowing what you have, what’s exposed and what matters most. Arctic Wolf Aurora Attack Surface Management is designed to give teams continuous visibility into their internet-facing attack surface, including assets they didn’t know they had. Aurora Exposure Management connects that visibility to risk, so teams can fix what attackers are exploiting today while building the inventory their PQC roadmap depends on.
-
-Arctic Wolf tracks advances in quantum computing as it relates to the evolution of standards in cryptography. We recognize that the point at which quantum computers could put today’s cryptographic algorithms at risk may arrive sooner than earlier NIST estimates suggested. That is why we have already begun working with our partners to plan our transition to post-quantum cryptography (PQC) standards established by NIST.
-
-To help customers navigate that process, Arctic Wolf launched the Quantum Computing Preparedness Review for Managed Detection and Response customers. Delivered through the Arctic Wolf Concierge Experience, the review gives teams a practical way to assess their readiness, understand the impact quantum computing could have on their environment, and build a roadmap that aligns with their priorities and budget.
-
-During the session, the Concierge Security Team (CST) explains why quantum computing poses a long-term threat to the public-key encryption that protects much of today’s digital infrastructure. They’ll walk through expected timelines for commercially viable quantum computers, discuss what those projections mean for planning and investment decisions, and help organizations become familiar with the new NIST post-quantum cryptography standards.
-
-From there, the conversation turns to execution. The CST can help identify the stakeholders who need to be involved, establish a cryptographic inventory, and think through a phased transition that balances operational realities with future requirements. The roadmap covers everything from early assessment and hybrid deployments to governance and long-term program management, with clear next steps teams can take after the review.
-
-Because the guidance comes from the security operations partner customers already work with, there’s no separate consulting engagement to coordinate. Arctic Wolf MDR customers can contact their CST to schedule a review. Organizations that aren’t customers yet can request a demo to learn more.
-
-Legal Disclaimers
-
-This post reflects the author’s views as of the publication date and contains forward-looking statements and opinions about technology trends. Actual outcomes may differ based on attacker behavior, customer environments, and broader market and regulatory developments.",first-party,2,full
