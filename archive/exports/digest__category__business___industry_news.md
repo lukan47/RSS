@@ -1,4 +1,4 @@
-# CI Overwatch digest: 2026-12-29 07:45 PHT
+# CI Overwatch digest: 2026-12-29 12:11 PHT
 55 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
@@ -133,12 +133,12 @@ T-Minus: Space-Cyber Briefing is a production of N2K CyberWire. ⁠⁠⁠⁠⁠�
 2026-12-24 · Google News: NCC Group · Cloudflare
 Evidence: aggregator · aggregator only · no text
 
-### [The cheapest and priciest cybersecurity stocks of 2026 - Fiscal.ai](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbmU1RG9DSXJ1VDFzQzlUVmRZRDFYbF9rOE9Wc3c2MHhKTV9oUk96dnlmemdFYk1LUkFVaVZZRkpqaU1TU0k0Vzg0RTBaUHg5RmlYaEpVNGc0YlFOZmVuRW02T0w1OVNjVDdOYnh0LWNHaGF6ZjZYcmQ1aTkwZTd1VGt2dlpOOTFGaS1GbjVqeHFOVG9rZGhaMl81a3BBaGxTME1QdG1UNlRMNS1SbXBkOVBWaC1HU1NNejY5eWhoZXpGUkVxV3c?oc=5)
-2026-12-23 · Google News: NCC Group · NCC Group
+### [Acquisition Premiums Report: Q3 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVElQVDdjS1c0cGVMWmgtR2tKY0RsNHpFZFByVk55RVpFaDM2bWNfbG92Q1NNSlIyMkJyeEpqNGxNLTNQbGUzRDR2VmRINUpHM2RhVXJQMXlmTGlySTB6Wk9TMVNoZDBWRUxqS1d6cEwtclBLTWZqa2JSOHZpc3h0ODBualNZZG5XVlE?oc=5)
+2026-12-24 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
-### [Booz Allen to Host Conference Call to Discuss Third Quarter Fiscal 2027 Results on Friday, January 29, 2027](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQnZKZVR6QUZmeWpYNXpzNy1TbTh6aFZpaVNXN3ZKY3BLVXhKYUFFa0swTjQwN1ljVkJtWGVyalJUb2d4SU0yX2xEWXNoNmV5R2dkZG4wZUd4WWVEZTZXcU8tSGIwRDk3c3BiN1BZa3BIQkMyaC0zTGZVNHN2djVSSjREdm5weXZTVWpoYjk1MDhmWC1wOFZWVkw1aXkyNjFUTG55WG83RUtWZDR6S0M1RWxnZTlObXNzT1FOWDhtd184ZGZCNGdGdUdSNmhfVVBPcFNkSEk4cjNCbkttYkpRWWV6VTBPSVNSbGJJVEhQbmg1OU5q?oc=5)
-2026-12-23 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+### [The cheapest and priciest cybersecurity stocks of 2026 - Fiscal.ai](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbmU1RG9DSXJ1VDFzQzlUVmRZRDFYbF9rOE9Wc3c2MHhKTV9oUk96dnlmemdFYk1LUkFVaVZZRkpqaU1TU0k0Vzg0RTBaUHg5RmlYaEpVNGc0YlFOZmVuRW02T0w1OVNjVDdOYnh0LWNHaGF6ZjZYcmQ1aTkwZTd1VGt2dlpOOTFGaS1GbjVqeHFOVG9rZGhaMl81a3BBaGxTME1QdG1UNlRMNS1SbXBkOVBWaC1HU1NNejY5eWhoZXpGUkVxV3c?oc=5)
+2026-12-23 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
 ### [Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-terra-security-bringing-agentic)
@@ -961,6 +961,10 @@ Sekar emphasized that this kind of ongoing exchange between industry and academi
 
 Organizations interested in learning more about partnering with CyLab and the Cyber Autonomy Initiative can contact Michael Lisanti and the CyLab Partnerships team at partnerships@cylab.cmu.edu.
 
+### [Accenture Revenue Rises on Continued AI, Cybersecurity Demand](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGR2UGpvMVRGR3FsaUNzblk4dC1CblFUX2pvWEpjQW12Wnl2c01hQ0VkbjA3bmM5bkZEOEtVR3lFN3pfTHVOWGJCT0FfZUNQbmR5SVB5WENBY21oeVBoaEtOekhRZE1RZE91Q2FvcGFjU0RlVzFJdHRFMWhmRWJ6YzVuVVRxVm9sS09jQ2VFaDVOeHpOVG1oWjcwWQ?oc=5)
+2026-12-17 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
 ### [Accenture (ACN) Completes Tokyo Cybersecurity Acquisition](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNjlPVFRQT2RGeTJEWjUxa3lBVkp5YVdFVEZCRWZYRGV1cWRiUXZvdWNRTjItMFpXbzJNRXJUelRQQnpsaUFUZVBCSjRWVVFMM1R1SWpJakcwemV5ajFzZVlpUXpnNkhwWnhGOVFFLV90Qk5MZ0h2Z3I4alh2SmgxVl9CYVh0TGNyTkRmX2ZTN1BHOE5DZ3FfOWdscElwVk1fb00xeFJhaWp5cEE?oc=5)
 2026-12-17 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -991,10 +995,6 @@ Falcon extends industry-leading protection to autonomous AI agents directly with
 
 ### [Accenture Makes a $667 Million Cybersecurity Move in Japan — Now All Eyes Are on Earnings](https://news.google.com/rss/articles/CBMiygFBVV95cUxPbm1YcEd5dWtXWXg3NDlfbUlwNDE4TU12aTZlRERXQnNQQThoaEp3UEExcGlWLXlhZFNSbFJseDJxX0x4NW5zTW5MZVo2MHpNSndPZDhySFBGYVNBZTRkWWVZcFloUTdOdU5mRDNWUWFxR3BYNFdnV1dIUjl5RVY3Tl9VVG90RHRzNTcyblVjQ0kwSVJDc1QxYVVnTEN2OFJON0FDWjFLUjZ3T2VzR0J6cFZ3bjc5RUc5NS02bkh1d0M4LWM1RlJEU21R?oc=5)
 2026-12-16 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
-### [Bitsight Appoints Beth Cartier as Chief Information Security Officer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdG5wRElDWGxpQWtiX001bTN2ZktJRjZLNnZJZTREZHFzRm8xYU5qV3N6LTZ2c2tub291d3U1aTFkWlpoZGtaX2RiQ2djSWw5MklrdV9ENVhhdlR2WVhlSkRrT2ZQZG1WRmVkYUZuNDY2eXBUeHB3T1NQd1hzaUlwenR6X29pZE8zRTBkQm1PQjJJMXZWZW1yZnpIS2EtN3dQN1g1MUxxR2pkYjg?oc=5)
-2026-12-15 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSERRZ2RYWmV6YmhmZ3RCLTZhYlVodUVXb3FnbHRvb2hyYVlZaW5vSTdCQVp3N1g2d1dLUmhta0FyRm9Va3dobVZ3VV9fZmNIYlhBYU9SYmJ1YzRVdkxtN04zcEZYeDltOTZoeEhBWjQ5UFY0dTJZYkJ4QXpmQWxjMFlqcmFPRHVFSU5CZlNRX01zNzBJa0RId1lyVkxLanhvNFN4UFZBejlpQ2M?oc=5)
@@ -1147,15 +1147,15 @@ Commenting on the findings, Scott Beale, CEO at ISC2, said: “Organizations of 
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
+### [NCC Group shares slump as revenue falls and dividend set to decline](https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2lHZHl2a29VS3VCREJpZ0RTcEljVkQ5R2NEY2dkc0JlMy11RzdFVzcxSnEtM3dYVjFEZTcxczJ1WWFZTXFRUnlmaUdNeXZITXpJd3h3dFBTaUMxcVBKWFNNUWJuWHBreWhaT1FPVjJxQTdzM182WV9NR2dINGw0NkZYTk9QcmZMc1YtOExTbjlRN3ZBUzcwYllfanByYjhPRGJzbzdUTFhTcHduQUdZQ3J2alJwUzFHdVB1Zg?oc=5)
+2026-12-10 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
 ### [NCC Group sees cybersecurity revenue growth and cyber EBITDA boost in FY26](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHNVQXlsbk1DWkMwRWZjSnNUeVk1bnR6cThIMGhjQ1VSMVAzTXFTeGZRZjkzOXNKRXd3d1Y0SVZGcllBUzN3UnZETnBUS3JIVTZiWXRnZ2tQUEU0VzJMVUtBdlQzSTNaUVdveDg1TEFoNVd2T0V5MzZVV1BuSzE1dDBsZmlNV2ZablZFTndjWFZyVUxY?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group plc 2026 Q4 - Results - Earnings Call Presentation (NCCGF) 2026-12-10](https://news.google.com/rss/articles/CBMingFBVV95cUxQYkN5SWxLa0hKV0FVSXJBNnduRzZydUgxRGdiWTlHYm5jbXVoak90b3hhR2xwWU9SMFhwLURJbnNISGFmM3FPWEQyM1V2M0tOWExTNkhTeDFTM2RueE5adDZReVpJR0t2d3pGR3k2dl9yNjU4ZXlEZlNUSnNlTjM3U3FocU03S1kxSGRjME91U0laRlU4SzEtSWtiMWlUUQ?oc=5)
-2026-12-10 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
-### [NCC Group shares slump as revenue falls and dividend set to decline](https://news.google.com/rss/articles/CBMitgFBVV95cUxNUHpNZFlEaDZvRkVKcGJ6THJfSzZITzVMTmRKOVprM0tHUjliVlctOThrcXNVVmdmYjJzdjl4UjZndDNaRC10ZEwwNDl1b2tINGNSa3NIbFpmOUdPdDlrY3BSNGhfLVNnMFBEdE1FbGlBaFFNRDl4a28tUTBPTlBsOFVQMkc3WllLdjRSQmhGOWRRNmctR0I1RlFIRF9PakN2Y0M1cVg1VjZyaXJPdkl0bWxnd3QzZw?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
@@ -1178,6 +1178,54 @@ Evidence: first-party · single source · excerpt only
 > 08, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (Nasdaq: FTNT), a global cybersecurity leader driving the convergence of networking and security, today announced that it will conduct a...
 
 SUNNYVALE, Calif., Dec. 08, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (Nasdaq: FTNT), a global cybersecurity leader driving the convergence of networking and security, today announced that it will conduct a webcast on OT (Operational Technology) Security with customer ExxonMobil for investors on Monday,
+
+### [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
+2026-12-08 · CrowdStrike Blog · CrowdStrike
+Evidence: first-party · single source · full text
+
+> AI-powered threats are identifying vulnerabilities, automating attacks, and executing at a speed no human team can match unassisted
+
+Attackers are not waiting for defenders to catch up. AI-powered threats are identifying vulnerabilities, automating attacks, and executing at a speed no human team can match unassisted. Closing the gap requires answering fundamental scientific questions about how autonomous defense systems should work. This requires academic and industry partners to build together.
+
+CrowdStrike is becoming a founding sponsor of Carnegie Mellon University's Cyber Autonomy Initiative, housed within the CyLab Security and Privacy Institute, one of the world's leading university security and privacy research institutes. By combining shared knowledge, research direction, and strategy, CMU and CrowdStrike aim to accelerate progress on problems neither could solve independently.
+
+Why Carnegie Mellon
+
+CMU's faculty includes influential researchers in both cybersecurity and computer science, and the Cyber Autonomy Initiative brings those disciplines together the way the current moment demands. CyLab consistently produces research that is critical to practitioners. Incalmo is a recent example of work that sits squarely at the intersection of AI and real-world cyber defense.
+
+"We've been impressed by the research coming out of the university and how closely it aligns with our own R&D and what we're seeing in the real world," said Sven Krasser, CrowdStrike's Chief Research Officer. "I'm very optimistic about what we can accomplish together."
+
+What CrowdStrike Brings
+
+CrowdStrike brings operational knowledge earned by protecting customers against real adversaries every day, alongside advanced AI capabilities purpose-built for cybersecurity. The CrowdStrike Cyber Superintelligence Lab, announced in September 2026, is where this research lives.
+
+CrowdStrike SafeMind, an AI factory producing post-trained models and purpose-built harnesses, uses adversarial co-evolution to continuously pit two specialized models against each other. Red Tempest simulates attacks and finds weaknesses. Blue Solano develops defensive responses. Each iteration makes both systems stronger.
+
+This operational depth helps CMU researchers ground their work in the constraints that determine whether emerging security technologies can be deployed: speed, accuracy, cost, and scalability.
+
+The Hard Problems Ahead
+
+What makes this partnership valuable is what neither organization can answer alone. The field still lacks consensus on foundational problems: What does a properly designed cyber range look like that is representative of real networks and their weaknesses? Which benchmarks measure progress in cyber defense, rather than convenient proxies? How should defensive AI systems approach recursive self-improvement?
+
+These are unsolved problems with direct consequences for how the next generation of defensive tools gets built. CyLab Cyber Autonomy Initiative co-director Lujo Bauer, a professor of Electrical and Computer Engineering at CMU, explains: "We need to understand how these systems behave in complex, real-world environments and how they can be deployed safely, reliably, and effectively."
+
+Vyas Sekar, the initiative's other co-director and the Tan Family Professor of Electrical and Computer Engineering, frames the shared goal: "One of our central goals is to move beyond isolated demonstrations of AI capabilities and understand how autonomous attackers and defenders interact in realistic, complex systems."
+
+Building What Defenders Need
+
+The cybersecurity industry needs longer-term foundational research guided by what is happening in the field. CrowdStrike sees this partnership as a way to do both: Contribute the operational grounding that makes academic research immediately relevant, and benefit from the scientific rigor that turns promising ideas into durable capabilities.
+
+"This isn't a problem that any one organization can solve alone," Krasser said. "It's a team effort."
+
+Additional Resources
+
+Learn more at the Cyber Superintelligence Lab Research Hub
+
+Recent research: How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale
+
+Recent research: Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models
+
+Additional research: When AI Guardrails Expose Vulnerabilities
 
 ### [Data centers in space. (T-Minus: Space-Cyber Briefing)](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/735/notes)
 2026-12-06 · CyberWire Daily
@@ -1217,10 +1265,6 @@ Read More HERE.
 
 ### [PwC partners with agentic cybersecurity provider Armadin](https://news.google.com/rss/articles/CBMingFBVV95cUxOTHlGaFFzZmIzQ3dSbjdoZkNYZUFVT1RzVnNxeVozbjlTMnU4UVA0ZEZDdzNxWDRyMC14dXhUaTVqUGxlZFJhejFrV1FSMmpFNjhRcVlxT3NLb3BqYXQ2TGdjRXJnV21qMl9aNWRuVlpqRmF4ZVY1X1NQVE5nMGNkNWVfV3BnREt6R0VteDcxZ056Z1E5X3E0R1cydFI2Zw?oc=5)
 2026-12-04 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [PwC appoints Zia Paton as Workforce Transformation leader for South East Asia](https://news.google.com/rss/articles/CBMitwFBVV95cUxPQjd1SW54YmNXSTY5NXN5TTNKXzZkaHJpWmxXbGItdkdDMmlzNmRNdGNRRU83V1IxU0dYQ3RKakRROTg5QjJqYnl3MEppY25SLTZxUTZadmVoRmUyemdPSGMxVkRTaks4amFxZmFFa3pDWkVrX1J5aW1Dc3N5UFhZR3gxelNuLVZQa1BRN1VPLWNJQ1BFTUFLLTczSHF4NHJhZHZld3NpU2hpQ1c0aUV1RVBiYUdESVHSAbwBQVVfeXFMUGFSYzZ6MU9kU080cnV4bkE5TEdkcVBGcUpjY3lVNXY0MGplbDhuaGJkbXZlTElkdzhLU00tTFBtWkxkMThrWmJEWHpuU2w4LXU5TG0yazcyM1J0TlVrcVMydzRfWllSVzdoLW1Sek12eThhc3VaVU1ad3VlemItYl80dkQ3OURfbGJRekxyTWE3MkUyalBCNlY5UVVaNnBPWEhpTHVIN2RqX08zUjE0WjJGR2V6anZwekpUUDk?oc=5)
-2026-12-04 · Google News: PwC · Zscaler
 Evidence: aggregator · aggregator only · no text
 
 ### [IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today](https://newsroom.ibm.com/2026-12-03-ibm-ceo-urges-immediate-action-on-post-quantum-security,-points-to-technology-and-expertise-available-today)

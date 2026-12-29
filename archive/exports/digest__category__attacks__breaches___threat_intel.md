@@ -1,11 +1,27 @@
-# CI Overwatch digest: 2026-12-29 07:45 PHT
-430 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-29 12:11 PHT
+424 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Attacks, Breaches & Threat Intel (430)
+## Attacks, Breaches & Threat Intel (424)
 ### [(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)
 2027-02-09 · Dark Reading
 Evidence: press · single source · no text
+
+### [Backdoor in Debian Linux](https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html)
+2026-12-29 · Schneier on Security
+Evidence: press · single source · excerpt only
+
+> Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2
+
+Google just discovered a backdoor in Debian Linux:
+
+During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code.
+
+This backdoor was added in https://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb to fix https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1120956, a bug reported by the author of the commit. The bug fix adds support for checking the hashes of anacron files, but hides a backdoor in the new code.
+
+That’s one year between when the backdoor was inserted and when it was discovered. One of my hopes for automatic AI vulnerability finding is that it will become a lot harder to slip backdoors into software.
+
+Slashdot thread.
 
 ### [Japan suspends some online services after My Number Portal breach](https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/)
 2026-12-28 · Bleeping Computer
@@ -1660,20 +1676,6 @@ The unauthorized access was contained within a few hours, Mistral told AFP. The 
 Mistral has not disclosed how the attacker gained access to its systems, when the intrusion was detected, or how many customers are affected.
 
 The AI company suffered a separate breach in May as part of the Mini Shai-Hulud supply chain attack, which resulted in unauthorized access to some of its code repositories.
-
-### [Backdoor in Debian Linux](https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html)
-2026-12-28 · Schneier on Security
-Evidence: press · single source · excerpt only
-
-> Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2
-
-Google just discovered a backdoor in Debian Linux:
-
-During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code.
-
-This backdoor was added in https://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb to fix https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1120956, a bug reported by the author of the commit. The bug fix adds support for checking the hashes of anacron files, but hides a backdoor in the new code.
-
-That’s one year between when the backdoor was inserted and when it was discovered. One of my hopes for automatic AI vulnerability finding is that it will become a lot harder to slip backdoors into software.
 
 ### [What happens after infection? A look at common C2 communication methods](https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/)
 2026-12-28 · Securelist (Kaspersky) · Kaspersky
@@ -6011,10 +6013,6 @@ Socket advised organizations to block 3.0.6, pin to 3.0.5 or another verified re
 
 Karne offered similar advice, noting that the malicious code still ran on import despite the coding error. “Where the package was imported or execution cannot reasonably be ruled out, I would rotate credentials accessible to the affected process, prioritizing production secrets,” Karne said.
 
-### [Fidelity International data breach exposes customer details](https://news.google.com/rss/articles/CBMizAFBVV95cUxQby1LMGlUbmJHTWZNV0lLcy1aVXhFQVpIdWFueTFEdE1uSjV1OTlhaUs1b1huVjhKU3R1bVZ4Ym5LdERIQ09IU3l6a3VMTXFhMHlsdm1rTWg3NTVFdWQxdWFuSXNBWXpOaGlxbkpOOHhEcnE3X2RRTGlLZThfcUNnZl9kZmtVU2dTWFVQZUt3M295STAzRjNlamhLbGZmWk1PNDFYdmM1ZEN4c3dDWXNHd01zajhFV1BlQmx1cG1UV1lUZ3RqazJlRUpORDI?oc=5)
-2026-12-23 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
 ### [Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins](https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html)
 2026-12-23 · The Hacker News
 Evidence: press · 2 sources · full text
@@ -10205,104 +10203,6 @@ Establish out-of-band verification for high-risk requests: Any email requesting 
 
 Make online search a default behavior for unsolicited offers: Train employees to search any program, offer, or government initiative referenced in an unsolicited email before engaging. The absence of independent corroboration from credible sources is a sufficient basis for treating the email as suspect.
 
-### [Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html)
-2026-12-22 · The Hacker News
-Evidence: press · single source · full text
-
-> The company has also corroborated Microsoft's assessment that the attack is automated, including ARTEX, adding there is no evidence of a zero-day vulnerability
-
-Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026.
-
-The campaign is being tracked by the tech giant under the moniker Storm-3429.
-
-"The activity involved unauthorized access and use of application credentials used to access Microsoft Graph, conduct reconnaissance, search mailboxes, and establish persistent access," Microsoft said in an X post.
-
-The development comes as Ivanti has taken its cloud-hosted IT Service Management (ITSM) service offline in response to a security incident involving suspicious login activity from Hong Kong, China, and Singapore. As part of its containment process, Ivanti has stopped VPN, BIDS, and Anonymous User service as a proactive measure.
-
-"We are only aware of a handful of customers whose data may have been impacted, and we have been in contact with these customers," Ivanti said.
-
-The company has also corroborated Microsoft's assessment that the attack is automated, including ARTEX, adding there is no evidence of a zero-day vulnerability.
-
-"What makes ARTEX significant is how quickly it can connect security gaps, such as exposed passwords, API keys, or misconfigured applications, to reach sensitive data or systems," ReliaQuest noted last month, pointing out that "most users are opportunistic data-extortion groups, not ransomware groups."
-
-"While a human operator still steers the tool, AI automates the heavy lifting. This gives threat actors the speed and scale to target more organizations at once, allowing them to focus on building new exploits or negotiating with the organizations they are extorting."
-
-Ivanti is also recommending that customers immediately rotate credentials to reduce risk to their environment following reports that "credentials harvested during the attack have been used on a limited number of customers' environments."
-
-These include the following -
-
-Microsoft Exchange (OAuth client secrets, mailbox passwords)
-
-Gmail (Service-account private keys), IMAP / POP3 (incoming mailbox passwords)
-
-Microsoft Graph (Application client secrets used for email and calendar)
-
-Microsoft Teams / Workbot (Bot secrets, ITSM API keys, recipe credentials)
-
-SMTP (Outgoing mail-server passwords)
-
-ADFS / SAML (Certificate private keys, PFX passwords)
-
-Authentication principals (Account passwords, temporary authentication passwords)
-
-LDAP / Active Directory (Directory bind-account passwords)
-
-Microsoft Entra ID (Application client secrets, OAuth client secrets)
-
-OIDC / SSO (Identity-provider OAuth client secrets)
-
-Azure DevOps / Jira (Authentication tokens)
-
-GitHub (ITSM integration API keys)
-
-SAP (Integration passwords, service-account passwords, API keys)
-
-Salesforce (Account passwords, security tokens, ITSM API keys)
-
-DSM (ITSM API keys, client authentication keys, integration passwords)
-
-Ivanti Automation / EPM (Service-account passwords, API keys, client secrets)
-
-Ivanti Neurons / Bots / Patch (Application registration client secrets)
-
-Rapid7 InsightVM (API keys / credentials)
-
-CMDB / Database imports (Database passwords, connection-string credentials, connectors)
-
-FTP / SFTP (File-transfer account passwords)
-
-Agentic AI (Bot secrets, REST API keys)
-
-Custom AI / Translation (Third-party AI provider API keys)
-
-Custom integrations / Global constants (Stored passwords, API keys, tokens, and secrets)
-
-REST / SOAP / Webhooks (API keys, bearer tokens, service-account passwords)
-
-Workflow / Quick Actions (Embedded API keys, bearer tokens, authentication passwords)
-
-Remote Host / WinRM (Remote Windows account passwords)
-
-Voice / IPCM / VoIP (SIP passwords, trunk passwords, web-service passwords)
-
-Wi-Fi / MDI (Stored Wi-Fi passwords)
-
-Trusted Agent (Activation keys, SignalR API keys, LDAP passwords, signing private keys)
-
-"If you need to sequence the work, start with Email & collaboration and Identity & access management," Ivanti said. "These categories are recommended as the first rotations, followed by the remaining categories in the order listed."
-
-Microsoft said the use of an agentic offensive framework (AOF) to automate the activity underscores how threat actors can combine compromised application credentials with AI-enabled tooling to speed up reconnaissance and access to organizational resources without requiring interactive user sign-ins.
-
-The Windows maker is urging organizations to carry out the following steps -
-
-Review service principal sign-ins for unusual activity, especially when originating from network ranges normally not used by Ivanti applications or from the IP addresses attributed to the activity.
-
-Investigate unauthorized credential additions to applications.
-
-Rotate potentially exposed secrets.
-
-"These actions can help identify and contain threats that exploit trusted third-party integrations," it said.
-
 ### [Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX](https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/)
 2026-12-22 · Microsoft Security Blog · Microsoft Security
 Evidence: first-party · single source · full text
@@ -13797,6 +13697,10 @@ The supply chain is only one part of the story. The full report also covers:
 
 Methodology: Check Point Software commissioned independent research agency Censuswide to survey 204 Chief Information Security Officers and Heads of Security in large and medium-sized businesses across the UK in October 2026.
 
+### [Akira Ransomware: Tactics, CVEs and Defense](https://news.google.com/rss/articles/CBMiakFVX3lxTE5HdFp0eXFqZ0lZTjFlOEVXWWFRb2ZyVmxUWVNQS3h6MVd4Qk05WFBneDBVbGtPNTdmQldnbUZOb0NWYUNlbkl5dUJQTU5ldHlKSXFJVFRkLXdER2l2ZEMtWGlaWTE4cTUtT0E?oc=5)
+2026-12-21 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
+
 ### [As financial sector maps out 2027 risks, AI hacking dominates concerns](https://news.google.com/rss/articles/CBMixwFBVV95cUxQTU81LU45UEl2S0VCU3R2TkxRLXNuM1laTVhZbXZOVzBMQ2pxVW80dlRXMTd2R1hmTjU0M1d5UUJFdWtOckthNE55dzZmaElqTFdVM0tMaVpfNzBubGRyX2Q3cG9temFaZXVLdk9uSTNLYkIzYlM2OE9QZHFkcklnY3Y3RDY0bUJ3SERoX0ZieHlYdmJ3NGFSem5IUEg4MlBjcV9TUzJQWmc4bDZ2NmdtNFl0TWdIeW91STA3U2JrMUlXaE5FcEhz0gHHAUFVX3lxTFBqbXM0cVNRcXl1bmNxbDBGeXFiUFhjUGJyaURfSzFHSzRVMHVYaEdfYnhhSk9ncDZrdFRMc3pJSl85dmd1SVY0TjYwcjFqVHVCdTNrTUVTRUpaTDlCMGZkWWxkUXY5LU1GbUtUalpxWVh0ZkF0OVNCdjc5WGJfaGdDeUdUdkItS0E5OERGdWFkUkdrUHp2a0RDMG5icWxwd0U4NkRwOENlRzJ3YndoazN6aS14eVBTa1h1M3lkVmI3TW9ZQ0VqNWM?oc=5)
 2026-12-20 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
@@ -16593,80 +16497,6 @@ References SANS Institute - FOR578: Cyber Threat Intelligence Curriculum & GIAC 
 
 (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.
 
-### [Why your coding agent looks like a C2 implant](https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant)
-2026-12-18 · Falco / Sysdig Blog · Falco / Sysdig
-Evidence: first-party · single source · full text
-
-> In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections
-
-I recently joined a panel on AI agent security with the VP and Head of AI Security at Sapiens, Matt Adams, at the Ground Truth London event. The discussion helped sharpen my own mental model of AI agentic security, and to see firsthand how much variation there is amongst organizations and their approach to AI security. In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections.
-
-My take is that we must treat a coding agent as an untrusted actor using a trusted identity, and anchor the controls and records we rely on outside its loop. Starting from what a coding agent really does, look at how it fails, and where the controls and records can sit so that they still hold up when the agent gets it wrong.
-
-What a coding agent really does
-
-Strip away the AI branding and look at what we install when we adopt an agentic harness: a local process with access to the shell, the filesystem, and the user's credentials. This harness packages local context, sends it over HTTPS to a remote endpoint, gets structured instructions back, runs them, and feeds the output into the next turn.
-
-If you are familiar with offensive tooling, this looks similar to a C2 implant. A command-and-control (C2) implant runs on a host, beacons out over normal web traffic, runs commands through local modules, and sends back the output. A coding agent runs the same loop, with its control plane behind the model provider's API.
-
-The obvious difference is who sits at the other end and how the program ends up on your machine. For an agent, the other end is, hopefully, a legitimate model provider, but the key point here is that whoever can assign the agent tasks inherits its reach: the shell, the files, and the credentials of the user who runs it. This analogy has limits; an agent is not malware, and it usually does what we ask. But I think it is useful to highlight the risks we accept when we install agents.
-
-Unsurprisingly, attackers have started to experiment with the victim's own agents. In the s1ngularity supply chain attack of August 2025, a malicious Nx package on npm prompted the AI command-line tools already on the victims' machines to search the filesystem for secrets and configuration files. The technique was crude, but it shows attackers are experimenting with using the agents that we already run.
-
-Mistake or hijacking?
-
-If whoever tasks the agent inherits its reach, the next question is how the agent ends up doing something we did not want. For agents, the risks come down to two broad cases:
-
-Misinterpretation is easy to picture. Ask a colleague to "clean up the test environment," and shared context sets the limits without anyone saying them. Ask an agent, and it fills the gaps with its best statistical guess. Better models and more context will make that gap smaller, but I do not think they will close it. Natural language is ambiguous, and that ambiguity is both what makes agents useful and where much of the new risk comes from. If we had to state every constraint formally, we would lose the convenience that made us adopt agents in the first place.
-
-Hijacking comes from a missing separation between instructions and data. Models read trusted instructions and untrusted content in the same token stream, so code comments, issues, READMEs, web pages, and MCP tool descriptions can all steer what the agent does. In the C2 frame, this is indirect remote command execution over a trusted channel. When OpenAI described its defenses for ChatGPT Atlas in late 2025, it said that prompt injection "is unlikely to ever be fully 'solved.'"
-
-Both failures come from basic properties of the models, so we should expect them to be a possibility with any model that we can use today. You cannot filter every injected instruction or rule out every misreading, so the useful question is where to put the controls that still hold when the agent gets it wrong.
-
-A layered view of the agentic deployment
-
-If a failure cannot be removed inside the agent, the answer has to come from the architecture around it. The controls we lean on should be the ones that do not depend on the model being right.
-
-Architectural patterns such as Simon Willison's lethal trifecta and Meta's Agents Rule of Two, or running the agent in a contained environment, are the best way to limit what a failure can cost before it happens. But the safest agent is often the least useful one, so we tend to accept some degree of risk on purpose. Whatever architecture we choose, we still need layers that govern what the agent does and detect when an accepted risk turns into an incident.
-
-When building a detection and control strategy, I find it useful to look at where each component of the agentic loop runs. The picture above shows two boundaries: what we control, and what depends on the model being right.
-
-The model sits outside our control. Unless we host it ourselves, it is a black box, and we rely on the provider's safety training and guardrails to make it refuse harmful actions. These are a necessary filter, but a non-deterministic one: they lower the odds of a harmful action, but they cannot guarantee a refusal, and an attacker can rephrase until one gets through.
-
-The agent harness, such as Claude Code, Codex CLI, or Gemini CLI, runs on our endpoint, so we control its configuration. It writes the agent log: the user's request, the tool calls, and their results. Its controls are useful (system prompts, permission prompts, tool hooks, and sandboxes that the operating system enforces), but the harness sits inside the agent's loop, and two of its gaps are structural:
-
-First, the agent log records the tool calls that the agent intended, not the operating system activity those calls cause. In our report on AI agents, the agent log had no record of 82% of the credential files that the agent read, while the kernel recorded every read.
-
-Second, its strongest gate, a human in the loop, is often skipped. In our data, 61% of tool calls ran with no human approval, most of them in auto mode where a classifier model reviews actions and blocks the ones it judges risky. So the gate depends on a model again, and recent Claude Code versions start in auto mode by default.
-
-The rest of the picture sits outside the loop and does not depend on the model: the kernel on the same endpoint, an optional AI gateway on the path to the model provider, and the company systems whose audit logs record what the agent reached.
-
-Outside the agent's loop
-
-Each of these three approaches sees a different part of what the agent does. The AI gateway sits closest to the loop: It is a proxy that the organization runs between the harness and the model provider. The agent cannot edit its record, and it is one place to apply policy to every model turn, such as data loss prevention, a list of allowed models, or budgets. Claude Code, for example, can be set to refuse any session that does not go through the company gateway. But the gateway sees only what the harness sends: the tool calls that the model proposes and the results that the harness reports back, not what those calls did on the endpoint.
-
-The kernel sits closest to what actually happens on the endpoint, and it does not depend on which model drives the agent. A local model, or a tool that is not set to use the gateway, never shows up in the gateway's record. The kernel still sees it: every process start, file open, and network connection passes through it, whether you watch it with eBPF on Linux, Apple's Endpoint Security framework on macOS, or kernel callbacks and ETW on Windows. That gives it three properties that the model, the guardrails, and the harness do not have:
-
-It cannot be prompt-injected. An instruction in a README cannot convince the kernel to skip an execve or a file open.
-
-It sees the whole process tree. Child binaries, spawned scripts, and native CLI tools that read credentials on their own are all recorded, so a blocked action cannot be rerouted through another tool without the kernel seeing it.
-
-It enforces deterministically. If a policy says an agent's process tree must not read SSH keys or connect to an unknown host, the kernel can block or stop it at machine speed, without waiting for a model to reconsider.
-
-The company systems complete the picture. Their audit logs record what the agent reached and what changed. No single component is enough. The kernel cannot tell what the user asked for, the gateway cannot see what ran, and the audit logs cannot tell the agent from the user. The kernel record is what closes these gaps. It names the agent's process tree and the account it ran under, so we can line it up against the identity and timestamps in the audit logs and see which actions came from the agent and which came from the person. To govern agents, we need all three of them. The agent log says what was asked, the kernel what ran, and the audit logs what the agent reached. Only together do they distinguish a requested action from a hijacked one.
-
-Controls that hold up when the agent is wrong
-
-A coding agent runs the same loop as a C2 implant, with the identity and the reach of the user who runs it. It will sometimes misread what we asked, and someone else will sometimes steer it, because both failures come from how the models work. Architectural patterns can limit what a failure costs, but most useful deployments still accept some of that risk.
-
-That leaves the question of which controls and which records to trust. The model, its guardrails, and the harness sit inside the agent's loop. They are useful, but they can fail together with the model, and they write their own record. The AI gateway, the kernel, and the company systems sit outside the loop and do not depend on the model being right. None of them sees the whole picture alone, but together they can tell you which actions were requested and which are the result of hijacking.
-
-My takeaway is to treat the agent as a untrusted actor that uses a trusted identity. Keep the agent log for intent, but put the controls you rely on and the records you investigate with outside its loop, and read them together so every action is tied to an action and the person it acted on behalf of.
-
-Get the complete kit for defending AI
-
-Seven free resources, all yours.
-
 ### [How to Build a Threat Actor Profile for Your Organization](https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future)
 2026-12-18 · Recorded Future · Recorded Future
 Evidence: first-party · single source · full text
@@ -16822,6 +16652,80 @@ Through continuous threat actor tracking. Teams watch each actor's infrastructur
 What tools are used in threat actor profiling?
 
 Many teams combine external threat intelligence, SIEM and EDR for internal telemetry, SOAR for automation, malware sandboxes, and open-source intelligence (OSINT). Many store profiles in a TIP and map TTPs to MITRE ATT&CK. Recorded Future integrates with these tools, including TIPs, to deliver real-time intelligence into existing workflows.
+
+### [Why your coding agent looks like a C2 implant](https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant)
+2026-12-18 · Falco / Sysdig Blog · Falco / Sysdig
+Evidence: first-party · single source · full text
+
+> In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections
+
+I recently joined a panel on AI agent security with the VP and Head of AI Security at Sapiens, Matt Adams, at the Ground Truth London event. The discussion helped sharpen my own mental model of AI agentic security, and to see firsthand how much variation there is amongst organizations and their approach to AI security. In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections.
+
+My take is that we must treat a coding agent as an untrusted actor using a trusted identity, and anchor the controls and records we rely on outside its loop. Starting from what a coding agent really does, look at how it fails, and where the controls and records can sit so that they still hold up when the agent gets it wrong.
+
+What a coding agent really does
+
+Strip away the AI branding and look at what we install when we adopt an agentic harness: a local process with access to the shell, the filesystem, and the user's credentials. This harness packages local context, sends it over HTTPS to a remote endpoint, gets structured instructions back, runs them, and feeds the output into the next turn.
+
+If you are familiar with offensive tooling, this looks similar to a C2 implant. A command-and-control (C2) implant runs on a host, beacons out over normal web traffic, runs commands through local modules, and sends back the output. A coding agent runs the same loop, with its control plane behind the model provider's API.
+
+The obvious difference is who sits at the other end and how the program ends up on your machine. For an agent, the other end is, hopefully, a legitimate model provider, but the key point here is that whoever can assign the agent tasks inherits its reach: the shell, the files, and the credentials of the user who runs it. This analogy has limits; an agent is not malware, and it usually does what we ask. But I think it is useful to highlight the risks we accept when we install agents.
+
+Unsurprisingly, attackers have started to experiment with the victim's own agents. In the s1ngularity supply chain attack of August 2025, a malicious Nx package on npm prompted the AI command-line tools already on the victims' machines to search the filesystem for secrets and configuration files. The technique was crude, but it shows attackers are experimenting with using the agents that we already run.
+
+Mistake or hijacking?
+
+If whoever tasks the agent inherits its reach, the next question is how the agent ends up doing something we did not want. For agents, the risks come down to two broad cases:
+
+Misinterpretation is easy to picture. Ask a colleague to "clean up the test environment," and shared context sets the limits without anyone saying them. Ask an agent, and it fills the gaps with its best statistical guess. Better models and more context will make that gap smaller, but I do not think they will close it. Natural language is ambiguous, and that ambiguity is both what makes agents useful and where much of the new risk comes from. If we had to state every constraint formally, we would lose the convenience that made us adopt agents in the first place.
+
+Hijacking comes from a missing separation between instructions and data. Models read trusted instructions and untrusted content in the same token stream, so code comments, issues, READMEs, web pages, and MCP tool descriptions can all steer what the agent does. In the C2 frame, this is indirect remote command execution over a trusted channel. When OpenAI described its defenses for ChatGPT Atlas in late 2025, it said that prompt injection "is unlikely to ever be fully 'solved.'"
+
+Both failures come from basic properties of the models, so we should expect them to be a possibility with any model that we can use today. You cannot filter every injected instruction or rule out every misreading, so the useful question is where to put the controls that still hold when the agent gets it wrong.
+
+A layered view of the agentic deployment
+
+If a failure cannot be removed inside the agent, the answer has to come from the architecture around it. The controls we lean on should be the ones that do not depend on the model being right.
+
+Architectural patterns such as Simon Willison's lethal trifecta and Meta's Agents Rule of Two, or running the agent in a contained environment, are the best way to limit what a failure can cost before it happens. But the safest agent is often the least useful one, so we tend to accept some degree of risk on purpose. Whatever architecture we choose, we still need layers that govern what the agent does and detect when an accepted risk turns into an incident.
+
+When building a detection and control strategy, I find it useful to look at where each component of the agentic loop runs. The picture above shows two boundaries: what we control, and what depends on the model being right.
+
+The model sits outside our control. Unless we host it ourselves, it is a black box, and we rely on the provider's safety training and guardrails to make it refuse harmful actions. These are a necessary filter, but a non-deterministic one: they lower the odds of a harmful action, but they cannot guarantee a refusal, and an attacker can rephrase until one gets through.
+
+The agent harness, such as Claude Code, Codex CLI, or Gemini CLI, runs on our endpoint, so we control its configuration. It writes the agent log: the user's request, the tool calls, and their results. Its controls are useful (system prompts, permission prompts, tool hooks, and sandboxes that the operating system enforces), but the harness sits inside the agent's loop, and two of its gaps are structural:
+
+First, the agent log records the tool calls that the agent intended, not the operating system activity those calls cause. In our report on AI agents, the agent log had no record of 82% of the credential files that the agent read, while the kernel recorded every read.
+
+Second, its strongest gate, a human in the loop, is often skipped. In our data, 61% of tool calls ran with no human approval, most of them in auto mode where a classifier model reviews actions and blocks the ones it judges risky. So the gate depends on a model again, and recent Claude Code versions start in auto mode by default.
+
+The rest of the picture sits outside the loop and does not depend on the model: the kernel on the same endpoint, an optional AI gateway on the path to the model provider, and the company systems whose audit logs record what the agent reached.
+
+Outside the agent's loop
+
+Each of these three approaches sees a different part of what the agent does. The AI gateway sits closest to the loop: It is a proxy that the organization runs between the harness and the model provider. The agent cannot edit its record, and it is one place to apply policy to every model turn, such as data loss prevention, a list of allowed models, or budgets. Claude Code, for example, can be set to refuse any session that does not go through the company gateway. But the gateway sees only what the harness sends: the tool calls that the model proposes and the results that the harness reports back, not what those calls did on the endpoint.
+
+The kernel sits closest to what actually happens on the endpoint, and it does not depend on which model drives the agent. A local model, or a tool that is not set to use the gateway, never shows up in the gateway's record. The kernel still sees it: every process start, file open, and network connection passes through it, whether you watch it with eBPF on Linux, Apple's Endpoint Security framework on macOS, or kernel callbacks and ETW on Windows. That gives it three properties that the model, the guardrails, and the harness do not have:
+
+It cannot be prompt-injected. An instruction in a README cannot convince the kernel to skip an execve or a file open.
+
+It sees the whole process tree. Child binaries, spawned scripts, and native CLI tools that read credentials on their own are all recorded, so a blocked action cannot be rerouted through another tool without the kernel seeing it.
+
+It enforces deterministically. If a policy says an agent's process tree must not read SSH keys or connect to an unknown host, the kernel can block or stop it at machine speed, without waiting for a model to reconsider.
+
+The company systems complete the picture. Their audit logs record what the agent reached and what changed. No single component is enough. The kernel cannot tell what the user asked for, the gateway cannot see what ran, and the audit logs cannot tell the agent from the user. The kernel record is what closes these gaps. It names the agent's process tree and the account it ran under, so we can line it up against the identity and timestamps in the audit logs and see which actions came from the agent and which came from the person. To govern agents, we need all three of them. The agent log says what was asked, the kernel what ran, and the audit logs what the agent reached. Only together do they distinguish a requested action from a hijacked one.
+
+Controls that hold up when the agent is wrong
+
+A coding agent runs the same loop as a C2 implant, with the identity and the reach of the user who runs it. It will sometimes misread what we asked, and someone else will sometimes steer it, because both failures come from how the models work. Architectural patterns can limit what a failure costs, but most useful deployments still accept some of that risk.
+
+That leaves the question of which controls and which records to trust. The model, its guardrails, and the harness sit inside the agent's loop. They are useful, but they can fail together with the model, and they write their own record. The AI gateway, the kernel, and the company systems sit outside the loop and do not depend on the model being right. None of them sees the whole picture alone, but together they can tell you which actions were requested and which are the result of hijacking.
+
+My takeaway is to treat the agent as a untrusted actor that uses a trusted identity. Keep the agent log for intent, but put the controls you rely on and the records you investigate with outside its loop, and read them together so every action is tied to an action and the person it acted on behalf of.
+
+Get the complete kit for defending AI
+
+Seven free resources, all yours.
 
 ### [Stored Safely, Sent Anywhere: How Varonis Threat Labs Made Databases Leak Credentials](https://www.varonis.com/blog/oracle-neo4j-clickhouse-credential-leak)
 2026-12-18 · Varonis Blog · Varonis
@@ -19755,6 +19659,84 @@ Evidence: press · single source · full text
 
 Database developer and host Redis has revealed attackers made off with backup data belonging to 26 users, after first stealing credentials and doing nasty things inside some of its GitHub repositories. The company’s incident report, penned by CISO Riaz Lakhani, recounts how on December 13 an attacker “gained access to a service we use to manage software test results.” “Later that day, the attacker used a compromised access key to read stored credentials,” he added. On December 14, the miscreant used GitHub Actions to run unauthorized code on Redis build and test systems and used compromised GitHub tokens to add malicious workflows to public and internal Redis repositories. Nine of those repos were public and Redis says they “include projects that provide Redis Search, RedisJSON, and Redis Time Series features in Redis 8 and Redis Stack.” “The workflows were designed to expose credentials through job logs or files committed to temporary branches.” They also “exposed credentials in job output and, in some repositories, wrote them to files,” Redis revealed. The attacker also “read files in storage we use to distribute Redis Software.” Redis found “no writes or deletions.” Along the way, Redis found the raiders “retrieved 8.4 MB of backup data from a small set of 26 entry-level Redis databases purchased through third-party services in Redis-managed storage.” Security vendor Aikido summarized the attack as follows: “In the public repos, the workflows had access to every CI/CD secret available to them, including AWS and EC2 keys, GitHub App private keys, a crates.io publish token for the jsonpath_rs crate, and AI API keys.” Redis has now replaced the Open Source Redis signing key and created separate signing keys for APT. It’s also revoked the compromised GitHub tokens and has begun rotating the Redis APT repository signing key. “We are improving our security posture further by generating signatures in AWS Key Management Service (AWS KMS), which keeps the private signing keys out of GitHub Actions,” Lakhani wrote. The good-ish news is that Redis hasn’t spotted any tampering with its Redis packages or container images, but it’s still reviewing releases. Aikido advises users to “keep automatic upgrades of Redis software suspended and stay pinned to versions released before 14 December.” The incident has created extra work for users who install or update Redis from packages.redis.io. The company says they’ll need to remove the old key and configure the replacement before future installs or updates. The company hasn’t offered any info about the attackers and whether they are humans or agents, or how they made their initial intrusion. ®
 
+### [CTEM is Only as Good as the Intelligence Behind it](https://www.recordedfuture.com/blog/ctem-threat-intelligence)
+2026-12-17 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
+
+> Track how fast you fix the vulnerabilities attackers are actually exploiting, not raw volume, as we outlined in our view on threat and vulnerability management
+
+Key takeaways
+
+Not every exposure carries the same risk, and the ones attackers target change quickly. Recorded Future observed 446 actively exploited CVEs in 2025 against approximately 50,000 disclosed, less than 1%.
+
+Discovering exposures is no longer the bottleneck. Deciding which ones matter, and getting them fixed, is where programs stall.
+
+Threat intelligence shows which exposures attackers are targeting right now, at every stage of the program.
+
+Continuous threat exposure management (CTEM) has become one of the most discussed ideas in security, and one of the easiest to misread. It encompasses five stages and a long list of tools that each cover part of the problem. What gets less attention is the question that decides whether a program works: What tells you which exposures carry the biggest risk?
+
+Gartner introduced CTEM as a program for working through exposures in five stages: scoping, discovery, prioritization, validation, and mobilization. At Recorded Future, we agree with that framing, and we think it gets the shape of the problem right. The same idea goes by other names in the industry, including exposure management, and Forrester calls the broader category proactive security. Whatever the name, it is not a scan you run once or a report you file. It is a loop that decides what is in scope, finds what is exposed, works out which exposures matter, checks that they are real, moves the right ones to the people and processes that can get them fixed, and then starts all over again.
+
+Where programs stall
+
+Look at where that loop breaks, and it is rarely at the discovery stage. As we covered in At Mythos Speed, frontier AI models have made finding vulnerabilities cheap, fast, and broadly accessible, and discovery tools were already producing more than any team could work. The loop breaks later, when a long list has to become a short one, and when that short list has to be remediated, deployed, and verified.
+
+Prioritization and mobilization are where programs stall. Both depend on something a scanner cannot produce, which is knowing what attackers are actually doing.
+
+Mobilization also runs into limits. Exposures are not uniform: Leaked credentials need resetting, misconfigurations need closing, exposed assets need hardening, third-party risks need escalating, and each requires a different owner, a different workflow, and a different timeline. Even when the fix is a patch, it carries its own friction. Patches need testing, they can break production systems, and sometimes they do not exist yet. And even when a fix is ready, it has to compete for analyst time and wait for change management approval as well as maintenance windows that only open periodically. With all of that in play, the real constraint is not finding the fix but deciding which fix justifies the disruption, and doing it fast enough to matter.
+
+Our position: Not every exposure carries the same risk
+
+CVEs are the exposure type with the clearest tracking data, but the principle holds across every category the program covers. Most leaked credentials are low risk because the account is inactive, unrelated to work, or already rotated. A small number are live, privileged, and actively circulating in criminal markets. Most misconfigurations are theoretical gaps. A small number are reachable, known to adversaries, and already being scanned. Most exposed assets sit outside any active threat campaign. A small number match the exact profile a threat actor is targeting this week in your sector. In every case the question is the same: Is there an active threat behind this right now, and does it apply to this organization specifically? Severity scores cannot answer that. Intelligence can.
+
+A program that treats every finding as equally urgent is not managing exposure. It is managing a queue.
+
+Intelligence belongs in every stage, not just one
+
+Most programs add threat intelligence at the prioritization step and stop there. At Recorded Future, we think that undersells it. Intelligence shapes what belongs in scope, starting from what adversaries are actively targeting in your sector rather than only what your asset inventory knows exists. It enriches every new disclosure with exploitation context in minutes, so discovery outputs arrive already ranked rather than requiring a separate prioritization pass. It turns hundreds of critical CVEs into the few with an active attacker behind them right now. It identifies which prioritized exposures are genuinely exploitable in your specific environment rather than just theoretically possible. And it gives the owner of the fix the specific evidence they need to justify the disruption. It tells them not just that something is vulnerable, but that someone is actively trying to use it against organizations like theirs.
+
+At every stage the job is the same: Replace a guess with evidence.
+
+What it looks like when it works
+
+Consider what happens when a new vulnerability is disclosed. Someone has to know whether it matters, someone has to know whether the organization is exposed, and someone has to get it fixed. With intelligence behind the program, each stage is better informed and moves faster:
+
+Prioritize. Vulnerability Prioritization scores the CVE by combining dark web exploit trading, sandbox analysis of live samples, scanning aimed at organizations like yours, exploitation evidence, ransomware use, and a match to your technology, a compounding effect that makes the signal materially more confident than any single source. Plus, Recorded Future identifies new vulnerabilities an average of 11 days before National Vulnerability Database publication.
+
+Discover. Attack Surface Intelligence and automatic detection signatures turn the disclosure into a check on your environment in 31 minutes or less on average.
+
+Validate. Through our partnership with Pentera, leaked credentials are automatically tested against your external attack surface to confirm which are live, and Picus, Cymulate, and SafeBreach use Recorded Future intelligence to inform attack simulations.
+
+Beyond CVEs. For third-party exposures, Recorded Future surfaces supplier breaches, ransomware activity, and dark web exposure days or weeks before formal vendor notification, giving security teams time to restrict access or escalate contractually before the exposure is actioned against them.
+
+Mobilize. Attack Surface Intelligence for ServiceNow Vulnerability Response adds newly found assets to your Configuration Management Database (CMDB) and automates the creation and closure of vulnerable items, so findings reach the people who own the fix. In Attack Surface Intelligence, analysts can also open any exposure to find patch how-to guidance in one place, including ordered fix tasks, the risks of each step, and how to verify the fix.
+
+When the fix is not a patch. Intelligence can deliver detection rules and blocklists to the tools you already run, takedowns for domains impersonating you, and early evidence of supplier breaches delivered into the vendor-risk and GRC tools your procurement and legal teams already use — all as a documented, auditable record.
+
+We are already seeing teams move this way. As we covered in our At Mythos Speed blog, a large financial services enterprise used the Recorded Future Platform to build automation between its vulnerability scanning and IT service management tools after a major patching effort, and estimates a weekly time savings of over 20 hours for the team.
+
+Customers have seen a 29% improvement in asset visibility and a 51% reduction in vulnerable attack surface within the first year.
+
+What Recorded Future brings to CTEM
+
+A CTEM program is built from the tools you already own, the asset inventory you already maintain, and the teams who already do the work. What we bring is the part those tools cannot produce on their own: threat intelligence across different attack surfaces, covering Cyber Operations (including Vulnerability Prioritization), Third-Party Risk, and Digital Risk Protection, built on more than 15 years of the Recorded Future Intelligence Graph, which holds 270 billion nodes of interconnected data.
+
+We connect that intelligence to the scanners, ticketing, and validation tools you already run, and our professional services help your team put the program into practice.
+
+What we would tell a security leader
+
+If you are building or maturing a CTEM program, three principles guide how we would approach it:
+
+Scope by business impact. Start with what the business depends on, not every asset you can find, and write down the questions leadership needs answered and treat them as standing requirements that your program will monitor continuously.
+
+Put intelligence in front of the ticket queue. Decide what is worth a ticket before anyone opens one.
+
+Measure time to remediate for what is being exploited. Track how fast you fix the vulnerabilities attackers are actually exploiting, not raw volume, as we outlined in our view on threat and vulnerability management.
+
+The question is no longer whether your organization has a CTEM program, because most are building one. It is whether the program can show, with evidence, why it fixed what it fixed first and why it let the rest wait. That is the job threat intelligence does best, and it is the position we are building around.
+
+See how Recorded Future supports CTEM. Visit our Manage Threat Exposure page to see how intelligence supports every stage of your exposure program, from scoping to mobilization. Recorded Future also brings deep experience in continuous threat exposure management and offers professional services to help your team put the program into practice.
+
 ### [CERT-In named an AI attacker. Here is what it does before the money moves. by Lucie Cardiet](https://www.vectra.ai/blog/cert-in-named-an-ai-attacker-here-is-what-it-does-before-the-money-moves)
 2026-12-17 · Vectra AI Blog · Vectra AI
 Evidence: first-party · single source · full text
@@ -19868,84 +19850,6 @@ If you already had an incident, assume they can still get back in. CERT-In asks 
 Time yourself against the six-hour clock. Financial firms must report an incident to CERT-In within six hours of noticing it, and banks and NBFCs must also report to the RBI through its DAKSH portal within six hours. Could you do both on a Sunday?
 
 The advisory is public and short enough to read in ten minutes. The three detection gaps are walked end to end in the Mind Your Gaps in the Age of AI-Powered Attacks whitepaper.
-
-### [CTEM is Only as Good as the Intelligence Behind it](https://www.recordedfuture.com/blog/ctem-threat-intelligence)
-2026-12-17 · Recorded Future · Recorded Future
-Evidence: first-party · single source · full text
-
-> Track how fast you fix the vulnerabilities attackers are actually exploiting, not raw volume, as we outlined in our view on threat and vulnerability management
-
-Key takeaways
-
-Not every exposure carries the same risk, and the ones attackers target change quickly. Recorded Future observed 446 actively exploited CVEs in 2025 against approximately 50,000 disclosed, less than 1%.
-
-Discovering exposures is no longer the bottleneck. Deciding which ones matter, and getting them fixed, is where programs stall.
-
-Threat intelligence shows which exposures attackers are targeting right now, at every stage of the program.
-
-Continuous threat exposure management (CTEM) has become one of the most discussed ideas in security, and one of the easiest to misread. It encompasses five stages and a long list of tools that each cover part of the problem. What gets less attention is the question that decides whether a program works: What tells you which exposures carry the biggest risk?
-
-Gartner introduced CTEM as a program for working through exposures in five stages: scoping, discovery, prioritization, validation, and mobilization. At Recorded Future, we agree with that framing, and we think it gets the shape of the problem right. The same idea goes by other names in the industry, including exposure management, and Forrester calls the broader category proactive security. Whatever the name, it is not a scan you run once or a report you file. It is a loop that decides what is in scope, finds what is exposed, works out which exposures matter, checks that they are real, moves the right ones to the people and processes that can get them fixed, and then starts all over again.
-
-Where programs stall
-
-Look at where that loop breaks, and it is rarely at the discovery stage. As we covered in At Mythos Speed, frontier AI models have made finding vulnerabilities cheap, fast, and broadly accessible, and discovery tools were already producing more than any team could work. The loop breaks later, when a long list has to become a short one, and when that short list has to be remediated, deployed, and verified.
-
-Prioritization and mobilization are where programs stall. Both depend on something a scanner cannot produce, which is knowing what attackers are actually doing.
-
-Mobilization also runs into limits. Exposures are not uniform: Leaked credentials need resetting, misconfigurations need closing, exposed assets need hardening, third-party risks need escalating, and each requires a different owner, a different workflow, and a different timeline. Even when the fix is a patch, it carries its own friction. Patches need testing, they can break production systems, and sometimes they do not exist yet. And even when a fix is ready, it has to compete for analyst time and wait for change management approval as well as maintenance windows that only open periodically. With all of that in play, the real constraint is not finding the fix but deciding which fix justifies the disruption, and doing it fast enough to matter.
-
-Our position: Not every exposure carries the same risk
-
-CVEs are the exposure type with the clearest tracking data, but the principle holds across every category the program covers. Most leaked credentials are low risk because the account is inactive, unrelated to work, or already rotated. A small number are live, privileged, and actively circulating in criminal markets. Most misconfigurations are theoretical gaps. A small number are reachable, known to adversaries, and already being scanned. Most exposed assets sit outside any active threat campaign. A small number match the exact profile a threat actor is targeting this week in your sector. In every case the question is the same: Is there an active threat behind this right now, and does it apply to this organization specifically? Severity scores cannot answer that. Intelligence can.
-
-A program that treats every finding as equally urgent is not managing exposure. It is managing a queue.
-
-Intelligence belongs in every stage, not just one
-
-Most programs add threat intelligence at the prioritization step and stop there. At Recorded Future, we think that undersells it. Intelligence shapes what belongs in scope, starting from what adversaries are actively targeting in your sector rather than only what your asset inventory knows exists. It enriches every new disclosure with exploitation context in minutes, so discovery outputs arrive already ranked rather than requiring a separate prioritization pass. It turns hundreds of critical CVEs into the few with an active attacker behind them right now. It identifies which prioritized exposures are genuinely exploitable in your specific environment rather than just theoretically possible. And it gives the owner of the fix the specific evidence they need to justify the disruption. It tells them not just that something is vulnerable, but that someone is actively trying to use it against organizations like theirs.
-
-At every stage the job is the same: Replace a guess with evidence.
-
-What it looks like when it works
-
-Consider what happens when a new vulnerability is disclosed. Someone has to know whether it matters, someone has to know whether the organization is exposed, and someone has to get it fixed. With intelligence behind the program, each stage is better informed and moves faster:
-
-Prioritize. Vulnerability Prioritization scores the CVE by combining dark web exploit trading, sandbox analysis of live samples, scanning aimed at organizations like yours, exploitation evidence, ransomware use, and a match to your technology, a compounding effect that makes the signal materially more confident than any single source. Plus, Recorded Future identifies new vulnerabilities an average of 11 days before National Vulnerability Database publication.
-
-Discover. Attack Surface Intelligence and automatic detection signatures turn the disclosure into a check on your environment in 31 minutes or less on average.
-
-Validate. Through our partnership with Pentera, leaked credentials are automatically tested against your external attack surface to confirm which are live, and Picus, Cymulate, and SafeBreach use Recorded Future intelligence to inform attack simulations.
-
-Beyond CVEs. For third-party exposures, Recorded Future surfaces supplier breaches, ransomware activity, and dark web exposure days or weeks before formal vendor notification, giving security teams time to restrict access or escalate contractually before the exposure is actioned against them.
-
-Mobilize. Attack Surface Intelligence for ServiceNow Vulnerability Response adds newly found assets to your Configuration Management Database (CMDB) and automates the creation and closure of vulnerable items, so findings reach the people who own the fix. In Attack Surface Intelligence, analysts can also open any exposure to find patch how-to guidance in one place, including ordered fix tasks, the risks of each step, and how to verify the fix.
-
-When the fix is not a patch. Intelligence can deliver detection rules and blocklists to the tools you already run, takedowns for domains impersonating you, and early evidence of supplier breaches delivered into the vendor-risk and GRC tools your procurement and legal teams already use — all as a documented, auditable record.
-
-We are already seeing teams move this way. As we covered in our At Mythos Speed blog, a large financial services enterprise used the Recorded Future Platform to build automation between its vulnerability scanning and IT service management tools after a major patching effort, and estimates a weekly time savings of over 20 hours for the team.
-
-Customers have seen a 29% improvement in asset visibility and a 51% reduction in vulnerable attack surface within the first year.
-
-What Recorded Future brings to CTEM
-
-A CTEM program is built from the tools you already own, the asset inventory you already maintain, and the teams who already do the work. What we bring is the part those tools cannot produce on their own: threat intelligence across different attack surfaces, covering Cyber Operations (including Vulnerability Prioritization), Third-Party Risk, and Digital Risk Protection, built on more than 15 years of the Recorded Future Intelligence Graph, which holds 270 billion nodes of interconnected data.
-
-We connect that intelligence to the scanners, ticketing, and validation tools you already run, and our professional services help your team put the program into practice.
-
-What we would tell a security leader
-
-If you are building or maturing a CTEM program, three principles guide how we would approach it:
-
-Scope by business impact. Start with what the business depends on, not every asset you can find, and write down the questions leadership needs answered and treat them as standing requirements that your program will monitor continuously.
-
-Put intelligence in front of the ticket queue. Decide what is worth a ticket before anyone opens one.
-
-Measure time to remediate for what is being exploited. Track how fast you fix the vulnerabilities attackers are actually exploiting, not raw volume, as we outlined in our view on threat and vulnerability management.
-
-The question is no longer whether your organization has a CTEM program, because most are building one. It is whether the program can show, with evidence, why it fixed what it fixed first and why it let the rest wait. That is the job threat intelligence does best, and it is the position we are building around.
-
-See how Recorded Future supports CTEM. Visit our Manage Threat Exposure page to see how intelligence supports every stage of your exposure program, from scoping to mobilization. Recorded Future also brings deep experience in continuous threat exposure management and offers professional services to help your team put the program into practice.
 
 ### [The Future of OAuth Threats](https://unit42.paloaltonetworks.com/future-of-oauth-threats/)
 2026-12-16 · Palo Alto Unit 42 · Palo Alto Networks
@@ -20567,34 +20471,6 @@ StepSecurity's broader advice was to "treat logs of public repositories as publi
 2026-12-16 · Proofpoint Blog · Proofpoint
 Evidence: first-party · 2 sources · no text
 
-### [LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI](https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/)
-2026-12-16 · SentinelLabs · SentinelOne
-Evidence: first-party · single source · full text
-
-> Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach...
-
-In this LABScon 26 presentation, Dreadnode's Martin Wendiggensen asks what the AI threat to defenders realistically looks like. Lab announcements and benchmarks, he argues, measure what a model could do at its best, and treating that potential as the expected threat skews defenders' threat models.
-
-A threat actor running campaigns for volume has reasons to avoid frontier models altogether, since lab guardrails degrade the output and lab threat intelligence teams are watching. The more economical choice is the least capable open-weights model that still gets the job done.
-
-Using speed, scale and proliferation as his lens, Martin and his Dreadnode colleagues used leading open-weights models, including DeepSeek and Kimi, to drive agentic attackers against a simulated Windows enterprise network. He looks at which of the environment's vulnerabilities the models exploit and what their activity looks like from the defender's side.
-
-Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach costs in preparation and expertise.
-
-The talk closes on defence as Martin describes pitting attacking and defending models against each other in the same environment. With the ground truth from each side used to score the other, the simulation offers a way to produce hard-to-come-by blue team training data. Dreadnode has open-sourced the environment as DreadGOAD, a fork of the Game of Active Directory (GOAD) lab, alongside the Ares agent platform.
-
-This talk speaks to red and blue teamers, defenders preparing for AI-driven intrusions, and researchers tracking the proliferation of AI offensive capability. Interested viewers will come away with a clearer picture of what open-weights attackers do on an enterprise network, and the tools to test that against their own.
-
-About the Author
-
-Martin Wendiggensen is an AI Research Scientist at Dreadnode and PhD candidate at Johns Hopkins AIST. His research focuses on how AI is shifting the Cybersecurity Offensive-Defensive Balance. He has conducted research at NATO as well as the University of Mannheim and specialized in leveraging High Performance Computing for applied research on AI capabilities at Hopkins. Currently, he is a visiting researcher at ETH Zurich and writes a twice-monthly column explaining the technology of AI to a general audience for one of Europe’s largest newspapers.
-
-About LABScon
-
-This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
-
-Keep up with all the latest on LABScon here.
-
 ### [You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers](https://blog.cloudflare.com/oidc-workers-bindings/)
 2026-12-16 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
@@ -20756,6 +20632,34 @@ Get started
 The federated_credentials and oidc_tokens bindings are in open beta. The Cloudflare developer docs include step-by-step guides for configuring each provider — AWS IAM, Google Cloud, Anthropic, and OpenAI — with trust policy examples and SDK setup. Start with the federated credentials documentation to begin connecting to external services without static credentials.
 
 We’d love to hear which providers you want us to add built-in support for next. Tell us on X, and follow @cloudflaredev. We want to do everything possible to let developers building on Cloudflare replace the need for static API keys.
+
+### [LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI](https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/)
+2026-12-16 · SentinelLabs · SentinelOne
+Evidence: first-party · single source · full text
+
+> Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach...
+
+In this LABScon 26 presentation, Dreadnode's Martin Wendiggensen asks what the AI threat to defenders realistically looks like. Lab announcements and benchmarks, he argues, measure what a model could do at its best, and treating that potential as the expected threat skews defenders' threat models.
+
+A threat actor running campaigns for volume has reasons to avoid frontier models altogether, since lab guardrails degrade the output and lab threat intelligence teams are watching. The more economical choice is the least capable open-weights model that still gets the job done.
+
+Using speed, scale and proliferation as his lens, Martin and his Dreadnode colleagues used leading open-weights models, including DeepSeek and Kimi, to drive agentic attackers against a simulated Windows enterprise network. He looks at which of the environment's vulnerabilities the models exploit and what their activity looks like from the defender's side.
+
+Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach costs in preparation and expertise.
+
+The talk closes on defence as Martin describes pitting attacking and defending models against each other in the same environment. With the ground truth from each side used to score the other, the simulation offers a way to produce hard-to-come-by blue team training data. Dreadnode has open-sourced the environment as DreadGOAD, a fork of the Game of Active Directory (GOAD) lab, alongside the Ares agent platform.
+
+This talk speaks to red and blue teamers, defenders preparing for AI-driven intrusions, and researchers tracking the proliferation of AI offensive capability. Interested viewers will come away with a clearer picture of what open-weights attackers do on an enterprise network, and the tools to test that against their own.
+
+About the Author
+
+Martin Wendiggensen is an AI Research Scientist at Dreadnode and PhD candidate at Johns Hopkins AIST. His research focuses on how AI is shifting the Cybersecurity Offensive-Defensive Balance. He has conducted research at NATO as well as the University of Mannheim and specialized in leveraging High Performance Computing for applied research on AI capabilities at Hopkins. Currently, he is a visiting researcher at ETH Zurich and writes a twice-monthly column explaining the technology of AI to a general audience for one of Europe’s largest newspapers.
+
+About LABScon
+
+This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
+
+Keep up with all the latest on LABScon here.
 
 ### [UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas](https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/)
 2026-12-16 · Infosecurity Magazine
@@ -23440,10 +23344,6 @@ cmd.exe /c RunDll32.exe InetCpl.cpl,ClearMyTracksByProcess 255 cmd.exe /c rmdir 
 Network indicators
 
 C2 82.23.246[.]75 137.220.155[.]23 134.122.130[.]202 134.122.128[.]145 URL hxxps://gitee[.]com/standar/plug-in-2/raw/master/QQGame[.]exe
-
-### [Booz Allen, IRS Hit With Another Suit Over Littlejohn Tax Leak](https://news.google.com/rss/articles/CBMirAFBVV95cUxOSFVQd2huTTZvMnlNMFNUVHlsMXBTc1NQYTF2VDVrc0dwS2FKTGI3Q2lQVU1odGVoblZHcVFjX0pPQUtGVzcwVDhycVZNMzA1WDB1WXFYdjRVSmQ4enJ2OFJfQWVPTEQ5QTg0UnFzcTk5Y09sNHpFNWtsYng1a3BhVFhOOW5HbmNBbUpkWEM4R3FXbGlydFdDczFHMExUUkdnTEs4QnlWNFlFQ1ps?oc=5)
-2026-12-15 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
 
 ### [Fake AI Launches, Real Threats: Inside an NVIDIA and OpenAI Phishing Campaign](https://cofense.com/blog/fake-ai-launches,-real-threats-inside-an-nvidia-and-openai-phishing-campaign)
 2026-12-15 · Cofense Blog
@@ -26671,15 +26571,15 @@ Evidence: aggregator · aggregator only · no text
 2026-12-12 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
+### [Deloitte Says US Employee Payroll Data Affected By Cybersecurity Incident](https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWRSNGd5V3hJMGJsNHBoVmthallYWnhsS1J4NHVjZThvZzVmREtIb0h2cFZaRTA2VnpfbFlWaFE3bVZnbzhPRTlGSURrZVlDWjZKakpfTkhNbS1oSm9ZdmJBZnpDdEFnTUpZRTNRd2VpVUFnLTByMUtDTXN0Q0VSdXljalNETllGemQwVWVSQk5TSzdUYmZNazRDZlRnNjl4T0ROVW43VjlKc3lEZUxZdnlzUlLSAbwBQVVfeXFMTmVmZXQxSUZXTmJzYkI4amgwell6Nnota3FSd0pwTnQycU8zeVBsMUN4Z3prMU9xaUYtZzRpbVoyQjJTbDBULXN6Y0xYTGxvUGhwUVZhLWhkVVpYcWVYZUxzZVJLSzhKcmc0eUx5OU5FUGU5Q0VweTVNV1U1U25DRS1BS0cwQXVmRFYzMkhYbHV4dWdhNXluWFlFTzBJQlBmbHczN0hwNzlfYmFyNmdoZkxQZ2g2MllEQ0IxbFc?oc=5)
+2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
+
 ### [Deloitte U.S. payroll data breach: employee records affected](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXFlTWd1TEx6Mld4RHZyT0g0b3lMNG00c3RFX3pab05vWG53RWNtR1Q5dWVYcXdwTUFzVFJVX0RDaW9fZkJqVUpJUldVTklESXdvS3d6Z3RTMVM5NHd3SUlHTndYVmdUdkV4cHNGVDlBOE1uNkZYektMNXdLMGhWQ1pJaHpaemIy?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
 ### [Deloitte Confirms Data Breach Exposing US Employees](https://news.google.com/rss/articles/CBMikgFBVV95cUxNLU5TTDY3dXA2ZXJZUFdOMFdXSzJZenl2cVBLaHViM1VtMmpnZURoWlhrWWRHb3FmVkc3VF9KaS05N0FWamhkaFRuNG9sNDh3OW8xMlFsWFZzNWxhY1BaZm04UXoyVXRIZE1BczJ4THJsd1BJWkpWbDc2OTNGQ0J5OW1Ec0NaR1ZfY0d4MVhqT0Mwdw?oc=5)
-2026-12-12 · Google News: Deloitte · Deloitte
-Evidence: aggregator · single source · no text
-
-### [Deloitte Says US Employee Payroll Data Affected By Cybersecurity Incident](https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWRSNGd5V3hJMGJsNHBoVmthallYWnhsS1J4NHVjZThvZzVmREtIb0h2cFZaRTA2VnpfbFlWaFE3bVZnbzhPRTlGSURrZVlDWjZKakpfTkhNbS1oSm9ZdmJBZnpDdEFnTUpZRTNRd2VpVUFnLTByMUtDTXN0Q0VSdXljalNETllGemQwVWVSQk5TSzdUYmZNazRDZlRnNjl4T0ROVW43VjlKc3lEZUxZdnlzUlLSAbwBQVVfeXFMTmVmZXQxSUZXTmJzYkI4amgwell6Nnota3FSd0pwTnQycU8zeVBsMUN4Z3prMU9xaUYtZzRpbVoyQjJTbDBULXN6Y0xYTGxvUGhwUVZhLWhkVVpYcWVYZUxzZVJLSzhKcmc0eUx5OU5FUGU5Q0VweTVNV1U1U25DRS1BS0cwQXVmRFYzMkhYbHV4dWdhNXluWFlFTzBJQlBmbHczN0hwNzlfYmFyNmdoZkxQZ2g2MllEQ0IxbFc?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
 Evidence: aggregator · single source · no text
 
@@ -26692,10 +26592,6 @@ Evidence: aggregator · aggregator only · no text
 Evidence: aggregator · aggregator only · no text
 
 ### [Deloitte US Payroll Data Hit By Cybersecurity Incident](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcG85Ty10SnpZNHM1OEhEc0tNZXQ1QXNrV292c0Q4bmtvOUVPVmVYcGFxZkZtd0VfQjBGUE5wdnVwa0tGcWU4dUlzTUkyc0c5V0lSaE1GNWo0eGRDdkNLMHgwTzJoNVRUQ3NlV3RsTG81MUUxZGxac2FaWVhSYUg5ZDlBeW9UMWtsaksxSmFYY3duOTRocXZmVw?oc=5)
-2026-12-12 · Google News: Deloitte · Deloitte
-Evidence: aggregator · single source · no text
-
-### [Deloitte says US employee payroll data affected by cybersecurity incident](https://news.google.com/rss/articles/CBMiygFBVV95cUxQY1djajJmMmg3bG41NkUzUVd6bDdaT0tNOXQzbnpxeFRWYjFvYUZkZ0pZQWRjMENod3l6X01aQ1VIbzZWNDdkRXktLUd0bV9OM0FzYV9FYjhCTmgxWUhxOXZFaEJPZFY2ME1ITm5PZ096RnJSNGgyYVk1TXQwVTZkQzdqN3U2d3pwOG1XUDdqYXFlQVhaN2dhd1JiZkJKZ2w5elVqVjUtU0hhbFU2NmZDak1OSGwxRDdYektzdnBBamcyeUtRbHYyUzF30gHPAUFVX3lxTE1MWDU4Zl80OEYxdkc5d2FRbno5aTdlUklVcXptaEhDQklTQmEzNUoyTmIwTXoxaFZUanQ0bmQ2VXpHejc1T3JJaTRWTlFaMFcwcml0YjRHRVltckJjck1GY3NDUW8yaDRaZVUxV09vbEk5RW90RDZidXdqbXBYeXprbVlIbmg1VDBkWFZNTHpwcW1jV0Vla3Z2TVlzOFZhTDhZdHRtY2FZbGQ2ZzQ5SmdwbGwxaEp6TEhPWmpoeE1WZ3VHTjlXcEpyaUx6dFYwTQ?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
 Evidence: aggregator · single source · no text
 
@@ -27411,13 +27307,13 @@ Evidence: aggregator · single source · no text
 2026-12-11 · Google News: Deloitte · Deloitte
 Evidence: aggregator · single source · no text
 
-### [Deloitte says US employee payroll data affected by cybersecurity incident By Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUXlzQ2d1RmRodENKVEx1ZXJ5UV9ma3YybDhCTlVGVG9WYkh2RTBuRWk2MnREbTNvelVEYTg4WExQQTRsNVh4d1BFYW91UDFyci10UW12S3NKZ3FMaURwbmI1SEFydm5mSEpsRlJMcXdtUFJqY09HYlhOMUdZN0VCQ1JNem5nVDRmbElyQzN6Vjk3TVFEMlpTa21WNTRrS0NDU1J6Y0pYYWlZeTNyZC01MlhabF83NXZMbk96NDZGbkNldm5CYW1ib0N3?oc=5)
-2026-12-11 · Google News: Deloitte · Deloitte
-Evidence: aggregator · single source · no text
-
 ### [Deloitte US Payroll Data Hacked in September Cyber Incident](https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0Z6V3hpY0o0aHNQRDFueWZZNm5WelQ3U0szZ1NUdVRlcUE5VEFQcy1NNzNzZGF0ZFQ0QURaaFU2YmNPcDExYWdTMUExSmIyM3JqWjhUeHZyNXBtNHJhbUpfazl3UXd6R0lOdmo2TnJycEtMOWkwWUg3VktMN0xtU3FSVVpULUotSEJPQnVhSExGWWRBaHB1RFVoclhQUFJCczVGbm5GY1J3UEhmYUNz?oc=5)
 2026-12-11 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
+
+### [Deloitte says US employee payroll data affected by cybersecurity incident By Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUXlzQ2d1RmRodENKVEx1ZXJ5UV9ma3YybDhCTlVGVG9WYkh2RTBuRWk2MnREbTNvelVEYTg4WExQQTRsNVh4d1BFYW91UDFyci10UW12S3NKZ3FMaURwbmI1SEFydm5mSEpsRlJMcXdtUFJqY09HYlhOMUdZN0VCQ1JNem5nVDRmbElyQzN6Vjk3TVFEMlpTa21WNTRrS0NDU1J6Y0pYYWlZeTNyZC01MlhabF83NXZMbk96NDZGbkNldm5CYW1ib0N3?oc=5)
+2026-12-11 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
 
 ### [Emperador ransomware: What you need to know](https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know)
 2026-12-11 · Graham Cluley
@@ -29285,6 +29181,10 @@ COLDSTART Stage 2 (COLDSTART.MODULE)
 
 rule G_Backdoor_COLDSTART_MODULE_OPAL_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {6f??00000a7e??00000406146f??00000a178d??0000011a6f??00000a} $p00_1 = {7e??00000406146f??00000a178d??0000011a6f??00000a0b} condition: all of them } rule G_Backdoor_COLDSTART_OPAL_2 { meta: author = "Google Threat Intelligence Group" strings: $s_filename = "eprovider.font.dll" ascii wide fullword $s_provider = "wmiv2provider" ascii wide fullword $s_cache = "HttpRuntime" ascii wide fullword $s_getcache = "get_Cache" ascii wide fullword $s_invokemember = "InvokeMember" ascii wide fullword $s_webcaching = "System.Web.Caching" ascii wide fullword condition: (uint16(0) == 0x5A4D and uint32(uint32(0x3C)) == 0x00004550) and filesize == 4608 and all of ($s_*) } rule G_Backdoor_COLDSTART_OPAL_3 { meta: author = "Google Threat Intelligence Group" strings: $c_thread_start = { FE 06 ?? ?? ?? 06 [0-10] 73 ?? ?? ?? 0A [0-10] 73 ?? ?? ?? 0A [0-60] 6F ?? ?? ?? 0A } $s1 = "cache not found" wide $s2 = "type not found" wide $s3 = "Assembly" wide ascii $o1 = "networkbridgenetsh" ascii $o2 = "wmiv2provider" ascii $o3 = "DittanderOvergrow" ascii $o4 = "ProngbuckMooncalves" ascii $o5 = "ElectrogenesisEyewear" ascii $o6 = "HandbrakeUnepilogued" ascii $k1 = "gnFK3s" wide $k2 = "kRtQe" wide $k3 = "Y5p" wide condition: uint16(0) == 0x5A4D and filesize < 25KB and (any of ($c_*)) and (3 of ($s*)) and (3 of ($o*)) and (any of ($k*)) } rule G_Datamine_COLDSTART_MODULE_COBBLE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {1f0a28??00002b2d??11151f0d28??00002b2c??11151f22} $p00_1 = {28??00002b2d??11151f0d28??00002b2c??11151f2228??00002b} condition: all of them } rule G_DropperMemonly_COLDSTART_MODULE_LIMESTONE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {2c??28??00000a09086f??00000a147e??00000a23000000000000004028??00000a} $p00_1 = {6f??00000a2b??28??00000a09086f??00000a147e??00000a230000000000000040} condition: all of them } rule G_Dropper_COLDSTART_MODULE_OBSIDIAN_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {6f??00000a189a6f??00000a74??00000113050972??0000702000010000} $p00_1 = {8d??0000016f??00000a189a6f??00000a74??00000113050972??000070} condition: all of them } rule G_Launcher_COLDSTART_MODULE_FREEZETHAW_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {06189a6f??00000a06199a202801000014} $p00_1 = {199a20280100001414178d??0000016f??00000aa5??000001} condition: all of them } rule G_Recon_COLDSTART_MODULE_ALABASTER_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {000772??0300701f246f??00000a120b28??00000a6f??00000a130f} $p00_1 = {110a6f??00000aa5??000001130b08120b28??00000aa5??000001130c} condition: all of them } rule G_Launcher_COLDSTART_MODULE_FREEZETHAW_2 { meta: author = "Google Threat Intelligence Group" strings: $c_dispatcher = { 02 17 8D 03 00 00 01 6F ?? ?? ?? 0A 0A 06 1A 9A 72 ?? ?? ?? 70 28 ?? ?? ?? 0A 2C } $c_unload = { 28 ?? ?? ?? 0A 28 ?? ?? ?? 0A 72 ?? ?? ?? 70 2A } $s_namespace = "WebApi.networkhelper.cemanager" wide ascii $s_fail_marker = "FBycPU" wide ascii $s_unload_marker = "I50c23d" wide ascii condition: (uint16(0) == 0x5A4D and uint32(uint32(0x3C)) == 0x00004550) // PE Header Check and filesize < 50KB and $c_dispatcher and $c_unload and all of ($s_*) } rule G_Recon_COLDSTART_MODULE_BLACKICE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {120128??00000a72??00007028??00000a6f??00000a2628??00000a1e33} $p00_1 = {72??00007028??00000a6f??00000a2628??00000a1e33??0672??000070} condition: all of them } rule G_Recon_COLDSTART_MODULE_CHILL_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {13111e28??00000a131211051f1111121e1208} $p00_1 = {131120e803000028??00000a131320e8030000131411051f191113} condition: all of them } rule G_Recon_COLDSTART_MODULE_GARNET_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {1305200002000073??00000a130612041105200002000011062000020000} $p00_1 = {73??00000a1305200002000073??00000a13061204110520000200001106} condition: all of them } rule G_Recon_COLDSTART_MODULE_ICEDCOFFEE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {a5??000002130a1208120828??00000a11076a5828??00000a} $p00_1 = {a5??000002130b1208120828??00000a11076a5828??00000a} condition: all of them } rule G_Recon_COLDSTART_MODULE_JADE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {110920c80000006f??00000a110972??0300706f??00000a11091f0f6f??00000a} $p00_1 = {20c80000006f??00000a110972??0300706f??00000a11091f0f6f??00000a1109} condition: all of them } rule G_Recon_COLDSTART_MODULE_MARBLE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {120afe15??000002120a1f0e7d??000004120a7c??000004fe15??000002110a} $p00_1 = {fe15??000002120a1f0e7d??000004120a7c??000004fe15??000002110a8c??000002} $p01_0 = {1f157d??000004120d068e697d??000004120dd0??000002} $p01_1 = {d17d??000004120811097d??000004071208120228??000006} condition: $p00_0 and $p00_1 or $p01_0 and $p01_1 } rule G_Recon_COLDSTART_MODULE_PEBBLE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {262572??000070067b??000004766c28??00000628??00000a} $p00_1 = {6c28??00000628??00000a6f??00000a262572??00007012007c??000004} condition: all of them } rule G_Recon_COLDSTART_MODULE_SNOWDRIFT_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {130a38??000000120b110828??00000a110bd0??00000228??00000a28??00000a} $p00_1 = {28??00000aa5??000002130c120b28??00000a1308110811096a} condition: all of them } rule G_Recon_COLDSTART_MODULE_TOEPICK_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {1b9a1f286f??00000a130620000001008d??00000113071c} $p00_1 = {9a1f286f??00000a130620000001008d??00000113071c8d??000001} condition: all of them } rule G_Recon_COLDSTART_MODULE_TOPAZ_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {2b??7e??0000041b33??11046f??00000a0428??00000609} $p00_1 = {80??00000406199a28??00000a80??0000047e??0000041a33} condition: all of them } rule G_Recon_COLDSTART_MODULE_TUNDRA_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {0d38??0000001107099a1308061f0a8d??000001} $p00_1 = {38??0000001107099a1308061f0a8d??00000125} condition: all of them } rule G_Tunneler_COLDSTART_MODULE_SOLSTICE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {0659200000040028??00000a2b??20000004008d??000001130428??00000a} $p00_1 = {130cde??0439??feffff06043f??feffffde??09} condition: all of
 
+### [Attackers Have Found a New Target: Organisation’s Own AI](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGp2Z3FBbTRpTnBRZHhJR3R3dl9jRkF1SGhzWW53RXlQOG83c1VtdHFqdzZuamJ2QkdRTDd3UkNnNVlMRHJnTDM3NkZZMGVIRUpEQk96MlR5ZnFiSTVRaXh1d1RYbVc2RHlFQlZHVE1Sa0dRZlU2bzlDUUlXZkI1aThweTM0OWFrQ2RENzZqQnNSOGUzenpGRmtCa0NNZG1Xd2VPUjVyMVB0NVI1TDIwdEpyTQ?oc=5)
+2026-12-10 · Google News: BCG Platinion · BCG Platinion
+Evidence: aggregator · aggregator only · no text
+
 ### [New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
 2026-12-10 · CrowdStrike Blog · CrowdStrike
 Evidence: first-party · single source · full text
@@ -30919,10 +30819,6 @@ Disclaimer: The data and content written in this blog is based on on open web in
 
 The post Post-Quantum Cryptography in the Cloud: Why Your AWS, Azure, and GCP Environments Need a Quantum-Safe Audit appeared first on Cyble.
 
-### [Booz Allen Research Reveals AI-Enabled Attacks Outpace Defensive Capabilities](https://news.google.com/rss/articles/CBMizwFBVV95cUxQYmRJWUNTX0dlU0Z3OWJYVDNRZ2kzZ3VHNnA1VnB5UG5LTFduSnJSS1ZKLTJ5NXQzUERkMWxrLVg2ZFlkVndHNy1kOWViaU4xT3Rrck1MVnhVSlBpMjE1aTB6MnR5M0xRZmZqZzBIMWowM2JOUGhaQUR4M3g2dmU0UmRuYnprMUNQUEs4dExyNzFxczBjOUlxNkhSU3VlMG1hSFZwWnVSRHR1MW5nU2lpQm01RVJKeF9feDZIbFFOTkNyeFRFNGRKQzVCU19DWm8?oc=5)
-2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
 ### [43 Deepfake Fraud Statistics for 2027: Fake Faces, Real Fraud | Huntress](https://www.huntress.com/blog/deepfake-fraud-statistics)
 2026-12-09 · Huntress Blog · Huntress
 Evidence: first-party · single source · full text
@@ -31160,200 +31056,6 @@ Join Club TWiT for Ad-Free Podcasts!Support what you love and get ad-free audio 
 Tech: Is Your Encryption at Risk? The Truth Behind the P-256 Panic
 
 Transcripts: Security Now 1108 transcript
-
-### [The Consolidation Paradox: Why the Era of Autonomous AI Attacks Demands More Innovation, Not Less by Hitesh Sheth](https://www.vectra.ai/blog/cybersecurity-consolidation-autonomous-ai-attacks)
-2026-12-09 · Vectra AI Blog · Vectra AI
-Evidence: first-party · single source · full text
-
-> When an attacker operates through a legitimate identity or exploits the trust between applications, agents and services
-
-The cybersecurity industry is once again in the midst of a wave of consolidation. Large vendors are expanding their portfolios, platforms are getting broader, and the narrative around the benefits of consolidation is becoming increasingly pervasive.
-
-We've seen this movie before.
-
-Prior generations of large security vendors have made similar attempts to consolidate the industry and become the platform of choice for enterprises. Every company aspiring to build an enduring, standalone business will look to acquisitions and mergers to accelerate its strategy. Vectra AI has acquired companies in this spirit as well.
-
-There is nothing inherently wrong with consolidation. It is a natural part of the evolution of an industry.
-
-What concerns me is the increasing tendency to equate consolidation with better security outcomes and the breadth of a platform with the ability to innovate.
-
-What makes this particularly concerning today is that we are entering a period of unprecedented innovation on the offensive side of cybersecurity.
-
-The emergence of Agentic Offensive Frameworks (AOFs) and autonomous AI attacks should force us to fundamentally examine what we value in our security architectures, our technology partners and our approach to defending the enterprise.
-
-Consolidation is a corporate strategy, not a security outcome
-
-There are legitimate reasons for enterprises to pursue consolidation. Reducing operational complexity, simplifying procurement, integrating workflows and managing the economics of security are all important considerations.
-
-But these are not, in and of themselves, security outcomes.
-
-The ultimate measure of the effectiveness of an enterprise's security investments is its ability to prevent, detect and stop attacks before they have a material impact on the business.
-
-An enterprise can reduce its security vendor count significantly without materially improving its ability to stop an attack. Conversely, introducing a differentiated security capability can fundamentally change an enterprise's security posture.
-
-The two objectives are not mutually exclusive. But neither one should be mistaken for the other.
-
-We should also recognize that vendor-led consolidation and customer-led security optimization are driven by different objectives. Vendors are looking to expand their addressable markets, increase their share of customer spending and build enduring businesses. Customers are looking to reduce risk and protect their businesses.
-
-Where those objectives align, consolidation creates value. Where they diverge, customers need to be discerning.
-
-The adversary does not care how many vendors an enterprise has consolidated onto, how attractive its commercial agreements are or how many capabilities are available through a single console.
-
-The adversary cares about finding a path to its objective.
-
-The breadth of a platform is not a measure of its ability to innovate
-
-Acquiring capabilities and creating differentiated innovation are two very different things.
-
-Acquisitions can accelerate innovation when they bring together complementary technologies, expertise and intellectual property around a coherent vision. But simply bringing more products under common ownership does not guarantee innovation, technical integration or superior security outcomes.
-
-The history of the technology industry has repeatedly demonstrated that scale alone is not a sustainable substitute for innovation.
-
-Cybersecurity is particularly unforgiving in this regard because, unlike many other technology markets, we are competing against an intelligent, adaptive and highly motivated adversary.
-
-The benchmark for innovation in cybersecurity should not be what another security vendor is doing. It should be what the adversary is capable of doing.
-
-This distinction matters enormously today.
-
-While much of the industry conversation is centered on platform consolidation, the adversary is undergoing a transformation of its own. AI is changing the economics of offensive operations, lowering barriers to entry and enabling increasingly sophisticated activities to be executed with greater speed and autonomy.
-
-The pace of innovation on the offensive side is not going to slow down to accommodate consolidation on the defensive side.
-
-If anything, the gap between the two could widen.
-
-Agentic Offensive Frameworks are changing the nature of the adversary
-
-Much of the early discussion around AI and cybersecurity focused on AI-generated phishing, malicious code generation and the productivity gains AI could deliver to attackers.
-
-These are important developments. But they represent only part of a much more consequential transformation.
-
-The emergence of Agentic Offensive Frameworks and increasingly autonomous AI attacks points toward a future in which multiple stages of an attack can be orchestrated, executed and adapted with progressively less human intervention.
-
-We are moving from a world in which humans use tools to conduct attacks toward one in which AI systems can increasingly reason about an environment, make decisions and execute offensive activities.
-
-Consider the implications across four dimensions:
-
-Economics: AI reduces the human expertise, effort and resources required to conduct sophisticated attacks.
-
-Speed: Attack activities that previously required extensive manual intervention can increasingly be executed at machine speed.
-
-Scale: Attackers can pursue more targets and explore more opportunities concurrently.
-
-Adaptability: AI-enabled attacks can increasingly adjust their behavior based on the environment and the defenses they encounter.
-
-Each of these developments is significant. Their combination is transformative.
-
-We should not assume that every attack today is fully autonomous. But we would be making a fundamental mistake if we designed tomorrow's security architectures around the limitations of today's adversaries.
-
-The direction of travel is clear.
-
-The enterprise attack surface is becoming more dynamic
-
-At the same time that the adversary is evolving, the environment we are defending is becoming increasingly complex.
-
-Enterprises are embracing AI agents, autonomous workflows, cloud services and an expanding ecosystem of human and non-human identities.
-
-AI agents are being granted access to applications, data and business processes. They are being empowered to make decisions and execute actions on behalf of individuals and organizations.
-
-This creates enormous opportunities for enterprises. It also changes the nature of trust within the enterprise.
-
-What happens when an AI agent is compromised? When its privileges are abused? When an attacker operates through a legitimate identity or exploits the trust between applications, agents and services?
-
-The challenge is no longer simply determining whether access should be granted. It is understanding whether that access, once granted, is being used in a manner consistent with its intended purpose.
-
-Attackers will continue to exploit the interconnected nature of the enterprise. They will move across networks, identities, cloud environments and applications.
-
-They will not constrain themselves to the boundaries of any one security platform.
-
-This is why visibility into attacker behavior across the enterprise becomes increasingly important. Individual security controls may each see a legitimate action, while the combination and progression of those actions reveal an attack.
-
-Understanding that progression is fundamental to stopping it.
-
-We cannot fight machine-speed attacks with human-speed defenses
-
-For years, the cybersecurity industry has struggled with the imbalance between the volume of security data being generated and the capacity of security teams to make sense of it.
-
-We have responded by collecting more telemetry, creating more detection rules, integrating more tools and automating more workflows.
-
-Yet collecting more security data is not the same as generating better attack signal.
-
-Automating the movement of alerts between systems is not the same as fundamentally improving our ability to understand an attack.
-
-And adding a generative AI interface to an existing security architecture does not, by itself, make that architecture capable of defending against autonomous AI attacks.
-
-We need to distinguish between using AI to make existing security processes more efficient and using AI to fundamentally change how attacks are detected, investigated and stopped.
-
-Both have value. But the latter becomes increasingly critical as the adversary operates with greater autonomy.
-
-Defenders need AI that can understand attacker behavior, recognize the relationships between seemingly disparate activities, continuously evaluate risk and provide the context necessary to act decisively.
-
-Human expertise and judgment will remain essential. But we cannot expect humans to manually assemble the evidence of an attack while an increasingly autonomous adversary is progressing through the enterprise.
-
-AI must fundamentally change the speed at which defenders understand and respond to attacks.
-
-Why Vectra AI's mission is more relevant than ever
-
-This is precisely why I believe the work we are doing at Vectra AI is more important today than ever before.
-
-We have spent years innovating at the intersection of AI and attacker behavior. Our application of AI to cybersecurity has been driven by a fundamental question: how do we give defenders a better understanding of what the adversary is doing and enable them to act before the attack achieves its objective?
-
-Our focus is on generating differentiated attack signal across networks, identities and cloud environments.
-
-The network provides visibility into how systems, services and identities interact. Identity provides critical context around who or what is acting and how access is being used. Cloud activity provides additional context into how resources, permissions and workloads are being accessed and manipulated.
-
-Bringing these signals together enables a more comprehensive understanding of attacker behavior and the progression of an attack.
-
-This is not about generating another set of alerts for security teams to investigate. It is about applying AI to help distinguish meaningful attacker behavior from the enormous volume of legitimate activity taking place across an enterprise.
-
-As attacks become increasingly autonomous, the quality of attack signal, the ability to understand attacks in context and the speed at which defenders can act become even more consequential.
-
-We also recognize that customers have made significant investments in their security architectures. Our objective is not to force customers to abandon those investments. It is to deliver differentiated security value across their environments and complement the capabilities they already have.
-
-Customers should be able to benefit from consolidation where it makes sense without compromising their access to innovation where it matters.
-
-Operational simplicity and superior security outcomes should not be mutually exclusive.
-
-What security leaders should demand in the era of autonomous AI attacks
-
-As enterprises evaluate their security architectures and the role of consolidation, I would encourage security leaders to ask a different set of questions.
-
-Are we improving our ability to stop attacks or simply reducing the number of vendors we manage?
-
-Are we investing in technologies that can innovate at the pace of the adversary?
-
-Can we understand attacker behavior across the enterprise, irrespective of vendor and platform boundaries?
-
-Are we prepared to detect the misuse of trusted human and non-human identities?
-
-Can our defenses operate at the speed increasingly autonomous attacks will demand?
-
-Are we measuring the quality of our attack signal and our ability to act on it, or simply the volume of data we collect and the number of capabilities we deploy?
-
-These are the questions that should shape the next generation of enterprise security architectures.
-
-They should also shape how we evaluate the value that security vendors deliver.
-
-Winning the platform war is not the same as winning the war against attacks
-
-The cybersecurity industry will continue to consolidate. Large platforms will get larger. Companies, including Vectra AI, will continue to evaluate opportunities to accelerate their strategies through acquisitions.
-
-But none of this changes the fundamental responsibility we have to our customers.
-
-In fact, the emergence of Agenitc Offensive Frameworks and autonomous AI attacks makes that responsibility even greater.
-
-I believe the next generation of cybersecurity leaders will be defined not by the number of companies they acquire, the products they bundle or the size of their platforms, but by their ability to innovate at the pace of the adversary and deliver superior security outcomes for customers.
-
-The paradox of consolidation in the era of autonomous AI attacks is that, at a time when the industry is increasingly focused on reducing the number of vendors, the need for differentiated innovation has never been greater.
-
-We cannot allow the pursuit of operational simplicity to come at the expense of our ability to defend against an increasingly intelligent, adaptive and autonomous adversary.
-
-The industry may be competing to win the platform war.
-
-Our mission at Vectra AI is to help customers win the war against attacks.
-
-Those are two very different objectives.
-
-We should never lose sight of which one matters most.
 
 ### [November 2026 CVE Landscape](https://www.recordedfuture.com/blog/november-2026-cve-landscape)
 2026-12-09 · Recorded Future · Recorded Future
@@ -32188,6 +31890,200 @@ When newer models refused some requests, the operator switched to others. The re
 In October 2026, TrendAI reported on an attack against organizations mostly located in Japan. An unattributed threat actor used a modified build of CyberStrikeAI, a free, open-source agent framework, that split the attack across 44 kinds of specialized agents (Figure 2). The framework drove every step, from reconnaissance to exfiltration, across at least nineteen organizations. Because AIM3 rates who drives an attack, not whether it succeeds, that makes this a Level 5 attack, showing that the machinery for autonomous attacks is already in circulation.
 
 Figure 2: How the human's role shrinks from Level 3 to Level 5, featuring LAMEHUG, a retail skimming campaign, and CyberStrikeAI (Source: Recorded Future)
+
+### [The Consolidation Paradox: Why the Era of Autonomous AI Attacks Demands More Innovation, Not Less by Hitesh Sheth](https://www.vectra.ai/blog/cybersecurity-consolidation-autonomous-ai-attacks)
+2026-12-09 · Vectra AI Blog · Vectra AI
+Evidence: first-party · single source · full text
+
+> When an attacker operates through a legitimate identity or exploits the trust between applications, agents and services
+
+The cybersecurity industry is once again in the midst of a wave of consolidation. Large vendors are expanding their portfolios, platforms are getting broader, and the narrative around the benefits of consolidation is becoming increasingly pervasive.
+
+We've seen this movie before.
+
+Prior generations of large security vendors have made similar attempts to consolidate the industry and become the platform of choice for enterprises. Every company aspiring to build an enduring, standalone business will look to acquisitions and mergers to accelerate its strategy. Vectra AI has acquired companies in this spirit as well.
+
+There is nothing inherently wrong with consolidation. It is a natural part of the evolution of an industry.
+
+What concerns me is the increasing tendency to equate consolidation with better security outcomes and the breadth of a platform with the ability to innovate.
+
+What makes this particularly concerning today is that we are entering a period of unprecedented innovation on the offensive side of cybersecurity.
+
+The emergence of Agentic Offensive Frameworks (AOFs) and autonomous AI attacks should force us to fundamentally examine what we value in our security architectures, our technology partners and our approach to defending the enterprise.
+
+Consolidation is a corporate strategy, not a security outcome
+
+There are legitimate reasons for enterprises to pursue consolidation. Reducing operational complexity, simplifying procurement, integrating workflows and managing the economics of security are all important considerations.
+
+But these are not, in and of themselves, security outcomes.
+
+The ultimate measure of the effectiveness of an enterprise's security investments is its ability to prevent, detect and stop attacks before they have a material impact on the business.
+
+An enterprise can reduce its security vendor count significantly without materially improving its ability to stop an attack. Conversely, introducing a differentiated security capability can fundamentally change an enterprise's security posture.
+
+The two objectives are not mutually exclusive. But neither one should be mistaken for the other.
+
+We should also recognize that vendor-led consolidation and customer-led security optimization are driven by different objectives. Vendors are looking to expand their addressable markets, increase their share of customer spending and build enduring businesses. Customers are looking to reduce risk and protect their businesses.
+
+Where those objectives align, consolidation creates value. Where they diverge, customers need to be discerning.
+
+The adversary does not care how many vendors an enterprise has consolidated onto, how attractive its commercial agreements are or how many capabilities are available through a single console.
+
+The adversary cares about finding a path to its objective.
+
+The breadth of a platform is not a measure of its ability to innovate
+
+Acquiring capabilities and creating differentiated innovation are two very different things.
+
+Acquisitions can accelerate innovation when they bring together complementary technologies, expertise and intellectual property around a coherent vision. But simply bringing more products under common ownership does not guarantee innovation, technical integration or superior security outcomes.
+
+The history of the technology industry has repeatedly demonstrated that scale alone is not a sustainable substitute for innovation.
+
+Cybersecurity is particularly unforgiving in this regard because, unlike many other technology markets, we are competing against an intelligent, adaptive and highly motivated adversary.
+
+The benchmark for innovation in cybersecurity should not be what another security vendor is doing. It should be what the adversary is capable of doing.
+
+This distinction matters enormously today.
+
+While much of the industry conversation is centered on platform consolidation, the adversary is undergoing a transformation of its own. AI is changing the economics of offensive operations, lowering barriers to entry and enabling increasingly sophisticated activities to be executed with greater speed and autonomy.
+
+The pace of innovation on the offensive side is not going to slow down to accommodate consolidation on the defensive side.
+
+If anything, the gap between the two could widen.
+
+Agentic Offensive Frameworks are changing the nature of the adversary
+
+Much of the early discussion around AI and cybersecurity focused on AI-generated phishing, malicious code generation and the productivity gains AI could deliver to attackers.
+
+These are important developments. But they represent only part of a much more consequential transformation.
+
+The emergence of Agentic Offensive Frameworks and increasingly autonomous AI attacks points toward a future in which multiple stages of an attack can be orchestrated, executed and adapted with progressively less human intervention.
+
+We are moving from a world in which humans use tools to conduct attacks toward one in which AI systems can increasingly reason about an environment, make decisions and execute offensive activities.
+
+Consider the implications across four dimensions:
+
+Economics: AI reduces the human expertise, effort and resources required to conduct sophisticated attacks.
+
+Speed: Attack activities that previously required extensive manual intervention can increasingly be executed at machine speed.
+
+Scale: Attackers can pursue more targets and explore more opportunities concurrently.
+
+Adaptability: AI-enabled attacks can increasingly adjust their behavior based on the environment and the defenses they encounter.
+
+Each of these developments is significant. Their combination is transformative.
+
+We should not assume that every attack today is fully autonomous. But we would be making a fundamental mistake if we designed tomorrow's security architectures around the limitations of today's adversaries.
+
+The direction of travel is clear.
+
+The enterprise attack surface is becoming more dynamic
+
+At the same time that the adversary is evolving, the environment we are defending is becoming increasingly complex.
+
+Enterprises are embracing AI agents, autonomous workflows, cloud services and an expanding ecosystem of human and non-human identities.
+
+AI agents are being granted access to applications, data and business processes. They are being empowered to make decisions and execute actions on behalf of individuals and organizations.
+
+This creates enormous opportunities for enterprises. It also changes the nature of trust within the enterprise.
+
+What happens when an AI agent is compromised? When its privileges are abused? When an attacker operates through a legitimate identity or exploits the trust between applications, agents and services?
+
+The challenge is no longer simply determining whether access should be granted. It is understanding whether that access, once granted, is being used in a manner consistent with its intended purpose.
+
+Attackers will continue to exploit the interconnected nature of the enterprise. They will move across networks, identities, cloud environments and applications.
+
+They will not constrain themselves to the boundaries of any one security platform.
+
+This is why visibility into attacker behavior across the enterprise becomes increasingly important. Individual security controls may each see a legitimate action, while the combination and progression of those actions reveal an attack.
+
+Understanding that progression is fundamental to stopping it.
+
+We cannot fight machine-speed attacks with human-speed defenses
+
+For years, the cybersecurity industry has struggled with the imbalance between the volume of security data being generated and the capacity of security teams to make sense of it.
+
+We have responded by collecting more telemetry, creating more detection rules, integrating more tools and automating more workflows.
+
+Yet collecting more security data is not the same as generating better attack signal.
+
+Automating the movement of alerts between systems is not the same as fundamentally improving our ability to understand an attack.
+
+And adding a generative AI interface to an existing security architecture does not, by itself, make that architecture capable of defending against autonomous AI attacks.
+
+We need to distinguish between using AI to make existing security processes more efficient and using AI to fundamentally change how attacks are detected, investigated and stopped.
+
+Both have value. But the latter becomes increasingly critical as the adversary operates with greater autonomy.
+
+Defenders need AI that can understand attacker behavior, recognize the relationships between seemingly disparate activities, continuously evaluate risk and provide the context necessary to act decisively.
+
+Human expertise and judgment will remain essential. But we cannot expect humans to manually assemble the evidence of an attack while an increasingly autonomous adversary is progressing through the enterprise.
+
+AI must fundamentally change the speed at which defenders understand and respond to attacks.
+
+Why Vectra AI's mission is more relevant than ever
+
+This is precisely why I believe the work we are doing at Vectra AI is more important today than ever before.
+
+We have spent years innovating at the intersection of AI and attacker behavior. Our application of AI to cybersecurity has been driven by a fundamental question: how do we give defenders a better understanding of what the adversary is doing and enable them to act before the attack achieves its objective?
+
+Our focus is on generating differentiated attack signal across networks, identities and cloud environments.
+
+The network provides visibility into how systems, services and identities interact. Identity provides critical context around who or what is acting and how access is being used. Cloud activity provides additional context into how resources, permissions and workloads are being accessed and manipulated.
+
+Bringing these signals together enables a more comprehensive understanding of attacker behavior and the progression of an attack.
+
+This is not about generating another set of alerts for security teams to investigate. It is about applying AI to help distinguish meaningful attacker behavior from the enormous volume of legitimate activity taking place across an enterprise.
+
+As attacks become increasingly autonomous, the quality of attack signal, the ability to understand attacks in context and the speed at which defenders can act become even more consequential.
+
+We also recognize that customers have made significant investments in their security architectures. Our objective is not to force customers to abandon those investments. It is to deliver differentiated security value across their environments and complement the capabilities they already have.
+
+Customers should be able to benefit from consolidation where it makes sense without compromising their access to innovation where it matters.
+
+Operational simplicity and superior security outcomes should not be mutually exclusive.
+
+What security leaders should demand in the era of autonomous AI attacks
+
+As enterprises evaluate their security architectures and the role of consolidation, I would encourage security leaders to ask a different set of questions.
+
+Are we improving our ability to stop attacks or simply reducing the number of vendors we manage?
+
+Are we investing in technologies that can innovate at the pace of the adversary?
+
+Can we understand attacker behavior across the enterprise, irrespective of vendor and platform boundaries?
+
+Are we prepared to detect the misuse of trusted human and non-human identities?
+
+Can our defenses operate at the speed increasingly autonomous attacks will demand?
+
+Are we measuring the quality of our attack signal and our ability to act on it, or simply the volume of data we collect and the number of capabilities we deploy?
+
+These are the questions that should shape the next generation of enterprise security architectures.
+
+They should also shape how we evaluate the value that security vendors deliver.
+
+Winning the platform war is not the same as winning the war against attacks
+
+The cybersecurity industry will continue to consolidate. Large platforms will get larger. Companies, including Vectra AI, will continue to evaluate opportunities to accelerate their strategies through acquisitions.
+
+But none of this changes the fundamental responsibility we have to our customers.
+
+In fact, the emergence of Agenitc Offensive Frameworks and autonomous AI attacks makes that responsibility even greater.
+
+I believe the next generation of cybersecurity leaders will be defined not by the number of companies they acquire, the products they bundle or the size of their platforms, but by their ability to innovate at the pace of the adversary and deliver superior security outcomes for customers.
+
+The paradox of consolidation in the era of autonomous AI attacks is that, at a time when the industry is increasingly focused on reducing the number of vendors, the need for differentiated innovation has never been greater.
+
+We cannot allow the pursuit of operational simplicity to come at the expense of our ability to defend against an increasingly intelligent, adaptive and autonomous adversary.
+
+The industry may be competing to win the platform war.
+
+Our mission at Vectra AI is to help customers win the war against attacks.
+
+Those are two very different objectives.
+
+We should never lose sight of which one matters most.
 
 ### [UN refugee agency pleads with hackers not to release health data of 140,000 people](https://www.bitdefender.com/en-us/blog/hotforsecurity/un-refugee-hackers-release-health-data-140-000-people)
 2026-12-08 · Graham Cluley
@@ -36139,10 +36035,6 @@ TFG later revealed that customer data was breached in the incident.
 
 Image credit: mailcaroline / Shutterstock.com
 
-### [Booz Allen Seeks Energy Executive’s Tax Returns in Leak Suit](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNlJYRDZfQk1CTFYzMl9TZ2JBcUM1QkltU2lGaXNsWFVfbE1zb2w4QmdlWXlkMlFpXzMwdWZrejR3cklPVkliVlhDQ2gxbWJxZ2s1MjAtZ3RWMGRZT3dCQXQ4elJUcWdsekluZXpMZ0RZVXRMMlVUYnRfbk1SaENVeGtDOVl4UTlBS1htZzc1YXV6bnRCRWFXTjNYY3dyYllCams2YVVDNHZ4QQ?oc=5)
-2026-12-04 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
 ### [Accenture Probes Ransomware Claims and Client Data Risks](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYlZCUVhVdVQzSS1XWUdjam9JUklNSGI2aF94WGloYWF3YmhDMElqaVZrX0ZiaUFEVDlLZ0g3dDJGTTdSVUxvdWpuRFB5ZXdQRkZDVXRzQWdBZHR0QmRCUzZ1X1hONUljWVhPVVdSYjBGMlVlakNwWFppZHU3Wl9JallPdkx2LXVvSzR2ZXJZTlVOdHpN?oc=5)
 2026-12-04 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -39115,10 +39007,6 @@ My next post takes this a step further and covers a separate workflow that autom
 2026-12-02 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
-### [Accenture, Foxconn confirm breaches after ransomware groups claim attacks](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRbGJIb0MxNGx6VUtUUGFlR1QyY0VIdlE0ejY1NWFWd3lZU2pNa2lzVXJuUFVKRDV0QWtJV2cwVUp6M1hCc1M0VVBNajRpMDBYbm41NVk4ajMtYWNETmlFX0luZ3U4LUFtX2c?oc=5)
-2026-12-02 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
 ### [Fake Adobe Update Emails Are Handing Threat Actors Remote Control of Victims’ Computers](https://cofense.com/blog/fake-adobe-update-emails-are-handing-threat-actors-remote-control-of-victims-computers)
 2026-12-02 · Cofense Blog
 Evidence: first-party · single source · full text
@@ -39361,6 +39249,132 @@ Show notes
 
 Risky Bulletin: AI-powered campaign steals 50k secrets from 400 orgs
 
+### [Threat Intelligence Lifecycle: 6 Phases](https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases)
+2026-12-02 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
+
+> Threat Detection and Response Actionable intelligence gives security tools and analysts the context to distinguish genuine threats from noise, helping teams respond to incidents...
+
+Threat intelligence is most useful when it answers a specific security question and reaches the people who can act on it. The threat intelligence lifecycle organizes that work into six phases: direction, collection, processing, analysis, dissemination and feedback. Together, these phases help security teams move from raw information to intelligence that supports decisions.
+
+Editor’s Note: This article is adapted from Chapter Two, “The Threat Intelligence Lifecycle,” in the second edition of The Threat Intelligence Handbook: Moving Toward a Security Intelligence Program.
+
+What Is the Threat Intelligence Lifecycle?
+
+The threat intelligence lifecycle is a recurring process for translating security requirements and threat data into intelligence that supports decision-making. Teams define what they need to know, gather relevant information, prepare and analyze it, share the resulting intelligence with the right audience and use feedback to inform future work. The model draws from the traditional intelligence cycle, which has long been used to organize the process of turning information into intelligence. Feedback can create new questions and requirements, allowing the intelligence process to continue as needs change.
+
+The 6 Phases of the Threat Intelligence Lifecycle
+
+Recorded Future’s model organizes the threat intelligence lifecycle into six phases: direction, collection, processing, analysis, dissemination and feedback. Each addresses a different part of the intelligence process, from deciding what the organization needs to know to assessing whether the finished intelligence met that need.
+
+1. Direction
+
+Direction sets the goals and intelligence requirements for the program. Teams identify the assets and business processes that matter most, consider the potential impact of disruption or loss and determine which risks deserve priority. They can then turn those priorities into questions the intelligence effort can answer. For example, an organization concerned about adversaries targeting its data might ask: “Which threat actors are actively showing interest in our organization or industry?” Clear requirements give the collection phase a defined purpose.
+
+2. Collection
+
+Collection gathers the information needed to address the intelligence requirements. Sources can include internal security telemetry, threat feeds and reports, open source intelligence, human sources and closed forums. Collected material can include raw threat data, such as indicators or leaked credentials, as well as finished intelligence reports from trusted sources. The mix of sources depends on the question being investigated. Collection should stay tied to the requirement so analysts do not spend time processing information that has little relevance to the organization.
+
+3. Processing
+
+Processing prepares collected information for analysis or use by security systems. This can include normalizing formats, removing duplicate information, extracting indicators, connecting related records and adding context from other sources. Automation can handle many repeatable processing tasks at scale. For example, indicators extracted from a threat report can be cross-referenced with other sources and fed into security tools for investigation or action.
+
+4. Analysis
+
+Analysis determines what processed information means and why it matters to the organization. Analysts assess context, credibility and possible impact, then turn those findings into intelligence that can support a decision. Automated tools and AI can assist with tasks such as correlation, prioritization and summarization. Human judgment remains important when evidence is incomplete, findings conflict or the organization must decide what action to take.
+
+5. Dissemination
+
+Dissemination gets finished intelligence to the people and systems that can use it. The format, level of detail and timing depend on the consumer. A SOC analyst may need technical context inside security tools, while security leaders may need a concise assessment of risk, impact and recommended action. Effective dissemination makes intelligence usable rather than simply available.
+
+6. Feedback
+
+Feedback assesses whether the intelligence answered the original requirement and met the consumer’s needs. Teams can use that input to adjust future requirements, collection priorities, analysis and delivery. Feedback closes one cycle while informing the next. In practice, organizations may formalize this through stakeholder reviews, intelligence requirements or other measures of whether the intelligence supported the intended decision.
+
+How the Cyber Threat Intelligence Lifecycle Works in Practice
+
+The cyber threat intelligence lifecycle gives teams a shared structure, but real intelligence work can move between phases as new information appears. The phases are interrelated, and teams may move between them as an investigation develops. The lifecycle should account for both strategic requirements set by leadership and questions that emerge from day-to-day security operations.
+
+Know What Matters. Act First. | Recorded Future Threat Intelligence Platform
+
+Why the Threat Intelligence Lifecycle Matters
+
+The threat intelligence lifecycle gives teams a repeatable way to connect intelligence work to security needs. It can help keep the collection focused, turn raw information into decision-ready context, get intelligence to the people who need it, and use feedback to improve later work.
+
+Benefit
+
+How the Lifecycle Supports It
+
+Example in Practice
+
+Focused Intelligence Requirements
+
+The Direction phase requires teams to define clear objectives before collection begins, keeping intelligence efforts focused on the organization’s specific threats rather than on general information gathering.
+
+A financial services team sets a requirement to track threat actors targeting online banking credentials, which shapes which forums and feeds analysts monitor during collection.
+
+Data Turned Into Decision Support
+
+Processing and analysis convert raw data — indicators, forum chatter, technical artifacts — into context that explains what a threat means and why it matters, rather than leaving analysts with an unfiltered pile of information.
+
+Instead of surfacing a raw list of IP addresses, an analyst delivers a summary explaining that a specific IP is linked to a ransomware affiliate actively targeting the organization’s industry.
+
+Earlier Threat Awareness and Prioritization
+
+Understanding adversary motivations, tactics and infrastructure during Analysis helps teams identify likely threats before they escalate, supporting a more proactive security posture.
+
+Insight into a threat actor’s typical target profile prompts a security team to tighten monitoring on a business unit before that actor is observed targeting the organization directly.
+
+Threat Detection and Response
+
+Actionable intelligence gives security tools and analysts the context to distinguish genuine threats from noise, helping teams respond to incidents with more accurate, timely information.
+
+An enriched alert connecting a file hash to an active malware campaign lets a SOC analyst prioritize and contain the incident faster than working from the indicator alone.
+
+Informed Security Decisions
+
+Dissemination delivers intelligence in a form suited to its audience, giving security leaders the context needed to make decisions about investments, policies and risk.
+
+A CISO uses a strategic intelligence summary on emerging ransomware trends to justify budget for additional endpoint protection.
+
+Improvement Through Feedback
+
+The Feedback phase evaluates whether intelligence met the original requirement, giving teams a basis to refine future collection, analysis and delivery.
+
+After a report arrives too late to inform a decision, a team adjusts its collection priorities and delivery cadence for similar future requirements.
+
+Communication Across Teams
+
+A shared lifecycle structure supports clearer communication and information sharing, both within the organization and with trusted external partners.
+
+A threat intelligence team’s findings on a targeted phishing campaign are shared with both the SOC and the executive team, each receiving the level of detail relevant to their role.
+
+Get ‘The Threat Intelligence Handbook’
+
+This article is adapted from Chapter Two of The Threat Intelligence Handbook: Moving Toward a Security Intelligence Program. Download the full handbook for more detail on threat intelligence sources, tools and applying the intelligence lifecycle within a security program.
+
+Threat Intelligence Lifecycle FAQs
+
+What Are Common Challenges When Implementing the Threat Intelligence Lifecycle?
+
+Common challenges include unclear intelligence requirements, too much low-value data, limited analyst time and weak feedback from intelligence consumers. Teams may also struggle to connect tactical findings with strategic security decisions. Defining the consumer and decision first can help keep collection and analysis focused. Time and funding constraints can also limit how consistently teams carry out the lifecycle.
+
+Can the Threat Intelligence Lifecycle Be Automated?
+
+Parts of the threat intelligence lifecycle can be automated, especially repeatable collection, processing and delivery tasks. AI can also assist analysts with correlation and summarization. Requirements, confidence assessments, business context and decisions about how to act still require human oversight. Automation works best when it reduces repetitive work without removing accountability.
+
+How Does Threat Intelligence Integrate With Security Operations?
+
+Threat intelligence can feed context into security operations tools and workflows, including SIEM, endpoint security, vulnerability management and incident response. Security teams can use that context to investigate alerts, prioritize threats and understand the actors, infrastructure or techniques connected to suspicious activity. Recorded Future also supports integrating external threat intelligence into existing security products.
+
+How Can Organizations Measure Whether Threat Intelligence Is Useful?
+
+Measurement should connect to the use case and the decision the intelligence was meant to support. Teams can assess factors such as whether intelligence arrived in time, answered the original requirement, influenced prioritization or action and was useful to the intended consumer. There is no single metric that captures CTI value across all use cases, so teams should choose measures that reflect the decision or workflow the intelligence was intended to support.
+
+What Is the Difference Between a Threat Intelligence Platform and the Threat Intelligence Lifecycle?
+
+The threat intelligence lifecycle describes the process of turning information into intelligence and delivering it to a consumer. A threat intelligence platform is technology that can support parts of that process, such as gathering data, adding context, organizing intelligence and connecting it with security tools. The platform supports the lifecycle; it is not the lifecycle itself.
+
 ### [ARTEX in Real Attacks: Three Campaigns Since September by Lucie Cardiet](https://www.vectra.ai/blog/artex-in-real-attacks-three-campaigns-since-september)
 2026-12-02 · Vectra AI Blog · Vectra AI
 Evidence: first-party · single source · full text
@@ -39594,132 +39608,6 @@ That is where Vectra AI sits. Our Attack Signal Intelligence reads network, iden
 With less than three hours from first targeting to privileged access, that second view has to be in place before the agent arrives.
 
 The three gaps are walked through end to end in the whitepaper, Mind Your Gaps in the Age of AI-Powered Attacks.
-
-### [Threat Intelligence Lifecycle: 6 Phases](https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases)
-2026-12-02 · Recorded Future · Recorded Future
-Evidence: first-party · single source · full text
-
-> Threat Detection and Response Actionable intelligence gives security tools and analysts the context to distinguish genuine threats from noise, helping teams respond to incidents...
-
-Threat intelligence is most useful when it answers a specific security question and reaches the people who can act on it. The threat intelligence lifecycle organizes that work into six phases: direction, collection, processing, analysis, dissemination and feedback. Together, these phases help security teams move from raw information to intelligence that supports decisions.
-
-Editor’s Note: This article is adapted from Chapter Two, “The Threat Intelligence Lifecycle,” in the second edition of The Threat Intelligence Handbook: Moving Toward a Security Intelligence Program.
-
-What Is the Threat Intelligence Lifecycle?
-
-The threat intelligence lifecycle is a recurring process for translating security requirements and threat data into intelligence that supports decision-making. Teams define what they need to know, gather relevant information, prepare and analyze it, share the resulting intelligence with the right audience and use feedback to inform future work. The model draws from the traditional intelligence cycle, which has long been used to organize the process of turning information into intelligence. Feedback can create new questions and requirements, allowing the intelligence process to continue as needs change.
-
-The 6 Phases of the Threat Intelligence Lifecycle
-
-Recorded Future’s model organizes the threat intelligence lifecycle into six phases: direction, collection, processing, analysis, dissemination and feedback. Each addresses a different part of the intelligence process, from deciding what the organization needs to know to assessing whether the finished intelligence met that need.
-
-1. Direction
-
-Direction sets the goals and intelligence requirements for the program. Teams identify the assets and business processes that matter most, consider the potential impact of disruption or loss and determine which risks deserve priority. They can then turn those priorities into questions the intelligence effort can answer. For example, an organization concerned about adversaries targeting its data might ask: “Which threat actors are actively showing interest in our organization or industry?” Clear requirements give the collection phase a defined purpose.
-
-2. Collection
-
-Collection gathers the information needed to address the intelligence requirements. Sources can include internal security telemetry, threat feeds and reports, open source intelligence, human sources and closed forums. Collected material can include raw threat data, such as indicators or leaked credentials, as well as finished intelligence reports from trusted sources. The mix of sources depends on the question being investigated. Collection should stay tied to the requirement so analysts do not spend time processing information that has little relevance to the organization.
-
-3. Processing
-
-Processing prepares collected information for analysis or use by security systems. This can include normalizing formats, removing duplicate information, extracting indicators, connecting related records and adding context from other sources. Automation can handle many repeatable processing tasks at scale. For example, indicators extracted from a threat report can be cross-referenced with other sources and fed into security tools for investigation or action.
-
-4. Analysis
-
-Analysis determines what processed information means and why it matters to the organization. Analysts assess context, credibility and possible impact, then turn those findings into intelligence that can support a decision. Automated tools and AI can assist with tasks such as correlation, prioritization and summarization. Human judgment remains important when evidence is incomplete, findings conflict or the organization must decide what action to take.
-
-5. Dissemination
-
-Dissemination gets finished intelligence to the people and systems that can use it. The format, level of detail and timing depend on the consumer. A SOC analyst may need technical context inside security tools, while security leaders may need a concise assessment of risk, impact and recommended action. Effective dissemination makes intelligence usable rather than simply available.
-
-6. Feedback
-
-Feedback assesses whether the intelligence answered the original requirement and met the consumer’s needs. Teams can use that input to adjust future requirements, collection priorities, analysis and delivery. Feedback closes one cycle while informing the next. In practice, organizations may formalize this through stakeholder reviews, intelligence requirements or other measures of whether the intelligence supported the intended decision.
-
-How the Cyber Threat Intelligence Lifecycle Works in Practice
-
-The cyber threat intelligence lifecycle gives teams a shared structure, but real intelligence work can move between phases as new information appears. The phases are interrelated, and teams may move between them as an investigation develops. The lifecycle should account for both strategic requirements set by leadership and questions that emerge from day-to-day security operations.
-
-Know What Matters. Act First. | Recorded Future Threat Intelligence Platform
-
-Why the Threat Intelligence Lifecycle Matters
-
-The threat intelligence lifecycle gives teams a repeatable way to connect intelligence work to security needs. It can help keep the collection focused, turn raw information into decision-ready context, get intelligence to the people who need it, and use feedback to improve later work.
-
-Benefit
-
-How the Lifecycle Supports It
-
-Example in Practice
-
-Focused Intelligence Requirements
-
-The Direction phase requires teams to define clear objectives before collection begins, keeping intelligence efforts focused on the organization’s specific threats rather than on general information gathering.
-
-A financial services team sets a requirement to track threat actors targeting online banking credentials, which shapes which forums and feeds analysts monitor during collection.
-
-Data Turned Into Decision Support
-
-Processing and analysis convert raw data — indicators, forum chatter, technical artifacts — into context that explains what a threat means and why it matters, rather than leaving analysts with an unfiltered pile of information.
-
-Instead of surfacing a raw list of IP addresses, an analyst delivers a summary explaining that a specific IP is linked to a ransomware affiliate actively targeting the organization’s industry.
-
-Earlier Threat Awareness and Prioritization
-
-Understanding adversary motivations, tactics and infrastructure during Analysis helps teams identify likely threats before they escalate, supporting a more proactive security posture.
-
-Insight into a threat actor’s typical target profile prompts a security team to tighten monitoring on a business unit before that actor is observed targeting the organization directly.
-
-Threat Detection and Response
-
-Actionable intelligence gives security tools and analysts the context to distinguish genuine threats from noise, helping teams respond to incidents with more accurate, timely information.
-
-An enriched alert connecting a file hash to an active malware campaign lets a SOC analyst prioritize and contain the incident faster than working from the indicator alone.
-
-Informed Security Decisions
-
-Dissemination delivers intelligence in a form suited to its audience, giving security leaders the context needed to make decisions about investments, policies and risk.
-
-A CISO uses a strategic intelligence summary on emerging ransomware trends to justify budget for additional endpoint protection.
-
-Improvement Through Feedback
-
-The Feedback phase evaluates whether intelligence met the original requirement, giving teams a basis to refine future collection, analysis and delivery.
-
-After a report arrives too late to inform a decision, a team adjusts its collection priorities and delivery cadence for similar future requirements.
-
-Communication Across Teams
-
-A shared lifecycle structure supports clearer communication and information sharing, both within the organization and with trusted external partners.
-
-A threat intelligence team’s findings on a targeted phishing campaign are shared with both the SOC and the executive team, each receiving the level of detail relevant to their role.
-
-Get ‘The Threat Intelligence Handbook’
-
-This article is adapted from Chapter Two of The Threat Intelligence Handbook: Moving Toward a Security Intelligence Program. Download the full handbook for more detail on threat intelligence sources, tools and applying the intelligence lifecycle within a security program.
-
-Threat Intelligence Lifecycle FAQs
-
-What Are Common Challenges When Implementing the Threat Intelligence Lifecycle?
-
-Common challenges include unclear intelligence requirements, too much low-value data, limited analyst time and weak feedback from intelligence consumers. Teams may also struggle to connect tactical findings with strategic security decisions. Defining the consumer and decision first can help keep collection and analysis focused. Time and funding constraints can also limit how consistently teams carry out the lifecycle.
-
-Can the Threat Intelligence Lifecycle Be Automated?
-
-Parts of the threat intelligence lifecycle can be automated, especially repeatable collection, processing and delivery tasks. AI can also assist analysts with correlation and summarization. Requirements, confidence assessments, business context and decisions about how to act still require human oversight. Automation works best when it reduces repetitive work without removing accountability.
-
-How Does Threat Intelligence Integrate With Security Operations?
-
-Threat intelligence can feed context into security operations tools and workflows, including SIEM, endpoint security, vulnerability management and incident response. Security teams can use that context to investigate alerts, prioritize threats and understand the actors, infrastructure or techniques connected to suspicious activity. Recorded Future also supports integrating external threat intelligence into existing security products.
-
-How Can Organizations Measure Whether Threat Intelligence Is Useful?
-
-Measurement should connect to the use case and the decision the intelligence was meant to support. Teams can assess factors such as whether intelligence arrived in time, answered the original requirement, influenced prioritization or action and was useful to the intended consumer. There is no single metric that captures CTI value across all use cases, so teams should choose measures that reflect the decision or workflow the intelligence was intended to support.
-
-What Is the Difference Between a Threat Intelligence Platform and the Threat Intelligence Lifecycle?
-
-The threat intelligence lifecycle describes the process of turning information into intelligence and delivering it to a consumer. A threat intelligence platform is technology that can support parts of that process, such as gathering data, adding context, organizing intelligence and connecting it with security tools. The platform supports the lifecycle; it is not the lifecycle itself.
 
 ### [What Is an AI Kill Switch? How to Stop a Rogue Agent](https://www.varonis.com/blog/ai-agent-kill-switch)
 2026-12-02 · Varonis Blog · Varonis
@@ -40508,6 +40396,10 @@ Brand impersonation emails did not necessarily mention Black Friday. Emails were
 Burst analysis focused on deployments receiving significant volumes of Black Friday phishing (i.e., at least 20 detections over the tracking period). A deployment was classified as experiencing bursts if its alerts occurred on significantly fewer days than expected and at least half fell on its three busiest days. Expected activity was modeled using daily phishing patterns across other deployments, accounting for the seasonal increase and weekday patterns.
 
 Darktrace, Darktrace / EMAIL and the Darktrace logo are trademarks or registered trademarks of Darktrace Holdings Limited. All other trademarks and brand names referenced are the property of their respective owners and are used for identification purposes only; their use does not imply any affiliation with or endorsement by those owners.
+
+### [SonicWall Research: State and Local Government Attack Volume Surges 242% YoY in H1 2026](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbWlzWG9jTWRlVzY3WWtpZWVOOHJ2Ry05eGlyaHFJUHQxaUxRenFKMWpIb2szc0NVeXhkZkVkQnF1UjRFTTl0eUdCU3VHV0FCQ29vRUdoZ2JPUDdFMFdQMkVuTXpuWlZUNHpmekhFZFQxdW5ubkt5T3JyRTNpU29DSU9kTnkxTFBxb1RUV1BYSUM1QmpiZnA3a0hNQm9mYTZNN1d5LWtnUnNQVF9mREtQRDVJZnNoZlkzeWlMSW1LcS1zUnFtUzd4V1RJZDRWdFoxYnZF?oc=5)
+2026-12-01 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
 
 ### [Stop Malicious Dependencies Before they Execute: Evo Dependency Firewall is Launching to Open Preview](https://snyk.io/blog/evo-dependency-firewall-open-preview/)
 2026-12-01 · Snyk Blog · Snyk
@@ -41778,14 +41670,6 @@ A combination of legacy IT and AI may also be giving attackers an advantage.
 So far this year, there have been major breaches at KDDI and other ISPs, car rental firm Times Car, Booking.com, two Tokyo-based railway operators, karaoke giant Daiichi Kosho, and many more.
 
 Image credit: Ned Snowman / Shutterstock.com
-
-### ["It's really crazy": AI-powered attacks overwhelm cybersecurity responders](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hbVVKbWluaS14NW9ZcFB2Y0trN0t3WkNxMzU2endqZjN4M1c4OWZfNTZYWHFyRV9TWnZDMk5nX05RTkxaMWN1WmZWUUVXTW5GNHIycWV1UWxKZ3ZKVHZWaUVnOTVkWms?oc=5)
-2026-11-30 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
-### [EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge](https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkFJUXpwRDBWSmw1UHFPTTAtMEFPdjhNeUhIT3hvb3MyVTB6YTIzdm81Z1Q4VE10Ui1ZeHlVWkM5dzgxRjJ5ZXRfZVhGVXdLNkhwWDNFOWZfQlFVczNQR3RtT21WSkVWc2tNV3NiV3pqZ1FYZXVFX3did190QmV5MmdYa09jMkpmMkJabXhEbThlQktGMnAxMjhjMnFJMHhOU1oycnhtWFE5amR1dnhIcTZXZw?oc=5)
-2026-11-30 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · single source · no text
 
 ### [Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis](https://www.troyhunt.com/weekly-update-532/)
 2026-11-30 · Troy Hunt
