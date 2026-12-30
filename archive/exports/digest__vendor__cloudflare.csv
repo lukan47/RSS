@@ -1,4 +1,63 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+01274deaf7f8,01274deaf7f8,2026-12-30 06:00 UTC,General Security News,Cloudflare,Help Net Security,Email and Collaboration Security,Article,Phishers favor free services provided by Google and Cloudflare,https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/,"Almost a third of phishing sits on free platforms (Source: PhishEye) Domains registered by attackers or compromised websites accounted for 19,717 indicators, with another 414...","PhishEye analyzed 29,300 phishing indicators collected between July 15 and October 20, 2026, identifying 9,169 on free online platforms, including website builders, hosting, development and storage services.
+
+Almost a third of phishing sits on free platforms (Source: PhishEye)
+
+Domains registered by attackers or compromised websites accounted for 19,717 indicators, with another 414 associated with direct IP addresses.
+
+The dataset comprised 18,117 URLs, 11,112 domains and 71 standalone IP addresses collected through public phishing feeds and threat-hunting activities. Indicators that were not reported again by any source within 30 days were removed, except those associated with protected brands.
+
+“The numbers are counts of unique indicators, not of attacks, emails or victims,” the researchers wrote.
+
+The dataset shows activity captured through selected sources and brand-monitoring practices and is not representative of global phishing activity.
+
+Why attackers use free platforms
+
+Free platforms allow attackers to create websites without purchasing or registering domain names or providing payment details. Subdomains can become operational within seconds, include valid TLS certificates for encrypted connections and benefit from the reputation of the platform’s parent domain.
+
+Using these services allows attackers to bypass security controls that monitor new domain registrations.
+
+Google’s services accounted for 3,560 indicators, followed by Cloudflare, Vercel and GitHub Pages. The four operators accounted for 83.1% of platform-hosted indicators.
+
+Firebase Hosting recorded 2,118 indicators, making it the most frequently identified individual hosting service, followed by Cloudflare Pages with 1,985. Blogger accounted for 783 indicators, Google Sites for 352, and Google Docs and Forms for 290.
+
+The comparison excludes websites operating on their own domains behind Cloudflare’s proxy and Google’s link redirection services, which do not host the phishing content.
+
+The most common domain extensions
+
+The .com domain extension accounted for 9,468 indicators, followed by .app with 2,839 and .dev with 2,503. The remaining top ten extensions were .io, .org, .run, .net, .ru, .br and .cn.
+
+The positions of .app and .dev reflect the use of free platforms that provide customers with subdomains under these extensions.
+
+Cloudflare’s Pages, Workers and R2 services accounted for 93.8% of the .dev indicators. At least 42.7% of the .app indicators were associated with Vercel, Netlify and Lovable. GitHub Pages, GitBook and Webflow accounted for 75.9% of those ending in .io.
+
+After excluding addresses attributable to platform subdomains, .com remained the most common domain extension.
+
+Brands targeted by phishing
+
+No impersonated brand was identified in 17,142 indicators. Another 6,691 involved lookalikes of 19 monitored brands whose identities were withheld. The remaining 5,467 were associated with identifiable public brands.
+
+Of the identified public brands, Google recorded the highest number of indicators, followed by Roblox and Facebook/Meta. Including Instagram and WhatsApp brought the total for Meta’s brands to 1,008.
+
+Gaming and social media platforms ranked ahead of enterprise login services such as Microsoft, which accounted for 291 indicators. Cryptocurrency wallet providers Ledger, Trezor and MetaMask collectively accounted for 351.
+
+Phishing targeting cryptocurrency wallet users often involves fraudulent recovery pages requesting the recovery phrases needed to access their funds.
+
+Email-based phishing rankings tend to place Microsoft first. The two types of rankings use different units of measurement: phishing messages and individual web-based indicators.
+
+Phishing detection and feed coverage
+
+OpenPhish was the largest public source, contributing 9,161 indicators, followed by PhishTank, PhishStats, Phishunt and TweetFeed.
+
+Monitoring digital certificate records through Certificate Transparency and MerkleMap identified 10,656 indicators, mostly involving domains resembling monitored brands. This method can detect suspected phishing domains before their websites become operational.
+
+At least 97.7% of the indicators identified through certificate monitoring were absent from the public feeds used in the analysis.
+
+The combined sources accounted for 29,546 entries, with 246 additional records resulting from overlapping detections. Separate URLs belonging to the same website were counted as individual indicators.
+
+“Each source sees a different slice of phishing,” the researchers wrote.
+
+None of the public phishing feeds covered more than a third of the collected indicators.",press,1,full
 9228996abb31,9228996abb31,2026-12-24 13:50 UTC,Business & Industry News,Cloudflare,Google News: NCC Group,N/A,Article,Cloudflare Tops Cybersecurity Valuation Rankings as AI Rally Sparks 2027 Investment Debate,https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1I1OFpKZTFKLVVQNVVfdU82bDNxUFduVERBU21LNVlTakRlSEZIaTFDSHlpYUdjejZJb0J1djVXbURwX2U3SHdiRXZWcG9fTTR6Mm1HZU02WDE3UlR6bmYtdVRWQUl5YnZzeElsNnRqUE1QZkcyZjd4Y3Z5UUdFS1BSbW1sNVNqUlFQT3Y1OUJ3Ti0yZW45dUNfbTZkRjVibnJkX1I1bnNsUm8tME9FckJ0emR5Z1V1WmxlXy1WWG8?oc=5,,,aggregator,0,none
 3ee72dafe82a,3ee72dafe82a,2026-12-23 20:11 UTC,General Security News,Cloudflare,Cloudflare Blog,AI Security,Article,Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation,https://blog.cloudflare.com/tepd-disaggregation/,"Allocating static memory to the encoder sets the ceiling for supported multimodal input sizes, but it reduces the memory available for the KV cache","Cloudflare Workers AI hosts serverless endpoints for frontier open-weight large language models (LLMs), including GLM 5.3, Inkling 2 Small, Gemma 4 26B, and DeepSeek-V4.1-Flash-1214, among others. We previously discussed how we efficiently serve frontier LLMs using prefill-decode (PD) disaggregation, which allows us to independently scale compute-bound prefill and memory-bound decode based on real-time traffic patterns.
 

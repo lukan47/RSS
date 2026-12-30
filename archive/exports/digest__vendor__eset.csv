@@ -1,4 +1,47 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+e02ba8023279,e02ba8023279,2026-12-30 08:58 UTC,"Attacks, Breaches & Threat Intel",ESET,Bleeping Computer,Server & Workload Protection; Data Security Posture Management; Vulnerability Management; Identity Security Posture Management,Article,"Apache Software Foundation discloses breach, resets credentials",https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/,The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident,"The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.
+
+Founded in 1999 as a US-based 501(c)(3) non-profit organization to support the Apache HTTP Server, the ASF is now an influential organization that provides financial and legal backing for hundreds of open-source software projects.
+
+While it didn't say when the attackers gained access to its systems, the ASF said they exploited a high-severity flaw (tracked as CVE-2026-149407) affecting an online demo of Apache Syncope, an open-source Identity and Access Management (IAM) system maintained by the ASF.
+
+The breach was discovered on December 8 and allowed threat actors to access credentials and backups stored on ASF's internal systems.
+
+""On 8 December 2026, the Apache Software Foundation identified unauthorized access to parts of its internal infrastructure. Our investigation traced the access to a publicly accessible Apache Syncope demo instance, which gave administrator credentials for testing,"" it noted in a security notice published last week.
+
+""The access included some internal systems and backups and credentials stored there. We have replaced credentials that may have been exposed. The demo instance has been taken offline, and the access paths used have been closed.""
+
+The ASF has notified the projects and individuals directly affected by the breach, but has yet to find evidence that the source code or releases of any ASF project were exposed in the incident.
+
+BleepingComputer asked an ASF spokesperson for more details about the incident, but a response was not immediately available.
+
+The Apache Syncope security team released security updates on December 21 to address CVE-2026-149407, the ConnId CMD connector bundle flaw that was exploited to breach ASF's systems.
+
+The maintainers said admins with entitlements to create or update connectors can exploit the vulnerability to execute arbitrary commands with the privileges of the Syncope Core process and advised users to upgrade to versions 4.1.5 / 4.2.0, which no longer include the vulnerable bundle.
+
+""On all versions, including after an upgrade, check that the CMD connector bundle JAR file is not present in the configured bundles directory, remove it if it is, and restart all Core instances,"" the Apache Syncope team added.
+
+Last year, in November, the ASF also disputed claims that the Akira ransomware gang breached the Apache OpenOffice project and stole 23 GB of data, including employee and financial information.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Mistral AI discloses breach, asks users to rotate credentials
+
+Deloitte data breach exposed info of nearly 390,000 employees
+
+Deloitte discloses data breach affecting employee payroll info
+
+Radware discloses breach exposing customer cloud access keys
+
+N-able says recent security breach led to major service outage",press,1,full
 50fedfeb3903,3e756c2d1872,2026-12-29 14:52 UTC,"Attacks, Breaches & Threat Intel",ESET,CSO Online,Data Security Posture Management; Server & Workload Protection; Cloud Risk Management; Identity Security Posture Management,Article,"Citrix cloud breach exposes customer data, triggers widespread credential reset warning",https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html,"Known vulnerability opens the door The attackers exploited CVE-2026-90436, a critical deserialization vulnerability affecting Apache Axis 1","Attackers have breached production environment of Citrix Endpoint Management cloud service and stolen customer data, including potentially sensitive authentication information. Citrix is now urging customers to rotate credentials to mitigate risks.
 
 The intrusion occurred on December 24 and exploited CVE-2026-90436, a vulnerability in Apache Axis 1.4 that allows unauthenticated attackers to compromise vulnerable systems, the company said in a statement. Citrix disclosed the incident on Monday, saying the attackers initially gained control of one cloud server before accessing service credentials, customer databases and backup data.

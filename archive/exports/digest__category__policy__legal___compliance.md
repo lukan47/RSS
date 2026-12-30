@@ -1,4 +1,4 @@
-# CI Overwatch digest: 2026-12-30 10:38 PHT
+# CI Overwatch digest: 2026-12-30 22:00 PHT
 62 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
@@ -14,52 +14,6 @@ Dutch prosecutors have charged Pepijn van der Stap with participation in ShinyHu
 ### [CISA Confirms SonicWall SMA 1000 Security Attacks](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZGFyRGlUQ3QxYmRCMXduR1YteUpNdVBWSUVaQnphMktHNnNESU13NF8wdTJrbEVvSDJ5ZndiUDBDWk5hR0N6VDB6SWh5STRpVHlBdlYyZ0RUcV9TTWF4V2FUQTlWNUpnTzhGNENKdGNtQU5ldkVtNVo3aTFGOWtnay1uOVBVSGVwOHNRSFNWcVA1SnUxTTg2QTZ4akNQenBBTTM3bHRXZW9qckNpbXo2cjRpUkQ4TTNoU2E2WkFB?oc=5)
 2026-12-29 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
-
-### [INTERPOL ‘s Operation HAECHI VII Seizes USD 142 Million, Identifies 5,760 Suspects](https://securityaffairs.com/206725/security/interpol-operation-haechi-vii-seizes-usd-142-million-identifies-5760-suspects.html)
-2026-12-28 · Security Affairs
-Evidence: press · 2 sources · full text
-
-> “Transnational and highly organized scam networks pose a severe threat that no single nation can tackle alone
-
-INTERPOL’s HAECHI VII operation identified 5,760 suspects and seized $142 million in assets across 48 countries in five months.
-
-INTERPOL just put a number on five months of global policing against online scams, and it’s a big one. Operation HAECHI VII ran from July through November across 48 countries, going after voice phishing, romance scams, sextortion, investment fraud, illegal gambling money laundering, business email compromise and e-commerce fraud. The provisional tally: thousands of suspects identified and well over a hundred million dollars clawed back.
-
-“According to provisional results, authorities worldwide have identified 5,760 suspects and seized approximately USD 142 million in assets during a five-month law enforcement operation targeting transnational cyber-enabled financial crime.” reads the press release published by Interpol. “Operation HAECHI VII (July – November 2026) brought together 48 jurisdictions to focus on detecting and disrupting seven types of cyber-enabled financial crimes: voice phishing, romance scams, online sextortion, investment fraud, money laundering associated with illegal online gambling, Business Email Compromise (BEC) fraud and e-commerce fraud.”
-
-That’s not a small coordination exercise. That’s 48 governments agreeing on what to chase and actually chasing it together.
-
-The breakdown behind that total is where things get specific.
-
-During the operation, authorities blocked around 163,000 bank accounts and froze 50 cryptocurrency wallets. They seized about USD 132 million in cash and other traditional currencies, USD 8 million in cryptocurrencies, and USD 2 million in physical assets, including properties and cars.
-
-The fact that authorities seized cars and properties as well as cryptocurrency shows how widely these criminal networks spread and hide their money. During the operation, authorities also used Silver Notices, a relatively new INTERPOL tool designed to help trace assets linked to major fraud cases. These cases involved hundreds of victims and losses worth tens of millions of dollars.
-
-Several individual cases stand out. In Palau, authorities froze around USD 1.6 million in stablecoins linked to suspected scam centre activities. INTERPOL also helped local authorities improve their ability to trace cryptocurrency transactions.
-
-In Cambodia, police recovered nearly USD 13 million after a Singaporean company fell victim to a business email compromise (BEC) scam. Singaporean police reported the fraud, allowing INTERPOL to use its rapid stop-payment system to trace and recover the stolen money.
-
-Nigeria appeared twice in the report, with two different scams. Authorities arrested three people who ran a romance scam that convinced a victim in South Korea to invest more than USD 10,000 in a fake investment scheme. They also seized five domains used to run the operation from abroad.
-
-In a separate case, investigators uncovered a cryptocurrency escrow scam targeting people who held tokens that had lost much of their value. Criminals directed victims to fake platforms, stole their cryptocurrency using false payment confirmations and then demanded additional fees before releasing the funds.
-
-None of this ran on police work alone. Meta disabled more than 222,000 user accounts and 11,000 ad accounts tied to scam infrastructure, while Uppsala Security handled virtual asset tracing, both working as INTERPOL partners for the operation.
-
-INTERPOL’s Tomonobu Kaya framed the results as proof the model works.
-
-“This edition of Operation HAECHI underscores yet again the importance of coordinated police action in recovering the proceeds of fraud. INTERPOL’s secure channels and tools enable authorities to quickly stop fraudulent transfers and follow criminal assets across borders.” Tomonobu Kaya, Director of the INTERPOL Financial Crime and Anti-Corruption Centre, said. “With the General Assembly’s endorsement of the Silver Notice as a permanent capability, member countries now have another powerful means of tracing illicit funds.”
-
-Making the Silver Notice permanent is the part that outlasts this one operation.
-
-Korea, which funded the operation through its National Police Agency, had its own closing word.
-
-“Transnational and highly organized scam networks pose a severe threat that no single nation can tackle alone. Through Operation HAECHI, the Republic of Korea is taking a leading role in the global fight to dismantle these syndicates, tracing and freezing illicit proceeds while bringing masterminds to justice.” Kim Dong Kwon, Head of Korea’s INTERPOL National Central Bureau in Seoul said. “We remain steadfast in strengthening our partnership with INTERPOL and global law enforcement to eradicate organized scams and protect victims worldwide.”
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, HAECHI VII operation)
 
 ### [Computer Crime Penalties: Maximum Prison Terms for Hacking by Country](https://databreaches.net/2026/12/27/computer-crime-penalties-maximum-prison-terms-for-hacking-by-country/)
 2026-12-27 · Databreaches.net
@@ -297,6 +251,10 @@ Evidence: press · 3 sources · no text
 2026-12-22 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
+### [Chief Ethics and Compliance Officer Survey 2026](https://news.google.com/rss/articles/CBMigAFBVV95cUxOeU8wWmNMcElybGV6M2FlNk0wWFQxclh6WTNYMmZtNS1HWXBLckxKOEN2SkFrTkRpWmxQekFVa3V6RFp6MlM5QTdHeDF4cGVJZzk4eG91WVlPV1JUZHR5NXhxa29uc3Rfa21kd0NUMFd6cnBwVXRXeGZ6OXhDdno2RA?oc=5)
+2026-12-22 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
 ### [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/)
 2026-12-21 · Krebs on Security
 Evidence: press · single source · full text
@@ -498,7 +456,7 @@ Deploy endpoint detection and response (EDR) solutions on all devices that acces
 Establish and enforce protocols prohibiting the download and execution of code on company devices and personal devices (if permitted for company use) as part of external hiring processes
 
 ### [Deloitte faces class-action lawsuit over US payroll data breach](https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5)
-2026-12-18 · Google News: Deloitte · Deloitte
+2026-12-18 · Google News: KPMG · Deloitte
 Evidence: aggregator · aggregator only · no text
 
 ### [US Justice Department caught up in AI-powered NemesIIS hacking spree](https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290)
