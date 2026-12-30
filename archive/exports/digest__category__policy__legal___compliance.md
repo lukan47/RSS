@@ -1,8 +1,16 @@
-# CI Overwatch digest: 2026-12-30 22:00 PHT
-62 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-31 04:41 PHT
+60 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (62)
+## Policy, Legal & Compliance (60)
+### [Google reports theft of two AI models to SEC](https://databreaches.net/2026/12/30/google-reports-theft-of-two-ai-models-to-sec/)
+2026-12-30 · Databreaches.net
+Evidence: press · single source · excerpt only
+
+> The attacker exploited a vulnerability involving an employee credential to
+
+As reported to the SEC by Alphabet in its 8-K filing yesterday: Item 1.05. Material Cybersecurity Incidents. On December 24 and 25, 2026, Google LLC (“Google”), a subsidiary of Alphabet Inc. (Alphabet”), experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to...
+
 ### [An Alleged ShinyHunters Leader: What the FBI Claimed, What the Dutch Allege, and What the Defense Says](https://databreaches.net/2026/12/29/an-alleged-shinyhunters-leader-what-the-fbi-claimed-what-the-dutch-allege-and-what-the-defense-says/)
 2026-12-29 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -10,18 +18,6 @@ Evidence: press · single source · excerpt only
 > Dutch prosecutors have charged Pepijn van der Stap with participation in ShinyHunters and incitement to murder
 
 Dutch prosecutors have charged Pepijn van der Stap with participation in ShinyHunters and incitement to murder. In an exclusive interview with DataBreaches, his defense lawyer discusses the charges in the preliminary indictment and issues raised in the December 21 pro forma hearing in Rotterdam District Court. Note on sources: This article draws in significant part...
-
-### [CISA Confirms SonicWall SMA 1000 Security Attacks](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZGFyRGlUQ3QxYmRCMXduR1YteUpNdVBWSUVaQnphMktHNnNESU13NF8wdTJrbEVvSDJ5ZndiUDBDWk5hR0N6VDB6SWh5STRpVHlBdlYyZ0RUcV9TTWF4V2FUQTlWNUpnTzhGNENKdGNtQU5ldkVtNVo3aTFGOWtnay1uOVBVSGVwOHNRSFNWcVA1SnUxTTg2QTZ4akNQenBBTTM3bHRXZW9qckNpbXo2cjRpUkQ4TTNoU2E2WkFB?oc=5)
-2026-12-29 · Google News: SonicWall · SonicWall
-Evidence: aggregator · aggregator only · no text
-
-### [Computer Crime Penalties: Maximum Prison Terms for Hacking by Country](https://databreaches.net/2026/12/27/computer-crime-penalties-maximum-prison-terms-for-hacking-by-country/)
-2026-12-27 · Databreaches.net
-Evidence: press · single source · excerpt only
-
-> The Computer Crime Research Center provides another resource of note: Looking at one private account without permission and shutting down a hospital are both computer crimes,...
-
-The Computer Crime Research Center provides another resource of note: Looking at one private account without permission and shutting down a hospital are both computer crimes, but the law treats them very differently. In most countries the maximum sentence depends on three things: what was done, why it was done, and how much harm it...
 
 ### [Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn](https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/)
 2026-12-27 · Wired Security
@@ -251,10 +247,6 @@ Evidence: press · 3 sources · no text
 2026-12-22 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
-### [Chief Ethics and Compliance Officer Survey 2026](https://news.google.com/rss/articles/CBMigAFBVV95cUxOeU8wWmNMcElybGV6M2FlNk0wWFQxclh6WTNYMmZtNS1HWXBLckxKOEN2SkFrTkRpWmxQekFVa3V6RFp6MlM5QTdHeDF4cGVJZzk4eG91WVlPV1JUZHR5NXhxa29uc3Rfa21kd0NUMFd6cnBwVXRXeGZ6OXhDdno2RA?oc=5)
-2026-12-22 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
 ### [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/)
 2026-12-21 · Krebs on Security
 Evidence: press · single source · full text
@@ -456,7 +448,7 @@ Deploy endpoint detection and response (EDR) solutions on all devices that acces
 Establish and enforce protocols prohibiting the download and execution of code on company devices and personal devices (if permitted for company use) as part of external hiring processes
 
 ### [Deloitte faces class-action lawsuit over US payroll data breach](https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5)
-2026-12-18 · Google News: KPMG · Deloitte
+2026-12-18 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
 ### [US Justice Department caught up in AI-powered NemesIIS hacking spree](https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290)

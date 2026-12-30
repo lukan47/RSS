@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-30 22:00 PHT
-57 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-31 04:41 PHT
+56 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (57)
+## Business & Industry News (56)
 ### [Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data; Settlement Requires Security Improvements](https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/)
 2026-12-29 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -1177,10 +1177,6 @@ Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group H2 Earnings Call Highlights](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEttdmtrdzRveUNybEZKTmZaUUwwdnFrMGlWYjltaEN1QWpreUJNUGtsTDhaQmc3QXVjRmdBZEZSSUoydi00UUVJVHkzM2VMNjVvblZVeUdUZm5TcnBRcTM4cDUwNGk5OERTZURMakk5VThDVW5KeUpEV001N2hxcmI0eEgyXzZReUgwTXFGLWlCc1UtcHc?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
-### [Accenture Survey: 73% Travel leaders see AI as more beneficial to revenue growth than cost reduction](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQjFRTVdldFJDYkJ6dXRZT3JSLTB3NUFudzh1NUNkczBVRXJ1bEdycXpPeTF0cXVXU3VZbXMtam9ONEJlNGs2OVF5TWhRWkNnX05oN0NYbXNDQTBKNmJUXzZtSGdyZjJOV1lFc0tELVNXRVVhQng0Z250T01TMVNadTV3ZHBxUEVIVlBMUWhMSGh5TFBKNHQ0VWNmRXdnTnlNMHlydHRPdXhwQVNZV2tocHltR0tvcXp4TXdHcmpUVEU2OXNjTzY3bjZqdEVmZ1hjSlZvZ19QSFJMQQ?oc=5)
-2026-12-10 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [CrowdStrike Named a Market Shaper in the Inaugural Gartner® Emerging Market Quadrant™ for AI Trust, Risk, and Security Management (TRiSM) Services](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-market-shaper-inaugural-gartnerr-emerging)

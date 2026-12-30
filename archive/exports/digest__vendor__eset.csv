@@ -105,36 +105,5 @@ The company has released fixes for XenMobile Server 10.15 and 10.16 and urged af
 For enterprises, the immediate priority is determining which credentials were stored in Citrix Endpoint Management and whether those credentials could provide access to other corporate systems.
 
 The broader lesson is that a vulnerability in a single infrastructure component can expose authentication information used across multiple services, leaving organizations with significant remediation work even after the original entry point has been closed.",press,2,full
-d2f117ad995c,d2f117ad995c,2026-12-23 21:39 UTC,Vulnerabilities & Patching,ESET,The Hacker News,Identity Security Posture Management; Vulnerability Management,Article,Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords,https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html,"A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most...","A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.
-
-MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default.
-
-Ops Manager is software that organizations run on their own systems to monitor and back up their MongoDB servers. Its user accounts are separate from MongoDB database users, and the flaw concerns these local console accounts, not database credentials.
-
-Both builds listed as stable for download, 8.0.29 and 9.0.3, fall within the affected ranges, which span those exact versions. An administrator who installed either one is running an affected release.
-
-As of today, no fixed version is named in the company's security alert, the CVE record, or the download page. The public record does not rule out a customer-only hotfix, so administrators should confirm with the vendor that a build is repaired rather than guessing based on version numbers.
-
-The company traces the flaw to a mismatch in how uppercase and lowercase Unicode characters are handled in the password reset feature.
-
-Its alert title reads, ""A case-fold twin's reset token sets the Global Owner's password."" A case-fold twin is an account name that matches another except for letter case.
-
-The vendor's scores are 9.3 under CVSS 4.0 and 9.8 under CVSS 3.1, both critical, reflecting an attack that works over the network with no privileges and no user interaction.
-
-The Global Owner role combines the privileges of every other role, with one exception: the three project roles that grant Data Explorer access, listed in the console's roles reference.
-
-The company warns that a takeover could grant full administrative control, allow the attacker to read and modify data across every organization and project in the console, and lock out the account's real owner.
-
-The disclosed capability is a password change, and a sign-in is recorded as a separate event in the application's audit log. The company's two-factor authentication documentation describes the second factor as a check at sign-in and does not say whether it limits this flaw.
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) recorded no known exploitation in an assessment yesterday, while judging that an attack could be automated. The flaw was also absent from the agency's Known Exploited Vulnerabilities catalog as of its update yesterday.
-
-What Administrators Can Do
-
-The first check is the registration policy. The mms.user.invitationOnly setting, described in the Ops Manager settings reference, controls sign-ups: set to true, new users need an invitation, and set to false, anyone with the Ops Manager URL can register.
-
-MongoDB's alert does not say whether invitation-only mode fully blocks the attack, so switching it on where open sign-up is unneeded reduces exposure but is not a fix.
-
-The second check is the audit log. Among its documented audit events, PASSWORD_RESET_EMAIL_SENT_AUDIT, PASSWORD_RESET_AUDIT and PASSWORD_UPDATED_AUDIT separate a reset request from a completed reset and an ordinary password change, so unexpected reset entries can be reviewed with the account's owner alongside the sign-in records.",press,3,full
 741900fdf2a2,741900fdf2a2,2026-12-15 22:23 UTC,General Security News,ESET,Dark Reading,N/A,Article,"IBM Resets PQC Timeline, Moves Trust Roots Up",https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots,,,press,1,none
 0c7ce49bf815,0c7ce49bf815,2026-12-15 05:03 UTC,General Security News,ESET,Cloudflare skills (commits/main),Other/General,Article,Recommend the Workers Oxlint preset for new Vite+ projects,https://github.com/cloudflare/skills/commit/32d291a9f1c6588fb6278eadae653641a8395b39,Run `cf migrate` only with the user's approval,"- **Existing project with `wrangler.jsonc`, `wrangler.json`, or `wrangler.toml` (and no `cloudflare.config.ts`):** advise the user to attempt migrating to `cf` 1.0 with `cf migrate` for a better experience — typed `cloudflare.config.ts` with inferred binding types, one CLI for the entire Cloudflare platform, Vite + Rolldown builds (while keeping Wrangler's `esbuild` bundler if the project does not use Vite), and Build Output v1 (`--prebuilt`) for faster CI. Run `cf migrate` only with the user's approval. Until migrated, keep Wrangler for `dev`, `build`, and `deploy` (`cf init .`, `cf dev`, `cf build`, and `cf deploy` stop without modifying files in non-interactive sessions when an unmigrated Wrangler configuration file is present); `cf` resource commands (DNS, zones, storage) work alongside Wrangler.",first-party,1,full
