@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-30 05:09 PHT
-57 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-30 10:38 PHT
+56 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (57)
+## Business & Industry News (56)
 ### [Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data; Settlement Requires Security Improvements](https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/)
 2026-12-29 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -1005,12 +1005,12 @@ Falcon extends industry-leading protection to autonomous AI agents directly with
 2026-12-16 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
-### [Bitsight Appoints Beth Cartier as Chief Information Security Officer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdG5wRElDWGxpQWtiX001bTN2ZktJRjZLNnZJZTREZHFzRm8xYU5qV3N6LTZ2c2tub291d3U1aTFkWlpoZGtaX2RiQ2djSWw5MklrdV9ENVhhdlR2WVhlSkRrT2ZQZG1WRmVkYUZuNDY2eXBUeHB3T1NQd1hzaUlwenR6X29pZE8zRTBkQm1PQjJJMXZWZW1yZnpIS2EtN3dQN1g1MUxxR2pkYjg?oc=5)
-2026-12-15 · Google News: PwC · PwC
+### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5)
+2026-12-15 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
-### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSERRZ2RYWmV6YmhmZ3RCLTZhYlVodUVXb3FnbHRvb2hyYVlZaW5vSTdCQVp3N1g2d1dLUmhta0FyRm9Va3dobVZ3VV9fZmNIYlhBYU9SYmJ1YzRVdkxtN04zcEZYeDltOTZoeEhBWjQ5UFY0dTJZYkJ4QXpmQWxjMFlqcmFPRHVFSU5CZlNRX01zNzBJa0RId1lyVkxLanhvNFN4UFZBejlpQ2M?oc=5)
-2026-12-15 · Google News: Accenture · Accenture
+### [Bitsight Appoints Beth Cartier as Chief Information Security Officer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdG5wRElDWGxpQWtiX001bTN2ZktJRjZLNnZJZTREZHFzRm8xYU5qV3N6LTZ2c2tub291d3U1aTFkWlpoZGtaX2RiQ2djSWw5MklrdV9ENVhhdlR2WVhlSkRrT2ZQZG1WRmVkYUZuNDY2eXBUeHB3T1NQd1hzaUlwenR6X29pZE8zRTBkQm1PQjJJMXZWZW1yZnpIS2EtN3dQN1g1MUxxR2pkYjg?oc=5)
+2026-12-15 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [AI hacking agents can be derailed by a game of Tetris, researchers find](https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris)
@@ -1159,15 +1159,15 @@ Commenting on the findings, Scott Beale, CEO at ISC2, said: “Organizations of 
 2026-12-11 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [NCC Group shares slump as revenue falls and dividend set to decline](https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2lHZHl2a29VS3VCREJpZ0RTcEljVkQ5R2NEY2dkc0JlMy11RzdFVzcxSnEtM3dYVjFEZTcxczJ1WWFZTXFRUnlmaUdNeXZITXpJd3h3dFBTaUMxcVBKWFNNUWJuWHBreWhaT1FPVjJxQTdzM182WV9NR2dINGw0NkZYTk9QcmZMc1YtOExTbjlRN3ZBUzcwYllfanByYjhPRGJzbzdUTFhTcHduQUdZQ3J2alJwUzFHdVB1Zg?oc=5)
-2026-12-10 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
 ### [NCC Group sees cybersecurity revenue growth and cyber EBITDA boost in FY26](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHNVQXlsbk1DWkMwRWZjSnNUeVk1bnR6cThIMGhjQ1VSMVAzTXFTeGZRZjkzOXNKRXd3d1Y0SVZGcllBUzN3UnZETnBUS3JIVTZiWXRnZ2tQUEU0VzJMVUtBdlQzSTNaUVdveDg1TEFoNVd2T0V5MzZVV1BuSzE1dDBsZmlNV2ZablZFTndjWFZyVUxY?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group H2 Earnings Call Highlights](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEttdmtrdzRveUNybEZKTmZaUUwwdnFrMGlWYjltaEN1QWpreUJNUGtsTDhaQmc3QXVjRmdBZEZSSUoydi00UUVJVHkzM2VMNjVvblZVeUdUZm5TcnBRcTM4cDUwNGk5OERTZURMakk5VThDVW5KeUpEV001N2hxcmI0eEgyXzZReUgwTXFGLWlCc1UtcHc?oc=5)
+2026-12-10 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
+### [NCC Group shares slump as revenue falls and dividend set to decline](https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2lHZHl2a29VS3VCREJpZ0RTcEljVkQ5R2NEY2dkc0JlMy11RzdFVzcxSnEtM3dYVjFEZTcxczJ1WWFZTXFRUnlmaUdNeXZITXpJd3h3dFBTaUMxcVBKWFNNUWJuWHBreWhaT1FPVjJxQTdzM182WV9NR2dINGw0NkZYTk9QcmZMc1YtOExTbjlRN3ZBUzcwYllfanByYjhPRGJzbzdUTFhTcHduQUdZQ3J2alJwUzFHdVB1Zg?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
@@ -1234,18 +1234,6 @@ Read More HERE.
 ### [PwC partners with agentic cybersecurity provider Armadin](https://news.google.com/rss/articles/CBMingFBVV95cUxOTHlGaFFzZmIzQ3dSbjdoZkNYZUFVT1RzVnNxeVozbjlTMnU4UVA0ZEZDdzNxWDRyMC14dXhUaTVqUGxlZFJhejFrV1FSMmpFNjhRcVlxT3NLb3BqYXQ2TGdjRXJnV21qMl9aNWRuVlpqRmF4ZVY1X1NQVE5nMGNkNWVfV3BnREt6R0VteDcxZ056Z1E5X3E0R1cydFI2Zw?oc=5)
 2026-12-04 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
-
-### [IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today](https://newsroom.ibm.com/2026-12-03-ibm-ceo-urges-immediate-action-on-post-quantum-security,-points-to-technology-and-expertise-available-today)
-2026-12-03 · IBM Newsroom · IBM Security
-Evidence: first-party · single source · full text
-
-> We already know that AI is helping find newer and faster attacks than previously understood, in addition to the “harvest now, decrypt later” attacks that are already underway
-
-ARMONK, N.Y. - IBM (NYSE: IBM) strongly supports the NSA’s directive to accelerate the transition to post-quantum cryptography. We already know that AI is helping find newer and faster attacks than previously understood, in addition to the “harvest now, decrypt later” attacks that are already underway. The work to replace cryptography must start now, and it requires a partner with the necessary technology and expertise. IBM has invested for years in solving this problem. We helped develop three of the four NIST post-quantum cryptography standards the world is now adopting, and our scientists have written and contributed to many of the libraries inside this work. Our researchers and engineers have deep expertise on this topic. We have already engineered post-quantum protections into IBM z17, LinuxONE 5, and Power11. And we deliver the software — including Red Hat OpenShift, IBM SDK Java Version 8, HashiCorp Vault, and IBM Quantum Safe — and services organizations need to discover vulnerable cryptography, assess exposure, and deploy quantum-safe defenses. IBM began its own migration earlier this decade, targeting resilience against the most relevant security risks. We are actively working with businesses and governments to accelerate their transitions as well. The time to act is now!
-
-Media contact:
-
-Steve Tomasco IBM stomasc@us.ibm.com
 
 ### [Tech Giants Back Push To ‘Accelerate’ Post-Quantum Encryption Shift: ‘This Is Coming’](https://www.guidepointsecurity.com/newsroom/tech-giants-back-push-to-accelerate-post-quantum-encryption-shift-this-is-coming/)
 2026-12-03 · GuidePoint Security Newsroom · GuidePoint Security

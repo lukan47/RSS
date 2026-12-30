@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-30 05:09 PHT
-63 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-30 10:38 PHT
+62 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (63)
+## Policy, Legal & Compliance (62)
 ### [An Alleged ShinyHunters Leader: What the FBI Claimed, What the Dutch Allege, and What the Defense Says](https://databreaches.net/2026/12/29/an-alleged-shinyhunters-leader-what-the-fbi-claimed-what-the-dutch-allege-and-what-the-defense-says/)
 2026-12-29 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -295,10 +295,6 @@ Evidence: press · 3 sources · no text
 
 ### [SOC 2 Trust Services Criteria: 2027 updates](https://news.google.com/rss/articles/CBMilwFBVV95cUxOclpiQU1KNU5lSl9TTjlyTkplcEg4aDVmeVAtampLYnlENU5Ed3BFZm5SZUdWZ2ZWdk5WMll0cDB0eGhmVGtVbDVJSjd1eGdBRGktTnNKU3QzM0JSQm8xY3hTWmpkd0xqZ0JyT29BdVVUVThud0NlTUdLSFJGbjRzNXlieDM5Mm5tazRqQUg3NUR4SzhHdkRv?oc=5)
 2026-12-22 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
-### [Chief Ethics and Compliance Officer Survey 2026](https://news.google.com/rss/articles/CBMigAFBVV95cUxOeU8wWmNMcElybGV6M2FlNk0wWFQxclh6WTNYMmZtNS1HWXBLckxKOEN2SkFrTkRpWmxQekFVa3V6RFp6MlM5QTdHeDF4cGVJZzk4eG91WVlPV1JUZHR5NXhxa29uc3Rfa21kd0NUMFd6cnBwVXRXeGZ6OXhDdno2RA?oc=5)
-2026-12-22 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
 ### [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/)

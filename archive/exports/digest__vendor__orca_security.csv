@@ -1,4 +1,81 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+616cfe570e91,2d751821f20d,2026-12-29 22:35 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Server & Workload Protection,Article,CVE-2026-149118: Critical Unauthenticated RCE in Apache ActiveMQ via WebSocket Connector,https://orca.security/resources/blog/cve-2026-149118-critical-unauthenticated-rce-in-apache-activemq-via-websocket-connector/,"A critical vulnerability (CVE-2026-149118) was disclosed affecting Apache ActiveMQ Classic, allowing attackers to achieve unauthenticated remote code execution via the WebSocket...","A critical vulnerability (CVE-2026-149118) was disclosed affecting Apache ActiveMQ Classic, allowing attackers to achieve unauthenticated remote code execution via the WebSocket transport connector. Due to the potential for full broker compromise without any credentials, immediate patching is required.
+
+CVE-2026-149118 at a glance
+
+Affected product: Apache ActiveMQ Classic
+
+Affected versions: 5.14.0 through 5.19.12 and 6.0.0 through 6.4.0
+
+Fixed versions: 5.19.13 and 6.4.1
+
+Severity: Critical
+
+Vulnerability type: Unauthenticated remote code execution (CWE-470)
+
+Exploitable when: A WS (ws://) or WSS (wss://) transport connector is enabled and network-reachable
+
+Exploitation in the wild: None reported as of December 28, 2026
+
+How does the ActiveMQ WebSocket vulnerability work?
+
+The issue originates from the WebSocket subprotocol negotiation logic in the broker’s WSServlet component, where improper handling of the Sec-WebSocket-Protocol header leads to externally controlled class/code selection (CWE-470). When the header value does not match recognized protocols like MQTT or STOMP, the broker treats it as a transport URI.
+
+By sending a specially crafted WebSocket handshake containing a vm:// URI with a brokerConfig parameter, attackers can force the broker to:
+
+Load attacker-controlled configuration from a remote properties file.
+
+Start a nested broker under the attacker’s settings.
+
+Execute arbitrary code with the broker process’s privileges.
+
+No authentication is required to exploit this issue, as the malicious input is processed before any authentication or authorization checks take place.
+
+Which Apache ActiveMQ versions are affected by CVE-2026-149118?
+
+CVE-2026-149118 affects versions 5.14.0 through 5.19.12 and 6.0.0 through 6.4.0 of the following components:
+
+Apache ActiveMQ Classic core distribution
+
+activemq-http
+
+activemq-osgi
+
+These components are widely used in enterprise messaging architectures across cloud workloads, microservices deployments, and hybrid environments.
+
+Is the ActiveMQ WebSocket connector enabled by default?
+
+The vulnerability is exploitable when a WS (ws://) or WSS (wss://) transport connector is enabled and network-reachable. While WebSocket transport is disabled in the standard default configuration, versions in the 5.19.x and 6.2.x ranges shipped with the connector enabled on port 61614 by default, and administrators who carried older configuration files through upgrades may still have it active.
+
+Is CVE-2026-149118 being exploited in the wild?
+
+At the time of writing, no public proof-of-concept code has been released, and no in-the-wild exploitation has been reported. The CVE is not listed in CISA‘s Known Exploited Vulnerabilities catalog as of December 28, 2026. Regardless, the severity and ease of exploitation make this vulnerability high risk, especially in internet-facing deployments where the WebSocket port is exposed.
+
+What is the impact of CVE-2026-149118?
+
+Successful exploitation could allow attackers to execute arbitrary code on the broker host, pivot laterally within the network, and potentially exfiltrate sensitive message data or compromise downstream systems, leading to service disruption, data exposure, or full infrastructure compromise.
+
+How to fix CVE-2026-149118 in Apache ActiveMQ
+
+Users should upgrade to Apache ActiveMQ Classic 5.19.13 or 6.4.1 immediately.
+
+What to do if you can’t upgrade ActiveMQ right away
+
+Disable the connectors: Disable WS and WSS transport connectors in the broker configuration (activemq.xml).
+
+Restrict access if you need WebSocket: If WebSocket connectors are operationally required, restrict network access to trusted clients only through firewall rules and network segmentation. This reduces exposure but is not a complete fix.
+
+How to check for exposed ActiveMQ WebSocket connectors
+
+Audit broker configurations: Organizations should also audit their broker configurations for enabled WebSocket connectors, especially on systems upgraded from versions that may have carried forward older defaults.
+
+Rebuild container images: Container-based deployments should rebuild images once a fixed official ActiveMQ Docker image is available.
+
+How can Orca help with CVE-2026-149118?
+
+Orca enables customers to quickly identify assets running vulnerable versions of Apache ActiveMQ, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the vulnerabilities that pose real risk rather than relying on CVSS alone.
+
+Orca’s platform highlights affected assets directly in the newItem view, helping security teams focus on the most critical remediation paths first.",first-party,2,full
 e7f676078caa,8b21538c5001,2026-12-18 23:35 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management,Article,Critical Node.js 26 JSON.parse vulnerability (CVE-2026-143945) enables unauthenticated remote code execution,https://orca.security/resources/blog/critical-node-js-26-json-parse-vulnerability-cve-2026-143945-enables-unauthenticated-remote-code-execution/,"1 released with the backported fix December 17, 2026: Critical security advisory published Is CVE-2026-143945 being exploited in the wild","A critical vulnerability (CVE-2026-143945, CVSS 9.8) was disclosed affecting Node.js 26.x, allowing attackers to achieve remote code execution or crash processes via specially crafted JSON input. Due to the widespread use of Node.js in web services, serverless functions, and containerized workloads, immediate patching is required. The fix is in Node.js 26.15.1.
 
 CVE-2026-143945 at a glance
@@ -738,149 +815,3 @@ How can Orca help?
 With Orca, you can quickly identify assets running vulnerable NetScaler versions using agentless scanning. From there, you can understand your true cloud exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the risks that matter most based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the newItem view, helping security teams focus on the most critical remediation paths first.
 
 While patches roll out, Orca can also help you find and fix misconfigurations across your cloud, such as management interfaces exposed beyond trusted networks, and supports vulnerability management across hybrid environments.",first-party,2,full
-d0a5b7042fef,d0a5b7042fef,2026-12-11 17:09 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Server & Workload Protection; Vulnerability Management,Article,CVE-2026-137827: Critical Apache HTTP Server memory corruption flaw enables remote code execution,https://orca.security/resources/blog/cve-2026-137827-critical-apache-http-server-memory-corruption-flaw-enables-remote-code-execution/,"Successful exploitation could allow attackers to execute arbitrary code on the server, crash critical services, and potentially pivot to other systems in the environment,...","A critical vulnerability (CVE-2026-137827) was disclosed affecting Apache HTTP Server versions 2.4.17 through 2.4.71, allowing attackers to achieve remote code execution via specially crafted HTTP/2 requests that trigger heap memory corruption. Due to the potential for full server compromise, immediate patching is required.
-
-CVE-2026-137827 at a glance
-
-CVE: CVE-2026-137827
-
-Severity: Critical
-
-Affected component: mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71
-
-Conditions: HTTP/2 enabled and a configuration that performs reverse DNS lookups of client addresses
-
-Authentication required: None
-
-Exploitation status: No public proof-of-concept and no confirmed in-the-wild exploitation at the time of writing
-
-Related flaw: CVE-2026-130807 (Important), a use-after-free in mod_ssl
-
-Fix: Apache HTTP Server 2.4.72, released December 9, 2026
-
-Workaround: None effective
-
-What is CVE-2026-137827?
-
-The issue originates from mod_http2, where a missing synchronization mechanism during concurrent HTTP/2 request handling leads to heap memory corruption when reverse DNS lookups of client addresses are triggered. By sending concurrent HTTP/2 requests to a server configured with directives such as “Require host” or “HostnameLookups On”, attackers can corrupt heap memory in child processes, potentially gaining remote code execution on the target system. No authentication is required to exploit this issue.
-
-What is CVE-2026-130807 in mod_ssl?
-
-A second vulnerability (CVE-2026-130807), rated Important, was also patched in this release. This use-after-free flaw in mod_ssl is triggered by a TLS protocol error on an HTTP/2 connection while requests are in flight. Exploitation can cause process crashes or enable arbitrary code execution.
-
-Which Apache HTTP Server versions and configurations are affected?
-
-The following components are affected:
-
-mod_http2, versions 2.4.17 through 2.4.71
-
-mod_ssl, same version range
-
-The standalone mod_http2 module on GitHub (all releases). Its repository has been archived with no patched version available.
-
-These components are core modules of the Apache HTTP Server, the most widely deployed web server on the internet, powering a significant portion of internet-facing workloads including cloud-hosted web applications, reverse proxies, API gateways, and containerized services.
-
-The mod_http2 flaw specifically requires HTTP/2 to be enabled and a configuration that performs reverse DNS lookups of client addresses. Notably, the “Require host” directive triggers reverse DNS lookups even when “HostnameLookups” is set to Off.
-
-Is CVE-2026-137827 being exploited?
-
-At the time of writing, no public proof-of-concept exploit code is available, and there is no confirmed in-the-wild exploitation. Regardless, the severity and ease of exploitation make this vulnerability high risk, especially in internet-facing deployments.
-
-Successful exploitation could allow attackers to execute arbitrary code on the server, crash critical services, and potentially pivot to other systems in the environment, leading to service disruption, data exposure, or full infrastructure compromise.
-
-How to patch CVE-2026-137827
-
-The Apache Software Foundation released version 2.4.72 on December 9, 2026, which addresses 14 CVEs in total: 1 critical, 4 important, 4 moderate, and 5 low-severity vulnerabilities. Users should upgrade to Apache HTTP Server 2.4.72 immediately.
-
-Are there workarounds?
-
-No effective workaround exists for CVE-2026-137827.
-
-Disabling HTTP/2 avoids the specific mod_http2 trigger but is not a substitute for patching, as the release addresses multiple other security issues.
-
-If temporarily removing “Require host” directives to reduce exposure, ensure equivalent access control is maintained to avoid opening unintended access paths.
-
-How can Orca help?
-
-With Orca, you can quickly identify assets running vulnerable Apache HTTP Server versions using agentless scanning, across virtual machines and containers alike, so you can secure containerized workloads at scale. From there, you can understand your true cloud exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the risks that matter most based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the newItem view, helping security teams focus on the most critical remediation paths first.
-
-Because no public exploit exists yet, this is a window to get ahead of attackers with vulnerability management that tracks every affected Apache instance until it is upgraded.",first-party,1,full
-7225e0165b9f,747ae08aa600,2026-12-09 12:17 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Server & Workload Protection,Article,IIS2Bleed: Windows HTTP.sys Flaw Chains Memory Leak Into Unauthenticated RCE on IIS Servers,https://orca.security/resources/blog/iis2bleed-windows-http-sys-flaw-chains-memory-leak-into-unauthenticated-rce-on-iis-servers/,"sys and IIS servers across all supported Windows Server and desktop versions, allowing attackers to leak server memory and chain the exposed secrets into unauthenticated remote...","A high-severity vulnerability (CVE-2026-145705, CVSS 7.5 information disclosure / 9.8 full chain) was disclosed affecting Windows HTTP.sys and IIS servers across all supported Windows Server and desktop versions, allowing attackers to leak server memory and chain the exposed secrets into unauthenticated remote code execution. Due to the potential for full infrastructure compromise on internet-facing IIS deployments, immediate patching is required.
-
-CVE-2026-145705 (IIS2Bleed) at a glance
-
-Affected component: Windows HTTP.sys kernel-mode driver, including IIS servers
-
-Severity: CVSS 7.5 (Microsoft, information disclosure); CVSS 9.8 for the full IIS attack chain (researchers)
-
-Authentication required: None
-
-Impact: Kernel memory leak exposing web.config secrets, chained into unauthenticated remote code execution; a single request can also crash the server
-
-Exploitation status: No public exploit and no in-the-wild exploitation at the time of writing; not in CISA KEV
-
-Fix: Install the December 2026 Windows security updates, then rotate the machineKey and web.config credentials
-
-What is CVE-2026-145705?
-
-The issue originates from the kernel-mode HTTP.sys driver, where an out-of-bounds read during multipart byte-range processing over HTTP/2 or HTTP/3 leads to server memory exposure. When a client requests multiple byte ranges of a file, HTTP.sys copies the range count before removing unsatisfiable ranges, then uses the stale (higher) count. This causes an extra response part that reads past the file buffer into adjacent kernel memory.
-
-How do attackers chain IIS2Bleed into remote code execution?
-
-On IIS servers, this memory leak can expose the contents of web.config, including ASP.NET machineKey values and database connection strings, because the IIS file cache places these files adjacent to the leaked buffer. With a leaked machineKey, an attacker can forge ASP.NET ViewState payloads and achieve unauthenticated remote code execution as the IIS application pool account. In researcher testing, the full attack chain completed in approximately 39 requests (about one second). A single crafted request can also crash the server with a kernel bugcheck (0x3B), causing denial of service.
-
-Microsoft rated the information disclosure component as “Important” with a CVSS 3.1 base score of 7.5. Security researchers rate the full IIS attack chain at CVSS 9.8 (Critical). SANS ISC described it as “trivially exploitable” for obtaining secrets like web.config and recommended prioritizing it for patching. No authentication is required to exploit this issue.
-
-Which Windows versions are affected?
-
-The following components are affected:
-
-Windows Server 2025 (including Server Core)
-
-Windows Server 2022 (including Server Core)
-
-Windows Server 2019 / Windows 10 version 1809 (including Server Core)
-
-Windows 10 versions 21H2 and 22H2
-
-Windows 11 versions 24H2, 25H2, 26H1, and 26H2
-
-Which deployments are most at risk?
-
-Any Windows service using HTTP.sys with HTTP/2 or HTTP/3 enabled is vulnerable to the memory leak, not only IIS. The full RCE chain requires HTTP/2 or HTTP/3 (enabled by default for HTTPS on IIS 10), 8.3 short filenames on the volume, and an explicit machineKey in web.config. ASP.NET Core sites are less affected because they lack the machineKey mechanism and do not use the IIS file cache. Windows Server 2016 is not listed in the advisory, though researchers noted the bug existed in every HTTP.sys build they examined.
-
-Why is CVE-2026-145705 high risk?
-
-At the time of writing, no public exploit code exists, and no in-the-wild exploitation has been observed. The CVE is not in CISA’s KEV catalog. However, the researchers stated their exploit will be released at a later date. Regardless, the severity and ease of exploitation make this vulnerability high risk, especially in internet-facing deployments.
-
-Successful exploitation could allow attackers to extract sensitive configuration data including encryption keys and database credentials, achieve full remote code execution on the web server, and potentially pivot to backend databases and internal infrastructure, leading to service disruption, data exposure, or full infrastructure compromise.
-
-How to patch and mitigate CVE-2026-145705
-
-Users should install the December 2026 security updates immediately:
-
-Windows Server 2025: KB5134635 (hotpatch KB5134633)
-
-Windows Server 2022: KB5133464
-
-Windows Server 2019 / Windows 10 1809: KB5134640
-
-Windows 11 24H2/25H2/26H2: KB5135566 (hotpatch KB5135659)
-
-Windows 11 26H1: KB5135564
-
-Windows 10 21H2/22H2: KB5134642
-
-Post-patch, organizations should rotate the machineKey and any connection-string passwords stored in web.config if the server was exposed before patching. Patching alone does not invalidate keys that may have already leaked. If exploitation is suspected, treat the server as compromised and investigate for web shells and unexpected worker-process child processes.
-
-Interim mitigation if you cannot patch yet
-
-Disabling HTTP/2 and HTTP/3 in HTTP.sys (by setting EnableHttp2Tls, EnableHttp2Cleartext, and EnableHttp3 to 0 under HKLM\SYSTEM\CurrentControlSet\Services\HTTP\Parameters and rebooting) is the only interim mitigation that stops both the memory leak and the crash. Note that this breaks gRPC and other HTTP/2-dependent features.
-
-Related: CVE-2026-142748 in .NET Framework
-
-CVE-2026-142748, a separate critical (CVSS 9.8) code-injection RCE in classic ASP.NET dynamic compilation on .NET Framework, was also fixed in December 2026. This requires separate .NET Framework security updates and is not covered by the Windows/HTTP.sys patches above.
-
-How Orca helps you find and prioritize vulnerable Windows and IIS assets
-
-Orca enables customers to quickly identify assets running vulnerable versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first.",first-party,36,full
