@@ -2052,6 +2052,34 @@ def merge_into_master(master: dict, live: list[dict]) -> None:
             entry["transcript_url"], entry["transcript_type"] = a["transcript_url"], a.get("transcript_type", "")
 
 
+def write_analyst_window(slim: list, label: str, days: int = 30) -> None:
+    """archive/data/articles_30d.json: the last `days` days with only the public fields the CI Overwatch Analyst page uses.
+    A failure here is logged and never stops the digest."""
+    try:
+        dated = []
+        for a in slim:
+            if not a.get("date"):
+                continue
+            t = datetime.fromisoformat(a["date"])
+            dated.append((t if t.tzinfo else t.replace(tzinfo=timezone.utc), a))
+        limit = datetime.now(timezone.utc) + timedelta(days=1)
+        dated = [p for p in dated if p[0] <= limit]
+        if not dated:
+            return
+        cutoff = max(t for t, _ in dated) - timedelta(days=days)
+        rows = [{"id": a["id"], "source": a["source"], "category": a.get("category", ""), "vendor": a.get("vendor", ""),
+                 "title": a["title"], "link": a["link"], "date": t.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+                 "context": (a.get("context") or "")[:320], "modules": [m for m in a.get("modules", []) if m != "N/A"],
+                 "st": a.get("st", ""), "ns": a.get("ns", 0), "story": a.get("story", "")}
+                for t, a in sorted(dated, key=lambda p: p[0], reverse=True) if t >= cutoff]
+        body = ('{"generated":' + json.dumps(label) + ',"count":' + str(len(rows)) + ',"articles":[\n'
+                + ",\n".join(json.dumps(r, ensure_ascii=False, separators=(",", ":")) for r in rows) + "\n]}\n")
+        with open(os.path.join(DATA_DIR, "articles_30d.json"), "w", encoding="utf-8", newline="\n") as f:
+            f.write(body)
+    except Exception as exc:  # noqa: BLE001
+        print(f"  [WARN] could not write articles_30d.json: {exc}", file=sys.stderr)
+
+
 def save_master(master: dict, label: str) -> None:
     items = sorted(master.values(), key=lambda a: a.get("date") or "", reverse=True)
     dated = [a for a in items if a.get("date")]
@@ -2066,6 +2094,7 @@ def save_master(master: dict, label: str) -> None:
     os.makedirs(DATA_DIR, exist_ok=True)
     with open(ARTICLES_FILE, "w", encoding="utf-8") as f:
         json.dump({"generated": label, "count": len(slim), "articles": slim}, f, ensure_ascii=False, separators=(",", ":"))
+    write_analyst_window(slim, label)
 
 
 # ---------------------------------------------------------------------------
