@@ -1,6 +1,6 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+e77948e827b6,d45a85793d87,2026-12-30 23:25 UTC,Vulnerabilities & Patching,SonicWall,Google News: SonicWall,Vulnerability Management,Article,"CISA confirms hackers are exploiting critical SonicWall flaw, sets Dec. 31 patch deadline",https://news.google.com/rss/articles/CBMiogFBVV95cUxNRVZmMGVmOUhRdW1DNXpDaEE1azBTWVhLYW1rSUQwU1o4VGd4ZnBMRDYta29zU0hEUmxiVjRNV3JvV3hfbDRWOHQxOV9HcjRieEdkWjRUMHZoWUVOYkdJYmVtdXM4VlhzUVpGY2E0WjRIOU5tcXY5RGNIUHFYQm4wNnZwSjl1VE03SF9uUGkxOWRIZTN1aHAwZEdPbVJiWWlKckE?oc=5,,,aggregator,3,none
 c9cda880c148,c9cda880c148,2026-12-30 18:34 UTC,Vulnerabilities & Patching,SonicWall,Google News: SonicWall,Vulnerability Management,Article,"CISA orders agencies to patch seven exploited flaws, including one tied to W3C breach",https://news.google.com/rss/articles/CBMiowFBVV95cUxOSDUwRnFvdGdIMW41WnZRT2hMcUs1d2gyOHh0Mk1ja184dDFoTGlCWWpoWktkWndxei14Yy1kS3l1U0x2S2E2MXY5QVlxQVRWaGh2WTRENGZrdThYOUVjS2x0RHFlOHpFZ3J0WWt1NUY0QUoxMV9zUUdEbkxsQ3hSUXktZm5aRHp1Yk5JekFHa3o5LVV4dnMyVWdEbzdTWU01SDkw?oc=5,,,aggregator,0,none
-5de7054efa25,003c551c974c,2026-12-30 18:27 UTC,Vulnerabilities & Patching,SonicWall,Google News: SonicWall,Vulnerability Management,Article,SonicWall SMA 1000 CVE-2026-152654: The Management API That Did Not Ask for a Login,https://news.google.com/rss/articles/CBMivgFBVV95cUxQM3VnOWZELV9NWk5hUWV2X1oyT3RjOG5uR1ZVMm42WkVsTXpTek9xOXVtZ01GcVgtVXFvYTk3SXlTQTFhR1hiNThQVUJMdEdTY2ZJaVBlMjcxc2l3eTRaakJ2Tkpoa1dJSThPaUV0RVZRamxORThCank2cE5RVXI2UEJ4aWg1YmVpeXExVERMMXpQTi1LNFJjUTNWTmFvSmotNlMxYVRBZmplZnBUclhqZ3VuNGVsY0tVQTc5SHpn?oc=5,,,aggregator,0,none
 ab9dad52d059,945420baa325,2026-12-30 17:34 UTC,Vulnerabilities & Patching,SonicWall,Google News: SonicWall,Vulnerability Management,Article,CISA Urges Immediate Patching of Seven Exploited Vulnerabilities,https://news.google.com/rss/articles/CBMimgFBVV95cUxPckszN2ZrdWJvT1hvd2VadjZ2cGtMZm1SMmRVX3IxSG9QWjNGQnhoa3BEbWlUc3dKaGpnbUlMaUZ6enRFZXg2cHFXLURvUjNGZmVkeGpDQTBoS2RWSjEzYkRrVUxIYXRJdXZOTjRCQ3NGN09WWFNWWkZ2YmVCd3VRQnJ1SFBvc1hmRXhFaXBZWXdLbS1WQkNYbHdn0gGfAUFVX3lxTE85WWlFNXFvTWx1NjZXM1VXRkk5cFNlVVRrTUNJV29wVUNnMFhEMUUtLTlPcDFDM3RWOTViUXFfQlVZMFBWMmR6NWhfSFpLOWFLSmNKSFZ6WWlZeTRiVUxXTkxTVi13eTRhVVFJb3JrXzFwRUJ0MHJfOWdaMFVGMWRBSEl3c0NoeEY4WDJXTmMybnVQbld4cUlJakZEN0lUTQ?oc=5,,,aggregator,1,none
 003c551c974c,003c551c974c,2026-12-30 11:00 UTC,Vulnerabilities & Patching,SonicWall,Google News: SonicWall,Vulnerability Management,Article,CVE-2026-152654: SonicWall SMA 1000 Flaw Exploited for Auth Bypass,https://news.google.com/rss/articles/CBMiekFVX3lxTE5TbURYNDhncnZadUZTcDduRzJEYUdYb1poQVlMVEtldGx1bjhhVFNNMFFOWFpnX1pDRm9vbG5vUl83SW90ZWlLQTllcmEwZHo5dmMzTUY2WUpXWGM4bTVEaDRGSHI1Q1Y1Rkw0X1lDX09WNWNtem5SU0pB?oc=5,,,aggregator,0,none
 089581b49aa8,089581b49aa8,2026-12-30 05:36 UTC,Vulnerabilities & Patching,SonicWall,Google News: SonicWall,Identity Security Posture Management; Vulnerability Management,Article,CISA Warns of SonicWall Authentication Bypass Flaw Exploited in Attacks,https://news.google.com/rss/articles/CBMidkFVX3lxTE8tSjNLQzhKc1ZxZjNNLVQ2REFURGdfNHdTVUdrX1hBeEhNVXNOOFlfOVZwYUlGbV9XbTExbm9xQTBWeWotanpGUkFvNHUycGlYd0RnaV9lZHRnUjZOeU1XUjVDTjdTTHhMMzJPVHFGVzdhOGJfcWfSAXtBVV95cUxQZnNQOUhfLWVKMlU1QTRNcW96UWlDT2Q4UVpOZE5UN1MtYVdWd0N6WXpnTFczMnNiR0NRXzlpMnhYY1pfa3ZBaVltUzRaVDJLZl9IWUtWbjFHVU9WUXozUXMyRTJhZlZfRnptRm5ZVDN4d2ZKak12a196OGM?oc=5,,,aggregator,0,none
@@ -69,53 +69,6 @@ Follow me on Twitter: @securityaffairs and Facebook and Mastodon
 Pierluigi Paganini
 
 (SecurityAffairs – hacking, CISA)",press,3,full
-aaf4616a10f2,8c94f4257ae4,2026-12-29 04:16 UTC,Vulnerabilities & Patching,SonicWall,Bleeping Computer,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection; Threat and Exposure Management,Article,CISA confirms SonicWall auth bypass now exploited in attacks,https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/,The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and...,"The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday.
-
-Tracked as CVE-2026-152654, the vulnerability affects the management console REST API of SonicWall SMA1000 Series appliances (6210, 7210, 8200v) and allows remote attackers without privileges to hijack the underlying OS if the SSH service is also reachable.
-
-""SonicWall has been made aware of suspected exploitation attempts targeting this vulnerability. However, exploitation affecting customer systems remains unconfirmed,"" SonicWall warned in a security advisory published two weeks ago.
-
-""Users running 12.4.3-03670 (platform-hotfix) and 12.4.* older versions immediately upgrade to the mentioned fixed release version to address these vulnerabilities and follow the security recommendations in the SonicWall Knowledge Base article.""
-
-While SonicWall didn't tag the security issue as actively exploited, it warned of ""suspected exploitation attempts"" and asked customers to check for evidence of compromise if their appliance's management interface was exposed online.
-
-Internet security watchdog Shadowserver currently tracks nearly 400 IP addresses with SMA1000 fingerprints exposed online, but some may have already been patched against CVE-2026-152654.
-
-​On Monday, CISA confirmed that CVE-2026-152654 is now being exploited in attacks and added it to its Known Exploited Vulnerabilities (KEV) Catalog, ordering US government agencies to secure their networks by Thursday, December 31, as mandated by Binding Operational Directive (BOD) 26-04.
-
-Even though BOD 26-04 targets only federal agencies, CISA also urged private-sector security teams to protect their networks against ongoing attacks by patching their SMA1000 appliances as soon as possible.
-
-""These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise,"" it warned. ""While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities.""
-
-Admins who can't immediately patch their SMA1000 appliances are advised to restrict access to the management interface and block inbound SSH access.
-
-​Attackers often target SMA1000 gateways because government agencies, large corporations, and Managed Service Providers use them to provide VPN access to corporate networks and internal applications.
-
-Most recently, in September, SonicWall warned that attackers were also chaining two zero-days (CVE-2026-83548 and CVE-2026-83549) in remote code execution attacks targeting SMA1000 instances.
-
-One month later, multiple cybersecurity firms flagged another maximum-severity SMA1000 security issue (CVE-2026-102255) as actively exploited, but SonicWall has yet to update its security advisory to confirm these reports.
-
-Since November 2021, CISA has added 21 SonicWall flaws to its list of security bugs abused in the wild, tagging 13 of them as used by ransomware gangs.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-SonicWall warns of critical SMA1000 flaw targeted in attacks
-
-CISA: SonicWall SMA1000 flaws now exploited by ransomware gangs
-
-CISA warns of critical VMware vCenter Server flaw exploited in attacks
-
-SonicWall warns of new SSL-VPN MFA bypass flaw exploited in attacks
-
-Hackers now exploit max-severity SAP NetWeaver flaw in attacks",press,1,full
 8c94f4257ae4,8c94f4257ae4,2026-12-29 09:16 UTC,Vulnerabilities & Patching,SonicWall,Google News: SonicWall,N/A,Article,CISA confirms SonicWall auth bypass now exploited in attacks,https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjJHS0hNR2NNamhEQ0NHcllXd3RVaXhpaFVvUHlLQldMM1ZMQzNQOFhSZzBMTEdmbUpRZHVFTUJTN3lmS25NLWtjc1ZGRlVxWUdVNkxPRkk0aHBuYnUyR0FBZ1d3OTllaWlIMzBSWnNkWTBkS2F4eXVwclNtU1hmWjZIemFSblYydWE2dlFsVUstRmI2WUl0OHpFQzhWczBhSmJJcTJPX2xHVjRz?oc=5,,,aggregator,1,none
 3be065a013b4,3be065a013b4,2026-12-29 09:00 UTC,Vulnerabilities & Patching,SonicWall,Google News: SonicWall,N/A,Article,Cyber Today: CISA sets New Year’s Eve deadline for exploited SonicWall flaw,https://news.google.com/rss/articles/CBMilwFBVV95cUxQTjdIM1ZHdkRMcjU1aFNZb2Zsc0lJcVg1T0cyOU5kU0JOOFpyNFBkV2xaUENGeVZmVjc3WkVOQ2hVcXdkYnd2MzFPTjNIN1ZsYkI3U3pGUFZNaTRYc0c4bjN3U3VjdFk5cXAyZEpZUWNQSVdLZldkWjNaV01zX3BxbEtmTVlRaVdYd0E0NDZnOHBPT0RfS0pj?oc=5,,,aggregator,0,none
 068849afb272,d45a85793d87,2026-12-29 08:00 UTC,Vulnerabilities & Patching,SonicWall,Google News: SonicWall,Vulnerability Management,Article,CISA sets Dec. 31 deadline to patch exploited SonicWall SMA1000 flaw,https://news.google.com/rss/articles/CBMikgFBVV95cUxNck9ZN1YzUWFlYkdGMHlMS1liaUZ2TTc1a01NcUJkWEhzeDA0b01MS1gwWE9FSldvXzdock9kZmM0NENqa1dCQWxTZzBKZE1QVE9ITVpIdjAtTWFBLWxmOW5DVDFhc3NpaUJwMXF1VmFqMHJRRkJyaFVXalVfUWVaVDJXRWp1VUZIUHpQc3dEOTJMdw?oc=5,,,aggregator,3,none

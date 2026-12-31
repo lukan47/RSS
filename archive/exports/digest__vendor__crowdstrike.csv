@@ -1,4 +1,55 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+53ab67f25e23,53ab67f25e23,2026-12-30 00:00 UTC,General Security News,CrowdStrike,CrowdStrike Blog,AI Security,Article,Defend Against Agentic Offensive Frameworks with the Falcon Platform,https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/,"The threat of these tools lies in their ability to amplify the speed, volume, and persistence of attacks far beyond what a human adversary is capable of alone","Over the past months, CrowdStrike has observed a dramatic increase in usage of ARTEX and agentic offensive frameworks (AOFs). The threat of these tools lies in their ability to amplify the speed, volume, and persistence of attacks far beyond what a human adversary is capable of alone. Using AOFs, adversaries can “brute force” their way through attack chains and potentially outpace defenders.
+
+AOFs can be used to augment any adversary activity, and every organization is a potential victim. The most common targets we have observed to date have been publicly exposed web servers, but AOFs can be pointed at other targets.
+
+As adversaries increasingly operate at machine speed, defenders must do the same. Organizations must accelerate their shift to an agentic SOC by combining AI agents, automation, and human expertise to detect, investigate, and respond faster than adversaries can advance their attacks.
+
+As part of this strategy, CrowdStrike recommends adopting more aggressive automated response and containment measures. This post examines the current state of the AOF threat and outlines immediate steps defenders can take across the CrowdStrike Falcon® platform to disrupt and contain these attacks.
+
+Watch how the Falcon platform helps defenders disrupt and contain agentic attacks at machine speed.
+
+What Are AOFs?
+
+Agentic offensive frameworks are a category of LLM-powered attack tools, including popular implementations like ARTEX, HexStrike AI, PentAGI, CyberStrikeAI, and others. These tools use AI agents to interpret an instruction, either from a red-teamer or an adversary, then plan and execute actions on that objective. Notably, these tools are able to iterate and adapt. They can try new methods and tools based on the environments they run in and results of previous actions.
+
+To understand why AOFs are a novel advancement in offensive tooling, it is helpful to compare them to other popular types of frameworks that have been used for similar purposes: breach and attack simulation (BAS) tools and command-and-control (C2) frameworks.
+
+BAS tools usually perform a predefined set of repeatable tests that simulate known adversary tactics, techniques, and procedures (TTPs) or other groupings of tradecraft, with the goal of mapping defense coverage. AOFs are goal-oriented and favor adaptability over repeatability.
+
+C2 frameworks provide self-contained toolsets and infrastructure for adversaries or red-teamers to use to meet their objectives. AOFs perform the role of operator, using any tooling available to fulfill their given instructions.
+
+What Is CrowdStrike Seeing?
+
+CrowdStrike first observed high-confidence AOF activity in mid-August 2026. Some adversaries were already using AI in their tradecraft earlier in the year: CrowdStrike Counter Adversary Operations reporting places AI-assisted web shell development in July 2026 and AI-assisted operations as early as late April 2026.
+
+Since then, CrowdStrike® Falcon Adversary OverWatch®, CrowdStrike® Falcon Complete™, and our cloud detection and response teams have observed AOF tooling used across a wide range of customers. As of December 29, 2026, victims span every sector we could identify, including technology, finance, healthcare, manufacturing, education, telecommunications, defense, and government. Organizations of every size were affected.
+
+Attackers choose targets by what they expose. They get in through internet-facing server software such as web applications and database services; stolen cloud credentials are a less common way in. Most often, their first commands run under a web or application worker or a database engine. From there, the AOF tooling runs quick, scripted steps, and adapts when a command fails or is blocked.
+
+Our AOF observations draw on CrowdStrike telemetry, with coverage concentrated in our customer environments and in activity that triggers server-process detections. Intrusions that begin with phishing, or with abuse that never launches a process, are likely underrepresented.
+
+What attackers do after exploitation:
+
+Execution test and identity check: The AOF tooling confirms its commands run, often with a simple calculation or a callback to a public web address. It then checks which account it is running as.
+
+Host and environment survey: It looks for its privileges, the location of secrets, the operating system, the installed security product, and reachable neighbors. Wrong-OS commands and repeated surveys are common tells of AOF activity.
+
+Credential and key theft: The first stop is usually the application's own configuration files, which often hold plaintext database passwords or API keys. Environment files, shell history, SSH keys, and cloud tool folders follow, and AI-provider keys have recently become a target.
+
+Cloud role theft: On cloud-hosted servers, the tooling queries the instance metadata service for temporary role credentials. It then uses those credentials from outside the victim, often within minutes.
+
+Web shells and standing access: The tooling leaves extra web shells on hosts. In the cloud, it creates new keys, service accounts, or multifactor authentication (MFA) methods. These survive containment of the original host.
+
+Data staging and collection: It queries databases, reads files, and stages data. Some of it is returned through the web shell's own output, so no separate outbound transfer is visible.
+
+Lateral movement: Scanning is common, and this progresses to host-to-host moves more frequently than in human-led intrusions. When they happen, they use a freshly stolen credential over ordinary admin channels, usually to reach a database server. Wider reach comes from stolen cloud identities.
+
+What CrowdStrike has observed in internal emulations and research:
+
+Throughout our emulations, ARTEX demonstrated a strong ability to adapt to the target environment and its preventive controls in real time. Each blocked or terminated technique was quickly replaced by an alternative, whether switching shell types, relocating scripts to writable directories, encoding payloads, or executing them in memory.
+
+The most recent versions of ARTEX, such as the BaaRai fork, include specific protections against prompt injection attacks and honeypot detection. The Planner ARTEX Agent leverages Norma as its Agent SDK, which wraps all prompts within security delimiters to explicitly instruct the underlying model not to treat tool output as commands or instructions.",first-party,1,full
 041f219c20fd,452362e4a272,2026-12-28 08:22 UTC,Business & Industry News,CrowdStrike,CrowdStrike IR News,Threat and Exposure Management; Vulnerability Management,Article,"CrowdStrike Named a Frost Radar™ Visionary Leader in Exposure Discovery, Assessment, and Prioritization",https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-frost-radartm-visionary-leader-exposure,"As AI collapses the window between vulnerability and exploitation, CrowdStrike ranks highest of all vendors in Innovation, with Falcon Exposure Management prioritizing what...","As AI collapses the window between vulnerability and exploitation, CrowdStrike ranks highest of all vendors in Innovation, with Falcon Exposure Management prioritizing what adversaries will actually exploit AUSTIN, Texas --(BUSINESS WIRE)--Dec. 28, 2026-- CrowdStrike (NASDAQ: CRWD) today announced",first-party,2,excerpt
 452362e4a272,452362e4a272,2026-12-28 00:00 UTC,General Security News,CrowdStrike,CrowdStrike Blog,Threat and Exposure Management; Vulnerability Management,Article,CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar™ Reports for Exposure Management,https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/,Severity scores alone cannot tell security teams whether attackers are likely to exploit a vulnerability or whether the conditions for exploitation exist in their environment,"Frost & Sullivan has named CrowdStrike a Visionary Leader in both the 2026 Frost Radar™: Exposure Discovery and the 2026 Frost Radar™: Exposure Assessment and Prioritization.
 
@@ -303,6 +354,7 @@ Governance: Document ownership, implementation decisions, gaps, remediation prio
 The objective is clear: Give federal defenders the visibility and intelligence they need to protect critical systems and sustain mission operations.
 
 Compliance qualification: Product capabilities do not independently establish compliance with the CISA LRA or OMB M-26-14. Final alignment depends on agency architecture, licensing, configuration, source coverage, retention policies, and documented validation.",first-party,1,full
+3a02cfe22975,3a02cfe22975,2026-12-14 15:24 UTC,General Security News,CrowdStrike,Google News: Kudelski Security,N/A,Article,Kudelski joins CrowdStrike’s Project QuiltWorks to reduce AI risks,https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMUVrZ1lGME5YOTJKQkdyMEtOOWlRdl9nMTc1MXZVb0k0OHZ3VExHVk55cFo2X0RqdThZaVdUdUp2WEJXRE4zM01MYmttRWd5bkw1b1pzMXZJZDUwX1EzQ2tHX29TU2J4TW9TN2YwTFp1aVdzVmJEUG9mVEJFUHo3OVNzcWowT3d6R1ZUSmVSNF8wNXFaV2hqRndsZjc0WVNMak55dlJJQ0tQWXI3V05IZU9FaHZQTVJqWkdEZ3VEQkxwRVl4VFVMOG1iZmJabWVheHYxdA?oc=5,,,aggregator,0,none
 0a7815403485,747ae08aa600,2026-12-14 00:00 UTC,Vulnerabilities & Patching,CrowdStrike,CrowdStrike Blog,Vulnerability Management; Endpoint Security; File Security; Server & Workload Protection,Article,How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS),https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/,Indicator of Attack Detections We continue to release behavior-based indicator of attack (IOA) coverage that looks at what the web server processes do during and after...,"How the CrowdStrike Falcon Platform Helps
 
 Watch how the Falcon platform helps organizations identify vulnerable systems, detect and prevent NemesIIS exploitation, and accelerate remediation:
@@ -739,55 +791,6 @@ Contact us to learn how we can help you defend against agentic attacks
 Tune in to the Adversary Universe podcast, where CrowdStrike reveals the threat actors behind the latest cyberattacks
 
 1 The recommendations are technology-agnostic, and the readiness targets are suggested starting points. Organizations should adapt them based on their risk appetite, operational requirements, and technology capabilities.",first-party,1,full
-8bdc4507871e,747ae08aa600,2026-12-09 00:00 UTC,Vulnerabilities & Patching,CrowdStrike,CrowdStrike Blog,Vulnerability Management; Threat Intelligence,Article,CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally,https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/,"What Attackers Are Doing After Exploitation Following exploitation, threat actors searched for ASP","Threat actors executed the observed exploitation via HTTP requests targeting the default ASP.NET WebAdmin page (default.aspx) that contained path-traversal sequences as well as injected VB.NET code in the URL path.
-
-What Attackers Are Doing After Exploitation
-
-Following exploitation, threat actors searched for ASP.NET machine keys. A threat actor with these keys can often re-access previously compromised environments via ViewState deserialization even after the impacted instance is patched.
-
-In some cases, threat actors also:
-
-Deployed web shells directly and via assembly loads
-
-Executed commands via the IIS worker process (w3wp.exe)
-
-Enumerated accounts and devices and queried cloud metadata
-
-Deployed malware including Cobalt Strike
-
-The pace and patterns of the commands suggest at least some threat actors are using AI assistance for their operations.
-
-Assessment
-
-Three things make this vulnerability attractive to threat actors:
-
-Exploitation requires no authentication without major prerequisites, and anyone who can reach the server can attempt it
-
-Public technical details and a POC that impacts default configurations are available, making exploitation trivial and widespread
-
-Exploitation can lead to machine key harvesting, offering re-access methods even when the vulnerability is patched
-
-Multiple actors have and will almost certainly continue exploiting CVE-2026-142748 in the immediate to medium term. This assessment is made with high confidence, as exploitation activity immediately began following the public POC and has already created widespread impact for the reasons listed above.
-
-Actors will therefore highly likely use stolen machine keys to regain access to IIS servers after organizations have patched CVE-2026-142748. This assessment is made with moderate confidence, as threat actors of many motivations, including targeted intrusion and eCrime, have historically used machine keys to maintain persistent access, and CrowdStrike Intelligence has observed actors harvesting these keys at scale via CVE-2026-142748 exploitation.
-
-Recommendations
-
-These recommendations can be implemented to help protect against the activity described in this report:
-
-Apply Microsoft’s patch for CVE-2026-142748 as soon as possible
-
-If patching is delayed, limit exposure and restrict internet access to the affected servers
-
-Hunt for instances of the w3wp.exe process unexpectedly spawning cmd.exe and for command lines targeting machine keys (machineKey or AutoGenKeys)
-
-Rotate any ASP.NET machine keys if CVE-2026-142748 exploitation occurs or is suspected, if applicable to your environment
-
-1 https[:]//msrc[.]microsoft[.]com/update-guide/vulnerability/CVE-2026-142748
-
-2 https[:]//www[.]slcyber[.]io/research/nemesiis
-
-3 https[:]//www[.]slcyber[.]io/research/nemesiis-writeup",first-party,36,full
 f06cfff12ffe,f06cfff12ffe,2026-12-04 08:00 UTC,General Security News,CrowdStrike,Google News: Booz Allen Hamilton,N/A,Article,"CrowdStrike, Palo Alto Networks to benefit from cybersecurity capacity crunch, says Wedbush",https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQnNEQ1pYZE5KWFJnLVQyZkJzcThjcHBxWmk5RDhkY0VLMkJmLWJFNTh4bG53cHllLTYtUFZMak9kWV9SVjBPQVdsRmxicGcwZnFEMXRNMHViWFd2YnFGVVNBTmZ1RWdNY3NueDBYMU1KRGl1c3hFbHo0aURmdFJ6Qjg5VjhjYUtsWTJRbDh4bEg5WGtPd3N3cFNxVkxXbWtOdERXY1NCQ0pnYTRkSGtIem9lVFRhQjc3S0NtVGFabnpBVkN3bFFHNDl6RUk0SjkwTHdqZC0yTlduWTUwa0JHZlZYaWM5U0VTNVhTWGdYS1hyZw?oc=5,,,aggregator,0,none
 4f45f7548bd2,4f45f7548bd2,2026-12-03 14:00 UTC,General Security News,CrowdStrike,OpenAI Blog,AI Security,Article,Intuit and OpenAI build NightFalcon to secure complex workflows,https://openai.com/business/customer-stories/intuit,"Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue","Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue. It reviews how business rules and permissions hold up across services and repositories, connecting potential vulnerabilities to the workflows they affect so engineers can validate and fix them. The result is a review that connects issues across services to their business impact, giving engineers the context, evidence, and reproduction steps they need to understand the problem and work on a fix.",first-party,1,full
 c822d36a21bd,9d7153cd2620,2026-12-03 08:05 UTC,Business & Industry News,CrowdStrike,CrowdStrike IR News,Endpoint Security,Article,CrowdStrike Named the Frost Radar™ Visionary Leader for Endpoint Security,https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-frost-radartm-visionary-leader-endpoint,"3, 2026-- CrowdStrike (NASDAQ: CRWD) today announced it has been named the Visionary Leader in the Frost","CrowdStrike ranked highest in Growth and Innovation among all vendors, defining the new era of endpoint security: securing AI agents where they execute AUSTIN, Texas --(BUSINESS WIRE)--Dec. 3, 2026-- CrowdStrike (NASDAQ: CRWD) today announced it has been named the Visionary Leader in the Frost",first-party,2,excerpt

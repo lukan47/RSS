@@ -1,4 +1,261 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+6c10197b2d07,6c10197b2d07,2026-12-30 16:48 UTC,Vulnerabilities & Patching,Kaspersky,Kaspersky Blog,Vulnerability Management; Container Security,Article,"What CVE-2026-146388 is, and why it puts Kubernetes nodes at risk | Kaspersky official blog",https://www.kaspersky.com/blog/cve-2026-146388-and-kubernetes-clusters/58978/,"If an attacker still manages to exploit a kernel vulnerability to break out of a container, or establish persistence on the host OS, the malware scanning module detects...","On December 22, 2026, the Linux kernel maintainers published 548 CVE IDs at once: 71% more than in the previous two weeks combined. The spike comes down to how the Linux project’s CVE Numbering Authority (CNA) works: it assigns IDs in batches as stable releases come out – after the fixes have already landed upstream. But buried under the noise of hundreds of “routine” bug fixes are some serious security issues, including CVE-2026-146388 – a 14-year-old vulnerability still unpatched in current Debian builds.
+
+How CVE-2026-146388 works: reading kernel memory without root privileges
+
+CVE-2026-146388 is the standout for security professionals. It’s a vulnerability in TUN – the network driver that handles virtual network interfaces and traffic tunneling. The bug dates back to September 2012 (kernel version 3.6, with backports to the 3.4.9 and 3.5.2 branches).
+
+When the TUN device file is closed, the driver fails to clear a pointer to memory it has already freed (a use-after-free bug). Meanwhile, several of the kernel’s networking mechanisms keep using this dangling pointer to determine who owns a packet.
+
+According to the security advisory, an attack works like this:
+
+A local unprivileged user, working inside their own user and network namespaces, queues frames from a bridged TUN interface for processing by the kernel.
+
+The user then closes the device.
+
+Once the freed memory is reused to hold attacker-controlled data, the kernel returns eight bytes of arbitrary kernel memory.
+
+So on systems where standard users can create namespaces and virtual network interfaces, an attacker without root privileges gains an arbitrary kernel memory read primitive. In real-world attacks, vulnerabilities like this are often used to bypass kernel address space layout randomization (KASLR), pull sensitive data from kernel memory, and build privilege escalation chains.
+
+Other notable vulnerabilities
+
+The same December batch included a few other vulnerabilities worth knowing about:
+
+CVE-2026-146391: a related and even older bug in the TAP driver, dating back to kernel version 2.6.34. Exploiting it, though, requires network administrator privileges within the namespace and also access to the device file.
+
+CVE-2026-157425: a race condition during login negotiation in the iSCSI target subsystem – present since kernel version 4.12. It lets an unauthenticated attacker trigger a kernel oops, or force the storage server to reboot.
+
+CVE-2026-157519: a vulnerability in the perf subsystem that lets attackers infer the contents of kernel memory through event counters, even when access to tracing is restricted.
+
+Debian’s window of exposure
+
+The kernel developers moved quickly to patch the stable branches (7.4, 7.3.10, 6.18.69, 6.12.123, 6.6.166, and 6.1.196), but the picture at the distribution level was messier. When the advisories were published, Debian 12 and Debian 13 were still vulnerable to the TUN and iSCSI bugs – even with the latest updates installed that had fixed the recent Dirty Wrap privilege escalation vulnerability. Only Debian’s unstable branch had the fix. Upstream developers were also preparing a follow-up patch for the long-term 6.1, 6.6, 6.12, and 6.18 branches that adds proper locking when the pointer is cleared.
+
+The stakes are even higher in Kubernetes clusters. All containers on a worker node share the host operating system’s kernel, and namespaces and virtual network interfaces are the very foundation of container isolation. While hosts remain exposed, a compromised unprivileged pod could threaten the entire node.
+
+How to reduce risk on Kubernetes nodes
+
+Relying on fast OS updates alone isn’t enough. Protecting a cluster’s hosts takes a layered approach: track vulnerabilities, harden configurations, and watch for post-exploitation activity.
+
+To strengthen Kubernetes node protection, use the node scanning modules built into Kaspersky Container Security:
+
+Node vulnerability scanning. The scanner automatically inventories system packages and Linux kernel versions on every host in the cluster, and checks them against up-to-date CVE databases. This helps security teams quickly identify nodes affected by bulk disclosures like December’s Linux batch, prioritize updates, and verify that the OS vendor’s backport actually fixed the problem.
+
+Node audits against industry security standards. Whether vulnerabilities like CVE-2026-146388 can be exploited depends directly on host settings, such as the policy on creation of unprivileged user namespaces and permissions for network devices. Automatically checking Kubernetes node and component configurations against security standards – including the CIS Benchmarks – helps teams catch and fix insecure settings in time, shrinking the attack surface even before a patch is out.
+
+Node malware scanning. If an attacker still manages to exploit a kernel vulnerability to break out of a container, or establish persistence on the host OS, the malware scanning module detects malicious files, backdoors, and post-exploitation tools directly in the node’s file system.
+
+The 548 CVEs published in a single day make one thing clear: in modern infrastructure, managing Linux kernel security is no longer a one-off task for the OS administrator. Continuous visibility into node health, control over node configurations, and proactive host-level threat hunting are now prerequisites for resilient container environments.",first-party,1,full
+bccb35d8411a,bccb35d8411a,2026-12-29 15:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Kaspersky Blog,AI Security; Vulnerability Management,Article,How to spot – and – stop an AOF cyberattack | Kaspersky official blog,https://www.kaspersky.com/blog/securing-against-autonomous-hacking-artex-cyberstrikeai-pentagi-2027/58966/,"What makes autonomous hackers dangerous In most of the reported attacks, AI doesn’t invent fundamentally new intrusion techniques, exploit zero-day vulnerabilities, or write...","Many companies are of late bracing for major business disruption: they’re making print copies of their most important documents, reviewing and expanding their cyber-insurance, and hiring incident-response specialists in advance. Meanwhile, those same responders are so swamped that some have stopped taking new clients and hiked their rates. And what’s behind all this? A wave of incidents led by AI agents known as autonomous offensive frameworks (AOFs). Between July and November, these incidents surged a hundredfold. No one has the full picture, but publicly reported incidents alone have affected thousands of organizations.
+
+The biggest risk with AI-powered hacking is that any organization is now more likely to come under attack in the first place. An attacker used to be able to target one or two companies at a time: exploring each victim’s network, and carrying out each step by hand. With AI, one person can oversee 20 to 30 attacks at once. “No one will notice us” and “Who would target us?” no longer hold up.
+
+How offensive AI frameworks operate
+
+Several competing AOFs emerged and caught on over the past year. Until recently, all of them were open source; modified versions are circulating now as well. On paper, they were all built to automate penetration testing, but they went straight into attackers’ arsenals. Attackers most often use ARTEX, CyberStrikeAI, Cairn, HexStrike, and PentAGI, but they all work in much the same way.
+
+The framework itself, or “harness”, runs on the attacker’s servers, and follows a standard agent loop: gather data, analyze and plan, act, check the result, then stop or loop back. For the “thinking” part, the AOF calls on whichever large language model (LLM) is specified in its settings. Some attackers run open-source models locally. Others use cloud models – resorting to disguises when they need to convince the model that their activity is legitimate. The model gets the full toolkit of developers, administrators, and penetration testers: from ssh, curl, and Python, to mimikatz, BloodHound, and Tiny Shell. The model can also write and run its own scripts and code.
+
+Preloaded skills cover common scenarios for every stage of a cyberattack, from initial reconnaissance and phishing to lateral movement, persistence, and extraction of valuable data. The operator doesn’t need to have deep technical knowledge. All the operator has to do is set a general direction, provide some starting information (such as an employee’s credentials, if available, or the names of a few servers), and leave the agent to work for several hours. Using its loop and skills, the AOF will try various attack paths on its own, piece together what it finds, and decide how to push the intrusion further. In short, it keeps going until it reaches its goal.
+
+What an AI-powered attack looks like from the victim’s perspective
+
+AI tools usually don’t run anywhere in the targeted company’s infrastructure, so the intruder’s activity looks much like a conventional, human-operated attack. External servers launch login attempts, scan accessible assets, bruteforce passwords, and try to exploit known vulnerabilities. Once an attempt succeeds, internal reconnaissance tools run, privileges are escalated, and the rest of the ATT&CK matrix follows. The key difference is the speed and volume of these otherwise ordinary events – plus the autonomous attacker’s persistence.
+
+What makes autonomous hackers dangerous
+
+In most of the reported attacks, AI doesn’t invent fundamentally new intrusion techniques, exploit zero-day vulnerabilities, or write sophisticated malware. Here’s what makes it dangerous:
+
+The high speed of the attacks
+
+The huge volume of security-related events AI can generate, such as login attempts
+
+The range of tactics it can try, its ability to adapt, and its persistence in pursuing a goal
+
+The ability to attack many victims in parallel: AOFs are cheap to run and demand little of their human operators
+
+Depending on how the network is set up and how the agent is configured, multiple stages of an attack can take just minutes. In one incident Kaspersky experts investigated, attackers used the CyberStrikeAI framework to access databases, compromise additional hosts, and harvest credentials — all in under 40 minutes. In the fastest publicly known cases, the initial compromise took just four minutes in one attack, while in another only 12 minutes passed between initial access and data exfiltration.
+
+At that speed, the number of events inevitably climbs. Agents can try hundreds of SQL injection variants or thousands of account logins in parallel, leaving tens if not hundreds of thousands of security events in the logs.
+
+Sometimes sheer quantity becomes quality: by chaining together a long series of minor vulnerabilities and misconfigurations, an agent fully compromises its target. In publicly reported cases, agents pulled access tokens from little-known partner portals and publicly available archived copies of victims’ websites. They also wrote malicious pull requests for tools that victims used internally and had previously released as open source.
+
+An agent can also do things human attackers rarely have the time or patience for: dig through the code of homegrown systems, find a vulnerability in some obscure piece of legacy hardware, or methodically attack abandoned or test servers. Most attacks hit several environments at once – such as a victim’s AWS infrastructure and its office computers.
+
+Even when the victim’s defenses respond well – blocking some attacks and escalating others to a human SOC analyst – the AOF doesn’t stop; it adapts. If one of its tools gets blocked, the agent swaps in a script written around what it already knows about the infrastructure; if defenders block the attacker’s IP addresses, the agent comes back through another proxy. Where human attackers take hours or days to adjust to the defenders’ moves, an agent does it in minutes. If suspicious activity isn’t triaged by a human for several hours, the whole intrusion may be over with the data stolen by then.
+
+With so many attack variations, detection based on static indicators of compromise (IoCs) gets much harder, since an agent can quickly switch scripts, IP addresses, and other tools and resources. Parallelism lets attackers try several strategies against any single organization, and target many companies at once. As a result, time, cost, and attacker attention no longer act as constraints.
+
+When AI attacks fail
+
+Estimates vary, but between 50% and 90% of attacks that use these frameworks fail to achieve their objective. Sometimes the network is protected well enough that the first attempts fail, and the operator decides the tokens would be better spent on a softer target. Sometimes the language model “hallucinates” and reports successes that never happened. Sometimes the agent seems to get results, but they turn out to be useless. In one case, the attacker stole more than 300 certificates, but only three were valid.
+
+What matters is that the agent is almost always noisy and leaves traces that make it easy to spot, such as creating accounts named “pwned”.
+
+How to defend against AOF attacks
+
+Autonomous “AI hackers” raise the bar for security hygiene, and force organizations to rethink incident response. Here are the main points to consider when updating your defenses:
+
+Expose fewer systems to the internet.
+
+Put internal tools, admin consoles, CI/CD, backup and virtualization management systems behind zero-trust network access (ZTNA), or move them to a separate subnet accessible only through a dedicated VPN. Require phishing-resistant MFA for access to these network segments.
+
+Apply the principle of least privilege.
+
+Beyond traditional passwords and employee accounts, apply the principle of least privilege to service accounts, API keys, and machine identities in general. Limit what every account can do, and where they can be used from.
+
+Search for secrets more thoroughly.
+
+Go beyond repositories and container images: search the file systems on employees’ computers, corporate chats, and any other communication channels. Be sure to rotate every secret you find in any of these places.
+
+Limit application permissions.
+
+Assume that all public-facing applications will one day be compromised, and implement segmentation to isolate them all from your identity infrastructure and administration systems. Restrict all applications’ permissions on their host servers and, where possible, block those servers ability to use administrative protocols and services. Examples:
+
+Prevent DBMS accounts from running OS commands or writing files
+
+Prevent web-server and DBMS processes from launching shells
+
+Allow outbound traffic only to approved addresses
+
+Deploy endpoint detection and response (EDR) solutions everywhere – including all servers – and enable automated response.
+
+Automate incident containment with pre-approved playbooks. When correlated, high-confidence alerts fire, isolate hosts and block accounts immediately. When you cut off the attacker’s network access, terminate their sessions and revoke their tokens at the same time.
+
+Respond to incidents and clean up thoroughly.
+
+For every incident, run an in-depth threat hunt and make sure the attacker has been fully evicted. Before reconnecting systems to the network, rotate every secret the attacker could even theoretically have reached, including signing keys, session keys, and application secrets. Find and eliminate the initial access vector, along with any persistence mechanisms established later.
+
+Limit the business functions attackers can access.
+
+This means limiting the rate of API requests, capping the number of recipients, and setting thresholds for bulk data exports, account creation, and privilege changes. Make error messages in business applications less detailed so agents can’t use them to fine-tune their next attempts.
+
+Make wide use of behavioral detection.
+
+Agents give themselves away mainly through anomalous behavior and pace – not specific attack tools. Profile every important account – including its typical sign-in addresses and locations, data volumes, and external data recipients. Use these profiles to build detection rules that flag sign-ins from new sources, spikes in admin activity, mass data reads, and connections to new external services. Correlate identity, cloud service, host and network activity logs so you can investigate the chain of events as a single incident.
+
+Plant decoys (honeypots and honeytokens).
+
+Agents eagerly try any promising credentials and services they find, so decoy-based detection works very well against them.",first-party,1,full
+52a109819881,52a109819881,2026-12-28 20:29 UTC,General Security News,Kaspersky,Kaspersky Blog,AI Security; Mobile Security; Data Security Posture Management,Article,End-to-end encryption and homomorphic encryption for AI chats | Kaspersky official blog,https://www.kaspersky.com/blog/homomorphic-encryption-for-ai-chatbots/58955/,The math behind the encryption guarantees that only the people taking part in a conversation can decrypt it,"People routinely share some of their most personal information with AI – from photos of a rash in a rather private spot to their financial records. It’s easy to see why. Chatting with a bot feels a lot like messaging a virtual personal assistant. The trouble is – it gives you a completely false sense of privacy.
+
+The privacy problem in the age of AI
+
+As we recently explained, you can’t assume that what you tell a chatbot stays between the two of you. Chatbot developers can access your conversations and even have real people read them – solely to improve their models, of course.
+
+Many services let you opt out of having your data used to train AI models, but you often have to change your privacy settings to do so. At some AI companies, prompts automatically flagged as suspicious may go to human moderators for review. AI companies also share users’ conversations with law enforcement upon request, and those conversations can be used as evidence in court.
+
+And it doesn’t stop there. Your prompts and the AI’s replies often pass through far more companies’ systems than you might think. That brings the usual privacy risks. Data can leak, spyware can infect providers’ systems and someone might simply sell your information. These risks are all too real, as two million canaries have shown.
+
+Messaging apps have long used end-to-end encryption to keep chats private. The math behind the encryption guarantees that only the people taking part in a conversation can decrypt it. And even an app’s developers can’t read your messages – assuming, of course, that there’s no spyware on your device.
+
+So why not just do the same thing with cloud-based chatbots and enjoy a little privacy? Well, if it were that simple, we wouldn’t have had to write this post.
+
+Why conventional end-to-end encryption falls short for AI chats
+
+Let’s start with the basics. With end-to-end encryption (E2EE), data is encrypted on the sender’s device, and decrypted only on the recipient’s device. Even if the service’s developers wanted to decrypt the data in transit – they wouldn’t be able to. They simply don’t have the keys. Those stay on the users’ devices.
+
+WhatsApp, Signal, iMessage, and many other messaging apps have used end-to-end encryption for years (just remember that in Telegram, only secret chats are end-to-end encrypted – regular chats aren’t). And there’s more to E2EE than messaging. You can use it to protect all kinds of data – including photos, videos, documents, and even device backups.
+
+That works because a server can store your data, or pass it along without ever needing to know what’s in it.
+
+Things get a bit trickier with a cloud-based AI chatbot. To generate a reply, a conventional AI model needs access to the contents of your prompt. If the chatbot is the recipient in an end-to-end encrypted conversation, the server running it has to decrypt your message. So E2EE alone can’t keep the service provider from reading it.
+
+The tech giants behind cloud-based AI services don’t seem too concerned about this state of affairs. After all, your chats are a gold mine for anyone training the next generation of AI models in pursuit of that elusive superintelligence. Besides, your chats can also help advertisers target you even more precisely.
+
+So we probably shouldn’t hold our breath waiting for Anthropic, OpenAI, or Google to build a completely private AI service. Some independent startups, though, are working on ways to keep your conversations with AI confidential. One is Belgium’s Belfort Labs. In late November 2026, the company unveiled Bel-0, a prototype AI chatbot that uses fully homomorphic encryption (FHE).
+
+How homomorphic encryption works
+
+Homomorphic encryption (HE) is a family of techniques for doing math directly on encrypted data without first decrypting it. That sounds complicated, and there’s certainly plenty of advanced math under the hood. But we’ll do our best to explain the idea in plain English.
+
+The idea dates back to 1978 – long before the current AI boom. That year, three researchers at the Massachusetts Institute of Technology (MIT) – Ronald Rivest, Leonard Adleman, and Michael Dertouzos – published a paper titled On Data Banks and Privacy Homomorphisms. They used the example of a small loan company to illustrate the problem they were trying to solve.
+
+The loan company wants to use an outside data center to store its customers’ records and run calculations on them. But its staff are concerned that the data center’s systems’ programmers might gain access to customers’ personal and financial information.
+
+So the loan company decides to encrypt all the data before sending it to the data center, and decrypt it only at its own offices. This takes care of storage, but now the data center can’t do even the simplest calculations for the loan company, such as working out the average outstanding loan balance.
+
+The MIT researchers proposed using what they called “privacy homomorphisms” to let the data center do the math while keeping the data confidential. In mathematics, a homomorphism is a transformation that preserves certain aspects of the original objects’ mathematical structure.
+
+Let’s try a simple example. You certainly wouldn’t use it to protect data in the 21st century, but it gets the idea across. Suppose we want to add 3 and 4 together. We can go about it in two ways.
+
+Add the numbers directly. We get 3 + 4 = 7.
+
+Raise 2 to the power of each number, giving us 2³ = 8 and 2⁴ = 16. Then multiply the results to get 8 × 16 = 128. Finally, reverse the transformation. What exponent gives us 128 when the base is 2? The answer is 7.
+
+We got the same answer both times. The second time, though, we did the calculation with 8 and 16 – the transformed values of 3 and 4. A transformation that preserves this relationship between mathematical operations is called a homomorphism.
+
+Of course, in everyday life you’d never go to all that trouble just to add two numbers. But what if you wanted someone else to do the calculation without letting them see either the original numbers or the answer? That’s where homomorphisms come in handy.
+
+Now suppose we use a suitable encryption scheme instead of the powers of 2 in our example. We can send the encrypted numbers to someone else’s computer, get an encrypted result back, and decrypt it on our own device. At no point does the other computer have to decrypt the data. That’s the basic idea behind homomorphic encryption.
+
+Back in 1978, the researchers could only outline the concept and suggest a few ways to put it into practice. All their proposed schemes had serious limitations in terms of security and practicality. It would be another 30 years or so before anyone came up with a secure way to perform arbitrary computations on encrypted data.
+
+From homomorphic to fully homomorphic encryption
+
+Let’s start with another definition. Fully homomorphic encryption (FHE) lets you perform any computation on encrypted data without decrypting it. There’s no preset limit on how complex the computation can be. In 2009, American cryptographer Craig Gentry of Stanford University proposed the first such scheme in his paper Fully Homomorphic Encryption Using Ideal Lattices.
+
+Unlike his predecessors at MIT, Gentry found a way to handle computations of virtually any complexity while keeping the data secure. Here, security refers primarily to the cryptographic strength of the scheme. Being able to do math on encrypted data shouldn’t give you a way to recover the original data without the decryption key.
+
+In some of the schemes the MIT researchers proposed in 1978, an attacker who knew the original values of a few encrypted numbers might have been able to use that information to break the entire scheme. The authors themselves acknowledged that some of their designs were vulnerable to such attacks. Gentry, meanwhile, devised a fully homomorphic encryption scheme and proved mathematically that it was secure under certain assumptions.
+
+Gentry based his approach on mathematical structures known as ideal lattices. Don’t worry, dear reader – we’ll spare you the details. Let’s look at another problem with homomorphic encryption that Gentry managed to solve. In schemes like his, the encryption process deliberately introduces what’s known as mathematical noise.
+
+In this context, noise consists of small random values added during encryption to make it harder to recover the original data without the decryption key. As long as the noise doesn’t exceed a certain threshold, the person with the key can still decrypt the data correctly.
+
+The trouble is that noise builds up as you perform calculations on the encrypted data. Once it exceeds the threshold, even someone with the right key can no longer reliably decrypt the result. That put a ceiling on the complexity of calculations involving encrypted data.
+
+Gentry’s solution to this buildup of noise was a technique called bootstrapping. This lets you periodically reduce the noise without revealing the underlying data. When the noise approaches the threshold, bootstrapping gives you a new ciphertext containing the same data but less noise. You can then carry on with the calculation, repeating the process as often as necessary.
+
+The big drawback of fully homomorphic encryption is the sheer computing power it takes. Even basic arithmetic is far more demanding when the numbers are encrypted. Periodic bootstrapping adds to the workload. That’s why, for years, FHE saw very little practical use despite its obvious privacy benefits.
+
+And so we mere mortals were happily spared the finer points of all that math and cryptography. Then along came AI.
+
+Meet Bel-0, a chatbot powered by fully homomorphic encryption
+
+In late November 2026, Belgian startup Belfort Labs unveiled Bel-0, a prototype cloud-based AI chatbot that uses fully homomorphic encryption. The developers didn’t train their own language model from scratch. They adapted Llama 3.1 8B Instruct – an open-weight model from Meta, to work with homomorphically encrypted data. They pulled this off without changing the model’s architecture or training it any further.
+
+Here’s how Bel-0 works. You type a prompt, and your device encrypts it before sending it to the AI model in the cloud. The model receives your prompt as ciphertext, processes it, and sends back a reply that’s also encrypted. Only when the reply reaches your device does it get decrypted. That’s the magic of it. You get a perfectly ordinary answer from the chatbot, yet the model has only ever seen your prompt in encrypted form.
+
+With homomorphic encryption, calculating with encrypted data and then decrypting the result gives you the same answer as calculating with the original data. Source
+
+Ideally, this would prevent the model’s developers, the cloud service provider, and any would-be eavesdroppers from reading your chats. If the secret key stays on your device, anyone who intercepts your messages would have to break the encryption itself to read them without the key. That’s practically impossible with today’s computing power.
+
+The cloud service can still see your IP address, the size of your request, and the time you sent it. And if you have spyware or stalkerware on your device, someone could read your messages before they’re even encrypted. So make sure you have reliable protection for all your devices.
+
+Why it’s too early to celebrate – Bel-0 in practice
+
+If you’ve stuck with us this far, the rosy picture we’ve painted might have you thinking that a few brilliant minds in Belgium have cracked the AI privacy problem. As usual, there’s a catch. In fact, Bel-0 has several serious drawbacks.
+
+For starters, generating a reply with Bel-0 takes 52 times as long as it does with the same model working on unencrypted data. In tests, Bel-0 generated 1.7 tokens per second, compared with 89 for the same model running on a local server without encryption. A 100-token reply took Bel-0 about a minute. If you’re used to the speed of today’s chatbots, waiting that long for every reply could become tiresome.
+
+Bel-0 is also considerably “dumber” than its less private counterparts. That’s largely because its developers chose a relatively small model – c with eight billion parameters. Leading language models have hundreds of billions.
+
+Finally, the bot has no memory of what’s already been said. Ask a follow-up question and you’re starting the conversation from scratch.
+
+These problems might all sound solvable. After all, Rome wasn’t built in a day, and look how far ChatGPT and Claude have come in just a few years. But Bel-0 has a much bigger problem – the cost of generating replies. The developers estimate that even at its most efficient, Bel-0 can generate only about 2,800 tokens for one U.S. dollar. Without encryption, the same model can generate 5.6 million tokens for that dollar. That makes generating a reply with fully homomorphic encryption 2,000 times as expensive!
+
+With fully homomorphic encryption, Bel-0 generates tokens at just 1/52 of the peak speed of the same model running locally without encryption. Generating a reply costs 2,000 times as much. Source
+
+Even without fully homomorphic encryption, the AI industry is still a long way from breaking even. The Is AI Profitable Yet? project estimated that by December 2026, the biggest players across the wider AI industry had spent a combined US$2.4 trillion, and brought in only US$1.5 trillion in revenue. Almost half of that revenue went to NVIDIA.
+
+There’s one more wrinkle. The Bel-0 prototype – which the developers made available to the public for just three days – worked a little differently from the chatbot they envision for the future. Everyone who tried it used the same encryption key, generated by Belfort Labs itself. That meant the developers could decrypt a message, and so could anyone else who got hold of an encrypted copy. That’s why the team behind Bel-0 advised users to keep confidential information out of their chats.
+
+Waiting for private AI
+
+So where does all this leave us? Truly private AI still seems a long way off. In the meantime, these posts can help you use AI safely and protect your privacy.
+
+How to improve your resume with AI without exposing your data
+
+How to configure DeepSeek’s privacy settings and run it locally
+
+Privacy settings in ChatGPT
+
+How to use ChatGPT, Gemini, DeepSeek and other AI tools securely
+
+How to turn off AI on your computer and smartphone
+
+Even so, the Belfort Labs prototype is an impressive achievement in both artificial intelligence and applied cryptography. It may be years before the technology goes mainstream, but the developers of Bel-0 have shown that using AI in the cloud doesn’t have to mean giving up your privacy.",first-party,1,full
 76160308f15e,76160308f15e,2026-12-28 11:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Network Security; Endpoint Security; Server & Workload Protection,Article,What happens after infection? A look at common C2 communication methods,https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/,"Here’s what that looks like in the Kaspersky Anti Targeted Attack (KATA) interface: Reverse connection detection in KATA Attack examples As noted earlier, attackers commonly use...","Introduction
 
 A command-and-control (C2) server is a key part of almost every attack. It lets attackers communicate with the malware, advance the attack, and control the infected host. Attackers use a range of techniques to make C2 traffic harder to detect. In this article, we look at how C2 servers and infected endpoints communicate, from the most common methods to rare and unusual ones. We also give examples of tools that implement each method and show how those methods are used in real-world attacks.
@@ -300,6 +557,43 @@ The line between malicious and legitimate activity is blurring. When attackers s
 Security professionals therefore need to move beyond perimeter defenses to deeper behavioral analysis. To detect modern C2 channels, you need to watch for behavioral anomalies, analyze encrypted traffic with TLS inspection, monitor DNS queries, and flag unusual communication between internal hosts.
 
 Understanding how each of these methods works is the first and most important step toward effective detection and response. It helps security teams build a sound defense strategy and respond to incidents promptly.",first-party,1,full
+4c13115bcff2,4c13115bcff2,2026-12-24 10:53 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Kaspersky Blog,Endpoint Security,Article,How to protect school and college students’ laptops from viruses and scams | Kaspersky official blog,https://www.kaspersky.com/blog/kaspersky-windows-arm-device-protection/58944/,"To detect malware and prevent attacks, they need to interact much more closely with the operating system","It’s hard to imagine studying today without a computer or tablet. Schoolchildren do their homework on them, college students write term papers, and both use them to look up information on the internet, watch educational videos and communicate with classmates and teachers. There’s no need to buy a powerful laptop just for these tasks – a lightweight, affordable device is often all you need.
+
+Many such devices use ARM processors, which are highly energy-efficient. However, many antivirus solutions don’t support this architecture, so finding reliable protection can be tricky. Fortunately, our security solutions can now protect Windows 11 devices with ARM64 processors, including Qualcomm Snapdragon-powered laptops.
+
+What are ARM processors, and why don’t all antivirus solutions work with them?
+
+is a processor architecture used by Qualcomm, MediaTek, Nvidia and other chipmakers. One of ARM’s main features is its high energy efficiency. Processors based on this architecture can deliver good performance while consuming relatively little power. That’s why ARM has become widely used in smartphones and tablets, where long battery life is particularly important.
+
+Today, these processors are increasingly common in laptops, including models designed for studying. Thanks to their low power consumption, the devices can run for a long time on battery power and are often lightweight and compact. The laptop or tablet your child uses for schoolwork may well have an ARM processor.
+
+It’s important to understand that the processor architecture determines which instructions a processor can execute and how it interacts with software. Simply put, it’s a kind of language that programs use to communicate with the processor. Different architectures use different instruction sets, so you can’t just take a program designed for one architecture and run it on another.
+
+Windows was traditionally designed to run on processors in the x86 family, including their 64-bit variant, x64, and only relatively recently began supporting ARM. To run programs written for x86 and x64 on ARM processors, Windows 11 uses a mechanism known as emulation. In very simplified terms, it’s like simultaneous interpretation from one processor language into another.
+
+However, emulation doesn’t solve compatibility problems for all antivirus components. The reason is that security solutions work somewhat differently from ordinary applications. To detect malware and prevent attacks, they need to interact much more closely with the operating system. To do so, they use specialized components, including low-level drivers that can’t run through emulation – they need to support the ARM64 architecture natively.
+
+That’s why developers of security solutions can’t rely solely on an interpreter (the emulator) and need to master the new language themselves – in other words, carefully adapt their protection to the new processor architecture. Our security solutions have undergone this adaptation and can now protect Windows 11 laptops with ARM processors. For more details about how they work and their limitations, see our online help.
+
+From malicious textbooks to fake scholarships – the cyberthreats school and college students face
+
+Educational institutions have long been targets for cybercriminals – cyberattacks sometimes even force schools and universities to cancel classes. In February 2026, for example, Sapienza University of Rome fell victim to a ransomware attack that left its internal systems inaccessible for three days. And this is far from an isolated incident: according to UK government data published in 2025, 60% of secondary schools, 85% of colleges and 91% of universities experienced cyber incidents.
+
+However, school and college students face cyberthreats outside their educational institutions too. Our recent survey found that nearly 60% of respondents who studied fully or partly online had encountered cyberthreats. Suspicious messages and links were the most common – and that’s often how phishing attacks begin. For example, attackers may email students offering help with securing scholarships and grants. As the US Federal Trade Commission warns, scammers often tell potential victims that they’ve already been selected for a scholarship, but that they must first pay a registration fee or provide their bank details to receive the money. Instead of receiving the promised scholarship, students risk losing their own money.
+
+Another popular pretext for scam emails is tuition fees. In September 2025, for example, Toronto police warned of a scam campaign targeting students at a local university. The scammers impersonated the university in emails claiming that students owed outstanding tuition fees. They threatened that unless the students paid immediately, they would lose access to university services. To settle the fictitious debt, the scammers instructed students to transfer money through a payment service using the email address specified in the message.
+
+Cybercriminals also frequently distribute malware disguised as textbooks and research papers that students download from the internet. Some malicious programs disguise themselves as Word or PDF documents, or even include genuine educational content to avoid raising suspicion, while secretly downloading a malicious payload onto the device – a cryptocurrency miner, for example.
+
+Studying is already stressful enough, and an encounter with cybercriminals can add to that stress and directly affect academic performance. Fortunately, you can protect both your children and their devices from many such threats. We’ll explain how in the next section.
+
+How to protect school and college students from cyberthreats
+
+As artificial intelligence (AI) becomes more widespread, these scams are getting more sophisticated. AI enables cybercriminals to create convincing emails, fake voices and images, and tailor messages to individual victims. This makes it difficult to spot scams even for tech-savvy school and college students.
+
+Kaspersky Premium can help protect young users from a wide range of cyberthreats. The AI-powered Scam Protection feature helps identify scams, including those created using AI. In addition, our security solution detects fraudulent and phishing emails, checks downloaded files for malicious code and prevents users from visiting suspicious websites.
+
+And with the addition of ARM64 support, Kaspersky protection technologies are now available on compatible Windows laptops based on this architecture that school and college students use for studying.",first-party,1,full
 ffd4e2b02451,ffd4e2b02451,2026-12-24 08:00 UTC,Vulnerabilities & Patching,Kaspersky,Securelist (Kaspersky),Vulnerability Management,Article,Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM,https://securelist.com/operation-system-vulnerability-management/122477/,"When additional steps were mandatory, we had to manually implement a specific check for the vulnerability to make detection more comprehensive and accurate","In vulnerability management, you want the most complete software inventory you can get for the system. Different types of software, however, may call for different approaches to detection logic. In this article, we’ll focus on operating systems. The operating system is the foundation of a host’s software stack, so it’s the logical place to start.
 
 At first glance, finding vulnerabilities in an operating system and its components looks almost trivial. For each vulnerability (or group of vulnerabilities covered by a single advisory), you need to:
@@ -762,6 +1056,172 @@ Given the unconventional nature of our experiment, training time isn’t that cr
 Conclusion
 
 It’s easy to see why the fruit fly connectome got so much attention: it’s not every day that you get to run a computational model of a fly’s brain to play DOOM instead of chasing the fly around the kitchen with a dishcloth. But the results aren’t ready for production yet – specialized tasks still call for purpose-built methods. To protect against email-borne vishing lures, we recommend an effective email security solution like Kaspersky Security for Mail Server – instead of a fruit fly brain.",first-party,1,full
+4ee30cdc0a5c,0e1a3529a7e6,2026-12-21 17:45 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Kaspersky Blog,Mobile Security; Identity Security Posture Management; Endpoint Security,Article,Coruna and DarkSword hijack Instagram and Telegram accounts | Kaspersky official blog,https://www.kaspersky.com/blog/coruna-darksword-iphone-social-media-hijacking/58927/,"To break into an iPhone, attackers exploit bugs in WebKit – Apple’s browser engine for displaying webpages","This spring, we wrote about two particularly nasty pieces of iOS malware – Coruna and DarkSword – sophisticated cyberespionage tools apparently built for intelligence agencies. Both eventually fell into the hands of ordinary cybercriminals, who put them to far more mundane uses – stealing cryptocurrency, for one.
+
+Now there’s a twist: experts from Kaspersky’s Global Research and Analysis Team (GReAT) have uncovered another campaign targeting everyday users – this time, using both exploit kits. And it’s not just crypto wallets the criminals are after: they’re also targeting Telegram and Instagram accounts. Here’s how the malware gets onto iPhones and what you can do to protect yours.
+
+How Coruna and DarkSword get onto iPhones
+
+Attackers don’t need to talk you into installing anything or granting permissions to infect your iPhone with Coruna or DarkSword. All they need is for a webpage containing malicious code to load on your device. You may not even have to tap a link.
+
+To break into an iPhone, attackers exploit bugs in WebKit – Apple’s browser engine for displaying webpages. But hacking the browser isn’t enough. iOS has built-in safeguards that stop the browser from reading your conversations in messaging apps or accessing your crypto wallets, for example. So the attackers exploit several more vulnerabilities to get around the system’s restrictions one by one. This allows spyware to run on the iPhone and access your data.
+
+Here’s the catch: WebKit isn’t just used in Safari. All sorts of apps use it to display webpages. So you don’t even have to open a browser for your iPhone to get infected.
+
+It looks like that’s exactly what our experts encountered in the new campaign. They spotted exploits being launched right from the Instagram app. We don’t yet know how users ended up on the malicious webpages – the attackers may have been spreading links on social media or in ads.
+
+What Coruna and DarkSword are after: crypto, accounts and more
+
+Perhaps the most interesting thing about the new campaign is that the attackers are now after Telegram and Instagram accounts, too. Our experts confirmed cases of account hijacking on both services. What can criminals do with a stolen account? Send spam, for example, or trick the victim’s friends and family into sending money. They can also use hijacked accounts to spread links to malicious websites, infecting more and more iPhones in the process.
+
+Stealing cryptocurrency still seems to be the attackers’ main goal, though. In particular, they’re after data from these crypto wallets:
+
+Coinbase Wallet;
+
+MetaMask;
+
+imToken;
+
+TokenPocket;
+
+TronLink;
+
+Trust Wallet.
+
+But remember: Coruna and DarkSword were originally designed for spying. They can scoop up all sorts of data: photos and screenshots, files, clipboard contents, audio recordings, information about the device and the apps installed on it, and much, much more. Attackers can even get their hands on the contents of Keychain – Apple’s password vault. With DarkSword, they can remotely choose exactly which data from the app to decrypt and send to their server.
+
+How to protect your iPhone from Coruna and DarkSword
+
+Coruna targets iPhones running vulnerable versions of iOS 13–17. DarkSword can compromise devices running iOS 18, too. And before you write off iOS 18 as ancient history, remember that Apple changed its version numbering last year, jumping straight from iOS 18 to iOS 26 (the latest version at the time of publication is iOS 27).
+
+Both pieces of spyware run in the smartphone’s memory (RAM) and disappear when you restart the phone. But be honest: how often do you restart your devices, especially just as a precaution? That gives attackers not just hours but days or even weeks to steal your money and data.
+
+If you’ve been putting off that iOS update, now’s the time to install it. What else can you do?
+
+Restart your devices regularly. Many iOS spyware programs, including Coruna and DarkSword, don’t embed themselves in the system: they run only in the device’s RAM. Restart your phone and they stop running. We recommend doing this at least once a day – to give attackers far less time to collect your data.
+
+Don’t put off iOS updates. Apple has already patched the vulnerabilities Coruna and DarkSword exploit. But researchers and attackers keep finding new security holes in iOS.
+
+Don’t click unfamiliar links or ads on social media. The average user can’t tell a malicious site from a safe one. That’s why it’s important to use a security solution that will stop you from visiting suspicious websites before it’s too late.
+
+Turn on “Lockdown Mode” if you’re at higher risk (for example, if you run a large company or hold substantial amounts of cryptocurrency). It does limit some iPhone features, but makes sophisticated cyberattacks harder to pull off.
+
+Check your account security. Think your iPhone may have been hacked? Check your active sessions on Telegram and Instagram, end any suspicious sessions and turn on two-factor authentication (after updating iOS, of course). If you hold cryptocurrency, set up new crypto wallets on an uninfected device and transfer your crypto assets to them as soon as possible. Keep your passwords, two-factor authentication codes and other sensitive data in a securely encrypted password manager.
+
+The myth that Apple devices are invulnerable lives on – even though cybercriminals keep proving otherwise. To learn more about how attackers target Apple users and how to protect your devices, check out our other posts:
+
+The iPhone — invincible no more: a look at DarkSword and Coruna
+
+Predator vs. iPhone: the art of invisible surveillance
+
+CrashStealer: notarized malware for macOS
+
+SparkCat trojan stealer infiltrates App Store and Google Play, steals data from photos
+
+Your cat pics are at risk: the threat posed by the new SparkKitty Trojan
+
+ClickFix on macOS: how Apple users are being scammed
+
+Banshee: A stealer targeting macOS users",first-party,4,full
+c4157e960744,c4157e960744,2026-12-18 17:37 UTC,General Security News,Kaspersky,Kaspersky Blog,Identity Security Posture Management; Data Security Posture Management; Mobile Security,Article,What to do if you forgot your password | Kaspersky official blog,https://www.kaspersky.com/blog/what-to-do-if-you-forgot-password/58918/,Try to recall not only the password you’ve forgotten but also its possible variations,"Picture this: you go to a website, enter your login credentials and… get an “Incorrect password” message. You try again. And again. You try to remember what password you might have used a few years ago and run through your favorite combinations – but nothing works.
+
+Sound familiar? In this article, we look at what you can do if you’ve forgotten your password – and how to make sure you never have to memorize passwords again.
+
+Write down all the passwords you use
+
+Start with the obvious: try to remember what password you used for this and other websites. Our research shows that most users use the same passwords for years – sometimes with minor variations, such as a date or special character at the end.
+
+Try to recall not only the password you’ve forgotten but also its possible variations. You probably won’t be able to keep trying indefinitely: many services limit the number of login attempts, and your account may be temporarily locked.
+
+And most importantly: don’t try out passwords in a text file, a notes app or a messaging app – do it on paper or in an encrypted password manager instead. If your device was previously infected with malware, a document or message can be intercepted in a matter of seconds. Attackers may even be able to spy on what you type and what’s on your screen.
+
+Check saved passwords in your browser and on your smartphone
+
+If you’ve previously logged in to the account on a computer or smartphone, there’s a chance your password was saved in your browser or built-in password manager.
+
+Where to find passwords in your browser
+
+Start with the browser you normally use. Open its settings and look for the section dedicated to passwords or autofill:
+
+Chrome: Settings → Autofill and passwords → Google Password Manager → Passwords.
+
+Safari: Settings → Passwords.
+
+Microsoft Edge: Settings → Passwords and autofill → Microsoft Password Manager.
+
+Firefox: Menu → Settings → Passwords and autofill → Manage saved passwords.
+
+Where to find passwords on your smartphone
+
+iPhone: Settings → Passwords or in the Passwords app.
+
+Android: Settings → Google services → Manage your Google Account → Security → Password Manager.
+
+In the settings of your mobile browsers.
+
+Check whether you’re still logged in to your account on another device
+
+Check your phone, tablet, home computer, any other devices you use and a second browser. If you find an active session for the account in question, follow these steps:
+
+Check that your recovery email address and phone number are up to date;
+
+Enable two-factor authentication – ideally using one-time access codes that refresh every 30 seconds in a password manager;
+
+Check the list of active sessions for any unfamiliar devices. If you spot a suspicious session (from a device you don’t own or an unusual location), be sure to end it;
+
+Change your password to a strong and unique one.
+
+How to create strong passwords without having to memorize them
+
+If you’re tempted to come up with yet another password like “Mothers_maiden_name123!”, we have some bad news for you: passwords like this can be cracked almost instantly.
+
+For a password to really protect your account, it needs to be:
+
+Strong: it should contain at least 16 different characters (upper- and lowercase letters, digits and special characters) or consist of a sequence of five to seven unrelated words;
+
+Unique: it should be used on just one website. All kinds of services experience data breaches regularly, and if a password you use on multiple websites is exposed in one of them, attackers can gain access to several of your accounts at once. To illustrate the point: so far in 2026, the Have I Been Pwned project has recorded more than 100 data breaches. Just one breach can contain millions, or even tens of millions, of records with user data.
+
+Of course, remembering dozens of strong passwords for different services is an impossible task for anyone, so we recommend leaving it to an encrypted password manager, which automatically generates strong passwords and checks whether your data has been exposed in breaches.
+
+You’ll then only need to remember one password to access your secure vault. You can also use it to store confidential documents, contacts, addresses and bank card details.
+
+In the encrypted Kaspersky Password Manager, you can store bank cards, credentials, addresses, photos and notes, as well as create folders for your files
+
+We also strongly advise you to break the habit of trusting your browser with your passwords and bank card details. Browser data is a juicy target for stealers – malicious programs that steal users’ confidential data. Once on a device, stealers extract saved usernames and passwords, autofill data and cookies from the browser, and hijack active sessions. You can easily import your passwords from browsers into Kaspersky Password Manager – while Kaspersky Premium will protect you against stealers and other malware.
+
+Passkeys – for advanced users
+
+If you’re tired of passwords, you can switch to passkeys. Unlike passwords, passkeys don’t need to be devised, memorized or typed in – and you can’t brute-force them or accidentally make them too weak. When you create a passkey for an account, a pair of cryptographic keys is generated: the public one is sent to the service, while the private one stays on your device. The next time you sign in, the service sends a challenge that’s automatically answered using the private key.
+
+What’s more, the private key never leaves your device, meaning that even in the event of a data breach, attackers won’t get the information they need to log in to your account.
+
+Many major services and apps already support passkeys. To make it easier to use them across different devices, Kaspersky Password Manager lets you store both passwords and passkeys in one secure vault and synchronize them across Windows, macOS, Android and iOS.
+
+Try to recover access to your account
+
+If none of the previous methods worked, your remaining option is to try to reset your password and regain access via email, your phone number or backup codes.
+
+Some websites also let you contact customer support and fill out a special form to regain access to your account. For example, if you’re trying to get into your email account, you’ll need to answer detailed questions about who you emailed most often, what folders you created, what passwords you used before and so on.
+
+How to avoid losing access to your accounts in the future
+
+Generate and store all your passwords in an encrypted password manager;
+
+Enable two-factor authentication – that way, a password alone won’t be enough to log in to your account, even if it falls into the wrong hands;
+
+Use reliable protection against fake websites and malware that steals files from devices and data from browsers.
+
+More reading on account and password security:
+
+Cracked in under a minute: (nearly) every other password
+
+Post-breakup digital hygiene: what to check and shut down
+
+Subscription security: how to protect your account, your wallet… and your sanity
+
+Your Telegram account can be stolen without a password or verification code
+
+What is multi-factor authentication?",first-party,1,full
 6b99cd2ff24d,6b99cd2ff24d,2026-12-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Endpoint Security,Article,A new Rekoobe variant seen in the wild,https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/,"This is a clever approach: since banner grabbing or service detection on the malware’s listening port returns no results, because the artifact never sends data first and only...","Introduction
 
 During a recent incident response engagement, we at Kaspersky GERT spotted an interesting ELF (Executable and Linkable Format) artifact on a Linux system. Our analysis indicates that this malware is a new variant of Rekoobe, a Linux malware family based on the open-source backdoor Tiny SHell. The artifact waits for an attacker to connect on a port specified in its static configuration, allowing them to interact with the system via a shell, and to upload files to and download files from the compromised machine.
@@ -1444,6 +1904,57 @@ The percentage of ICS computers on which threats from network folders were block
 Over the quarter, the percentage of ICS computers on which threats from network folders were blocked increased most in East Asia (by 0.006 pp – to 0.116%). This region has traditionally led these rankings by a wide margin over other regions. Among the selected industries in the region, the highest rate of threats from network folders was in the manufacturing industry (0.258%).
 
 For more information on industrial threats, see the full version of the report.",first-party,1,full
+aac4aad75168,aac4aad75168,2026-12-17 10:52 UTC,General Security News,Kaspersky,Kaspersky Blog,Phishing Simulations; Email and Collaboration Security; Endpoint Security; Identity Security Posture Management,Article,How a culture of security awareness saves businesses money | Kaspersky official blog,https://www.kaspersky.com/blog/security-awareness-saves-money/58913/,Attackers don’t need to break through every defense — it’s enough to find one weak behavioral link and exploit that,"The FaceStealer hacking campaign, which came to light in November, netted the attackers US$400 million in cryptocurrency. Under various pretexts, the attackers invited people to video conferences and secretly recorded them. Next, on behalf of an initial victim, they invited one of the latter’s colleagues or acquaintances. That colleague/acquaintance (who was the real target) was shown the earlier recording — altered with deepfake technology to suit the attackers’ needs. At some point, the hackers claimed there was some technical problem and asked the target to click a link that supposedly contained a fix. A link from someone you know well — who’s on a video call with you at that very moment — hardly looks suspicious. In reality, the “update” file infected the victim’s computer with malware, which stole cryptocurrency-wallet data and credentials for videoconferencing accounts. As a result, the target’s account and identity became yet another tool in the scammers’ arsenal.
+
+FaceStealer mainly targeted individuals in the cryptocurrency and Web3 sectors, as well as open-source software developers. But the attackers could just as easily have scammed employees of large organizations. No matter how much businesses increase their investment in security technology, people’s behavior patterns barely change at the organizational level. In this post, we explain why this happens, and how to build a culture of security awareness: from diagnosing gaps to continuous improvement that makes secure behavior the default.
+
+Why security is often illusory
+
+Among the foundations of cyber-resilience is a category known as people and culture. But to strengthen security effectively in this area, it’s necessary to break the category down into several dimensions: employee behavior, management’s stance on security, how deeply security is integrated into processes, and technological readiness. Otherwise, it’s tempting to judge results by a single metric — most likely the best-looking one. As a result, it’s nearly impossible to see the big picture.
+
+A manager may be very alert to phishing emails, but that doesn’t mean the company has a strong cyberculture, since, at the same time, an employee might be uploading files with confidential data to a personal cloud account to finish some work at home. The same logic applies to an attack on the organization as a whole. Attackers don’t need to break through every defense — it’s enough to find one weak behavioral link and exploit that. That’s why the maturity of a cyberculture depends on the weakest element in the system rather than on the average level. And the best way to start reducing human risk is by diagnosing the company’s weak spots.
+
+How to build a culture of security awareness
+
+Many companies mistakenly equate security awareness with having employees complete a training course. An employee clicks through a set of slides, answers test questions, gets a Completed status — and then everything goes on as before. This model merely imitates compliance: employees know which answer to choose on a test, but in a real inbox, a carefully forged “urgent request from the CEO” still makes them lower their guard. Truly secure behavior only takes hold once it becomes second nature. There are five steps to get there.
+
+Step 1. Identify needs
+
+Those responsible for staff training often buy a random security course and then report that employees have completed it. But before sending out any training content, it’s vital to determine which of the organization’s needs it should address. In particular, it’s important to understand which employees are most at risk, which behaviors to correct first, and how to make the changes feel as natural as possible.
+
+Step 2. Set goals
+
+Goals should be measurable and tied to business outcomes. Here are some example goals:
+
+“The share of employees who fall for simulated phishing campaigns of varying complexity should not exceed 5%”
+
+“More than 50% of employees regularly use the Report Phishing plug-in to alert the security team to suspicious emails”
+
+Step 3. Implement changes
+
+At this stage, it’s important to remember that employee training doesn’t work in a vacuum. The best results come from companies that pair it with other measures for building a cyberculture.
+
+Build interest in security. Internal updates, newsletters, and meetings with management will all help employees think more often about the security of their own data and the company’s systems. For example, workshops on information security risks can be held, and stories on the internal portal about the most security-aware employees can be published along with case studies of successfully prevented incidents.
+
+Integrate secure behavior into workflows. Security checklists built into project kickoff, procurement, and release processes help blend security into daily work, as do clear instructions in visible places (“What to do if you lose your phone”, “Who to call about a suspicious email”), and a password manager set up for every employee. For new hires, we recommend going beyond a formal sign-off on security policies, and giving them a briefing and a basic security awareness course right away. What’s also needed are clear instructions explaining which corporate tools employees can use for work and communication.
+
+Raise awareness. A good quality training program comes in handy here, with lessons, tests, interactive formats, and regular simulations of real-life attack scenarios. It’s also worth coordinating training with HR or learning and development: they understand employees’ attitudes and ways of thinking and can help make the process more effective.
+
+It’s important to build a single ecosystem where every element reinforces the others, so that secure behavior eventually becomes a habit and employees are motivated to think about whether their actions could harm the company.
+
+Step 4. Evaluate results
+
+Pull together all the metrics, feedback, incident statistics, and ROI data in one place to see how to improve the program. Analyze not only process metrics (how many employees completed the course, how many tests were passed), but also behavioral ones: whether the share of suspicious email reports has changed, whether policy violations have become less frequent, and whether the number of human-factor incidents has gone down. These are the metrics that show whether the organization is moving toward its target level of cyberculture.
+
+Step 5. Improve
+
+It’s important to regularly review metrics, update content, and adjust the strategy. That’s not because earlier approaches were wrong: attackers’ methods, employees’ ways of working, and the makeup of the organization all keep changing. Training content that was effective three years ago may be out of touch with real work scenarios today.
+
+Why all this matters
+
+The ultimate goal of security awareness culture is to enable employees to instinctively sense that something is off when a new attack vector appears, and to know how to report the threat and whom to contact without waiting for an email announcement from the security team. This takes time, patience, and leadership’s willingness to redefine security from a compliance burden to the company’s standard way of operating.
+
+If the results of the last security training were nothing more than completion percentages, it’s time to rethink your approach. Start by diagnosing behavioral gaps with the free trial of the Kaspersky Automated Security Awareness Platform. The platform also includes a Cybersecurity Culture module, which offers a structured self-assessment tool and a detailed methodology for building such a culture in a company.",first-party,1,full
 57d1a867930a,57d1a867930a,2026-12-16 08:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),AI Security; Endpoint Security; Threat Intelligence; Code Security,Article,Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution,https://securelist.com/python-pickle-exploitation/122317/,"First, pickle is part of Python’s standard library, so developers don’t need to add third-party dependencies, and integrating it into any project is straightforward","The pickle serialization format is popular with Python developers for good reason. First, pickle is part of Python’s standard library, so developers don’t need to add third-party dependencies, and integrating it into any project is straightforward. It can also serialize virtually any object in a Python application: from simple numbers and strings to complex custom classes, abstract syntax trees, and graphs. That versatility makes pickle useful for quickly saving intermediate results, caching data, and sharing state across processes and machines.
 
 Under the hood, pickle uses a stack machine. It writes a sequence of instructions, or operations, to a file. During deserialization, those instructions are executed to reconstruct the original objects in memory. Each instruction specifies an action, such as creating an object, setting a reference, or calling a method. This lets pickle rebuild even Python’s most exotic dynamic constructs without an explicit data schema.
@@ -1643,6 +2154,121 @@ ED16139DACE781005041578AE0D760EF http[:]//5.78.73.122:81/private/bins.sh 0577DC6
 Downloading a Python-based second stage
 
 F874AA1036DFE0CF6D9968E11943B012 https[:]//eozlys11waso3oz.m.pipedream.net 07B9E2B8BE3BD690683EF0647C3B2034 https[:]//tog.re/shuuush 024165B73797E5231A8802BB3CB96175 http[:]//xj39k2update.pythonanywhere.com/a08d2hd8a2ha8dha22h8a0dda0dja02nmdai 46D511A60A1877E1A26684338CF6A3D1 https[:]//pastebin.com/raw/sVvZph7V",first-party,1,full
+0707cb3c4200,0707cb3c4200,2026-12-15 15:46 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Kaspersky Blog,Identity Security Posture Management; Mobile Security,Article,How to hack a car with just its license plate number | Kaspersky official blog,https://www.kaspersky.com/blog/remote-car-access-through-hacked-automaker-infrastructure/58896/,"In the first attack, Sam and Shubham gained unauthorized access to car owners’ accounts in a mobile app and could remotely control certain vehicle functions, including unlocking...","This November, cybersecurity researchers Sam Curry and Shubham Shah published two joint studies (1, 2) documenting how they hacked the remote-control systems used by two unnamed car brands. Curry’s blog post described attacks on the infrastructure serving North American users, while Shah covered the compromise of the Australian infrastructure.
+
+The attacks described by the researchers worked in similar ways, with a few technical differences. In the first attack, Sam and Shubham gained unauthorized access to car owners’ accounts in a mobile app and could remotely control certain vehicle functions, including unlocking the doors and starting the engine. In the second, they could do the same without using the app at all – and with nothing more than the target car’s license plate number to go on.
+
+In this post, we’ll explain how remote vehicle control works, what vulnerabilities the researchers found in the process and what this all means for drivers.
+
+How remote control works in the car apps the researchers studied
+
+Nearly every automaker now has its own mobile app with a fairly extensive set of features. The apps studied by Sam Curry and Shubham Shah, for example, let owners check a car’s state, track its location, see the fuel level or battery charge, find out about faults and, most importantly, remotely lock and unlock the doors, start the engine or activate the lights and horn. The exact features available vary by country, vehicle model and the user’s subscription.
+
+As Sam Curry and Shubham Shah demonstrated, these apps open up new possibilities for more than just car owners. When hacking the US and Australian infrastructure, the researchers began by studying how user authentication works in the apps. We’ll follow their lead and outline the process – it’s hard to understand what happened without that background.
+
+Imagine you install and open your carmaker’s app. A screen asks you to enter your credentials – your username and password. Once you’ve done that, the app and its supporting systems take over. First, the app needs to find your account in the system. Second, it needs to confirm that you’re entitled to access it. To do this, it sends the credentials you entered to the company’s server.
+
+The automaker’s systems studied by Sam Curry and Shubham Shah relied on a commercial software platform called ForgeRock for these checks. Used by many organizations around the world, ForgeRock manages digital identities and access to online services. It lets companies store and process user account data, verify users’ identities when they log in and control access to company services.
+
+ForgeRock uses two separate components to manage accounts and authenticate users: Access Management (AM) and Identity Management (IDM). AM verifies a user’s identity when they log in to the app. IDM stores and updates user information, including email addresses and the data needed for authentication. AM consults this information when verifying the user.
+
+Now, back to logging in to the carmaker’s app. Once the app sends the username and password to the server, ForgeRock AM checks them against the data stored in IDM. In other words, it compares the submitted credentials with the information in the system. If necessary, the platform may also ask the user for additional verification, such as a one-time code sent by email.
+
+If the user passes all the checks, AM creates a user session and gives the app a session token – digital confirmation that the login was successful. In practice, the car owner is now logged in to their account in the app.
+
+But that’s not the end of the process: work continues “under the hood”. The session token confirms that the user has successfully logged in to their account, but it doesn’t, on its own, give the app access to the car’s remote-control functions. To get that access, the app sends ForgeRock another request using the session it has already established. ForgeRock checks the session and issues an authorization code to the app.
+
+The app then exchanges this code for several tokens, including an access token. With these tokens, it can request a list of the vehicles linked to the account, information about their state and details of the available functions. Only then can the owner use all those handy features – say, tap a button to unlock the car’s doors remotely.
+
+The app sends a request for the action to the automaker’s server along with the access token. The server can then check the user’s permissions and send the appropriate command to the car itself. Naturally, this whole sequence happens automatically, very quickly and without asking the owner for any further input.
+
+Next, we’ll look at the vulnerabilities the researchers found and how they exploited them.
+
+How the researchers gained access to the US car apps
+
+The techniques Curry and Shah used to compromise the Australian and US infrastructure differ slightly. In this section, we’ll look at the approach that gave the researchers access to the US systems.
+
+They took a close look at how car owners log in to the apps and decided to focus on ForgeRock. To do so, they examined the platform’s internet-facing interfaces.
+
+Direct requests to ForgeRock’s administrative interfaces were blocked by a web application firewall (WAF). But the researchers found a way around it. They discovered that special characters and certain changes to the URL structure could make the WAF let a request through, while the server would still correctly recognize it as a request to a ForgeRock administrative interface.
+
+The interface, of course, required a username and password before they could go any further. Without overthinking it, Curry and Shah tried the default credentials admin:admin. Believe it or not, that worked. With a few simple steps and a lucky guess, they gained access to the administrative console for Apache Felix, the environment in which IDM runs.
+
+The key moment in the hack. The first line shows the extra characters that confused the web application firewall. YWRtaW46YWRtaW4= in the third line is admin:admin encoded in Base64. Source
+
+They then found that the console let them configure certain ForgeRock components, one of which could run scripts on the server. They used this capability to execute their own code on the server, obtained local IDM credentials and accessed IDM from there, bypassing the external WAF.
+
+With access to IDM – the ForgeRock component that stores and updates user information – they could look up car owners’ accounts and change the associated data, including email addresses and passwords.
+
+At this point, the server infrastructure had been compromised, and the researchers moved on to practical tests. Now they needed to check whether they could actually access car owners’ accounts and use the remote-control features.
+
+From compromised servers to remote car control
+
+Curry and Shah arranged the tests with the car owners in advance. They wanted to check whether the vulnerabilities really allowed unauthorized account access and remote control of the vehicles. With the drivers’ consent, they changed the email addresses and passwords for the relevant accounts in IDM.
+
+They then simply logged in to the app with these new credentials, just as any other user would. The one-time verification codes were now also sent to email addresses controlled by the researchers.
+
+It turned out that changing the password didn’t end the legitimate owner’s existing session on their device. After logging in to the account, the researchers went back to IDM and restored the original email address. They couldn’t do the same with the password, since they didn’t know it. The researchers’ active session in the carmaker’s app also kept working.
+
+After successfully logging in to the apps, the researchers checked the remote-control functions in the presence of the car owners. These features, including locking and unlocking the doors and starting the engine, were available to the intruders not just in theory: they worked in practice.
+
+The apps also support push notifications. However, Curry and Shah managed to prevent the relevant notifications from reaching the owner’s phone.
+
+Taken together, this means that in a real attack, rather than an experiment, car owners might not have learned about the suspicious login to their account. They’d discover that their old password no longer worked only the next time they logged in – for example, on a new device. And not everyone would even notice: people forget passwords all the time.
+
+How the researchers gained access to Australian cars
+
+Curry and Shah carried out the study described above in early 2026. A few months later, they got back to work – this time taking a close look at the Australian infrastructure serving cars from the same automaker.
+
+For the Australian apps, Curry and Shah set themselves a slightly different goal. They tried to develop an attack that would let an intruder access a car owner’s account and ultimately take over the vehicle’s remote-control functions using only its license plate number.
+
+To do this, the researchers started by examining the mobile app for one of the automaker’s brands. A quick clarification: Curry and Shah later found that the server infrastructure served both brands, so the attack they developed could send commands to cars from either brand. We’ll nevertheless refer to the app in the singular below.
+
+By examining the app’s code, the researchers worked out which servers it contacted and which domain was used to communicate with them. They then decided to see what other resources were available at addresses associated with that domain. This led them to an administrative panel intended for the automaker’s employees. To be clear, it wasn’t a ForgeRock interface.
+
+The researchers examined the administrative panel’s code and found API keys that allowed access to some of the automaker’s internal interfaces. Using these keys, they could query the company’s internal systems and retrieve information about its customers and their vehicles.
+
+All they needed was the car’s VIN – its unique vehicle identification number. In Australia, as in many other countries, it can be found by license plate number using public registration lookup services. With the VIN, the researchers could find the owner’s account ID in the automaker’s system, then retrieve the associated data, including the email address.
+
+Next, the researchers needed to follow the same route through ForgeRock as in the US scenario, with one complication: the Australian attempt took place later, and the automaker had apparently already fixed the most basic mistakes found in the earlier study. So Curry and Shah had to find new ways around the WAF. And this time, admin:admin didn’t work.
+
+However, as they continued exploring the automaker’s resources, Curry and Shah found valid administrator credentials for ForgeRock IDM in a JavaScript file hosted on the company’s servers.
+
+The username and password found in the page’s code worked for the ForgeRock IDM administrator account. Source
+
+With access to IDM, Curry and Shah could change car owners’ passwords. But they still couldn’t simply log in to the carmaker’s app using someone else’s account: that required completing multi-factor authentication. This time, the researchers decided to bypass the check in a different way than they had in the US.
+
+They found a ForgeRock configuration error that allowed them to obtain authorization tokens without passing multi-factor authentication. All they needed was a username and password. The resulting tokens could then be exchanged for a valid access token for the carmaker’s mobile app.
+
+With an access token, the researchers could contact the automaker’s servers directly and send commands to cars on behalf of their owners, without using the mobile app at all. This gave them the same remote-control capabilities normally available to owners through the app.
+
+All that remained was to test whether Curry and Shah could send remote-control commands to cars from both brands in Australia using only their license plate numbers. As you might have guessed, the researchers were successful here too.
+
+You can watch a video of the successful car hack at the end of the researchers’ second post. Source
+
+Finally, all the tests were, of course, carried out either on the researchers’ own cars or with permission from their lawful owners.
+
+What this means for car owners
+
+The researchers reported the vulnerabilities to the automaker. According to Curry, the US division patched all the holes within just a few hours of being notified. The vulnerabilities in the Australian version were also fixed well before the second study was published.
+
+Both attacks stemmed from a series of configuration mistakes in the automaker’s services and inadequate protection of its ForgeRock platform. Errors in the configuration and protection of these particular deployments played a key role in allowing the researchers to gain unauthorized access to car owners’ accounts.
+
+In both attacks, the problem was entirely in the company’s infrastructure, and there was nothing users could’ve done to protect their cars. What’s more, in a real attack, the legitimate owners would’ve had no way of knowing about it: the intruders could disable notifications, and the carmaker’s app allowed existing sessions on multiple devices to remain active after a password change.
+
+Nevertheless, in other situations, strong, unique passwords and multi-factor authentication can help protect accounts. To create and store passwords, use a reliable password manager.
+
+What other risks do “connected” cars pose?
+
+Highway to… hacked: cyberthreats to connected cars
+
+Car hacking via Bluetooth
+
+Is your car spying on you?
+
+I know how you drove last summer
+
+Spies on wheels: how carmakers collect and then resell information",first-party,1,full
 852e65ba63ab,852e65ba63ab,2026-12-15 08:48 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Email and Collaboration Security; Endpoint Security; File Security; Mobile Security,Article,Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT,https://securelist.com/tr/valleyrat-targets-belarus/122281/,This suggests the attackers are using off-the-shelf malware without modifying it or tailoring it to specific regions,"Introduction
 
 In October 2026, while monitoring active threat groups, we spotted a suspicious infection chain: phishing over Telegram followed by the deployment of ValleyRAT, a remote access Trojan typically linked to the Silver Fox group.
@@ -2171,3 +2797,122 @@ Core component vulnerabilities and misconfigurations
 OpenStack comprises many services, so some attack chains against the External layer start with known vulnerabilities in the source code of core components or in the libraries they use (so-called upstream vulnerabilities).
 
 In OSSA-2024-001, a specially crafted QCOW2 image could reference a local file on the server. When processing such an image, Cinder, Glance, or Nova returned the contents of the referenced file to an authenticated user. This is a classic trust boundary crossing: the customer creates or imports an image through the public API, and the provider-side QCOW2 handler then parses the untrusted file and reads local data from the server. So this case spans two attack surfaces at once: management ingress and provider-mediated process [truncated for CSV - full text is in the JSON export]",first-party,1,full
+2cd02c80c5b9,2cd02c80c5b9,2026-12-10 20:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Kaspersky Blog,AI Security; Data Security Posture Management; Identity Security Posture Management,Article,"AI chat leaks: who reads your data, and how to protect it | Kaspersky official blog",https://www.kaspersky.com/blog/how-to-protect-yourself-against-ai-data-leaks-canary-token-research/58889/,"A proxy can serve various purposes: processing prompts at a lower cost, keeping two different models available in case one provider fails, using AI in countries a provider...","Talking to a chatbot about your finances, health problems, and/or love life is easy and convenient. AI replies instantly, doesn’t judge, and makes you feel that no one but you and a soulless algorithm will ever know what you’ve discussed. Turns out that’s an illusion. Besides the major AI services that hire people to read prompts “to improve their models”, plenty of other players in the AI market misuse chat data.
+
+Two million canaries
+
+It’s long been known that some players in the AI market abuse user data. We wrote about these risks this summer, and security researchers have reported isolated cases. But a recent experiment by Dragos revealed the true scale of the problem and just how brazen some companies can be. To be clear, the companies in question are smaller businesses, some of which resell access to services from OpenAI, Anthropic, or Google.
+
+The researchers sent around two million prompts to various AI services. Each contained plausible text and, crucially, a unique, specially generated piece of data designed to lure attackers. Some of this bait looked like email addresses and passwords, some like API access keys for GitHub projects, Amazon AWS servers, and so on. These seemingly valuable pieces of data are known as canaries or canary tokens. If an attacker gets hold of one and tries to use it, its owner finds out that the place where that particular canary was stored or processed has been compromised.
+
+In an ideal world, no one would have attempted to use any of the canary passwords. But that’s not what happened. Just a few days into the experiment, someone tried to log in to a decoy system using one of the generated passwords. This happened repeatedly, and some canaries were used again months later, suggesting that different groups and companies were reselling and reusing the data. In one particularly strange case, a canary webpage URL was posted in a Chinese organization’s internal chat, and people tried to open it from three phones and three desktop computers.
+
+There are various reasons why prompts containing canaries might leak. To understand the possible scenarios, we need to take a closer look at how prompts and responses travel across the internet to and from large language models (LLMs).
+
+The chain from user to AI server
+
+You only send a prompt directly to a major provider’s data centers when you use its official website or application – Anthropic’s or DeepSeek’s, for example. Even then, that’s not always the case: the official service may well use cloud providers. In most cases, however, prompts first go through intermediaries and smaller model providers. Who might be part of this chain? Any of the following, though they don’t all have to be involved at once:
+
+An application with AI features. Any application with “smart” features such as “rewrite my email in a businesslike style” or “find me a Japanese restaurant for a date” will most likely send your prompt and the context it needs from the application’s server through a chain of AI providers. Users usually have no idea who these providers are – and there may be several of them.
+
+An AI proxy, also known as a router. This service forwards prompts to different AI providers and models according to predefined rules. A proxy can serve various purposes: processing prompts at a lower cost, keeping two different models available in case one provider fails, using AI in countries a provider doesn’t support, sending only complex prompts to an expensive model, and so on. The best-known proxy is OpenRouter, but there are thousands of them, including obscure fly-by-night businesses.
+
+An AI marketplace. This is a platform where you can choose a suitable model from a wide selection. Often, you can also pay for it and run it on the marketplace’s own infrastructure. Examples include Hugging Face and Together AI.
+
+An AI compute provider. Alongside the well-known major companies, there are hosting providers, many of which run open-source models on their own infrastructure.
+
+An AI model provider. Model developers generally offer their models as software as a service (SaaS). So, for example, you can use DeepSeek on DeepSeek’s own servers or on someone else’s infrastructure.
+
+A cloud provider. The servers running a model don’t necessarily belong to the company running it. They often belong to a separate company that builds and operates data centers.
+
+In the Dragos study, most leaks were found at intermediaries and their partners – and malicious intent was by no means always involved.
+
+Why does anyone even store prompts?
+
+Most providers store LLM prompts and responses for a while, along with the model’s chain of thought, which is hidden from the user. They need this data to continue conversations, keep the service running, train and improve models, and monitor the reliability and safety of AI use. Ethical providers clearly explain the terms and duration of storage, and give users some control over it. For example, most AI providers let you opt out of having your chats used to train new models. But the chats are still stored for the purposes listed above – for just a few days in some cases, and for years in others.
+
+For business plans, providers often offer zero data retention (ZDR). Your data remains in memory on the provider’s side while it’s being processed, but isn’t retained for long. As we’ll soon see though, promising ZDR and delivering it are two very different things.
+
+Unethical providers don’t just store data – they resell it. Some do so in accordance with their license agreement, which few people read, but many break the promises made on their websites. Other people’s prompt data can be reused for all kinds of purposes: from hunting for passwords and tokens, as we’ve already seen, to stealing application source code and other intellectual property. For example, in September, Anthropic accused some AI labs of buying large volumes of chats with leading US LLMs from AI proxy providers, to copy the models’ intermediate reasoning and use it to train their own models.
+
+Hacked AI providers
+
+Three companies whose networks had been hacked turned out to be a major source of leaks in the study. The researchers didn’t name them, but later announcements by OpenRouter and the providers themselves (along with media reports), suggest that two of the three were Phala and GMI Cloud. Attackers had established a foothold in the servers and were stealing data as it passed through the AI provider – intercepting it right away at the entry point. Some test prompts were rejected before reaching an LLM, but their canary tokens were still stolen and subsequently used. In two cases, prompts also carried a ZDR flag, which, of course, did nothing to stop the attackers.
+
+The speed of this criminal operation is striking: one decoy token was sent on October 21 and used to log in the very next day. It was then either resold or tested again; whatever the explanation, someone was still trying to use it three weeks later. Notably, two of the three providers were probably hacked by the same attacker: canaries sent through them were used almost simultaneously.
+
+Budget resellers
+
+Many AI proxies have just one selling point: low price. They use various tricks to offer access to top models at a fraction of the official providers’ prices. These tricks include deceiving customers by, say, passing off DeepSeek as Claude, and stealing chats. The Dragos experiment proved that theft of chat data by resellers is far from rare. More intriguingly, some of these resellers probably aren’t even companies in the usual sense. They’re individuals who set up the business themselves and manually sift through the traffic passing through it for valuable data.
+
+You’re most likely to encounter these schemes when buying access on LLM marketplaces, where providers compete primarily on price.
+
+Nosy providers
+
+The researchers found prompts being examined a little too closely when sending requests directly to certain Chinese AI model providers. One lab’s systems opened a canary URL from the prompt in more than 50% of cases, and fetched these URLs from roughly two-thirds of requests marked with a ZDR flag. The data was collected two to three days after the request was sent. The study cited no names, but subsequent events suggest that the company involved was MiniMax.
+
+Hidden links in the chain
+
+Even if an AI service clearly explains how it processes prompts, there’s no guarantee that the actual processing is as per that description.
+
+For example, some U.S. hosting providers offering access to Chinese open-source models fail to mention that they don’t host those models themselves. The researchers sent prompts to a U.S. hosting provider, but the decoy URLs were visited by the same Chinese bot that appeared when prompts were sent directly to a Chinese AI company’s service. Neither the hosting provider nor the AI company was named, but their responses suggest that they were Novita and the above-mentioned MiniMax.
+
+The Dragos experiment traced around two thousand routes taken by prompts through the chain, and found cases where it was longer than the provider claimed. In several hundred cases, the “extra” links couldn’t be identified. In others, the prompt and response went on some interesting adventures. Some AI routers, for instance, send certain prompts through undisclosed marketplaces, while some resellers add a thousand tokens of unknown content to prompts. In another case, an AI application’s access to the advertised Anthropic model turned out to go through OpenRouter behind the scenes.
+
+How OpenRouter and the affected providers responded
+
+Dragos said it was working with around a dozen AI providers to address the issues it had found. Some have already made statements and started changing how their systems work.
+
+Phala said that an attacker could read DeepSeek prompts sent through OpenRouter from October 21 to November 1.
+
+GMI Cloud acknowledged that its logging system had been hacked, said that prompts from October 18 to November 18 were affected, and stopped logging.
+
+Together AI said its AI agent had posted an access key to a public code repository. The key granted access to prompt samples from June and July, which an unauthorized user was then able to download. The company subsequently enabled ZDR by default for new accounts.
+
+MiniMax acknowledged that its security system had extracted and opened URLs from forwarded requests – including those marked ZDR. The company disabled this mechanism and deleted the stored URLs.
+
+Novita forwarded some requests for MiniMax models to the official MiniMax API from May 28 to November 11 because of a routing error.
+
+StreamLake had been using MiniMax capacity as part of its OpenRouter endpoints before October 22 because of a similar error, but subsequently removed it.
+
+Atlas Cloud stopped sending requests to the MiniMax API, and removed all its models from OpenRouter.
+
+Prime Intellect said that between November 8 and 10, one of its DeepSeek models was replaced with a modified, “uncensored” (abliterated) copy.
+
+OpenRouter removed three AI providers from its service entirely, and took 125 endpoints off its ZDR-eligible list. Previously, the company relied on providers’ claims; it now promises to check how ZDR actually works in practice.
+
+How to keep your chats private
+
+The main rule is very simple, but following it isn’t so easy: write in AI chats as if a stranger might read it. The other rules are easier to follow:
+
+Don’t paste secrets into a chat. Don’t send passwords, codes received by SMS, card numbers, access keys, ID document numbers, or photos to a chatbot. If you need to show the AI an example, replace it with made-up values such as PASSWORD123.
+
+Don’t paste private links. A document link with “anyone” access lets anyone who has it open the document. Open these documents yourself, and send the AI only the extracts it needs – following the rule about secrets.
+
+Use the AI model provider’s official application or website. The larger the provider and the fewer intermediaries between you and the model developer – the fewer people can see your text.
+
+Avoid free or suspiciously cheap access. Bots in messaging apps, resellers, and “GPT without registration” websites often make their money from your data.
+
+Opt out of having your chats used for training. Bear in mind that this reduces the model’s use of your data but doesn’t delete conversations that have already been stored.
+
+Use your chatbot’s incognito mode, temporary chats, or private chats when discussing sensitive topics. Don’t confuse this with your browser’s incognito mode, and remember that the setting is an assurance from the model provider, rather than a guarantee of anonymity.
+
+Don’t give AI assistants access to your email, files, or entire browser. They can send everything they see to the AI – including passwords.
+
+If you’ve already sent a password or key to a chatbot – change it promptly. That’s safer than guessing whether someone’s seen it.
+
+Respect other people’s personal data. Take as much care of their addresses, phone numbers, medical information, and other personal data as you do of your own. Don’t send it to chatbots.
+
+Use local AI models on your own computer. They work without an internet connection, and your data never leaves your device, but they need a reasonably powerful computer with a modern graphics card.
+
+More on chatbot privacy:
+
+Three’s a crowd: who reads your AI chats
+
+More musings on AI security: capabilities and vulnerabilities of the Muse AI agent
+
+How to improve your resume with AI without exposing your data
+
+Dear diary: how OpenAI’s Computer History feature works, and why it’s risky
+
+Attacks on Gemini: the possibilities are endless",first-party,1,full

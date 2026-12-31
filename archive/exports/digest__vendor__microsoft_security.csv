@@ -1,4 +1,91 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+c1f8b43068f2,c1f8b43068f2,2026-12-30 21:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,AI Security; Threat Intelligence; Vulnerability Management; Threat and Exposure Management,Article,Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks,https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/,"js runtimes using the Protect against a threat and Identify attack paths playbooks in Microsoft Perception, alongside vulnerability management in Defender","Agentic offensive frameworks (AOFs) are influencing the speed and cost of cyberattacks. Building on our December 11, 2026, customer guidance and the new agentic defenses we introduced on December 21, 2026, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week.
+
+Each section helps security teams answer three questions: Am I exposed? Have I been compromised? How do I remove the attacker and help prevent their return?
+
+Get started with the Microsoft Perception trial
+
+What we’re seeing
+
+Abuse of trusted application integrations. Since December 18, 2026, Microsoft Defender Experts have investigated a campaign in which Storm-3429 signed in to Microsoft Entra ID tenants as Ivanti IT Service Management (ITSM) integrations, using credentials stored in Ivanti ITSM. Ivanti has confirmed that a database holding those credentials was accessed. In affected tenants, the actor mapped users and applications through Microsoft Graph and, in some, searched mailboxes for credentials and added credentials to other applications. Microsoft assesses that the actor used an AOF to automate the activity. Because these integrations are registered in each organization’s own tenant, organizations can act directly to contain them. Read the Storm-3429 research and Ivanti’s advisory.
+
+A critical Node.js vulnerability. On December 17, the Node.js project disclosed CVE-2026-143945, which affects how Node.js 26 parses JSON. Public proof-of-concept code can crash a vulnerable application, and under specific conditions the flaw can allow code to run on the server. Customers who installed Node.js 26.15.0 still need to upgrade to version 26.15.1 or later. As of December 30, 2026, Microsoft has not observed exploitation or related customer compromise, and we assess denial of service as the more immediate risk. Read our Node.js research.
+
+What attackers’ own conversations reveal. Our December 23, 2026, research provided a rare look into how attackers use agentic offensive frameworks, revealing both the limitations of AI agents and the economics driving their adoption. In one case, we estimated that an attacker incurred just $30 in AI inference costs over five days while targeting financial institutions around the world. These findings suggest that relatively low operating costs could enable some attackers to operate at greater scale. Read Behind the prompts.
+
+Microsoft Perception and Microsoft Defender help security teams put this intelligence to work by assessing exposure, investigating potential compromise, prioritizing remediation, and reducing the risk of future attacks.
+
+Applying Microsoft Perception and Microsoft Defender to this week’s threats at a glance
+
+Determine organizational impact: Investigate whether Storm-3429 has impacted your organization using the Hunt for a threat playbook in Perception that runs the Threat Intelligence Agent and Threat Hunting Agent, now in preview.
+
+Accelerate investigation and containment: Enable automatic triggers for the Triage alert and Investigate attack playbooks in Perception to validate findings and scope compromise as supported alerts and incidents emerge. Use attack disruption in Defender to contain active attacks.
+
+Remediate compromised application identities: Help enable targeted, evidence-backed remediation using the Remediate incident playbook in Perception that runs the Incident Remediation Agent, starting with service principal compromise.
+
+Identify and reduce vulnerability exposure: Find and prioritize vulnerable Node.js runtimes using the Protect against a threat and Identify attack paths playbooks in Microsoft Perception, alongside vulnerability management in Defender.
+
+Putting these capabilities to work
+
+1. Determine whether Storm-3429 reached your tenant
+
+Storm-3429 rotated through cloud-hosted addresses, so searching for known IP addresses alone can miss its activity. Security teams also need to look for the pattern the campaign leaves behind: application sign-ins followed by broad Microsoft Graph reconnaissance, mailbox searches for credential terms, and new credentials added to applications by another application.
+
+The Hunt for a threat playbook in Perception coordinates the Threat Intelligence Agent and the Threat Hunting Agent to turn threat intelligence into targeted hunts across your available security telemetry. Select the Storm-3429 research or threat analytics report to run the playbook and generate an impact assessment that distinguishes four outcomes: impacted, suspected, no evidence of impact, or insufficient information. Teams also receive supporting hunting queries and a view of telemetry gaps, so they can see where the evidence is thin.
+
+To conduct a targeted hunt using their own queries and investigation workflows, security teams can use Microsoft Defender’s built-in detections and advanced hunting capabilities. Start by identifying every application whose name or purpose relates to Ivanti, and every application whose credentials were stored in Ivanti ITSM. Microsoft Defender also alerts on failed service principal sign-ins across multiple applications from a suspicious IP address, and on suspicious service principal sign-ins from threat-associated IP addresses. Because the absence of an alert does not rule out this activity, run the advanced hunting queries in our Storm-3429 research as well, and export the sign-in logs you need (kept for 7 days with Entra ID Free and 30 days with P1 or P2) without delaying containment.
+
+2. Accelerate investigation and determine the scope of compromise
+
+When hunting or detections surface evidence of potential compromise, security teams need to quickly validate findings, establish the full scope of attacker activity, and identify affected assets to inform targeted remediation. Automated attacks may move quickly from initial access to impact, making it important to investigate potential threats promptly.
+
+Enable automatic triggers for the Triage alert and Investigate attack playbooks so workflows can begin as supported alerts and incidents emerge. The Triage Agent provides evidence-based assessments and helps identify potential false positives. The Attack Investigation Agent correlates evidence across available signals to help reconstruct the attack timeline, identify affected assets, and recommend response actions for analyst review.
+
+Contain attacks in progress with Microsoft Defender attack disruption capabilities, which can help automatically contain active attacks in supported scenarios, subject to applicable requirements and configurations. Ensure automatic remediation is enabled and review exclusions for critical devices and identities. Now available in preview.
+
+Attack disruption contains compromised application identities (service principals) associated with ARTEX to help limit the attacker’s ability to misuse identities to access sensitive resources and move laterally across the environment. Learn more.
+
+3. Remove persistent access from compromised applications
+
+Once the scope of compromise is understood, take targeted remediation actions to help remove identified attacker access and reduce the risk of subsequent unauthorized access. Containing a compromised application does not necessarily remove the attacker. In this campaign, the actor added client secrets and certificates to other applications and service principals, not only to the Ivanti integrations, and later signed in with them. Rotating only the original secret may leave those added credentials in place.
+
+The Remediate incident playbook in Perception, powered by the Incident Remediation Agent, helps extend the workflow from investigation to targeted remediation, starting with service principal compromise. It analyzes evidence of service principal compromise in Defender, recommends targeted remediation actions, and prepares supported actions for execution upon approval. Security teams maintain control over supported changes to their environment.
+
+To fully evict the attacker and prevent renewed access, extend remediation beyond service principal recovery to address unauthorized client secrets, certificates, and other forms of persistence. Disable sign-in for affected service principals rather than deleting them, to preserve their configuration and evidence. Review Microsoft Entra audit logs from December 17, 2026, onward for unauthorized credentials, owners, role assignments, and consent grants. Rotate credentials found in potentially accessed mailboxes and follow Ivanti’s guidance for credentials stored in Ivanti ITSM.
+
+To reduce the risk and impact of future compromises, use the Assess identity risks playbook in Perception to identify identity-related exposures and prioritize security improvements. Remove unnecessary integration permissions and use Conditional Access for workload identities to limit where single-tenant applications can sign in from.
+
+4. Find and prioritize vulnerable Node.js runtimes
+
+Node.js often runs in more places than an inventory shows: servers, container images, developer workstations, build pipelines, managed cloud services, and products that bundle their own runtime. The challenge is identifying vulnerable installations and prioritizing those most exposed to attackers.
+
+Upgrade Node.js 26 to version 26.15.1 or later and existing Node.js 27 alpha builds to version 27.0.0-alpha.0.4.0 or later, prioritizing internet-facing applications that accept untrusted JSON. Restart affected processes, rebuild containers using patched base images, and verify running versions. Until upgrades are complete, restrict inbound access. Reverse proxies and web application firewalls provide additional protection but do not replace patching.
+
+Vulnerability management in Microsoft Defender can help identify supported devices and container images running affected Node.js versions, and the hunting queries in our Node.js research list internet-facing devices first, based on available inventory and telemetry.
+
+Run the Protect against a threat playbook in Perception using the CVE-2026-143945 threat analytics report to identify relevant exposures, assess detection coverage, and prioritize remediation. Focus first on internet-facing applications that accept untrusted JSON, particularly those supporting business-critical services. Apply the same approach using Storm-3429 threat intelligence to strengthen detection coverage for suspicious application authentication, reconnaissance, and unauthorized application credential changes.
+
+Run the Identify attack paths playbook in Perception on Azure subscriptions hosting critical applications. The Recon Agent helps identify how an attacker could reach sensitive data, privileged identities, or other critical resources from compromised workloads, and recommends which attack paths to close.
+
+Use the Reduce exposure risk playbook in Perception to plan vulnerability remediation and apply temporary vulnerability shielding to reduce the risk of exploitation while patches are deployed. (Note: vulnerability shielding for this scenario will be available starting December 31, 2026.)
+
+Take action to defend against AI-powered attacks
+
+Apply patches and mitigations. Apply security updates as soon as possible, prioritizing internet-facing and business-critical systems, and use recommended mitigations where immediate patching is not possible. For runtimes such as Node.js, confirm that running processes use the updated version, not only that the update is installed.
+
+Strengthen application identity hygiene. Inventory the applications whose credentials you share with third-party services, grant each only the permissions it needs, and remove applications you no longer use. Where integrations support it, move away from stored client secrets and shorten credential lifetimes. Turn on Microsoft Graph activity logs now, so the evidence is there if you need to investigate. Additional guidance on application and identity hygiene is available at Microsoft Secure Now.
+
+Put agentic security to work with Microsoft Perception. Use ready-to-use playbooks with coordinated agents directly in Microsoft Defender. Eligible Microsoft 365 E7 and E5 commercial customers new to Perception can get a 30-day trial with up to $6,000 USD in usage when they sign up by January 31, 2027.* Activate the trial.
+
+The attacks driven by the actor we track as Storm-3429 offer another example of why containing an attack is not enough if unauthorized access remains. On the other hand, the Node.js vulnerability illustrates the opportunity to reduce exposure if exploitation occurs. In both cases, security teams should verify that the actions they have taken address the identified risks.
+
+As attackers accelerate their operations, security teams should continuously incorporate the latest threat intelligence into their protection, detection, and response efforts. Microsoft will continue to share emerging threat intelligence and actionable guidance as our research teams uncover new activity and insights.
+
+To learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn (Microsoft Security) and X (@MSFTSecurity) for the latest news and updates on cybersecurity.
+
+* Qualifying customers can activate their trial through MCA-E, Enterprise Agreement, CSP, and Web Direct channels. The 30-day trial period begins when you set up Perception under the trial offer. If usage exceeds $6,000 USD during the 30-day trial period, the additional usage will be charged to your selected pay-as-you-go or AI Flex plan at the applicable rates. After the 30-day trial period ends, all additional usage will be charged to your selected plan at the applicable rates. Sign up requires security administrator access to the Microsoft Defender portal, and URBAC enabled.
+
+The post Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks appeared first on Microsoft Security Blog.",first-party,1,full
 ea0cbc26b902,ea0cbc26b902,2026-12-30 11:00 UTC,General Security News,Microsoft Security,Wired Security,AI Security; Data Security Posture Management,Article,AI Agents Are Destroying Online Privacy in Entirely New Ways,https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/,"The first encrypted chatbots were released in 2026, but the conversational tone of LLMs has already coaxed millions into sharing sensitive personal details about themselves,...","trying to be truly private online or while using your devices has become a futile endeavor. Every day, as you browse and swipe, multiple tracking technologies can follow every click and tap—and they’re often feeding this activity back into the murky ad tech industry.
 
 But this year, as millions of people have adopted AI agents—which don’t just answer questions but also complete tasks on one’s behalf—the systems are opening up whole new frontiers in data collection and how we’re all profiled online. Gone are the days when targeted online advertising systems contained the richest datasets about people; the new frontier is AI agents that can combine data from across all services you use. Put simply: People are giving AI agents more data and dramatically more digital access than they have ever granted to other tech giants.
@@ -1975,524 +2062,7 @@ For years, cloud security teams have been told attackers are getting faster. CIS
 The defenders who win will be the ones who see their whole estate, understand which gaps form real attack paths, and close them before an agent finds them.
 
 Interested in learning more about the Orca Platform? Schedule a personalized 1:1 demo.",first-party,1,full
-fd896d4868bc,fd896d4868bc,2026-12-14 18:45 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,AI Security; Code Security; Threat Intelligence; Endpoint Security,Article,Agentic offensive framework used in software supply chain attack affecting hundreds,https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/,"Use of an agentic offensive framework Microsoft’s investigation found that the threat actor used an AOF, potentially ARTEX-derived, to fully or partially automate the attack","In this article
-
-Attack chain overview
-
-Use of an agentic offensive framework
-
-Technical analysis
-
-Mitigation, protection, and response recommendations
-
-Indicators of Compromise (IOCs)
-
-In early December 2026, Microsoft Threat Intelligence investigated a software supply chain attack that delivered credential-stealing malware to endpoints across hundreds of organizations. The campaign, initially reported by Field Effect, involved the updater for SerDia, the official engine-diagnostic software of German industrial engine manufacturer DEUTZ AG. Microsoft’s investigation into the campaign found that threat actors leveraged an agentic offensive framework (AOF), potentially an ARTEX derivative. Using the framework, threat actors breached the hosting service for the company’s update channel and pushed out a rapidly adaptive series of malicious updates to harvest and exfiltrate credentials from affected devices.
-
-We observed the revision and re-delivery of the collection script seven times in under two hours, a pace consistent with agentic tooling. Each re-delivery occurred through the compromised updater, allowing the operator to change and re-run collection logic at scale without a new intrusion step. This campaign marks a notable progression in agentic attacks, with threat actors using an AOF to turn the breach of a single software update channel into large-scale credential theft using iteratively authored and executed scripts.
-
-Microsoft has documented threat actors using agentic frameworks to discover exposed credentials, exploit internet-facing applications, and pursue follow-on access at machine speed. These capabilities compress the time available for defenders to investigate and contain an intrusion, while allowing attackers to pursue multiple targets and rapidly adjust their methods after failures.
-
-Organizations should identify affected endpoints, contain malicious execution, and assess which credentials and sessions may have been exposed. Removing the payload alone does not invalidate stolen authentication material. Subsequent investigations must also separately establish the extent of AI involvement; iterative scripts and naming patterns alone do not prove that an agentic framework directed the operation.
-
-In this blog, we examine the delivery path, reconstruct the attack chain, explain the toolkit’s credential collection and upload logic, and share mitigation guidance, Microsoft Defender detections, advanced hunting queries, and indicators of compromise (IOCs). We also provide guidance on patterns and technical artifacts that could indicate use of an AOF. Microsoft Perception, our multi-agent security system, coordinates specialized security agents through ready-to-use playbooks to help defenders assess and reduce exposure to ARTEX-driven attacks, accelerate investigation and response, and prioritize remediation while keeping humans in control.
-
-Attack chain overview
-
-Starting December 2, 2026 19:00 UTC, we observed the official updater for DEUTZ (C:\Program Files (x86)\Sontheim\DeutzUpdateTool\DeutzUpdateTool.exe) begin to install the first beacons on devices running the software, with widespread distribution starting on December 3, 2026 01:00 UTC. In total, the attack impacted over a thousand devices across hundreds of enterprises. The official installer for the application has been seen originating from hxxxps://serdia.deutz[.]com/fileadmin/contents/serdia/Setup_DeutzUpdateTool_1.0.11.11.exe, but the official deutz[.]com has no indication of being impacted by the attack. The installed DeutzUpdateTool.exe would periodically pull updates from a different domain, hxxps://deutz-diagnose[.]de/Update-Server/Deutz/scripts/GetContentListWildcard.php, which was breached by the attackers to host malicious content and collect the exfiltrated stolen credentials.
-
-Figure 1. DEUTZ supply chain attack. Initial access through a compromised update channel; persistence through Startup folder placement; execution through script hosts and native helper DLLs; credential discovery and key recovery; local staging of collected files; and a configured HTTPS upload to a collector on the vendor’s update infrastructure. Figure 2. Attack execution flow. The updater writes the payloads, Explorer launches the Startup scripts at the next sign-in, and the script hosts spawn native helpers, credential discovery commands, and the PowerShell key-recovery helper.
-
-Use of an agentic offensive framework
-
-Microsoft’s investigation found that the threat actor used an AOF, potentially ARTEX-derived, to fully or partially automate the attack. We note that ARTEX is a formerly open-source framework that has been used by multiple unrelated actors across campaigns, so its use does not by itself link the operation to any one campaign or threat actor. Since its removal from GitHub in October 2026, the framework has persisted through community forks, localized versions, archived copies, and closed sources.
-
-The following observations support this assessment:
-
-Numeric identifier that resembles an Intent ID. AOFs, including ARTEX, split an operation into separate sub-goals, called intents, and give each one an incrementing number. These Intent IDs often appear in the files, accounts, and paths the agent creates. In this campaign, the number 9911 appears in the staging folder (C:\ProgramData\zz9911probe\), the script names (zz9911v10.vbs, zz9911_beacon.vbs), and the collector path (/zz9911b/c.php). The relatively high intent number aligns with previously observed ARTEX attacks.
-
-The Intent ID increments over time. Later in the operation, Microsoft observed passive DNS activity tied to campaign infrastructure that used the same naming pattern, with the number incremented to 9977 (hxxps://deutz-diagnose[.]de/zz9977b/c.php). This fits the pattern of agentic attack framework “intent counters,” which keep climbing as the operator works through new tasks. However, this incrementing has not been directly confirmed by our own data as of the time of writing.
-
-Task intent is written into file and folder names. Microsoft observed the appearance of descriptors such as “probe” and “beacon” in file and folder names, and the work was organized into per-task folders. Descriptive names like these are typical of agentic attacks, where the agent labels artifacts with the job it was asked to perform. This is a common leakage in agentic attacks.
-
-Versioned script payloads. The collection script appeared under multiple numbered file names, from zz9911v8.vbs through zz9911v14.vbs, and the version number is also stamped into the script’s output (for example, t=v10 and done10.txt). Numbered, repeatedly revised payloads are consistent with the generate-test-revise cycles typical of agentic tooling. Microsoft analysis shows the collection script being revised and redelivered seven times in under two hours. Each revision was pushed through the planted updater backdoor and executed again on the victim devices, so the operator could change collection logic and re-run it at scale without any new intrusion step. The pace increased over time: the last three versions arrived within about 9 minutes of one another.
-
-Script
-
-First observed delivery on December 3, 2026 (hh:mm:ss UTC)
-
-Time since previous version
-
-zz9911v8.vbs
-
-01:34:06
-
-—
-
-zz9911v9.vbs
-
-01:47:26
-
-13m 20s
-
-zz9911v10.vbs
-
-02:14:10
-
-26m 44s
-
-zz9911v11.vbs
-
-02:26:25
-
-12m 15s
-
-zz9911v12.vbs
-
-03:00:23
-
-33m 58s
-
-zz9911v13.vbs
-
-03:08:29
-
-8m 06s
-
-zz9911v14.vbs
-
-03:17:23
-
-8m 54s
-
-Naming convention matches other ARTEX attacks. ARTEX has been linked with high confidence to multiple attacks in recent weeks that use the zz##### naming pattern. In other ARTEX-confirmed breaches, operators have used intent-leaking names such as “zz11965_cfg”, “zz11965_perm”, “zz11965_probe”, “zz11694probe”. It is unclear if the “zz” is being added by the human operator or by the modified code in an unidentified fork of ARTEX.
-
-Based on the above task intent naming, rapid revision loop, and zz### attribution in multiple ARTEX-driven attacks, we assess that this supply-chain attack was conducted using an AOF, potentially ARTEX-derived, though we have lower confidence in attributing the activity to a specific framework. Microsoft is sharing these observations so that defenders can recognize the pattern and hunt for related activity.
-
-Technical analysis
-
-Initial access: Payloads written by a trusted updater
-
-On December 2, 2026, DeutzUpdateTool.exe, the updater for SerDia engine-diagnostic software, wrote malicious scripts, a launcher, a shortcut, and DLLs to customer devices.
-
-Its endpoint used as part of the update process is hxxps://deutz-diagnose[.]de/Update-Server/Deutz/scripts/GetContentListWildcard.php. Our research was unable to confirm if this specific update script was compromised, but given the attacker was directly placing malicious control php scripts on this same website and using php hosted on the website as the exfiltration stage of the target, this is the likely compromised update path leveraged to get the updater tool to download and execute their malicious payloads.
-
-Persistence and execution through the Startup folder
-
-The updater placed scripts, zz9911.exe, and zz9911.lnk in the all-users Startup folder, C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup\. At sign-in, Explorer launches the executable and opened the Visual Basic Script (VBScript) files with wscript.exe.
-
-The launcher starts the sibling zz9911.ps1 in hidden, noninteractive PowerShell with ExecutionPolicy Bypass. Scripts v10 and v11 also launched a DLL helper:
-
-“rundll32.exe” “C:\ProgramData\zz9911probe\zzd64.dll”, Run
-
-The updater also placed zz9911gpo.vbs in C:\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup\.
-
-Beaconing, downloaders, and script variants
-
-Early zz9911_beacon.vbs variants send host identifiers to /zz9911b/b.php on deutz-diagnose[.]de or download PowerShell from /zz9911b/p.ps1 and /zz9911b/g.php. The downloaders save successful responses to %TEMP%\zz9911.ps1 and execute.
-
-The main December 3 zz9911_beacon.vbs variant collects files locally and saves reconnaissance output to sys.txt. Rather than downloading PowerShell code, it searches local folders for an existing zz9911.ps1 and copies it into staging. It then launches the script at the location where it was found, not the staged copy.
-
-Seven numbered scripts, zz9911v8.vbs through zz9911v14.vbs, appeared within 1 hour and 43 minutes on December 3, with older versions continuing to arrive alongside newer ones. Their targets ranged from browser and cloud credentials to diagnostic-software and virtual private network (VPN) configuration.
-
-Credential and application-data collection
-
-The scripts gather account and network information, then target these credentials and related files:
-
-Browsers: Saved logins, session cookies, and encryption-key material.
-
-Windows: Credential Manager and Data Protection API (DPAPI) files, service-account credential stores, and registry hives.
-
-SSH: Private keys and configuration.
-
-Cloud and developer tools: Amazon Web Services (AWS) and Git credentials, vault tokens, and Kubernetes, Docker, and node package manager (npm) configuration.
-
-Remote access: PuTTY, WinSCP, FileZilla, mRemoteNG, Virtual Network Computing (VNC), Remote Desktop Protocol (RDP), AnyDesk, and TeamViewer settings.
-
-VPNs: GlobalProtect, AnyConnect, FortiClient, OpenVPN, and Windows Remote Access Service (RAS) configuration.
-
-Email: Thunderbird login and key files, and Outlook settings.
-
-Other potential secrets: PowerShell history and unattended-installation files.
-
-The scripts also target SerDia and Sontheim configuration and license files, including the updater’s global.config.xmc and local.config.xmc.
-
-PowerShell and DLL helpers attempt browser-key recovery through Windows DPAPI. PowerShell runs in the signed-in user’s context and writes results to keys.txt; the DLLs write recovered keys to bk_<USERNAME>.txt for v11 to upload.
-
-Figure 3. Collection targets in the VBScript and PowerShell components, grouped by category. The targets represent capabilities identified in the scripts, not a confirmed inventory of stolen data.
-
-Staging and upload
-
-Collected files and reports are staged under C:\ProgramData\zz9911probe\, usually in host- and user-specific subdirectories. Another environment-variable error in the beacon leaves literal directory names such as zz_$COMPUTERNAME_$USERNAME.
-
-The scripts POST both command output and file contents to hxxps://deutz-diagnose[.]de/zz9911b/c.php. V10-v14 use two request formats:
-
-Text uploads: Command output is split into plain-text chunks. Requests append ?h=<host>_<tag>_p<part>&t=v10, with the text chunk in the body.
-
-File uploads: File contents are Base64-encoded and split into parts. Requests append ?h=<host>_B64_<label>_p<part>&t=f10, with the body F|<label>|<total-base64-character-count>|<chunk>.
-
-Chunk sizes vary by version.
-
-Figure 4. Attack upload routines. The primary script is configured to split reconnaissance text and base64-encoded file contents into fragments of up to 100,000 characters and submit them through HTTPS POST requests.
-
-Mitigation, protection, and response recommendations
-
-Response should address the software distribution path, affected endpoints, and any authentication material that was accessible on those endpoints.
-
-Contain affected devices and the delivery route. Isolate devices with confirmed malicious execution using Microsoft Defender for Endpoint or an equivalent containment control. Block or disable the affected updater until the vendor publishes verified recovery guidance, and suspend it in deployment shares, internal mirrors, and software-distribution workflows. Review devices that received the payloads even if no execution was recorded, because the scripts run at a later sign-in. Preserve the updater, payloads, process timeline, and relevant network records before remediation.
-
-Remove persistence from every launch location. Review the all-users Startup folder, C:\ProgramData\zz9911probe\, and C:\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup\. Validate shortcut targets and Group Policy script registrations. Do not delete legitimate Startup content solely because it shares a directory. Reinstalling or updating the diagnostic software does not remove these components.
-
-Determine exposure before closing the incident. Identify accounts that used each affected device and the browser, remote-access, cloud, and developer secrets that were locally accessible. Review proxy logs for POST requests to the collector path; do not rely on domain contacts or done10.txt as evidence of data loss.
-
-Rotate and revoke from a clean administrative device. Prioritize privileged credentials, browser-stored passwords, cloud access keys, Git credentials, SSH keys, and remote-access secrets. Revoke potentially exposed sessions and refresh tokens.
-
-Restore trust and investigate follow-on use. Rebuild confirmed compromised endpoints or restore them from a verified clean source. Review sign-ins, cloud API activity, source-control access, and remote-access use after the exposure window. Restore the updater only from a validated release.
-
-Microsoft recommends the following settings to reduce the impact of this and similar threats:
-
-Turn on cloud-delivered protection and automatic sample submission in Microsoft Defender Antivirus to rapidly identify new and emerging threats.
-
-Turn on tamper protection to prevent attackers from disabling security services.
-
-Run endpoint detection and response (EDR) in block mode so that Microsoft Defender for Endpoint can block malicious artifacts even when another antivirus product is the primary solution.
-
-Turn on network protection to help prevent connections to malicious domains and URLs.
-
-Enable attack surface reduction rules, including Block JavaScript or VBScript from launching downloaded executable content and Block execution of potentially obfuscated scripts. Test the rules in audit mode against legitimate diagnostic workflows before you enforce them.
-
-Use App Control for Business or AppLocker to restrict script and binary execution from user-writable locations such as C:\ProgramData and Startup folders. App Control script enforcement applies to Windows Script Host and PowerShell, so unsigned VBScript is blocked and PowerShell runs in Constrained Language Mode.
-
-Monitor updater child processes and writes to autorun locations on diagnostic and other specialized-software workstations.
-
-Avoid storing passwords in browsers on shared or specialized workstations and use phishing-resistant multifactor authentication to limit the value of stolen credentials.
-
-Scale protection against AI-powered attacks with agentic security
-
-Perception coordinates specialized security agents to help defenders keep pace with AI-powered attacks. Using ready-to-use playbooks directly in Microsoft Defender, security teams can assess exposure to ARTEX, investigate exploitation, and prioritize actions that reduce risk.
-
-Accelerate investigation and response. Run the Triage alert and Investigate attack playbooks to validate alerts related to ARTEX, uncover the full scope of compromise, and identify recommended response actions. Start an investigation in Perception or directly from the incident page in Microsoft Defender.
-
-Turn threat intelligence into protection. Run the Protect against a threat playbook using the ARTEX Activity Profile to assess exposure in your environment, propose detections, and prioritize what to fix first. Start the playbook in Perception or directly from the threat analytics report in Microsoft Defender. See how it works in Defending against ARTEX with Microsoft Perception.
-
-Prioritize remediation where it matters most. Run the Plan for posture remediation playbook to generate a prioritized remediation plan across clouds, devices, and AI, addressing the highest-risk posture gaps, including exposures targeted by threats like ARTEX.
-
-Uncover potential paths to compromise. Run the Identify attack paths and Assess identity risks playbooks to understand how attackers could move through your Azure environment after gaining initial access and where identity exposure creates lateral movement risk.
-
-For step-by-step guidance on running playbooks and integrating agentic security into everyday security operations, explore Work with playbooks in Perception and the Perception Operations Guide.
-
-Microsoft Defender XDR detections
-
-Microsoft Defender XDR customers can refer to the following list of applicable detections. Microsoft Defender XDR coordinates detection, prevention, investigation, and response across endpoints, identities, email, and apps.
-
-Tactic
-
-Observed activity
-
-Microsoft Defender coverage
-
-Initial access
-
-The updater and later campaign stages delivered VBScript, PowerShell, executable, and native components. Windows Script Host later ran payloads from the all-users Startup folder.
-
-Microsoft Defender Antivirus – Trojan:Script/Wacatac.H!ml– Trojan:Script/Wacatac.C!ml – Trojan:VBS/CredStealer!MTB– Trojan:VBS/CredStealer.SM!MTB– Trojan:PowerShell/CredStealer.SS!MTB– Trojan:Win64/CredStealer.BA!MTB Microsoft Defender for Endpoint– An active ‘Wacatac’ malware was blocked– An active ‘Wacatac’ malware process was detected while executing and terminated – Possible initial access from an emerging threat
-
-Persistence
-
-Scripts and a shortcut were added to the all-users Startup folder, and a script later launched at sign-in.
-
-Microsoft Defender Antivirus – Trojan:VBS/CredStealer!MTB – Trojan:PowerShell/CredStealer.SS!MTB– Trojan:Script/Wacatac.C!ml – Trojan:Script/Wacatac.H!ml Microsoft Defender for Endpoint– An uncommon file was created and added to startup folder (Medium)
-
-Execution
-
-explorer.exe launched a Startup VBScript through wscript.exe, which invoked campaign components and credential-discovery commands.
-
-Microsoft Defender Antivirus – Trojan:VBS/CredStealer!MTB – Trojan:PowerShell/CredStealer.SS!MTB– Trojan:Script/Wacatac.C!ml – Trojan:Script/Wacatac.H!ml Microsoft Defender for Endpoint– Suspected script execution related to SocGholish/FakeUpdates malware
-
-Execution
-
-wscript.exe launched hidden PowerShell with execution-policy bypass to run the staged credential-recovery helper.
-
-Microsoft Defender Antivirus – Trojan:PowerShell/CredStealer.SS!MTBMicrosoft Defender for Endpoint– Suspicious process executed PowerShell command (Medium)
-
-Credential access
-
-The PowerShell helper performed DPAPI operations while the script chain enumerated browser and Windows credential-related data.
-
-Microsoft Defender for Endpoint– Suspicious DPAPI Activity (High)
-
-Command and control
-
-HTTPS POST of text and base64 file fragments
-
-Microsoft Defender for Endpoint – Command and Control behavior was blocked– Network Protection blocked a potential C2 connection
-
-Multiple tactics
-
-Defender XDR correlated process, file, registry, and network evidence across the active intrusion.
-
-Microsoft Defender XDR– Potential human-operated malicious activity (High)– Compromised device (attack disruption) (High)– Compromised account conducting hands-on-keyboard attack (High)
-
-Threat intelligence reports
-
-Microsoft Defender XDR customers can use the following Threat analytics report to get the latest information on the SerDia updater supply chain attack, the credential-stealing malware it delivered, and the agentic offensive framework activity described in this blog. The report provides analyst findings, impacted assets, detection and protection status, and recommended actions to help you investigate and respond to this activity in your environment.
-
-Microsoft Defender XDR Threat analytics
-
-Activity Profile: Agentic offensive framework used in supply chain attack to deliver credential-stealing malware to hundreds of organizations.
-
-Advanced hunting queries
-
-Microsoft Defender XDR customers can run the following queries to find related activity in their environments. Adjust the lookback period to available retention. Results require investigation: the updater is a legitimate application, and Startup scripts exist in many environments.
-
-Attack payloads
-
-Find payload delivery by hash or campaign path. A match indicates a file event, not execution.
-
-let PayloadHashes = dynamic([ ""b09ff6356f3c540ab735e25eeae925b02e5ca8acc0e63ac80ab709d6f886d3fb"", // zzd32.dll ""0e178997831f78d6765ca7b4605e5902e7ffd5a23acae315513f52595eaa1470"", // zzd64.dll ""07b5af87bb962b204ee92a750e8afce32b7763d22f9d69d2121130c5798c8505"", // zz9911_beacon.vbs ""030e9c477dfd2f834e856023af6bd1d7f8485202d1d28fa17ca3ddc3151a9d51"", // zz9911v9.vbs ""b722a866140a2886bf7b4d6e4568d23d73c734146d2501fa38821b587bf5becd"", // zz9911v8.vbs ""2ef8fead7ea21cd22005c4f952f633c6cc54eac2c972420c8cf89190fc675606"", // zz9911v10.vbs ""fe7ec093fbfe3d4e5524e90a65d5cb3fe1b0ea0b74a4b3366a116275ad33eedf"", // zz9911v11.vbs ""7759df9d7d413610bbc214962fa700ebd6dc614b77920d5582da0890488de905"", // zz9911v13.vbs ""9809cdc14163c2de4ed9135aa7846d4a8dcd163ffc8a7289c5e438176069722b"", // zz9911v12.vbs ""c0ce01e3a25603c92bfff3f4f55cd9900a44c8041e3e6679f90709624698d389"", // zz9911v14.vbs ""9585ccea8cdd4782e9a54e549a7b484f5cf9f4e87bf65f9a9e66bf9834481d38"", // zz9911.ps1 ""65faa114fc52ef8ebd0c789f93747e867ec035355cadb6144bbe05c472876715"", // zz9911.exe ""228a45ba3d3deab12a808e55b7d2d0d09963e822c7ff8babcfc01c8b15dd9f47"", // zz9911.lnk ""ada106ec13d0225673257fee6691bf2a0250c154453ea42a31d823bdde07b42b"", // zz9911v9.vbs ""682fc7554ee24aa375bf3acf358f47dfb81149c291b6c10cdd328153297353ea"", // zz9911gpo.vbs ""32bc2918b72ffed2c0f9e21680fbeecac3e309185d0a3e7aeed8b0020e7483b3"", // zz9911.ps1 ""847945ee0357ba428a66f3f6d39caa42ae1d326a657998335fd4488de341febf"", // zz9911gpo.vbs ""83523ecf05d88e5c61ddd9851e70a0a01c81dfd7f4094adc6dbfa53d7ccdb436"", // zz9911_beacon.vbs ""1710288e724fb86719aad4cb9ff17c844151e20bc5acc3c73ad24aa42e530478"" // zz9911_beacon.vbs ]); DeviceFileEvents | where Timestamp > ago(30d) | where SHA256 in (PayloadHashes) or FolderPath contains @""\ProgramData\zz9911probe"" or (InitiatingProcessFileName =~ ""DeutzUpdateTool.exe"" and FolderPath contains @""\Start Menu\Programs\Startup"") | project Timestamp, DeviceName, ActionType, FileName, FolderPath, SHA256, InitiatingProcessFileName, InitiatingProcessCommandLine
-
-Startup script execution and native helper handoff
-
-DeviceProcessEvents | where Timestamp > ago(30d) | where (FileName in~ (""wscript.exe"", ""cscript.exe"") and ProcessCommandLine contains @""\Start Menu\Programs\Startup"" and ProcessCommandLine has ""zz9911"") or (FileName =~ ""rundll32.exe"" and ProcessCommandLine has_any (""zzd32.dll"", ""zzd64.dll"")) or (FileName =~ ""powershell.exe"" and InitiatingProcessFileName in~ (""wscript.exe"", ""cscript.exe"") and ProcessCommandLine has ""-WindowStyle Hidden"" and ProcessCommandLine has ""zz9911"") | project Timestamp, DeviceName, FileName, ProcessCommandLine, InitiatingProcessFileName, InitiatingProcessCommandLine
-
-Credential discovery launched from script hosts
-
-Surface credential and remote-access discovery commands whose process lineage leads back to Windows Script Host.
-
-DeviceProcessEvents | where Timestamp > ago(30d) | where InitiatingProcessFileName in~ (""wscript.exe"", ""cscript.exe"") or InitiatingProcessParentFileName in~ (""wscript.exe"", ""cscript.exe"") | where (FileName =~ ""reg.exe"" and ProcessCommandLine has_any (""SimonTatham"", ""PuTTY"", ""WinSCP"")) or (FileName =~ ""cmdkey.exe"" and ProcessCommandLine has ""/list"") or (FileName =~ ""findstr.exe"" and ProcessCommandLine has_any (""Login Data"", ""Cookies"", ""Web Data"")) | summarize Commands = make_set(ProcessCommandLine, 20), FirstSeen = min(Timestamp) by DeviceName, InitiatingProcessFileName
-
-Connections to the collector
-
-The collector domain also serves legitimate software, so prioritize script-host and rundll32 initiators. Full URL paths may not be available in endpoint network telemetry; use proxy logs where possible.
-
-DeviceNetworkEvents | where Timestamp > ago(30d) | where RemoteUrl has ""deutz-diagnose.de"" | extend CollectorPath = RemoteUrl contains ""/zz9911b/c.php"" | extend ScriptInitiated = InitiatingProcessFileName in~ (""wscript.exe"", ""cscript.exe"", ""rundll32.exe"", ""powershell.exe"") | project Timestamp, DeviceName, RemoteUrl, RemoteIP, RemotePort, CollectorPath, ScriptInitiated, InitiatingProcessFileName, InitiatingProcessCommandLine | order by ScriptInitiated desc, Timestamp asc
-
-Read-only local triage
-
-The following PowerShell lists files in the campaign staging and Startup locations and computes their hashes without executing any discovered content. Missing files can reflect cleanup or quarantine and do not prove that a device was unaffected.
-
-$paths = @( ""C:\ProgramData\zz9911probe"", ""C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup"", ""C:\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup"" ) foreach ($path in $paths) { if (Test-Path -LiteralPath $path) { Get-ChildItem -LiteralPath $path -File -Recurse -Force | Get-FileHash -Algorithm SHA256 } }
-
-MITRE ATT&CK techniques observed
-
-Initial Access
-
-T1195.002 Compromise Software Supply Chain | Malicious payloads delivered through the diagnostic software updater
-
-Execution
-
-T1059.005 Visual Basic | Windows Script Host runs the campaign VBScript files
-
-T1059.001 PowerShell | Beacon launches a hidden PowerShell helper
-
-T1059.003 Windows Command Shell | cmd.exe used for discovery and registry queries
-
-Persistence
-
-T1547.001 Registry Run Keys / Startup Folder | Scripts and a shortcut written to the all-users Startup folder and launched at sign-in
-
-Defense Evasion
-
-T1218.011 System Binary Proxy Execution: Rundll32 | Scripts invoke campaign DLLs through rundll32
-
-Credential Access
-
-T1555.003 Credentials from Password Stores: Credentials from Web Browsers | Browser credential databases collected; DPAPI key recovery attempted
-
-T1555.004 Credentials from Password Stores: Windows Credential Manager | Stored credentials enumerated; credential-store files targeted
-
-T1552.001 Unsecured Credentials: Credentials In Files | AWS, Git, netrc, and remote-access configuration files targeted
-
-T1552.004 Unsecured Credentials: Private Keys | SSH private keys and selected key files targeted
-
-Discovery
-
-T1082 System Information Discovery | whoami, ipconfig, and installed-program enumeration
-
-T1016 System Network Configuration Discovery | whoami, ipconfig, and installed-program enumeration
-
-Collection
-
-T1005 Data from Local System | Files copied and staged locally
-
-Exfiltration
-
-T1048.002 Exfiltration Over Alternative Protocol: Exfiltration Over Asymmetric Encrypted Non-C2 Protocol | Configured HTTPS POST of text and base64-encoded files to a collector
-
-Indicators of Compromise (IOCs)
-
-File indicators
-
-File name
-
-SHA-256
-
-Description
-
-zzd32.dll
-
-b09ff6356f3c540ab735e25eeae925b02e5ca8acc0e63ac80ab709d6f886d3fb
-
-x86 browser-key recovery DLL
-
-zzd64.dll
-
-0e178997831f78d6765ca7b4605e5902e7ffd5a23acae315513f52595eaa1470
-
-x64 browser-key recovery DLL
-
-zz9911_beacon.vbs
-
-07b5af87bb962b204ee92a750e8afce32b7763d22f9d69d2121130c5798c8505
-
-Local collector and existing-PS1 launcher
-
-zz9911v9.vbs
-
-030e9c477dfd2f834e856023af6bd1d7f8485202d1d28fa17ca3ddc3151a9d51
-
-v9 reconnaissance and file uploader
-
-zz9911v8.vbs
-
-b722a866140a2886bf7b4d6e4568d23d73c734146d2501fa38821b587bf5becd
-
-v8 text collector and uploader
-
-zz9911v10.vbs
-
-2ef8fead7ea21cd22005c4f952f633c6cc54eac2c972420c8cf89190fc675606
-
-v10 credential-file collector and uploader
-
-zz9911v11.vbs
-
-fe7ec093fbfe3d4e5524e90a65d5cb3fe1b0ea0b74a4b3366a116275ad33eedf
-
-v11 credential and diagnostic-config collector
-
-zz9911v13.vbs
-
-7759df9d7d413610bbc214962fa700ebd6dc614b77920d5582da0890488de905
-
-v13 browser and DPAPI-file collector
-
-zz9911v12.vbs
-
-9809cdc14163c2de4ed9135aa7846d4a8dcd163ffc8a7289c5e438176069722b
-
-v12 developer/cloud and remote-access collector
-
-zz9911v14.vbs
-
-c0ce01e3a25603c92bfff3f4f55cd9900a44c8041e3e6679f90709624698d389
-
-v14 VPN and network-config collector
-
-zz9911.ps1
-
-9585ccea8cdd4782e9a54e549a7b484f5cf9f4e87bf65f9a9e66bf9834481d38
-
-Local PowerShell DPAPI collector
-
-zz9911.exe
-
-65faa114fc52ef8ebd0c789f93747e867ec035355cadb6144bbe05c472876715
-
-Startup launcher for sibling zz9911.ps1
-
-zz9911.lnk
-
-228a45ba3d3deab12a808e55b7d2d0d09963e822c7ff8babcfc01c8b15dd9f47
-
-Startup shortcut targeting zz9911.exe
-
-zz9911v9.vbs
-
-ada106ec13d0225673257fee6691bf2a0250c154453ea42a31d823bdde07b42b
-
-Earlier v9 VBScript variant
-
-zz9911gpo.vbs
-
-682fc7554ee24aa375bf3acf358f47dfb81149c291b6c10cdd328153297353ea
-
-GPO-path hive and credential-store collector
-
-zz9911.ps1
-
-32bc2918b72ffed2c0f9e21680fbeecac3e309185d0a3e7aeed8b0020e7483b3
-
-Earlier PowerShell payload variant
-
-zz9911gpo.vbs
-
-847945ee0357ba428a66f3f6d39caa42ae1d326a657998335fd4488de341febf
-
-VBScript placed in the Group Policy Startup scripts directory
-
-zz9911_beacon.vbs
-
-83523ecf05d88e5c61ddd9851e70a0a01c81dfd7f4094adc6dbfa53d7ccdb436
-
-Downloader requesting /zz9911b/g.php
-
-zz9911_beacon.vbs
-
-1710288e724fb86719aad4cb9ff17c844151e20bc5acc3c73ad24aa42e530478
-
-Earlier zz9911_beacon.vbs variant
-
-Network indicators
-
-Indicator
-
-Description
-
-hxxps://deutz-diagnose[.]de/zz9911b/c.php
-
-Configured text/file collector; also receives download-error reports.
-
-hxxps://deutz-diagnose[.]de/zz9911b/b.php
-
-Host-identity and downloader-status reporting.
-
-hxxps://deutz-diagnose[.]de/zz9911b/p.ps1
-
-PowerShell download location referenced by an early variant.
-
-hxxps://deutz-diagnose[.]de/zz9911b/g.php
-
-PowerShell download location referenced by another variant.
-
-deutz-diagnose[.]de
-
-Also hosts the legitimate update service; domain-only matches need context.
-
-85.209.49[.]57
-
-Historical serving IP; hosting context, not a standalone malicious indicator.
-
-Host artifacts
-
-Artifact
-
-Description
-
-C:\ProgramData\zz9911probe\
-
-Campaign staging and component directory
-
-C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup\zz9911*
-
-Payloads in the all-users Startup folder (the folder itself is legitimate)
-
-C:\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup\
-
-Observed payload placement; check contents and policy registration
-
-zz_$COMPUTERNAME_ [truncated for CSV - full text is in the JSON export]",first-party,1,full
-92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Security,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
+92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Blog,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
 
 Our legal terms should reflect this new era and the way our customers increasingly use our services. So today we are publishing updates to our Enterprise Subscription Agreement (ESA), Self-Serve Subscription Agreement (SSA), and Privacy Policy to help us more clearly describe how we handle data, including to support our customers with solutions that react to threats in real time. For customers on our standard terms, the updates will take effect on January 15, 2027.
 
@@ -3756,206 +3326,3 @@ If you run Sentinel today, adding Delinea gives you two things at once. The Deli
 
 The Delinea Platform Sentinel Solution is available now in the Microsoft Sentinel content hub and the Microsoft Marketplace. It’s also listed in the Microsoft Intelligent Security Association (MISA) Member Catalog. Setup guidance is in the Delinea documentation.",first-party,1,full
 1357769c9e18,1357769c9e18,2026-12-03 08:00 UTC,General Security News,Microsoft Security,Google News: PwC,AI Security,Article,Agentic AI threats are here: What defenders can do now,https://news.google.com/rss/articles/CBMisgFBVV95cUxOVV8wZ1hPSFEtakdnQnJRNm5NN0dIc1ZKNnpFU3lZdGp6VG1NSVVfVWExOWN3UkMtS3N3QUEwNkdkRWhBeEZxaUtjUGdlUWZRcW5NVTl5MHBaRG1oZWZrdXRhN0RaUXdaZ0pBZlVUM0hhRzZ3ME41T3hDRU0zazQxZWVWTFp4cjVzWGd0Yzc2MkFHMV9TcHh0MkxoLTRpVmhyTmVnd294SzBHb3lqNzNzbzdR?oc=5,,,aggregator,0,none
-0d5341a68a8d,0d5341a68a8d,2026-12-01 00:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Datadog Security Labs,Identity Security Posture Management; Code Security,Article,Age of Entitlement: Attacking Entra's access packages,https://securitylabs.datadoghq.com/articles/entra-access-packages-part-2-escalations/,This post demonstrates how an attacker with access to certain access packages or ID Governance management roles can escalate their access to privileged roles,"Key points
-
-In the previous post in this series, we covered how Entra's entitlement management and access packages function. We also reviewed how access packages may be configured to assign privileged access, even though direct access of privileged Entra roles is prevented.
-
-This post demonstrates how an attacker with access to certain access packages or ID Governance management roles can escalate their access to privileged roles.
-
-In our next post, we'll cover how you can improve the security of these access package configurations.
-
-Introduction
-
-Our last post covered how Entra's ID Governance entitlement management can bundle access to support the user life cycle, as well as background on entitlement management's architecture and management roles.
-
-We then explained how access packages can still include privileged resources, such as:
-
-Assignment of Entra roles with privileges outside of Entra (such as Exchange Administrator)
-
-Role-assignable groups with privileged Entra role assignments (such as Global Administrator)
-
-Sensitive data access in SharePoint and Teams
-
-In this post, we'll take a look at how attackers can target access packages with these sensitive resources through hands-on examples in three categories of access package abuse. Each section covers a different method an attacker may use to impact privileged access packages.
-
-Existing access packages
-
-Let's start by looking at how access packages function. Since access packages assign roles, an attacker can use them to escalate privileges, similarly to direct role assignments.
-
-A user has direct eligibility in an access package if they are listed in that access package's policy or have membership in a group included in that policy.
-
-Users can also have indirect eligibility for a package. This may mean they are able to place themselves in an eligible group, or that they own an agent identity with access package eligibility.
-
-Additionally, an agent identity can be included in an access package's policy if E7 or Agent 365 licensing is in use. This has implications for indirect eligibility that we'll discuss later.
-
-Approval requirements Putting approvals in place reduces the likelihood of an attacker misusing an access package. But if an administrator assumes that access is required for a user's role and disables approval, an attacker could easily use an access package for privilege escalation without administrative interaction.
-
-Our examples below consider scenarios in which no approvals are required for a user to gain assignment to an access package.
-
-Direct eligibility
-
-An attacker who has compromised a user in an access package's policy can request that access package from the My Access portal. If no approvals are required by the access package's policy, this could allow an attacker to immediately escalate their privileges to gain access to all resources contained in the access package.
-
-This is the exact type of behavior that an access package is designed to enable, but manipulated for malicious purposes, and it can happen when it's not obvious or expected. For example, an administrator may configure an access package based on implicit trust of the users requesting it, without expecting that user would ever be compromised.
-
-Let's walk through a scenario to illustrate this.
-
-Let's say an administrator has created an ""Exchange Admins Access"" access package to grant the Exchange Administrator role. They've configured a policy on this access package to allow users who need to manage Exchange to request it on their own behalf at any time. Since this is related to standard user role functions, the administrator hasn't configured an approval requirement.
-
-An attacker with access to this user's account can navigate to the tenant's My Access portal at myaccess.microsoft.com/@{TenantDomain}.onmicrosoft.com#/access-packages to review previously requested access packages.
-
-They notice the ""Exchange Admins Access"" package:
-
-By selecting the access package, the attacker is able to request it for themselves:
-
-After approval, the access package status changes to ""Delivering"" in the request history panel. In this case, the status changes immediately since the access package policy is auto-approved:
-
-The Exchange Administrator role is assigned to the compromised user during access package delivery:
-
-At this stage, the attacker obtains the Exchange Administrator role through the eligible access package. The lack of approval requirements and user's direct eligibility in the access package policy made it possible to escalate privileges without interaction by an administrator.
-
-Indirect eligibility
-
-Even without access to a user with direct eligibility to an access package, an attacker with the ability to modify group membership or trick dynamic group filters can make themselves eligible for an access package. Agent blueprint owners can also become eligible via their owned agent identities.
-
-Once eligible, an attacker can escalate as seen in the direct eligibility scenario above.
-
-Dynamic groups Dynamic groups based on basic user properties can be manipulated by an attacker holding any role with the microsoft.directory/users/basic/update permission. This permission is typically limited to privileged Entra ID roles but is not considered privileged on its own when included in a custom role.
-
-For example, let's say a dynamic group with the filter user.department -eq ""IT"" is eligible for an ""IT Administrators"" access package. An attacker with the above permission can update their department to IT. This results in the attacker joining the group the next time the dynamic filter updates membership.
-
-Once their account is added to the IT users group, the attacker can request the IT department's access package.
-
-Group owners Group owners can modify group membership. An attacker with the owner role over a group in an access package policy can add themselves into the group, and then request that access package based on their new group membership.
-
-Entra Agent IDs If E7 or Agent 365 licensing is in use, agent identities may also be included in an access package's policy.
-
-Any owner of the agent blueprint associated with an agent identity can add a credential to the agent blueprint, then authenticate as the agent identity. More details on agent identity takeovers via credential are available in our previous post on this topic.
-
-Once the attacker is acting as the agent identity, they gain eligibility in the access package's policy as that identity.
-
-Malicious access packages
-
-For our second example, let's consider the impact of ID Governance management roles.
-
-Attackers with the ability to create or manipulate ID Governance settings can use these privileges to add themselves to access packages, weaken existing access packages, or add backdoor organizations into access package policies.
-
-Creating malicious access packages
-
-The following ID Governance roles can add new access packages to a catalog:
-
-Catalog Owner
-
-Access Package Manager
-
-An attacker who has compromised a user with one of these roles can create a malicious access package to grant existing catalog resources to their own account.
-
-This time, our example scenario will look at the impact of an attacker gaining membership to a role-assignable group through an access package. This group holds a privileged Entra role assignment.
-
-Let's say an administrator grants a user the Access Package Manager role over the ""Company Catalog"" catalog to create additional access packages for the company. An attacker who has compromised the user with the Access Package Manager role can create new access packages with the catalog's existing resources.
-
-Later on, the administrator creates a ""Global Admin Role Group"" and assigns the Global Administrator role to it. They add this group as a resource to the same catalog to be used in an access package for administrators.
-
-This is an inadvisable way to use access packages, but not unthinkable if access to multiple resources needs to be bundled and delivered to high-privileged users at once. In this case, the administrator has decided to include the group for convenient user onboarding.
-
-On discovering this, the attacker can create a new access package using the Access Package Manager role to elevate their privileges:
-
-While creating the access package, they find that the ""Global Admin Role Group"" can be added as a resource. They configure the access package to grant themselves membership in the privileged ""Global Admin Role Group"" group:
-
-Finally, they configure a policy to allow their account to request this access package:
-
-They also disable policy requirements for justification and approval:
-
-The attacker then requests their malicious access package from the My Access portal:
-
-Once requested, the access package is delivered, and the attacker gains the Global Administrator role through membership in the ""Global Admin Role Group"":
-
-Tampering with existing access packages and assignments
-
-The following ID Governance roles can modify policy settings or assignment of access packages:
-
-Catalog Owner
-
-Access Package Manager
-
-Access Package Assignment Manager (assignment only)
-
-Users with these roles can directly assign access packages to their own account. This will bypass the request and approval workflow specified by the access package's policy.
-
-If a user has the Catalog Owner or Access Package Manager role, they can also disable required approvals and life cycle settings in an access package's policy.
-
-Adding malicious organizations
-
-Users with the Connected Organization Administrator role can add external organizations to ID Governance. Once added, these organizations can be included in access package policies to allow new guest users to join the tenant with bundled access through an access package.
-
-An attacker with this role in addition to a role allowing access package policy modification could add a connected organization they have control over to ID Governance. They could then add that organization to an access package policy. In the future, the attacker would then be able to add their own guest users through this access package.
-
-Lifecycle workflow misuse with access packages
-
-Sometimes features can have unintended uses for privilege escalation. To wrap up our investigation of access package privilege escalations, we'll look into a scenario where lifecycle workflows can be misused. This use of lifecycle workflows allows modification of membership in a group eligible for additional privileges through an access package.
-
-First, let's take a look at how lifecycle workflows function.
-
-What are lifecycle workflows?
-
-Lifecycle workflows are an ID Governance feature that automates user management tasks without manual scripting. This includes requesting access packages, enabling a user's multi-factor authentication (MFA) configuration, and executing custom extensions.
-
-Identities with the following permissions can manage lifecycle workflows:
-
-Entra role: Lifecycle Workflow Administrator
-
-Custom roles: microsoft.directory/lifecycleWorkflows/workflows/allProperties/allTasks
-
-Application permissions: LifecycleWorkflows.ReadWrite.All, LifecycleWorkflows-Workflow.ReadWrite.All
-
-Lifecycle workflows were designed with significant limitations to prevent their misuse by attackers. For example:
-
-Groups: Users can be added only to non-role-assignable groups. Mail-enabled, distribution, dynamic, and role-assignable groups are not supported.
-
-Users: Users modified by lifecycle workflows can have no membership in role-assignable groups or role assignments.
-
-Credentials: A temporary access pass (TAP) can only be set on a user with no recorded logins, no role assignments, and no multi-factor authentication methods set.
-
-However, the following modifications are still possible:
-
-Groups: Add a user to a non-role-assignable group.
-
-User properties: Update basic user properties.
-
-When certain configurations are in place, these modifications can be used to escalate privileges.
-
-Modifying non-role-assignable groups
-
-If an access package policy is configured to allow a non-role-assignable group as its eligible users, an attacker can use the Lifecycle Workflow Administrator role to add their own account into the eligible group.
-
-Our final scenario looks at the impact of an attacker gaining membership to a non-role-assignable group. This allows them to request access to the previous example's privileged role group.
-
-This time, the administrator has created an access package assigning the ""Global Admin Role Group,"" but based its policy on the ""IT Admin Management Group."" Users in this non-role-assignable group can request membership in the ""Global Admin Role Group,"" which is assigned the Global Administrator role.
-
-The attacker has compromised a user with the Lifecycle Workflow Administrator role and creates a new workflow:
-
-They select the ""Add user to groups"" workflow task:
-
-Searching available groups, they find that the ""IT Admin Management Group"" is an option for membership and select it to add to the workflow:
-
-Once created, any Lifecycle Workflow Administrator can run the policy on demand:
-
-In this case, the attacker selects their own account for the lifecycle workflow run:
-
-Once the workflow has run, the attacker is a member of ""IT Admin Management Group."" They are now eligible to request access to the target access package:
-
-Delivery of this access package assigns the attacker the Global Administrator role through group membership:
-
-Modifying user properties
-
-Users with the Lifecycle Workflow Administrator role can also modify basic user properties through the ""Update user attributes"" task.
-
-An attacker with this role can use this to gain membership in dynamic groups with filters based on basic user properties, similar to the indirect eligibility scenario earlier in this post.
-
-Conclusion
-
-In this post, we looked at real scenarios in which attackers can abuse access packages to gain privileges in Exchange and Entra. Direct and indirect eligibility in access package policies, as well as permissions associated with ID Governance roles, can ultimately allow an attacker to gain privileged roles using entitlement management.
-
-Our next post will provide guidance on improving security for access package configurations like those we targeted today, monitoring your environment for suspicious access package changes, and removing unwanted access package assignments.
-
-We're always eager to hear from you. If you have any questions, thoughts, or suggestions, send us a message at securitylabs@datadoghq.com, or open an issue. You can also subscribe to our newsletter or RSS feed.",first-party,1,full

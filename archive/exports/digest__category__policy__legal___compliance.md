@@ -1,8 +1,86 @@
-# CI Overwatch digest: 2026-12-31 04:41 PHT
-60 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-31 09:53 PHT
+64 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (60)
+## Policy, Legal & Compliance (64)
+### [NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/)
+2026-12-30 · Bleeping Computer
+Evidence: press · single source · full text
+
+> Anthropic and OpenAI have confirmed that they independently discovered weaknesses while testing unreleased AI models
+
+The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins.
+
+In a joint statement on Wednesday, five U.S. federal agencies responsible for national intelligence, cybersecurity strategy, digital defense, and technical standards said that AI labs shared “novel findings that pose a risk to some traditional public key cryptography.”
+
+The agencies are calling for an accelerated transition to post-quantum cryptography (PQC), urging organizations to make it a priority and act with greater urgency.
+
+The Office of the Director of National Intelligence (ODNI), Office of the National Cyber Director (ONCD), National Security Agency (NSA), Cybersecurity and Infrastructure Security Agency (CISA), and the National Institute of Standards and Technology (NIST) named the algorithms that should be replaced on an accelerated timeline:
+
+DSA (Digital Signature Algorithm)
+
+Deprecated Diffie-Hellman groups (such as IKE groups 22, 23 and 24)
+
+Elliptic Curve Pairing-based cryptography
+
+Cryptography based on Prime Field Elliptic Curves other than P-384 or P-521 (such as EC DH P-256, EC DSA P-256, or Ed25519)​
+
+The agencies described DSA, the deprecated Diffie-Hellman groups, and pairing-based cryptography as "the most vulnerable" and said they should be mitigated immediately.
+
+However, the elliptic curves have the broadest impact: P-256 underpins many TLS connections and digital certificates, while Ed25519 is commonly used for SSH keys and software signing.
+
+“Elliptic curve cryptography should be quickly transitioned in accordance with NSA’s CSA and guidance from NIST and CISA,” the agencies said.
+
+What is known about the weaknesses
+
+Public-key cryptography uses mathematically related public and private keys. The underlying mathematical problems are easy to compute in one direction but very hard or infeasible to reverse without the private key.
+
+If a weakness makes reversing them much easier, attackers could potentially recover private keys, decrypt communications, impersonate websites, or forge digital signatures.
+
+Anthropic and OpenAI have confirmed that they independently discovered weaknesses while testing unreleased AI models.
+
+The companies said that the flaws lie in the mathematical foundations rather than in the software itself, but did not name all affected algorithms.
+
+The U.S. agencies’ statement does not explain the weaknesses, say how practical an attack would be, or report any exploitation. It also does not mention RSA.
+
+On December 2, ONCD, NSA, and CISA said the advances did not pose an immediate and widespread threat. While the assessment has not changed, migration should be treated with greater urgency.
+
+Replacing vulnerable algorithms
+
+The agencies urged organizations to move to NIST's post-quantum cryptography standards, which OpenAI and Anthropic say are not affected by their discoveries.
+
+Google has already announced that starting March 15, 2027, Chrome will block website certificates if any certificate authority (CA) in their chain uses an ECDSA P-256 key.
+
+The change applies to certificates that chain to a root in the Chrome Root Store, not to locally trusted private PKIs.
+
+According to Google, P-256 CAs accounted for about 25% of the unexpired TLS certificates trusted by Chrome as of December 2, although more than 99% of those were due to expire before the deadline.
+
+Organizations that cannot make the transition should switch to algorithms that remain approved under NIST's revised guidelines.
+
+For the most vulnerable algorithms, organizations that cannot switch right away are recommended to use compensating controls or additional layers of protection.
+
+High-value assets should come first when the algorithm and exposure are the same. The agencies also advised considering whether systems are internet-facing, how long data must remain confidential, and whether keys support authentication or trust infrastructure.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness
+
+Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings
+
+Anthropic, OpenAI confirm flaws in cryptography securing the internet
+
+CISA confirms SonicWall auth bypass now exploited in attacks
+
+CISA: SonicWall SMA1000 flaws now exploited by ransomware gangs
+
 ### [Google reports theft of two AI models to SEC](https://databreaches.net/2026/12/30/google-reports-theft-of-two-ai-models-to-sec/)
 2026-12-30 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -10,6 +88,20 @@ Evidence: press · single source · excerpt only
 > The attacker exploited a vulnerability involving an employee credential to
 
 As reported to the SEC by Alphabet in its 8-K filing yesterday: Item 1.05. Material Cybersecurity Incidents. On December 24 and 25, 2026, Google LLC (“Google”), a subsidiary of Alphabet Inc. (Alphabet”), experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to...
+
+### [NCSC statement on algorithms requiring post-quantum cryptography migration](https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration)
+2026-12-30 · NCSC UK
+Evidence: first-party · single source · full text
+
+> Richard Horne, NCSC CEO said: "The update issued from our US partner, the NSA, builds on the advisory published in December and shares further technical insight into the...
+
+Richard Horne, NCSC CEO said:
+
+"The update issued from our US partner, the NSA, builds on the advisory published in December and shares further technical insight into the specific algorithms that organisations should address as a priority, to support their prompt and effective migration to post-quantum cryptography (PQC).
+
+"This update does not change the calculus on PQC migration but it does reflect the importance of our advice, that UK organisations with high value data, running critical systems, or with complex technical dependencies, should be urgently working towards the NCSC's advised timelines to post-quantum cryptography (PQC) migration, with a particular focus on completing the highest priority actions by 1st January 2031.
+
+“We have recently published details of how, through 2027, the NCSC will continue to support organisations with guidance on their PQC migration and keep our timelines and advice under review to ensure the UK's security."
 
 ### [An Alleged ShinyHunters Leader: What the FBI Claimed, What the Dutch Allege, and What the Defense Says](https://databreaches.net/2026/12/29/an-alleged-shinyhunters-leader-what-the-fbi-claimed-what-the-dutch-allege-and-what-the-defense-says/)
 2026-12-29 · Databreaches.net
@@ -218,6 +310,10 @@ These are all big money-makers for scammers. According to the most recent FBI fi
 Coordinated police action across borders is vital to recover the proceeds of fraud, noted Tomonobu Kaya, Director of the Interpol’s Financial Crime and Anti-Corruption Centre.
 
 “Interpol’s secure channels and tools enable authorities to quickly stop fraudulent transfers and follow criminal assets across borders,” he added. “With the General Assembly's endorsement of the Silver Notice as a permanent capability, member countries now have another powerful means of tracing illicit funds.”
+
+### [AI could improve insurance productivity, but cyber and regulatory risks persist: KPMG survey](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYVI4NXg2UGl6VHEwZDlNTHM5T1VlOVlWNndWSzZlakNTd1o4UDNrY3NUaVRUYUF6Q1FxUDFPZ05xNUUzd0d0RFB1dnhwM2VGbFpvRkFiYVBDd3lrREZOak0xLWNaMlVCVTNSb2ZPYnpBYi1DYTRfUVpybVdjb1ZTSUZxX1ltbXRYeFVEMTBzalBCZkZOeVZNVUpfMFNHamNjd2lYaF91T0x3aG16Tml4UXh0bzl5dm04cGNVbFVxYV8tWlpDYmpMc1poZ25IVUFEWkpyb2JVWDYxbHVpN3pjcHFUY0hEUQ?oc=5)
+2026-12-24 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [NIS2: From implementation to supervisor readiness](https://news.google.com/rss/articles/CBMikgFBVV95cUxNODd6Ni1ySFN3dVR2dEVfRXNzX0M0YlVuekduNkFpc2l0Sl8zelZyd0RfdmoxTzFRb1RSNENnOXZ5OVBmeGZ6SEc0WmxIeDVudDlJN0NFWkJtNE9pWFJvOWlmMlI3VDlPSWQ5a1NfNXRNNTVYeV9Wa21NWGNPUlRXYnExbk1YR0JqbEJOU0gwZWY1dw?oc=5)
 2026-12-23 · Google News: KPMG · KPMG
@@ -2404,6 +2500,10 @@ The timeline for PQC migration from the National Cyber Security Centre (NCSC) ur
 ### [Booz Allen Hamilton (NYSE:BAH) Jumps 12% as NSA Urges Swift Move to Post-Quantum Cryptography](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0c4TXhVbDBFNjBNT1Exd21PY0NIclVTcm9YZWNnSlR4TXdqR0tNU3NuZU52WEN1UllzX3V3eld2OGlLVURDQjZsbm1CUU5XN0REMkhycXM2b2wxRy12RExOSS0wMTd3Z18wT2w5ZjQzaGExYlcwaGVzUk9WQmNqYkVFV3dwSDl4NE9UYUVBNEh6TFZ3d3lGTDN3OUJuX04zZ2haak5WVWlvUXdGa0FpNGhHYm4taWUwdkJlbzVSU0tJM2s?oc=5)
 2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · 10 sources · no text
+
+### [Booz Allen Soars 12% as SAIC Raises Guidance and NSA Urges Post-Quantum Encryption Push](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSGtQSzBJOHR5X3VZTnVGSDFPdGZqMHJmSk9nVklfeUNrZk1USWdPU1Q4WFZ6NmJMRUk0eU9MMUdGQkNDUlBpanJsRjZhcDRMbzBsTEJ3Y2JoRDlyRXYzVXpJTDRRMmZXVWRlQVdvTW11WEhlTl9obTBxa1dBRnMxRUt3UVNKYzJwZEZNUFZOV0FKZkQxOWpnYkhhWHo0VlBCSWZWdE1EelEzRE5pYU11TlRR?oc=5)
+2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
 
 ### [ARTEX is being used by attackers: What the FBI alert means for your Identity Security](https://www.silverfort.com/blog/artex-is-being-used-by-attackers-what-the-fbi-alert-means-for-your-identity-security/)
 2026-12-03 · Silverfort Blog
