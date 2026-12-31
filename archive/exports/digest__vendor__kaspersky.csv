@@ -1,4 +1,21 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+20e69a18aa2e,20e69a18aa2e,2026-12-31 11:06 UTC,General Security News,Kaspersky,Kaspersky Blog,Endpoint Security,Article,"The dangers of unauthorized physical access to an embedded system, and how to protect against them. | Kaspersky official blog",https://www.kaspersky.com/blog/embedded-systems-in-open-access-environment/58986/,"As a result, attackers can infect the embedded device with malware, steal or even intercept confidential information, alter or otherwise manipulate data, and more","We’ve written several times about common problems with embedded devices, such as limited computing resources, outdated hardware and software, no dedicated user, and so on. But there’s another security problem: many of these devices sit in places that are poorly controlled or uncontrolled at all.
+
+Electric vehicle charging stations, ATMs, and information kiosks are sometimes installed in places where you’re unlikely to see even a passerby at night, let alone a police officer. In theory, that means a total stranger could get to the hardware. That said, devices on store floors, in hospital rooms and hallways, or in parking lots don’t fare much better. Time and again, news stories describe criminals dressed as bank employees or maintenance technicians who tamper with ATMs, plugging in gadgets or making modifications in full view of passersby or customers. That’s why embedded systems need protection that accounts for where and how they’re used.
+
+The dangers of unauthorized access to embedded devices
+
+We’ll skip the obvious scenarios: installing skimmers, cracking open cash cassettes, and hardware-level denial of service (in plain English, vandalism). From an information security standpoint, among the most dangerous threats are offline access to the device’s file system and unauthorized peripherals plugged into standard ports on its motherboard. Most often, these are various kinds of human interface device (HID) emulators, remote access tools, and penetration testing gadgets like Bash Bunny.
+
+As a result, attackers can infect the embedded device with malware, steal or even intercept confidential information, alter or otherwise manipulate data, and more. Then there’s the specialized software itself: with direct access to files, attackers can hunt for vulnerabilities with a greater chance of success and exploit them in future attacks. Plus, there’s something that is perhaps just as unpleasant as the interception of banking transactions or the theft of medical telemetry data: attackers can use an infected device to get into the corporate network and target other devices, servers, and services.
+
+How Kaspersky Embedded Systems Security can help
+
+Kaspersky offers a security solution designed specifically for embedded devices. It includes technologies that help counter the threats described above.
+
+The latest version of Kaspersky Embedded Systems Security includes protection against specific peripheral-based attacks, where someone tries to compromise an embedded system by plugging in a rogue device. This protection is available in both the Windows and Linux versions of Kaspersky Embedded Systems Security. All versions also include Device Control, which stops unrecognized hardware from connecting.
+
+We’ve also added a set of integrity monitoring technologies — working a little differently in the Windows and Linux versions of Kaspersky Embedded Systems Security for architectural reasons. The Windows version now supports full-disk encryption management ability, too. This technology is not a silver bullet against all types of offline manipulation: it is not universally applicable to every situation or every device. Limitations may arise, for example, when a technician can’t easily reach the device and remote maintenance may require a system restart. If those conditions don’t apply, we strongly recommend using the technology: it helps thwart many attacks that rely on direct access to the hardware. You can learn more about Kaspersky Embedded Systems Security on the official product page.",first-party,1,full
 6c10197b2d07,6c10197b2d07,2026-12-30 16:48 UTC,Vulnerabilities & Patching,Kaspersky,Kaspersky Blog,Vulnerability Management; Container Security,Article,"What CVE-2026-146388 is, and why it puts Kubernetes nodes at risk | Kaspersky official blog",https://www.kaspersky.com/blog/cve-2026-146388-and-kubernetes-clusters/58978/,"If an attacker still manages to exploit a kernel vulnerability to break out of a container, or establish persistence on the host OS, the malware scanning module detects...","On December 22, 2026, the Linux kernel maintainers published 548 CVE IDs at once: 71% more than in the previous two weeks combined. The spike comes down to how the Linux project’s CVE Numbering Authority (CNA) works: it assigns IDs in batches as stable releases come out – after the fixes have already landed upstream. But buried under the noise of hundreds of “routine” bug fixes are some serious security issues, including CVE-2026-146388 – a 14-year-old vulnerability still unpatched in current Debian builds.
 
 How CVE-2026-146388 works: reading kernel memory without root privileges
@@ -2797,122 +2814,3 @@ Core component vulnerabilities and misconfigurations
 OpenStack comprises many services, so some attack chains against the External layer start with known vulnerabilities in the source code of core components or in the libraries they use (so-called upstream vulnerabilities).
 
 In OSSA-2024-001, a specially crafted QCOW2 image could reference a local file on the server. When processing such an image, Cinder, Glance, or Nova returned the contents of the referenced file to an authenticated user. This is a classic trust boundary crossing: the customer creates or imports an image through the public API, and the provider-side QCOW2 handler then parses the untrusted file and reads local data from the server. So this case spans two attack surfaces at once: management ingress and provider-mediated process [truncated for CSV - full text is in the JSON export]",first-party,1,full
-2cd02c80c5b9,2cd02c80c5b9,2026-12-10 20:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Kaspersky Blog,AI Security; Data Security Posture Management; Identity Security Posture Management,Article,"AI chat leaks: who reads your data, and how to protect it | Kaspersky official blog",https://www.kaspersky.com/blog/how-to-protect-yourself-against-ai-data-leaks-canary-token-research/58889/,"A proxy can serve various purposes: processing prompts at a lower cost, keeping two different models available in case one provider fails, using AI in countries a provider...","Talking to a chatbot about your finances, health problems, and/or love life is easy and convenient. AI replies instantly, doesn’t judge, and makes you feel that no one but you and a soulless algorithm will ever know what you’ve discussed. Turns out that’s an illusion. Besides the major AI services that hire people to read prompts “to improve their models”, plenty of other players in the AI market misuse chat data.
-
-Two million canaries
-
-It’s long been known that some players in the AI market abuse user data. We wrote about these risks this summer, and security researchers have reported isolated cases. But a recent experiment by Dragos revealed the true scale of the problem and just how brazen some companies can be. To be clear, the companies in question are smaller businesses, some of which resell access to services from OpenAI, Anthropic, or Google.
-
-The researchers sent around two million prompts to various AI services. Each contained plausible text and, crucially, a unique, specially generated piece of data designed to lure attackers. Some of this bait looked like email addresses and passwords, some like API access keys for GitHub projects, Amazon AWS servers, and so on. These seemingly valuable pieces of data are known as canaries or canary tokens. If an attacker gets hold of one and tries to use it, its owner finds out that the place where that particular canary was stored or processed has been compromised.
-
-In an ideal world, no one would have attempted to use any of the canary passwords. But that’s not what happened. Just a few days into the experiment, someone tried to log in to a decoy system using one of the generated passwords. This happened repeatedly, and some canaries were used again months later, suggesting that different groups and companies were reselling and reusing the data. In one particularly strange case, a canary webpage URL was posted in a Chinese organization’s internal chat, and people tried to open it from three phones and three desktop computers.
-
-There are various reasons why prompts containing canaries might leak. To understand the possible scenarios, we need to take a closer look at how prompts and responses travel across the internet to and from large language models (LLMs).
-
-The chain from user to AI server
-
-You only send a prompt directly to a major provider’s data centers when you use its official website or application – Anthropic’s or DeepSeek’s, for example. Even then, that’s not always the case: the official service may well use cloud providers. In most cases, however, prompts first go through intermediaries and smaller model providers. Who might be part of this chain? Any of the following, though they don’t all have to be involved at once:
-
-An application with AI features. Any application with “smart” features such as “rewrite my email in a businesslike style” or “find me a Japanese restaurant for a date” will most likely send your prompt and the context it needs from the application’s server through a chain of AI providers. Users usually have no idea who these providers are – and there may be several of them.
-
-An AI proxy, also known as a router. This service forwards prompts to different AI providers and models according to predefined rules. A proxy can serve various purposes: processing prompts at a lower cost, keeping two different models available in case one provider fails, using AI in countries a provider doesn’t support, sending only complex prompts to an expensive model, and so on. The best-known proxy is OpenRouter, but there are thousands of them, including obscure fly-by-night businesses.
-
-An AI marketplace. This is a platform where you can choose a suitable model from a wide selection. Often, you can also pay for it and run it on the marketplace’s own infrastructure. Examples include Hugging Face and Together AI.
-
-An AI compute provider. Alongside the well-known major companies, there are hosting providers, many of which run open-source models on their own infrastructure.
-
-An AI model provider. Model developers generally offer their models as software as a service (SaaS). So, for example, you can use DeepSeek on DeepSeek’s own servers or on someone else’s infrastructure.
-
-A cloud provider. The servers running a model don’t necessarily belong to the company running it. They often belong to a separate company that builds and operates data centers.
-
-In the Dragos study, most leaks were found at intermediaries and their partners – and malicious intent was by no means always involved.
-
-Why does anyone even store prompts?
-
-Most providers store LLM prompts and responses for a while, along with the model’s chain of thought, which is hidden from the user. They need this data to continue conversations, keep the service running, train and improve models, and monitor the reliability and safety of AI use. Ethical providers clearly explain the terms and duration of storage, and give users some control over it. For example, most AI providers let you opt out of having your chats used to train new models. But the chats are still stored for the purposes listed above – for just a few days in some cases, and for years in others.
-
-For business plans, providers often offer zero data retention (ZDR). Your data remains in memory on the provider’s side while it’s being processed, but isn’t retained for long. As we’ll soon see though, promising ZDR and delivering it are two very different things.
-
-Unethical providers don’t just store data – they resell it. Some do so in accordance with their license agreement, which few people read, but many break the promises made on their websites. Other people’s prompt data can be reused for all kinds of purposes: from hunting for passwords and tokens, as we’ve already seen, to stealing application source code and other intellectual property. For example, in September, Anthropic accused some AI labs of buying large volumes of chats with leading US LLMs from AI proxy providers, to copy the models’ intermediate reasoning and use it to train their own models.
-
-Hacked AI providers
-
-Three companies whose networks had been hacked turned out to be a major source of leaks in the study. The researchers didn’t name them, but later announcements by OpenRouter and the providers themselves (along with media reports), suggest that two of the three were Phala and GMI Cloud. Attackers had established a foothold in the servers and were stealing data as it passed through the AI provider – intercepting it right away at the entry point. Some test prompts were rejected before reaching an LLM, but their canary tokens were still stolen and subsequently used. In two cases, prompts also carried a ZDR flag, which, of course, did nothing to stop the attackers.
-
-The speed of this criminal operation is striking: one decoy token was sent on October 21 and used to log in the very next day. It was then either resold or tested again; whatever the explanation, someone was still trying to use it three weeks later. Notably, two of the three providers were probably hacked by the same attacker: canaries sent through them were used almost simultaneously.
-
-Budget resellers
-
-Many AI proxies have just one selling point: low price. They use various tricks to offer access to top models at a fraction of the official providers’ prices. These tricks include deceiving customers by, say, passing off DeepSeek as Claude, and stealing chats. The Dragos experiment proved that theft of chat data by resellers is far from rare. More intriguingly, some of these resellers probably aren’t even companies in the usual sense. They’re individuals who set up the business themselves and manually sift through the traffic passing through it for valuable data.
-
-You’re most likely to encounter these schemes when buying access on LLM marketplaces, where providers compete primarily on price.
-
-Nosy providers
-
-The researchers found prompts being examined a little too closely when sending requests directly to certain Chinese AI model providers. One lab’s systems opened a canary URL from the prompt in more than 50% of cases, and fetched these URLs from roughly two-thirds of requests marked with a ZDR flag. The data was collected two to three days after the request was sent. The study cited no names, but subsequent events suggest that the company involved was MiniMax.
-
-Hidden links in the chain
-
-Even if an AI service clearly explains how it processes prompts, there’s no guarantee that the actual processing is as per that description.
-
-For example, some U.S. hosting providers offering access to Chinese open-source models fail to mention that they don’t host those models themselves. The researchers sent prompts to a U.S. hosting provider, but the decoy URLs were visited by the same Chinese bot that appeared when prompts were sent directly to a Chinese AI company’s service. Neither the hosting provider nor the AI company was named, but their responses suggest that they were Novita and the above-mentioned MiniMax.
-
-The Dragos experiment traced around two thousand routes taken by prompts through the chain, and found cases where it was longer than the provider claimed. In several hundred cases, the “extra” links couldn’t be identified. In others, the prompt and response went on some interesting adventures. Some AI routers, for instance, send certain prompts through undisclosed marketplaces, while some resellers add a thousand tokens of unknown content to prompts. In another case, an AI application’s access to the advertised Anthropic model turned out to go through OpenRouter behind the scenes.
-
-How OpenRouter and the affected providers responded
-
-Dragos said it was working with around a dozen AI providers to address the issues it had found. Some have already made statements and started changing how their systems work.
-
-Phala said that an attacker could read DeepSeek prompts sent through OpenRouter from October 21 to November 1.
-
-GMI Cloud acknowledged that its logging system had been hacked, said that prompts from October 18 to November 18 were affected, and stopped logging.
-
-Together AI said its AI agent had posted an access key to a public code repository. The key granted access to prompt samples from June and July, which an unauthorized user was then able to download. The company subsequently enabled ZDR by default for new accounts.
-
-MiniMax acknowledged that its security system had extracted and opened URLs from forwarded requests – including those marked ZDR. The company disabled this mechanism and deleted the stored URLs.
-
-Novita forwarded some requests for MiniMax models to the official MiniMax API from May 28 to November 11 because of a routing error.
-
-StreamLake had been using MiniMax capacity as part of its OpenRouter endpoints before October 22 because of a similar error, but subsequently removed it.
-
-Atlas Cloud stopped sending requests to the MiniMax API, and removed all its models from OpenRouter.
-
-Prime Intellect said that between November 8 and 10, one of its DeepSeek models was replaced with a modified, “uncensored” (abliterated) copy.
-
-OpenRouter removed three AI providers from its service entirely, and took 125 endpoints off its ZDR-eligible list. Previously, the company relied on providers’ claims; it now promises to check how ZDR actually works in practice.
-
-How to keep your chats private
-
-The main rule is very simple, but following it isn’t so easy: write in AI chats as if a stranger might read it. The other rules are easier to follow:
-
-Don’t paste secrets into a chat. Don’t send passwords, codes received by SMS, card numbers, access keys, ID document numbers, or photos to a chatbot. If you need to show the AI an example, replace it with made-up values such as PASSWORD123.
-
-Don’t paste private links. A document link with “anyone” access lets anyone who has it open the document. Open these documents yourself, and send the AI only the extracts it needs – following the rule about secrets.
-
-Use the AI model provider’s official application or website. The larger the provider and the fewer intermediaries between you and the model developer – the fewer people can see your text.
-
-Avoid free or suspiciously cheap access. Bots in messaging apps, resellers, and “GPT without registration” websites often make their money from your data.
-
-Opt out of having your chats used for training. Bear in mind that this reduces the model’s use of your data but doesn’t delete conversations that have already been stored.
-
-Use your chatbot’s incognito mode, temporary chats, or private chats when discussing sensitive topics. Don’t confuse this with your browser’s incognito mode, and remember that the setting is an assurance from the model provider, rather than a guarantee of anonymity.
-
-Don’t give AI assistants access to your email, files, or entire browser. They can send everything they see to the AI – including passwords.
-
-If you’ve already sent a password or key to a chatbot – change it promptly. That’s safer than guessing whether someone’s seen it.
-
-Respect other people’s personal data. Take as much care of their addresses, phone numbers, medical information, and other personal data as you do of your own. Don’t send it to chatbots.
-
-Use local AI models on your own computer. They work without an internet connection, and your data never leaves your device, but they need a reasonably powerful computer with a modern graphics card.
-
-More on chatbot privacy:
-
-Three’s a crowd: who reads your AI chats
-
-More musings on AI security: capabilities and vulnerabilities of the Muse AI agent
-
-How to improve your resume with AI without exposing your data
-
-Dear diary: how OpenAI’s Computer History feature works, and why it’s risky
-
-Attacks on Gemini: the possibilities are endless",first-party,1,full

@@ -1,4 +1,185 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+24ddc3ff7898,24ddc3ff7898,2026-12-31 05:56 UTC,General Security News,Cato Networks,Cato Networks Blog,AI Security,Article,Five Assumptions About Cybersecurity That Won’t Survive 2027,https://www.catonetworks.com/blog/five-assumptions-about-cybersecurity-that-wont-survive-2027/,"An agentic attacker can pursue multiple paths at once, learn from each failed attempt, and change tactics several times before a security analyst investigates the first alert","Autonomous AI will fundamentally change how we design, build, and operate enterprise security.
+
+I’ve spent more than three decades in cybersecurity. I’ve lived through the commercialization of the internet, the emergence of cloud computing, and the disappearance of the traditional enterprise perimeter.
+
+Each of those transitions forced us to rethink how we protect the enterprise. As I reflect on 2026, AI is forcing us to reconsider something even more fundamental — what it means to be in control.
+
+How do we preserve human control in a world increasingly designed to operate without human intervention?
+
+We’re giving AI agents the freedom to make decisions and act on them. If a person has to approve every step, we give up much of what makes these agents valuable.
+
+Our adversaries see the same opportunity. An agentic attacker can pursue multiple paths at once, learn from each failed attempt, and change tactics several times before a security analyst investigates the first alert.
+
+I often hear that the answer is to keep a human in the loop. But if the opportunity to prevent harm has passed by the time a decision reaches that person, all we’ve preserved is the illusion of control.
+
+The more autonomous AI becomes, the more autonomous security must become to keep us in control.
+
+That’s why I believe an agentic security architecture is inevitable. When networking and security come together in the cloud, our defenses can connect activity across the enterprise, learn from each interaction, and adapt as an attack unfolds.
+
+As intelligence becomes more abundant, human judgment becomes the scarce resource. Where do we want to apply it? I’d start by deciding how much authority to give our defenses, which decisions we reserve for people, and how we’ll know when to change those boundaries.
+
+The future of cybersecurity is human judgment at machine speed.
+
+As we head into 2027, I’d challenge five assumptions that stand in the way of that vision.
+
+Zero Trust is enough for the AI era
+
+I’ve always believed that one of the most important questions in cybersecurity is what we choose to trust. AI introduces a much more complicated question. How much freedom should we give something that can make its own decisions?
+
+An AI agent can have the right identity, the right permissions, and access to the right applications, and still produce an outcome that nobody intended.
+
+Gartner predicts that by 2028, one in four enterprise security breaches will be attributable to AI agent abuse resulting from unmanaged machine privileges and legacy credential practices.
+
+That should give every CISO pause. We’re entering a world where the identities with the greatest potential to cause damage may never sit behind a keyboard.
+
+Consider what happens when an employee delegates a task to an AI agent. That agent may determine which applications to access, what information to retrieve, which tools to invoke, and whether to engage other agents to complete its assignment.
+
+The precise sequence of actions may only become apparent during execution.
+
+Even an agent operating within carefully defined permissions can combine legitimate actions in ways that create unintended consequences.
+
+Zero Trust already calls for continuous evaluation. The challenge for enterprises is extending that principle beyond the way many have implemented it today, with an emphasis on identity, device posture, and access to individual resources.
+
+Security architectures must increasingly evaluate what an agent is doing, on whose behalf, with which information, and whether its actions remain consistent with the authority it was given.
+
+In the AI era, the scope of a security decision expands throughout the life of a task.
+
+An AI agent can pass every access check and still put your business at risk.
+
+You know ‘who’ is operating across your enterprise
+
+Ask any CEO how many people work for their company, and they’ll probably give you a reasonably accurate answer. Ask them how many AI agents are working on behalf of their company, what those agents are authorized to do, and which other agents they interact with, and I suspect you’ll get a very different response.
+
+We’re creating an increasingly autonomous digital workforce. And we’re doing it without many of the management and oversight structures we’ve spent decades developing for our human workforce.
+
+Consider how quickly the enterprise attack surface can change when a software provider introduces new AI capabilities into an application you’ve already approved.
+
+Your application inventory may look exactly the same. What those applications can do has changed significantly.
+
+In its 2026 Magic Quadrant for SASE Platforms, Gartner predicts that by 2029, 60% of secure access requests will originate from nonhuman identity enforcement and collaborative access between identities, up from less than 5% in 2026.
+
+Consider the magnitude of that shift. In just three years, the majority of secure access requests could involve interactions that enterprise security systems weren’t designed to handle.
+
+A single business request could generate dozens of interactions across endpoints, cloud environments, APIs, SaaS applications, and other AI agents. Some of those interactions may happen entirely outside the user’s device or knowledge.
+
+For security teams, maintaining an inventory of applications and identities is only the beginning. They also need to understand the relationships between them and observe how those relationships evolve.
+
+That requires an architecture capable of connecting activity across the enterprise, including the interactions happening independently of human users.
+
+Your application inventory can stay exactly the same while your attack surface changes overnight.
+
+You can recognize sensitive data when you see it
+
+For decades, much of our investment in data security has focused on protecting information in the form in which it was created. AI’s extraordinary ability to extract, combine, and reinterpret information challenges that entire premise.
+
+An organization could successfully prevent every confidential document it owns from leaving the enterprise and still lose its most valuable intellectual property.
+
+An AI agent can take a confidential acquisition document and turn it into a financial forecast. It can summarize a proprietary research report into a presentation. It can combine several seemingly innocuous pieces of information to reveal a closely guarded business strategy.
+
+This creates an interesting challenge for data security. How do you protect information when its format, language, structure, and destination can all change within a single workflow?
+
+Content inspection remains important. Increasingly, security teams will also need to understand the origin of information, how it was transformed, who or what handled it, and where it’s going.
+
+That becomes particularly difficult when one security product observes the original document, another sees the AI interaction, and a third inspects the outbound communication.
+
+Each product may be working exactly as designed. Each may have a perfectly reasonable explanation for allowing the activity it observed.
+
+The ability to connect those observations could determine whether the organization recognizes a data leak at all.
+
+AI can leave the confidential document exactly where it belongs and still send its secrets halfway around the world.
+
+Human intervention is the same as human control
+
+We’ve spent years and billions of dollars building an industry around helping security professionals make faster decisions.
+
+What happens when even the fastest human decision is too slow?
+
+We have reached a fundamental shift in cybersecurity. Increasingly, the role of the security professional will be to determine in advance how autonomous defenses should behave, what authority they should have, and under what circumstances they should intervene.
+
+An AI agent can retrieve information, transform it, interact with multiple applications, and initiate an external transaction before a security analyst has an opportunity to investigate the first alert.
+
+The same dynamic applies to attackers using AI to automate reconnaissance, test different approaches, and adapt their tactics as they encounter defensive controls.
+
+This is why runtime security will become one of the defining requirements of enterprise security architecture.
+
+Security assessments, code reviews, penetration testing, and posture management help establish whether a system is safe to deploy. Runtime security addresses what that system actually does once it’s operating.
+
+The distinction is particularly important with AI because its behavior can change depending on the instructions it receives, the information it encounters, the tools available to it, and the decisions it makes along the way.
+
+An authorized AI agent can stay within its permissions and still go beyond the task it was assigned. An agentic attacker can change tactics each time it encounters resistance. In both cases, the risk may only become clear when we look at the sequence of actions across multiple systems.
+
+An effective runtime security architecture connects those actions as they happen and uses what it learns at each step to decide whether to allow the next action, require approval, or block it.
+
+As AI makes intelligence more abundant, human judgment becomes the scarce resource. We waste it when we ask people to approve the same decision over and over. I’d rather have my security team decide which threats our defenses can contain on their own and which trade-offs warrant waking someone up at two in the morning.
+
+For example, we might authorize our defenses to suspend a compromised account immediately, but require human approval to take a critical business application offline. We can make that judgment in advance, when we have time to weigh the consequences.
+
+When an AI agent can complete a thousand actions before a human investigates the first alert, response time becomes an architectural problem.
+
+You can solve the next security challenge by adding another product
+
+As someone who has spent much of his career building and investing in cybersecurity companies, I recognize the irony of what I’m about to say.
+
+Our industry has become extraordinarily good at creating new security products. We’ve been considerably less successful at making them work together.
+
+Enterprises went from asking whether employees should be allowed to use generative AI to exploring autonomous agents capable of executing complex business processes. Now security teams are preparing for environments where multiple agents collaborate, exchange information, and act on behalf of the organization.
+
+Few CISOs could have anticipated every one of these requirements when they developed their security strategy three years ago.
+
+How confident are we that we can anticipate the next three years?
+
+The conventional response to a new security challenge has often been to acquire another specialized security product. Over time, enterprises have accumulated an increasingly complex collection of technologies (even from the same vendor), each with its own policies, telemetry, enforcement mechanisms, and operational requirements.
+
+AI exposes the limitations of that approach. And it’s hardly the only technological development putting pressure on enterprise security architecture.
+
+Consider postquantum cryptography (PQC).
+
+Imagine purchasing a firewall today with the expectation that it will serve your organization for the next five to seven years. How many new security requirements will emerge during that period? How many will require additional processing capacity, new software, or a hardware replacement?
+
+Now multiply that challenge across hundreds or thousands of locations.
+
+AI and quantum computing are two very different technological developments, yet they expose a common architectural challenge. The pace of innovation is increasingly difficult to reconcile with traditional infrastructure refresh cycles.
+
+When we founded Cato, one of our convictions was that bringing networking and security together in the cloud would allow enterprises to adopt new security capabilities without repeatedly rebuilding the infrastructure underneath them.
+
+The ability to introduce a new protection centrally and extend it across an entire enterprise becomes considerably more valuable when technology is changing this quickly.
+
+AI and quantum computing are putting that conviction to the test. And I believe they’re making the architectural decisions enterprises made years ago considerably more consequential today.
+
+Perhaps the most important characteristic of a future security architecture is how quickly it can accommodate a requirement that didn’t exist when it was designed.
+
+Technology is evolving in months. We’re still buying security infrastructure in seven-year cycles.
+
+The security architecture of 2027 and beyond
+
+We get to decide how much autonomy to give our AI agents. Our adversaries get to decide how much to give theirs. If I were sitting down with a security leadership team in January, I’d start with five questions.
+
+Can we tell when an authorized AI agent goes beyond its assignment, even if it stays within its permissions?
+
+Can we still protect sensitive information after an AI agent transforms it and moves it across applications?
+
+If an agentic attacker probes several systems at once, can we recognize those attempts as one coordinated attack?
+
+When we block one attack path and the agent changes tactics, can our defenses use what they’ve already learned to stop its next move?
+
+In our last security exercise, how far did an agentic attacker get before our first analyst responded?
+
+What strikes me about these questions is how few of them we would have thought to ask just three years ago. And I suspect that three years from now, we’ll be asking questions that few of us have considered today.
+
+As I look ahead to 2027, I’m extraordinarily optimistic about what AI will make possible. I’ve spent my career as an entrepreneur and investor looking for technologies that can fundamentally change the way the world works. Few have demonstrated the potential to do so as profoundly as AI.
+
+But those of us building and financing these technologies have a responsibility to think just as seriously about the systems that will protect them.
+
+We cannot expect businesses to embrace autonomy while continuing to defend themselves with architectures that depend on human intervention at every critical moment.
+
+I believe the next generation of security will be agentic by design. It will need to see across the enterprise, understand the relationships between seemingly unrelated activities, and act autonomously within boundaries established by people.
+
+And perhaps most importantly, it will need to adapt to challenges we haven’t yet imagined.
+
+The future of cybersecurity is human judgment at machine speed.
+
+The post Five Assumptions About Cybersecurity That Won’t Survive 2027 appeared first on Cato Networks.",first-party,1,full
 7650f9fbfc8e,7650f9fbfc8e,2026-12-29 15:58 UTC,General Security News,Cato Networks,Cato Networks Blog,AI Security; Cloud IPS; Vulnerability Management,Article,Are You ARTEX-Ready? We Asked Novee to Put Cato to the Test,https://www.catonetworks.com/blog/are-you-artex-ready-we-asked-novee-to-put-cato-to-the-test/,Its AI agents run an attack from reconnaissance through exploitation with little human involvement,"Written in collaboration with the Novee Security Research team. See Novee’s article here.
 
 Attackers used ARTEX to attempt sign-ins to more than 2,250 Microsoft 365 tenants. Google tracked an intrusion that went from one compromised account to deep system access in 15 minutes. That leaves little time to contain a breach.

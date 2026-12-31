@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-31 10:33 PHT
-55 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-31 22:17 PHT
+49 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (55)
+## Business & Industry News (49)
 ### [Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data; Settlement Requires Security Improvements](https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/)
 2026-12-29 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -1163,6 +1163,10 @@ Commenting on the findings, Scott Beale, CEO at ISC2, said: “Organizations of 
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
+### [NCC Group plc 2026 Q4 - Results - Earnings Call Presentation (NCCGF) 2026-12-10](https://news.google.com/rss/articles/CBMingFBVV95cUxQYkN5SWxLa0hKV0FVSXJBNnduRzZydUgxRGdiWTlHYm5jbXVoak90b3hhR2xwWU9SMFhwLURJbnNISGFmM3FPWEQyM1V2M0tOWExTNkhTeDFTM2RueE5adDZReVpJR0t2d3pGR3k2dl9yNjU4ZXlEZlNUSnNlTjM3U3FocU03S1kxSGRjME91U0laRlU4SzEtSWtiMWlUUQ?oc=5)
+2026-12-10 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
 ### [NCC Group shares slump as revenue falls and dividend set to decline](https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2lHZHl2a29VS3VCREJpZ0RTcEljVkQ5R2NEY2dkc0JlMy11RzdFVzcxSnEtM3dYVjFEZTcxczJ1WWFZTXFRUnlmaUdNeXZITXpJd3h3dFBTaUMxcVBKWFNNUWJuWHBreWhaT1FPVjJxQTdzM182WV9NR2dINGw0NkZYTk9QcmZMc1YtOExTbjlRN3ZBUzcwYllfanByYjhPRGJzbzdUTFhTcHduQUdZQ3J2alJwUzFHdVB1Zg?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
@@ -1182,10 +1186,6 @@ Evidence: first-party · 2 sources · excerpt only
 > We believe CrowdStrike is the only pure-play cybersecurity company in the upper-right quadrant of the report; we combine frontline services with the Falcon platform to deliver...
 
 We believe CrowdStrike is the only pure-play cybersecurity company in the upper-right quadrant of the report; we combine frontline services with the Falcon platform to deliver stronger AI security and safety outcomes AUSTIN, Texas --(BUSINESS WIRE)--Dec.
-
-### [TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI](https://news.google.com/rss/articles/CBMiigJBVV95cUxQX181cDZjcFhTUVVkaGtrOHlHUEhGcVlfLWJ5NlJIc29UN2xlUDBJbHBTdUJkU0ZzcXNGbHdkNzJqZ1l4NmZWVkxjeXlUQXBPQkJiajctZEpGU0toQXZINnpWRUt6bTZER3JjZVpEem1DSXRWeHRwWWxzTGZCUFp6ZHE0eGNlSl96b3FNVk1PUFpBRGhuazFjV2xvUGRjREdIc2k2c201LUZLRWlSVnZUQnVpMlcxQWpraFotbUdQakYxVGlSbzB6WS1MYXhKc3BiUDd3d1lqVkdqYjVmYmFPbGdYNmNDQkVQclI1Y3FNVmduSm1QcUtHM2lRU1Q1NFJURnVjeUhkTzUyZw?oc=5)
-2026-12-09 · Google News: WWT · Secureworks
-Evidence: aggregator · aggregator only · no text
 
 ### [UK's NCC Group FY26 revenue and adjusted EBITDA beat estimates on firm demand](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS2toeG1GYW5GMjdCZ0toZDBpUE0wZm1GUEtWRVlfVXJQTjR3X0otOUtnSzZkY3IwMlFFbWtrU0ZxMWdhMmdQSDQ5UmtNZUwzMTRxYXFCeTd4dnRYS1R6d0ZYNTNxRy1MdWVNOWptSUF3REplbUotZmFnZWs2U05Yal84V1dRQkVWLUhOdnUyWmtXUWh4LXRWNXFhSjBPVHRINzZzQ0N6UkR6eGtnVFJoZkNhQUtsenVWSDJFVFhPX1RvcTNCUkNsUl9ndDctUVlDRU5fRmpJQXdRcXpXbE9scA?oc=5)
 2026-12-09 · Google News: NCC Group · NCC Group
@@ -1418,88 +1418,4 @@ Evidence: first-party · single source · full text
 > Pairing Continuum’s vulnerability discovery and proposed fixes with OpenAI Daybreak independent review helped us improve the quality of those fixes in our evaluations
 
 “Through our work as an early co-design partner on AWS Continuum, we’re helping shape solutions to the challenges our security team faces, to democratize access to the most impactful tools defenders need. Pairing Continuum’s vulnerability discovery and proposed fixes with OpenAI Daybreak independent review helped us improve the quality of those fixes in our evaluations. By automating routine discovery and remediation tasks, our engineers can focus on more complex policy and operational decisions that require human judgment. This enables us to scale remediation without compromising the rigor that security demands.”
-
-### [CrowdStrike Surpasses $5 Billion in AWS Marketplace Sales](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-surpasses-5-billion-aws-marketplace-sales)
-2026-12-01 · CrowdStrike IR News · CrowdStrike
-Evidence: first-party · single source · excerpt only
-
-> 1, 2026-- AWS re:Invent 2026 -- CrowdStrike (NASDAQ: CRWD) today announced it has surpassed $5 billion in
-
-CrowdStrike adds $3 billion in AWS Marketplace sales in less than two years; AI safety drives demand for consolidation on the Falcon platform AUSTIN, Texas & LAS VEGAS --(BUSINESS WIRE)--Dec. 1, 2026-- AWS re:Invent 2026 -- CrowdStrike (NASDAQ: CRWD) today announced it has surpassed $5 billion in
-
-### [CrowdStrike Named AWS Global Security Partner of the Year for the Second Consecutive Year](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-aws-global-security-partner-year-second)
-2026-12-01 · CrowdStrike IR News · CrowdStrike
-Evidence: first-party · single source · excerpt only
-
-> 1, 2026-- AWS re:Invent 2026 – CrowdStrike (NASDAQ: CRWD) today announced it has won five AWS Partner Awards, including the Global
-
-Five AWS Partner Awards recognize CrowdStrike's leadership in security, AI innovation, and Marketplace growth AUSTIN, Texas & LAS VEGAS --(BUSINESS WIRE)--Dec. 1, 2026-- AWS re:Invent 2026 – CrowdStrike (NASDAQ: CRWD) today announced it has won five AWS Partner Awards, including the Global
-
-### [CrowdStrike and NVIDIA Bring High-Performance AI Inference to Falcon Guardian](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-and-nvidia-bring-high-performance-ai-inference)
-2026-12-01 · CrowdStrike IR News · CrowdStrike
-Evidence: first-party · single source · excerpt only
-
-> 1, 2026-- NVIDIA GTC 2026 – CrowdStrike (NASDAQ: CRWD) today announced an expanded collaboration with
-
-Expanded collaboration aims to accelerate Falcon Guardian with NVIDIA Groq 3 LPX, which delivered up to 20x faster input processing in testing AUSTIN, Texas & WASHINGTON --(BUSINESS WIRE)--Dec. 1, 2026-- NVIDIA GTC 2026 – CrowdStrike (NASDAQ: CRWD) today announced an expanded collaboration with
-
-### [CrowdStrike Brings the AI Kill Switch to OpenShell with NVIDIA](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-brings-ai-kill-switch-openshell-nvidia)
-2026-12-01 · CrowdStrike IR News · CrowdStrike
-Evidence: first-party · single source · excerpt only
-
-> 1, 2026-- NVIDIA GTC 2026-- CrowdStrike (NASDAQ: CRWD) today announced an expanded collaboration with
-
-Expanded integration brings Falcon Guardian's AI Kill Switch to OpenShell, giving defenders the power to stop rogue agents where they execute AUSTIN, Texas & WASHINGTON --(BUSINESS WIRE)--Dec. 1, 2026-- NVIDIA GTC 2026-- CrowdStrike (NASDAQ: CRWD) today announced an expanded collaboration with
-
-### [Softchoice CEO To Exit WWT To ‘Begin A New Chapter’ After Successful Mega-Merger](https://news.google.com/rss/articles/CBMivgFBVV95cUxQUERSTUJzZzFkS1RqczZpT3JsNnFxN0libWZlOVdmejh5c1pEY3hQZGRveUkyTFVtX3VnNk1yQUxoTTJySXhVRkZjN2xMTkJVZnJMbW5tSjFBNEJ6aURBZmVkd0JvcGw2NzJQc05tRV92U1FWVHRjZVNBNWJ1dEoxOGpQZWNJb3VJSDhSeGJxdjNPblRnaW9jLTJVTHM5Z0ZmNTFHU0dMZndNLUc4RzdTREFDSHdremhmUlpWc2J3?oc=5)
-2026-12-01 · Google News: WWT · WWT
-Evidence: aggregator · aggregator only · no text
-
-### [Snyk Named a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing (AST)](https://snyk.io/blog/snyk-named-leader-2026-gartner-magic-quadrant-application-security-testing/)
-2026-12-01 · Snyk Blog · Snyk
-Evidence: first-party · 10 sources · full text
-
-> Continuously tests applications and AI agents, leveraging Agent Red Teaming, and returns validated proof of what an attacker could actually exploit, so no loop grades its own work
-
-We are excited to share that Snyk has been recognized as a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing (AST).
-
-This recognition, we believe, reflects our focus on securing software at every stage of its development, from the code AI writes to the agents and applications it runs. Developers are building alongside AI coding assistants and agents, organizations are shipping AI-native applications, and the software supply chain now includes models, MCP servers, and agent skills alongside open source packages.
-
-AI has put skilled attacks within reach of almost anyone, and the attacks are running continuously. Frontier-class models are used to probe apps constantly, and they can chain together low-severity issues into new exploits. In our view, AI security has to cover all of it, helping teams find, fix, prevent, and validate vulnerabilities across code, agents, and applications. And it requires a deterministic, independent validator that works at machine speed.
-
-Expanding the platform with Evo
-
-This year, Snyk expanded the Snyk AI Security Platform with Evo by Snyk, a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build. Evo now spans four solutions:
-
-Evo Agentic AppSec: Secure the code artifact. AI security agents that find, fix, and block vulnerabilities at the speed agents write code, with every result verified independently. This includes Snyk Secrets for blocking leaked credentials.
-
-Evo Agentic Development Security (ADS): Protect the AI workforce. Governs what AI coding agents use, what they do, and what they generate, from the MCP servers and skills they pull in to the code they write. This includes Snyk Studio for real-time guidance in AI coding workflows.
-
-Evo AI-SPM: Govern every AI app you build. Discovers and assesses risk of the models, agents, skills, and MCP servers in your software, generates a live AI-BOM, and turns AI policy into enforceable controls.
-
-Evo Continuous Offensive Security (COS): Validate every loop. Continuously tests applications and AI agents, leveraging Agent Red Teaming, and returns validated proof of what an attacker could actually exploit, so no loop grades its own work.
-
-As AI takes on more of the work of building and securing software, we believe independent validation is critical. The output of AI models and agents, whether code, fixes, or actions, needs a separate, deterministic layer to verify it. That is why Snyk pairs frontier AI reasoning with our deterministic engines and ten years of security intelligence, so organizations can adopt AI at full speed and stay accountable for what they ship.
-
-We are grateful to our customers, partners, and the developer community, whose feedback shapes the platform every day. Our mission remains the same: unleash AI innovators, securely.
-
-Curious how Snyk secures the software and AI systems that developer teams build, from code to production? Talk to an expert to see the platform in action.
-
-About Gartner and the Magic Quadrant
-
-Gartner delivers actionable, objective insight to executives and their teams. Its expert guidance and tools enable faster, smarter decisions and stronger performance on an organization’s mission-critical priorities. The Gartner Magic Quadrant evaluates vendors based on their Ability to Execute and Completeness of Vision. We are honored to be included among the recognized vendors in this report. Learn more about the Magic Quadrant.
-
-Gartner, Magic Quadrant for Application Security Testing, Jason Gross, Jeff Arias, Aaron Lord, et al., 30 November 2026
-
-Gartner and Magic Quadrant are trademarks of Gartner, Inc. and/or its affiliates.
-
-Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose.
-
-This graphic was published by Gartner, Inc. as part of a larger research document and should be evaluated in the context of the entire document. The Gartner document is available upon request from Synk.
-
-SEE EVO IN ACTION
-
-Secure AI adoption at scale with Evo
-
-Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.
 

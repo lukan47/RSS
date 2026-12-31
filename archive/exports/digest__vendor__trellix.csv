@@ -1,63 +1,81 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
-beb081ba28ac,8d26cf072eab,2026-12-30 20:55 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,Vulnerability Management; Server & Workload Protection,Article,"CISA KEV: Active exploitation of 8 Trellix, PaperCut and VMware vCenter vulnerabilities",https://news.google.com/rss/articles/CBMif0FVX3lxTE1CR29jSWRFYjhrQW5lX2hoZFl5U2tlV1l2MFgtOGFQbFhmQlpXRkZjZ3djVVJmR2NxcVVSbWRYdkNRbFRkNURQNFZMR3otNmY3WHVLLVE5VFlmeXlHVmNnczhCYWhISF9ucHJOOEtySVAzajdyWFZMbXBGOEhRY1U?oc=5,,,aggregator,6,none
-8b4246262e62,8d26cf072eab,2026-12-30 20:09 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,Vulnerability Management; Server & Workload Protection,Article,"CISA Adds Eight Exploited Trellix, PaperCut and VMware vCenter Flaws to KEV Catalog",https://news.google.com/rss/articles/CBMixAFBVV95cUxOM29nNUhRLWVETVFoV193aUxwQmxRNzVWQktEbG1fUW5qNWRGOFhaajRiRmlWQU9peU9iZWJmdldKekdYeF9NNDJ3THVtbHhNQlB1cDNwX2NHSG9CVHdTRkVCWVFaVmsxREd6VTlDVGluaUVnclZuYkRVZk1rWHo4UHY2QzktZEFRalNoQkR4dzljbmFoYVVWMHQ0cGNFM0ptU0t5dF84bWwxZ2k2Y3RSWno5NVpDQ0JVMzJleFJfUm0zV2RD?oc=5,,,aggregator,6,none
+666b13f7aaa5,666b13f7aaa5,2026-12-31 12:30 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,Vulnerability Management,Article,"Trellix HX under attack, CISA orders patch by January 2",https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEYxdEJPWnFvTEZid2tjTFVhX09TU2JCRGV0UFlkNmw4RVFJOW81SXJvcDVUT2llZ3F6MGlNbHJkNkFZVGdNMWxLc1o1MlpoVnFxaFl2VmZHV2ZvNDN1c3Z3Z2ROR1I5VGlIVGUyWXhsaDNvR1ZlMkx4MzZ5SHduVzU3cFR6b183LXNpMnF3?oc=5,,,aggregator,0,none
+762d423753c3,8d26cf072eab,2026-12-31 11:24 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,Vulnerability Management; Server & Workload Protection,Article,"CISA orders 3-day patch for 8 VMware vCenter, Trellix and PaperCut bugs",https://news.google.com/rss/articles/CBMilgFBVV95cUxNWDRxWUZJbDgyLW9oRllQWmN2bDROdTBiclpPWUNOeFBnX1hiTjRSczNsMXR1emVaSWZiUi11ZDhqUldTTWhYbGZOcmlmY3IybTBsX2d5UmpKdjZBbnE4RTBfWWZRU3NibDN1eDhNdXB0VGlNSkNaVGxKeUZaOU44MFVjRzZ5cldTc29YMDJoSTAxd2tFQVE?oc=5,,,aggregator,6,none
+a5816980791a,8d26cf072eab,2026-12-31 11:12 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,Vulnerability Management; Server & Workload Protection,Article,"CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbHk0Qm5Md25hMXNwUURLempSNVVOVDN1VmNzbDN4X2F1bnRnTUQ1Y19pVTZIUXBvUXB2UHF3RHJxTEJtdkxqTnpJTHJnVHo5UmhWUW5fRmhRNUhUX2NoeVJ6bzZmTXVSY0hxN2pNWVdjMWt4SGN2ckdB0gF_QVVfeXFMUGhJRmcySGFlbkdnQXNnZkZRX3luMHZ3VklmcTNrZENYTWtJSVhWSjFpanQzRS11N3BHQXFfVHJsWlZRMHJNSkZsM0w2ZGxZM3VLV1M1OXZOUjFOZHpqNFZ2M204ajdBLURaTHJXSUJiNFF2XzJjSm94VGJkVktnVQ?oc=5,,,aggregator,6,none
+1dd5b1d8ea51,8d26cf072eab,2026-12-31 09:02 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,Vulnerability Management; Server & Workload Protection,Article,"CISA adds eight actively exploited flaws in Trellix HX, VMware vCenter and PaperCut to KEV catalog",https://news.google.com/rss/articles/CBMidEFVX3lxTE5TVVoyd0NHMlVDZFlGczY1SjV6eklfOG8zbUJzb29vWllDaFVDMzlYc2p2OENoTzJqWVJsbkdVUjJQY0NvZTVMYklaRU5tcWpxUGs0MW5nMnFoVnl6andnSFdCaHJ3dzA4NHdCd3VsVGxPYjJW?oc=5,,,aggregator,6,none
+c454dcd356dd,8d26cf072eab,2026-12-31 14:18 UTC,Vulnerabilities & Patching,Trellix,The Hacker News,Vulnerability Management; Server & Workload Protection; Identity Security Posture Management,Article,"CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html,"Earlier this month, Trellix said the vulnerabilities have been exploited as zero-days in attacks targeting a ""small number of HX customers","The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+
+The Trellix HX Console flaws added to the KEV catalog are listed below -
+
+CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass by spoofing vulnerability that could allow an unauthenticated remote attacker to inject a crafted Host header to bypass authentication and gain access to protected information.
+
+CVE-2026-107105 (CVSS score: 9.2) - An authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated remote attacker with network access to send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory.
+
+CVE-2026-13403 (CVSS score: 10.0) - A server-side request forgery vulnerability in an unauthenticated PDF generation endpoint that could allow an unauthenticated remote attacker to supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution.
+
+According to CISA, CVE-2026-107101 can be chained with CVE-2026-107105 and CVE-2026-13403 to sidestep authentication and achieve execution of arbitrary code. Earlier this month, Trellix said the vulnerabilities have been exploited as zero-days in attacks targeting a ""small number of HX customers.""
+
+Also exploited in the wild is CVE-2026-149566 (CVSS score: 7.2), a case of authenticated command injection in the sendmail workflow of VMware vCenter that a malicious actor with network access and administrative privileges can exploit to run arbitrary commands on vCenter.
+
+Broadcom, which patched the flaws on December 17, 2026, credited Google Mandiant researchers Bryce Greathouse, Steve Rasch, Jayson Frost, and John Palmisano for discovering and reporting the flaw. There are currently no reports on how the vulnerability is being exploited, or who is behind the effort.
+
+Rounding off the list is a set of four vulnerabilities impacting PaperCut NG and MF -
+
+CVE-2026-94182 (CVSS score: 9.3) - A weak authentication vulnerability in the Release Station XML-RPC functionality that could allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application features.
+
+CVE-2026-160616 (CVSS score: 7.1) - An insufficient granularity of access control vulnerability in an external API that could allow an authenticated non-privileged attacker to modify restricted configuration and security settings.
+
+CVE-2026-160618 (CVSS score: 5.9) - An external control of file name or path vulnerability that could allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.
+
+CVE-2026-160619 (CVSS score: 9.2) - A deserialization of untrusted data vulnerability that could allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.
+
+It's worth noting that CVE-2026-160618 and CVE-2026-160619 affect only PaperCut MF instances. Patches for CVE-2026-94182 were released by PaperCut on December 10, 2026, and for the rest, this week, following an advance notice that it's aware of artificial intelligence (AI)-assisted attacks targeting exposed PaperCut NG/MF servers.
+
+""We're aware of a small number of attacks on servers accessible from the internet,"" PaperCut said, urging customers to apply the updates as soon as possible, or limit internet exposure where possible and reconnect only after the upgrade if public access is required. It's also recommended to limit access to the internal network to trusted users and devices.
+
+PaperCut has also shared the indicators of compromise listed below -
+
+Unfamiliar accounts, names that mimic an administrator's, accounts created and quickly deleted, or unexpected changes to administrator rights.
+
+Scan actions, Site Servers, or unfamiliar settings.
+
+Unexpected plug-ins in [install dir]/server/lib-ext/ (this directory usually contains no *.jar files for most installs), or a missing, shortened, or altered server.log file.
+
+Unexplained service restarts or security alerts involving the Application Server.
+
+Examine logs for the following messages:
+
+created a new scan action: ""Scan to Archive""
+
+server ""pcsite"" (pcsite.local)
+
+New internal user account created via card self-registration
+
+Unrecognized devices with a random-looking name such as ""device\devxtfuzd"" and shown as ""Development/Beta Generic Device.""
+
+Check network logs for connections from the Application Server to unfamiliar addresses, including ""89.124.117[.]240.""
+
+As of writing, there appear to be no public reports referencing exploitation of CVE-2026-94182, and PaperCut makes no mention of the vulnerability being weaponized in attacks.
+
+Federal Civilian Executive Branch (FCEB) agencies have been urged to apply fixes for CVE-2026-107101, CVE-2026-107105, CVE-2026-13403, CVE-2026-149566, CVE-2026-94182, and CVE-2026-160619 by January 2, 2027, and the remaining two PaperCut flaws by January 13, 2027.",press,6,full
+de794ab81b3a,8d26cf072eab,2026-12-31 08:48 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,Vulnerability Management; Server & Workload Protection,Article,"CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmpBdUxfYUpRYjdLeG5kdWk1cFBOd1I1QmEwNzg1ZkJ5bE9TVDlTR2NUdHJqT1l0NG1HbnNxaTFZdUJYOWE2SmU3NHRJMVhPV0xLaW9yOEJ2MUd4QVB0TDVTdURnZW8tb3VRZ2dKajdSVVI4YWxsTDNyM0VjX3A0TUVB?oc=5,,,aggregator,6,none
+e0fac0362d0d,8d26cf072eab,2026-12-31 04:00 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,Vulnerability Management; Server & Workload Protection,Article,"CISA KEV Adds 8 Flaws: Trellix, PaperCut, vCenter",https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkxrVWhrVGJUd2tHd2lXeEtDMHVqTUVUMnVHT1FTOWF2cDN2SnlKcG8taVpLbXRYR3JTeWdiVHE3S09ZLWpPX1J6QlV4QWY1WWJ2djdtVFU5MDZ3b1FKbFZ5Tmt5NUZuUHlnTkRBRlU2Q09EdWdFdzZsc0xSbGRFNHV2RHBERHY2Mmt2cGg1cFc1bVEzWkpndVMwRmNHNFFYM3J6aA?oc=5,,,aggregator,6,none
+3f9cbb5731e5,8d26cf072eab,2026-12-30 20:09 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,Vulnerability Management; Server & Workload Protection,Article,"CISA Adds Eight Exploited Trellix, PaperCut and VMware vCenter Flaws to KEV Catalog",https://news.google.com/rss/articles/CBMivAFBVV95cUxPbDZSZ1NxbDMxeGNVV2JKMGk0RS1rYXRFV0JnNzlCYWpIWUk5WDJyLXI5YmNNeC1KMVM0MlJsS3lyMGY4T3hzaVh4ZnVuX0J1bkpfZEh6RkRIM1FVR25PcUF0N3lXZlNyVENZaDBqaXpMNF85Skhia0pRdUtVNU1PUGE4YVdoYW14dnUxRTJ2d0Zoc1dNVXZMMjVWcHdqclFrQUpxcUpva2xRb1RBcG9VUGRJclllcUJqOVJTSw?oc=5,,,aggregator,6,none
 d290496fb0ed,d290496fb0ed,2026-12-25 18:49 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,Vulnerability Management,Article,Trellix HX Zero-Days: When the Security Console Becomes the Breach Path,https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFJQMS1MT2liQnl0enQyS3dkVUVCYThPVkhTSkNyYVNnNHd3dkxIaXRneHVwX1d2dEIybHM4TS1uelZzTTlPendNX0haY2pyS0o0TXg5RmVWTFpzempUbEMwcGRMd2FoN3FDOG83N3JzT2dGT0FvVzhxMXdNT3NoenFPWlM5SEo2dEVuYy1DdjZNNXNSUUNBYmtwTVRyUnVKUHB3TnhiM1RETDRZYmc?oc=5,,,aggregator,0,none
 7426355f76f8,d2f117ad995c,2026-12-25 15:36 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,N/A,Article,"Haechi cybercrime takedown, MongoDb flaw warning, Trellix HX flaws",https://news.google.com/rss/articles/CBMimwFBVV95cUxPbXpOR3BkeVJKQ2ZIa3VsVm1BS0hhRzM3RWVTNmlKV29ZRFI3VjhLT1p2emdaSWt5MThFdzdReG1MNG5laHVNUzN5cWdZVVd1Si1KZW15OGo2bzU4RnczSzZMTHBuYlVSMy12VGgxVnVNM2ZjUUpTNTRyTTBkeU9ja29UODBxN25qYy1HVEVqUEN5WFNDNWJTUEdEYw?oc=5,,,aggregator,3,none
-baaa87dc9153,5af1a760024b,2026-12-24 09:47 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,Vulnerability Management,Article,"Attackers exploit three critical Trellix HX flaws, including a CVSS 10.0 command execution bug",https://news.google.com/rss/articles/CBMivwFBVV95cUxNamJqLTB1dU1RTnVfOXVieGZZTWM2QnFBcUxWNzBKNThfZjR4aHNFUTFPci01ZHE0VDk0ZEMwazZuWC0zTjNOLWs5ZjZRVnVUNUd5LS1URUJHb0VwMmJwRUVWQzFvdFRwRm50ekhkU0Z5eER6VkZodllFYld6VVZ5c3Z5cXdJN0ZQX1A2a01oZ0ttdEVNZF84R2xoMTFQX2VrQ0N1ZjZiWHJtVDhTOWdLbURUUjVvWTIwcmhlUmpUVQ?oc=5,,,aggregator,1,none
-8b179cbdf433,5af1a760024b,2026-12-24 14:54 UTC,Vulnerabilities & Patching,Trellix,The Hacker News,Vulnerability Management; Identity Security Posture Management,Article,"Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html,2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information,"Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.
-
-The three critical-severity security flaws are listed below -
-
-CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.
-
-CVE-2026-107105 (CVSS score: 9.2) - An authentication bypass vulnerability that could allow a remote attacker to send crafted data to the HX console to circumvent authorization controls and upload arbitrary files to the security content update directory with no restrictions.
-
-CVE-2026-13403 (CVSS core: 10.0) - A Server-Side Request Forgery (SSRF) vulnerability that could allow an unauthenticated attacker to execute arbitrary commands on the Trellix HX Console.
-
-""The vulnerabilities can be exploited without authentication,"" the Netherlands National Cyber Security Centre (NCSC-NL) said in an advisory. ""It is known from reliable sources that these vulnerabilities were exploited.""
-
-As of writing, all three vulnerabilities have been added to the European Union Known Exploited Vulnerabilities (KEV) catalog as of December 16, 2026 -
-
-CVE-2026-107101 - EUVD-2026-155652
-
-CVE-2026-107105 - EUVD-2026-155651
-
-CVE-2026-13403 - EUVD-2026-155649
-
-Trellix, in its own advisory, said it has released updates to ""remediate a zero-day vulnerability"" for which it received reports of active exploitation from a ""small number of HX customers.""
-
-The vulnerability, it added, could allow an unauthenticated user to gain control of an internet-facing HX appliance. Zero-day exploitation was confirmed by Trellix on December 5, 2026.
-
-Besides urging customers to immediately apply the patches, the cybersecurity company is urging them to perform the following steps -
-
-Disconnect HX-DMZ appliances from the network and apply the latest patch, HX-DMZ HF1.
-
-Contact Trellix for indicators of compromise (IOCs) and check environments for signs of exploitation.
-
-Rotate PKI keys and redeploy agents if any evidence of compromise is detected.
-
-Limit direct internet access to the controller.
-
-Restrict WebUI and SSH access to trusted IP address ranges.
-
-Limit access to management port 3000.
-
-""Whether a system is actually vulnerable to access from the internet depends on the network architecture and the configured firewall rules,"" NCSC-NL said. ""Shielding the management interface and the associated endpoints on a separate management network limits external accessibility and, consequently, exposure to exploitation.""",press,1,full
+631fd678afc6,631fd678afc6,2026-12-25 08:00 UTC,General Security News,Trellix,Google News: Trellix,N/A,Article,"CISO Daily Briefing – December 25, 2026",https://news.google.com/rss/articles/CBMigwFBVV95cUxQMGJ2X283MHBoellQN2J3MHZBcWxwNWRvcHZsODN0NDY0NXlRblFYMUl4U0dURXVRRWxVTTBqeDdNYVlFNDlEajhCMTNIYXd1Z2UyTHJ3WGxZMzNUNlpIM0JGdnoxSk4tSzREeUc3SVlvTlI3cGdaNVhLQ04xU2pXcWZEYw?oc=5,,,aggregator,0,none
 5af1a760024b,5af1a760024b,2026-12-24 09:24 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,Vulnerability Management,Article,"Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHJZM0JZUTdEOG51LVkteVM1R0duTU1yTzJleVEwdWoxMndvNjBRVmpVb1lDTjJ2LWtXTjdDN2U0TDRhcjZiNjRPWThLVUhIUGZHaXp0N3ZkV0ZXT1VlTlQyZTg5X1h3OVBOTy00cWM2c0tvcVRIMVRZSE9ZLUkxQzdRUUQ?oc=5,,,aggregator,1,none
 d299457178ea,d299457178ea,2026-12-23 19:02 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,Vulnerability Management,Article,Trellix HX Zero-Day Attacks Prompt Urgent HX-DMZ Fix,https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kc3VyOXh0ZF9UUGJjV3NpcWRQTXA5STlfbDFCUUpNV2dlRjVvUl9FOUNmTGlrZzdqYnpodm8yRU9Qem4xWUZIZVFKZGY4S2VIOFJnaUlLOXl3RUhYU2N1X09OS0otTzQ?oc=5,,,aggregator,0,none
 1ed9f265b08f,1ed9f265b08f,2026-12-23 16:12 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,Vulnerability Management,Article,Trellix HX zero-day exploitation,https://news.google.com/rss/articles/CBMibkFVX3lxTE9fVWYyQjJ6LVdaSzhNY3pYS3FudUFzVXl1WDlLZk1hNWpMQ1ZjckVYX3JMaVRqS2gyenJFaENxNmM3UUVxb1NGY3lYU1J2ODlrSzB3c3FlZWE1c0hBY3pqWE5UcVc3VjBaeXJJcGdn?oc=5,,,aggregator,0,none
 55df4ee88cc4,55df4ee88cc4,2026-12-23 09:27 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,Vulnerability Management,Article,Trellix HX Zero-Day Vulnerability Exploited to Gain Unauthorized Control of Appliances,https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qdGdEQnE1STlPOGFLOHBmYUFKMUlWT2stX1RSQkdydXB6bURBUzBHeWw4Z0sxRG5PdmgxWEJPb0RnNlNkTV90Nm1CUjhUR1g0dHFuRmwycVRWOEpEUmw3Z3BEN2h2WGfSAWxBVV95cUxNaG0zMnoyN2kySFFMc1NLMTdaQ2N2eDgyQ3BjLWd4OGM0QjhIMmRXUFVTLTE0djYwUlZzLWhhNVFUdF9DaWh1UTdfS2xVYlh1V01oYTZseDVLOEhqemt2LWo3dlQyUHNLTlJVU3k?oc=5,,,aggregator,0,none
+a7bcbc6d5c5e,a7bcbc6d5c5e,2026-12-23 08:00 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,Vulnerability Management,Article,"Trellix confirms zero-day attack on HX security appliances, urges immediate patching",https://news.google.com/rss/articles/CBMiowFBVV95cUxQVmlaaVZEUUtnQi1ITTlTdFNYNzVBQVVEc2Job0VCVEJObEpVNjNjZDQydHdQTGNKaFFKTWlIZGdNQjd6TUlLRElaWjlubUVtUlozSzBsc19JVENtV2x2WlluNTFlTW5TLVVPQS1TcW1nd2FOZGJXWEo3RW9nMVY5TTJ1R0dRclgwcV82WkNwM093T2ZGaUVHbXJ6MHNQRERkSmZN?oc=5,,,aggregator,0,none
 969d4a68cb1e,910507870a2f,2026-12-23 06:47 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,Vulnerability Management,Article,Critical Trellix Vulnerabilities Linked to Zero-Day Attacks,https://news.google.com/rss/articles/CBMikwFBVV95cUxNYS1rSFNCaEgzRWx6S1A1d1pkb2o1RFltbzlRNzFuOVZoWEJCWHdic3hESEJ2VGJqRVRnUHhYMGI5MFV1aFlKaXVnMkZQUUE2OUswWXBqN3lrQ2I1RDFqd2ZNU0dBQ2Y2VWJ5MG9zWVZUVTdLU1FoUGhCUm5GSE9ZcW43TXBZQ3hXZXhGcGtUcUpFWlHSAZgBQVVfeXFMUE85aU0zUUdFbWUtOG1vbmsyeVRJM2NZR3hNZFM4THg1dVM2Y1lMVER3aXdFRG9nVHBxQlpUXzN5UUd5TndNbEU5Q0RXSWR4RzZmTEo0a0J3eEFHVjg1VTVLcjhiajdvRmpVQkx0YlVBdTROSTBLeDJuSmh3RFFmOEV5SWdnTkhhV0ZUbmZTSWNvWWZnS1l4Wkk?oc=5,,,aggregator,1,none
-530b7986fa6c,530b7986fa6c,2026-12-18 10:45 UTC,General Security News,Trellix,Google News: Trellix,Endpoint Security,Article,The 20 Coolest Endpoint And Managed Security Companies Of 2026: The Security 100,https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV012YzFTRXI1SWtOcURaWnpuQkRXS25hYWw1UWFfeW5OcVQxdXJVSEIyeU1KQThRMVg0LUVjV3hsNHZlN0JaekxXYlBqWE0wRGhXVnctN0FBWEUxX0syZVNsaV9aek50bkRaVlRGZ2NrN3hHWXVobzFMdUlLMms1UnZXeHlSdWZDZDdCMHJYVXhJM1hWcDFDbl9RVWUzVVl4THQ3akpMUE92TXBHREpoLUJvenFMalNBQnZBbkxwSXQ5RU0?oc=5,,,aggregator,0,none
 48d76d982752,48d76d982752,2026-12-17 08:00 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,Vulnerability Management,Article,"Trellix confirms hackers exploited critical flaw in HX security appliances, pushes automatic fix",https://news.google.com/rss/articles/CBMiowFBVV95cUxOSVFRUTczbTNrSkNIZHpBYloteFl2c18xNE9UV0YyRGJKTTZZUWc1UVBuRU05V1V5Z1ZjUGVTX3FxTncxUXlpMk1pQjJtdVkzbkJmYXJ2a21IZ0FXWDV3RWJiaGxuRmN0Nk5qbkNPMm9VUU9NNUYtWlpjbk1xZkRIaHJpT2twZVBIeW1fR2IwZXh2Y0N3bzNJcGZuSmVESWdualJB?oc=5,,,aggregator,0,none
 fcc38266f040,fcc38266f040,2026-12-17 08:00 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,N/A,Article,Trellix HX Console Flaw Lets Attackers Run Commands Without a Login: Confirm Hotfixes Now,https://news.google.com/rss/articles/CBMizAFBVV95cUxQeWZXbFYyT2FQc0p3MzdzRnFHdjZJOWt4eW9GQVlWaHEzRUJwbVE5NDZNMldUck5wMnMzNmhmZDFOMy03VUdmRG5TQUhrLTVtQ0s1a3c1bDZMWFVWY3pOZ2JmNGNIb1JzZWZmeEhzTl9tY1lIQWlGX2ZCaTJxOWhlTERIMGVPdlBZSW5xODluaXkyVHJRTVRZRjJBTXJmb3h4MUxKVkRRNUI3N2VZbVJURzdscFZndXloTVNZcHVTTHNhb0pKZk5OYnVRZWE?oc=5,,,aggregator,0,none
 0fed8e1388f4,0fed8e1388f4,2026-12-16 08:00 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,Vulnerability Management,Article,Security Update for Trellix HX Appliances,https://news.google.com/rss/articles/CBMifEFVX3lxTE5XUzFKZ29EVjhRcWFXU2F5dktSRUhnRjRZVTdrWWw2Vk1KWXd2bWdEMFZLNlVsWjR3bDNTS1hGSXF1NTdVa2FWbjFJQlVkNTBVSjZZSWstdlRfMG0wZ2U5eDk3R0xYZ01JWkU5Nk03aGlxWmhfN0FMWjdmWTc?oc=5,,,aggregator,3,none
-4964063eb8b6,8e517314db9f,2026-12-14 08:00 UTC,General Security News,Trellix,Google News: Trellix,Endpoint Security,Article,Top 10 Best XDR Platforms for Financial Services in 2027,https://news.google.com/rss/articles/CBMibkFVX3lxTE96SjRwQjJVaDRGd3d6RWdIUXd5OU9lRjlaTW5NcWllLWxZYmtIcEdXQTdWZS1fV2dWY0ZQekZOYXhZQllFVFBOMHZ5MWVuTmJhc2dIb1pmQWJCanVIVUNVeTFhdF95dkVOTTdxNWl30gFuQVVfeXFMT3pKNHBCMlVoNEZ3d3pFZ0hRd3k5T2VGOVpNbk1xaWUtbFlia0hwR1dBN1ZlLV9XZ1ZjRlB6Rk5heFlCWUVUUE4wdnkxZW5OYmFzZ0hvWmZBYkJqdUhVQ1V5MWF0X3l2RU5NN3E1aXc?oc=5,,,aggregator,0,none
 8ef197d60bdc,8ef197d60bdc,2026-12-13 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,N/A,Article,What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool,https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXpTWFZYdV9WWC1uZWp0LWlaVkpYcUNDazZ5Z0E1cno5M1lOeS11MnJ1YU9INlJVdFZHVFZZbnZSdVJWOU5laFVkWkJWdHROY2Zua3RQaUhxaHppYXROYnhsLXZON3VrSG5tWHJXMmppQS1sNWZHQWpCczNCS0JDSHFzeVNpRUVyMjlNdHVteUo3SW4tRnItZEJWZ2htaEktOVRuNldpYzBJTDRF?oc=5,,,aggregator,0,none
 aec85b0c6a72,aec85b0c6a72,2026-12-09 08:00 UTC,Vulnerabilities & Patching,Trellix,Google News: Trellix,AI Security,Article,ARTEX and the Rise of Agentic AI Exploitation Frameworks,https://news.google.com/rss/articles/CBMinAFBVV95cUxOcXVsVUZSV0x3YzJEQ2pMMW80RkFNbFZYQ2pWT0o1WnE0VFJsTG13dlp2Rm0tdXp3SUpuN2FSVUhGT3BBTU1CVFhNMkJIakJrVTNubEc4N0FkejkyWFZ1TnRHYmNJYVJxbzFINnJJTWVOVE9nUGdxWlRHUGFKNHNHMGVtcmVrd3hoUEV0U1lKeHB5VmRmXzl4b1N3ZU0?oc=5,,,aggregator,0,none
 6309ef103634,6309ef103634,2026-12-09 08:00 UTC,General Security News,Trellix,Google News: Trellix,N/A,Article,Trellix brings AI cyber defence inside company networks,https://news.google.com/rss/articles/CBMiigFBVV95cUxPWERSYmU0anFaT1JMS2dnQlpRVElwQ1BITkhtV2M3aWVtYUtya3JkQ09YbHFacmpHeXZBV0taRUJmRnAwaXEtbEQzZ0RGQzBpTlp4WHpYaWdoaV9fMzFydlhETVRGSTVxRmhvMWdKUklwZmhFM3o1RWdCN29mM0xNN29mN0xHWlJWTVE?oc=5,,,aggregator,0,none
-ad0fb3b3e3f3,bcab58816ee1,2026-12-09 08:00 UTC,Pricing & Licensing,Trellix,Google News: Trellix,Endpoint Security,Article,10 XDR Platforms Compared on Pricing & Value (2027),https://news.google.com/rss/articles/CBMihAFBVV95cUxNZDMxSVVOWE5qazQ2NFRWM0NHbEpFSXdtVG02X3Boelp5YkNfaDJJM2xzVVVTbmRndmZSanJaeGQ4RnREejU0OWhBYUd0TnlaZHpGbXU4YXg0YkJrU2pjc1BWTlA5Q1VIbGk1RWpiaGg0U3p4RXcyVFRIaU5UUzE1VFV4V2jSAYoBQVVfeXFMT1RlT2ZqRTBjZzBlZmR0T1ZUUUVKdlpSVUFud1BjN3lDd0JZMDRUbWw5anNXVGt0MURkZi04NUNQYzBKOXFxVF94aDA0czZYV3ZZZTJqR3A0bnRhSTJsRzhYTmVKOHBkdnItY3VkeWEwdkZkN2RlV216cmRaVDdwaWx6QVUtSlh1S0tn?oc=5,,,aggregator,0,none
 e8c0a43852ac,8e517314db9f,2026-12-08 08:00 UTC,General Security News,Trellix,Google News: Trellix,Endpoint Security,Article,10 Leading XDR Platforms for Financial Services in 2027,https://news.google.com/rss/articles/CBMijwFBVV95cUxPWVNuZzdoSXJhNHY5dmNpSC11aEtMWlVqT2tHV1NwUWxNQ0ZXRHpnR0lsanNDLU95TTBGZl9SMV8zMkhsQm5WMGRmVi1MZkVtWnJSMTUwR3IyZy1QUWRobW1yQm5Wcmd4NnVSMUZRcnZLTmdTUktKcjM3V0phZ2lLbDBpX2NDMjBNcjlGd0dwSdIBlAFBVV95cUxOUFpLMUFjX0ZOX3M2UGhuQ25fSl9GWm1MbER4VFhJd2lSOW5zNTNOeEVzVDRlVmx0MV9jeTJZUzRSODBwellHeWxHOHBfM2VpZTRsTGtTZXlFNkpPa0E3OHk4aDNXd0tfWFJFSk5ON1NuaXRmQTR6MXpOdWJCVWtnT25OQ0RMNmF1TlBHVzJmT1lZTVdO?oc=5,,,aggregator,0,none
 49c18bf205bd,8e517314db9f,2026-12-08 08:00 UTC,General Security News,Trellix,Google News: Trellix,Endpoint Security,Article,10 Leading XDR Platforms for Healthcare in 2027,https://news.google.com/rss/articles/CBMihAFBVV95cUxPeXZyT1dmZjFHVHFTYmxkV2U1Uzh4cEF0RmNJUjRUT3dvdEhHak5xR3dFakRIWk16SWd5Z1ZsN3dtd2xCaUhfVU81aEV4c1JuWnFSNVhMYVh1djkxSGdTV0hLNUNEUkF6R3lUMkV5WGk1eEg3UGh3V0FZWEtDTDRyVGVrOEHSAYoBQVVfeXFMTVRENFJvUnVKbFJxMk9KbWItdzQwaGZXQUFCTExjZl9ka1hqM1VjdWNfSGhGN21uZUFhS2g3bWsxeklzZG5zcHdPWFpWV3BZQTg5V0g4a083ZU9TMW1vWF92TENLWV90N3doMjIxcktLTDUyYVdXQ2MtVDBNWUwwTlFCQ0czX1BiVTBn?oc=5,,,aggregator,0,none
-738dabc60389,8e517314db9f,2026-12-07 08:00 UTC,General Security News,Trellix,Google News: Trellix,Endpoint Security,Article,Top 10 Best Antivirus Software for Enterprises in 2027,https://news.google.com/rss/articles/CBMicEFVX3lxTFByVXJyVmZqRmhYYTRJVkNNenFvMVBrVGlabW5LdW16UjV0b3R5RFhGUXFLcU1RTkRJZEptbjA0dHoxdlVVMFloV0YwLU9WZUFwRFhOTG5CZVZ3V19TM0xWRWxoUm42d3ptRXFEV1hnUXfSAXBBVV95cUxQclVyclZmakZoWGE0SVZDTXpxbzFQa1RpWm1uS3VtelI1dG90eURYRlFxS3FNUU5ESWRKbW4wNHR6MXZVVTBZaFdGMC1PVmVBcERYTkxuQmVWd1dfUzNMVkVsaFJuNnd6bUVxRFdYZ1F3?oc=5,,,aggregator,0,none
 e6ae993ad5d9,8f4747325b18,2026-12-03 08:00 UTC,General Security News,Trellix,Google News: Trellix,N/A,Article,Trellix Number of Employees 2026 | Employee Count & Headcount Data,https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iYjZTZE9XeVZYdlhBck1nWTF5dFhxRjh4VjZrNzRQNW9PNDBmRUNVX0tmc0NZdnRoRW9mTE12Y1U0Q0kwcDJ1VWxHd3JVUkpxR3hYc1NNWXNQeXBHM093Y0l5YnM5QQ?oc=5,,,aggregator,0,none

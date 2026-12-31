@@ -176,55 +176,7 @@ At the same time, because all the tactics, techniques, and procedures are decide
 The math and cryptanalysis advances of AI models in recent months have pushed government security agencies and big tech companies to call for faster adoption of quantum-resistant cryptographic algorithms. The problem is that many systems across many industries, especially medical devices and operational technology systems, are not easy to upgrade and some might not even meet the hardware requiremnts to run such algorithms.
 
 As we leave 2026 behind, the big question on the minds of security practitioners is whether they’ll be able to catch up before AI gives attackers even more advantages.",press,1,full
-4bc08736b717,0bec8ee8a3a6,2026-12-29 05:56 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Bleeping Computer,Endpoint Security; Mobile Security; Network Security; Vulnerability Management,Article,Microsoft Defender fails to block malicious sites on iPhones,https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/,IT administrators use Endpoint Web Protection to protect corporate devices from web-based attacks by restricting access to malicious or unwanted websites,"Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection.
-
-IT administrators use Endpoint Web Protection to protect corporate devices from web-based attacks by restricting access to malicious or unwanted websites.
-
-However, as Microsoft warned customers in a Microsoft 365 Message Center alert issued on Christmas Eve, these blocks are bypassed by Apple's Connectivity Assist, a feature introduced in iOS 27 that automatically switches to cellular data on weak or unusable Wi-Fi connections.
-
-""On iOS 27, websites blocked by Microsoft Defender for Endpoint Web Protection may still open in the browser. This behavior is associated with Apple's new Connectivity Assist feature, which can switch website requests from Wi-Fi to cellular data, and open a website blocked by Web Protection,"" Microsoft said.
-
-""Under these conditions, phishing, malicious, or organization-blocked websites may remain accessible despite Defender reporting them as blocked.""
-
-While Microsoft has yet to share a fix timeline, it provided a temporary workaround that requires users to disable the Connectivity Assist on affected devices.
-
-Since this is a device-level configuration change, IT admins have to ask users to manually turn off this iOS 27 feature by going through the following steps:
-
-Open Settings on their devices.
-
-Tap Wi-Fi.
-
-Turn off Connectivity Assist for the device-level setting on this page.
-
-Then tap the ⓘ next to each connected Wi-Fi network.
-
-Turn off Connectivity Assist for each Wi-Fi network.
-
-""This is a security behavior advisory about an Apple iOS 27 platform feature (Connectivity Assist) that can bypass Microsoft Defender for Endpoint Web Protection blocks,"" the company added.
-
-""No new customer data is stored or processed by Microsoft as part of this change; the recommended mitigation (disabling Connectivity Assist) is a device-level configuration performed by end users/admins outside Microsoft 365 services.""
-
-Earlier this year, Microsoft also confirmed that Outlook mobile was crashing or freezing when launched on iPad devices due to a coding error and asked iPhone users to sign in again to regain access to their Outlook and Hotmail accounts via the default Mail app after a widespread outage that affected Outlook.com users worldwide in April.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-Apple patches MobileBackup zero-day flaw exploited in attacks
-
-Hackers use n-day exploits in zero-click attacks on iOS, Android devices
-
-Microsoft: Users may need to reinstall Windows to fix update failures
-
-Microsoft fixes Windows Hello issues caused by December updates
-
-Microsoft warns of freezes, performance issues on PCs without TPM",press,2,full
+0e36ac28c369,0e36ac28c369,2026-12-29 09:31 UTC,Vulnerabilities & Patching,Microsoft Security,Google News: Alert Logic,Endpoint Security,Article,Microsoft Defender Bug Triggers False Malware Alerts for DigiCert Certificates,https://news.google.com/rss/articles/CBMiowFBVV95cUxObU1RS0xJZjdVOG1jaVlhRnItcUZPQmJ0ZU11akY1end2WUh5ZjF5MWh6cHBlUk8teU5pMzI2UFVCNFBHQ0JqWnl6Y25BUnVnb1hjMmJRMm9XdEhrOC0xdk1aZm1jaUJGZWl0U2lGMlVxMTloUVdsUmZnaVZOVi1TY2RLU0VxTVVjRVN5MXhSeE83ZHc3SUgtOHZnYVA5a1hTek9J?oc=5,,,aggregator,0,none
 068b47a22060,068b47a22060,2026-12-23 22:22 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,AI Security; Threat Intelligence,Article,Behind the prompts: What agentic attackers’ own conversations reveal,https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/,"Run playbooks with coordinated red, blue, and green team agents to assess exposure to threats like ARTEX and CyberStrikeAI, validate exploitable weaknesses in web apps, hunt for...","In this article
 
 Inside the operations of an agentic attack
@@ -1757,73 +1709,6 @@ Overall, this is largely a step in the right direction when it comes to informed
 The installation of applications that require justified Full Disk Access permissions, such as the Huntress agent, will require the user to step through the aforementioned screens for manual installation. Some vendor documentation may take time to update, which can break documented installation and setup workflows. Deployments and configurations managed via MDM will not be affected by this change.
 
 As macOS 27.3 will retain all Full Disk Access and Device Control and Data Access configurations, this may be a good time to revisit any applied Privacy & Security permission choices that exist on your system.",first-party,1,full
-02a602efa9d9,02a602efa9d9,2026-12-17 11:21 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Malwarebytes Labs,Other/General,Article,Your private conversation could end up on someone else’s Apple Watch,https://www.malwarebytes.com/blog/privacy/2026/12/your-private-conversation-could-end-up-on-someone-elses-apple-watch,Both features are currently available to beta testers but have yet to be rolled out to the general public,".kadence-column499287_397e16-50 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column499287_397e16-50 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column499287_397e16-50 > .kt-inside-inner-col{flex-direction:column;}.kadence-column499287_397e16-50 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column499287_397e16-50 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column499287_397e16-50 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column499287_397e16-50{position:relative;}@media all and (max-width: 1024px){.kadence-column499287_397e16-50 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column499287_397e16-50 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
-
-In this article
-
-Apple has delayed the public release of Siri Recap and Live Rewind, two features that allow its smartwatches to listen to and summarize conversations
-
-New Hampshire is examining the features’ privacy implications following reporting by cybersecurity outlet 404 Media
-
-Both features remain available to beta testers, and Apple still plans to release them more widely
-
-Apple has delayed two controversial new Apple Watch features after concerns from the public and US states that they can capture private conversations without people’s knowledge or consent.
-
-The two features, Siri Recap and Live Rewind, listen to conversations that are happening near the wearer. Live Rewind enables someone to retrieve a transcript of the last 15 seconds of a conversation by doubl- pressing a button on their watch. Siri Recap provides AI-generated summaries of conversations that happen throughout the day.
-
-The features are designed for Apple Watch Series 12 and Ultra 4 models. Both features are currently available to beta testers but have yet to be rolled out to the general public. Both are opt-in and turned off by default.
-
-Loose lips feed chips
-
-In its marketing material for Siri Recap, Apple said:
-
-“Siri Recap transforms your conversations into high-level notes, so you can stay focused and present.”
-
-Joseph Cox, a journalist for 404 Media, decided to test out that claim and found that it worked a little too well, capturing conversations other than his own.
-
-Cox sat in a coffee shop as his watch summarized conversations that he wasn’t involved in. The summaries included details of strangers’ vacation plans, a group’s drunken night out, and where a girlfriend’s family lived.
-
-The watch did a poor job of alerting bystanders that it was listening to them. The Siri Recap feature has no light or sound, and the chime from the Live Rewind feature is often inaudible, Cox said.
-
-Apple puts the privacy issue on the wearer
-
-Apple is marketing these features under the banner “Audio Intelligence,” facilitated by the Apple Watch’s new S11 chip. In a document about the features, Apple argues that it doesn’t retain audio recordings or identify speakers by name.
-
-It uses what it calls a “Secure Exclave,” an isolated section of the chip, to process the audio and generate the summaries. Those summaries can be sent to a paired iPhone, though, and can also sync with a user’s iCloud account. Siri Recap also uses other information, such as your calendar appointments and location, to help make its summaries more accurate.
-
-Apple encourages users to “be mindful of those around you” when using the feature. However, we know from experience that users can’t always be expected to act respectfully. Some users of Meta’s Ray-Ban glasses have been found filming people and posting the footage on social media without their consent.
-
-New Hampshire raises privacy concerns
-
-After Cox published his initial findings, New Hampshire’s Data Privacy Unit contacted Apple about its plans.
-
-New Hampshire imposes all-party consent, meaning that one party can only record a conversation if all other parties consent. But does processing audio to generate a written summary count as recording a conversation under the law?
-
-In a statement to 9to5Mac on Monday, Apple said:
-
-“Audio Intelligence offers Apple Watch Series 12 and Apple Watch Ultra 4 users convenient, opt-in features designed to help them stay present and recall key moments, with privacy built in from the start. We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community. Both features will remain in the developer and public betas and we look forward to bringing them to more users soon.”
-
-That means these features could eventually make their way to a coffee shop or bus stop near you. And because they’re still available to beta testers, they may already be in use.
-
-How to protect other people’s privacy
-
-If you’re using these Apple Watch features in beta:
-
-Keep Siri Recap turned off unless you specifically need it. Use the settings to limit when and where it runs.
-
-Get consent in all-party states (or, to be respectful, everywhere).
-
-Check saved recaps for other people’s conversations and delete any captured without their consent.
-
-Avoid using these features in shared spaces where private conversations could be picked up unintentionally.
-
-For everyone else, the options are limited. You can ask people to turn off listening features before discussing sensitive information, but you may have no way of knowing whether a nearby Apple Watch is listening.
-
-That’s a privacy issue Apple still needs to address before making these features more widely available.
-
-Your name, address, and phone number may already be for sale.
-
-Data brokers collect and sell your personal details to anyone willing to pay. Malwarebytes Personal Data Remover finds them and gets your information removed, then keeps watch so it stays that way.",first-party,1,full
 50b2dd0cf199,50b2dd0cf199,2026-12-16 14:46 UTC,"Policy, Legal & Compliance",Microsoft Security,Dark Reading,Compliance Management,Article,Privacy Is Hard. NIST Updates Framework to Make It Easier,https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help,,,press,1,none
 e9d2fcf7fad8,e9d2fcf7fad8,2026-12-15 19:15 UTC,General Security News,Microsoft Security,Microsoft Security Blog,AI Security; Data Security Posture Management; Endpoint Security; Identity Security Posture Management,Article,Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026,https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/,"Microsoft links AI findings with surrounding context such as identity privileges, access to sensitive data, vulnerabilities, internet exposure, runtime alerts, threat...","AI security is shifting from cataloging models to governing what AI agents can reach and do. Agents now read sensitive data, call tools and APIs, work with other agents, and run business processes with growing autonomy. Every one of those actions draws on an identity, a permission, a data source, and a runtime path. Understanding the risks agents can introduce to an organization is an important step to preventing security threats.
 
@@ -2061,7 +1946,7 @@ For years, cloud security teams have been told attackers are getting faster. CIS
 The defenders who win will be the ones who see their whole estate, understand which gaps form real attack paths, and close them before an agent finds them.
 
 Interested in learning more about the Orca Platform? Schedule a personalized 1:1 demo.",first-party,1,full
-92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Security,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
+92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Blog,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
 
 Our legal terms should reflect this new era and the way our customers increasingly use our services. So today we are publishing updates to our Enterprise Subscription Agreement (ESA), Self-Serve Subscription Agreement (SSA), and Privacy Policy to help us more clearly describe how we handle data, including to support our customers with solutions that react to threats in real time. For customers on our standard terms, the updates will take effect on January 15, 2027.
 
@@ -2332,7 +2217,6 @@ Admins can now use the Admin API and Compliance API to see how each connector in
 Getting started
 
 Label blocking is generally available for Claude Enterprise, while file checks, label IDs in the Compliance API, and connector visibility are in beta, with availability varying by organization.",first-party,1,full
-06cadfff304c,06cadfff304c,2026-12-08 08:00 UTC,General Security News,Microsoft Security,Google News: Trellix,Endpoint Security,Article,10 Leading Microsoft Defender XDR Alternatives for 2027,https://news.google.com/rss/articles/CBMijwFBVV95cUxQSW9RMmRWUTlZZ1lZSHFlSG1tTEllcnpWb1BrM1NKM3FLWHpjSHE2T2pMT3dlUGd0a3FyaHdNX1YtNmZNWVJ6MnNHdHpYMWJZZ3RBempKSi1zMDNGVFRpTFBwajI4enh2YkJ0M1c1ck53RHhhQjFEM0NqaUNMcVZNdTZ0a2FDT29WNWdabm5sONIBlAFBVV95cUxPT2JYa3I1VktjUVRjX0MwWVppUVR2ZW55MGZHejdMdnl3U056LVlmbWtpWUZWVFhsRjJmUlcxX3FtSktYYkQ1UnNFM2hhZUE3TGFFd1FnTDdJX1hiNHllVHd4YW01NnE1bldCLS1QRm1LMm94MTF1TUNwZUdkU2VHcGUtNjFoVXhuem5BLUQwVnAtNndW?oc=5,,,aggregator,0,none
 8760bdb0a8dc,8760bdb0a8dc,2026-12-07 14:00 UTC,General Security News,Microsoft Security,Huntress Blog,Threat Intelligence; AI Security; Endpoint Security,Article,ARTEX Intrusions: Noisy Signs Defenders Can Spot | Huntress,https://www.huntress.com/blog/detecting-artex-intrusions,"ARTEX was designed to be a pentesting framework, and it works by building a graph of discovered assets and then exploring multiple potential attack paths in parallel","Acknowledgements: Special thanks to Harlan Carvey, Adam Brown, Michael Tigges, Andrew Brandt, Laura Baginska, Alex Aguilar, Josh Allman, Dray Agha, and Peter Moote for their contributions to this investigation and writeup.
 
 Background
