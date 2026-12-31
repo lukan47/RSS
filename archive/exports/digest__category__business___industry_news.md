@@ -1,4 +1,4 @@
-# CI Overwatch digest: 2026-12-31 09:53 PHT
+# CI Overwatch digest: 2026-12-31 10:33 PHT
 55 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
@@ -981,10 +981,6 @@ Evidence: aggregator · aggregator only · no text
 2026-12-16 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
-### [Accenture acquires Japanese cybersecurity player](https://news.google.com/rss/articles/CBMixAFBVV95cUxPYUlEY2hfMTAzRHZTSDdVRFM1Mlh5akljay1wM0xpaVMyQnNodGlQWU5zRGFWbUwzdjRMQVhvYTZzLVVZZHhDU0xReEVEalB5dTZMeTd1Wm55SHlNRE1zbUgyOUxkRE92dWV5SDdya21mbk9fQWRjb0hhWTlOR3E5UUFBcHE3WVpWWFNHZ055VDVxUVphb29YeVkwcG1UYmY5bEJuUkxpM3gtUWpRbk5NLXBHRUR6bDhhQ2N4d3g1Y0lZSUFP?oc=5)
-2026-12-16 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
 ### [Fortinet 2026 Security Awareness Report Reveals AI Threats Are Rising Faster Than Workforce Readiness](https://investor.fortinet.com/news-releases/news-release-details/fortinet-2026-security-awareness-report-reveals-ai-threats-are)
 2026-12-16 · Fortinet IR News · Fortinet
 Evidence: first-party · single source · excerpt only
@@ -1005,12 +1001,16 @@ Falcon extends industry-leading protection to autonomous AI agents directly with
 2026-12-16 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
+### [Bitsight Appoints Beth Cartier as Chief Information Security Officer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdG5wRElDWGxpQWtiX001bTN2ZktJRjZLNnZJZTREZHFzRm8xYU5qV3N6LTZ2c2tub291d3U1aTFkWlpoZGtaX2RiQ2djSWw5MklrdV9ENVhhdlR2WVhlSkRrT2ZQZG1WRmVkYUZuNDY2eXBUeHB3T1NQd1hzaUlwenR6X29pZE8zRTBkQm1PQjJJMXZWZW1yZnpIS2EtN3dQN1g1MUxxR2pkYjg?oc=5)
+2026-12-15 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
 ### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
-### [Bitsight Appoints Beth Cartier as Chief Information Security Officer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdG5wRElDWGxpQWtiX001bTN2ZktJRjZLNnZJZTREZHFzRm8xYU5qV3N6LTZ2c2tub291d3U1aTFkWlpoZGtaX2RiQ2djSWw5MklrdV9ENVhhdlR2WVhlSkRrT2ZQZG1WRmVkYUZuNDY2eXBUeHB3T1NQd1hzaUlwenR6X29pZE8zRTBkQm1PQjJJMXZWZW1yZnpIS2EtN3dQN1g1MUxxR2pkYjg?oc=5)
-2026-12-15 · Google News: PwC · PwC
+### [Accenture acquires Indigo Consulting to expand identity cybersecurity services](https://news.google.com/rss/articles/CBMicEFVX3lxTFBwVEpiNVk0cEowWUpkbG84WGhXb2VTUXI0a1ZRNTk0UUxEd3RuZHZ0bDdUSTl3amZRdS1kSU9OTEdwbEt3ZFBYVjhKUWF1WDctWUYtalUzbm9qRVFLN1c0bHFlMlNhN1BVeXVHUlctY0M?oc=5)
+2026-12-15 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [AI hacking agents can be derailed by a game of Tetris, researchers find](https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris)

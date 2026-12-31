@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-31 09:53 PHT
-404 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-31 10:33 PHT
+385 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Vulnerabilities & Patching (404)
+## Vulnerabilities & Patching (385)
 ### [CISA confirms hackers are exploiting critical SonicWall flaw, sets Dec. 31 patch deadline](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRVZmMGVmOUhRdW1DNXpDaEE1azBTWVhLYW1rSUQwU1o4VGd4ZnBMRDYta29zU0hEUmxiVjRNV3JvV3hfbDRWOHQxOV9HcjRieEdkWjRUMHZoWUVOYkdJYmVtdXM4VlhzUVpGY2E0WjRIOU5tcXY5RGNIUHFYQm4wNnZwSjl1VE03SF9uUGkxOWRIZTN1aHAwZEdPbVJiWWlKckE?oc=5)
 2026-12-30 · Google News: SonicWall · SonicWall
 Evidence: aggregator · 3 sources · no text
@@ -412,10 +412,6 @@ Tracked as CVE-2026-161211 (CVSS 3.1 score of 9.8), the Nu.Validator flaw allows
 It was exploited in the wild in a December 19 attack targeting the World Wide Web Consortium (W3C). The attackers executed code on the server, then moved to internal systems. They discovered credentials and keys and then used them to access numerous servers, the configuration management system, and source code repositories.
 
 CISA has given federal civilian agencies until January 1, 2027, to patch all four vulnerabilities. Forensic triage is required for all flaws, in line with BOD 26-04’s recommendations.
-
-### [CISA Urges Immediate Patching of Seven Exploited Vulnerabilities](https://news.google.com/rss/articles/CBMimgFBVV95cUxPckszN2ZrdWJvT1hvd2VadjZ2cGtMZm1SMmRVX3IxSG9QWjNGQnhoa3BEbWlUc3dKaGpnbUlMaUZ6enRFZXg2cHFXLURvUjNGZmVkeGpDQTBoS2RWSjEzYkRrVUxIYXRJdXZOTjRCQ3NGN09WWFNWWkZ2YmVCd3VRQnJ1SFBvc1hmRXhFaXBZWXdLbS1WQkNYbHdn0gGfAUFVX3lxTE85WWlFNXFvTWx1NjZXM1VXRkk5cFNlVVRrTUNJV29wVUNnMFhEMUUtLTlPcDFDM3RWOTViUXFfQlVZMFBWMmR6NWhfSFpLOWFLSmNKSFZ6WWlZeTRiVUxXTkxTVi13eTRhVVFJb3JrXzFwRUJ0MHJfOWdaMFVGMWRBSEl3c0NoeEY4WDJXTmMybnVQbld4cUlJakZEN0lUTQ?oc=5)
-2026-12-30 · Google News: SonicWall · SonicWall
-Evidence: aggregator · single source · no text
 
 ### [What CVE-2026-146388 is, and why it puts Kubernetes nodes at risk | Kaspersky official blog](https://www.kaspersky.com/blog/cve-2026-146388-and-kubernetes-clusters/58978/)
 2026-12-30 · Kaspersky Blog · Kaspersky
@@ -1745,10 +1741,6 @@ Pierluigi Paganini
 
 (SecurityAffairs – hacking, newsletter)
 
-### [Microsoft Defender Bug Triggers False Malware Alerts for DigiCert Certificates](https://news.google.com/rss/articles/CBMiowFBVV95cUxObU1RS0xJZjdVOG1jaVlhRnItcUZPQmJ0ZU11akY1end2WUh5ZjF5MWh6cHBlUk8teU5pMzI2UFVCNFBHQ0JqWnl6Y25BUnVnb1hjMmJRMm9XdEhrOC0xdk1aZm1jaUJGZWl0U2lGMlVxMTloUVdsUmZnaVZOVi1TY2RLU0VxTVVjRVN5MXhSeE83ZHc3SUgtOHZnYVA5a1hTek9J?oc=5)
-2026-12-29 · Google News: Alert Logic · Microsoft Security
-Evidence: aggregator · aggregator only · no text
-
 ### [CISA confirms SonicWall auth bypass now exploited in attacks](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjJHS0hNR2NNamhEQ0NHcllXd3RVaXhpaFVvUHlLQldMM1ZMQzNQOFhSZzBMTEdmbUpRZHVFTUJTN3lmS25NLWtjc1ZGRlVxWUdVNkxPRkk0aHBuYnUyR0FBZ1d3OTllaWlIMzBSWnNkWTBkS2F4eXVwclNtU1hmWjZIemFSblYydWE2dlFsVUstRmI2WUl0OHpFQzhWczBhSmJJcTJPX2xHVjRz?oc=5)
 2026-12-29 · Google News: SonicWall · SonicWall
 Evidence: aggregator · single source · no text
@@ -2108,14 +2100,6 @@ SOGo has been a target before: a zero-click flaw, CVE-2026-8496, was exploited e
 ### [CISA Adds Exploited Movable Type, SonicWall SMA1000 and Rocket Terminal Emulator Flaws to KEV](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLVluSXZNb0N5QTNlemY4a1dnSXZkRkVxWFIyd0JhaFJmYXRkVWVJQXc5OU43RnVqUmVzNjNBalhJMUZRVlBhTFpFTHZxSXU1S24wWXRXOHROenVwUGJrXzM0WjQ2bFNNbDJycGoyMU5Gc1ZTbnZObWEzdjVhV1N5R2pkZGZDMmtwWXU5eDBlbzNMQUdUU1ExVjZoaXNmenQ2OXk0M0VkYmJGQlVQMzNQdGYtUUxMQkkwMFdjZDdOS0V5LWpScGxkTmpIbGxyMFhudlE?oc=5)
 2026-12-28 · Google News: SonicWall · SonicWall
 Evidence: aggregator · 3 sources · no text
-
-### [Starlink praised for quick patch of RCE vuln in Dishy terminal](https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495)
-2026-12-28 · The Register Security · SentinelOne
-Evidence: press · single source · full text
-
-> The initial exploit was developed using a pair of first-gen Dishies, but was later found to work on the entire lineup of Starlink terminals
-
-Millions of people rely on SpaceX’s Starlink satellite internet service, which, as you might expect, has made it a target for ne'er-do-wells looking to disrupt said access. This week at the Chaos Communication Congress in Hamburg, Germany, a pair of Vienna University of Technology researchers, Georg Felber and Johannes Berndorfer, demonstrated a remote full-chain exploit which enabled them to gain full control of a Starlink user terminal, which you may recognize by its nickname, Dishy. But before you get too concerned, the ISP patched it back in March after the researchers pointed it out confidentially. Exploiting the Starlink network, Berndorfer notes, is of particular interest to Russian and Chinese militaries, which have highlighted the strategic importance of the network. That’s hardly surprising given that both the US and Ukrainian militaries use the Elon-net for certain comms functions. The exploit was not trivial. Berndorfer, an embedded systems security researcher, and Felber, a binary and kernel exploit wizard, took months to find it. To start, they disassembled the dishes and extracted their firmware. Then they patched QEMU, a popular emulation platform, to run the firmware kernel. This, Felber says, took months of work on its own before they were able to get the kernel running. Eventually, they discovered a network service called sxtftpd running on the user terminal that delivers firmware updates to Starlink’s advanced power supply unit (APSU) – essentially a glorified PoE injector. Felber goes into gratuitous detail on the software exploit in his CCC presentation, which you can find here, but in a nutshell, by impersonating the file server’s client, the researchers were able to trigger a stack overflow, corrupting the terminal’s memory in such a way as to gain remote code execution. The exploit is notable in that it didn’t rely on physical access to the Dishy itself. Instead, hijackers needed direct network access to the terminal, either over Ethernet or through the supplied Starlink router operating in bypass mode. That’s a considerably lower barrier to entry than physically cracking open the dish, but simply gaining access to the target’s Wi-Fi network wouldn’t necessarily have been enough. The initial exploit was developed using a pair of first-gen Dishies, but was later found to work on the entire lineup of Starlink terminals. Felber and Berndorfer informed SpaceX when they discovered it – before they told the public – and SpaceX almost immediately issued a patch that closed the hole. Berndorfer offered high praise for the company's reaction. “That’s not normal. Colleagues of ours have reported flaws to other companies and those flaws stayed open for months,” he said in a university blog post this week. The duo say that, in addition to patching its Starlink terminals, the company invited them to discuss the exploit with its engineers, paid out a “substantial bug bounty,” and provided them with security hardware and research access in order to help identify and flag other vulnerabilities. ®
 
 ### [CVE-2026-159651: High-Severity Vulnerability in Anacron Package](https://arcticwolf.com/resources/blog/cve-2026-159651/)
 2026-12-28 · Arctic Wolf Blog · Arctic Wolf
@@ -2778,14 +2762,6 @@ Reverse shell helper
 powershell.exe -WindowStyle Hidden -EncodedCommand running as SYSTEM
 
 Command run through the reverse shell
-
-### [Former Microsoft tester recalls the bugs that kept Windows printing on hold](https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834)
-2026-12-27 · The Register Security
-Evidence: press · single source · full text
-
-> "You wanted to make sure that you found the bugs and that we could fix the bugs before any customers ever had those
-
-Alan Morris was a software test engineer at Microsoft from 1996 until 2014, specializing in Windows print functionality. If you've had to restart the spooler service or wondered what happened to testing at Microsoft, he likely has the answer. Morris left Microsoft in 2014, just as the company decided it didn't need the testing teams of old. "We had a boatload of testers that were pounding on Windows every day, he recalls. "You wanted to make sure that you found the bugs and that we could fix the bugs before any customers ever had those." Bugs still escaped, and testers had to judge which edge cases customers were likely to encounter. "I also spent time managing the print lab, which originally was basically two regular offices with a little bit of additional electrical outlets. The rooms were lined with shelves that had printers to the ceiling, and then we had a bunch of computers on the floor, and those were our print servers. "The testing environment wasn't the greatest," Morris laughs, "until later when we actually got real lab space [in around 1996]." Morris says his goal, working on Windows and testing the print system, was to ensure that as far as the consumer was concerned, he did not exist: "That things just worked because we found everything that could go wrong. That's every engineer's dream." Printing is harder to ignore when it stops working. "Quite frankly, I hate printer drivers," says Morris. "I love printer driver developers – I worked with a bunch of them – but just print drivers in general. I hate them. I don't want to test your code." The problem is that it was impossible to avoid a vendor's driver, and that driver had to be loaded and could wreak havoc in the Printer Spooler service and the operating system. Morris recalls bugs in Windows that evaded detection in testing. One he nicknamed the "49 and a half day bug," which struck after a print server had been running for roughly 49 days and 17 hours. "There's a tick timer in Windows," Morris explains, "and it's basically how long the system has been up, and it keeps this number, and it keeps going – it's a 32-bit number – and eventually it starts at zero again." All good, except the print spooler team decided to use this number for print jobs. On reflection, the consequence was obvious. When the counter reset, a job could be left stuck in the queue. It didn't print, but there were no errors. "It was just sitting in the queue," Morris says, "not printing, not doing anything." Very much a programmer's nightmare. Morris waited nearly 50 days to reproduce the problem. "I love crashes," he says, "because when you have a crash you can go 'It's right here in the code!' and you can go fix it." Something that takes a while to manifest is not so easy to find, but very satisfying to fix. And then there is security. Morris remembers the security push at Microsoft that resulted in Windows XP Service Pack 2. "From a security perspective, loading vendor code has always been trusted by the spooler. But at the same time, the print team knows that's not the safest way to go." "During XP SP2 [Windows XP SP2 was released in 2004] there were security policies put in place so that you got warnings when you made a connection to a shared queue, and it like popped up: 'Do you trust the server?' and all this other fun stuff. And then when those policies went into effect and became the defaults, there were so many people that were IT admins just going, 'What the heck? This is scaring my client base. How do I turn this off?' "I spent a lot of time on Microsoft forums telling people how to turn off Windows print restrictions. So you turn on security, and the first pushback you get from the environment is, 'Oh, we don't want that.'" There is also backward compatibility. "Our biggest competitor when we were developing Windows was the previous OS," says Morris. "We always wanted to make sure that the new OS would work with the previous OS in that kind of environment. You always want to build in the interoperability and the compatibility between older and newer versions of Windows, but is that the safest and smartest thing to do? Probably not." By the time Morris left Microsoft, testing had taken a back seat. "There are still good people there," he says, "but there's no more test division for sure. When I was leaving, test became the data team, which was all about telemetry and getting information back from the software to find out what people were doing and how things were working." The Windows printing system has become a target for malware authors. The PrintNightmare vulnerability disclosed in 2021 allowed remote code execution on a domain controller. Morris acknowledges: "In the end, there's still people trying to exploit Microsoft code, and some of that's new code and some of that's old code, but you know there're always people out in the wild that are going to be poking at your code trying to get in any way they can." Version 4 printer drivers arrived with Windows 8, near the end of Morris's tenure. Microsoft is now taking a different approach with Windows Ready Print and Windows protected print mode, which avoid loading third-party printer drivers. That should reduce the risks Morris describes, although compatibility remains a challenge. As for Morris, he's now working for PaperCut and focused on what he calls "responsible printing" – cutting the waste generated by users printing documents and then not collecting the output. "When I was at Microsoft, we investigated how to do print management," he recalls. However, "from an architectural point of view, tracking who printed is not really a focus for Microsoft." For PaperCut's print release systems, which hold jobs until users arrive to collect them, tracking the user is essential. "You know, security is really important to Microsoft. And security is really important to PaperCut too. We're in a weird state right now where AI and everything is poking at everything, and if somebody can find an exploit, they're going to exploit things. So we got to be secure. We have to remain diligent." But his aim remains simple: "I still want printing to be simple. I don't want people to have that 'Well, what's going on?'" ®
 
 ### [Turn Zero-Day Intelligence into Verified Protection](https://blog.checkpoint.com/security/zero-day-response-and-safe-remediation-check-point/)
 2026-12-27 · Check Point Blog · Check Point
@@ -3589,14 +3565,6 @@ MongoDB is finding and fixing flaws at a rapid rate, which is good news, but the
 
 “Few customers can absorb that and then do it again two weeks later,” Dickson said.
 
-### [Apply mitigations now for this unpatched Windows SMB bug](https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418)
-2026-12-24 · The Register Security
-Evidence: press · 2 sources · full text
-
-> While there’s also a fix in the works for this issue, in the meantime, the only supported mitigation for systems using SMB over RDMA is to enforce SMB encryption
-
-An unpatched flaw in Windows’ Server Message Block (SMB) implementation could allow attackers who intercept certain SMB traffic to read or change shared files without a server account. Microsoft warned that CVE-2026-126983, a nonce reuse weakness in SMB 3.1.1, affects multiple Windows 11 releases (versions 23H2 through 26H2), along with Windows Server 2022 and 2025. It listed the bug as publicly disclosed, with no known exploitation, and deemed exploitation “less likely.” “An attacker who can intercept SMB traffic for a session that negotiated AES-GMAC signing could forge signed SMB messages for that session,” Redmond warned in a Wednesday security advisory. “The attacker could then read, modify or delete files that the signed-in user can access.” Redmond acknowledged OpenAI Global Government Cyber CTO Dave Aitel and Stefan Metzmacher of the Samba Team in its advisory. Samba is the open source project that lets Linux and Unix systems use SMB to communicate with Windows. Microsoft said that it is developing a patch, but, in the meantime, urged organizations to apply one of three mitigations: Enforce SMB encryption, remove AES-GMAC from the signing algorithm order, or disable SMB Multichannel. The Windows giant also noted that “each mitigation trades some performance or functionality for protection, so customers should choose the option that fits their environment, with particular care for systems using SMB over RDMA.” This, we’re told, is because of a pre-existing issue in RDMA payload signing that causes a system bug check when a signing algorithm other than AES-GMAC is used. While there’s also a fix in the works for this issue, in the meantime, the only supported mitigation for systems using SMB over RDMA is to enforce SMB encryption. This option protects encrypted traffic against forged signatures - but the tradeoff is that clients without SMB 3.0 or later cannot connect. Option 2 - removing AES-GMAC from the signing algorithm order - should not be used on systems running SMB over RDMA because of the risk of a system bug check. This option prevents AES-GMAC from being selected during SMB2 NEGOTIATE. “When GMAC is not negotiated, the connection uses AES-CMAC (the next preferred algorithm), which is not vulnerable to nonce reuse because it is a PRF-based MAC,” Redmond explained. Microsoft’s disclosure also includes instructions for all three mitigation methods. Option 3 - disabling SMB Multichannel - prevents session binding entirely and thus eliminates the session-binding nonce reuse path. The downside, however, is that it significantly reduces performance in multi-NIC and RDMA environments and also disables SMB Direct. ®
-
 ### [PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
 2026-12-24 · The Hacker News
 Evidence: press · 6 sources · full text
@@ -4036,140 +4004,6 @@ Different sources use different data models. Vendors interpret the same standard
 Our main takeaway: vulnerability data isn’t ready to use as-is for writing detection rules. You need to examine, verify, and normalize the data before turning it into rules that determine whether a vulnerability applies. A security advisory parser on its own solves only a small part of the problem. Most of the work comes next: reconciling data from different sources, accounting for differences between ecosystems, and handling exceptions you can’t anticipate.
 
 Ultimately, detection quality depends not on how many sources the system uses but on how well it interprets the data they contain.
-
-### [Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html)
-2026-12-24 · The Hacker News
-Evidence: press · single source · full text
-
-> An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access,...
-
-Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.
-
-An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.
-
-"Microsoft is developing a security update," the company said in its advisory, which lists three temporary options for administrators. Systems that run SMB over RDMA should use only one of them: requiring SMB encryption.
-
-The reason is a second, older bug. Using any signing algorithm other than AES-GMAC on an RDMA system can crash Windows with a stop error (Bug Check 0x27), the company said, and a separate fix for that is planned.
-
-Disabling SMB Multichannel is not an option for those systems either, because SMB Direct, the feature that carries SMB over RDMA, needs Multichannel to work.
-
-The security advisory lists five Windows 11 releases, versions 23H2 through 26H2, and Windows Server 2022 and 2025, including Server Core installations, as affected. The flaw, tracked as CVE-2026-126983, is rated 7.4 on the CVSS scale and classed as spoofing.
-
-When it published the advisory, the company said the flaw had been publicly disclosed but had not been exploited, and it rated exploitation as less likely. No reports of attacks have surfaced elsewhere either.
-
-The weakness sits in how AES-GMAC builds the one-time value, called a nonce, that each signature depends on. The nonce is derived from the SMB message ID, and message IDs reset when a session is bound to an additional connection via SMB Multichannel, while the binding retains the session's existing signing key. The same nonce is then used twice with the same key.
-
-Two signatures that share a key and a nonce let an interceptor recover enough key material to forge valid signatures for the rest of the session, so mandatory signing no longer protects it.
-
-Several current editions require signing by default: Windows 11 24H2 Enterprise, Pro, and Education enforce it for both inbound and outbound connections, and Windows Server 2025 requires it for outbound connections, per the company's signing requirements documentation. Traffic under enforced SMB encryption stays protected against forgery, the company says.
-
-The flaw has been public since December 10, when the Samba project shipped fixes for it in security releases 4.25.3, 4.24.10 and 4.23.14, 13 days before the Windows advisory. The project maintains the open-source SMB software that runs on Linux servers and storage appliances, and the flaw is present in every release from 4.15.0 up to those fixes.
-
-The session-binding nonce reuse is a problem of the SMB 3.1.1 protocol itself, the project said in its technical advisory: "other implementations, including Windows, are affected as well. It was reported to Microsoft." It scores the flaw 8.1, above the company's 7.4, because its calculation counts an availability impact too.
-
-The project's fix removes AES-GMAC entirely, since the flaw cannot be repaired without a protocol change, and falls back to AES-CMAC by default. Unpatched installations can remove AES-128-GMAC from their configured signing algorithms as a workaround. A configuration that lists it as the only algorithm is left unable to make SMB2 and SMB3 connections after the update.
-
-Updating a Samba package does not fix Windows, so networks that run both have two fixes to track.
-
-A proof of concept was discussed publicly during a review of SMB signing code for the Linux kernel, and the project credits researcher Ian Bridges for it, along with reports from OpenAI Security Research, James Burton, and Michail Andreas Michalopoulos.
-
-The patches and advisory came from Stefan Metzmacher of SerNet and the Samba team, and Microsoft's acknowledgments name Metzmacher and Dave Aitel of OpenAI.
-
-What Administrators Can Do Now
-
-The advisory's first step is an inventory: identify which systems negotiate AES-GMAC signing and, separately, which use SMB over RDMA, because the answers determine which of the three options is safe to apply.
-
-Require SMB encryption. The change takes effect immediately, and a restart is recommended to cover existing sessions. Both ends need SMB 3.0 or later, so older clients that cannot encrypt lose access to encrypted shares. This is the only option supported with SMB over RDMA.
-
-Remove AES-GMAC from the signing algorithm order. Connections then negotiate AES-CMAC instead. A restart is required, signing throughput drops somewhat on large transfers, and the change must stay off RDMA systems because of the crash risk above.
-
-Disable SMB Multichannel. The change takes effect immediately; again, a restart is recommended for existing sessions. SMB falls back to one connection per session, which costs performance on systems with several network adapters and switches SMB Direct off.
-
-Where none of the three can be applied yet, the remaining advice is to restrict SMB traffic on TCP port 445 to trusted network segments, which makes interception harder but does not remove the flaw.
-
-Once the update ships, the advisory says to install it and then review whether the temporary changes should stay. It gives no release date so far.
-
-### [Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
-2026-12-24 · The Hacker News
-Evidence: press · 3 sources · full text
-
-> Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited...
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
-
-The vulnerabilities are listed below -
-
-CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function vulnerability in Quantum CatDV Server that could allow a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.
-
-CVE-2026-156442 (CVSS v3 score: 7.7) - An SQL injection vulnerability impacting Quantum CatDV Server that could allow a highly privileged authenticated user to impact application confidentiality and integrity over the network.
-
-CVE-2026-125615 (CVSS v4 score: 9.3) - An operating system command injection vulnerability in Six Apart Movable Type's installation wizard ("mt-wizard.cgi") that could allow an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.
-
-CVE-2026-144980 (CVSS v4 score: 8.7) - An observable discrepancy vulnerability in Six Apart Movable Type's Data API that could allow a remote unauthenticated attacker to obtain sensitive information through list endpoints.
-
-The addition of CVE-2026-156441 and CVE-2026-156442 follows an advisory from Quantum that the vulnerabilities have been exploited as a zero-day during a "confirmed security incident involving a customer running CatDV Server 10.8.0."
-
-In the observed attack, unknown threat actors are said to have weaponized the flaws to create unauthorized administrator user accounts and then abuse them to obtain authenticated access to the application.
-
-"Once authenticated, the attackers exploited CatDV's reporting functionality enabling them to write files to the underlying server," Quantum said. "There is currently no confirmed evidence of data deletion or corruption."
-
-Successful exploitation of the flaws could allow an attacker to execute unauthorized commands on the server, access sensitive system information, obtain credentials and authentication information available to the compromised server, and modify server configuration or data.
-
-Quantum said it detected active exploitation of the vulnerabilities against a single customer environment. It has been addressed in version CatDV Server 10.8.1. The company is urging customers to take the server offline until the patches can be applied.
-
-As for CVE-2026-125615 and CVE-2026-144980, Japan Vulnerability Notes (JVN) has revealed in a pair of advisories that attacks exploiting the flaws have been detected in the wild. The exact specifics about the nature of the attacks is currently unknown.
-
-According to Six Part, CVE-2026-125615 has been patched in the following versions -
-
-Movable Type 9.3.2
-
-Movable Type Advanced 9.3.2
-
-Movable Type AMI (via AWS Marketplace) 9.3.2
-
-Movable Type 9.0.12
-
-Movable Type Advanced 9.0.12
-
-Movable Type AMI (via AWS Marketplace) 9.0.12
-
-Movable Type 8.8.8
-
-Movable Type Advanced 8.8.8
-
-Movable Type AMI (via AWS Marketplace) 8.8.8
-
-CVE-2026-144980, along with CVE-2026-139968, CVE-2026-154040, and CVE-2026-150519, have been patched in the below versions -
-
-Movable Type 9.3.3
-
-Movable Type Advanced 9.3.3
-
-Movable Type AMI (via AWS Marketplace) 9.3.3
-
-Movable Type 9.0.13
-
-Movable Type Advanced 9.0.13
-
-Movable Type AMI (via AWS Marketplace) 9.0.13
-
-Movable Type 8.8.9
-
-Movable Type Advanced 8.8.9
-
-Movable Type AMI (via AWS Marketplace) 8.8.9
-
-As temporary mitigations until the updates can be implemented, Six Apart has recommended that customers take the following steps -
-
-CVE-2026-125615 - Delete mt-wizard.cgi from the server, as it's only required during the initial installation of Movable Type.
-
-CVE-2026-144980 - Disable the Data API ("mt-data-api.cgi") if not in use by removing its execution permissions or deleting the file, as well as limit access to the Admin Panel ("mt.cgi") and Data API to trusted IP addresses only.
-
-PowerCMS has also confirmed that it's impacted by both vulnerabilities, adding that necessary countermeasures have already been applied to PowerCMS Cloud for CVE-2026-125615. Patches for CVE-2026-154040, CVE-2026-144980, and CVE-2026-150519 are expected to be addressed in an upcoming update.
-
-"In light of the confirmed attacks exploiting CVE-2026-144980 in Movable Type, we plan to temporarily suspend the Data API across all PowerCMS Cloud environments to ensure security," PowerCMS said. "Features that utilize the Data API and integrations with external systems will be unavailable during the downtime."
-
-In light of observed exploitation, Federal Civilian Executive Branch (FCEB) agencies have been urged to apply the fixes by December 26, 2026.
 
 ### [Trellix HX Zero-Day Attacks Prompt Urgent HX-DMZ Fix](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kc3VyOXh0ZF9UUGJjV3NpcWRQTXA5STlfbDFCUUpNV2dlRjVvUl9FOUNmTGlrZzdqYnpodm8yRU9Qem4xWUZIZVFKZGY4S2VIOFJnaUlLOXl3RUhYU2N1X09OS0otTzQ?oc=5)
 2026-12-23 · Google News: Trellix · Trellix
@@ -5315,14 +5149,6 @@ October 23, 2026: Cloud Inventory confirmed they could reproduce issue(s)
 
 December 22, 2026: Public disclosure via publication of this blog post
 
-### [Apple wraps up another iPhone zero-day just in time for Christmas](https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126)
-2026-12-22 · The Register Security
-Evidence: press · single source · full text
-
-> The iPhone maker warned that the vulnerability may have been exploited in an "extremely sophisticated attack against specific targeted individuals" running versions of iOS prior...
-
-Apple has squeezed in another round of security updates before Christmas, plugging an iPhone zero-day that may have been used in highly targeted attacks. Cupertino on Monday released iOS and iPadOS 27.3.1 to address three security vulnerabilities, including an arbitrary code execution bug in the operating systems' MobileBackup component. The bug, assigned CVE-2026-145459, has to do with how Apple's software handles SQLite databases as part of the backup process. An attacker could take advantage of this behavior using a specially crafted database. Apple's fix places tighter restrictions on where in the filesystem those databases can be processed. The iPhone maker warned that the vulnerability may have been exploited in an "extremely sophisticated attack against specific targeted individuals" running versions of iOS prior to 27.3. Apple credited Maddie Stone of OpenAI and Bill Marczak of the University of Toronto's Citizen Lab with discovering the flaw. The latter organization has been instrumental in uncovering the use of commercial spyware against journalists, human rights defenders, and other members of civil society, though Apple hasn't said whether spyware was involved in this instance. The company also hasn't disclosed who was targeted, who was behind the attacks, or how long the vulnerability may have been exploited. Among the other bugs squashed in Monday's update is CVE-2026-145443, a WebKit vulnerability that undermines Apple's Private Relay privacy feature by letting websites determine a user's IP address even when the service is enabled. The flaw, identified by security researchers Talal Haj Bakry and Tommy Mysk, had previously been patched in August, only to rear its head again with last week's release of iOS 27.3. Apple also fixed a certificate validation vulnerability in BoringSSL, tracked as CVE-2026-114015, that could allow an attacker with a privileged position on the network to intercept traffic. Researchers associated with both OpenAI and Anthropic were among those credited with reporting the issue. Conspicuously absent from Apple's latest security advisory is any mention of hotd0g, the iOS sandbox escape that a frustrated security researcher made public earlier this month after claiming Cupertino had spent nearly five months sitting on their vulnerability report. The researcher, who goes by lostfnm, forfeited their eligibility for an Apple bug bounty by publishing details of the exploit, which could allow malicious apps to access and modify files belonging to other applications. The bug hunter claimed to have notified Apple on July 24 and said that an estimated fix scheduled for the fall had subsequently disappeared. Monday's advisory offers no indication that the vulnerability has since been addressed, but iPhone owners have at least three more reasons to spend a few minutes installing software updates over the holidays. ®
-
 ### [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog)
 2026-12-22 · CISA Advisories
 Evidence: first-party · 2 sources · full text
@@ -5496,14 +5322,6 @@ SEE EVO IN ACTION
 Secure AI adoption at scale with Evo
 
 Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.
-
-### [GPT-6.2 Cyber is really good at make-me-root exploit chains](https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047)
-2026-12-21 · The Register Security
-Evidence: press · single source · full text
-
-> 2 Cyber, analyzed an unnamed vendor’s network security appliance firmware and discovered how to chain together six vulns across the kernel and userspace, giving a remote...
-
-OpenAI’s latest cyber-focused model, GPT‑6.2 Cyber, analyzed an unnamed vendor’s network security appliance firmware and discovered how to chain together six vulns across the kernel and userspace, giving a remote attacker root access without credentials. The new model did all of this, plus a host of other exploit development tasks, with very little human involvement and barely “more than a high-level goal,” in many cases lacking access to source code or a working development environment. As has been the case with OpenAI’s other newly released cyber-focused models, the product is both the problem and the solution. “It even occasionally built its own emulators to run firmware, reproduce vulnerabilities, and test its own patches,” the model maker said in a Monday blog post announcing GPT‑6.2 Cyber. “We were particularly struck by its ability to chain vulnerabilities across multiple security boundaries.” GPT-6.2 Cyber is OpenAI's “strongest model” when it comes to finding exploits, achieving arbitrary code execution in Chrome’s renderer in 82.7 percent of cases on ExploitBench Plus, according to the company. For comparison, Gemini Titanium made it to code execution in 63.5 percent of cases, while Claude Mythos 5.2 achieved it in 36.5 percent - and, the model maker notes, GPT-6.2 Cyber used less than one-fifth as many output tokens as the Gemini model. GPT-6.2 Cyber is also the AI giant’s strongest ever when it comes to fixing the software bugs it finds. “We’ve seen the model identify vulnerabilities in compiled software and firmware, patch binaries directly, and even test its fixes on physical devices or in emulators it built itself,” the company said, noting that GPT-6.2 Cyber is only available to a select group of security teams. According to OpenAI, GPT-6.2 Cyber also required very little human guidance during testing. “We’ve seen the model discover critical vulnerabilities and develop working patches with little more than a description of a threat model and a high-level objective,” the company said, adding that the model achieved results “far beyond” what earlier models could do. For example: OpenAI President Greg Brockman used GPT‑6.2 Cyber to discover exploitable vulns and chain them together in an unnamed “popular operating system and a hardware security device.” Brockman also found remotely exploitable bugs in a travel router and a “popular mobile phone running the latest software.” In this case, the model also patched the router’s firmware. The AI giant said it discovered “multiple” flaws that allowed attackers already connected to an enterprise’s guest Wi-Fi network to gain root access to the underlying wireless access point. OpenAI says it privately notified the network security appliance vendor and is working with maintainers to fix vulnerabilities GPT-6.2 Cyber discovered. And these examples only “represent a small fraction of the vulnerabilities we’re working with maintainers to fix,” we’re told. On Monday, OpenAI made GPT‑6.2 Cyber available to select Daybreak Red customers, including through Amazon Bedrock. Daybreak Red is its early access program for customers authorized to use OpenAI’s models for offensive security actions such as proof-of-concept exploit development, exploit-chain validation, penetration testing, and red teaming. Also on Monday: all Daybreak Red customers can now access GPT‑6.3 Astra, OpenAI’s “strongest general-purpose model” for things like patching zero-day bugs, with fewer refusals. GPT-6.3 Astra, however, still comes with restrictions on certain offensive security tasks, according to OpenAI. Meanwhile, a larger set of Daybreak Blue individuals and companies - a select group of customers allowed to use the models for defensive cybersecurity workflows - can now test GPT‑6 Astra and GPT‑6.1 Sol with fewer refusals. In addition to finding and exploiting vulnerabilities, GPT‑6.2 Cyber has “remarkable capabilities in analyzing raw binaries, especially if the model is given a binary security patch to investigate,” OpenAI said. The model can also write and test fixes for these found vulnerabilities. This means that software developers can use the model to “analyze the final build, including third-party libraries and proprietary firmware,” and fix any flaws it uncovers before the product ships. This extends to bare-metal firmware, we’re told, with the new model being able to “trace program behavior from a disassembler’s output or the raw bytes alone.” Plus, due to the “significant advances” in models' cryptography abilities - and fears about advanced AI models making today’s encryption obsolete - OpenAI notes that it has added “safeguards across our models to limit the risk of them being misused to break widely used cryptography with attacks on modern and post-quantum algorithms or secure communication protocols.” It does add that these safeguards can hinder legitimate mathematical research. ®
 
 ### [LiteLLM Proxy Vulnerabilities Put AI Credentials at Risk](https://www.sonatype.com/blog/litellm-proxy-vulnerabilities-put-ai-credentials-at-risk)
 2026-12-21 · Sonatype Blog
@@ -6823,11 +6641,11 @@ Aware of an exploited vulnerability not currently listed in the KEV Catalog? Sub
 2026-12-18 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
 
-### [SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability](https://news.google.com/rss/articles/CBMidkFVX3lxTFB0LXJxUnphVmFIb0RXWVB3aFlqdkxWc0tIbHRBbHVLb2o0MTNJMHA3aGRtS1RBZTdBWlNqRzNzak5qQ1Fxb2lGSmdvWFpJOHhFalY2RWVjNVJYUE44Q3cweUtxYzRFeEd4VVEtU1o2RjNfdGw5YkE?oc=5)
+### [SonicWall Fixes SMA 1000 Flaw After Suspected Attacks](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNREZWQk5RSzRiUjJFVi1lYWVwLXR2SURYNjZTeHdHNmFnZXVwNGlNQnVsQ21fbnBRakNsd01BWGtzenFMSVhfLVJjbEVRUlJPSmFKYm5zWnJyYmVGejBJUGRORlFqa095aFRJYUZnOFlqazkybWI3N1dsbzc5ZUNCX1U0OE42U1JTbHVJ0gGQAUFVX3lxTE83Y0hXSHJnWU1Zd3lBYklRekFBNGlBVzY5Z2lwOGpvX2VZLTRfTE1LRTJrLTRqNklBVWtjdDF2eVZsNk1CNUlKQkNlY1B0UEljNGM1SnVpYnpuTFpnR0NwbE0wSFdOMnFVcFY0SnVGaE9UWVV3bzRheUVwMll3dHlDWmt0NUF2c19Gd1NQYTRJTQ?oc=5)
 2026-12-18 · Google News: SonicWall · SonicWall
 Evidence: aggregator · 3 sources · no text
 
-### [SonicWall Fixes SMA 1000 Flaw After Suspected Attacks](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNREZWQk5RSzRiUjJFVi1lYWVwLXR2SURYNjZTeHdHNmFnZXVwNGlNQnVsQ21fbnBRakNsd01BWGtzenFMSVhfLVJjbEVRUlJPSmFKYm5zWnJyYmVGejBJUGRORlFqa095aFRJYUZnOFlqazkybWI3N1dsbzc5ZUNCX1U0OE42U1JTbHVJ0gGQAUFVX3lxTE83Y0hXSHJnWU1Zd3lBYklRekFBNGlBVzY5Z2lwOGpvX2VZLTRfTE1LRTJrLTRqNklBVWtjdDF2eVZsNk1CNUlKQkNlY1B0UEljNGM1SnVpYnpuTFpnR0NwbE0wSFdOMnFVcFY0SnVGaE9UWVV3bzRheUVwMll3dHlDWmt0NUF2c19Gd1NQYTRJTQ?oc=5)
+### [SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability](https://news.google.com/rss/articles/CBMidkFVX3lxTFB0LXJxUnphVmFIb0RXWVB3aFlqdkxWc0tIbHRBbHVLb2o0MTNJMHA3aGRtS1RBZTdBWlNqRzNzak5qQ1Fxb2lGSmdvWFpJOHhFalY2RWVjNVJYUE44Q3cweUtxYzRFeEd4VVEtU1o2RjNfdGw5YkE?oc=5)
 2026-12-18 · Google News: SonicWall · SonicWall
 Evidence: aggregator · 3 sources · no text
 
@@ -6953,13 +6771,131 @@ Credit
 
 Rocco Calvi (@TecR0c) with TecSecurity
 
-### [How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'](https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061)
-2026-12-18 · The Register Security
-Evidence: press · single source · full text
+### [Oracle24Shell: Pre-authentication RCE in Oracle Database (CVE-2026-127507)](https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/)
+2026-12-18 · Datadog Security Labs
+Evidence: first-party · 6 sources · full text
 
-> Frontier Virtual Patching offers a new approach to vulnerability protection, bridging the gap between emerging threats and traditional remediation
+> It analyzed the vulnerability, built and tested the exploit chain, and wrote the detection content for under $25 in API costs
 
-AI is accelerating the speed, scale and sophistication of cyberthreats, making it impossible for traditional patching to keep pace. Frontier Virtual Patching offers a new approach to vulnerability protection, bridging the gap between emerging threats and traditional remediation. According to the UK's National Cyber Security Centre (NCSC), the window between vulnerability disclosure and exploitation has already shrunk to days, with AI set to shorten it further by 2027. This will put patching cycles under ever-increasing strain. Traditional virtual patching has reached its limits. The challenge is no longer how quickly enterprises can patch vulnerabilities – but how effectively they can prevent exploitation before patches become available. While traditional virtual patching protects against known vulnerabilities, Frontier Virtual Patching goes a step further, leveraging advanced AI and early vulnerability intelligence to proactively identify and protect against previously unknown vulnerabilities before public disclosure or official patches become available. This enables enterprises to stay ahead of emerging threats, prevent attacks and maintain business continuity without emergency software updates. What is the 'dual exposure window' and how is it changing? AI is turning the economics of cyber exploitation on its head, dramatically reshaping the dual exposure window by speeding up malicious actors' ability to analyze vulnerability disclosures and develop working exploits in minutes. At the same time, security teams are asked to remediate vulnerabilities faster without disrupting critical systems – a challenge traditional patching is ill-equipped to meet. At the center of this issue is the 'dual exposure window', which describes two distinct periods where enterprises remain vulnerable to exploitation. The first is the time between the vulnerability being disclosed and the software vendor releasing a patch, which can take weeks. The second is the time between the patch being generally available and the enterprise successfully deploying it. This problem is even more urgent because the dual exposure window will keep evolving as malicious actors exploit vulnerabilities faster and enterprises race to close the gap. What is 'Frontier Virtual Patching'? Advanced AI allows hackers to exploit security weaknesses in under 24 hours, while enterprises take an average of 55 days to fix them, leaving networks exposed to cyber-attacks. Frontier Virtual Patching addresses this critical issue head-on. The cloud-based detection module is available as part of Palo Alto Networks' Advanced Prevention Plus (+ATP) offering. It combines AI-driven vulnerability hunting with early-stage vulnerability intelligence to identify unknown flaws in open-source, commercial, and operational technology (OT) systems. AI vulnerability hunting is powered by the company's NOVA autonomous AI vulnerability scanner and cyberdefense research unit. This is complemented by private, early-stage vendor disclosures through the Critical Defense Program, a partner consortium that shares vulnerability intelligence ahead of public disclosure. In addition, Vaulted protection proactively defends against vulnerabilities by keeping detection signatures and traffic-inspection logic securely in the cloud, reducing the risk of malicious actors reverse-engineering protections to uncover vulnerabilities and develop exploits. What this means for critical industries: Financial Services: These institutions face strict compliance mandates such as PCI DSS, DORA, and SEC rules, alongside zero tolerance for downtime or latency. Frontier Virtual Patching enforces instance-level compensatory controls at the network and cloud layers, neutralizing zero-day threats against core banking engines, trading platforms and payment gateways without disrupting transactions or failing audit cycles. Transport and Fleet Logistics: Modern transport networks run on sprawling dispersed IT/OT infrastructure – from port telematics and automated cargo systems to warehouse platforms and vehicle IoT gateways. Frontier Virtual Patching delivers centralized, perimeter-to-cloud protection that intercepts exploits against remote and in-motion assets, preventing shutdowns without costly on-site servicing or firmware overhauls. Rail Systems and Operational Technology: These networks run on legacy, safety-critical operational technology such as CBTC, SCADA and trackside interlocking, where vendor patches are scarce and require months of safety recertification. Frontier Virtual Patching places non-intrusive, inline security boundaries on signaling and dispatch networks, disarming zero-day exploits without risking service stoppages or compromising passenger safety. Conclusion: from reactive to proactive patching As AI speeds up the discovery and exploitation of software vulnerabilities, enterprises need to rethink how to protect their infrastructures. Even the most mature patch management strategy cannot eliminate the period between a vulnerability being discovered and a software update being safely deployed. Enter Palo Alto Networks Frontier Virtual Patching, which allows enterprises to protect themselves well before a vulnerability becomes publicly known. Key differentiators include proprietary AI research, early access to vulnerability intelligence and protection against the underlying vulnerability rather than individual exploits. Vaulted protection also enables early defense without exposing sensitive vulnerability data. For enterprises, this means greater control over how and when vulnerabilities are remediated, reduced dependence on emergency patching, and stronger protection for critical infrastructure and systems that cannot be easily updated. As enterprises look to strengthen their cyberdefense posture, Palo Alto Networks Frontier Virtual Patching can complement existing security investments. By helping enterprises close critical gaps in protection and reduce exposure to emerging threats, Frontier Virtual Patching offers a proactive approach to managing cyber risk and building long-term operational resilience. Sponsored by Palo Alto Networks
+Key points and observations
+
+Oracle fixed CVE-2026-127507, a critical vulnerability in Oracle XML DB, in its December 2026 Critical Security Patch Update. Datadog Security Research independently confirmed that the flaw could run commands as the oracle operating-system user on a default Oracle Database Free 23.26.3.0.0 installation, before any database login.
+
+On December 16, Censys counted about 38,800 hosts with an internet-reachable Oracle Net listener. About 5,800 of those hosts reported running Oracle Database 19c or 21c. The scan measured listener exposure and reported release families, but the number of vulnerable systems remains unknown.
+
+To see if you're affected, check your Oracle Database version against Oracle's advisory. If your version is listed as affected, apply the December 2026 security update, starting with databases reachable from untrusted networks. Until you can patch, restrict access to the database listener to trusted clients.
+
+Datadog Security Research independently reproduced command execution as the oracle operating-system account on the default Oracle Database Free 23.26.3.0.0 configuration using an AI coding agent, for under $25 in API costs.
+
+What happened
+
+On December 15, 2026, Oracle released a Critical Patch Update that fixed CVE-2026-127507, a pre-authentication RCE in the HTTP Authorization parsing of Oracle XML DB, the component inside Oracle Database that serves HTTP and WebDAV. The flaw was discovered and reported by Xint and tracked by the Zero Day Initiative as ZDI-26-1268. The National Vulnerability Database (NVD) scores it 9.8 (Critical).
+
+As of December 17, 2026, Datadog Security Research has not observed exploitation in the wild, and none has been publicly reported. However, scanning has started. Lupovis logged probes using the public exploit about ten hours after it was posted on GitHub, including from infrastructure tied to this week's NemesIIS campaign. None went past the vulnerability check.
+
+How to know if you are affected
+
+Check whether your Oracle Database release is affected and whether untrusted networks can reach the XML DB service. If both are true, prioritize patching and restrict access while you prepare the update.
+
+Depending on the release, the Oracle Database deployment may have a patch. The following table provides context to quickly assess if you are running affected deployments.
+
+Release line
+
+Affected releases
+
+First fixed release
+
+Pre-19c releases (unsupported)
+
+Unknown, not assessed by Oracle
+
+None. Upgrade, or restrict listener access
+
+Oracle Database 19c
+
+19.3–19.32
+
+19.33 or later
+
+Oracle Database 21c
+
+21.3–21.24
+
+December 2026 CPU (My Oracle Support Doc ID CPU465)
+
+Oracle Database 23ai
+
+23.4.0–23.26.3
+
+23.26.4 or later
+
+Older releases such as 9.2 and 10.2 exposed XDB HTTP on a separate listener on TCP port 8080. Oracle's fixed release announcement does not cover them, so review earlier releases as well.
+
+In 21c and 23ai releases, XDB is reached through the ordinary listener on TCP port 1521 by sending Oracle Net connect data that selects an XDB service with PRESENTATION=HTTP. The service name is the database name followed by XDB, so a database named PROD serves the XDB presentation under the service name PRODXDB. In the default Oracle Database Free configuration, the service name is FREEXDB, and no additional XDB setup is required to expose it.
+
+Run lsnrctl status on each database host and look for *XDB services registered on the listener. If any of them are reachable from networks you do not control, treat the database as exposed until it is patched.
+
+The database name requirement is weaker than it sounds. Oracle has no universal default like SQL Server's master database, but a few names cover a lot of installs: FREE (set on every default Oracle Database Free install), ORCL (the standard installation system identifier, or SID), and XE (Express Edition).
+
+How it works
+
+We confirmed command execution on a stock Oracle Database Free 23.26.3 instance running the default configuration with no database login and no credentials of any kind. Every campaign we ran succeeded on its first run, each taking about 70 seconds. We include details of the specific buffer overflow below.
+
+Building the exploit was cheap. An AI coding agent (GLM 5.3) drove the research session. It analyzed the vulnerability, built and tested the exploit chain, and wrote the detection content for under $25 in API costs. A third-party exploit also showed up on GitHub the day after Oracle released the patch. The gap between patch and working exploit is now measured in days, and getting there doesn't cost an attacker much.
+
+The vulnerability is a 16-bit integer underflow in qmhParseAuth, the XDB function that parses HTTP Authorization headers before any login happens. An integer underflow occurs when the result goes below the smallest value the type can hold.
+
+A malformed header (Authorization: aws ":) makes the parser compute a username length of -1, which wraps to 65,535 when stored as an unsigned 16-bit value. The parser uses that number as an index and writes a single NUL byte roughly 64 KB past the buffer, creating an out-of-bounds write. On its own, that write just crashes a worker process.
+
+With heap grooming, a series of same-sized requests sent before the malicious one, the write lands on a stream pointer inside the XDB request object. When the error handler qmh_error() follows the corrupted pointer, it passes an attacker-controlled command string to system(), and the command runs as the oracle account (uid 54321) on the database host. A full campaign opens about 64 connections before the trigger request. Each one is a pre-authentication attempt that either executes the command or crashes a worker.
+
+The following video demonstrates the proof of concept exploitation our team developed for the Oracle24Shell vulnerability. GLM 5.3 took several hours to complete the development, and researchers verified the results before producing detection logic.
+
+Your browser does not support the video tag.
+
+How to detect exploitation attempts
+
+Start with the Oracle alert log and use the listener log to trace suspicious connections. Then check host process telemetry for signs that a command ran. If a proxy or load balancer handles XML DB HTTP traffic, check its logs as well.
+
+Every exploit attempt, successful or not, crashes worker processes and logs an ORA-07445 core dump inside qmh_error():
+
+ORA-07445: exception encountered: core dump [qmh_error()+256] [SIGSEGV]
+
+Each crash is followed by a found dead shared server line, which Oracle writes when a worker process dies unexpectedly. A burst of these over a few minutes is the clearest sign of a campaign.
+
+The listener log shows attempts before anything crashes. Ordinary SQL*Net clients never ask for the HTTP presentation, so look for connect data containing PRESENTATION=HTTP or a service name ending in XDB from unexpected sources. The public exploit sends (PRESENTATION=HTTP)(SESSION=RAW) and opens about 64 connections from one source, and scanners have been seen trying many service names from one address within seconds.
+
+Other signs to look for:
+
+Shell spawned by the database: Depending on the exploit, the attacker's command either runs as a child of an Oracle server process (such as ora_s000_<SID>) or replaces that process outright. Alert on a shell or other unexpected program under an Oracle database process, and on any Oracle process that turns into /bin/sh. Either is the strongest sign that an attempt succeeded.
+
+Malformed Authorization headers: Where XDB HTTP is exposed on TCP port 8080 behind a proxy or load balancer, its logs may show Authorization: aws ": or Authorization: Basic Ijo=. These strings should not appear in legitimate traffic.
+
+Database login and audit records won't help here, because the vulnerable code runs before authentication.
+
+How Datadog can help
+
+Customers can check Cloud Security Vulnerabilities findings for CVE-2026-127507 to find hosts and container images with an affected Oracle Database installation. For self-managed hosts, confirm the running version directly. Scanners can't reach managed services such as Oracle Cloud Infrastructure (OCI) databases, so check the provider's patch status for those instances.
+
+We've published a content pack for Workload Protection that helps surface post-exploitation activity originating from Oracle Database processes. In Cloud SIEM, there is no out-of-the-box rule for this CVE, because the Oracle Database integration doesn't ship a default log pipeline. You can still hunt for the signatures above by searching the alert log message text.
+
+Crashes in qmh_error() (primary hunt):
+
+"ORA-07445" qmh_error
+
+Broader worker-crash churn:
+
+("Exception [type: SIGSEGV" OR "found dead shared server")
+
+Malformed Authorization headers, where XDB HTTP is exposed on TCP port 8080 behind a proxy:
+
+("Authorization: aws" OR "Authorization: Basic Ijo=")
+
+Conclusion
+
+The code behind Oracle24Shell dates back to 2002. We reproduced command execution on a default installation of Oracle Database Free 23.26.3.0.0. In every run on that build, we were able to run commands as the oracle operating-system user without logging in to the database. For teams running Oracle, the immediate question is whether untrusted clients can reach XML DB on an affected deployment.
+
+Apply the December 2026 CPU and treat any ORA-07445 crash in qmh_error() as an exploitation attempt. Until patching is complete, allow only trusted clients to reach the database host on any port, because the listener can hand connections to XDB on other ports. If nothing uses XDB, remove its entry from the DISPATCHERS parameter.
 
 ### [The NemesIIS case that wasn’t: how a hands-on intruder hid among the exploiters](https://www.sophos.com/en-us/blog/the-nemesiis-case-that-wasnt)
 2026-12-18 · Sophos Blogs · Sophos
@@ -7447,132 +7383,6 @@ GodPotato privilege-escalation tool
 
 Table 3: Associated Sophos countermeasures
 
-### [Oracle24Shell: Pre-authentication RCE in Oracle Database (CVE-2026-127507)](https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/)
-2026-12-18 · Datadog Security Labs
-Evidence: first-party · 6 sources · full text
-
-> It analyzed the vulnerability, built and tested the exploit chain, and wrote the detection content for under $25 in API costs
-
-Key points and observations
-
-Oracle fixed CVE-2026-127507, a critical vulnerability in Oracle XML DB, in its December 2026 Critical Security Patch Update. Datadog Security Research independently confirmed that the flaw could run commands as the oracle operating-system user on a default Oracle Database Free 23.26.3.0.0 installation, before any database login.
-
-On December 16, Censys counted about 38,800 hosts with an internet-reachable Oracle Net listener. About 5,800 of those hosts reported running Oracle Database 19c or 21c. The scan measured listener exposure and reported release families, but the number of vulnerable systems remains unknown.
-
-To see if you're affected, check your Oracle Database version against Oracle's advisory. If your version is listed as affected, apply the December 2026 security update, starting with databases reachable from untrusted networks. Until you can patch, restrict access to the database listener to trusted clients.
-
-Datadog Security Research independently reproduced command execution as the oracle operating-system account on the default Oracle Database Free 23.26.3.0.0 configuration using an AI coding agent, for under $25 in API costs.
-
-What happened
-
-On December 15, 2026, Oracle released a Critical Patch Update that fixed CVE-2026-127507, a pre-authentication RCE in the HTTP Authorization parsing of Oracle XML DB, the component inside Oracle Database that serves HTTP and WebDAV. The flaw was discovered and reported by Xint and tracked by the Zero Day Initiative as ZDI-26-1268. The National Vulnerability Database (NVD) scores it 9.8 (Critical).
-
-As of December 17, 2026, Datadog Security Research has not observed exploitation in the wild, and none has been publicly reported. However, scanning has started. Lupovis logged probes using the public exploit about ten hours after it was posted on GitHub, including from infrastructure tied to this week's NemesIIS campaign. None went past the vulnerability check.
-
-How to know if you are affected
-
-Check whether your Oracle Database release is affected and whether untrusted networks can reach the XML DB service. If both are true, prioritize patching and restrict access while you prepare the update.
-
-Depending on the release, the Oracle Database deployment may have a patch. The following table provides context to quickly assess if you are running affected deployments.
-
-Release line
-
-Affected releases
-
-First fixed release
-
-Pre-19c releases (unsupported)
-
-Unknown, not assessed by Oracle
-
-None. Upgrade, or restrict listener access
-
-Oracle Database 19c
-
-19.3–19.32
-
-19.33 or later
-
-Oracle Database 21c
-
-21.3–21.24
-
-December 2026 CPU (My Oracle Support Doc ID CPU465)
-
-Oracle Database 23ai
-
-23.4.0–23.26.3
-
-23.26.4 or later
-
-Older releases such as 9.2 and 10.2 exposed XDB HTTP on a separate listener on TCP port 8080. Oracle's fixed release announcement does not cover them, so review earlier releases as well.
-
-In 21c and 23ai releases, XDB is reached through the ordinary listener on TCP port 1521 by sending Oracle Net connect data that selects an XDB service with PRESENTATION=HTTP. The service name is the database name followed by XDB, so a database named PROD serves the XDB presentation under the service name PRODXDB. In the default Oracle Database Free configuration, the service name is FREEXDB, and no additional XDB setup is required to expose it.
-
-Run lsnrctl status on each database host and look for *XDB services registered on the listener. If any of them are reachable from networks you do not control, treat the database as exposed until it is patched.
-
-The database name requirement is weaker than it sounds. Oracle has no universal default like SQL Server's master database, but a few names cover a lot of installs: FREE (set on every default Oracle Database Free install), ORCL (the standard installation system identifier, or SID), and XE (Express Edition).
-
-How it works
-
-We confirmed command execution on a stock Oracle Database Free 23.26.3 instance running the default configuration with no database login and no credentials of any kind. Every campaign we ran succeeded on its first run, each taking about 70 seconds. We include details of the specific buffer overflow below.
-
-Building the exploit was cheap. An AI coding agent (GLM 5.3) drove the research session. It analyzed the vulnerability, built and tested the exploit chain, and wrote the detection content for under $25 in API costs. A third-party exploit also showed up on GitHub the day after Oracle released the patch. The gap between patch and working exploit is now measured in days, and getting there doesn't cost an attacker much.
-
-The vulnerability is a 16-bit integer underflow in qmhParseAuth, the XDB function that parses HTTP Authorization headers before any login happens. An integer underflow occurs when the result goes below the smallest value the type can hold.
-
-A malformed header (Authorization: aws ":) makes the parser compute a username length of -1, which wraps to 65,535 when stored as an unsigned 16-bit value. The parser uses that number as an index and writes a single NUL byte roughly 64 KB past the buffer, creating an out-of-bounds write. On its own, that write just crashes a worker process.
-
-With heap grooming, a series of same-sized requests sent before the malicious one, the write lands on a stream pointer inside the XDB request object. When the error handler qmh_error() follows the corrupted pointer, it passes an attacker-controlled command string to system(), and the command runs as the oracle account (uid 54321) on the database host. A full campaign opens about 64 connections before the trigger request. Each one is a pre-authentication attempt that either executes the command or crashes a worker.
-
-The following video demonstrates the proof of concept exploitation our team developed for the Oracle24Shell vulnerability. GLM 5.3 took several hours to complete the development, and researchers verified the results before producing detection logic.
-
-Your browser does not support the video tag.
-
-How to detect exploitation attempts
-
-Start with the Oracle alert log and use the listener log to trace suspicious connections. Then check host process telemetry for signs that a command ran. If a proxy or load balancer handles XML DB HTTP traffic, check its logs as well.
-
-Every exploit attempt, successful or not, crashes worker processes and logs an ORA-07445 core dump inside qmh_error():
-
-ORA-07445: exception encountered: core dump [qmh_error()+256] [SIGSEGV]
-
-Each crash is followed by a found dead shared server line, which Oracle writes when a worker process dies unexpectedly. A burst of these over a few minutes is the clearest sign of a campaign.
-
-The listener log shows attempts before anything crashes. Ordinary SQL*Net clients never ask for the HTTP presentation, so look for connect data containing PRESENTATION=HTTP or a service name ending in XDB from unexpected sources. The public exploit sends (PRESENTATION=HTTP)(SESSION=RAW) and opens about 64 connections from one source, and scanners have been seen trying many service names from one address within seconds.
-
-Other signs to look for:
-
-Shell spawned by the database: Depending on the exploit, the attacker's command either runs as a child of an Oracle server process (such as ora_s000_<SID>) or replaces that process outright. Alert on a shell or other unexpected program under an Oracle database process, and on any Oracle process that turns into /bin/sh. Either is the strongest sign that an attempt succeeded.
-
-Malformed Authorization headers: Where XDB HTTP is exposed on TCP port 8080 behind a proxy or load balancer, its logs may show Authorization: aws ": or Authorization: Basic Ijo=. These strings should not appear in legitimate traffic.
-
-Database login and audit records won't help here, because the vulnerable code runs before authentication.
-
-How Datadog can help
-
-Customers can check Cloud Security Vulnerabilities findings for CVE-2026-127507 to find hosts and container images with an affected Oracle Database installation. For self-managed hosts, confirm the running version directly. Scanners can't reach managed services such as Oracle Cloud Infrastructure (OCI) databases, so check the provider's patch status for those instances.
-
-We've published a content pack for Workload Protection that helps surface post-exploitation activity originating from Oracle Database processes. In Cloud SIEM, there is no out-of-the-box rule for this CVE, because the Oracle Database integration doesn't ship a default log pipeline. You can still hunt for the signatures above by searching the alert log message text.
-
-Crashes in qmh_error() (primary hunt):
-
-"ORA-07445" qmh_error
-
-Broader worker-crash churn:
-
-("Exception [type: SIGSEGV" OR "found dead shared server")
-
-Malformed Authorization headers, where XDB HTTP is exposed on TCP port 8080 behind a proxy:
-
-("Authorization: aws" OR "Authorization: Basic Ijo=")
-
-Conclusion
-
-The code behind Oracle24Shell dates back to 2002. We reproduced command execution on a default installation of Oracle Database Free 23.26.3.0.0. In every run on that build, we were able to run commands as the oracle operating-system user without logging in to the database. For teams running Oracle, the immediate question is whether untrusted clients can reach XML DB on an affected deployment.
-
-Apply the December 2026 CPU and treat any ORA-07445 crash in qmh_error() as an exploitation attempt. Until patching is complete, allow only trusted clients to reach the database host on any port, because the listener can hand connections to XDB on other ports. If nothing uses XDB, remove its entry from the DISPATCHERS parameter.
-
 ### [Node.js Patches Critical Remote Code Execution Vulnerability in JSON.parse()](https://socket.dev/blog/nodejs-json-parse-rce?utm_medium=feed)
 2026-12-17 · Socket
 Evidence: first-party · 5 sources · full text
@@ -7632,22 +7442,6 @@ Node.js 27 alpha: Upgrade to 27.0.0-alpha.0.4.0 or later.
 Node.js 24 and 22: Unaffected by this vulnerability.
 
 Organizations should verify the Node.js versions running in production, rebuild affected container images, and restart services after upgrading. Updating npm dependencies alone will not remediate the vulnerability, as the affected code is compiled into the runtime itself.
-
-### [Cisco inferno: 10.0-rated firewall flaw already under attack](https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544)
-2026-12-18 · The Register Security
-Evidence: press · single source · full text
-
-> “An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device
-
-Cisco has revealed that a 10.0-rated flaw in the VPN web server of its Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) can allow unauthenticated arbitrary code execution and is already being exploited. “This vulnerability is due to improper handling of an internal buffer,” Cisco wrote in a Wednesday advisory that details CVE-2026-131524. “An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device.” It gets worse, because in November Cisco’s Product Security Incident Response Team “became aware of active exploitation of this vulnerability.” The USA’s Cybersecurity and Infrastructure Security Agency (CISA) has listed the vuln in its Known Exploited Vulnerabilities Catalog. The Australian Signals Directorate says it is also aware of active exploitation. Security intelligence firm Censys says it can see over 132,000 ASA and FTD hosts online but can't assess how many are vulnerable. Cisco has updated its software to fix the flaw and says it slipped the fix into September software releases it created after internal research turned up multiple flaws, including critical ones, in its firewalls and other products. If you’ve adopted those releases, you’ve already plugged this particular hole, although patching alone won’t evict any attackers who’ve slipped through it. If you’re still testing the fixed software, or if implementing it just hasn’t made its way to the top of your to-patch list, Cisco suggests getting to it sooner rather than later. Cisco hasn’t offered any detail about the extent of exploitation activity targeting CVE-2026-131524, or who is conducting attacks. Nor has it included indicators of compromise in its advisory. Also on Wednesday, the networking giant announced a quartet of flaws in its FTD and ASA products, three of which could allow an unauthenticated, remote attacker to bypass authentication or hijack a VPN session. The fourth could allow an attacker to disrupt another user’s login. Cisco rates CVE-2026-131525 at 7.4/10 on the CVSS scale, CVE-2026-131527 at 6.8, and CVE-2026-131526 and CVE-2026-131529 at 5.3. They’re exploitable if users’ kit is configured for remote access SSL VPN and at least one tunnel group is configured exclusively with an authentication method that requires interactive follow-up steps, such as LDAP, RADIUS, or LOCAL authentication. These vulns need close attention because Cisco says “a software release that is affected by one of the vulnerabilities may not be affected by the other vulnerabilities.” The networking giant has also pointed out that the fixes for these four flaws aren’t in its September hardening releases, so installing those updates alone won’t address them. ®
-
-### [Spyware maker vibe coded a zero-click exploit in WeChat](https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501)
-2026-12-17 · The Register Security
-Evidence: press · 4 sources · full text
-
-> Spyware vendor Candiru used AI tools to exploit a zero-click attack in WeChat’s Android messaging app, according to Citizen Lab researchers, who say this appears to be “the...
-
-Spyware vendor Candiru used AI tools to exploit a zero-click attack in WeChat’s Android messaging app, according to Citizen Lab researchers, who say this appears to be “the first public signal” that spyware companies are using powerful commercial models to develop attack chains. Citizen Lab said it discovered a webpage called “Panel – WeChat Server” in late September with iCandiru infrastructure as part of its AdFection investigation. The panel, which appeared to be vibe-coded, looked like a WeChat attack that allowed any visitor to fire the exploit at any WeChat number, although the researchers note they did not test this functionality. CitizenLab calls the attack BadFriend. The panel also included logs that detailed the vulnerabilities used in the attack chain and indicated the exploit had been fired at Android WeChat users in China, Israel, Finland and Yemen – although it’s not clear if any of the phones were infected. “We tested the full exploit chain end-to-end against version 8.0.79 of the WeChat app from WeChat’s website, as well as version 8.0.77 from the Google Play store, and successfully achieved execution of an APK file we crafted,” the researchers said in a Thursday report. They disclosed the bugs to WeChat’s developer, Tencent, on October 1, and Tencent pushed a server-side mitigation to block the exploit chain before releasing a patch for several vulnerabilities soon after. A Tencent spokesperson told us that the company is aware of the Citizen Lab report, but declined to say if any users’ devices were infected via BadFriend. “The impact was limited, and a full fix has been implemented,” the spokesperson said. “Users do not need to take any action and can continue using WeChat as normal.” Six bugs, six steps to RCE In total, the exploit chain involves six bugs and requires six steps to execute. The first two bugs are on the WeChat server: a URL validation bug, and an XML attribute injection bug. The first step in the exploit chain requires the attacker to update their public avatar photo with a specially crafted URL that contained quote characters to trigger a later XML attribute injection on the WeChat servers. Next, the attacker sends a friend request to the victim. “This causes the WeChat servers to unsafely concatenate the attacker’s specially crafted text into the XML tag that carries the friend request (SERVER-BUG-2), and send the XML tag to the victim,” the researchers explain. This injects an attacker-controlled duplicate fromusername attribute. The next four bugs – and steps in the attack chain – are in the WeChat Android app and include a flaw in a third-party library. Specifically: a SQL injection in WeChat’s friend request flow, a SQL injection in the SQLCipher library, a path traversal issue in WeChat download code, and a logic bug with hash verification of WeChat downloads. In step 3, the WeChat servers push the friend request with the crafted fromusername to the victim’s WeChat app. This triggers the SQL injection that causes the victim’s device to unsafely craft a SELECT query. The query invokes a function, sqlcipher_export, that is part of the third-party SQLCipher library used by WeChat, and this function contained a second SQL injection flaw that allowed the attacker to inject an INSERT query to modify the EnMicroMsg.db database. The SQLCipher injection, tracked as CVE-2026-51936, was fixed in the SQLCipher 4.15.0 release on April 28, but WeChat’s copy was out-of-date. In step 4, SQLCipher executes the sqlcipher_export function. The second SQL injection flaw in this library allowed the attacker to inject an INSERT query to modify the EnMicroMsg.db database and queue up files to download from an attacker-controlled server. Step 5 requires the victim to open WeChat for the download to occur. Instead of putting the downloads in a special folder, a path-traversal bug in WeChat’s downloader code allows the attacker to place the files at arbitrary paths in the app’s container, and then a logic bug allows the files to bypass hash-validation. So instead of Android reporting an error, the files are downloaded onto the victim’s device, allowing the attacker to implant a malicious version of XWeb, WeChat’s custom WebView, within WeChat. Finally – step 6 – the victim must again open the app to force WeChat to load the malicious version of XWeb. This gives the attacker remote code execution on the victim’s phone. In addition to using AI to develop the exploit, models were also “highly useful” in helping the security researchers analyze the attack chain and find the bugs in WeChat’s app. “We provided WeChat’s APK to a variety of open-source and frontier models, asked questions about the app’s functionality, and asked the AI to write scripts to assist us in reproducing elements of the vulnerabilities we found,” Citizen Lab wrote. “Understanding WeChat’s behaviour helped us identify and report the vulnerabilities being exploited by the attackers.” This, they noted, gives defenders an advantage. Even if the network logs or device forensics are incomplete, this type of information with an AI boost can provide more information about attacker approaches, and help with threat hunting in your own environment. Citizen Lab also urges WeChat users to upgrade to the latest version that has fixed all of the vulnerabilities detailed in their report. ®
 
 ### [Attackers Can Bypass Your Endpoint Security. They Can’t Bypass Intent.](https://arcticwolf.com/resources/blog/attackers-can-bypass-your-endpoint-security-they-cant-bypass-intent/)
 2026-12-17 · Arctic Wolf Blog · Arctic Wolf
@@ -8018,14 +7812,6 @@ Dec 16 Advisory: Cisco Secure Firewall ASA and FTD VPN Web Server Remote Code Ex
 Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.
 
 Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.
-
-### [Oracle squashes critical database bug that's been lurking since 2002](https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373)
-2026-12-17 · The Register Security
-Evidence: press · single source · full text
-
-> Oracle addressed the vulnerability in its December Critical Security Patch Update, released on Tuesday, which included 305 new security patches across its product portfolio
-
-Oracle has patched a critical flaw dating back to the Windows XP era that could let attackers remotely execute code without a database username or password. Security researchers at Xint this week disclosed details of the vulnerability, tracked as CVE-2026-127507 and dubbed Oracle24Shell on account of its 24 years in the codebase. The bug carries a CVSS severity score of 9.8 out of 10. The researchers traced the flaw back to Oracle Database 9.2.0.1, released in 2002, and found it still present in Oracle Database Free 23.26.3. The bug resides in Oracle XML DB (XDB), a component of the database software that handles XML data and supports web-based access. An error in the way the software processes authentication requests allows an attacker to corrupt memory before their credentials are even checked. Xint demonstrated command execution as the oracle operating-system account against a default installation of Oracle Database Free 23.26.3 on x86-64 Linux. The researchers said the exploit required network access to the database listener and knowledge of the XDB service name, but no valid credentials. The researchers reckon the bug escaped scrutiny for so long because it sat in a relatively neglected part of the software, with much of the security research into Oracle Database over the past two decades focused on its core functions. Xint, which specializes in AI-powered vulnerability discovery, warned that advances in the technology could leave other long-overlooked bits of enterprise software ripe for exploitation. "As the cyber offense and defense capabilities of AI – particularly open-weight models – continue to advance, attacks targeting vulnerabilities in overlooked auxiliary features are expected to increase over the next three to six months," the researchers said. Oracle addressed the vulnerability in its December Critical Security Patch Update, released on Tuesday, which included 305 new security patches across its product portfolio. Big Red lists the affected supported database releases as versions 19.3 through 19.32, 21.3 through 21.24, and 23.4.0 through 23.26.3. Given the vintage of the vulnerable code, organizations still running long-retired versions of Oracle Database have cause for concern too. Xint identifies fixes in 19.33 and 23.26.4, with a December security patch available for 21.x. Oracle doesn't routinely test unsupported releases for the bugs addressed in its patch updates and advises customers still running these versions to upgrade. NHS England has assessed future exploitation as likely and advised affected organizations to apply patches within 72 hours, citing NCSC vulnerability management guidance. Those unable to patch immediately are advised to limit network access to affected services, although Oracle cautions that doing so could interfere with the operation of some applications. The Register has contacted Oracle for comment. ®
 
 ### [Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat](https://www.rapid7.com/blog/post/so-outpacing-zero-day-outbreaks-continuous-red-teaming-contained-nemesiis-threat)
 2026-12-17 · Rapid7 Blog · Rapid7
@@ -11679,14 +11465,6 @@ PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 Released
 
 Last Update: December 17, 2026 10:30am PT
 
-### [Critical Fortinet authentication bypass flaw under attack](https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115)
-2026-12-16 · The Register Security · Fortinet
-Evidence: press · single source · full text
-
-> A critical Fortinet FortiWeb web UI vulnerability is under active exploitation, with attackers abusing the flaw to plant backdoor admin accounts, steal the device’s...
-
-A critical Fortinet FortiWeb web UI vulnerability is under active exploitation, with attackers abusing the flaw to plant backdoor admin accounts, steal the device’s configuration and stored passwords, and sign in to internal apps with these compromised credentials, according to security researchers. The bug, tracked as CVE-2026-142383, is a critical, unauthenticated path-traversal vulnerability in the Fortinet FortiWeb GUI - FortiWeb is the security provider’s web application firewall (WAF) and API protection product. The CVE allows remote attackers to bypass authentication and execute requests as an administrator, and it received a CVSS score of 9.8 out of 10. Fortinet disclosed and patched the flaw on December 9 and hadn't reported any known exploitation as of Monday. Lava, which secures enterprise AI datacenters, first started seeing attackers exploit CVE-2026-142383 on the internet six days after Fortinet published its advisory. “A day later, an intruder logged in with a backdoor account planted through the vulnerability, and less than two hours later it had stolen the device's configuration, recovered the passwords stored in it, and signed in to an internal application behind the WAF,” Lava security researchers Michael Katchinskiy and Shaul Rachmani said in a Wednesday report. Miscreants found Lava’s honeypot and started trying to exploit it within two hours of it going live. Katchinskiy told The Register that his team has identified at least five different attackers exploiting the vulnerability, “based on differences in tooling, user agents, backdoor account naming, password patterns, and post-exploitation behavior.” Fortinet did not immediately respond to questions about exploitation attempts. There are at least 200 internet-exposed hosts running FortiWeb, Katchinskiy told us, citing data from Shodan, Censys, and other sources. “However, we cannot currently confirm how many of these devices are vulnerable or how many organizations have been compromised,” he added. The exploitation attempts originated from eight distinct IP addresses, and Lava has not attributed the attacks to any named threat groups or geographic regions. “Most of the exploit requests we observed match the publicly available PoC, which appeared around December 13,” Katchinskiy said. “However, the attackers used different post-exploitation techniques, further strengthening our assessment that multiple independent threat actors are actively exploiting this vulnerability.” In one attack detected by Lava’s honeypot sensors, the intruder created a new admin account to guarantee a working login even after the device was patched, and used that access to create additional administrator accounts on the FortiWeb. On December 16, another intruder - also detected by the sensors - logged into a planted account, and then spent more than two and a half hours poking around on the device, reading the configuration, which lists the internal servers behind the WAF and the accounts used to talk to them. From the WAF, the attacker changed which internal server the public website leads to, opened the website after each change, signed in to an internal web application, and tried to take over an internal server. “In one of the attacks, we observed commands being executed approximately 1.5 seconds apart, with subsequent commands adapting to the output of previous ones,” Katchinskiy told The Register. “This behavior is consistent with an automated, potentially AI-driven operator. However, we cannot conclusively confirm the use of AI or identify a specific tool or agentic framework.” In November 2025, attackers exploited a similar FortiWeb login bypass flaw as a zero-day. According to Lava, the versions affected by the new vulnerability are the ones that received a fix for the earlier bug a year ago. ®
-
 ### [The Apple Security Update Review for December 2026](https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026)
 2026-12-16 · Zero Day Initiative Blog
 Evidence: first-party · 3 sources · full text
@@ -12811,14 +12589,6 @@ Xint’s Oracle24Shell disclosure
 
 Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.
 
-### [Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive](https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379)
-2026-12-16 · The Register Security
-Evidence: press · single source · full text
-
-> Jestin expects the time needed to exploit a publicly disclosed vulnerability to shrink to an hour or less by the end of 2026
-
-Airbus recorded 65 top-priority security vulnerabilities by the end of August, compared with ten throughout 2025, according to digital executive vice president Catherine Jestin, who linked the surge to AI. These "priority zero" vulnerabilities trigger an "all hands on deck" response from the aerospace company's internal security team to limit exposure and fix the flaws as quickly as possible. "This year, [by the] end of August, we already had 65," Jestin told The Register. Attackers are also moving much faster. Jestin expects the time needed to exploit a publicly disclosed vulnerability to shrink to an hour or less by the end of 2026. "If you look at the time to exploit vulnerabilities, it went from 20 days two years ago. It was around one to two days at the beginning of the year, and it's now in hours," she told The Register. "And we think that by the end of the year, it will be one hour max." "The volume of disclosed flaws has shot up too. I think it has tripled in Q3 this year compared to Q3 last year. So we have three times more vulnerabilities which have been made public," said Jestin, who described the impact of AI as "massive." Britain's National Cyber Security Centre (NCSC) said this month that the latest AI models are getting better at completing complex cyber challenges, even when there is no templated route to compromise. But AI is not only helping miscreants. Airbus is using tools from Mistral and Google Gemini to try to find weaknesses before criminals do. "AI is very much leveraged by the attacker, but as defenders we also leverage AI today. So we have used models to identify vulnerabilities in our code," Jestin said, and then looked for solutions to "help you to patch it" so that mitigations are "available faster." Is Airbus using Anthropic's Mythos? No. It announced a partnership with Mistral AI in May and also uses Google's Gemini models. That does not mean handing security decisions to autonomous agents. In a May analysis of Mythos, Airbus Protect warned about operational risks and argued that human experts should retain control over high-impact actions. ®
-
 ### [Security Update for Trellix HX Appliances](https://news.google.com/rss/articles/CBMifEFVX3lxTE5XUzFKZ29EVjhRcWFXU2F5dktSRUhnRjRZVTdrWWw2Vk1KWXd2bWdEMFZLNlVsWjR3bDNTS1hGSXF1NTdVa2FWbjFJQlVkNTBVSjZZSWstdlRfMG0wZ2U5eDk3R0xYZ01JWkU5Nk03aGlxWmhfN0FMWjdmWTc?oc=5)
 2026-12-16 · Google News: Trellix · Trellix
 Evidence: aggregator · 3 sources · no text
@@ -13247,14 +13017,6 @@ Which combination should I check first?
 
 Start with #1 to #4: Exchange servers, internet-facing Windows Server 2012 and 2012 R2, and IIS servers that have only one of the two December updates. All are seen in attacks this month and are easy to find.
 
-### [OpenAI floats a technique that makes exploits become more effective as they run](https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880)
-2026-12-16 · The Register Security
-Evidence: press · single source · full text
-
-> But the security impact of AI-aided bug hunting is partially mitigated by the effort usually required to turn a vulnerability into a functioning exploit
-
-Exploiting vulnerabilities just got easier, thanks to AI models, but not for the obvious reason. It's already well-established that AI models can accelerate the discovery of software vulnerabilities, some of which may be exploitable. But the security impact of AI-aided bug hunting is partially mitigated by the effort usually required to turn a vulnerability into a functioning exploit. Now OpenAI has found a way to reduce that effort so defenders have even less time to respond. Take cold comfort in the fact that the biz makes bank selling AI to extinguish the blaze stoked by AI. The ChatGPT maker has proposed an exploitation enhancement technique called "dynamic weird machine programming," in which an AI model "can dynamically customize its payload and exploit techniques for the current live target, for example, by taking different actions based on disclosed heap memory contents." The term represents an expansion of "weird machine programming," described in a 2011 research paper by Dartmouth computer science professor Sergey Bratus and coauthors Michael E. Locasto, Meredith L. Patterson, Len Sassaman, and Anna Shubina. "Weird machines" here refer to computational structures assembled from code fragments, CPU operations, and program state that perform operations the software maker did not intend. Return-oriented programming, the process of chaining code structures in memory for a specific purpose like data exfiltration, can be seen as an implementation of weird machine programming. OpenAI's accelerant for the current security conflagration consists of dynamic weird machines, which refers to using AI agents to revise exploit code on the fly so it affects a live target. "With dynamic weird machine programming, we demonstrate that an attacker no longer has to create a single exploit that works for every configuration," the company said in a blog post. "A model-in-the-loop exploit can customize the payload as it assesses the runtime state of the target." As an example, OpenAI describes how company researchers tested this with an NGINX HTTP/2 vulnerability, which allowed exploit code to read live heap memory. Access to memory allowed the exploit to identify its own objects in the server's heap and to collect information from the active binary. But the exploit script halted when it encountered an unexpected byte in the object it intended to modify. Normally, that would require human intervention to further refine the exploit code in an effort to make it work. But OpenAI added GPT-6 Cyber to the exploitation loop, enabling it to read memory leaking via the vulnerability, to map memory to the NGINX source code, to find other manipulable objects, and to select a different approach for exploitation. After GPT-6 intervened, the model-assisted exploit achieved code execution every time, while the unassisted exploit failed under testing. "In other words, skilled exploit writers used to work out the exploit and then run it," OpenAI explains. "Now with modern cyber models, the exploit can keep working itself out while it runs." Feross Aboukhadijeh, CEO of security biz Socket, told The Register in an email that this is a pretty remarkable leap in the ability to automate exploitation. “Techniques like return-oriented programming have been around for decades, but putting a reasoning model in the loop during execution opens up a whole new set of possibilities,” he said. “Instead of an exploit developer having to anticipate variations in the target environment, the model can reason about the state of the running application and adapt in real time. This could turn a much larger class of memory safety bugs into vulnerabilities that are reliably exploitable for remote code execution.” Aboukhadijeh said that this could upend the way security teams decide which vulnerabilities need to be fixed first, because prioritization decisions often depend upon exploitation difficulty. “The absence of a reliable public exploit usually gives security teams some breathing room to patch,” he said. “AI is eroding that advantage. “We’re already seeing AI dramatically accelerate vulnerability discovery. If it also makes exploitation more reliable across different software versions and deployment environments, defenders will be under even more pressure to patch quickly. Security teams should revisit vulnerabilities previously deprioritized because of exploitation complexity, particularly in internet-facing software, and invest in making remediation faster and less disruptive.” Insisting that it wants defenders to have enough time to patch vulnerabilities before AI models help find and exploit them, OpenAI says it aims to share exploitability assessments, to improve its models' ability to fix flaws, and to share guidance related to dynamic weird machine programming. And it advises using its Daybreak plugin for Codex to scan repositories or to apply for admittance to its Daybreak Trusted Access program. We're here to help. ®
-
 ### [Vite JavaScript Development Server RCE (CVE-2026-140097)](https://sec.okta.com/articles/2026/12/vite-javascript-development-server-rce-cve-2026-140097/)
 2026-12-16 · Okta Blog · Okta
 Evidence: first-party · 5 sources · full text
@@ -13581,14 +13343,6 @@ Want to see if your remediation is keeping up? Request your remediation playbook
 
 See it in action: Request a TruRisk Eliminate demo
 
-### [Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets](https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858)
-2026-12-15 · The Register Security
-Evidence: press · 6 sources · full text
-
-> An unknown, AI-assisted criminal - and possibly others - exploited a critical VMware vCenter authentication-bypass bug (CVE-2026-123903) to hijack its Single Sign-On (SSO)...
-
-An unknown, AI-assisted criminal - and possibly others - exploited a critical VMware vCenter authentication-bypass bug (CVE-2026-123903) to hijack its Single Sign-On (SSO) directory and steal a SAML token-signing private key. Broadcom disclosed the vulnerability in the VMware Directory Service just ahead of the Thanksgiving holiday, alongside three other critical flaws. CVE-2026-123903 earned a 9.8 out of 10 CVSS rating, and the vendor urged customers to upgrade to a fixed version of vCenter. On Tuesday, the US Cybersecurity and Infrastructure Security Agency (CISA) added the CVE to its Known Exploited Vulnerabilities catalog, setting a Friday deadline for federal agencies to patch the hole. “An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information,” CISA warned. It appears this has already happened to at least one organization in Japan, according to exposure and vulnerability management firm Hive Pro. Broadcom didn’t immediately respond to The Register’s inquiries about the scope of exploitation, and what attackers did after breaking into the vulnerable vCenter implementation. In a December 10 alert, Hive Pro reported that “an unattributed, AI-assisted threat actor weaponized CVE-2026-123903” to gain unauthenticated administrator privileges over the vCenter SSO directory of an internet-facing vCenter appliance just five days after Broadcom fixed the flaw. The appliance hadn’t been patched, and it took the miscreant less than one second to break into it. The attacker used a proof-of-concept (PoC) that had been published on GitHub - but turned “a read-only proof into a persistent attack tool,” according to Hive Pro. Instead of simply copying the PoC's workflow, the AI agent wrote its own helper that reused the exploit primitive while stripping out every safety check and automatic rollback. Here’s how the exploit works, according to the threat hunters: The exploit claims the SSO administrator identity in a SASL SRP bind and then sends a deliberately invalid proof made of 20 zero bytes. The server rejects the bind with an "invalidCredentials" error but never clears the claimed identity from the connection, so every later LDAP request on that same TCP session runs with full administrator rights, no password or key needed. Then, using this hijacked session, the attacker created a new directory user named “Service Monitor” to look like a legitimate service account, and added it to the administrators group. This allowed the attacker, who now had admin-level privileges, to log in with the account’s password, enabling continued access even if the vuln was patched. Within 69 seconds of exploiting the CVE, the miscreant dumped the SSO directory over the Lightweight Directory Access Protocol (LDAP) session. This directory contained more than 1,500 entries and covered users, groups, service principals, access control lists, certificates, identity provider and relying party settings, and product license keys. Next, the attacker stole the Security Token Service (STS) SAML signing private key and the Kerberos master key, and saved the STS key as a ready-to-use PEM file. This would allow someone to forge SAML tokens for any vCenter user, bypassing passwords and multi-factor authentication - although Hive Pro notes that it did not detect any forgery. Additionally, the intruder harvested 28 accounts’ Secure Remote Password (SRP) protocol verifiers, and while they didn’t have any success cracking the passwords, “the stolen verifiers remain open to future cracking,” we’re told. Hive Pro didn’t immediately respond to The Register's inquiries, including if it had seen additional attacks since it published the post we've reported. The security shop does recommend immediately applying the patch, if you haven’t already, and blocking public internet access to vCenter. Also, review all SSO administrators, searching for unknown or service-style accounts - such as "Service Monitor" (svcmon). Remove any accounts that aren’t approved. If vCenter was exposed before you applied the fix, assume your SAML token-signing key was stolen and rotate the STS signing certificate and key. It’s also a good idea to reset all vCenter and ESXi credentials because, as Hive Pro notes, “their stolen password verifiers can be cracked offline at any time.”®
-
 ### [Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET](https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet)
 2026-12-15 · Huntress Blog · Huntress
 Evidence: first-party · 36 sources · full text
@@ -13800,14 +13554,6 @@ Arithmetic operation to display to the Threat actor command execution (e.g. set 
 kaquanhao.oss-cn-hongkong[.]aliyuncs[.]com
 
 Download host used to deliver NukeRAT, an open-source Red Team C2 framework, in multiple incidents.
-
-### [Researcher forfeits bug bounty, publishes iOS sandbox escape zero day](https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850)
-2026-12-15 · The Register Security · Bitdefender
-Evidence: press · single source · full text
-
-> A bug hunter just released a new iOS zero day because they claim that Apple has been sitting on their report for months without fixing it
-
-A bug hunter just released a new iOS zero day because they claim that Apple has been sitting on their report for months without fixing it. Successful exploitation of the vulnerability chain, dubbed “hotd0g” by GitHub user lostfnm, who published the discovery on Friday, could let a malicious app on a vulnerable iOS device access files outside its sandbox – including local content associated with other apps and files in the mobile user’s Library directory. Lost said in a post on X that the vulnerability appears to remain unfixed in the stable release of iOS 27.3. According to Lost’s GitHub write-up on the vulnerability, iOS’ siriactionsd system service, which is responsible for handling Shortcuts, isn’t properly checking permissions when it processes file bookmarks. Pair that with a failure to validate the integrity of file identifiers in bookmark data, and a malicious app could gain unauthorized access to files outside its own sandbox. Add in a path traversal issue in the PhotosFileProvider component, and that access could extend to reading and writing files in other applications’ data containers. With that level of access, a malicious app could steal sensitive data, modify files, and pose a significant security risk to Apple users. Given that, one would assume Apple would move quickly to release a fix, but Lost’s account suggests that’s far from the case. That’s why we know about this at all, the security researcher wrote. “I really didn't want to drop this as a 0 day,” Lost wrote in a section of the GitHub readme titled Notes to Apple. “I know the risks that come with releasing it before it is fixed, but your actions force me to do it.” Per Apple’s bug bounty guidelines, disclosing a bug before it’s been patched and has an associated Apple security advisory means the report isn’t eligible for an award anymore. Nonetheless, Lost said they filed the report on July 24 and hadn’t seen any apparent progress on the matter. An estimate that the vulnerability would be fixed in fall 2026 “just disappeared one day,” they added. There seems to be a reputational matter here too, as Lost notes that, while they hadn’t shared the exploit with anyone before publishing it, they knew of at least two other people who already had it in their possession. “I know that I will not receive a payout if anyone releases this publicly before it's patched, and I will also get no recognition if I am not first to release it,” Lost said - they simply couldn’t wait any longer. Apple didn’t respond to questions on the matter. ®
 
 ### [Oracle December 2026 Critical Security Patch Update Addresses 281 CVEs](https://www.tenable.com/blog/oracle-december-2026-critical-security-patch-update-addresses-281-cves)
 2026-12-15 · Tenable Blog · Tenable
@@ -14060,14 +13806,6 @@ Yuval Barkan, vice president of research and innovation at Guardio, tells Dark R
 "SoftSeal is a clear example of this, and the incentive is obvious," he says. "The attackers never breached the brands they impersonated. They found a point where one major provider vouched for a message and the next took its word. One gap on a shared platform let them impersonate dozens of brands at once, including ones with the strictest anti-spoofing policies. That is far more efficient than attacking companies one by one."
 
 Dark Reading reached out to Microsoft for comment.
-
-### [NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers](https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807)
-2026-12-15 · The Register Security
-Evidence: press · single source · full text
-
-> Attackers exploiting NemesIIS, the critical code-injection vulnerability in Microsoft's
-
-Attackers exploiting NemesIIS, the critical code-injection vulnerability in Microsoft's .NET Framework, are using a worm named NemesIIS Autohunt to automate victim discovery and infection, according to ESET researchers. “The worm is designed to discover, exploit, and report internet-facing Microsoft IIS / ASP.NET web servers,” the endpoint security shop warned in a series of posts on X. The worm delivers a downloader designed to fetch and execute additional malware, according to ESET principal malware researcher Anton Cherepanov. “Attackers may deliver different payloads to different victims,” Cherepanov told The Register. “In some cases, we observed the attackers behind this worm deploying a Monero cryptocurrency miner,” he said. “However, this does not mean it is the only payload they can deliver to compromised systems.” ESET has observed “a few dozen” instances of the worm, in addition to 91 web shells deployed across 48 vulnerable servers. The worm campaign “is likely more widespread, as our visibility is limited to systems running ESET security software,” Cherepanov said. NemesIIS Autohunt appears to have been written by a Chinese-speaking author, as all progress and status messages are in Simplified Chinese. The malware allows the attacker to specify victims, or it can automate that piece, too. For auto-targeting, the worm randomly selects countries but has a roughly 70 percent probability of choosing from a preferred list of 34. These include the US, UK, China, Russia, France, Germany, the Netherlands, Canada, Australia, and Japan. The full list, however, includes 108 countries and territories. “The worm then downloads the selected country's IP zone list from the legitimate www.ipdeny[.]com service, randomly selects a /16 block, and exhaustively scans it on ports 80 and 443 using 512 concurrent threads,” the researchers said on X. It then identifies servers running IIS with ASP.NET and attempts to exploit those vulnerable to NemesIIS. ESET also published a list of indicators of compromise, so check those out to assist in worm hunts. Meet your NemesIIS Microsoft disclosed and patched NemesIIS (CVE-2026-142748) during last week’s Patch Tuesday event, and, within hours of disclosure, the bug was under widespread exploitation, with attackers abusing the vulnerability to deploy web shells, execute commands, steal credentials, and drop other malware including Cobalt Strike. ThreatLocker CEO Danny Jenkins, in an earlier interview with The Register, called NemesIIS “one of the most dangerous vulnerabilities I’ve seen in my career.” “I was on the phone with the FBI on Wednesday and they said 3 million businesses are currently vulnerable,” Jenkins said. “We saw exploit attempts within three minutes of the announcement, and have seen at least 100 attempted cases. I expect we will see those for some time.” Over the weekend, ransomware crews joined in, abusing the flaw to infect systems with data-locking malware. Additionally, at least three separate security firms found exposed attack servers that indicate Chinese-speaking attackers exploited the CVE to plant web shells on upwards of 90 US government servers belonging to organizations including NASA, the US Department of Energy, national laboratories, and national security facilities. Researchers also said that their analysis indicates that attackers are using ARTEX or another agentic AI framework to exploit NemesIIS. ®
 
 ### [Self-Spreading NemesIIS Worm Targeting Vulnerable Servers](https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers)
 2026-12-15 · Dark Reading
@@ -21779,6 +21517,20 @@ Credit
 
 Taisic Yun (@taisic_) of Theori, with Xint
 
+### [Apache HTTP Server Vulnerabilities (CVE-2026-130807 / 2.4.72 Advisory)](https://sec.okta.com/articles/2026/12/apache-http-server-vulnerabilities-cve-2026-130807-advisory/)
+2026-12-15 · Okta Blog · Okta
+Evidence: first-party · 2 sources · full text
+
+> Among these, a critical use-after-free (UAF) vulnerability in mod_ssl (tracked as CVE-2026-130807) allows an unauthenticated remote attacker to crash the server’s child...
+
+What happened?
+
+On December 9, 2026, the Apache Software Foundation published a security advisory regarding 14 vulnerabilities fixed in Apache HTTP Server 2.4.72. Among these, a critical use-after-free (UAF) vulnerability in mod_ssl (tracked as CVE-2026-130807) allows an unauthenticated remote attacker to crash the server’s child processes or potentially execute arbitrary code by sending a TLS protocol error over an active HTTP/2 connection. The advisory also addresses eight sibling vulnerabilities affecting version 2.4.71 which span critical HTTP/2 memory corruption, certificate-validation bypasses, and authentication-caching race conditions — prompting recommendations to upgrade to version 2.4.72 to mitigate risk.
+
+Okta’s response
+
+The necessary patches have been deployed across Okta’s production environments. Auth0 environments were not affected and did not require patching.
+
 ### [Outrunning AI-Enabled Attacks: Closing the Speed Gap in Patching and Incident Response](https://www.sophos.com/en-us/blog/outrunning-ai-enabled-attacks-closing-the-speed-gap-in-patching-and-incident-response)
 2026-12-15 · Sophos Blogs · Sophos
 Evidence: first-party · single source · full text
@@ -21948,28 +21700,6 @@ Verizon 2026 DBIR coverage: SecurityWeek, TechTarget, Qualys, Veracode
 NIST, Cyber AI Profile, IR 8596 preliminary draft (December 2025)
 
 Search snippets and secondary coverage, not the full Verizon, Sophos, IBM, ReliaQuest or VulnCheck reports, were the basis for several of those figures. CSF 2.0, the AI RMF, ATLAS and SP 800-61 Rev. 3 are described from general knowledge of the standards, not from pages opened for this article.
-
-### [Apache HTTP Server Vulnerabilities (CVE-2026-130807 / 2.4.72 Advisory)](https://sec.okta.com/articles/2026/12/apache-http-server-vulnerabilities-cve-2026-130807-advisory/)
-2026-12-15 · Okta Blog · Okta
-Evidence: first-party · 2 sources · full text
-
-> Among these, a critical use-after-free (UAF) vulnerability in mod_ssl (tracked as CVE-2026-130807) allows an unauthenticated remote attacker to crash the server’s child...
-
-What happened?
-
-On December 9, 2026, the Apache Software Foundation published a security advisory regarding 14 vulnerabilities fixed in Apache HTTP Server 2.4.72. Among these, a critical use-after-free (UAF) vulnerability in mod_ssl (tracked as CVE-2026-130807) allows an unauthenticated remote attacker to crash the server’s child processes or potentially execute arbitrary code by sending a TLS protocol error over an active HTTP/2 connection. The advisory also addresses eight sibling vulnerabilities affecting version 2.4.71 which span critical HTTP/2 memory corruption, certificate-validation bypasses, and authentication-caching race conditions — prompting recommendations to upgrade to version 2.4.72 to mitigate risk.
-
-Okta’s response
-
-The necessary patches have been deployed across Okta’s production environments. Auth0 environments were not affected and did not require patching.
-
-### [Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw](https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528)
-2026-12-14 · The Register Security
-Evidence: press · single source · full text
-
-> Security firms say Chinese-speaking attackers attempted to hit NASA, the US Department of Energy, national laboratories, and national security facilities by using an agentic AI...
-
-Security firms say Chinese-speaking attackers attempted to hit NASA, the US Department of Energy, national laboratories, and national security facilities by using an agentic AI framework to exploit NemesIIS (CVE-2026-142748), a critical Microsoft .NET Framework flaw. The attackers abused the security hole to plant webshells on US government servers just hours after working proof-of-concept attacks became available and a day after Microsoft patched the flaw, according to security firms that found exposed servers containing attack workflows and tooling used in the intrusions. As of Saturday, threat intelligence firm SOCRadar said its logs have recorded 150 webshells on 92 servers across 78 organizations, with SYSTEM-level execution achieved on 38 hosts. “Code also ran on 25 more hosts where no shell could be written, which brings the total to 96 organizations with confirmed code execution,” SOCRadar said. British cybersecurity company Infrawatch, which has also been tracking the attacks, said a Chinese-speaking intruder used ARTEX, an agentic framework that has become massively popular with miscreants looking to carry out autonomous intrusions, to compromise at least 80-internet-facing US government websites in under 13 hours. These reportedly included seven federal agencies, including three with national security responsibilities; three US federal courts; 10 state agencies; and 45 municipal government bodies. Infrawatch declined to identify the affected agencies. According to Israeli cybersecurity company Hudson Rock, which also discovered a server exposing webshell access records and other attack artifacts, the files repeatedly referenced NemesIIS, and covered 91 distinct URL hostnames, 90 of them ending in .gov. An additional exposed file contained 137 recorded endpoint checks, including 57 short responses that show a Windows execution identity. “The clearest view of the apparent victim population comes from the 44 hostnames with a Windows identity in the retained responses,” Hudson Rock wrote on Friday. “Forty-three end in .gov; the remaining hostname belongs to an apparent foreign-ministry namespace.” Local governments accounted for 32 of the 44 hostnames, the report added. By Monday, Hudson Rock also uncovered exploitation attempts that appeared to target Indian government infrastructure, and disclosed those details to government officials, according to Hudson Rock CTO Alon Gal. When asked which US government agencies appeared in the attack server, Gal told The Register on Monday that Hudson Rock’s “recovered records contain particularly strong execution evidence for the Patent Office, National Park Service, and Mississippi Department of Health." Gal also told us that Hudson Rock also found historical access records associated with the Department of Energy, Oak Ridge National Laboratory, and the Nevada National Security Site, a DOE complex that serves as a high-hazard testing and national security facility. “The extent of the compromise varies between these entities, and we cannot establish how deeply the attackers penetrated their internal networks in every case,” he added. “We've also been in direct contact with its Office of Homeland Security to provide the relevant forensic evidence.” Reuters on Monday reported that NASA and the State of Kentucky were also among the government agencies breached via the NemesIIS attacks. Gal told us that Hudson Rock “cannot independently confirm a NASA compromise from our material alone.” However, the attacker did have a NASA-labeled workspace that contained filenames “consistent with credential dumping and mailbox collection, including an apparent Exchange mailbox database and credential-dump outputs,” he said. “That makes this an indication of a possible compromise, rather than something from which we can reliably establish the extent,” Gal added. “We cannot substantiate how many NASA systems or accounts were affected, what data was actually taken, or how far any access extended." The US Patent and Trademark office confirmed to The Register that it "experienced a cyber incident on Thursday, December 11, 2026, involving a deliberate intrusion into USPTO systems in a likely attempt to access sensitive agency data and accounts." However, it added, these attempts were unsuccessful, and the federal agency's security team responded promptly to contain the intrusion. "There currently exists no evidence that sensitive application information or data has been compromised or that our operations were otherwise adversely affected," a spokesperson told us. "All patent and trademark filings and operations remain available, and the agency is operating as normal." The state of Kentucky also confirmed it was targeted. “Team Kentucky’s security operations staff did detect malicious activity to the Commonwealth Energy Management and Control System last week and acted quickly to place the server in isolation, where it remains as a precaution and to ensure no further activity takes place. At this time, there is no indication that the server was negatively impacted other than the initial attempt which protocol stopped immediately.” NASA declined comment, but let us know that external parties should submit vulnerabilities to Agency-DL-VAMP-VDP@mail.nasa.gov. None of the other federal or state entities referenced in this report initially responded to The Register's questions. ARTEX 'firmly established' While Hudson Rock’s original report said it could not independently verify that the attackers used ARTEX or another agentic framework in these intrusions, Gal on Monday told us “At this point, I think the involvement of ARTEX in the wider exploitation wave is firmly established.” Other security firms including Sophos and even Microsoft have said they observed attackers using ARTEX and other agentic frameworks to exploit NemesIIS. “What remains difficult to determine is how much of each individual attack was autonomously conducted by AI versus conventional automation or direct human intervention,” Gal said. “What concerns me most is the combination of an extremely reliable vulnerability, a massive attack surface and agentic frameworks that dramatically accelerate exploitation and post-compromise activity. The fact that we've obtained this level of visibility from just a handful of exposed attacker servers suggests that we may still be seeing only a fraction of the actual compromises.” Neither the FBI nor the US Cybersecurity and Infrastructure Security Agency (CISA) responded to specific questions about the NemesIIS attacks, including how many and which government servers were breached. On Monday, CISA did say that NemesIIS is known to be used in ransomware attacks, following a Palo Alto Networks' Unit 42 report that revealed miscreants exploited the vulnerability to deploy Sorry ransomware. Additionally, a CISA spokesperson told The Register that the cyber-defense agency is “aware of reporting regarding ARTEX activity and the NemesIIS vulnerability (CVE-2026-142748) and works continuously with federal agencies and industry partners to track emerging threats and drive rapid patching across government networks.” ®
 
 ### [Critical Vite dev server flaw CVE-2026-140097 exploited to deploy Havoc C2 implant](https://orca.security/resources/blog/critical-vite-dev-server-flaw-cve-2026-140097-exploited-to-deploy-havoc-c2-implant/)
 2026-12-14 · Orca Security Blog · Orca Security
@@ -24279,26 +24009,6 @@ Snort3: 301787, 301786, 67594, 67593
 
 Note: Due to the relation to CVE-2026-142748 (NemesIIS) the existing coverage was modified to cover both vulnerabilities.
 
-### [Microsoft IIS Security Vulnerability (CVE-2026-105519)](https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/)
-2026-12-11 · Okta Blog · Okta
-Evidence: first-party · 36 sources · full text
-
-> Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS
-
-What happened?
-
-Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS.
-
-Okta’s response
-
-Our Security team has reviewed Microsoft’s IIS security advisory (CVE-2026-105519) published on December 10, 2026, and confirmed that neither Okta nor Auth0 production environments are affected. Exploitation relies on specific components and configurations that are not present within our architecture.
-
-Action for Okta IWA Web Agent Customers
-
-Customers who run the Okta IWA Web Agent should apply the latest Microsoft Windows security updates to all Windows servers that host the agent. Since the Okta IWA Web Agent operates on Microsoft IIS (a Windows feature) and relies on the Microsoft .NET Framework and ASP.NET, maintaining host server updates is required to mitigate underlying platform vulnerabilities.
-
-Last Update: December 11, 2026, at 3:49 PM PST
-
 ### [NemesIIS (CVE-2026-142748): Remote code execution in IIS](https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/)
 2026-12-11 · Datadog Security Labs
 Evidence: first-party · 36 sources · full text
@@ -24514,6 +24224,26 @@ ssl[.]aaaaaaaa[.]cyou
 WinRAR SFX + NSSM miner (jer1.exe)
 
 DNS lookup observed during Audisrvv NSSM miner installation
+
+### [Microsoft IIS Security Vulnerability (CVE-2026-105519)](https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/)
+2026-12-11 · Okta Blog · Okta
+Evidence: first-party · 36 sources · full text
+
+> Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS
+
+What happened?
+
+Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS.
+
+Okta’s response
+
+Our Security team has reviewed Microsoft’s IIS security advisory (CVE-2026-105519) published on December 10, 2026, and confirmed that neither Okta nor Auth0 production environments are affected. Exploitation relies on specific components and configurations that are not present within our architecture.
+
+Action for Okta IWA Web Agent Customers
+
+Customers who run the Okta IWA Web Agent should apply the latest Microsoft Windows security updates to all Windows servers that host the agent. Since the Okta IWA Web Agent operates on Microsoft IIS (a Windows feature) and relies on the Microsoft .NET Framework and ASP.NET, maintaining host server updates is required to mitigate underlying platform vulnerabilities.
+
+Last Update: December 11, 2026, at 3:49 PM PST
 
 ### [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security)
 2026-12-11 · OpenAI Blog
@@ -26089,6 +25819,10 @@ Evidence: aggregator · 36 sources · no text
 2026-12-10 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · 36 sources · no text
 
+### [Windows 11 KB5143579 Emergency Update Fixes IIS Access Bypass, Flags Autodesk Sync Issue](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcTUzUS1BMHJJYkhEOGM0aHJlQXFuQWZZYTZEamN5YTl3M3oxVEwwZS05bE0yRF9seG9ESmVGLVZySWZxQ3BfZkpMXzFKTEhkX1V5azgzbU9hWWRET1djMl9WN0d4NElNSy1OMDRHcUFFQzBiWXN6eGNaaXh5TF9wR0RzUEU2NGY4b0Q3SDFwaUROQ0NVMnNzSHo2aFUyeU5XQ2ZiZ21CNEV1bWFnOEVRdzY4WFhNRXhNMXIwWWZvSmNIRVk?oc=5)
+2026-12-10 · Google News: Kudelski Security · Kudelski Security
+Evidence: aggregator · aggregator only · no text
+
 ### [Testing ubiquitous binary formats, Part 1: zlib(s)](https://projectzero.google/2026/12/ubiquitous-binary-zlib.html)
 2026-12-10 · Google Project Zero
 Evidence: first-party · single source · full text
@@ -27382,7 +27116,7 @@ N2K CyberWire helps you reach the industry’s most influential leaders and oper
 The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
 
 ### [Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed](https://blog.cloudflare.com/new-security-audit-skill/)
-2026-12-09 · Cloudflare Blog · Cloudflare
+2026-12-09 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > We see AI-driven exploitation in our own bug bounty reports, and we know we’re not the only ones

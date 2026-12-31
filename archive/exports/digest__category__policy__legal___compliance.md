@@ -1,8 +1,74 @@
-# CI Overwatch digest: 2026-12-31 09:53 PHT
-64 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-31 10:33 PHT
+61 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (64)
+## Policy, Legal & Compliance (61)
+### [NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html)
+2026-12-31 · The Hacker News
+Evidence: press · single source · full text
+
+> The revised transition schedule, announced yesterday, applies to every elliptic curve smaller than 384 bits
+
+The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27.
+
+Deprecation means the agency now advises moving off the two curves. Nothing already signed is invalidated: verifying existing signatures and recomputing keys for information that is already protected stays permitted after the cutoff as what the schedule calls legacy use.
+
+The dates set what the agency approves under its guidelines, not a blanket legal deadline. In practice, whether they bind a given system depends on the laws, contracts, and compliance frameworks that incorporate the agency's guidance.
+
+The revised transition schedule, announced yesterday, applies to every elliptic curve smaller than 384 bits. Its statuses and dates supersede the agency's earlier transition guidance.
+
+Effective date
+
+Status under the schedule
+
+Now
+
+Curves under 384 bits, including P-256 and Ed25519, are deprecated. Finite-field Diffie-Hellman and MQV with FIPS 186-type parameters are disallowed.
+
+After December 31, 2027
+
+The smaller curves are disallowed for new signatures and new key establishment. Verifying signatures and recomputing keys for protected information continues as legacy use.
+
+After December 31, 2028
+
+RSA and curves P-384 and larger are deprecated.
+
+After December 31, 2032
+
+Planned general disallowance of quantum-vulnerable public-key algorithms.
+
+Larger keys have more time. Under the use-specific timetable, P-384, P-521, Ed448 and RSA at 2048 bits or more stay acceptable through 2028, become deprecated in 2029, and are disallowed for new signatures and key establishment from 2033.
+
+The schedule arrived with a joint statement from five agencies: the NSA, CISA, NIST, the Office of the Director of National Intelligence and the Office of the National Cyber Director. It sorts the cryptography at risk into four groups.
+
+Three need work now: the Digital Signature Algorithm (DSA), deprecated Diffie-Hellman groups such as IKE groups 22, 23 and 24, and elliptic-curve pairing-based cryptography. The joint statement says these should be "mitigated immediately," by moving to approved cryptography, adding compensating controls or adding protective layers. DSA signing is already disallowed under the schedule.
+
+The fourth group, prime-field elliptic-curve cryptography other than P-384 and P-521, gets the accelerated transition. The statement's examples are P-256 key exchange, P-256 signatures and Ed25519.
+
+The agencies say the U.S. government has determined that mathematical discoveries by U.S. AI labs, which the statement calls frontier SI labs, pose a risk to some traditional public-key cryptography. Neither December statement names the labs or the findings, and neither documents an attack on a deployed system.
+
+An earlier warning on December 2 named no algorithms. In it, three of the same agencies assessed that recent AI advances "do not present an immediate and widespread threat" to the cryptography in use. The new statement says the government's assessment has not changed, and that the call to migrate should be treated with more urgency and priority.
+
+NIST's announcement gives two reasons for moving the dates: continued progress toward a cryptanalytically relevant quantum computer, and the disclosed advances. The standards body says it reviewed that research and remains confident in its post-quantum cryptography (PQC) standards, the replacement algorithms designed to withstand quantum computers. Its October transition report had planned to deprecate quantum-vulnerable public-key algorithms, these curves among them, only after 2030 and to disallow them after 2035.
+
+What to Do Now
+
+The statement sets the order of work.
+
+Mitigate the three immediate groups first, by moving to approved algorithms or adding compensating controls and protective layers while replacements are deployed.
+
+Separate the systems that create new signatures or establish new keys with P-256, Ed25519 or other small curves, which face the 2027 cutoff, from the systems that only verify existing signatures, which do not.
+
+Match replacements to the task: ML-KEM for key establishment, ML-DSA or SLH-DSA for signatures. National security systems have separate direction to CNSA 2.0, with CNSA 1.0 until that is feasible.
+
+Prioritize high-value assets, data that must stay confidential for years, keys that anchor trust and authentication, internet-facing systems, and deployments that take longest to change.
+
+Browser deadlines land sooner. Google plans to stop trusting certificate authority keys that use ECDSA P-256 in Chrome from March 15, 2027, under its distrust plan.
+
+Britain's National Cyber Security Centre is keeping its own dates. Yesterday's U.S. update "does not change the calculus on PQC migration," its chief executive, Richard Horne, said in an NCSC statement.
+
+The UK guidance gives organizations with high-value data, critical systems or complex dependencies until January 1, 2031 to complete the highest-priority actions. The two sets of dates measure different things: the UK milestone is a completion deadline for priority work, and the U.S. dates set an approval status for each algorithm, use by use.
+
 ### [NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/)
 2026-12-30 · Bleeping Computer
 Evidence: press · single source · full text
@@ -477,14 +543,6 @@ Last week the ICO fined NHS Dumfries and Galloway after a series of serious secu
 
 The trust had failed to put in place adequate password security or MFA, accounts had unnecessary access rights, and insufficient monitoring left anomalous activity to continue unchecked for days.
 
-### [Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop](https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773)
-2026-12-18 · The Register Security
-Evidence: press · single source · full text
-
-> Casselle was allegedly the ringleader of the scheme, earning an estimated $675,000, while Brown only took around $13,000
-
-Five people in the US face criminal charges over an alleged scheme to sell security clearance sponsorships to jobseekers hoping to land government work. At the center of the alleged operation were William Scurlock Casselle, Jr., 36, and Mia Charity Brown, 34, who both worked as security specialists at the Naval Facilities Engineering Systems Command Washington. Announcing the charges on Thursday, prosecutors said the pair abused their positions of trust by “fraudulently sponsoring individuals for security-clearance eligibility despite those individuals lacking any legitimate basis to enter the clearance process.” Sponsoring jobseekers for security-clearance eligibility does not mean handing over credentials to access classified files. However, candidates holding security clearances are often seen as more attractive when applying for higher-paying US government work, as the clearance process for box-fresh applicants can take months. Casselle was allegedly the ringleader of the scheme, earning an estimated $675,000, while Brown only took around $13,000. Despite working in the same role as Casselle, Brown appears to have played a supporting role in this alleged operation. As described in the affidavit [PDF], Brown allegedly took instructions from Casselle, including sending out key forms to customers he or others had recruited and initiating security clearance applications on their behalf. Officials said they have identified at least 20 people suspected of working for him as “money bundlers,” although only three were charged this week, all of whom were US government contractors. Mohammad Usman Pirzada, 28, is a US citizen born in Pakistan who worked as a US Army contractor and had held Top Secret clearance since February 2025. Kwame Korankye Tsiboe, 29, is a US citizen born in Ghana who held Secret clearance as a US Air Force contractor. US citizen Monty Terraze Capri Fenner, 31, held Top Secret/Sensitive Compartmented Information (TS/SCI) clearance as a contractor with the National Geospatial-Intelligence Agency (NGA). Prosecutors claim all three worked as recruiters in Casselle’s scheme, taking a cut of the sales before sending the rest to Casselle. Of the three, only Fenner’s alleged receipts from buyers were disclosed, with prosecutors estimating that he took in at least $260,000. According to the affidavit, the scheme ran from at least May 2024 through September 2026 and involved selling security clearance sponsorships at varying prices. The sponsorships on offer included Secret and Top Secret clearances, the latter also available with SCI access. While the Justice Department said buyers paid up to $3,000, its own court filings detail payments of as much as $3,500. A strong social media presence Much of the evidence in the affidavit related to Fenner, who was far from shy when it came to his role as a recruiter, acting somewhat like a social media influencer to attract buyers. Fenner allegedly made various social media posts advertising his offerings, with varying degrees of opacity, mentioning the need to get clearances as well as technical certifications in order to have the best chance of securing “govtech” roles. One post shared in the court documents appeared to show a chat with a happy customer, which Fenner captioned with the words “money well spent.” In another, he boasted about his “$29,556.26 total net income this month in Gov Tech.” He also encouraged viewers to book a call with him via a link in his profile’s bio. However, social media wasn’t the only recruitment tool that the alleged schemers used. One buyer told investigators their hairdresser had referred them to Casselle, while another said they obtained his contact details from an acquaintance at the gym. The investigation began after the Justice Department’s Corporate Whistleblower Awards Program received a tip alleging that Casselle had offered to help someone obtain a security clearance in exchange for money. Court documents included images of SMS and iMessage exchanges obtained during the investigation, showing buyers discussing payments of varying amounts. Investigators identified nearly 60 buyers who paid Casselle directly. Messages and financial records revealed payments made using Apple Pay, Cash App, Navy Federal Credit Union transfers, and Zelle, with some buyers revealing the reason for their payments in the transaction references. One buyer set their reference as “Secret Clearance [their name],” while another set theirs as “for clear TS and SCI.” Investigators identified around 16,000 iMessages and records of approximately 450 calls between Casselle and Fenner, as well as some 5,149 iMessages between Casselle and Brown. In total, investigators identified more than 1,000 individuals allegedly processed for security clearances through the scheme, around 240 of whom were using those clearances in government or contracting jobs, including approximately 180 working for the Department of Defense. Other affected federal agencies include the Department of Justice, the Department of the Interior, the Treasury, the Food and Drug Administration, the Social Security Administration, and the Federal Reserve Board. The Justice Department’s press release ended with a message to anyone who paid for access to a security clearance to self-report to the FBI by January 17, 2027, if they want to be considered for a non-prosecution agreement. “These defendants put a price tag on access to America’s most sensitive, closely held, and classified information,” said US Attorney Jeanine Pirro. “When trusted insiders conspire with outsiders to offer pay-to-play access to America’s national-security clearance system, criminals profit while our national security pays the price. Security clearances are meant to be earned through trust and vetting, not sold to the highest bidder. The charges brought today by my Office and our law enforcement partners should send a message nationwide and beyond: America’s security is not for sale.” ®
-
 ### [North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI](https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/)
 2026-12-18 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -542,18 +600,6 @@ Blockchain and crypto companies can deploy the following measures to reduce the 
 Deploy endpoint detection and response (EDR) solutions on all devices that access the company network, including employee-owned devices if permitted for company use
 
 Establish and enforce protocols prohibiting the download and execution of code on company devices and personal devices (if permitted for company use) as part of external hiring processes
-
-### [Deloitte faces class-action lawsuit over US payroll data breach](https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5)
-2026-12-18 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
-### [US Justice Department caught up in AI-powered NemesIIS hacking spree](https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290)
-2026-12-17 · The Register Security
-Evidence: press · 36 sources · full text
-
-> The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP
-
-The US Department of Justice is investigating a cyberattack on an emergency notification system after researchers reported that hackers using AI tools had breached it. The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP.NET applications running on Microsoft's Internet Information Services (IIS) web server that has been giving sysadmins headaches since its disclosure last week. Researchers at Israeli cybersecurity outfit Gambit Security, whose findings Forbes first reported, discovered the intrusion after the hackers inadvertently left their own attack logs exposed online. The logs were found on a server running Artex, an offensive security framework that harnesses multiple AI models. According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to the researchers, the attackers' logs showed files being copied from the emergency communications system on December 10, including from databases believed to contain government employees' phone numbers and text communications. A source familiar with the incident told Forbes there was evidence that data belonging to federal law enforcement personnel had been stolen. The DOJ subsequently confirmed the incident in a statement to Politico on Wednesday. "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time," the department said. The DOJ has yet to confirm what, if any, data was stolen or whether it has found evidence that the attackers used AI, but a department spokesperson told The Register: "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time." Microsoft told Forbes it had seen attackers using publicly available agentic AI tools such as Artex to hunt for unpatched systems en masse. "The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity," a Microsoft spokesperson said. NemesIIS has made for a particularly miserable December for Uncle Sam. British cyber intelligence firm Infrawatch said last week that Chinese-speaking hackers had exploited the bug to compromise websites belonging to at least seven federal agencies, while dozens of state and municipal government organizations and several federal courts were also targeted. Whether the crooks behind the DoJ intrusion are actually the same bunch remains unclear. Microsoft issued a fix for NemesIIS last week, but attackers were already exploiting the flaw on a large scale within hours of its public disclosure. Ransomware operators have also joined in. Researchers at Palo Alto Networks' Unit 42 observed attackers exploiting the vulnerability to deploy Sorry ransomware, with file encryption beginning within seconds. The US Cybersecurity and Infrastructure Security Agency (CISA) gave federal civilian executive branch agencies until last Saturday to patch the bug. As the DOJ incident illustrates, however, getting the patch installed is only part of the cleanup for organizations that have already been compromised. ®
 
 ### [ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft](https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/)
 2026-12-17 · Infosecurity Magazine
@@ -2500,10 +2546,6 @@ The timeline for PQC migration from the National Cyber Security Centre (NCSC) ur
 ### [Booz Allen Hamilton (NYSE:BAH) Jumps 12% as NSA Urges Swift Move to Post-Quantum Cryptography](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0c4TXhVbDBFNjBNT1Exd21PY0NIclVTcm9YZWNnSlR4TXdqR0tNU3NuZU52WEN1UllzX3V3eld2OGlLVURDQjZsbm1CUU5XN0REMkhycXM2b2wxRy12RExOSS0wMTd3Z18wT2w5ZjQzaGExYlcwaGVzUk9WQmNqYkVFV3dwSDl4NE9UYUVBNEh6TFZ3d3lGTDN3OUJuX04zZ2haak5WVWlvUXdGa0FpNGhHYm4taWUwdkJlbzVSU0tJM2s?oc=5)
 2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · 10 sources · no text
-
-### [Booz Allen Soars 12% as SAIC Raises Guidance and NSA Urges Post-Quantum Encryption Push](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSGtQSzBJOHR5X3VZTnVGSDFPdGZqMHJmSk9nVklfeUNrZk1USWdPU1Q4WFZ6NmJMRUk0eU9MMUdGQkNDUlBpanJsRjZhcDRMbzBsTEJ3Y2JoRDlyRXYzVXpJTDRRMmZXVWRlQVdvTW11WEhlTl9obTBxa1dBRnMxRUt3UVNKYzJwZEZNUFZOV0FKZkQxOWpnYkhhWHo0VlBCSWZWdE1EelEzRE5pYU11TlRR?oc=5)
-2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
 
 ### [ARTEX is being used by attackers: What the FBI alert means for your Identity Security](https://www.silverfort.com/blog/artex-is-being-used-by-attackers-what-the-fbi-alert-means-for-your-identity-security/)
 2026-12-03 · Silverfort Blog
