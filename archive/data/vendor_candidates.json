@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T14:21:33.188415+00:00",
+ "generated": "2026-12-31T20:57:46.806399+00:00",
  "tracked": 86,
  "candidates": [
   {
@@ -2772,6 +2772,27 @@
      "link": "https://blogs.microsoft.com/blog/2026/01/05/microsoft-announces-acquisition-of-osmos-to-accelerate-autonomous-data-engineering-in-fabric/",
      "source": "Microsoft Official Blog",
      "date": "2026-01-05T17:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Semperis",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: WWT"
+   ],
+   "first": "2026-12-31",
+   "last": "2026-12-31",
+   "articles": [
+    {
+     "title": "Semperis joins Tenable Open with identity connector",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUjR6aVlMSDcxYWFVQ2hhSy1lelM0MG0yTkt4QWgzZlltMjh1aWhzaUNHV0NVXzI4ZGtzUjFYOGlZZ2h2QkVMazlNelNhczRtdHJQLXlqQ3lkU3UzZENHcUlkYjNyQjJRSXpSeHJZeUNvX3o3SXowNmtmNktZZ0dPWHRPZFhYWTRBQmRR?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-12-31T16:00:00+00:00"
     }
    ]
   },

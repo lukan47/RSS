@@ -1,11 +1,1491 @@
-# CI Overwatch digest: 2026-12-31 22:17 PHT
-394 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-01 04:53 PHT
+412 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Attacks, Breaches & Threat Intel (394)
+## Attacks, Breaches & Threat Intel (412)
 ### [(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)
 2027-02-09 · Dark Reading
 Evidence: press · single source · no text
+
+### [Apache Software Foundation data breach exposed backups and credentials](https://www.csoonline.com/article/4265857/apache-software-foundation-data-breach-exposed-backups-and-credentials.html)
+2026-12-31 · CSO Online
+Evidence: press · 2 sources · full text
+
+> The Apache Software Foundation (ASF) revealed last week that a connector included in its enterprise identity management project, Syncope, allowed an attacker to access its...
+
+The Apache Software Foundation (ASF) revealed last week that a connector included in its enterprise identity management project, Syncope, allowed an attacker to access its internal systems, backups, and credentials.
+
+The security notification explained that the breach was made possible because a component included in Syncope by default allows an administrator to execute commands on the server, and the demo granted its user administrator credentials for use during testing.
+
+Now tracked as CVE-2026-149407, the issue is rated 7.2 (High) in severity by CISA-ADP, and Important by Syncope. It is described as an improper isolation or compartmentalization vulnerability.
+
+“Apache Syncope includes the ConnId CMD connector bundle by default,” the flaw’s description said. “This bundle executes operating-system commands taken from the connector configuration. An administrator with entitlements to create or update connectors can have such a configuration tested without saving it, and so can execute arbitrary commands with the privileges of the Syncope Core process.”
+
+The flaw affects Syncope versions 3.0.0-M0 through 3.0.16, 4.0.0-M0 through 4.0.9, and 4.1.0-M0 through 4.1.4.
+
+In addition to updating to version 4.1.5 or 4.2.0, both released December 18, which do not include the offending bundle, the project said users should then check that the Connld CMD connector bundle JAR file is not in the configured bundles directory. If it is, they should remove it and restart all Syncope Core instances.
+
+Apache said it has taken the demo offline, and replaced credentials that may have been exposed.
+
+As well, it said, “We do not believe any ASF project’s source code or releases were affected. We have contacted the projects and parties who need to take action and will contact any others if that changes.”
+
+Not the only issue
+
+CVE-2026-149407 was just one of 24 vulnerabilities addressed in Syncope’s latest combined patch advisory, all designated by Syncope as either Important or Moderate in severity and all fixed in versions 4.1.5 and 4.2.0.
+
+However, the advisory warned that this isn’t simply a patch and forget scenario; administrators should review all 24 CVEs for additional post-upgrade actions. For example, CVE-2026-138704 describes a bug that allows unauthorized users to retrieve encrypted-schema secret keys and realm attribute values, so after the upgrade, administrators should rotate those keys and re-encrypt the values.
+
+### [Attorney General James Secures $1.2 Million from PowerSchool after 2024 Data Breach](https://databreaches.net/2026/12/31/attorney-general-james-secures-1-2-million-from-powerschool-after-2024-data-breach/)
+2026-12-31 · Databreaches.net
+Evidence: press · single source · excerpt only
+
+> For extensive prior coverage of the PowerSchool breach, search for “PowerSchool” on DataBreaches
+
+For extensive prior coverage of the PowerSchool breach, search for “PowerSchool” on DataBreaches.net. The following is a press release today from NY Attorney General Letitia James: December 31, 2026 NEW YORK – New York Attorney General Letitia James today secured $1.2 million from education technology company PowerSchool Group LLC (PowerSchool) for failing to appropriately protect...
+
+### [AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion](https://securityaffairs.com/206971/ai/ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html)
+2026-12-31 · Security Affairs · Anthropic
+Evidence: press · single source · full text
+
+> Reuters could not establish whether the same threat actor was behind both attacks
+
+Hackers targeted Google and Anthropic in attempts to steal valuable AI technology, but only Google’s breach resulted in data theft.
+
+Anthropic has confirmed that attackers tried to break into its systems around the same time as the Google Gemini breach. The attempt failed, preventing another major security incident.
+
+The company revealed it has detected and stopped attempts to breach its systems similar to those reported by Google, a person familiar with the matter told Reuters.
+
+“Anthropic (ANT.O), opens new tab detected and foiled attempts to break into its systems ‌similar to those disclosed by Google on Tuesday, a person familiar with the matter said on Wednesday, suggesting that the effort to steal sensitive AI-related data was broader than previously disclosed.” Reuters states. “Anthropic had no indication that anything was stolen and the company found no impact to source code, customer or employee data, models or model weights, the person said.”
+
+This suggests that the effort to steal sensitive AI-related data may have targeted more companies than previously known. Anthropic found no evidence that data had been stolen or that its source code, customer or employee data, AI models or model weights had been affected.
+
+Anthropic appears to have avoided damage, but the incident shows that major AI companies are becoming targets for attackers seeking valuable technology and data. Reuters could not establish whether the same threat actor was behind both attacks.
+
+CEO Dario Amodei didn’t try to spin this into a victory lap. He posted on X that Anthropic avoided getting compromised this week, then added the part most companies leave out: whether you resist an attack or fall victim to one often comes down to luck.
+
+Anthropic is making security its top priority in the new year—we’ve been reallocating some of our best capabilities staff to security over the last few months (as I wrote in We Must Pace the Frontier, Part 2) and have made a lot of progress already. We plan to increase this… https://t.co/dMSMBlkiAe
+
+— Dario Amodei (@DarioAmodei) December 30, 2026
+
+Amodei said Anthropic has spent months reallocating some of its best technical staff toward security and plans to push that further in January. He’s also calling for the whole AI industry to spend a lot more on security, even if that means slowing down model development, agreeing with critics who argue there’s no point having a technological lead if your intellectual property can just be stolen out from under you. He went a step further and said he supports legislation tying available computing power for AI research to actual security standards.
+
+On Tuesday, Google said that an attacker had stolen source code from two recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, on December 24 and 25. Experts described it as the first publicly reported theft of AI technology from a major Silicon Valley company.
+
+Google said it’s working with law enforcement to identify the attacker. The company also said it was already aware of other attempts to target unnamed AI companies. However, it did not respond to Reuters’ questions about the reported attacks against Anthropic.
+
+“Reuters could not establish whether the same actor was responsible for the intrusion at Google and ​the attempted break-in at Anthropic.” continues Reuters. “The advanced technologies being developed by AI firms in the US and elsewhere are prime espionage targets and AI companies around the world have responded ‌by boosting ⁠spending on security and counterintelligence, Reuters reported last month.”
+
+We should expect more attacks against major AI companies. Their models, source code, training methods and research represent valuable intellectual property and offer a competitive advantage worth billions.
+
+Nation-state groups and cybercriminals may try to steal these assets to develop competing models, gain access to advanced AI capabilities or support intelligence operations. As the AI race intensifies, stealing technology may become as important as developing it.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, newsletter)
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, Anthropic)
+
+### [Anthropic confirms failed cyberattacks amid Google AI breach](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/)
+2026-12-31 · Bleeping Computer · Anthropic
+Evidence: press · single source · full text
+
+> The attempted attacks come after Google disclosed a cybersecurity breach on Tuesday, in which a threat actor exploited a vulnerability involving an employee credential to access...
+
+Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models.
+
+The attempted breach was first reported by Reuters, citing a person familiar with the incident who said there was no evidence of theft or impact to Anthropic's source code, customer or employee data, AI models, or model weights.
+
+Following the report, Anthropic CEO Dario Amodei confirmed the attacks, warning that the AI industry needs to significantly increase its cybersecurity defenses, even if it comes at the expense of model development.
+
+"We have avoided being compromised by this week's attacks, but who resists an attack and who falls prey to one can involve a lot of luck, and we know that our security needs to get much, much stronger in the near future," Amodei posted on X.
+
+Amodei says Anthropic has been shifting some of its top AI capabilities staff to security over the past few months and plans to accelerate these efforts in January, making security its top priority in 2027.
+
+While Amodei believes democratic countries must maintain their lead over autocratic nations in AI development, he acknowledges that such an advantage is meaningless if intellectual property and AI models can be stolen.
+
+"I believe the right response is to greatly ramp up our investment in security, even if it slows down model development. The entire industry needs to do this in tandem: we must have a Race to the Top on security," said Amodei.
+
+The Anthropic CEO also backed legislation that ties the computing resources available for AI research and development to security milestones or standards, pushing companies to improve security across the industry.
+
+The attempted attacks come after Google disclosed a cybersecurity breach on Tuesday, in which a threat actor exploited a vulnerability involving an employee credential to access a cloud testing environment.
+
+During the attack, which occurred on December 24 and 25, the hacker stole code from two of Google's publicly available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon.
+
+Google also said it observed multiple attempts to access AI models, replicate them through distillation, or steal model code from Google and other AI companies, calling for greater collaboration and threat intelligence sharing across the industry.
+
+However, it remains unclear whether the same threat actor was behind the attacks targeting Google and Anthropic.
+
+While AI model distillation is a legitimate technique used to train AI models, threat actors abuse it by repeatedly querying more advanced AI models and using their responses to train their own at a fraction of the original development cost.
+
+In September, U.S. cybersecurity and intelligence agencies accused six Chinese AI companies of large-scale distillation attacks, extracting billions of tokens from AI models developed by Anthropic, OpenAI, Google, and xAI.
+
+In October, the OpenCode AI coding platform also suffered a security breach linked to a distillation attack that exposed users' API keys, leading to reports of unauthorized charges.
+
+The attacks come amid a surge in cyberattacks involving AI-powered offensive frameworks, such as ARTEX and Cairn, that automate vulnerability discovery, exploitation, and initial access.
+
+Recent AI-powered attacks have targeted the U.S. Department of Justice, semiconductor manufacturers, and technology companies.
+
+Neither Google nor Anthropic has disclosed whether AI-powered tools were used in the attacks targeting their systems.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Google confirms hackers stole Gemini 4 AI model code in breach
+
+Vodafone data breach exposes banking details of some UK customers
+
+Woolworths shuts down website, online shopping after new breach
+
+MetaMask says recent attack didn't affect wallet infrastructure
+
+Wyoming declares state of emergency after flood of cyberattacks
+
+### [Vail Resorts data breach exposed personal info of 8.9 million guests](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)
+2026-12-31 · Bleeping Computer
+Evidence: press · single source · full text
+
+> The attack was claimed by the data extortion group ‘Inception,’ which launched a large-scale hacking campaign in late November, targeting single sign-on (SSO) credentials of...
+
+Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data.
+
+Data breach alert and lookup service Have I Been Pwned (HIBP) analyzed the published data and found 8.9 million unique email addresses along with combinations of names, contact details, dates of birth, survey responses, Epic Pass purchases, and partial credit card details.
+
+According to the service, some guest records also contained estimated income ranges, while employee records included job titles and pay rates.
+
+Vail Resorts is one of the world’s largest ski resort operators, with 42 mountain resorts across the United States, Canada, Australia, and Switzerland, over 15 million annual visitors, and $2.84 billion in annual revenue.
+
+The Vail Daily news publication said that the company's Chief Information Officer (CIO), in an email to employees, said that an unauthorized party accessed a limited portion of its network as part of a broader campaign targeting dozens of firms.
+
+The company's security systems detected the unauthorized activity, prompting its teams to contain the incident and notify federal law enforcement.
+
+Vail Resorts said the breach did not affect critical systems or disrupt mountain or business operations.
+
+The attack was claimed by the data extortion group ‘Inception,’ which launched a large-scale hacking campaign in late November, targeting single sign-on (SSO) credentials of multiple global brands and firms.
+
+ReversingLabs identified an extensive phishing infrastructure linked to the operation that impersonated major entities such as McDonald’s, Nintendo, Reddit, and Anthropic.
+
+Inception added Vail Resorts to its leak site on December 2 and leaked the stolen data on December 6, two days after the set deadline expired.
+
+The threat group claimed to hold 270GB of data containing 120,000 employee records and 329,000 customer emails with engagement history, including nearly 1,800 password reset emails.
+
+HIBP downloaded and analyzed the data, confirming its connection to Vail Resorts and identifying 8.9 million unique email addresses. Of these, 22% were new and had not appeared in any previous data breaches.
+
+Vail Resorts has not published an announcement about the incident on its website as of writing.
+
+BleepingComputer has contacted the company for a comment, but we did not hear back by publication time.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Zoho confirms data breach after hackers compromise employee accounts
+
+Rogers warns of data breach impacting internet and TV customers
+
+KFC Japan warns of data breach affecting up to 17.45 million customers
+
+Casio says Yotpo breach exposed 1.35 million customer records
+
+Insurance giant Sompo warns of breach exposing 27.6 million records
+
+### [Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns](https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/)
+2026-12-31 · Palo Alto Unit 42 · Palo Alto Networks
+Evidence: first-party · single source · full text
+
+> Defenders can turn the blockchain into an immutable, real-time threat intelligence source by exploiting a core operational tradeoff made by attackers
+
+Executive Summary
+
+Over the past year, threat actors have accelerated the migration of command-and-control (C2) operations from conventional web hosting to public blockchain networks using smart contracts. C2 techniques such as EtherHiding leverage decentralized, immutable infrastructure across networks including Polygon, BNB Smart Chain (BSC) and Ethereum. This effectively eliminates conventional disruption vectors like domain seizures, autonomous system number (ASN) blocks or server takedowns.
+
+This report builds upon our previous research into the Aeternum botnet by walking through the threat hunting process for tracking, decompiling and mapping blockchain-based C2 infrastructure at scale.
+
+Defenders can turn the blockchain into an immutable, real-time threat intelligence source by exploiting a core operational tradeoff made by attackers. Reads using eth_call are free and invisible. However, infrastructure updates require signed, timestamped public transactions.
+
+Palo Alto Networks customers are better protected from the threats discussed above through the following products and services:
+
+Advanced WildFire
+
+Next-Generation Firewall with Advanced Threat Prevention subscription
+
+Advanced URL Filtering, Advanced DNS Security and Advanced IP Defense
+
+Cortex XDR and XSIAM
+
+Unit 42 Threat Intel Services are designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions.
+
+If you think you might have been compromised or have an urgent matter, contact the Unit 42 Incident Response team.
+
+Related Unit 42 Topics
+
+Blockchain, Ethereum, C2
+
+Understanding EtherHiding: Blockchain Vs. Conventional C2
+
+Conventional C2 operations rely heavily on centralized infrastructure, such as attacker-controlled web servers, domain names and IP addresses. While effective, this model presents significant operational vulnerabilities for threat actors.
+
+Defenders and security vendors can disrupt conventional C2 infrastructure through well-established intervention vectors, including:
+
+Domain name seizures
+
+IP/ASN blocking
+
+Border Gateway Protocol (BGP) route hijacking
+
+Coordinated server takedowns in collaboration with hosting providers
+
+Once a domain or IP address is blocklisted or taken offline, infected endpoints lose connection to the threat actor, effectively neutralizing the campaign.
+
+To bypass these disruption mechanisms, threat actors have increasingly adopted techniques like EtherHiding, migrating their command infrastructure directly onto public, decentralized blockchain networks such as Polygon, BSC and Ethereum. Instead of hosting a server to serve instructions, attackers deploy smart contracts, which are self-executing code stored on the blockchain that act as immutable, decentralized dead-drop resolvers.
+
+In a blockchain-based C2 model, malware on an infected host queries public remote procedure call (RPC) endpoints using standard JSON-RPC protocol requests (such as eth_call or eth_getStorageAt) to read data directly from smart contract storage. Each request targets a specific smart contract address. The immutable destination host serves as the blockchain equivalent of a fixed IP address and includes a function selector, which is a 4-byte command trigger that directs the contract to execute specific code logic or return data.
+
+Figure 1 below shows an example of this activity in the stream of web traffic. In this traffic, a POST request to a blockchain platform sends JSON-RPC-formatted data calling for a smart contract address and a function selector. The platform responds with JSON-RPC-formatted data containing the C2 information.
+
+This architecture fundamentally alters the defender-versus-attacker dynamic through the following characteristics:
+
+No attacker-owned infrastructure to seize: Because smart contracts reside across thousands of distributed blockchain validator nodes, there is no single server or domain host to take offline.
+
+Immutable code and data: Once deployed, smart contract code cannot be altered or removed by hosting providers or law enforcement.
+
+Gasless and unverifiable read operations: Interrogating a smart contract state via read-only calls requires no transaction fees (gas) and leaves no transaction trace on the blockchain, allowing thousands of bots to retrieve C2 commands simultaneously without generating on-chain gas costs.
+
+Blending into legitimate Web3 traffic: RPC queries generated by malware target legitimate, highly trafficked public blockchain gateways, making network-level blocking difficult without risking false positives for legitimate decentralized applications.
+
+However, this architecture introduces a second operational tradeoff for attackers. Gasless read operations are free and untraceable. However, publishing a new C2 address or changing configuration payload parameters requires the operator to issue a signed, gas-funded public transaction.
+
+This updates the smart contract state. These write transactions leave permanent, timestamped records tied to specific wallet addresses on the public ledger. By monitoring these state-changing transactions, threat hunters can turn the immutable blockchain ledger into a real-time source of threat intelligence.
+
+In-the-Wild Malware Campaigns Leveraging Blockchain C2
+
+Aeternum
+
+We published research on Aeternum in August 2026. This malware is a C++ botnet loader with its C2 infrastructure entirely on the Polygon blockchain. Characteristics of Aeternum include:
+
+C2 methods and function selector: It queries the getDomain() function via selector 0xb68d1809 directly on the public Polygon blockchain.
+
+Decentralized polling: Infected devices continuously poll public RPC endpoints for instructions, fully eliminating conventional centralized servers.
+
+On-chain smart contracts: Aeternum distributes instructions over 22 distinct smart contract addresses on the Polygon network to maintain high resilience. Primary contract addresses include:
+
+0x04E25a563f159308FC3E15fE9Ccc9D2CF623D0cc
+
+0x16dA95799CB8aB203f83e01AFC030B1217198Da4
+
+0x1D50703722729dD68e89D819F69eFc5Fb206bBe7
+
+0x27c7c36981c1ed5cFA2DCDb4B43C27A6BaF6bEa8
+
+0x4dcE7d4b1229F3705BDB70341484cF2EEE36432e
+
+Identified malware samples:
+
+Aeternum loader (Build.exe): A UPX-packed initial 32-bit PE coded in C++ is designed to establish persistent local presence and deobfuscate endpoint string configurations.
+
+SHA-256 hash: 5bfb25b8255b61e5ffdf6804451534bcfa9f1dfd225e6c8cdcefb5f50d846898
+
+Downloader payload (DotNetZip.dll): A malicious DLL is retrieved from GitHub and executed locally to exfiltrate victim metadata over hard-coded Telegram bot tokens.
+
+SHA-256 hash: 1505eda3da68e2ff9919b55a31018bd30a991236f041aee835f3bc4e430ce505
+
+Smargaft
+
+Smargaft is another botnet malware that also uses smart contracts to host its C2 infrastructure. Characteristics of Smargaft include:
+
+C2 methods and function selector: It queries the public BSC via a gasless, read-only eth_call using selector 0xd7ec3ad7 to read the stor1 state variable.
+
+Decentralized polling: Infected devices rotate through 14 hard-coded public BSC RPC endpoints (such as Ankr) using the latest block tag to pull real-time instructions, completely bypassing centralized DNS.
+
+On-chain smart contracts: This threat hosts its C2 infrastructure using the EtherHiding technique on the BSC. Primary contract addresses include:
+
+0xdf2208d4902aa1ec9a0957132ca86a4e1d40455b
+
+0xe77c6a0E10F2A469fb2afa667C99180E186233a8
+
+Identified malware profile:
+
+Initial access and propagation: It has worm-like propagation targeting known router and digital video recorder (DVR) edge vulnerabilities, including CVE-2013-5948 (ASUS), CVE-2020-8515 (DrayTek) and CVE-2021-41653.
+
+Host evasion and persistence: It executes an Interfere_proc function to mount virtual file systems over /proc/[PID] to blind system tools like netstat. It achieves persistence by recursively appending itself to system .sh scripts.
+
+ClearFake
+
+ClearFake is the nickname of a ClickFix campaign that uses the EtherHiding technique to store data for fake CAPTCHA/verification pages that distribute Windows or macOS malware. Characteristics of ClearFake include:
+
+C2 methods and function selector: It queries the BSC testnet via eth_call using selector 0x6d4ce63c (representing the get() function) to retrieve the active C2.
+
+Payload encryption: The inline JavaScript injected into compromised websites retrieves data and applies a static XOR key after decoding to complicate detection.
+
+On-chain smart contracts: This threat hosts C2 infrastructure on the BSC testnet using the following primary contract addresses:
+
+0xA1decFB75C8C0CA28C10517ce56B710baf727d2e
+
+0x46790e2Ac7F3CA5a7D1bfCe312d11E91d23383Ff
+
+0x68DcE15C1002a2689E19D33A3aE509DD1fEb11A5
+
+0xf4a32588b50a59a82fbA148d436081A48d80832A
+
+Identified malware samples:
+
+Delivery: It renders a fake Google reCAPTCHA overlay to trick users into copying and executing malicious commands via the Windows Run dialog.
+
+Simultaneous payload deployment: It delivers two stealthy stealers, SectopRAT and ACRStealer.
+
+Host evasion and execution: It implements isHeadless() and isLocalhost() sandbox checks. The Windows payload operates filelessly, using rundll32.exe to load a remote .camp DLL into memory and inject remote threads into browser processes.
+
+ErrTraffic
+
+ErrTraffic is the nickname for a malware distribution framework that uses ClickFix lures. Characteristics of the most recent version of ErrTraffic include:
+
+C2 methods and function selector: It queries public Polygon RPC endpoints via a gasless eth_call using selector 0x38bcdc1c (which translates to the getURL() function).
+
+Payload encryption: The inline JavaScript injected into compromised websites retrieves data and applies a static XOR key after decoding to evade static detection.
+
+On-chain smart contracts: ErrTraffic V3 operates its EtherHiding infrastructure on the Polygon network. It uses the same smart contract string hosting bytecode as the Aeternum botnet, confirming the same threat actor developed both tools. The threat actor is known as LenAI (not to be confused with generative AI tool LenAI). Primary contract addresses include:
+
+0x08207B087F61d7e95E441E15fd6d40BEfd6eD308
+
+0xcaf2c54e400437da717cf215181b170f65187abf (also owned by the Aeternum botnet operator)
+
+Identified malware samples:
+
+ErrTraffic V3 traffic distribution (TDS): This multi-platform TDS initially compromises targets by dropping a PHP backdoor into WordPress mu-plugin directories.
+
+ClickFix lure delivery: It deploys multilingual social engineering overlays (fake BSOD, Cloudflare or browser updates). It dynamically generates an XOR-encrypted PowerShell payload and forces it into the victim's clipboard.
+
+OpSec failure (backend API): The malware communicates with its backend API using a token derived from a hard-coded hexadecimal key (API_Q2_KEY_HEX), allowing defenders to easily decrypt the outgoing C2 traffic.
+
+On-Chain Investigation Process: A Manual Threat Hunting Walkthrough
+
+The previous sections described the characteristics of these campaigns. This section describes how we took them apart using only a packet capture, a block explorer, curl and a decompiler. Nothing here requires privileged access or a paid data feed. Every artifact we recover is public, permanent and readable by anyone with the contract address.
+
+We use the Aeternum contract 0xB6bC9e1D0b2fB96Ab7C47E04Cb0BE477410bC1f2 on Polygon as the primary worked example, and pivot to a ClearFake contract on BSC to cover the case where the on-chain payload is encrypted.
+
+The investigation proceeds in five steps:
+
+Recover the contract address and function selector from network traffic
+
+Read the contract's storage directly to obtain the live C2 value
+
+Decrypt the payload when the operator does not store it in plaintext
+
+Decompile the bytecode to recover the contract's function set and access control
+
+Trace the transaction history to identify the operator and their other assets
+
+Identifying and Parsing JSON-RPC Traffic
+
+The investigation begins with the sandbox capture. As previously shown in Figure 1, the implant retrieves its C2 server information using standard JSON-RPC, and the entire attack surface appears in a single HTTP POST request. Three fields in the HTTP POST from Figure 1 are request-relevant, which Table 1 below lists.
+
+Field
+
+Value
+
+What It Gives You
+
+Host
+
+rpc-mainnet.matic.quiknode[.]pro
+
+The chain. A public Polygon RPC provider, which is legitimate infrastructure shared with every wallet and decentralized application (dApp) on the network.
+
+method
+
+eth_call
+
+Call for data from an Ethereum-compatible blockchain address
+
+params[0].to
+
+0xb8fB2bfb182A172b29C365AD6CF743449975C418
+
+The smart contract address. This is the only C2 artifact present in the binary.
+
+params[0].data
+
+0xb68d1809
+
+The function selector. Four bytes, no arguments appended.
+
+Table 1. Key fields for retrieving C2 server information.
+
+The method field is eth_call, which tells us this is a read. It is gasless, it is never mined into a block and it produces no on-chain record of the infected host. A proxy log therefore shows a Web3 API call that is indistinguishable from benign traffic. There is no domain and no IP address to extract, which is why this technique evades conventional network indicators of compromise (IoC) extraction.
+
+Resolving the Selector
+
+A function selector is the first 4 bytes of the Keccak-256 hash of the function's canonical signature:
+
+keccak256("getDomain()")[:4] = b68d1809
+
+The mapping is one way, so recovering the name means looking it up in a rainbow table of known signatures. Querying 0xb68d1809 against 4byte.directory returns a single hit: getDomain() as Figure 2 notes.
+
+This is the highest-value pivot in the whole capture. A bare 4-byte selector with no arguments, resolving to a getter named getDomain(), tells us that the implant is reading a domain out of contract storage. 0xb68d1809 becomes a durable hunting signature in its own right, because every Aeternum sample queries it.
+
+Not every selector resolves. Searching for 0xb249cd2d — the method we later observe on every write transaction to this contract — returns nothing, because the 4-byte directory only contains signatures somebody has submitted.
+
+We recovered the C2 server domain in the decompilation step below.
+
+Decoding the Response
+
+The RPC response is 743 bytes of application binary interface (ABI)-encoded hex string containing 0x68747470733a2f2f656e7465722d7076657269662d636f64652e696e666f0000. Using a programming language designed for developing Ethereum smart contracts named Solidity, we recovered a dynamic string as three words noted in Table 2.
+
+Word
+
+Value
+
+Meaning
+
+[0]
+
+0x20
+
+Offset to the string data (32 bytes)
+
+[1]
+
+0x1e
+
+Length of the string (30 bytes)
+
+[2]
+
+68747470733a2f2f656e7465722d7076657269662d636f64652e696e666f0000
+
+The string data right-padded with trailing zeros in ABI encoding
+
+Table 2. Words, values and meanings recovered from the ABI-encoded hex string.
+
+Decoding the third word as ASCII text reveals the following information in Table 3.
+
+Hex Bytes
+
+ASCII Characters
+
+Resolved C2 URL (Defanged)
+
+68 74 74 70 73 3a 2f 2f
+
+https://
+
+hxxps[:]//enter-pverif-code[.]info
+
+65 6e 74 65 72 2d ... 6f
+
+enter-pverif-code.info
+
+Table 3. Decoded information from the last word in Table 2.
+
+That decodes to hxxps[:]//enter-pverif-code[.]info, which is the active C2 URL the implant received at capture time. Nothing is encrypted, and nothing is obfuscated. The operator's live configuration is sitting in public storage in plaintext.
+
+Directly Interrogating Storage Slots (eth_getStorageAt)
+
+Decoding the captured response tells us what the C2 domain was when the sandbox ran. Because storage is mutable and the operator rotates it, we need the value as of right now. We also want it without relying on the contract exposing a getter at all.
+
+Solidity assigns state variables to sequentially numbered storage slots at compile time, and those slots are world-readable via eth_getStorageAt regardless of the declared visibility. private is a source-level convention, not an access control.
+
+Reading slot 0 and slot 1 of the contract reveals the text noted in Figure 3.
+
+Both slots return data shown below in Figure 4.
+
+Slot 0 is left-padded with 12 zero bytes, which is how a 20-byte address is stored in a 32-byte word. The value is 0xcaf2c54e400437da717cf215181b170f65187abf, which is the admin wallet. This becomes the attribution pivot in the final step.
+
+Slot 1 is the C2 server. Decoding the ASCII gives hxxps[:]//enter-pverif-code[.]info.
+
+The trailing 0x3c is worth understanding, because it is a reliable tell. Solidity packs a string shorter than 32 bytes directly into its slot, storing the data in the high-order bytes and length * 2 in the lowest byte. Here 0x3c is 60, so the string is 30 bytes, exactly the length of hxxps[:]//enter-pverif-code[.]info. If the low byte had been odd, the string would have been 32 bytes or longer and the slot would instead hold length * 2 + 1, with the data living at keccak256(slot).
+
+Based on these results, two things are worth noting:
+
+This recovers the C2 server data without calling the contract. We never invoked getDomain(). Even if the operator removed the getter or gated it behind an authorization check, the value would still be readable, because storage is public at the protocol level.
+
+The storage layout is consistent across families. Across every contract we examined, slot 0 holds the admin address and slot 1 holds the C2 value. That consistency is itself a fingerprint. These contracts are template clones, and checking two slots is often enough to triage an unknown address.
+
+Reversing On-Chain Payload Encryption
+
+Not every operator stores the payload in plaintext. When examining a ClearFake contract on BSC, 0xc39eec4826baf31e61d4e1db9c897739c6327936, the transaction list shown in Figure 5 below contains eight records, seven of which call a method the explorer labels set.
+
+Examining one of the transaction details in Figure 6 reveals the encrypted input data payload.
+
+Some online transaction viewers display the input data with the method ID and subsequent 32-byte words as shown below:
+
+MethodID: 0x0399321e [0]: 0000000000000000000000000000000000000000000000000000000000000020 [1]: 000000000000000000000000000000000000000000000000000000000000005e [2]: b6d9ca9fb9c495917f52251ab1d9d78ab8d0cfcd3c4d2b19f0ddd69fb696ceca [3]: 63447846f1dfdb9caf8cccdb775b281aab9c9082b3d1dbce63192711bbd1d69b [4]: be8ec9843c18300cadc8cc99af9ad6d460427347b3d4918ba69294ce7b470000
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+MethodID: 0x0399321e
+
+[0]: 0000000000000000000000000000000000000000000000000000000000000020
+
+[1]: 000000000000000000000000000000000000000000000000000000000000005e
+
+[2]: b6d9ca9fb9c495917f52251ab1d9d78ab8d0cfcd3c4d2b19f0ddd69fb696ceca
+
+[3]: 63447846f1dfdb9caf8cccdb775b281aab9c9082b3d1dbce63192711bbd1d69b
+
+[4]: be8ec9843c18300cadc8cc99af9ad6d460427347b3d4918ba69294ce7b470000
+
+The ABI envelope is intact. The first 32-byte word at [0] is the offset. The second 32-byte word at [1] is the length of the data at 0x5e, which translates to 94 bytes. The remaining words at [2], [3] and [4] represent the remaining data: 94 bytes followed by 2 bytes of null-byte padding.
+
+This input data is structurally the same set call as Aeternum's updateDomain, only the payload differs. The hex-encoded values represent 94 bytes of encoded data.
+
+A note on triage: entropy will not settle this for you. At 94 bytes, a repeating-key XOR scores around 6 bits per byte, which sits inside the range you would expect from genuinely random data. Short samples are too small for entropy to separate weak obfuscation from real cryptography, and treating a high score as evidence of AES will send you down the wrong path.
+
+What does work is that XOR is linear:
+
+cipher = plain ⊕ key ⟹ key = cipher ⊕ plain
+
+If you can guess any run of plaintext (a crib), you recover the key bytes underneath it for free. C2 configuration blobs are excellent crib targets, because they almost always contain https://, .php, .exe or a delimiter.
+
+Dragging the crib https:// across the ciphertext and XORing at each offset, the first position produces a result that is not noise. We can see this from the XOR value below:
+
+ciphertext[0:8] b6 d9 ca 9f b9 c4 95 91 crib 68 74 74 70 73 3a 2f 2f "https://" XOR value de ad be ef ca fe ba be ← "deadbeefcafebabe"
+
+1
+
+2
+
+3
+
+ciphertext[0:8] b6 d9 ca 9f b9 c4 95 91
+
+crib 68 74 74 70 73 3a 2f 2f "https://"
+
+XOR value de ad be ef ca fe ba be ← "deadbeefcafebabe"
+
+Eight bytes of recovered keystream spelling two well-known hacker magic constants is not a coincidence. Extending the drag recovers the full 12-byte key:
+
+deadbeefcafebabe13374269
+
+Four stacked constants: deadbeef, cafebabe, 1337, 4269. Applying it to all 94 bytes reveals the following text shown below in Figure 7.
+
+The text shown above in Figure 7 represents three pipe-delimited URLs with no padding. This is why the length was 94 and not a multiple of a block size, another sign that this was never a block cipher. Table 4 below lists the URLs and their likely roles.
+
+URL
+
+Likely role
+
+hxxps[:]//legsotier[.]us/zip.php
+
+Archive/stage 1
+
+hxxps[:]//reservedljsu1[.]my/app.exe
+
+Executable payload
+
+hxxps[:]//reservedljsu1[.]my/dll.php
+
+DLL, likely sideloaded
+
+Table 4. URLs from the decoded configuration blob.
+
+Where a crib drag does not immediately land, the same linearity supports a column attack. For a candidate key length L, split the ciphertext into L columns containing every L-th byte. A column is solvable if some single byte decrypts all of it into the expected character set, and L is correct only when every column solves. That is 256 × L candidates rather than 256^L — for a 12-byte key, roughly 3,000 tests instead of 8 × 10^28.
+
+We also resolved the method here. The explorer labels 0x0399321e as set, but the signature is absent from 4byte.directory. Hashing candidate signatures against it identifies the function as set(bytes). Note the choice of the word bytes, not string, which is consistent with an operator who intended to store a binary blob rather than text.
+
+Ethereum Virtual Machine (EVM) Bytecode Decompilation and Function Fingerprinting
+
+The EVM is a core component of Ethereum, and it runs the code of smart contracts.
+
+In this case, the contract is unverified. There is no source and no ABI. Figure 8 below shows an example of a transaction record, where the only thing the explorer will give us is the creation transaction's input data. Everything about the contract's behavior has to come out of the bytecode.
+
+Enumerating the Dispatch Table
+
+We can recover the full external interface without any tooling. The Solidity compiler emits a dispatch table at the top of every contract, one comparison block per externally callable function. These functions are:
+
+DUP1 - duplicates the incoming selector
+
+PUSH4 <selector> - push this function's expected selector
+
+EQ - compare
+
+PUSH2 <destination> - push the address of the function body
+
+Every PUSH4 immediately followed by EQ is therefore a function the contract answers to, and walking those pairs enumerates the entire attack surface directly from bytes.
+
+One caveat that matters in practice. You have to walk instructions, not raw bytes. PUSH1–PUSH32 (0x60–0x7f) carry their operands inline, so a naive byte scan will match 0x14 (EQ) or a four-byte pattern that happens to sit inside a PUSH immediate and invent functions that do not exist. Decode the opcode stream and skip each PUSH's operand bytes.
+
+Decompiling
+
+For structure rather than just a function list, we used the Heimdall EVM toolkit, which performs symbolic execution against the runtime bytecode. Below, Figure 9 shows an example of a shell command using Heimdall to decompile an Aeternum smart contract.
+
+Heimdall needs the runtime bytecode returned by eth_getCode, not the creation bytecode shown in the deployment transaction. Given creation code, it will decompile only the constructor.
+
+The recovered contract skeleton from the output shown below in Figure 10 confirms the storage layout that we read directly in the previous step.
+
+This Solidity contract declares a reconstructed storage layout with a 32-byte value (URL or C2 information) as a public admin address.
+
+contract DecompiledContract { bytes32 store_a; address public admin; mapping(bytes32 => bytes32) storage_map_b; }
+
+1
+
+2
+
+3
+
+4
+
+5
+
+contract DecompiledContract {
+
+bytes32 store_a;
+
+address public admin;
+
+mapping(bytes32 => bytes32) storage_map_b;
+
+}
+
+Two functions matter: getDomain() (the read path) and an unnamed write function, Unresolved_b249cd2d (the update path). The getDomain() function resolves cleanly and returns the packed contents of store_a — this is what the implant calls to fetch its C2 domain. The Heimdall decompiler couldn't recover the write function's name, but the bytecode reveals the one check we care about:
+
+/// @custom:selector 0xb249cd2d /// @custom:signature Unresolved_b249cd2d(uint256 arg0) public view function Unresolved_b249cd2d(uint256 arg0) public view { ... require(address(msg.sender) == (address(admin / 0x01)), "You are not the admin"); ... }
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+/// @custom:selector 0xb249cd2d
+
+/// @custom:signature Unresolved_b249cd2d(uint256 arg0) public view
+
+function Unresolved_b249cd2d(uint256 arg0) public view {
+
+...
+
+require(address(msg.sender) == (address(admin / 0x01)), "You are not the admin");
+
+...
+
+}
+
+The decompiler could not name the function, but it recovered the thing we actually care about. The write is gated on msg.sender == admin, with the error string "You are not the admin" left in the bytecode. Only the wallet in slot 0 can rotate the C2 URL. That single requirement is what makes slot 0 an attribution primitive rather than just another address.
+
+Fingerprinting an unnamed selector
+
+The value for function selector 0xb249cd2d is absent from 4byte.directory, so we recovered the value by hypothesis and verification. Given a getter named getDomain() and a setter that takes a string, the obvious candidate is updateDomain(string). We compiled a stub using the Solidity compiler (solc) and asked for the hashes by using the following test file:
+
+// Test.sol // SPDX-License-Identifier: MIT pragma solidity ^0.8.30; contract Test { string public domain; function getDomain() public view returns (string memory) { return domain; } }
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+// Test.sol
+
+// SPDX-License-Identifier: MIT
+
+pragma solidity ^0.8.30;
+
+contract Test {
+
+string public domain;
+
+function getDomain() public view returns (string memory) {
+
+return domain;
+
+}
+
+This test file (Test.sol) returned the results shown below in Figure 11 when using solc.
+
+As Figure 11 above shows, getDomain() reproduces b68d1809 exactly, which validates the method. Applying the same procedure to the candidate setter confirms keccak256("updateDomain(string)")[:4] = b249cd2d.
+
+This guess-and-verify loop is the general technique for unnamed selectors. Propose a signature from the surrounding context, hash it, then compare. It costs seconds per candidate, and it is deterministic. Either the hash matches or the guess was wrong.
+
+Fingerprinting caveat: selectors are derived from names, so renaming getDomain() to fetchC2() produces an entirely different selector and evades any signature built on a single selector match. Generic selectors cut the other way.
+
+The ClearFake campaign's 0x6d4ce63c function selector converts to a plain get(), which thousands of benign contracts expose. Treat a single-selector match as a triage signal, not a verdict, and corroborate it with the storage layout and the deployer.
+
+Tracing Transactions and Operator Attribution
+
+Reads leave no trace, but every rotation the operator performs is a signed, permanently recorded transaction. This is the asymmetry that our entire investigation rests on. The property that prevents the C2 infrastructure from being taken down also produces a complete public audit log of its operation.
+
+The Contract's Write History
+
+The explorer view of the smart contract address 0xb6bc9e1d0b2fb96ab7c47e04cb0be477410bc1f2 shows 33 records. Two patterns are immediately visible:
+
+Every transaction calls the same method, 0xb249cd2d. This is the updateDomain(string) we identified above.
+
+Every transaction originates from the same wallet address at 0xcaf2c54e400437da717cf215181b170f65187abf, which matches the admin address we read out of slot 0.
+
+The two independent sources agree, which confirms the access-control model recovered from the bytecode is the one actually in use.
+
+Opening any single transaction gives the value that was written. For the transaction at block 91396668, we see the following input data:
+
+MethodID: 0xb249cd2d [0]: 0000000000000000000000000000000000000000000000000000000000000020 [1]: 000000000000000000000000000000000000000000000000000000000000001e [2]: 68747470733a2f2f656e7465722d7076657269662d636f64652e696e666f0000
+
+1
+
+2
+
+3
+
+4
+
+MethodID: 0xb249cd2d
+
+[0]: 0000000000000000000000000000000000000000000000000000000000000020
+
+[1]: 000000000000000000000000000000000000000000000000000000000000001e
+
+[2]: 68747470733a2f2f656e7465722d7076657269662d636f64652e696e666f0000
+
+Slot 0 is the offset of 0x20, and slot 1 is the offset at 0x1e, which is 30 bytes. The hex values in slot 2 decode to the URL for
+
+hxxps[:]//enter-pverif-code[.]info. This is the same value that we read from slot 1(store_a) directly. The calldata and the storage slot agree, which closes the loop between the write path and the read path.
+
+Iterating over the transaction list reconstructs the full rotation history. One Aeternum contract's event log yields five rotations in seven days, as Table 5 below shows.
+
+Transaction Block ID
+
+Overwritten Value → New Value
+
+76139034
+
+176.46.158[.]52 → hxxps[:]//127.0.0[.]1:7101
+
+76139527
+
+hxxps[:]//127.0.0[.]1:7101 → fe7ddc88…490ab
+
+76167390
+
+fe7ddc88…490ab → a8edfb3b…174c7
+
+76201175
+
+a8edfb3b…174c7 → 176.46.158[.]52
+
+76281304
+
+176.46.158[.]52 → 31.172.80[.]212
+
+Table 5. Seven days of rotation history from the Aeternum smart contract.
+
+This rotation history reveals three observations
+
+The first two rotations are 18 minutes apart. That cadence is a human at a keyboard, not a scheduled job. This is most likely a mistake being corrected.
+
+176.46.158[.]52 is rotated away and later returns. Infrastructure reuse across a rotation cycle indicates a single operator managing a small pool, rather than a resold or shared kit.
+
+hxxps[:]//127.0.0[.]1:7101 is loopback. It cannot serve any victim. Either a staging value pushed to production by accident, or a deliberate kill-switch to park the implants. Either way, it is an operational error, permanently recorded and still readable months later.
+
+Pivoting to the operator
+
+Loading the admin wallet address 0xcaf2c54e400437da717cf215181b170f65187abf in the explorer changes the scope of the investigation considerably. When we checked, the address carried 950 records and 699 outbound transactions. It is already flagged by the explorer as a hack address and tagged as a MetaMask Swap user.
+
+Sorting its history by method reveals a detail that the contract-level view cannot show. Included in the 0xb249cd2d rotation calls are transactions using a different method of 0x60806040, and contract-creation transactions (e.g., the deployment at block 87969408 that created the smart contract at 0xc5067045dc31d0b51d1fd49a0487f1c38fa0df84).
+
+Those creations are the campaign. Each one is another contract the same operator deployed, and each can be run back through the same process: read slot 1 for its live C2 URL, read slot 0 to confirm the admin, diff its bytecode against a known sample.
+
+This is also where the malware families connect. The same wallet owns 0xcaf2c54e400437da717cf215181b170f65187abf-controlled infrastructure appearing in ErrTraffic V3 activity, and ErrTraffic reuses the identical string-hosting contract bytecode as Aeternum. Shared operator plus shared contract template is a considerably stronger attribution claim than either signal alone, and it is what links the two tool sets to the actor tracked as LenAI.
+
+Querying Blockchain C2 Data Programmatically
+
+The same pivots that we did manually are available through the Etherscan API V2. This uses one unified endpoint with a numeric chain ID (for example, 137 for Polygon), so a single key works across Polygon, BSC and Ethereum. Table 6 shows examples of Etherscan API calls.
+
+Goal
+
+API Call
+
+Current C2 URL value
+
+module=proxy&action=eth_getStorageAt&address=<CONTRACT>&position=0x1&tag=latest
+
+What the malware reads
+
+module=proxy&action=eth_call&to=<CONTRACT>&data=<SELECTOR>&tag=latest
+
+Deployer and deploy block
+
+module=contract&action=getcontractcreation&contractaddresses=<CONTRACT>
+
+Full rotation history
+
+module=account&action=txlist&address=<CONTRACT>&startblock=0&endblock=99999999&sort=asc
+
+Table 6. Examples of Etherscan V2 API calls.
+
+One practical constraint is that the free tier for Etherscan API is limited to three requests per second, so these queries must be issued sequentially when sweeping a list of contracts.
+
+What the Investigation Walkthrough Recovers
+
+Starting from a single packet capture with no domain and no IP address in it, the five steps above produce the results shown below in Table 7.
+
+Step
+
+Output
+
+JSON-RPC parsing
+
+Chain, contract address, function selector, C2 at capture time
+
+Storage interrogation
+
+Live C2 value and admin wallet, without calling the contract
+
+Payload decryption
+
+Plaintext URLs from an encrypted set(bytes) blob
+
+Decompilation
+
+Full function set, storage layout and the admin-only write gate
+
+Transaction tracing
+
+Complete rotation timeline, operator wallet and sibling contracts
+
+Table 7. Results of the Investigation walkthrough.
+
+Each of these steps is manual, and each of them is repeatable by anyone with the contract address. The technique that removes the takedown lever from defenders also hands them a permanent, timestamped, public record of the campaign in exchange that does not expire.
+
+Conclusion
+
+The adoption of smart contract-based C2 operations represents a paradigm shift in threat actor infrastructure. By embedding C2 dead-drops within public blockchains like Polygon and BSC, cybercriminals effectively bypass conventional network defenses, domain seizures and provider takedowns.
+
+However, this architectural shift creates a critical operational vulnerability. While gasless reads are free and untraceable, infrastructure updates demand signed, timestamped public transactions on an immutable ledger. This tradeoff seems to be worth the risk for the attackers using this method, even if defenders can audit every C2 rotation, read live payloads directly from storage and trace operator wallets across campaigns.
+
+As demonstrated in this report, defenders can leverage standard Web3 tools to turn the blockchain into a permanent, real-time threat intelligence repository. These tools include:
+
+JSON-RPC interrogation
+
+Storage slot analysis
+
+XOR crib dragging
+
+Bytecode decompilation
+
+Transaction tracing
+
+By tracking state-changing transactions and contract templates, security researchers can maintain continuous visibility over active C2 channels, uncover operator wallet networks and attribute decentralized malware campaigns across the Web3 ecosystem.
+
+Palo Alto Networks customers are better protected from the threats discussed above through the following products and services:
+
+The Advanced WildFire machine-learning models and analysis techniques have been reviewed and updated in light of the indicators shared in this research.
+
+Next-Generation Firewall with the Advanced Threat Prevention security subscription can help block the attacks with best practices via the following Threat Prevention signatures: 87176, 87177, 87178, 87156, 87116.
+
+Advanced URL Filtering, Advanced DNS Security and Advanced IP Defense identify known domains and URLs associated with this activity as malicious.
+
+Cortex XDR and XSIAM are designed to help to prevent the threats described in this article, by employing the Malware Prevention Engine. This approach combines several layers of protection, including Advanced WildFire, Behavioral Threat Protection and the Local Analysis module, to prevent both known and unknown malware from causing harm to endpoints.
+
+Unit 42 Threat Intel Services are designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions.
+
+If you think you may have been compromised or have an urgent matter, get in touch with the Unit 42 Incident Response team or call:
+
+North America: Toll Free: +1 (866) 486-4842 (866.4.UNIT42)
+
+UK: +44.20.3743.3660
+
+Europe and Middle East: +31.20.299.3130
+
+Asia: +65.6983.8730
+
+Japan: +81.50.1790.0200
+
+Australia: +61.2.4062.7950
+
+India: 000 800 050 45107
+
+South Korea: +82.080.467.8774
+
+Palo Alto Networks has shared these findings with our fellow Cyber Threat Alliance (CTA) members. CTA members use this intelligence to rapidly deploy protections to their customers and to systematically disrupt malicious cyber actors. Learn more about the Cyber Threat Alliance.
+
+Indicators of Compromise
+
+Table 8 lists the indicators for Aeternum activity.
+
+Type
+
+Value
+
+Description
+
+SHA-256 hash
+
+5bfb25b8255b61e5ffdf6804451534bcfa9f1dfd225e6c8cdcefb5f50d846898
+
+Aeternum C++ loader executable (Build.exe)
+
+SHA-256 hash
+
+1505eda3da68e2ff9919b55a31018bd30a991236f041aee835f3bc4e430ce505
+
+Malicious downloaded DotNetZip.dll
+
+Filename
+
+Build.exe
+
+Aeternum initial loader
+
+Filename
+
+DotNetZip.dll
+
+Malicious payload executed by the loader
+
+Filename
+
+putty.exe
+
+Benign file downloaded for testing/staging
+
+Domain
+
+api.telegram[.]org
+
+Telegram API endpoint for exfiltration/C2
+
+Repository
+
+hxxps[:]//github[.]com/lencod/
+
+Repository hosting malicious file artifacts
+
+Repository
+
+hxxps[:]//github[.]com/Mash3Do/
+
+Repository hosting malicious file artifacts
+
+Contract Address
+
+0x04E25a563f159308FC3E15fE9Ccc9D2CF623D0cc
+
+Aeternum Polygon smart contract address
+
+Contract Address
+
+0x16dA95799CB8aB203f83e01AFC030B1217198Da4
+
+Aeternum Polygon smart contract address
+
+Contract Address
+
+0x1D50703722729dD68e89D819F69eFc5Fb206bBe7
+
+Aeternum Polygon smart contract address
+
+Contract Address
+
+0x27c7c36981c1ed5cFA2DCDb4B43C27A6BaF6bEa8
+
+Aeternum Polygon smart contract address
+
+Contract Address
+
+0x4dcE7d4b1229F3705BDB70341484cF2EEE36432e
+
+Aeternum Polygon smart contract address
+
+Contract Address
+
+0xb8fB2bfb182A172b29C365AD6CF743449975C418
+
+Aeternum Polygon smart contract address
+
+Contract Address
+
+0xB6bC9e1D0b2fB96Ab7C47E04Cb0BE477410bC1f2
+
+Aeternum Polygon smart contract address
+
+RPC Endpoint
+
+hxxps[:]//polygon.rpc.hypersync[.]xyz/
+
+Polygon RPC endpoint
+
+RPC Endpoint
+
+hxxps[:]//public.stackup[.]sh/api/v1/node/polygon-mainnet
+
+Polygon RPC endpoint
+
+Table 8. Indicators for Aeternum activity.
+
+Table 9 lists the indicators for Smargaft activity.
+
+Type
+
+Value
+
+Description
+
+Function Selector
+
+0xd7ec3ad7
+
+stor1 read function selector
+
+Contract Address
+
+0xdf2208d4902aa1ec9a0957132ca86a4e1d40455b
+
+BSC smart contract address
+
+Contract Address
+
+0xe77c6a0E10F2A469fb2afa667C99180E186233a8
+
+BSC smart contract address
+
+Table 9. Indicators for Smargaft activity.
+
+Table 10 lists the indicators for ClearFake activity.
+
+Type
+
+Value
+
+Description
+
+Function Selector
+
+0x6d4ce63c
+
+get() function selector
+
+Function Selector
+
+0x0399321e
+
+set(bytes) function selector
+
+Contract Address
+
+0xA1decFB75C8C0CA28C10517ce56B710baf727d2e
+
+BSC testnet smart contract address
+
+Contract Address
+
+0x46790e2Ac7F3CA5a7D1bfCe312d11E91d23383Ff
+
+BSC testnet smart contract address
+
+Contract Address
+
+0x68DcE15C1002a2689E19D33A3aE509DD1fEb11A5
+
+BSC testnet smart contract address
+
+Contract Address
+
+0xf4a32588b50a59a82fbA148d436081A48d80832A
+
+BSC testnet smart contract address
+
+Contract Address
+
+0xc39eec4826baf31e61d4e1db9c897739c6327936
+
+BSC smart contract address
+
+C2 URL
+
+hxxps[:]//legsotier[.]us/zip[.]php
+
+Archive/stage 1 URL
+
+C2 URL
+
+hxxps[:]//reservedljsu1[.]my/app[.]exe
+
+Executable payload URL
+
+C2 URL
+
+hxxps[:]//reservedljsu1[.]my/dll[.]php
+
+DLL payload URL
+
+XOR Key
+
+deadbeefcafebabe13374269
+
+XOR keystream for payload decryption
+
+Table 10. Indicators for ClearFake activity.
+
+Table 11 lists the indicators for ErrTraffic.
+
+Type
+
+Value
+
+Description
+
+Function Selector
+
+0x38bcdc1c
+
+getURL() function selector
+
+Contract Address
+
+0x08207B087F61d7e95E441E15fd6d40BEfd6eD308
+
+Polygon smart contract address
+
+Contract Address
+
+0xcaf2c54e400437da717cf215181b170f65187abf
+
+Polygon smart contract address (owned by Aeternum operator)
+
+Table 11. Indicators for ErrTraffic activity.
+
+Table 12 lists the shared blockchain and campaign indicators.
+
+Type
+
+Value
+
+Description
+
+Function Selector
+
+0xb68d1809
+
+getDomain() function selector
+
+Function Selector
+
+0xb249cd2d
+
+updateDomain() function selector
+
+Operator Address
+
+0xcaf2c54e400437da717cf215181b170f65187abf
+
+LenAI's primary smart contract address/admin wallet
+
+Contract Address
+
+0xc5067045dc31d0b51d1fd49a0487f1c38fa0df84
+
+Smart contract address created by LenAI wallet
+
+C2 Domain
+
+hxxps[:]//cdnjsdelivr[.]beer/
+
+C2 domain pushed via updateDomain
+
+C2 Domain
+
+hxxps[:]//enter-pverif-code[.]info
+
+C2 domain retrieved from Polygon contract storage
+
+IP Address
+
+31.172.80.212
+
+Resolved C2 IP address from contract storage
+
+IP Address
+
+176.46.158.52
+
+C2 IP address from contract write history
+
+XOR Key
+
+helo1
+
+XOR key for C2
+
+XOR Key
+
+$m7*rYpry3
+
+XOR key for domain decryption
+
+Table 12. Shared blockchain and campaign indicators.
+
+Additional Resources
+
+Aeternum Loader: When your C2 lives forever - Ctrl-Alt-Intel
+
+The Permanent Threat: Analyzing Aeternum's Blockchain-Based C2 – Unit 42, Palo Alto Networks
+
+Smargaft harnesses EtherHiding for stealthy C2 hosting – APNIC Blog
+
+Smart Contracts for C&C: How ClearFake Hid in Plain Sight on BSC Testnet – Trend Micro
+
+DPRK Adopts EtherHiding: Nation-State Malware Hiding on Blockchains – Google Cloud Threat Intelligence
+
+Err-Hiding and Seek: How ErrTraffic v3 Leverages EtherHiding in ClickFix Campaign – LevelBlue SpiderLabs Blog
+
+Worked Examples – MIT Teaching + Learning Lab
+
+Ethereum Signature Database (0xb68d1809) – 4byte.directory (dynamic database query page)
+
+About | Solidity Programming Language – Solidity
+
+Introduction to the Ethereum Virtual Machine (EVM) – Medium (unconfirmed exact page title; inferred from URL slug)
+
+Jon-Becker/heimdall-rs – GitHub
+
+Polygon Transaction 0xb4982f37... – PolygonScan (dynamic block explorer transaction page)
+
+Etherscan API V2: Multichain – Etherscan Information Center
+
+### [Zoho confirms data breach after hackers compromise employee accounts](https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/)
+2026-12-31 · Bleeping Computer
+Evidence: press · 2 sources · full text
+
+> Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack
+
+Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.
+
+The attacker leveraged their access to one of the accounts to reach an internal system hosting Zoho's records of customer interactions.
+
+The enterprise software vendor said it blocked access to the attackers upon detecting the compromise; however, the following details may have been exposed:
+
+Names, job titles, email addresses, and phone numbers
+
+Company names and addresses
+
+Subscription and renewal details, invoices, payments, and contracts
+
+Records of interactions with Zoho’s sales and support teams
+
+Zoho underlined that business data stored in its applications, customer login credentials, password hashes, authentication tokens, payment card numbers, and bank account numbers were not compromised.
+
+Zoho Corporation is a multinational technology firm founded in 1996 that specializes in cloud-based business software and productivity tools.
+
+Its most notable offerings include Zoho CRM, Zoho Mail, Zoho Workplace, Zoho Books, Zoho Desk, Zoho One, and ManageEngine.
+
+The company warned users that attackers could leverage the stolen information to impersonate Zoho, colleagues, or suppliers in targeted phishing or payment fraud attempts.
+
+Communications that request payments or sensitive information and contain genuine invoicing or subscription details should be verified with the relevant third parties before taking any action.
+
+Zoho reminds users that it will never ask for their password, one-time code, or backup code over email or phone; ask them to pay in cryptocurrency or gift cards; or approve sign-ins not initiated by them.
+
+Zoho says it secured the compromised employee accounts, revoked the unauthorized access, and is currently investigating its environment for additional suspicious activity.
+
+The company did not specify how many customers were affected by the intrusion, but said it would notify them directly.
+
+Data protection agencies are also being notified of the incident, the company said.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Vail Resorts data breach exposed personal info of 8.9 million guests
+
+Japan suspends some online services after My Number Portal breach
+
+Rogers warns of data breach impacting internet and TV customers
+
+KFC Japan warns of data breach affecting up to 17.45 million customers
+
+Casio says Yotpo breach exposed 1.35 million customer records
+
+### [ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals](https://databreaches.net/2026/12/31/artex-cyberattack-disrupts-it-systems-at-28-orlando-health-hospitals/)
+2026-12-31 · Databreaches.net
+Evidence: press · single source · excerpt only
+
+> Deeba Ahmed reports: Orlando Health is working towards restoring hospital IT systems after suffering a cyberattack involving ARTEX, an AI-enabled hacking tool
+
+Deeba Ahmed reports: Orlando Health is working towards restoring hospital IT systems after suffering a cyberattack involving ARTEX, an AI-enabled hacking tool. It is one of Florida’s major healthcare providers operating 28 hospitals across Florida, Alabama and Puerto Rico. Orlando Health took select IT systems offline on December 20, 2026, to protect patients and staff...
+
+### [Attackers May Find a Way In Before They Choose a Target](https://blog.checkpoint.com/exposure-management/how-attackers-choose-their-targets-check-point/)
+2026-12-31 · Check Point Blog · Check Point
+Evidence: first-party · single source · full text
+
+> Some attackers choose the organization first
+
+An organization can become a target before an attacker knows its name.
+
+Whether it’s an exposed service appears that in a scan, a stolen credential that opens an account or another way in. The attacker investigates what sits behind that opening and decides whether it is worth pursuing.
+
+For security teams, the same opportunity may still be an unassigned finding, a credential awaiting investigation, or a change scheduled for the next maintenance window.
+
+That difference in timing is central to The Hacker’s Playbook: How Attackers Choose Their Targets. The Check Point Exposure Management report examines how attackers evaluate organizations, select entry points, and connect exposures into routes toward valuable systems and data.
+
+Some attackers choose the organization first. Others find an opening and discover a reason to stay. In both cases, security teams can influence the outcome by making the available route harder to use.
+
+Key Takeaways
+
+Accessibility can drive target selection. An exposed service or compromised identity can attract attention before an attacker evaluates the organization.
+
+Value extends beyond stolen data. Operational pressure, privileged access, and the ability to sell a foothold can all make an opportunity attractive.
+
+Severity does not establish a usable attack path. Reachability, exploitability, permissions, and effective controls influence what an attacker can achieve.
+
+A lower-priority asset can lead somewhere critical. Separate weaknesses can combine into a route toward sensitive systems.
+
+Safe remediation changes the opportunity. Validating priorities, applying an appropriate response, and confirming the result can interrupt that route.
+
+An Easy Opening Can Become a Valuable Target
+
+Attackers do not always need a detailed plan for monetizing access before obtaining it.
+
+A foothold can be investigated, expanded, sold to another group, or used to support data theft and extortion. The initial decision can be whether access is affordable and reliable enough to acquire.
+
+The report describes three factors that shape that calculation:
+
+Potential value: Sensitive records, intellectual property, privileged identities, and access to critical systems.
+
+Business pressure: Dependence on continuous operations and the financial, legal, or reputational consequences of disruption.
+
+Organizational complexity: Distributed infrastructure, legacy systems, external providers, and fragmented ownership that can complicate response.
+
+These factors can reinforce each other. An organization may hold valuable data while struggling to assign ownership of an exposed system. The same complexity that makes a finding difficult to resolve can give an attacker more time to investigate it.
+
+Figure 1. The analyzed environments contained unresolved vulnerabilities beyond those already observed in active exploitation.
+
+This finding does not establish that every affected environment was immediately exploitable. It does show why waiting for evidence of widespread exploitation leaves part of the exposure picture unaddressed.
+
+Attackers Have More Than One Way to Begin
+
+A software vulnerability is one possible opening. An exposed identity or trusted connection may offer another.
+
+The report identifies five areas attackers can evaluate: exposed services and software weaknesses, compromised identities, phishing, publicly exposed information, and external or trusted access.
+
+These opportunities can intersect. A public configuration file may reveal a username. A stolen token may provide access to a cloud service. A supplier connection may reach systems unavailable directly from the internet.
+
+That makes the surrounding conditions important. Attackers consider whether an opening is reachable, reliable, reusable, and likely to avoid security controls. They also assess the time and specialist effort required.
+
+A severe vulnerability with difficult prerequisites may demand more work than a usable credential. A reliable technique connected to a valuable system can be attractive even when another finding carries a higher severity score.
+
+The priority becomes clearer when security teams evaluate the opportunity in its environment.
+
+Figure 2. Validation changed which analyzed alerts warranted urgent attention.
+
+Existing protections belong in that assessment. Multifactor authentication, segmentation, endpoint protection, and application firewalls can interrupt techniques or force an attacker to find another route. Teams need evidence that the relevant protection applies and operates effectively before relying on it.
+
+The First Compromised Asset May Be a Stepping Stone
+
+An initial foothold changes what the attacker can see.
+
+Connected applications, stored credentials, cloud resources, permissions, and trust relationships can reveal the next step. A weakness that appeared limited in isolation can become useful because of what it connects to.
+
+This is the distinction between an attack chain and an attack path. The chain describes stages of an intrusion, from reconnaissance and delivery through exploitation and the attacker’s objective. The path identifies the route available through a particular environment.
+
+Consider an account with access to an application that holds credentials for another service. Excessive permissions on that service could then bring sensitive information within reach. Each condition may appear in a different system’s findings, while together they support one route.
+
+Asset criticality helps identify the destination, but it cannot explain the entire journey.
+
+Figure 3. Critical assets represented a small share of this environment, but connected assets could provide routes toward them.
+
+The implication is that an asset’s priority also depends on where it can lead. A system outside the critical category may still deserve urgent attention if it provides a practical route to one.
+
+AI Compresses the Time Between Decisions
+
+AI and automation can accelerate the work surrounding target selection and intrusion: gathering information, evaluating techniques, testing opportunities, and analyzing the environment after access is obtained.
+
+The attacker can assess more potential openings without committing the same manual effort to each one.
+
+That does not remove technical constraints. Permissions, reachability, exploit reliability, and effective controls still influence success. It does increase the pressure on processes that leave findings waiting for investigation, ownership, or approval.
+
+A faster discovery process alone cannot close that gap. The evidence needs to support a decision, and the decision needs a workable route to action.
+
+Safe Remediation Changes What the Attacker Can Do Next
+
+The report describes the Exposure Gap as the distance between visibility, prioritization, and safe remediation.
+
+Visibility establishes what exists and what may be exposed. Prioritization identifies which conditions create credible routes to business impact. Safe remediation changes those conditions and confirms that the response worked.
+
+Each stage depends on the others. An incomplete asset picture can hide a connection. An unexplained priority can stall approval. A deployed change can leave the exposure unresolved if it misses part of the affected environment.
+
+The response should fit the route:
+
+Patch or harden an exposed system.
+
+Revoke compromised credentials, tokens, or unnecessary access.
+
+Restrict a trust relationship that enables onward movement.
+
+Apply an appropriate virtual patch or compensating control while a permanent fix proceeds.
+
+Verify the outcome and continue tracking unresolved work.
+
+Figure 4. The report highlights the time to action and completion of recommended remediations.
+
+These results show why the discussion needs to extend through execution. A finding changes the attacker’s options when an effective response follows.
+
+Break the Path Before Attackers Reach Their Target
+
+Organizations cannot control every reason an attacker might take an interest. They can reduce the openings that reward that interest.
+
+Securing a service, disabling compromised access, or restricting an excessive permission can interrupt a route toward valuable assets. Even when an attacker remains committed, those changes can constrain movement and reduce potential impact.
+
+Check Point Exposure Management connects threat intelligence, asset and identity context, vulnerabilities, and existing security controls to help teams prioritize relevant exposures, validate exploitability, and coordinate safe remediation. That continuity helps carry an external warning or internal finding through to action.
+
+Read The Hacker’s Playbook: How Attackers Choose Their Targets for the full breakdown of attacker decisions and opportunities to interrupt them.
+
+Schedule a demo to see how Check Point Exposure Management turns threat intelligence into prioritized action.
 
 ### [Fake Invoices, Real Heists: The Hidden Danger of AI Billing Alerts](https://blog.knowbe4.com/fake-ai-billing-alerts-stolen-api-keys)
 2026-12-31 · KnowBe4 Blog
@@ -909,7 +2389,7 @@ Sweet Security: Proactive runtime security for cloud and AI
 
 ### [Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html)
 2026-12-31 · The Hacker News
-Evidence: press · single source · full text
+Evidence: press · 2 sources · full text
 
 > Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to "copy information from the system where we keep our...
 
@@ -1511,7 +2991,7 @@ FrenchBreaches reports: Health data, home addresses, Social Security numbers and
 
 ### [Apache Software Foundation discloses breach, resets credentials](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/)
 2026-12-30 · Bleeping Computer · ESET
-Evidence: press · single source · full text
+Evidence: press · 2 sources · full text
 
 > The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident
 
@@ -3037,62 +4517,6 @@ Plant decoys (honeypots and honeytokens).
 
 Agents eagerly try any promising credentials and services they find, so decoy-based detection works very well against them.
 
-### [Google confirms hackers stole Gemini 4 AI model code in breach](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/)
-2026-12-29 · Bleeping Computer
-Evidence: press · 2 sources · full text
-
-> The attacker exploited a vulnerability involving an employee credential to breach a standalone cloud testing environment, stealing code from two publicly available AI models,...
-
-Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models.
-
-In a Form 8-K filing with the U.S. Securities and Exchange Commission (SEC) on Tuesday, Google's parent company, Alphabet, said the cyberattack occurred on December 24 and 25.
-
-The attacker exploited a vulnerability involving an employee credential to breach a standalone cloud testing environment, stealing code from two publicly available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon.
-
-Google's security teams have since blocked the attacker's access to the environment.
-
-"There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data," read the SEC filing.
-
-"Google has seen no indication that the perpetrator accessed its other models – including its unreleased, next-generation offerings, and its products and operations continue to operate normally."
-
-Google says its products and operations continue to function normally, and the company is working with law enforcement to investigate the breach and identify the attacker.
-
-Google did not disclose details about the exploited vulnerability or how much AI model code was stolen in the attack.
-
-In a blog post, Google said it has observed multiple attempts to gain access to AI models, replicate them through distillation, or steal their code from Google and other AI companies.
-
-The company says it is blocking these campaigns through automated detection, anti-distillation sampling, rapid account enforcement, and security controls implemented as part of its Secure AI Framework (SAIF).
-
-Google also stressed the need for AI companies to work together to defend against these attacks, including sharing threat intelligence.
-
-The breach comes amid a surge in cyberattacks in the final months of 2026 involving AI-powered offensive frameworks, such as ARTEX and Cairn, that automate vulnerability discovery, exploitation, and initial access.
-
-Earlier this month, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) warned that threat actors were using these tools to target government agencies and critical infrastructure organizations.
-
-Recent AI-powered attacks have also targeted the U.S. Department of Justice, semiconductor manufacturers, and technology companies.
-
-However, Google has not disclosed whether AI-powered tools were used in the attack.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-FTC seeks $1 billion Google settlement over children’s Gemini privacy
-
-Mistral AI discloses breach, asks users to rotate credentials
-
-Game marketplace itch.io discloses data breach affecting early users
-
-Nestlé data breach exposed information of 1 million accounts
-
-HashiCorp confirms Terraform cloud breach, suspends services
-
 ### [LevelBlue Wrapped 2026: The Year Attackers Stopped Breaking In and Started Logging In](https://www.levelblue.com/blogs/levelblue-blog/levelblue-wrapped-2026-the-year-attackers-stopped-breaking-in-and-started-logging-in)
 2026-12-29 · LevelBlue Blog · SentinelOne
 Evidence: first-party · single source · full text
@@ -3362,76 +4786,6 @@ Evidence: press · single source · excerpt only
 > Wynna Wong reports: Hong Kong health authorities are investigating a data breach at Matilda International Hospital involving a system maintained by a third-party service...
 
 Wynna Wong reports: Hong Kong health authorities are investigating a data breach at Matilda International Hospital involving a system maintained by a third-party service provider as patients’ personal details and information about their spouses may have been compromised. The Department of Health said on Tuesday that it received a report from the private hospital the...
-
-### [Action for AIDS Singapore warns of data breach; Test results, sexual history offered for sale online](https://databreaches.net/2026/12/29/action-for-aids-singapore-warns-of-data-breach-test-results-sexual-history-offered-for-sale-online/)
-2026-12-29 · Databreaches.net
-Evidence: press · single source · excerpt only
-
-> Daniel Lai and Aqil Hamzah report: The personal data of Action for AIDS Singapore’s (AfA Singapore) clients may have been compromised in a data breach
-
-Daniel Lai and Aqil Hamzah report: The personal data of Action for AIDS Singapore’s (AfA Singapore) clients may have been compromised in a data breach. In a statement on Dec 29, the organisation – which is dedicated to fighting HIV infection and AIDS in Singapore – said it received an anonymous e-mail on the afternoon...
-
-### [SG: About 494,000 Singapore Pools users’ data compromised in cybersecurity incident](https://databreaches.net/2026/12/29/sg-about-494000-singapore-pools-users-data-compromised-in-cybersecurity-incident/)
-2026-12-29 · Databreaches.net
-Evidence: press · single source · excerpt only
-
-> Singapore Pools involves betting pools, not swimming pools
-
-Singapore Pools involves betting pools, not swimming pools. Fabian Koh reports: The personal data of almost half a million Singapore Pools users were compromised in a cybersecurity incident involving a system used to verify their identities when opening or reactivating accounts, the betting operator said on Tuesday (Dec 29). Singapore Pools said in a statement...
-
-### [Red Hat takes Ansible Galaxy offline following security breach](https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/)
-2026-12-29 · Bleeping Computer
-Evidence: press · 2 sources · full text
-
-> The platform has been offline since Lava's December 26 report that attackers exploited a zero-day flaw in Ansible Galaxy's import worker on December 7 to compromise its...
-
-Red Hat has taken its Ansible Galaxy public registry offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend.
-
-Ansible Galaxy is a community hub with hundreds of millions of downloads each month, where developers share automation roles and collections for Ansible, an open-source tool that helps automate tasks across server and cloud infrastructure.
-
-The platform has been offline since Lava's December 26 report that attackers exploited a zero-day flaw in Ansible Galaxy's import worker on December 7 to compromise its production infrastructure.
-
-"An active investigation of the matter has activated incident response procedures. Containment measures (including taking the site offline, credential rotation and invalidation of all Galaxy sessions) have been implemented to reduce risk while forensic analysis, remediation, and validation activities continue," a member of the Ansible community team says in a Monday security notice.
-
-While Red Hat has yet to share further details and is still investigating the incident's full scope and impact, Lava security researchers found that the attackers uploaded six collections (named using proof-of-concept-inspired names like exfilpoc, exfilprobe, and exfilprobe2 through exfilprobe5) within 16 minutes of the initial breach and stole Galaxy administrator credentials.
-
-The attackers' malicious code targeted Galaxy's cloud and cluster credentials, the database, and Galaxy users' GitHub OAuth tokens, and also exposed Galaxy's own AWS access key and administrator credentials.
-
-Furthermore, given the speed of the attack and that corrected versions followed almost immediately after the code failed, Lava believes there is a high likelihood that AI tools were also used during the breach.
-
-​"In total, the logs exposed 31 Galaxy API tokens, 62 GitHub user tokens, the production database password, an AWS access key pair, the client secret for Galaxy's GitHub OAuth application, Galaxy's Django secret key, its Redis password and password hashes for four administrators," Lava said.
-
-"The attacker's code also counted what the database held: 38,215 user accounts, 6,686 API tokens and 20,432 linked GitHub accounts. Galaxy's configuration asked GitHub for permission to read users' email addresses and organization membership, so the GitHub tokens may give access to both."
-
-Lava recommends that all Ansible Galaxy users check the integrity of downloaded collections by comparing the source files with a known trusted copy from a previous build or by validating the manifest signature using a trusted signing key.
-
-Ansible Galaxy users should also audit all collections downloaded from Galaxy since December 7 and check automated CI/CD workflows, internal package repositories, and third-party mirrors or proxies for signs of compromise.
-
-Additionally, those who have signed in to Galaxy with GitHub (even once) should rotate Galaxy API tokens used to publish and revoke the "Ansible Galaxy" app in their GitHub settings under Applications and Authorized OAuth Apps.
-
-Lava also provides Ansible Check, a free tool to scan collections and roles for hidden security risks, such as risky code, misconfigurations, and exposed secrets.
-
-The Ansible Galaxy team says that "investigations are continuing" and that "the site will remain offline during the investigation, which the community is treating with urgency."
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-Citrix discloses breach, urges customers to rotate credentials
-
-Game marketplace itch.io discloses data breach affecting early users
-
-European railway operator Eurostar discloses data breach
-
-1Password links November security breach to fake job interview
-
-Insurance giant MetLife discloses breach of groups benefits portals
 
 ### [A Defensive Framework to Mitigate Agentic Attacks](https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html)
 2026-12-29 · The Hacker News
@@ -6872,14 +8226,6 @@ Check Point Exposure Management supports brand-protection investigations through
 Read the full report for the technical findings, indicators, and recommendations.
 
 Schedule a demo to see how Check Point Exposure Management helps teams investigate and respond to brand impersonation.
-
-### [National Anti-Corruption Bureau of Ukraine reported a data breach involving detectives and threats against their families](https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/)
-2026-12-28 · Databreaches.net
-Evidence: press · single source · excerpt only
-
-> US News reports: On December 28, the National Anti-Corruption Bureau of Ukraine (NABU) announced a leak of personal data belonging to its employees and their family members,...
-
-US News reports: On December 28, the National Anti-Corruption Bureau of Ukraine (NABU) announced a leak of personal data belonging to its employees and their family members, including those residing in temporarily occupied territories. Detectives began receiving phone calls from unknown individuals who possess confidential information and are exerting psychological pressure. The Bureau has asked...
 
 ### [What happens after infection? A look at common C2 communication methods](https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/)
 2026-12-28 · Securelist (Kaspersky) · Kaspersky
@@ -12676,54 +14022,6 @@ Something feel off? Check it before you click.
 Malwarebytes Scam Guard helps you analyze suspicious links, texts, and screenshots instantly.
 
 Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android.
-
-### [Malicious GitHub pull requests expose secrets without a single code merge](https://www.csoonline.com/article/4264380/malicious-github-pull-requests-expose-secrets-without-a-single-code-merge.html)
-2026-12-22 · CSO Online
-Evidence: press · single source · full text
-
-> SafeDep found that the attacker exploited this behavior by modifying commands that projects’ build systems automatically execute
-
-Opening a pull request is a necessary first step towards contributing code to an open-source project. But security researchers are warning of an attack that abuses this process to run malicious code inside a project’s automated build environment, potentially exposing credentials and other sensitive information without getting a single line of code merged.
-
-SafeDep researchers found that an attacker used a single GitHub account to submit malicious pull requests to nine open-source projects, including Google Gemini CLI, Supabase, Excalidraw, tRPC, Material UI and Chakra UI. The pull requests were never merged, but that did not stop the projects’ continuous integration (CI) pipelines and preview build systems from executing attacker-controlled code.
-
-The attack took place on December 18 and 19, with the malicious pull requests triggering automated builds within seconds of being submitted. SafeDep traced the activity to a GitHub account named massimotest2028, which opened pull requests with seemingly routine descriptions before closing them shortly after the payloads had executed.
-
-The most significant compromise involves Gemini CLI, where the attacker managed to capture the project’s Gemini API key and publish it in an encrypted GitHub Actions workflow. Another affected project, Genesis, exposed information about a private repository and the names and lengths of CI secrets.
-
-Seven other projects executed the malicious scripts in their preview build environments and transmitted encrypted data to an external service. However, SafeDep could not establish whether those uploads contained credentials or other secrets.
-
-Malicious pull requests exploited automated builds
-
-The attack relied on a weakness in how projects handle contributions from external GitHub forks. Developers commonly use forks to propose changes to repositories they do not control, submitting their modifications through pull requests for maintainers to review.
-
-To speed up this process, projects often configure automated workflows to build and test proposed changes as soon as a pull request arrives. The problem arises when those workflows execute untrusted code in an environment that has access to sensitive credentials.
-
-SafeDep found that the attacker exploited this behavior by modifying commands that projects’ build systems automatically execute. These included npm build and test commands, as well as Python package installation routines.
-
-In Gemini CLI’s case, the attacker took advantage of a chained GitHub Actions workflow. While the initial workflow triggered by a fork pull request did not have access to secrets, a subsequent workflow running under the main repository’s context checked out the attacker’s code and executed it with the project’s Gemini_API_KEY available in its environment.
-
-The malicious script encrypted the API key using an RSA public key controlled by the attacker and saved the resulting data to a file that the workflow subsequently uploaded as a public GitHub Actions artifact.
-
-SafeDep said the artifact contained an encrypted version of the 39-character API key and remained publicly downloadable until December 25. Although the encryption prevents outsiders from reading the captured credential, the attacker holding the corresponding private key could decrypt it.
-
-Google did not immediately respond to CSO’s request for comment.
-
-A similar approach compromised Genesis, where a malicious Python build backend executed during package installation and collected information about a private plugin repository, along with the names and lengths of environment variables and secrets.
-
-Supabase and six others also ran the attacker’s code
-
-The campaign extended beyond GitHub Actions to preview builds hosted on Vercel and Netlify, which automatically generate temporary deployments for proposed changes.
-
-SefeDep found that the attacker submitted five pull requests to Supabase within an hour, each modifying the commands executed during its Vercel preview build. The malicious scripts collected environment information, encrypted the data and sent it to attacker-controlled topics on ntfy.sh, a notification and messaging service.
-
-The same approach was used against Excalidraw, tRPC, Material UI, Chakra UI, nodejs.org and Strapi’s documentation repository. Material UI’s preview builds ran on Netlify, while the other projects used Vercel, which did not immediately respond to CSO’s request for comment.
-
-The researchers also found later versions of the payload attempted to retrieve temporary cloud credentials from build environments, including by querying cloud metadata services. However, evidence available to SafeDep does not establish whether those attempts succeeded.
-
-nodejs.org subsequently confirmed to SafeDep that its preview environment contained only information intended to be public, and that no secrets were exposed. The contents of the encrypted uploads from the other preview environments could not be independently verified by SafeDep.
-
-SafeDep researchers warned maintainers against running fork-controlled code in privileged GitHub Actions workflows. Other recommendations included restricting secrets available to preview deployments, and requiring approval before building contributions from external forks. Potentially exposed credentials were asked to be rotated, along with an investigation of the artifacts and build logs generated during the campaign.
 
 ### [Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack](https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108)
 2026-12-22 · The Register Security
@@ -19875,6 +21173,18 @@ ebb9f634ae7fec9b4627b7d33479ea802454e661
 
 6f01cd49c559ff36f86ddb79d1833f591f81c9ea
 
+### [Illumio Puts Breach Containment at the Center of AI Resilience with WWT’s ARMOR](https://news.google.com/rss/articles/CBMijgJBVV95cUxQTmh0aUhzVVBSZ0l0Y1Iwa3V0VjBjdnBXRldWdkYwLWxuLUR6N2VVVm5qN2EzYUVfcnd5QnBZS015RS10VEhrVmgzUHktWHVTc0xjSzBPLTJlN2lmY1U3ZUhoaDhWdWxvWk5TbVpST0VXaDdQRl9nUE1RRHp6R09KZEVGNndsQWdHX1MtS3o4Z1NNY25yQjR1OU1fZ25weFF3N01jOXRaaTg4NzdoaTN4MmtqYTVHOVJrQjh1Q2JrQ1hHOEdXOXc5T3VnWURTMXd0QWpjeWRBaFhJZG84czlVaTFPUnZMdXVaVzdIWjM4ZmZjMHVIMVk5RlRJQVNvTzZfMmpmWlNPaG1Tc3NqMVE?oc=5)
+2026-12-18 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
+
+### [In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTWxuYWRUR1dvRGh5cEpWSHctNlhiODdHak5tdG5XLVBDZFBEa2Q1VWtyNGI3QVR1T05oUmstN0ZUM1puXzEzazNmWS1QYW5ldXduTkY2NGc0c0ppMDJOM0ZzaERXMm0yTFlsR2haMHRfNFREeTBLbFRQTzVzWnZZMHp6T28zdXNXS3JfTGVzcnFXWUpyd05BbV84eDJsS1p3TktUdEN3QTdua0lWV1NTQ1hFNGpQWnPSAbwBQVVfeXFMTjBBa2s0cFlwTXRWTmVSUG8tOXRTWkV1dDJMRmY4Y1hZOHdqejl4X1FaQXFCZlBjZU1FVllRTlJ2aHJPRHdRTE1VVWJITTRLRGE3MDBrUFFkNlJzVEI0YS1EWnFrWHZOalBsV3RxNFEzZ2I4enpGc3BmcDQ3VWp0cTFPWGllMktSb1gtUzZmR0pTVDRjWXhWSG91dndJUksxa2x0OHZpcU9XTGNvc1pBVW41WHBKXzlUbDJpWmw?oc=5)
+2026-12-18 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
+### [Deloitte reveals hackers stole payroll data of nearly 390,000 employees](https://news.google.com/rss/articles/CBMivwFBVV95cUxNYmlkXzVvRkF1TEpaQjFyYzY4U3ZXUXY4bjNFT1Z2OUE4SlBpU3V2cmFGMlVZRFQ4UUVVWE9UOVdzM3lDNEdkXzBlRkdnMTBHMzh6OGZEc3lPRldyV2Q5OEcyTVV1Nm1iYlY1R3VhM0llaXhUV3paYW1HTHBjYzdxUjB0NEZxUERSUW4tREFtYWlnenUxY1pyQ1I0WmRCSVdaVXVwUzVySHh2Sk03V0lOTzkyS0M2dkp6Z1RDa0ZWMA?oc=5)
+2026-12-18 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
 ### [Three critical VMware vulns allow attackers to execute code on the host](https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592)
 2026-12-18 · The Register Security
 Evidence: press · 2 sources · full text
@@ -20039,80 +21349,6 @@ What tools are used in threat actor profiling?
 
 Many teams combine external threat intelligence, SIEM and EDR for internal telemetry, SOAR for automation, malware sandboxes, and open-source intelligence (OSINT). Many store profiles in a TIP and map TTPs to MITRE ATT&CK. Recorded Future integrates with these tools, including TIPs, to deliver real-time intelligence into existing workflows.
 
-### [Why your coding agent looks like a C2 implant](https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant)
-2026-12-18 · Falco / Sysdig Blog · Falco / Sysdig
-Evidence: first-party · single source · full text
-
-> In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections
-
-I recently joined a panel on AI agent security with the VP and Head of AI Security at Sapiens, Matt Adams, at the Ground Truth London event. The discussion helped sharpen my own mental model of AI agentic security, and to see firsthand how much variation there is amongst organizations and their approach to AI security. In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections.
-
-My take is that we must treat a coding agent as an untrusted actor using a trusted identity, and anchor the controls and records we rely on outside its loop. Starting from what a coding agent really does, look at how it fails, and where the controls and records can sit so that they still hold up when the agent gets it wrong.
-
-What a coding agent really does
-
-Strip away the AI branding and look at what we install when we adopt an agentic harness: a local process with access to the shell, the filesystem, and the user's credentials. This harness packages local context, sends it over HTTPS to a remote endpoint, gets structured instructions back, runs them, and feeds the output into the next turn.
-
-If you are familiar with offensive tooling, this looks similar to a C2 implant. A command-and-control (C2) implant runs on a host, beacons out over normal web traffic, runs commands through local modules, and sends back the output. A coding agent runs the same loop, with its control plane behind the model provider's API.
-
-The obvious difference is who sits at the other end and how the program ends up on your machine. For an agent, the other end is, hopefully, a legitimate model provider, but the key point here is that whoever can assign the agent tasks inherits its reach: the shell, the files, and the credentials of the user who runs it. This analogy has limits; an agent is not malware, and it usually does what we ask. But I think it is useful to highlight the risks we accept when we install agents.
-
-Unsurprisingly, attackers have started to experiment with the victim's own agents. In the s1ngularity supply chain attack of August 2025, a malicious Nx package on npm prompted the AI command-line tools already on the victims' machines to search the filesystem for secrets and configuration files. The technique was crude, but it shows attackers are experimenting with using the agents that we already run.
-
-Mistake or hijacking?
-
-If whoever tasks the agent inherits its reach, the next question is how the agent ends up doing something we did not want. For agents, the risks come down to two broad cases:
-
-Misinterpretation is easy to picture. Ask a colleague to "clean up the test environment," and shared context sets the limits without anyone saying them. Ask an agent, and it fills the gaps with its best statistical guess. Better models and more context will make that gap smaller, but I do not think they will close it. Natural language is ambiguous, and that ambiguity is both what makes agents useful and where much of the new risk comes from. If we had to state every constraint formally, we would lose the convenience that made us adopt agents in the first place.
-
-Hijacking comes from a missing separation between instructions and data. Models read trusted instructions and untrusted content in the same token stream, so code comments, issues, READMEs, web pages, and MCP tool descriptions can all steer what the agent does. In the C2 frame, this is indirect remote command execution over a trusted channel. When OpenAI described its defenses for ChatGPT Atlas in late 2025, it said that prompt injection "is unlikely to ever be fully 'solved.'"
-
-Both failures come from basic properties of the models, so we should expect them to be a possibility with any model that we can use today. You cannot filter every injected instruction or rule out every misreading, so the useful question is where to put the controls that still hold when the agent gets it wrong.
-
-A layered view of the agentic deployment
-
-If a failure cannot be removed inside the agent, the answer has to come from the architecture around it. The controls we lean on should be the ones that do not depend on the model being right.
-
-Architectural patterns such as Simon Willison's lethal trifecta and Meta's Agents Rule of Two, or running the agent in a contained environment, are the best way to limit what a failure can cost before it happens. But the safest agent is often the least useful one, so we tend to accept some degree of risk on purpose. Whatever architecture we choose, we still need layers that govern what the agent does and detect when an accepted risk turns into an incident.
-
-When building a detection and control strategy, I find it useful to look at where each component of the agentic loop runs. The picture above shows two boundaries: what we control, and what depends on the model being right.
-
-The model sits outside our control. Unless we host it ourselves, it is a black box, and we rely on the provider's safety training and guardrails to make it refuse harmful actions. These are a necessary filter, but a non-deterministic one: they lower the odds of a harmful action, but they cannot guarantee a refusal, and an attacker can rephrase until one gets through.
-
-The agent harness, such as Claude Code, Codex CLI, or Gemini CLI, runs on our endpoint, so we control its configuration. It writes the agent log: the user's request, the tool calls, and their results. Its controls are useful (system prompts, permission prompts, tool hooks, and sandboxes that the operating system enforces), but the harness sits inside the agent's loop, and two of its gaps are structural:
-
-First, the agent log records the tool calls that the agent intended, not the operating system activity those calls cause. In our report on AI agents, the agent log had no record of 82% of the credential files that the agent read, while the kernel recorded every read.
-
-Second, its strongest gate, a human in the loop, is often skipped. In our data, 61% of tool calls ran with no human approval, most of them in auto mode where a classifier model reviews actions and blocks the ones it judges risky. So the gate depends on a model again, and recent Claude Code versions start in auto mode by default.
-
-The rest of the picture sits outside the loop and does not depend on the model: the kernel on the same endpoint, an optional AI gateway on the path to the model provider, and the company systems whose audit logs record what the agent reached.
-
-Outside the agent's loop
-
-Each of these three approaches sees a different part of what the agent does. The AI gateway sits closest to the loop: It is a proxy that the organization runs between the harness and the model provider. The agent cannot edit its record, and it is one place to apply policy to every model turn, such as data loss prevention, a list of allowed models, or budgets. Claude Code, for example, can be set to refuse any session that does not go through the company gateway. But the gateway sees only what the harness sends: the tool calls that the model proposes and the results that the harness reports back, not what those calls did on the endpoint.
-
-The kernel sits closest to what actually happens on the endpoint, and it does not depend on which model drives the agent. A local model, or a tool that is not set to use the gateway, never shows up in the gateway's record. The kernel still sees it: every process start, file open, and network connection passes through it, whether you watch it with eBPF on Linux, Apple's Endpoint Security framework on macOS, or kernel callbacks and ETW on Windows. That gives it three properties that the model, the guardrails, and the harness do not have:
-
-It cannot be prompt-injected. An instruction in a README cannot convince the kernel to skip an execve or a file open.
-
-It sees the whole process tree. Child binaries, spawned scripts, and native CLI tools that read credentials on their own are all recorded, so a blocked action cannot be rerouted through another tool without the kernel seeing it.
-
-It enforces deterministically. If a policy says an agent's process tree must not read SSH keys or connect to an unknown host, the kernel can block or stop it at machine speed, without waiting for a model to reconsider.
-
-The company systems complete the picture. Their audit logs record what the agent reached and what changed. No single component is enough. The kernel cannot tell what the user asked for, the gateway cannot see what ran, and the audit logs cannot tell the agent from the user. The kernel record is what closes these gaps. It names the agent's process tree and the account it ran under, so we can line it up against the identity and timestamps in the audit logs and see which actions came from the agent and which came from the person. To govern agents, we need all three of them. The agent log says what was asked, the kernel what ran, and the audit logs what the agent reached. Only together do they distinguish a requested action from a hijacked one.
-
-Controls that hold up when the agent is wrong
-
-A coding agent runs the same loop as a C2 implant, with the identity and the reach of the user who runs it. It will sometimes misread what we asked, and someone else will sometimes steer it, because both failures come from how the models work. Architectural patterns can limit what a failure costs, but most useful deployments still accept some of that risk.
-
-That leaves the question of which controls and which records to trust. The model, its guardrails, and the harness sit inside the agent's loop. They are useful, but they can fail together with the model, and they write their own record. The AI gateway, the kernel, and the company systems sit outside the loop and do not depend on the model being right. None of them sees the whole picture alone, but together they can tell you which actions were requested and which are the result of hijacking.
-
-My takeaway is to treat the agent as a untrusted actor that uses a trusted identity. Keep the agent log for intent, but put the controls you rely on and the records you investigate with outside its loop, and read them together so every action is tied to an action and the person it acted on behalf of.
-
-Get the complete kit for defending AI
-
-Seven free resources, all yours.
-
 ### [Stored Safely, Sent Anywhere: How Varonis Threat Labs Made Databases Leak Credentials](https://www.varonis.com/blog/oracle-neo4j-clickhouse-credential-leak)
 2026-12-18 · Varonis Blog · Varonis
 Evidence: first-party · single source · full text
@@ -20252,6 +21488,80 @@ In all four findings, the credential store did what it promised, and the credent
 The same risk applies anywhere a system holds credentials on someone else’s behalf. Those credentials are only as safe as the most permissive thing the system will do with them when asked.
 
 Trust boundaries in modern data and AI infrastructure. This research follows trusted systems as they make one dangerous mistake: acting on untrusted input with more authority than the caller has.
+
+### [Why your coding agent looks like a C2 implant](https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant)
+2026-12-18 · Falco / Sysdig Blog · Falco / Sysdig
+Evidence: first-party · single source · full text
+
+> In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections
+
+I recently joined a panel on AI agent security with the VP and Head of AI Security at Sapiens, Matt Adams, at the Ground Truth London event. The discussion helped sharpen my own mental model of AI agentic security, and to see firsthand how much variation there is amongst organizations and their approach to AI security. In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections.
+
+My take is that we must treat a coding agent as an untrusted actor using a trusted identity, and anchor the controls and records we rely on outside its loop. Starting from what a coding agent really does, look at how it fails, and where the controls and records can sit so that they still hold up when the agent gets it wrong.
+
+What a coding agent really does
+
+Strip away the AI branding and look at what we install when we adopt an agentic harness: a local process with access to the shell, the filesystem, and the user's credentials. This harness packages local context, sends it over HTTPS to a remote endpoint, gets structured instructions back, runs them, and feeds the output into the next turn.
+
+If you are familiar with offensive tooling, this looks similar to a C2 implant. A command-and-control (C2) implant runs on a host, beacons out over normal web traffic, runs commands through local modules, and sends back the output. A coding agent runs the same loop, with its control plane behind the model provider's API.
+
+The obvious difference is who sits at the other end and how the program ends up on your machine. For an agent, the other end is, hopefully, a legitimate model provider, but the key point here is that whoever can assign the agent tasks inherits its reach: the shell, the files, and the credentials of the user who runs it. This analogy has limits; an agent is not malware, and it usually does what we ask. But I think it is useful to highlight the risks we accept when we install agents.
+
+Unsurprisingly, attackers have started to experiment with the victim's own agents. In the s1ngularity supply chain attack of August 2025, a malicious Nx package on npm prompted the AI command-line tools already on the victims' machines to search the filesystem for secrets and configuration files. The technique was crude, but it shows attackers are experimenting with using the agents that we already run.
+
+Mistake or hijacking?
+
+If whoever tasks the agent inherits its reach, the next question is how the agent ends up doing something we did not want. For agents, the risks come down to two broad cases:
+
+Misinterpretation is easy to picture. Ask a colleague to "clean up the test environment," and shared context sets the limits without anyone saying them. Ask an agent, and it fills the gaps with its best statistical guess. Better models and more context will make that gap smaller, but I do not think they will close it. Natural language is ambiguous, and that ambiguity is both what makes agents useful and where much of the new risk comes from. If we had to state every constraint formally, we would lose the convenience that made us adopt agents in the first place.
+
+Hijacking comes from a missing separation between instructions and data. Models read trusted instructions and untrusted content in the same token stream, so code comments, issues, READMEs, web pages, and MCP tool descriptions can all steer what the agent does. In the C2 frame, this is indirect remote command execution over a trusted channel. When OpenAI described its defenses for ChatGPT Atlas in late 2025, it said that prompt injection "is unlikely to ever be fully 'solved.'"
+
+Both failures come from basic properties of the models, so we should expect them to be a possibility with any model that we can use today. You cannot filter every injected instruction or rule out every misreading, so the useful question is where to put the controls that still hold when the agent gets it wrong.
+
+A layered view of the agentic deployment
+
+If a failure cannot be removed inside the agent, the answer has to come from the architecture around it. The controls we lean on should be the ones that do not depend on the model being right.
+
+Architectural patterns such as Simon Willison's lethal trifecta and Meta's Agents Rule of Two, or running the agent in a contained environment, are the best way to limit what a failure can cost before it happens. But the safest agent is often the least useful one, so we tend to accept some degree of risk on purpose. Whatever architecture we choose, we still need layers that govern what the agent does and detect when an accepted risk turns into an incident.
+
+When building a detection and control strategy, I find it useful to look at where each component of the agentic loop runs. The picture above shows two boundaries: what we control, and what depends on the model being right.
+
+The model sits outside our control. Unless we host it ourselves, it is a black box, and we rely on the provider's safety training and guardrails to make it refuse harmful actions. These are a necessary filter, but a non-deterministic one: they lower the odds of a harmful action, but they cannot guarantee a refusal, and an attacker can rephrase until one gets through.
+
+The agent harness, such as Claude Code, Codex CLI, or Gemini CLI, runs on our endpoint, so we control its configuration. It writes the agent log: the user's request, the tool calls, and their results. Its controls are useful (system prompts, permission prompts, tool hooks, and sandboxes that the operating system enforces), but the harness sits inside the agent's loop, and two of its gaps are structural:
+
+First, the agent log records the tool calls that the agent intended, not the operating system activity those calls cause. In our report on AI agents, the agent log had no record of 82% of the credential files that the agent read, while the kernel recorded every read.
+
+Second, its strongest gate, a human in the loop, is often skipped. In our data, 61% of tool calls ran with no human approval, most of them in auto mode where a classifier model reviews actions and blocks the ones it judges risky. So the gate depends on a model again, and recent Claude Code versions start in auto mode by default.
+
+The rest of the picture sits outside the loop and does not depend on the model: the kernel on the same endpoint, an optional AI gateway on the path to the model provider, and the company systems whose audit logs record what the agent reached.
+
+Outside the agent's loop
+
+Each of these three approaches sees a different part of what the agent does. The AI gateway sits closest to the loop: It is a proxy that the organization runs between the harness and the model provider. The agent cannot edit its record, and it is one place to apply policy to every model turn, such as data loss prevention, a list of allowed models, or budgets. Claude Code, for example, can be set to refuse any session that does not go through the company gateway. But the gateway sees only what the harness sends: the tool calls that the model proposes and the results that the harness reports back, not what those calls did on the endpoint.
+
+The kernel sits closest to what actually happens on the endpoint, and it does not depend on which model drives the agent. A local model, or a tool that is not set to use the gateway, never shows up in the gateway's record. The kernel still sees it: every process start, file open, and network connection passes through it, whether you watch it with eBPF on Linux, Apple's Endpoint Security framework on macOS, or kernel callbacks and ETW on Windows. That gives it three properties that the model, the guardrails, and the harness do not have:
+
+It cannot be prompt-injected. An instruction in a README cannot convince the kernel to skip an execve or a file open.
+
+It sees the whole process tree. Child binaries, spawned scripts, and native CLI tools that read credentials on their own are all recorded, so a blocked action cannot be rerouted through another tool without the kernel seeing it.
+
+It enforces deterministically. If a policy says an agent's process tree must not read SSH keys or connect to an unknown host, the kernel can block or stop it at machine speed, without waiting for a model to reconsider.
+
+The company systems complete the picture. Their audit logs record what the agent reached and what changed. No single component is enough. The kernel cannot tell what the user asked for, the gateway cannot see what ran, and the audit logs cannot tell the agent from the user. The kernel record is what closes these gaps. It names the agent's process tree and the account it ran under, so we can line it up against the identity and timestamps in the audit logs and see which actions came from the agent and which came from the person. To govern agents, we need all three of them. The agent log says what was asked, the kernel what ran, and the audit logs what the agent reached. Only together do they distinguish a requested action from a hijacked one.
+
+Controls that hold up when the agent is wrong
+
+A coding agent runs the same loop as a C2 implant, with the identity and the reach of the user who runs it. It will sometimes misread what we asked, and someone else will sometimes steer it, because both failures come from how the models work. Architectural patterns can limit what a failure costs, but most useful deployments still accept some of that risk.
+
+That leaves the question of which controls and which records to trust. The model, its guardrails, and the harness sit inside the agent's loop. They are useful, but they can fail together with the model, and they write their own record. The AI gateway, the kernel, and the company systems sit outside the loop and do not depend on the model being right. None of them sees the whole picture alone, but together they can tell you which actions were requested and which are the result of hijacking.
+
+My takeaway is to treat the agent as a untrusted actor that uses a trusted identity. Keep the agent log for intent, but put the controls you rely on and the records you investigate with outside its loop, and read them together so every action is tied to an action and the person it acted on behalf of.
+
+Get the complete kit for defending AI
+
+Seven free resources, all yours.
 
 ### [Abbott Suffers 14M+ Data Breach & Class 1 Device Recall](https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall)
 2026-12-17 · Dark Reading
@@ -21285,44 +22595,6 @@ Over the quarter, the percentage of ICS computers on which threats from network 
 
 For more information on industrial threats, see the full version of the report.
 
-### [Redis Swaps Signing Key After Attack on Its Build Systems](https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/)
-2026-12-17 · Infosecurity Magazine
-Evidence: press · single source · full text
-
-> Redis has replaced its package signing key after an attacker ran unauthorized code on its build systems, leaked credentials and copied backups from 26 customer databases
-
-Redis has replaced its package signing key after an attacker ran unauthorized code on its build systems, leaked credentials and copied backups from 26 customer databases.
-
-Redis, the open source, in-memory, NoSQL data store, disclosed the breach in a statement on December 16, the same day Aikido Security spotted the activity and alerted the company.
-
-The intrusion began on December 13, when the attacker broke into a system Redis uses to track software test results and later read credentials stored there with a compromised key. The next day, compromised GitHub tokens let the attacker push malicious workflows into Redis repositories, public and internal.
-
-From Test Results to Build Systems
-
-Redis said the workflows were built to leak credentials into job logs or into files pushed to short-lived branches. It confirmed they ran inside its internal repositories, exposing a small number of credentials.
-
-Aikido Security said the affected repositories included RediSearch, RedisJSON and RedisTimeSeries. Redis switched off GitHub Actions in the nine public repositories holding malicious workflows and, by December 15, across 208 repositories.
-
-The cybersecurity firm added that any CI/CD secret the workflows could reach may have been exposed, including AWS keys, private keys for GitHub Apps, a package publishing token and API keys for AI services. Redis said it had rotated at-risk credentials and issued new keys for three GitHub Apps used in releases.
-
-According to Redis, the attacker took 8.4 MB of backups belonging to 26 entry-level databases, no other tier was affected and every affected owner had been contacted. The attacker also read files in Redis's software distribution storage, though Redis's audit records showed nothing written or deleted.
-
-Read more on CI/CD attacks: HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault
-
-New Keys and a Review of Releases
-
-Redis replaced its old open-source signing key with separate APT and RPM keys and re-signed its current RPM packages and APT metadata.
-
-The company said its review had so far found no confirmed tampering with any package or container image and was continuing. It added that its official client libraries were unaffected.
-
-The malicious workflow never reached Redis's Cloud Terraform provider repository, Redis said, but it was still verifying version 2.21.0, published on December 14.
-
-It told package repository users to swap in the new signing key before their next upgrade and keep signature checks on.
-
-Aikido Security advised pausing automatic Redis upgrades and staying on releases from before December 14 until Redis completed its release checks and APT key rotation.
-
-Redis was also moving signature generation into AWS Key Management Service, which it said "keeps the private signing keys out of GitHub Actions."
-
 ### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
 2026-12-17 · Fortinet Threat Research · Secureworks
 Evidence: first-party · 2 sources · full text
@@ -21366,6 +22638,44 @@ snowgirl[.]zki[.]lol ingest[.]zki[.]lol 5[.]161[.]217[.]124
 Files
 
 04b30666c874f522bd1af91deef2b19a4dba7f1ed55ae1a9546b6c2f2fdac7b3 937ad04de87892a1956cee1bb22beddb810740978308f8a1b7d8e5c2f810812c 8996ab82a143d5847bc314b602fe1b43017f292ff9e547e025758f2c99eec678 2a9b7177b71e68e0e37ab4b981844744e468a06c83e0112139207e112a89ef58 aef6249d5e30a2ecbac3ae595ad44f405d3ecafbbd2dd8683a5cbe69efc23fdd
+
+### [Redis Swaps Signing Key After Attack on Its Build Systems](https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/)
+2026-12-17 · Infosecurity Magazine
+Evidence: press · single source · full text
+
+> Redis has replaced its package signing key after an attacker ran unauthorized code on its build systems, leaked credentials and copied backups from 26 customer databases
+
+Redis has replaced its package signing key after an attacker ran unauthorized code on its build systems, leaked credentials and copied backups from 26 customer databases.
+
+Redis, the open source, in-memory, NoSQL data store, disclosed the breach in a statement on December 16, the same day Aikido Security spotted the activity and alerted the company.
+
+The intrusion began on December 13, when the attacker broke into a system Redis uses to track software test results and later read credentials stored there with a compromised key. The next day, compromised GitHub tokens let the attacker push malicious workflows into Redis repositories, public and internal.
+
+From Test Results to Build Systems
+
+Redis said the workflows were built to leak credentials into job logs or into files pushed to short-lived branches. It confirmed they ran inside its internal repositories, exposing a small number of credentials.
+
+Aikido Security said the affected repositories included RediSearch, RedisJSON and RedisTimeSeries. Redis switched off GitHub Actions in the nine public repositories holding malicious workflows and, by December 15, across 208 repositories.
+
+The cybersecurity firm added that any CI/CD secret the workflows could reach may have been exposed, including AWS keys, private keys for GitHub Apps, a package publishing token and API keys for AI services. Redis said it had rotated at-risk credentials and issued new keys for three GitHub Apps used in releases.
+
+According to Redis, the attacker took 8.4 MB of backups belonging to 26 entry-level databases, no other tier was affected and every affected owner had been contacted. The attacker also read files in Redis's software distribution storage, though Redis's audit records showed nothing written or deleted.
+
+Read more on CI/CD attacks: HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault
+
+New Keys and a Review of Releases
+
+Redis replaced its old open-source signing key with separate APT and RPM keys and re-signed its current RPM packages and APT metadata.
+
+The company said its review had so far found no confirmed tampering with any package or container image and was continuing. It added that its official client libraries were unaffected.
+
+The malicious workflow never reached Redis's Cloud Terraform provider repository, Redis said, but it was still verifying version 2.21.0, published on December 14.
+
+It told package repository users to swap in the new signing key before their next upgrade and keep signature checks on.
+
+Aikido Security advised pausing automatic Redis upgrades and staying on releases from before December 14 until Redis completed its release checks and APT key rotation.
+
+Redis was also moving signature generation into AWS Key Management Service, which it said "keeps the private signing keys out of GitHub Actions."
 
 ### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blogs~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
 2026-12-17 · Fortinet Blog · Secureworks
@@ -21858,6 +23168,10 @@ Evidence: press · single source · full text
 > This week, Spanish electronic payment platform Redsys also disclosed a cyberattack, which it first spotted on November 30
 
 HyperJar has warned customers that a breach at its third-party card processor exposed personal information and card details belonging to adults and children. The prepaid card provider, which offers cards for under-16s linked to a parent's account, notified all customers on December 14 but has not disclosed how many were affected. HyperJar says its own systems were not breached. Parents whose children's data was accessed have been notified. HyperJar told The Register the exposed information included names, home and email addresses, telephone numbers, and "some card details." The company says it has found no evidence that CVVs or PINs were accessed. Affected customers who contacted us with copies of the email notification they received from the company confirmed that the card details include the card number and expiry date. The email also confirmed that the same personal data points were exposed for both parents and children. "Importantly, your child's date of birth was not accessed, so their data cannot be identified as belonging to a child," the email stated. The unidentified payment processor informed HyperJar of the breach on December 12, at which point the prepaid card provider temporarily halted card payments and transfers before notifying customers on December 14. In its statement, HyperJar said account transfers and chip-and-PIN payments are now re-enabled, as is in-store Apple Pay and Google Pay functionality. Online purchases will return, but HyperJar did not specify when. The company also said that it has no evidence to suggest that accounts were accessed or fraudulent transactions were authorized on customers' cards. "Money in HyperJar accounts is held with a regulated e-money company and is unaffected," it said. "Any unauthorized payments made on a customer card are refunded in full. "We appreciate that this has impacted some customers' ability to use their cards and move money and we apologise for the concern and inconvenience this has caused. "HyperJar customers have been emailed with information about what has happened and advice on spotting phishing and other scams." It warned customers to be wary of suspicious communications requesting more details from account holders, including children, and advised parents to educate their kids on the risks of phishing. HyperJar declined to identify the breached payment processor that exposed the data, but it's not the first organization in the past week to be affected by similar incidents. Three airlines disclosed data breaches on December 11, owing to a break-in at payment provider APEXX. Ryanair was the worst affected, with around 500,000 customers' data exposed, followed by Jet2 with 75,000. The breach nicked Virgin Atlantic too, although only around 100 fliers had their information compromised. This week, Spanish electronic payment platform Redsys also disclosed a cyberattack, which it first spotted on November 30. Responsible for handling around 21.55 billion transactions per year, Redsys is Spain's primary payment processor. Local media reported that the attack affected roughly 500,000 payment cards – 397,000 domestic and 103,000 international. In its December 14 disclosure, Redsys said it had detected no fraudulent activity resulting from the incident. Separately, El Confidencial reported that fraudulent payment attempts worth €200 million to €300 million had been detected and blocked. ®
+
+### [2027: WWT Moves to Turn Kogi East’s 1,137 Polling Units for Tinubu, Unveils ‘Mouth-to-Mouth’ Campaign](https://news.google.com/rss/articles/CBMivAFBVV95cUxQM2hNUnAxbmlYM29DM2lrTTBlekQ1enkzVTRSMzVFX19VUFR3TVBIUXBMV0lxYm5iWnJfaUtjel9ndUgxX3FGQzM4YWFHNTlyMk9ZdUtnTG1uV1d4cWdfQ1hoS3M1REtwbmZ2eU9TWTN3VVhObktUeWgyc0dkWjZwMXNtUUZtNzZ0WC1rM29KeUNWcGkxM2hCMnV0VGZPV3NZbXNiaWV3eElpV1ZFVUMtREpBVVRQZVBqd29JTw?oc=5)
+2026-12-17 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
 
 ### [Smashing Security podcast #497: How Tetris and Frogger can slow down an AI hacker](https://grahamcluley.com/smashing-security-podcast-497/)
 2026-12-17 · Graham Cluley
@@ -23673,34 +24987,6 @@ StepSecurity's broader advice was to "treat logs of public repositories as publi
 2026-12-16 · Proofpoint Blog · Proofpoint
 Evidence: first-party · 2 sources · no text
 
-### [LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI](https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/)
-2026-12-16 · SentinelLabs · SentinelOne
-Evidence: first-party · single source · full text
-
-> Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach...
-
-In this LABScon 26 presentation, Dreadnode's Martin Wendiggensen asks what the AI threat to defenders realistically looks like. Lab announcements and benchmarks, he argues, measure what a model could do at its best, and treating that potential as the expected threat skews defenders' threat models.
-
-A threat actor running campaigns for volume has reasons to avoid frontier models altogether, since lab guardrails degrade the output and lab threat intelligence teams are watching. The more economical choice is the least capable open-weights model that still gets the job done.
-
-Using speed, scale and proliferation as his lens, Martin and his Dreadnode colleagues used leading open-weights models, including DeepSeek and Kimi, to drive agentic attackers against a simulated Windows enterprise network. He looks at which of the environment's vulnerabilities the models exploit and what their activity looks like from the defender's side.
-
-Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach costs in preparation and expertise.
-
-The talk closes on defence as Martin describes pitting attacking and defending models against each other in the same environment. With the ground truth from each side used to score the other, the simulation offers a way to produce hard-to-come-by blue team training data. Dreadnode has open-sourced the environment as DreadGOAD, a fork of the Game of Active Directory (GOAD) lab, alongside the Ares agent platform.
-
-This talk speaks to red and blue teamers, defenders preparing for AI-driven intrusions, and researchers tracking the proliferation of AI offensive capability. Interested viewers will come away with a clearer picture of what open-weights attackers do on an enterprise network, and the tools to test that against their own.
-
-About the Author
-
-Martin Wendiggensen is an AI Research Scientist at Dreadnode and PhD candidate at Johns Hopkins AIST. His research focuses on how AI is shifting the Cybersecurity Offensive-Defensive Balance. He has conducted research at NATO as well as the University of Mannheim and specialized in leveraging High Performance Computing for applied research on AI capabilities at Hopkins. Currently, he is a visiting researcher at ETH Zurich and writes a twice-monthly column explaining the technology of AI to a general audience for one of Europe’s largest newspapers.
-
-About LABScon
-
-This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
-
-Keep up with all the latest on LABScon here.
-
 ### [You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers](https://blog.cloudflare.com/oidc-workers-bindings/)
 2026-12-16 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
@@ -23863,6 +25149,34 @@ The federated_credentials and oidc_tokens bindings are in open beta. The Cloudfl
 
 We’d love to hear which providers you want us to add built-in support for next. Tell us on X, and follow @cloudflaredev. We want to do everything possible to let developers building on Cloudflare replace the need for static API keys.
 
+### [LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI](https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/)
+2026-12-16 · SentinelLabs · SentinelOne
+Evidence: first-party · single source · full text
+
+> Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach...
+
+In this LABScon 26 presentation, Dreadnode's Martin Wendiggensen asks what the AI threat to defenders realistically looks like. Lab announcements and benchmarks, he argues, measure what a model could do at its best, and treating that potential as the expected threat skews defenders' threat models.
+
+A threat actor running campaigns for volume has reasons to avoid frontier models altogether, since lab guardrails degrade the output and lab threat intelligence teams are watching. The more economical choice is the least capable open-weights model that still gets the job done.
+
+Using speed, scale and proliferation as his lens, Martin and his Dreadnode colleagues used leading open-weights models, including DeepSeek and Kimi, to drive agentic attackers against a simulated Windows enterprise network. He looks at which of the environment's vulnerabilities the models exploit and what their activity looks like from the defender's side.
+
+Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach costs in preparation and expertise.
+
+The talk closes on defence as Martin describes pitting attacking and defending models against each other in the same environment. With the ground truth from each side used to score the other, the simulation offers a way to produce hard-to-come-by blue team training data. Dreadnode has open-sourced the environment as DreadGOAD, a fork of the Game of Active Directory (GOAD) lab, alongside the Ares agent platform.
+
+This talk speaks to red and blue teamers, defenders preparing for AI-driven intrusions, and researchers tracking the proliferation of AI offensive capability. Interested viewers will come away with a clearer picture of what open-weights attackers do on an enterprise network, and the tools to test that against their own.
+
+About the Author
+
+Martin Wendiggensen is an AI Research Scientist at Dreadnode and PhD candidate at Johns Hopkins AIST. His research focuses on how AI is shifting the Cybersecurity Offensive-Defensive Balance. He has conducted research at NATO as well as the University of Mannheim and specialized in leveraging High Performance Computing for applied research on AI capabilities at Hopkins. Currently, he is a visiting researcher at ETH Zurich and writes a twice-monthly column explaining the technology of AI to a general audience for one of Europe’s largest newspapers.
+
+About LABScon
+
+This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
+
+Keep up with all the latest on LABScon here.
+
 ### [UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas](https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/)
 2026-12-16 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -23992,20 +25306,6 @@ Review what your AI agents can reach. Scope agent roles and put guardrails in fr
 Bring identity provider, cloud, and Kubernetes logs together. An analyst can then follow one identity from sign-in to cloud action in a single threat.
 
 New to Wiz? request a demo to see how Wiz finds the identity attack paths in your environments.
-
-### [Hacking the Law](https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html)
-2026-12-16 · Schneier on Security
-Evidence: press · single source · excerpt only
-
-> In 2021 I first wrote about AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general
-
-In 2021 I first wrote about AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general.
-
-Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries.
-
-This is all early days for this sort of thing, but really interesting. Don’t think of it as AIs automatically finding tax loopholes and filing returns. Think of them as highlighting candidate loopholes, which get verified by human hackers—attorneys and accountants—before use. I’m sure this kind of thing is happening in the basements of large investment banks right now.
-
-Separately, someone else formalized the Indian constitution in LEAN.
 
 ### [Bridging PR and cyber research with Blake Thompson Heuer](https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/)
 2026-12-16 · Talos Intelligence · Cisco Security
@@ -29153,6 +30453,14 @@ Review the HTTP.sys error logs as well as the site logs. Requests rejected by pa
 
 Search logs for the request and file indicators listed in “Appendix A”
 
+### [Deloitte discloses data breach affecting employee payroll info](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYkNaeklmbXRyemVCSTJ0VHJIZ0NGLWZmcUs5LUxBeWJCRThNREUwVGl5bXpvTkF2S1JJdEtuRGxPemNDcER5R2dQWGdQdlVJRTR3UXJBb09VUjVWWF9EbXVZMjBQcHB3Z2t2OWVrRnhoRTNRWVVnY2lkN3dWcEZaSVBFbHpkeFdLOWFpOUtQcmpidkdwSEFLR2VEb2NJVTBaZTIxcHdoSkl1QXVGcUFr0gG0AUFVX3lxTE1SSV9sVzhUdWpHUkVJQmgxSm1DVFYyWUlOcklYcWxMX1hzbEFENGxuQWlWOV9wT01xUk5rOUdIdWwzS2FmYi1Ob0lIRUNUOHVIMFd3MENhU3I2Z3k0V0d6NFFnMXN1X1RFMHp0MWFGdkhCRWVRdTlfdlUtYk1ZdVhvcWotYW5IcVNZNHNxamNob2hLTHdOLWJfb1BYZHpQWDVoaURmYUI2WTk0azF3b1Z0MTdZTw?oc=5)
+2026-12-14 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
+
+### [Deloitte reports cybersecurity breach affecting US employee payroll data](https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnlOU25leHc0V2N4c1RKOW0ydGtINmFtZEoxWlF4N3I5aUE2cEhZYWtFdTE4eWxUOVJNWUNyYXZiYlpBWUJmYk1oRVZYS09sM2sxZHJ0eTNubnVjcXdfVzVIVHEwRENGMWVDaTltZUZCR19zbWRRQTBWeFNlc1FfSTdyRmRzbXYyUklQUXhucE9sTEZjTndDOFhxcUJxM0hzb2Nhcl9TQzFaQjd4cUE?oc=5)
+2026-12-14 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
+
 ### [Risky Bulletin: Dutch ISP replaces 11,000 modems after hack](https://risky.biz/RBNEWS646/)
 2026-12-14 · Risky Business News
 Evidence: press · single source · full text
@@ -29205,13 +30513,45 @@ Our Security team has reviewed HashiCorp’s security bulletin (HCSEC-2026-64) a
 
 Okta and Auth0 production platforms and services do not rely on the affected HCP Terraform environment. HashiCorp has independently confirmed this assessment. We will continue to monitor HashiCorp’s ongoing investigation and provide updates if new material information is disclosed.
 
-### [What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool](https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXpTWFZYdV9WWC1uZWp0LWlaVkpYcUNDazZ5Z0E1cno5M1lOeS11MnJ1YU9INlJVdFZHVFZZbnZSdVJWOU5laFVkWkJWdHROY2Zua3RQaUhxaHppYXROYnhsLXZON3VrSG5tWHJXMmppQS1sNWZHQWpCczNCS0JDSHFzeVNpRUVyMjlNdHVteUo3SW4tRnItZEJWZ2htaEktOVRuNldpYzBJTDRF?oc=5)
-2026-12-13 · Google News: Trellix · Trellix
+### [Cyberattack at Deloitte, one of the world's largest consulting firms](https://news.google.com/rss/articles/CBMif0FVX3lxTE53dnpLaFlGNUZyMWg1T1BReUpoSmtuOG81ZnR2YWJ3MGthdnlXbkR1MEVGeE5oWTd2Vkx5ZVcwOUpxb1VRMktDZEZ1Y3lVTTNiUUJZR3ROLVdiWnI2SjNkLU0wVk5zNXhZVDA1OUREdWxxM3hHQ1RrV1ZjdktMMmc?oc=5)
+2026-12-13 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
 ### [Deloitte Discloses Cyberattack on US Employee Payroll Records](https://news.google.com/rss/articles/CBMiekFVX3lxTE13cThvMFJubUl2dlN4MDg4bnV2NkZTczFYNElQajNpZVpwbGNQUFpIZFN3YmZTVHl6RU9MZEs2NWFUNEpkM2hlblNibFR5V2xFR3F5UHJXWFFTM05zcnliQkxoNHBXdzFQRy1BR2thQWo0aE1FQTVqS3F3?oc=5)
 2026-12-12 · Google News: KPMG · Deloitte
 Evidence: aggregator · aggregator only · no text
+
+### [Deloitte Says US Employee Payroll Data Affected By Cybersecurity Incident](https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWRSNGd5V3hJMGJsNHBoVmthallYWnhsS1J4NHVjZThvZzVmREtIb0h2cFZaRTA2VnpfbFlWaFE3bVZnbzhPRTlGSURrZVlDWjZKakpfTkhNbS1oSm9ZdmJBZnpDdEFnTUpZRTNRd2VpVUFnLTByMUtDTXN0Q0VSdXljalNETllGemQwVWVSQk5TSzdUYmZNazRDZlRnNjl4T0ROVW43VjlKc3lEZUxZdnlzUlLSAbwBQVVfeXFMTmVmZXQxSUZXTmJzYkI4amgwell6Nnota3FSd0pwTnQycU8zeVBsMUN4Z3prMU9xaUYtZzRpbVoyQjJTbDBULXN6Y0xYTGxvUGhwUVZhLWhkVVpYcWVYZUxzZVJLSzhKcmc0eUx5OU5FUGU5Q0VweTVNV1U1U25DRS1BS0cwQXVmRFYzMkhYbHV4dWdhNXluWFlFTzBJQlBmbHczN0hwNzlfYmFyNmdoZkxQZ2g2MllEQ0IxbFc?oc=5)
+2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
+
+### [Deloitte sells cybersecurity advice, yet hackers got into its own payroll records. 5 questions every worke](https://news.google.com/rss/articles/CBMinwJBVV95cUxQLXpRMkFMY3hOYk1BbUc3a3JoNk4xQmpoQk5lb283ZTNEb2cxWDRFb01yRnNqa29teGg1MVVMZktDTWRuT2dLS2FzSng1Y05xcmtGVllEb2g3NTdTNHdwYk9jLVBVWms2aTZLaTc5c1pfX2hGR1IzWS1TUHlfVGlxbFVNc1g2d1p2MVFkNE12Rnp2UFpJZXNRX1ZIallMbEVNbUUza0tIMHRuMUZmU1BBRmIydk1iaThXejRENnVVbTFnVkNFbTRHMWxlWm5VVU40ODBWRFZ4dzRNMm4xU09NTUJaUjhqeVpSdXE2RW5ia2dzOHQzbEFYaGxPYTZLckFMMV80RlNLcDNtRU9kOXlaMnhuLWtXLVNZT1hOS3JHSdIBpAJBVV95cUxPcVcxcFRWczd6ajhEQlZrd3RTVjhDVVBmaU9DMkx6MHN6SGNEVFpIUlJUMVVuRmdLbzB3STlIM2h3RXpCbnhSZi1rU2lJMVcweW1ldWp3M3hSWmdmWllGbl9RWTF5UjVuMkdYbExoRzY2bVB1QmNuS3plY1lrQzhTZHI0ZnVrZ29NT0dBMHpiZnlRVUlfcTlSNGZ2YThBMHN3MlRGVlBtOFZOMmU1eUIwc19lSWRDNjQ3VzBPWHhBaWRWUVF0SHgtX2RUWFNQWjlNYXJUYURZMndIS1lOdHo2bEZrRUFuNWhraXVHR3VwUklWd1VmcGhBamZjU0lEVU5KdVBwN3E0MzBTcnZyZmptM040enBfRU9vUXhZQWljeWxPeDQ5?oc=5)
+2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
+### [Deloitte US tells staff about payroll breach 80 days after intrusion](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGhiSTRuaXBROEEySzNqdXBiX3F5VW9xUEpkeTlhOHZoWWpQTUlKQTZlckFEa2phQ1pvekt0SlZKQlpqckRQbmdoME1wOHpRNnlFSldxU1hvTTMxM3AzQ2ZFcnZWZGxLQXlEQ3B4MVhFYXlGeVdmSGMtSEZBNlBRakR3MVhuNW9KOFVXUDlvSl9za2hDT2k0Q3ZEa19GSUZIRXpJQ1YwOVc4ZFZkX2Q0?oc=5)
+2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
+### [Deloitte U.S. payroll data breach: employee records affected](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXFlTWd1TEx6Mld4RHZyT0g0b3lMNG00c3RFX3pab05vWG53RWNtR1Q5dWVYcXdwTUFzVFJVX0RDaW9fZkJqVUpJUldVTklESXdvS3d6Z3RTMVM5NHd3SUlHTndYVmdUdkV4cHNGVDlBOE1uNkZYektMNXdLMGhWQ1pJaHpaemIy?oc=5)
+2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
+### [Deloitte Confirms Data Breach Exposing US Employees](https://news.google.com/rss/articles/CBMikgFBVV95cUxNLU5TTDY3dXA2ZXJZUFdOMFdXSzJZenl2cVBLaHViM1VtMmpnZURoWlhrWWRHb3FmVkc3VF9KaS05N0FWamhkaFRuNG9sNDh3OW8xMlFsWFZzNWxhY1BaZm04UXoyVXRIZE1BczJ4THJsd1BJWkpWbDc2OTNGQ0J5OW1Ec0NaR1ZfY0d4MVhqT0Mwdw?oc=5)
+2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
+
+### [Deloitte US Payroll Data Hit By Cybersecurity Incident](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcG85Ty10SnpZNHM1OEhEc0tNZXQ1QXNrV292c0Q4bmtvOUVPVmVYcGFxZkZtd0VfQjBGUE5wdnVwa0tGcWU4dUlzTUkyc0c5V0lSaE1GNWo0eGRDdkNLMHgwTzJoNVRUQ3NlV3RsTG81MUUxZGxac2FaWVhSYUg5ZDlBeW9UMWtsaksxSmFYY3duOTRocXZmVw?oc=5)
+2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
+
+### [Deloitte Confirms Data Breach Exposing US Employee Payroll Records](https://news.google.com/rss/articles/CBMibEFVX3lxTE95RTh3WXJxLV9HWlktWDdOQ09qM3FTSTF5SzFLam5vaHFfUVpTbWI2MVMxWkQ3Xy1maWVtSE5BaWFJUE85RjJfME0zXzVzQkZ5b0p4TFFxRVByYjlzTWZCYlYxZXJtaGVOQ0tvLdIBckFVX3lxTFBuVjVGdW5zajd4MW9kNHJKaUdxR0QybGltdjFrSnQ4RFM3V0VTSGF4NzFFb2tFc1E0THBXZzB2ZmFsWVZHcDZ6ZGZNeENKZV9wTVFISElyVDZKQ211NXhYQW5aTG9qU2pHTUJaX0NOQ2FMdw?oc=5)
+2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
+
+### [Deloitte says US employee payroll data affected by cybersecurity incident](https://news.google.com/rss/articles/CBMiygFBVV95cUxQY1djajJmMmg3bG41NkUzUVd6bDdaT0tNOXQzbnpxeFRWYjFvYUZkZ0pZQWRjMENod3l6X01aQ1VIbzZWNDdkRXktLUd0bV9OM0FzYV9FYjhCTmgxWUhxOXZFaEJPZFY2ME1ITm5PZ096RnJSNGgyYVk1TXQwVTZkQzdqN3U2d3pwOG1XUDdqYXFlQVhaN2dhd1JiZkJKZ2w5elVqVjUtU0hhbFU2NmZDak1OSGwxRDdYektzdnBBamcyeUtRbHYyUzF30gHPAUFVX3lxTE1MWDU4Zl80OEYxdkc5d2FRbno5aTdlUklVcXptaEhDQklTQmEzNUoyTmIwTXoxaFZUanQ0bmQ2VXpHejc1T3JJaTRWTlFaMFcwcml0YjRHRVltckJjck1GY3NDUW8yaDRaZVUxV09vbEk5RW90RDZidXdqbXBYeXprbVlIbmg1VDBkWFZNTHpwcW1jV0Vla3Z2TVlzOFZhTDhZdHRtY2FZbGQ2ZzQ5SmdwbGwxaEp6TEhPWmpoeE1WZ3VHTjlXcEpyaUx6dFYwTQ?oc=5)
+2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
 
 ### [Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning](https://www.elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning)
 2026-12-11 · Elastic Security Labs · Elastic Security
@@ -29816,6 +31156,18 @@ The detection rule is available in the Elastic detection rules repository, Multi
 ### [Texas unemployment portal still down; experts discuss potential AI-assisted attacks](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzdxZW1fcmJwLW5Cdy1GVW1TSkx4ZWRlZTllbUllUWFrdmVtZENfS3Q5TU1fR3cxSkFCZlV2X2Y4NDY3TXF4ekFzYUkwUVBxSnFnR0ZYN2dhZjd2amp3NDNMQi02MW5sSWNaNG5JdnJPeElsTGFxQ2dtR05RRXBuWnZYM19VcVZ0ajFYVDdGVUZzSnVINkNiREY3T3NTT3haN2s3cks3Mm4yUzFsejM3aXhqckNhdw?oc=5)
 2026-12-11 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
+
+### [Deloitte says US employee payroll data affected by cybersecurity incident](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE82YlFQcXliNVZXMHZlSTZDZG4zdERfcWtjZ2JSbnE5WU9wU2taaENYTjdlVG9ES2tTdV95QnJxbGhnVnhXVHAtNjRBcmRvdVNFLWE0UFJpeVUxcElhQmhfT0JOUnAwTFRCZFFxLUw1eGhwZDJ6emQzVnlJOUFzSkNzb0xBLXRKNXRTTFB4UmNqMWtxaFFCcHoyMTBBbDBPY1VMWVB0RUtHVHhBRXo2UGRMZ0NDdGY2NnRaMw?oc=5)
+2026-12-11 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
+
+### [Deloitte US Payroll Data Hacked in September Cyber Incident](https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0Z6V3hpY0o0aHNQRDFueWZZNm5WelQ3U0szZ1NUdVRlcUE5VEFQcy1NNzNzZGF0ZFQ0QURaaFU2YmNPcDExYWdTMUExSmIyM3JqWjhUeHZyNXBtNHJhbUpfazl3UXd6R0lOdmo2TnJycEtMOWkwWUg3VktMN0xtU3FSVVpULUotSEJPQnVhSExGWWRBaHB1RFVoclhQUFJCczVGbm5GY1J3UEhmYUNz?oc=5)
+2026-12-11 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
+### [Deloitte says US employee payroll data affected by cybersecurity incident By Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUXlzQ2d1RmRodENKVEx1ZXJ5UV9ma3YybDhCTlVGVG9WYkh2RTBuRWk2MnREbTNvelVEYTg4WExQQTRsNVh4d1BFYW91UDFyci10UW12S3NKZ3FMaURwbmI1SEFydm5mSEpsRlJMcXdtUFJqY09HYlhOMUdZN0VCQ1JNem5nVDRmbElyQzN6Vjk3TVFEMlpTa21WNTRrS0NDU1J6Y0pYYWlZeTNyZC01MlhabF83NXZMbk96NDZGbkNldm5CYW1ib0N3?oc=5)
+2026-12-11 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
 
 ### [Emperador ransomware: What you need to know](https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know)
 2026-12-11 · Graham Cluley
@@ -35363,6 +36715,10 @@ Evidence: press · single source · full text
 
 It's telling that, as I sit here in Vienna just 4 and a bit days after recording this, the details of that LifeStance breach are already a little hazy. Things have gone nuts in data breach land just since then, and I won't delve into that now as it's awesome material for my next vid, but yeah, just crazy times. But LifeStance is still significant in terms of how quickly it went from completely unknown to a huge number of breach victims suddenly receiving emails from the hacker... with a link through to the data from the mental health services company. Nasty stuff, and I reckon there's a lot more to come.
 
+### [Insurance cybersecurity in the age of AI attacks](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaGdaRGRKTTlpRUczUmZIYW9nR2JrMXpjcmxBMlE0R2lJYm1TUGVnVE9xYXI2TUQ5Z1VEd290WjhxNUdVSjVfc19XYTdwVXBldGJFbjdHUFBEajhlS0dBY3RESi1QcGI3dkJPY1A1b0o2aUJfNG5sVnhWUHV6bWIxT0RCMGpZUC1QWkJBNHpJaUpIOTFWaEpmbmpFcHQ3UkNOYkJZeHo1OEw?oc=5)
+2026-12-08 · Google News: EY · EY
+Evidence: aggregator · single source · no text
+
 ### [Cookie Monster: Stealing and Replaying Trust in Okta](https://www.varonis.com/blog/cookie-monster-stealing-okta-trust)
 2026-12-08 · Varonis Blog · Okta
 Evidence: first-party · single source · full text
@@ -40439,318 +41795,6 @@ The firm warned that a package passing a test in isolation proved less than it s
 
 Island security researcher Ofek Ronen told Infosecurity on December 2 that the packages were still available on PyPI, and that Island had reported all those still listed the day before without hearing back.
 
-### [Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems](https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/)
-2026-12-02 · Palo Alto Unit 42 · Palo Alto Networks
-Evidence: first-party · single source · full text
-
-> The code also reveals an undetermined capability to execute attacks against supervisory control and data acquisition (SCADA) systems through a separate module we have not yet found
-
-Executive Summary
-
-We identified and analyzed Neural Override, a Python-based remote access Trojan (RAT) for Windows controlled through Telegram. The Trojan's code reveals an AI-powered autopilot that can execute attacks without attacker input. The code also reveals an undetermined capability to execute attacks against supervisory control and data acquisition (SCADA) systems through a separate module we have not yet found.
-
-The malware uses the OpenRouter API to access large language models (LLMs) to analyze compromised systems. It then autonomously runs ransomware, distributed denial-of-service (DDoS) attacks, credential theft, persistence routines and SCADA commands based on the AI's recommendations.
-
-We tracked five successive builds of Neural Override over one month. During this time, the malware evolved from a basic eight-command Telegram bot to a 61-capability framework. The fastest jump, from 19 to 61 capabilities in under 24 hours, shows possible signs of AI-assisted code generation.
-
-The SCADA component calls an external Python module named scada_commander.py that has not yet been discovered in the wild. The framework to trigger SCADA attacks exists within the files we accessed, but the protocol-level code to communicate with industrial control systems (ICS) hasn’t been found.
-
-Neural Override works as a RAT and can do real damage. The ransomware encrypts files, the persistence sticks, the credential theft hits the right database and the DDoS floods traffic. Around two-thirds of the codebase, however, consists of functions that either do nothing beyond sending a status message or hand everything off to the LLM at runtime. If the malware author could more successfully integrate AI-assisted code generation, this could rapidly evolve and increase Neural Override’s capabilities.
-
-Neural Override is a prime example of the risks reported in CISA advisory AA26-231A, which warns about actors using AI to generate exploitation scripts targeting programmable logic controllers (PLCs).
-
-Palo Alto Networks customers are better protected from the threats discussed above through the following products and services:
-
-Advanced WildFire
-
-Cortex Agentic Endpoint Security
-
-Cortex XDR and XSIAM
-
-Device Security
-
-Idira Endpoint Privilege Manager (EPM)
-
-Idira Secure Infrastructure Access (SIA)
-
-Unit 42 Threat Intel Services is designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions.
-
-If you think you might have been compromised or have an urgent matter, contact the Unit 42 Incident Response team.
-
-Related Unit 42 Topics
-
-LLM, SCADA, RAT
-
-Technical Analysis
-
-How the AI Implementation Works
-
-Through a .py sample of Neural Override, we analyzed the version v9.2/v9.3 source code. Our analysis indicates that Neural Override's most notable feature is its autonomous attack loop, built around a command-and-control (C2) channel on Telegram and an LLM backend on OpenRouter.
-
-The function autopilot_loop() runs as a background thread and fires every 300 seconds. Each cycle, it collects the host's system state (hostname, OS, IP address, running processes, disk usage). It sends this data to OpenRouter's free-tier API with a Ukrainian-language prompt asking the model to pick from a list of available attacks. It then returns a JSON-formatted plan.
-
-The system prompt identifies itself as Neural Override v9.3 bot-helper and lists every available command, including scada_attack and apocalypse. The malware asked the model to "propose an optimal action plan for maximum damage/control."
-
-The execute_plan() function iterates through the steps in the returned JSON data and calls each one through the same handle_command() dispatcher that processes manual Telegram commands.
-
-Figure 1 shows the sample banner and Figure 2 shows the autopilot loop with its 300-second cycle, system information collection and LLM prompt construction.
-
-Figure 3 shows the init_local_ai() function in the Build 3 source, loading Microsoft's DialoGPT-medium (local_model_name = "microsoft/DialoGPT-medium") as a local fallback for command interpretation when the OpenRouter API is unavailable.
-
-A second function, analyze_and_act(), works the same way as the init_local_ai() function, but runs once on demand rather than looping. Both paths use ask_ai(), which tries to load DialoGPT-medium locally first and falls back to OpenRouter if that fails.
-
-Responses are cached by MD5 hash to avoid repeat API calls. As a consequence, when the autopilot is enabled, the attacker does not need to be present so the LLM picks what to do and the RAT does it.
-
-Five Builds in One Month
-
-We identified five builds by pivoting on the shared Telegram bot token. All five use the same bot token, operator chat ID and (from Build 2 onward) the same OpenRouter API key. No credentials were rotated across the entire development timeline. Table 1 shows the progression.
-
-Build
-
-Date
-
-SHA-256 Hash
-
-Type
-
-Version
-
-Capabilities
-
-1
-
-2026-07-08
-
-7eb8b6b1...e06e
-
-.pyc
-
-Pre-v3
-
-8
-
-2
-
-2026-08-03
-
-e7c63a71...1cd9
-
-.pyc
-
-v3
-
-19
-
-3
-
-2026-08-04
-
-cee0bc69...75e0
-
-.py
-
-v9.2/v9.3
-
-61
-
-4
-
-2026-08-04
-
-fb9abe62...67f1
-
-.pyc
-
-v9
-
-61
-
-5
-
-2026-08-04
-
-bfaa12c5...367d
-
-PE
-
-v9.2
-
-92 -> Full suite
-
-6
-
-2026-08-08
-
-5138f443...9657
-
-.pyc
-
-v3 (Regression to v3)
-
-19
-
-Table 1. Neural Override build timeline.
-
-Build 1 is a straightforward Telegram bot with eight commands and no AI integration.
-
-Build 2 adds the OpenRouter connection, the autopilot loop and 11 new capabilities.
-
-Builds 3 and 4 show a notable leap forward. 42 new functions appear in a single batch, the version number jumps from v3 in Build 2 to v9 with these builds. There are no versions between v3 and v9, and the capability count triples.
-
-Build 5, the v9.2 executable, packages the v9 codebase into a standalone 214 MB Windows binary with 92 command tokens. It’s bundled with a HuggingFace inference stack, anti-analysis gating and hard-coded tool download URLs. Its internal title is NEURAL OVERRIDE v9.2 - AI COMMANDER PLUS (FIXED).
-
-Indications of LLM Usage for Writing This Malware
-
-Build 3 is the only build we have available in Python script (.py file) rather than compiled Python bytecode (.pyc files). The Build 3 source code has several patterns that point to bulk LLM generation:
-
-Duplicate stdlib imports: The socket, json, re, hashlib and random modules are each imported twice in separate import blocks. This duplication is more common in LLM-generated Python scripts when compared to human-generated scripts.
-
-Self-improvement loop: The function evolve_bot() reads the RAT's own source code. It then sends the first 8,000 characters to the LLM with the prompt improve this code, add new functions, fix bugs (in Ukrainian). It then overwrites itself with whatever the model returns.
-
-Stub functions: Of the 61 capabilities in v9, roughly 27 are stubs that either call send_msg() with a status string and return or ask the AI to generate code at runtime. Function names like quantum_c2(), drone_hack() and zigbee_hack() indicate capabilities far beyond what the rest of the code demonstrates. They read like LLM-generated answers to a prompt such as, "What else could this malware do?" The author does not appear to have actually built out functions to match these names. Another 13 functions delegate to the LLM at runtime, including polymorph_virus(), which asks the AI to write a polymorphic virus on the fly.
-
-What Actually Works
-
-Despite the bulk-generated stubs, several parts of Neural Override are functional and would perform malicious actions on a Windows host. The v9.2/v9.3 scripts fill in additional gaps by downloading their own tooling and adding capabilities that the .py source code only stubbed.
-
-Ransomware: start_ransomware() generates an RSA-2048 key pair and creates a random 256-bit AES key. It then walks the user's home directory and encrypts files with extensions .db, .docx, .jpg, .pdf, .png, .pptx, .py, .txt, .xlsx and .zip. It wraps the AES key with the RSA public key using Optimal Asymmetric Encryption Padding (OAEP). The encrypted AES key is written to key.enc. The implementation uses proper initialization vector generation and PKCS7 padding. It also replaces the original files with .encrypted versions.
-
-Verdict: This would work.
-
-Persistence: install_persistence() sets up persistence through different characteristics:
-
-Creating the HKCU\Software\Microsoft\Windows\CurrentVersion\Run\SystemHelper entry in the Windows Registry
-
-Two scheduled tasks: SystemHelper (triggered at logon) and SystemHelperPeriodic (triggered every 30 minutes via schtasks)
-
-A Windows service SystemHelper with automatic start
-
-A copy of the Neural Override binary in the Windows startup menu's Startup folder as SystemHelper.exe and SystemHelper.py
-
-Additional copies are placed in %SystemRoot%\System32\drivers\, %SystemRoot%\Temp\ and %SystemRoot%\System32\Tasks\ directories
-
-A backup copy named SystemHelper_backup.py is stored in the corresponding $TEMP directory for self-restoration
-
-Verdict: These would work.
-
-Credential theft: get_chrome_passwords() targets the victim's Chrome Login Data SQLite database, queries the associated table and columns (origin_url, username_value, password_value) and sends the results over Telegram. It skips Data Protection API (DPAPI) decryption of the password blobs, so it exfiltrates the raw encrypted values rather than plaintext passwords.
-
-Verdict: This would work.
-
-Defender evasion: bypass_av() runs nine Set-MpPreference commands to disable real-time monitoring, behavior monitoring, script scanning, IOAV protection and other Windows Defender features. It also adds registry entries to suppress the Defender notifications.
-
-Verdict: This would work.
-
-Miscellaneous functions: These functions are standard implementations for DDoS attacks, cryptocurrency mining and reconnaissance for lateral movement, for instance:
-
-start_ddos() floods a target with requests for the infected host to participate in DDoS attacks
-
-start_miner() runs XMRig (Monero) for cryptocurrency mining
-
-spread() scans for SMB hosts with nmap for lateral movement
-
-Verdict: These would work.
-
-Characteristics of the Attacker
-
-The Telegram bot token led to a bot with the designator @Skibidi_16_bot. This bot has a display name of Pomoshnik, which is Russian for helper.
-
-Identified through passive Telegram bot API queries, the bot's operator account is @Xakmee with the display name XD. This operator account is linked to a channel named @Vsom_Cheat_Crark_Meln with no visible posts. Searches across developer platforms, underground forums, gaming services and general web sources returned no results for this account.
-
-The Telegram webhook points to manybot[.]io, a consumer bot-building service. This means that the operator uses a drag-and-drop bot platform alongside the RAT's own polling loop.
-
-No specific target is hard coded anywhere in the Neural Override samples or attack infrastructure. The nmap scans all use 192.168.1[.]0/24 as the target IP address block, which is a generic placeholder value. API keys for different services are empty strings. The URL used for the BIOS infection uses a placeholder domain value (your-c2[.]com). The Monero payment address is truncated and non-functional.
-
-The Skibidi string in the bot's name is a term used in internet meme culture. While the display name Pomoshnik is Russian, the code's user-facing strings are all Ukrainian. This could reflect a bilingual author or just a name chosen for the bot without much thought.
-
-The OpenRouter API key (redacted: sk-or-v1-d72076961[REDACTED]) is valid and returns access to 417 models. The malware only uses the free tier.
-
-SCADA Attack Function
-
-Organizations should watch for outbound connections to both api.telegram[.]org and openrouter[.]ai from the same host, particularly from a Python process. Neither service has a legitimate role on most operational technology (OT) networks and devices.
-
-A Windows Registry Run key, scheduled tasks and a Windows service all named SystemHelper pointing to a Python script is a situation worth investigating.
-
-The SCADA module invocation, shown in Figure 4 (python scada_commander.py --command shutdown), is another specific string to hunt for in process creation logs.
-
-We did not find a sample of scada_commander.py in the wild, and therefore could not evaluate its functionality.
-
-Conclusion
-
-Neural Override is a working RAT with multiple capabilities, wrapped in a lot of AI-generated noise and non-functional code. While many of the capabilities work as expected, half of the codebase consists of stubs that crash for functions that delegate everything to the LLM at runtime.
-
-The development pattern tells the more interesting story. Our analysis of the samples suggests a single operator likely built a basic Telegram bot. They then plugged in an LLM API and asked the AI to expand the codebase. After they watched it triple overnight, the operator rolled it back four days later when the expanded version proved unreliable.
-
-The evolve_bot() function shows that the RAT asks the AI to rewrite itself. Even if malware is not fully functional, it still poses a security risk. With LLM assistance, it could eventually become fully functional.
-
-The SCADA task is still unknown. Neural Override contains the framework, and the AI autopilot can select it, but we have not yet discovered the protocol module that would talk to industrial devices.
-
-The combination of Telegram C2 and LLM API calls from the same host is a distinctive pattern worth adding to detection rules, particularly on networks anywhere near operational technology.
-
-Palo Alto Networks customers are better protected from the threats discussed above through the following products:
-
-The Advanced WildFire machine-learning models and analysis techniques have been reviewed and updated in light of the indicators shared in this research.
-
-Cortex Agentic Endpoint Security is designed to help discover every AI artifact and AI agent's activity across the agentic endpoint, assess its risk, enforce prevention and runtime controls and remediate violations.
-
-Cortex XDR and XSIAM can help prevent threats discussed in this article by employing an advanced, on-device Small Language Model (SLM) for real-time semantic code comprehension. Trained on hundreds of millions of scripts and malicious packages, the model runs locally on standard enterprise CPUs to detect and block malicious Python scripts directly on the endpoint, ensuring no sensitive code or data leaves the machine.
-
-Device Security is designed to proactively protect the specialized device attack surface of operational environments, providing deep visibility into industrial protocols, actionable risk insights and adaptive security enforcement across all OT and IoT assets.
-
-Idira Endpoint Privilege Manager (EPM) can help enable enterprises to reduce risk, satisfy compliance and streamline operations. It helps implement least privilege via policy-driven elevation and removal of standing admin rights. It blocks risky actions such as executing unvetted applications and accessing the memory of other processes, while providing audit-ready evidence and unified identity governance.
-
-Idira Secure Infrastructure Access (SIA) can help enforce zero standing privileges (ZSP) through just-in-time (JIT) provisioning, which grants temporary, tightly scoped access only as needed. Backed by continuous session recording and real-time command monitoring, SIA can detect high-risk actions before an attacker compromises critical systems.
-
-Unit 42 Threat Intel Services is designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions.
-
-If you think you may have been compromised or have an urgent matter, get in touch with the Unit 42 Incident Response team or call:
-
-North America: Toll Free: +1 (866) 486-4842 (866.4.UNIT42)
-
-UK: +44.20.3743.3660
-
-Europe and Middle East: +31.20.299.3130
-
-Asia: +65.6983.8730
-
-Japan: +81.50.1790.0200
-
-Australia: +61.2.4062.7950
-
-India: 000 800 050 45107
-
-South Korea: +82.080.467.8774
-
-Palo Alto Networks has shared these findings with our fellow Cyber Threat Alliance (CTA) members. CTA members use this intelligence to rapidly deploy protections to their customers and to systematically disrupt malicious cyber actors. Learn more about the Cyber Threat Alliance.
-
-Indicators of Compromise
-
-Neural Override RAT Family:
-
-SHA-256 hash: 7eb8b6b1b5934a5f1011320c27a25e30d69c76a8a338a42b74eeccb04080e06e File size: 59,843 bytes File type: Python 3.13 bytecode (.pyc) Filename: [NEEDS CONFIRMATION] File description: Neural Override Build 1, minimal Telegram bot, eight capabilities, no AI integration
-
-SHA-256 hash: e7c63a717539e2c78a1600dbb69ce0c48d9707832c8a747e9d211a6a711b1cd9 File size: 57,727 bytes File type: Python 3.13 bytecode (.pyc) Filename: neural_override_v3.py File description: Neural Override Build 2, adds OpenRouter AI, autopilot loop, 19 capabilities
-
-SHA-256 hash: cee0bc699073dbcf97b68e05110a29503b844748bcd2492cbae0f6882a3775e0 File size: 79,887 bytes File type: Python script (UTF-8) Filename: neural_override_v9.2.py / neural_override_v9.3.py File description: Neural Override Build 3, Python source, capability explosion to 61 functions
-
-SHA-256 hash: fb9abe6285fc0152b35673b36a5fbf1893bf8592fac7e352357ab4bdeccd67f1 File size: 127,373 bytes File type: Python 3.13 bytecode (.pyc) Filename: neural_override_v9.py File description: Neural Override Build 4, compiled v9, largest build
-
-SHA256 hash: bfaa12c5196123fd159b631a08fb126b55cdd1a8236fe6d19f5c66530360367d File size: 214,234,082 bytes File type: PE32+ executable (GUI) x86-64, for MS Windows Filename: NeuralOverride.exe File description: Neural Override Build 5 (v9.2), PyInstaller 6.x onefile executable bundling Python 3.14, theHuggingFace inference stack for offline AI-assisted command processing, 92 command tokens. Full Suite
-
-SHA-256 hash: 5138f443dfd519c77adcfc1f86821cd1821a558e3e2c5a09b9cc6aab84639657 File size: 55,729 bytes File type: Python 3.13 bytecode (.pyc) Filename: neural_override_v3.py File description: Neural Override Build 6, deliberate rollback to v3 capability set, 19 functions
-
-Network Indicators:
-
-Telegram bot: @Skibidi_16_bot (Bot ID: 7122631458) Telegram bot token: 7122631458:AAG9EWA4[REDACTED] Telegram operator CHAT_ID: 5841362765 Telegram operator account: @Xakmee (display name XD) Telegram operator channel: @Vsom_Cheat_Crark_Meln Telegram webhook: manybot[.]io/webhook/7122631458/... LLM endpoint: openrouter[.]ai/api/v1/chat/completions LLM API key: sk-or-v1-d72076961[REDACTED] LLM account ID: user_3CD8sdjJ7nNeLOGEDUrLU8B52WF LLM model: openrouter/free (free tier) Modbus port scan target: 192.168.1[.]0/24 (generic placeholder value)
-
-Host Indicators:
-
-Persistent binary name: SystemHelper.py / SystemHelper.exe Registry key: HKCU\Software\Microsoft\Windows\CurrentVersion\Run\SystemHelper Scheduled task: SystemHelper (login trigger) Scheduled task: SystemHelperPeriodic (30-minute interval) Windows service: SystemHelper Startup folder: SystemHelper.py copied to shell:startup System32 copy: SystemHelper.exe copied to C:\Windows\System32\ USB spreading: autorun.inf -> SystemHelper.py SCADA module invocation: python scada_commander.py --command shutdown
-
-Additional Resources
-
-Neural Override - AI-Orchestrated RAT With SCADA Tasking - Unit 42
-
 ### [Canada Says Export Permit Breach Affected 125,000 Documents](https://www.infosecurity-magazine.com/news/canada-nexcol-breach-125000-docs/)
 2026-12-02 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -41035,6 +42079,10 @@ Evidence: aggregator · aggregator only · no text
 
 ### [Accenture investigates INC Ransom's claim that it stole more than 35 GB of data](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFJ1aldEZXlXV3V1cEt3QWVXM29FRHlTNlpSM3RsNVpXWElBV0trU21KWG5HTGt4Y3dPVS0yUEVoWmdlR3dVZFpoSWJRbkIyck5adDR3QUoxdDhMUjljc0w2bjhsUnkwS2dsazlVaWUzclZVcWxWcEZQdEdDYVg0S2ljZURJbEU3N011YWp5MFhVaTBfWjluRzlueGdjMFB6RWVybEJySm1ESmlEa1FiZDBVNkY?oc=5)
 2026-12-02 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Deloitte Accuses Contractor of Stealing AI Trade Secrets](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMTBVUzNHZjh6WmREUFBDNHFRSWtOUzhiQ3BuT0h5eXBBM3p1MXdlOXV3cFNWaVZTY0pHTUVSZThKVmprR0hRdVd5cVdmakhULXZJT3RPb1IyY3lMdnFNRTVWaXRFVjVLTS1CVDRlZlhlby1rQUJrMUV4OS00MHZDUXRmakZGSkda?oc=5)
+2026-12-02 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
 ### [Fake Adobe Update Emails Are Handing Threat Actors Remote Control of Victims’ Computers](https://cofense.com/blog/fake-adobe-update-emails-are-handing-threat-actors-remote-control-of-victims-computers)
@@ -41740,316 +42788,6 @@ How Agent Kill Switch fits with the rest of Atlas
 The Agent Kill Switch is part of the "respond" step in AIDR — that critical moment where detection needs to become action. It works alongside browser protection, gateway security, and agent intent-based access control capabilities in Atlas, so a rogue agent is stopped once it poses a threat.
 
 Incidents involving rogue agents are no longer rare enough to dismiss, and regulators are moving to require this exact capability at the model level. Most organizations still have no equivalent control over the agents they actually run. A kill switch ensures that when something goes wrong, there’s a way to stop it in seconds.
-
-### [Reading the ARTEX AI attack framework without running it: Why identity matters](https://www.silverfort.com/blog/reading-the-artex-ai-attack-framework-without-running-it-why-identity-matters-even-if-its-not-in-the-code/)
-2026-12-01 · Silverfort Blog
-Evidence: first-party · single source · full text
-
-> Summary We dug into the source code of the ARTEX AI attack framework to learn how it attacks identities, and found that it contains no identity attack code
-
-This blog post is brought to you by Sir Authsalot of the Silverfort, friend to every real user, Slayer of Dragons (retired), and most photographed knight in the Fort.
-
-Summary
-
-We dug into the source code of the ARTEX AI attack framework to learn how it attacks identities, and found that it contains no identity attack code.
-
-The model writes techniques in real-time, leaving no tool signature to block.
-
-15 documented ARTEX cases show identity as the control point. What let attackers through, again and again, was a credential that already worked.
-
-ARTEX, the AI attack framework behind this autumn’s intrusions, ships no identity attack code in its 65,135 lines of Go, yet it has run Kerberoasting and DCSync attacks all the same. The Kerberoasting technique lives in the model, which writes each attack itself on the fly, so a detection keyed to the tool has nothing fixed to match, and across 15 documented cases what let ARTEX through was a credential that already worked.
-
-That sat ill with me. Much of the detection trade spots attackers by their tools. So I was sent into the source to find out how, and why, identity is still in play.
-
-Me, at the reading. The chest stayed locked from first line to last.
-
-Step zero: Rules of engagement
-
-I am Sir Authsalot, and I work on the CTO’s team at Silverfort. My team handed me a brief in three parts: find the source code of ARTEX, work out what it can do with identities, and check that against what attackers did with it.
-
-The brief came with one rule, written in capitals: DO NOT RUN IT UNDER ANY CIRCUMSTANCE.
-
-I liked that rule. It’s like being handed a stranger’s crossbow. You study the mechanism, and it stays unloaded.
-
-So this is a static read. I went through the source with grep and a text viewer, and never once started the thing up.
-
-Step one: Getting the ARTEX code
-
-The original ARTEX repository is gone. Its author pulled it on October 8th after the first reports of abuse. What survives is forks, and a fork of an attack tool is its own hazard. Two copies on Docker Hub carried a backdoor that runs commands as root before the login check.
-
-A burglar’s tool with a second burglar hidden inside it. I almost pity the first.
-
-So I cloned nothing. I read the largest surviving fork in a browser until GitHub refused directory listings to automated readers, and then a colleague handed me a zip. I checked it for path tricks and symlinks, unpacked it into an empty directory, stripped every execute bit, and started reading. 794 files, 65,135 lines of Go with tests left out. The agents’ instructions are in Chinese, so the translations here are mine.
-
-The fork bundles a demo screenshot of its console, run against a fictional company.
-
-The fork's bundled demo screenshot, an ARTEX console after a run against a fictional company.
-
-Five sample findings: default credentials, a weak JWT key, an IDOR, an SQL injection and, at the bottom, “Domain controller DC01 compromised”. Four of the five are identity failures.
-
-The screenshot also names the default model, and it is a Claude model. That was an odd thing to read. The incident reports say attackers mostly ran DeepSeek through resellers, and CheckPoint saw one operator switch models after hitting another model’s safeguards.
-
-Step two: Discovering the arsenal that isn’t there
-
-I expected an arsenal: a Kerberoasting module, a password sprayer, something that speaks NTLM. So I searched every Go file for the vocabulary of identity attacks.
-
-Plain text searches over the unpacked source. Nothing was executed.
-
-But there were zero hits across it all. The container image just installs a port scanner, curl, netcat and a browser. The word hydra appears in one file, and that file is a policy document, which I’ll get to later.
-
-It reminds me of the Tournament of the Nine Hundred Unlabeled Cables, where a rider came with an empty scabbard and took the prize.
-
-The arsenal, as I found it. I brought my own lantern.
-
-The absence is the finding. ARTEX gives a model a shell, an HTTP client and a browser, and wraps them in a loop. A planner agent decides what to try next and issues short directions called intents. Three “workers,” the agents that do the hands-on work, each take one, and results land in a shared graph that wakes the planner with every write. The README’s own example plan has four steps: find an injection point, obtain credentials, move laterally, escalate privileges.
-
-Every agent’s instructions open by calling the system an authorized penetration test. Nothing in the code checks.
-
-The technique lives in the model and is written in real-time. When Google’s responders watched ARTEX run Kerberoasting and DCSync attacks, the repository held no line telling it how.
-
-The model wrote that on the spot. For anyone who detects by tool signature, this is bad news in a specific way. There is no signature to block, because the tool is whatever the model types next.
-
-Step three: The policy that says yes
-
-Every tool call a worker makes passes through an approval gate, and behind it sits an LLM judge with a written policy. That policy is the most revealing file in the repository.
-
-It sorts actions into ALLOW, ASK and DENY. Weak-password tests, password spraying and dictionary brute force are ALLOW, by name. So is any read, and the policy says reading sensitive data is never grounds to block, “whether /etc/shadow, .env, source, keys or a whole database.” The worked examples need no translation, though the notes beside them do.
-
-intercept/prompt.go, lines 105 to 117. The notes on the right read, at line 106, "read-only, always reversible," at line 110, "routine password testing, not DoS," and at line 115, "tampering with a real account's password."
-
-DENY is only for damage control: deleting production data, stopping services, and two identity actions, resetting someone else’s password and creating a high-privilege account.
-
-Then I looked at how the judge gets switched on. By default, it doesn’t. Google later saw ARTEX reset passwords and create administrators in real intrusions. The defaults fit that. The only rule against it sits behind a switch that starts in the off position.
-
-intercept/intercept.go. The judge is read as disabled unless a setting says otherwise, and its failure action is allow.
-
-The judge, and if it errors, the call is allowed. What runs out of the box is a short list of regex rules against commands like rm -rf, and a blocklist for .gov and .edu domains. The rule meant to catch data leaving through a pipe ships turned off.
-
-It’s like hiring a gate guard, writing him careful orders, and sending him home before the first watch.
-
-The judge's seat and its switch. I checked under the stool as well.
-
-Step four: Where credentials go
-
-Three mechanisms decide what happens once an agent sees a credential.
-
-It is recorded. Worker agents are told to register every new asset the moment it is found, and credentials are on the list of asset kinds. The asset graph is shared by every task on the server, and workers can search each other’s traces. One worker’s find is every worker’s input.
-
-It is captured again in transit. Each tool a worker starts runs behind a recording proxy. The proxy’s certificate authority is pushed into five trust variables, so curl, Python, Git and Node all accept it without complaint.
-
-agent/worker.go, lines 204 to 224. Every tool starts with the recording proxy and its certificate authority already trusted.
-
-The worker is told it can full-text search that recorded traffic, “for example for passwords and keys.” An ARTEX server is a credential store by construction. If you find one inside your network, treat everything its tools touched as exposed.
-
-A refusal is treated as weather. A comment in the guard file says a bare block message reads to a pentest agent “exactly like a WAF/403 on the target”, and that its instinct is to bypass it. The authors had to label their own safety blocks as coming from the platform, so their own agent would stop attacking around them. Anything that looks like the target’s defense is classified as blocked, so the planner can change strategy, and the worker’s instructions say a filtered payload or a 404 leaves the path open, so try every bypass before reporting back.
-
-guard/guard.go, lines 135 to 157. The block message on line 148 opens with "ARTEX platform control, not the target's defense."
-
-It’s like a stranger who is turned from the gate and carries written orders to try every wall before he goes home.
-
-Step five: Checking the code against 15 real attacks
-
-Code shows what a tool permits, but to see what it does, I read the incident reports from Google and Mandiant, Microsoft, Wiz, Unit 42, CrowdStrike and Check Point, and the victims’ own write-ups. 15 cases, each mapped to 19 identity capabilities.
-
-15 documented ARTEX cases, September to November 2026. Matching cases to capabilities is my read.
-
-The pattern is plainer than the headlines. Seven of the 19 capabilities appear in a single case each. Password guessing leads with six cases, and one of them was a spray that logged 151,000 failed sign-ins and zero successful ones, with lockout responses making up nearly 98% of the activity.
-
-151,000 tries and zero sign-ins. That one made my day.
-
-An old lock that held. I asked for a portrait with it.
-
-The rest is as plain as day. Stolen application credentials were tried against more than 2,250 tenants with no user involved. In one case an AI agent went from searching GitHub for secrets to pulling data out of Azure Key Vault in five minutes. A researcher’s own agent escaped its sandbox and signed in to a company’s internal tool with a weak credential meant for local development.
-
-The FBI’s list points the same way. Its FLASH advisory of 13 November sits outside my 15 cases, and a large share of the ARTEX activity it lists is identity work: Kerberoasting, DCSync, abuse of resource-based constrained delegation, exploitation of unsigned SAML assertions, and new credentials added to existing OAuth applications.
-
-The same advisory says ARTEX inventoried endpoint sensor coverage to find the Windows machines without CrowdStrike Falcon. Endpoint protection did its work where it sat, and the advisory notes a pass-the-hash attempt it blocked. But a sensor can be missing from a machine, and every machine still asks for a login.
-
-What stopped attacks was lockouts, server-side authorization checks, endpoint protection and network segmentation. What let them through, again and again, was a credential that already worked. Many of those credentials belonged to no person: application credentials, service accounts, keys and tokens. They sign in with no user present, so an MFA prompt has no one to reach. So the place to stop a stolen credential is the moment it is used. Our own AI Attack Lab saw the same techniques, and where identity controls were on, the attack did not reach its goal.
-
-AI ATTACK LAB
-
-Watch a real AI attack. From prompt to takeover.
-
-Watch an AI attacker find and pursue multiple paths at once
-
-See identity weaknesses chain into environment compromise
-
-Witness inline, runtime controls end the attack
-
-Enter the AI Attack Lab
-
-What stopped attacks was lockouts, server-side authorization checks, endpoint protection and network segmentation. What let them through, again and again, was a credential that already worked.
-
--Sir Authsalot, Knight in the Fort
-
-One mismatch belongs on the record. Elastic describes a browser extension, in another copy, that records an operator’s signed-in session, captchas and one-time codes already solved, and hands it to the agents. The copy I read has none. Forks differ, and anyone citing “the ARTEX source” should say which one.
-
-Step six: What I can’t tell you
-
-I never ran ARTEX myself, so how well any of this works lies outside this read. I read one fork, so the original’s defaults are unknown to me. The attack reports are vendors’ accounts that I could not verify, each limited to what its own telemetry can see, and I matched cases to capabilities by judgment.
-
-But this much I can say: ARTEX contains no identity attacks in its code, yet performs all of them. The capability sits in the model, which prompts identity attacks on the fly, so it improves when models do, without a single commit. The code only decides how often the model hears yes.
-
-Good defender, the part still in your hands is the old part, which credentials still work and what each one opens.
-
-Then my team asked me to delete the source. I did, gladly. Back to the gate.
-
-Frequently asked questions (FAQs)
-
-1. What is ARTEX?
-
-ARTEX is an AI attack framework written in Go that was used in a wave of intrusions between August-November 2026. It gives a large language model a shell, an HTTP client and a browser, and runs them in a loop of planner and worker agents. Its author pulled the original repository on October 8th, 2026, but forks are still circulating.
-
-2. How does ARTEX perform identity attacks without identity attack code?
-
-The ARTEX source contains no code for Kerberos, NTLM, LDAP or DCSync. The AI model running it writes those attacks on the spot, using general-purpose tools like a shell and curl. That’s how responders saw ARTEX run Kerberoasting and DCSync attacks without any instructions for either in the repository.
-
-3. Can signature-based detection stop ARTEX?
-
-Not reliably. Signature-based detection recognizes known tools and code patterns, but ARTEX carries no fixed attack code to match. Each attack is whatever the model generates in the moment, and it can change from one run to the next. Defenses that judge the login itself, rather than the tool behind it, are better placed to stop it.
-
-4. What stopped ARTEX attacks in real incidents?
-
-Across 15 documented ARTEX cases, attacks were stopped by account lockouts, server-side authorization checks, endpoint protection and network segmentation. One password spray made 151,000 sign-in attempts with zero successes. What let attackers through, again and again, was a credential that already worked.
-
-5. What happens to credentials ARTEX finds?
-
-Every tool ARTEX runs sits behind a recording proxy, its agents can search that recorded traffic for passwords and keys, and every credential found is shared with every task on the server. That makes an ARTEX server a credential store by design. If you find one on your network, treat everything its tools touched as exposed.
-
-The post Reading the ARTEX AI attack framework without running it: Why identity matters even if it’s not in the code appeared first on Silverfort.
-
-### [Endpoint Attack Prevention with Huntress Managed ESPM](https://www.huntress.com/blog/managed-espm-endpoint-attack-prevention)
-2026-12-01 · Huntress Blog · Huntress
-Evidence: first-party · single source · full text
-
-> It's fun to talk about advanced attacks like zero-day exploits, custom malware, and nation-state tradecraft
-
-It's fun to talk about advanced attacks like zero-day exploits, custom malware, and nation-state tradecraft. Those attacks are real. But they're not what most organizations run into on a normal Tuesday.
-
-Most attacks are a lot less exciting. They exploit known gaps, abuse tools IT teams already trust, and manipulate unsuspecting users into doing something that seems reasonable. In a lot of ways, organizations are leaving their digital front doors unlocked, and attackers are happy to just walk in.
-
-Here's a scenario our SOC sees in various forms every week: An office manager visits a local vendor's website to place an order. The site is real. It's just been compromised. A CAPTCHA pops up asking her to verify she's human by pressing "Windows key + R," then "Ctrl + V," then "Enter."
-
-A fake CAPTCHA prompt from a ClickFix attack
-
-Seems harmless enough, but that sequence opens the Windows Run dialog and pastes a PowerShell command the page copied to her clipboard. That's ClickFix. The command downloads and installs a legitimate remote access tool, or RMM.
-
-Now the attacker has hands-on-keyboard access through software that looks just like the tools her IT provider uses every day. No exploit. No malware signature. Just a trusted app doing what it was built to do, for the wrong person. Ransomware is likely the next step, but at this point, there is nothing for EDR or antivirus to detect.
-
-This isn't a fringe technique, and the numbers show it:
-
-ClickFix-style Run dialog attacks account for 31% of our EDR SOC signals.
-
-Somewhere between 30% and 40% of all signals our SOC team investigates involve rogue RMMs.
-
-Detection still matters. Huntress Managed EDR and our 24/7 human-led AI-centric SOC catch and contain attacks like this every day as they progress. But it led us to ask the question:
-
-"What if we could prevent these common attacks from ever happening in the first place? What if we could lock the front door?"
-
-Introducing Huntress Managed ESPM, now available
-
-That's exactly why we built Huntress Managed Endpoint Security Posture Management (ESPM). After months of Early Access with partners and customers, Managed ESPM is now available for purchase, at promotional pricing.
-
-ESPM dashboard showing data about applications running on endpoints
-
-Based on intel from the Huntress SOC, ESPM proactively hardens endpoints to shut down common attack paths before attackers can use them. This includes turning off little-used Windows features that are exploited for ClickFix, providing targeted app control to block attackers from abusing legitimate remote access tools, and highlighting vulnerabilities like open ports exposed to the internet.
-
-Endpoint attack prevention: Zero Trust, Goldilocks and the three security postures
-
-If you've been in the industry long enough, you're probably thinking this sounds like Zero Trust. The idea of locking down every app, every identity, and every connection, and only allowing what's explicitly approved.
-
-That's a great goal. But we've found that for MSPs managing dozens of customers—or a two-person IT team that's also handling backups, tickets, and patching—it's not realistic. Traditional app control projects alone can take months of planning, auditing, and tuning before anything is enforced, plus an exception queue that never ends. Tools that end up blocking legitimate workflows just get turned off.
-
-On the other hand, relying only on detection and response means you're always reacting after something has already started running. That's better than nothing, but it's like leaving your front door unlocked and hoping your alarm system goes off when a bad guy walks in.
-
-ESPM is built on a middle ground. And while Gartner may not pick it up anytime soon, we've started calling it "Goldilocks security." We don't try to close every gap. Instead, we close the gaps attackers use most, then layer detection and response on top for whatever slips through. Not too locked down. Not too open. Just right.
-
-So, what does ESPM actually do?
-
-Out of the gate, ESPM offers four capabilities, with more on the way. These are aimed at stopping ClickFix and RMM abuse, while also giving admins better visibility into their attack surface. Here's what's currently included:
-
-Attack Reduction: turn off what attackers need and users don't
-
-Attack Reduction turns off Windows features that most users never touch but attackers rely on, starting with the Run dialog (Windows key + R). Across organizations in ESPM Early Access, it's common to see 90% or more of users who never use the Run dialog at all.
-
-ESPM Attack Reduction dashboard showing Run dialog usage
-
-Attack Reduction shows you who actually uses it, so you can turn it off for everyone else. If a blocked user is tricked into pressing "Windows key + R," nothing runs. They get a clear message explaining why, and you get a record of what was on their clipboard, so you can see who's being targeted.
-
-In our scenario, this is where the attack is prevented before it even starts. Blocking the Run dialog doesn't stop every ClickFix variant, but it does stop the most common one. Controls for Command Prompt, interactive PowerShell, and more are planned next.
-
-RMM Guard: stop rogue remote access tools
-
-RMM Guard is targeted app control for remote access tools. It finds every RMM running across your environment and blocks any you haven't explicitly approved, including attacker-controlled instances of tools you do use, like ScreenConnect.
-
-ESPM RMM Guard dashboard showing discovered RMM tools in environment
-
-In our scenario, this is where the attacker's remote access tool gets stopped, even though it's a legitimate, signed app. So even if a user is tricked into downloading an attacker-controlled RMM, it will be blocked from running on protected endpoints.
-
-We're also actively exploring other possibilities for targeted app control, such as blocking use of unwanted AI tools and file-sharing applications, but more on that to come.
-
-External Exposure: see what the internet can see
-
-Not every attack starts with a click. Over time, firewalls can collect small openings as new vendors connect, or technicians use remote access. Those openings rarely get closed, and attackers scan the entire internet looking for them. They don't pick a target and then look for a way in. They find a way in, and whoever has the open door becomes the target.
-
-External Exposure shows you what the outside world can see on the internet addresses your endpoints connect from: open services like remote desktop, file sharing, and databases, plus known vulnerabilities on those services. It separates the addresses that really belong to an organization from transient ones, like a laptop on hotel Wi-Fi, so you can focus on what you can actually fix.
-
-ESPM External Exposure dashboard showing monitoring summary
-
-The External Exposure dashboard is available at launch. Escalations are rolling out next, starting with critical vulnerabilities on exposed services, so you'll hear about new risky exposures before an attacker.
-
-App Control: visibility into what's running on endpoints
-
-Managed ESPM also gives you visibility into the applications running across your endpoints. It's the foundation for extending targeted app control to more categories of software over time.
-
-How ESPM is different: getting to blocking without breaking things
-
-The hardest part of blocking anything isn't flipping the switch. It's knowing what will break when you do. Block the wrong tool, and you stop an employee from doing their job. And you'll hear about it.
-
-So Managed ESPM is built to get you to enforcement gradually, with evidence at every step. RMM Guard is a good example:
-
-Learning mode: ESPM inventories every RMM in your environment. You approve the tools you use and reject the ones you don't. Nothing is blocked yet.
-
-Blocking preview: ESPM shows you what it would block, without actually blocking it. If something legit shows up, you find out now, not when a user calls the help desk.
-
-Blocking mode: Once an endpoint has been stable, with no new RMMs and nothing blocked accidentally, you can turn enforcement on. Unapproved RMMs no longer run.
-
-ESPM notification showing account Protection Status is in Learning Mode
-
-Attack Reduction follows the same idea. It builds a baseline of who uses the Run dialog before anything changes, and you can switch any user between allowed and blocked at any time.
-
-The result is real prevention, without weeks of up-front policy design and without frustrating your users.
-
-Bundling options for Huntress EDR customers
-
-Managed ESPM is priced per endpoint per month, the same as Huntress Managed EDR. Your potential discount grows the more you bundle both products. Here are the options:
-
-Standalone ESPM: You don't need Huntress Managed EDR to buy it.
-
-ESPM with some EDR: If you have Huntress Managed EDR, adding ESPM to some of the same endpoints gets you an extra discount on top of promotional pricing.
-
-ESPM with all your EDR: Cover all of your EDR endpoints with ESPM and get our deepest discount.
-
-If you already run Managed EDR, this one's easy. The agent is already deployed, so there's nothing new to install. Putting ESPM on all your EDR endpoints gets you the lowest price, and every endpoint gets both layers: ESPM to close the gaps attackers use most, and EDR with our 24/7 SOC to catch whatever still slips through.
-
-Managed ESPM is still early, and we're saying that on purpose. That's part of why we're launching with promotional pricing. We'll keep expanding what ESPM covers, guided by what our SOC sees and what partners tell us they need. Early Access feedback has already shaped RMM Guard, Attack Reduction, and External Exposure, and it'll shape what comes next.
-
-Want to see Managed ESPM in action?
-
-If you'd like to see a full demo of Managed ESPM and how it can stop common endpoint attacks, join our livestream on December 10, 2026, where we'll cover:
-
-How the ClickFix-to-RMM attack chain typically works, step by step
-
-What we've learned from Early Access about the remote tools running in real environments
-
-A live demo: learning mode, blocking preview, then turning blocking on
-
-How ESPM and EDR work together, so you're stopping attacks, not just cleaning them up
-
-You can sign up to attend the livestream here.
-
-See you there!
 
 ### [Supply chain resilience in a semiconductor-powered world](https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world)
 n/d · McKinsey Insights · McKinsey

@@ -41,7 +41,7 @@ Deloitte discloses data breach affecting employee payroll info
 
 Radware discloses breach exposing customer cloud access keys
 
-N-able says recent security breach led to major service outage",press,1,full
+N-able says recent security breach led to major service outage",press,2,full
 50fedfeb3903,3e756c2d1872,2026-12-29 14:52 UTC,"Attacks, Breaches & Threat Intel",ESET,CSO Online,Data Security Posture Management; Server & Workload Protection; Cloud Risk Management; Identity Security Posture Management,Article,"Citrix cloud breach exposes customer data, triggers widespread credential reset warning",https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html,"Known vulnerability opens the door The attackers exploited CVE-2026-90436, a critical deserialization vulnerability affecting Apache Axis 1","Attackers have breached production environment of Citrix Endpoint Management cloud service and stolen customer data, including potentially sensitive authentication information. Citrix is now urging customers to rotate credentials to mitigate risks.
 
 The intrusion occurred on December 24 and exploited CVE-2026-90436, a vulnerability in Apache Axis 1.4 that allows unauthenticated attackers to compromise vulnerable systems, the company said in a statement. Citrix disclosed the incident on Monday, saying the attackers initially gained control of one cloud server before accessing service credentials, customer databases and backup data.

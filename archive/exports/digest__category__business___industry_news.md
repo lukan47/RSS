@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-31 22:17 PHT
-49 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-01 04:53 PHT
+48 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (49)
+## Business & Industry News (48)
 ### [Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data; Settlement Requires Security Improvements](https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/)
 2026-12-29 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -1001,16 +1001,16 @@ Falcon extends industry-leading protection to autonomous AI agents directly with
 2026-12-16 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
-### [Bitsight Appoints Beth Cartier as Chief Information Security Officer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdG5wRElDWGxpQWtiX001bTN2ZktJRjZLNnZJZTREZHFzRm8xYU5qV3N6LTZ2c2tub291d3U1aTFkWlpoZGtaX2RiQ2djSWw5MklrdV9ENVhhdlR2WVhlSkRrT2ZQZG1WRmVkYUZuNDY2eXBUeHB3T1NQd1hzaUlwenR6X29pZE8zRTBkQm1PQjJJMXZWZW1yZnpIS2EtN3dQN1g1MUxxR2pkYjg?oc=5)
-2026-12-15 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
 ### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [Accenture acquires Indigo Consulting to expand identity cybersecurity services](https://news.google.com/rss/articles/CBMicEFVX3lxTFBwVEpiNVk0cEowWUpkbG84WGhXb2VTUXI0a1ZRNTk0UUxEd3RuZHZ0bDdUSTl3amZRdS1kSU9OTEdwbEt3ZFBYVjhKUWF1WDctWUYtalUzbm9qRVFLN1c0bHFlMlNhN1BVeXVHUlctY0M?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Bitsight Appoints Beth Cartier as Chief Information Security Officer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdG5wRElDWGxpQWtiX001bTN2ZktJRjZLNnZJZTREZHFzRm8xYU5qV3N6LTZ2c2tub291d3U1aTFkWlpoZGtaX2RiQ2djSWw5MklrdV9ENVhhdlR2WVhlSkRrT2ZQZG1WRmVkYUZuNDY2eXBUeHB3T1NQd1hzaUlwenR6X29pZE8zRTBkQm1PQjJJMXZWZW1yZnpIS2EtN3dQN1g1MUxxR2pkYjg?oc=5)
+2026-12-15 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [AI hacking agents can be derailed by a game of Tetris, researchers find](https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris)
@@ -1073,7 +1073,7 @@ By integrating Crimson Ray with Cisco’s extensive network, cloud and identity 
 
 Cisco continues to prioritize the integration of intelligent, governed workflows to support the world’s largest security operations, leveraging the data gravity of the Splunk platform to provide comprehensive threat detection and identity governance.
 
-### [NCC Group backed by Panmure Liberum as rising cyber threats fuel earnings growth](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRzlROGttTndPOGplNW5NQXlqLU53VC1UbGJVVi1rQTQ5Q3FPbldtMWxMcFdDMlRSRWZjYWRQYzA2RkZqOXNwWVhDTnE2Umg2dFJwcXlzNzMtazBPYldrZTdVb0lYUEZxWFlpNjY3dUFIMHkxTi0xR1AyY1VGOHBWRk5xVzMxVmFt?oc=5)
+### [NCC Group backed by Panmure Liberum as rising cyber threats fuel earnings growth](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbnR5U0xTSW0tYUZuUnB5dHkzaERqQTVVSGJzbzBxQUlOZTBBUHNHTkFTSlVEOFYya2tCcXBsX3BFVUo2cGJVSUVNMnVkSHpyeDg5M2FSdWpYakZsdlBSdFY2aGotd2xpVlBaYWRFS21PSEgtQ25oeld1N3JrOUdKT1N3UzRnNFItM1RBbUpYSW1hN1VoMVk0TEw1TTZNa1dobU13bDBWbXpWb1VNdUxrTW02X2lMaTlIUEpSTEpMel9JaV9QV0ZfNkF1UnBEdDliM1ZHZ1Rod3RvbHVCaHhxNzBCTm4tQQ?oc=5)
 2026-12-14 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
@@ -1159,19 +1159,19 @@ Less than half (47%) said they have questioned whether the data behind AI output
 
 Commenting on the findings, Scott Beale, CEO at ISC2, said: “Organizations of every kind are still trying to figure out the best ways to adopt, deploy, govern and secure AI. Cybersecurity professionals sit at a unique spot of knowing both the potential and risk this technology offers.”
 
+### [NCC Group appoints Serena Lang as Chair Designate](https://news.google.com/rss/articles/CBMiygFBVV95cUxNLUlBeGE4S0ZySVVnY0NVYzRDUnozSW8waGF5SzQ2R1h4R0ZEdFlIRlRyYUR2T0o2aVNyMnV4Wnd2NklmRGNEemRqYklES1NFZXpWUEpIV2R3X1lJVTFyQWQwcHlPWWx3NndFaThGdldiZXdpWkFhQWxxTmJ3aUlkR2xBUWUxd3hoaUl0Ni1jSFk1YUZVRi0xRWlGN0JjdV8xbXgtMW5fRmZGNFB6V01DMWRqdkhfclJpMi04U3lOUVZWSmVQTU9kcV9n?oc=5)
+2026-12-11 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
 ### [NCC Group sees cybersecurity revenue growth and cyber EBITDA boost in FY26](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHNVQXlsbk1DWkMwRWZjSnNUeVk1bnR6cThIMGhjQ1VSMVAzTXFTeGZRZjkzOXNKRXd3d1Y0SVZGcllBUzN3UnZETnBUS3JIVTZiWXRnZ2tQUEU0VzJMVUtBdlQzSTNaUVdveDg1TEFoNVd2T0V5MzZVV1BuSzE1dDBsZmlNV2ZablZFTndjWFZyVUxY?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [NCC Group plc 2026 Q4 - Results - Earnings Call Presentation (NCCGF) 2026-12-10](https://news.google.com/rss/articles/CBMingFBVV95cUxQYkN5SWxLa0hKV0FVSXJBNnduRzZydUgxRGdiWTlHYm5jbXVoak90b3hhR2xwWU9SMFhwLURJbnNISGFmM3FPWEQyM1V2M0tOWExTNkhTeDFTM2RueE5adDZReVpJR0t2d3pGR3k2dl9yNjU4ZXlEZlNUSnNlTjM3U3FocU03S1kxSGRjME91U0laRlU4SzEtSWtiMWlUUQ?oc=5)
+### [NCC Group H2 Earnings Call Highlights](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVDBVam5OM19UM3k2THdIRFhzcDhIeHRrWWdZVWw0RmFrbmNoSl9HckhZc0ZpdE9aQzJiOGVKcTB5TmpiNzVtQTkzQ1gtbUhfbWd0SjhXNzBsWExfRE5uYjRqa2FMcHJlbUxQaUZKczBqcFlzdU94VkgzYm8ydEd2MjF4U2t1S2lRaVZpSl9QOEM1S1VpS0J5cEFSb1N3djQ?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group shares slump as revenue falls and dividend set to decline](https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2lHZHl2a29VS3VCREJpZ0RTcEljVkQ5R2NEY2dkc0JlMy11RzdFVzcxSnEtM3dYVjFEZTcxczJ1WWFZTXFRUnlmaUdNeXZITXpJd3h3dFBTaUMxcVBKWFNNUWJuWHBreWhaT1FPVjJxQTdzM182WV9NR2dINGw0NkZYTk9QcmZMc1YtOExTbjlRN3ZBUzcwYllfanByYjhPRGJzbzdUTFhTcHduQUdZQ3J2alJwUzFHdVB1Zg?oc=5)
-2026-12-10 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
-### [NCC Group H2 Earnings Call Highlights](https://news.google.com/rss/articles/CBMipAFBVV95cUxPdTA4U1dNUUlxWHRkeDNqbUN2Y0VaX2JsTktCVW9nTm1FWTA2YXRMNEVrLXBxc2UycHdxb1RMOUc5cE51b0dVSUhKVERjQS1PSVd5ampTM2tobEd6bVc1a2JkR2NHdjVycWhMQjFEVl9ieVBvZjlXUXl2Z3ZyYWFla19OQ3p4Y1NDV21rREY2NTR0YnZEekFyVUJlWmRKTUlQV3hQRw?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
@@ -1186,6 +1186,10 @@ Evidence: first-party · 2 sources · excerpt only
 > We believe CrowdStrike is the only pure-play cybersecurity company in the upper-right quadrant of the report; we combine frontline services with the Falcon platform to deliver...
 
 We believe CrowdStrike is the only pure-play cybersecurity company in the upper-right quadrant of the report; we combine frontline services with the Falcon platform to deliver stronger AI security and safety outcomes AUSTIN, Texas --(BUSINESS WIRE)--Dec.
+
+### [TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI](https://news.google.com/rss/articles/CBMiigJBVV95cUxQX181cDZjcFhTUVVkaGtrOHlHUEhGcVlfLWJ5NlJIc29UN2xlUDBJbHBTdUJkU0ZzcXNGbHdkNzJqZ1l4NmZWVkxjeXlUQXBPQkJiajctZEpGU0toQXZINnpWRUt6bTZER3JjZVpEem1DSXRWeHRwWWxzTGZCUFp6ZHE0eGNlSl96b3FNVk1PUFpBRGhuazFjV2xvUGRjREdIc2k2c201LUZLRWlSVnZUQnVpMlcxQWpraFotbUdQakYxVGlSbzB6WS1MYXhKc3BiUDd3d1lqVkdqYjVmYmFPbGdYNmNDQkVQclI1Y3FNVmduSm1QcUtHM2lRU1Q1NFJURnVjeUhkTzUyZw?oc=5)
+2026-12-09 · Google News: WWT · Secureworks
+Evidence: aggregator · aggregator only · no text
 
 ### [UK's NCC Group FY26 revenue and adjusted EBITDA beat estimates on firm demand](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS2toeG1GYW5GMjdCZ0toZDBpUE0wZm1GUEtWRVlfVXJQTjR3X0otOUtnSzZkY3IwMlFFbWtrU0ZxMWdhMmdQSDQ5UmtNZUwzMTRxYXFCeTd4dnRYS1R6d0ZYNTNxRy1MdWVNOWptSUF3REplbUotZmFnZWs2U05Yal84V1dRQkVWLUhOdnUyWmtXUWh4LXRWNXFhSjBPVHRINzZzQ0N6UkR6eGtnVFJoZkNhQUtsenVWSDJFVFhPX1RvcTNCUkNsUl9ndDctUVlDRU5fRmpJQXdRcXpXbE9scA?oc=5)
 2026-12-09 · Google News: NCC Group · NCC Group
@@ -1388,34 +1392,4 @@ Evidence: first-party · single source · full text
 > With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI’s...
 
 With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI’s proactive agents. The enhanced Salesforce plugin adds workflows from Marketing Cloud and Revenue Cloud alongside new Sales Cloud skills. Teams that already use Salesforce can spend less time pulling together customer information and more time responding to customer needs, improving campaigns and moving deals forward, without having to move their data or replace the processes they already use.
-
-### [GuidePoint Security Appoints David French as Chief Commercial Officer](https://www.guidepointsecurity.com/newsroom/guidepoint-security-appoints-david-french-as-chief-commercial-officer/)
-2026-12-01 · GuidePoint Security Newsroom · GuidePoint Security
-Evidence: first-party · single source · full text
-
-> (December 1, 2026) — GuidePoint Security, the cybersecurity advisor and services partner organizations rely on to protect what matters most, today announced the appointment of...
-
-New CCO role strengthens commercial execution as GuidePoint enters next phase of growth
-
-RESTON, Va. (December 1, 2026) — GuidePoint Security, the cybersecurity advisor and services partner organizations rely on to protect what matters most, today announced the appointment of David French as Chief Commercial Officer (CCO).
-
-French joins as AI changes the pace of cybersecurity and enterprises increasingly look to trusted partners for expertise and tailored security solutions. In this newly created role, French will lead commercial strategy and execution, working with GuidePoint’s sales, services and operations teams to accelerate growth and connect customers with the company’s cybersecurity expertise faster. French will report to CEO Scott Rachford.
-
-“GuidePoint’s strength lies in our independent expertise, deep technical capabilities and ability to help customers make informed decisions,” said Rachford. “David’s deep experience in building and scaling cybersecurity organizations will help us bring the full breadth of those capabilities to more customers, while continuing to deliver the personal service they expect.”
-
-French brings more than two decades of cybersecurity leadership experience, having held executive positions at Qualys, Transmit Security, Apiiro and Halcyon. His career spans emerging innovators and established market leaders, with a focus on scaling commercial organizations and helping enterprises address complex security challenges.
-
-“The market and attack surface are evolving at an unprecedented pace, and enterprises need an advisor who can help them keep up,” French added. “Customers come to GuidePoint because they trust the people and the expertise behind them. They get the depth of a specialist and the scale of a national firm, with a focus on measurable security outcomes. I’m excited to make that advantage even more powerful as the company grows.”
-
-For more information on GuidePoint Security, please visit guidepointsecurity.com.
-
-About GuidePoint SecurityGuidePoint Security helps organizations overcome the most complex cybersecurity challenges, mature their security posture, minimize risk and ensure compliance. As a trusted cybersecurity advisor and partner, GuidePoint keeps people, data, and operations safe. We deliver tailored cybersecurity services and offerings that adapt and scale to safeguard the nation’s leading organizations today, while preparing them to confidently face tomorrow’s cyber challenges. More than 5,600 organizations of all sizes and across every industry, and all U.S. cabinet-level agencies, rely on GuidePoint to strengthen their defenses and reduce risk. Stronger Together. Protecting What’s Next. Learn more at guidepointsecurity.com.
-
-### [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026)
-2026-12-01 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> Pairing Continuum’s vulnerability discovery and proposed fixes with OpenAI Daybreak independent review helped us improve the quality of those fixes in our evaluations
-
-“Through our work as an early co-design partner on AWS Continuum, we’re helping shape solutions to the challenges our security team faces, to democratize access to the most impactful tools defenders need. Pairing Continuum’s vulnerability discovery and proposed fixes with OpenAI Daybreak independent review helped us improve the quality of those fixes in our evaluations. By automating routine discovery and remediation tasks, our engineers can focus on more complex policy and operational decisions that require human judgment. This enables us to scale remediation without compromising the rigor that security demands.”
 

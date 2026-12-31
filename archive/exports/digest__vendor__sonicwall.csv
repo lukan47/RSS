@@ -27,47 +27,6 @@ Rocket, in an update to its advisory released last week, said it's aware of ""re
 Federal Civilian Executive Branch (FCEB) agencies are recommended to update their instances to the latest patched version by December 31, 2026.",press,3,full
 3a44b00dc668,d45a85793d87,2026-12-29 12:03 UTC,Vulnerabilities & Patching,SonicWall,Google News: SonicWall,N/A,Article,"CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",https://news.google.com/rss/articles/CBMigAFBVV95cUxPZThQOFBQc28weVVJWGdheHpXYTZIYWt1TjhCVE1BeTItbGlGMGR4UjNKWTB1NWFHQVlpRzZ2Qk13VWVGbWpod0E5Q3hUTW9vYUhFa3pVV2U1N2VsUnI3STBSZE5ZUldqMXQzSXNsWmJMZmtfSmJqeXBQSXFmd2tibg?oc=5,,,aggregator,3,none
 48a59ab67ce6,d45a85793d87,2026-12-29 11:10 UTC,Vulnerabilities & Patching,SonicWall,Google News: SonicWall,N/A,Article,"U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabi...",https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcUgxZ0JBeG1WSmVFU0lxbUlnZmE0YWphUXNqRVEwd1FuOFRvZ1htXzlVSnRMbUNuWWxycE53V0l3cGIwekdKUGZqX2cxRHlUQmVQYlU2ZHFrblphLVR1NGl0eHNMX0hYVTNTdUhqUlB5SVNjOVMwWnp6RWdUVC1uSFk2bVVPZS14aG1QNENnUXJRNTVrUDZ5NGlIR1JrM1ZaUkhKWjBpekpxeF9vYVNhZUcwdTQyekw2aXh6MGVPWHlKWWJZX3RWUEtCOVVqa082Ri1rNzhtZTFOcTMxNFBjQ1FqSmpXTWVFWUhhMFM3dS13MTF6T3ZabHo5NNIBgAJBVV95cUxNOGVBTXFiTU5sQjJHSUdXcF9nTWs0dG9fVTk0ZWpmSVdrY2hPb28tUWhrcFBWZDRMS0tpSHBfeW5xSjJTaGhwakk0RTg1YnZnWFBJMENDZ1Bra2xNMzdKRloxM0Y3ZVprLXNDYm9yalFNUC1BSmhwNlg0YnZadVJCX1JJYzdIM2RTLUVmWS1zbV9hSVA2VFkxWmFzNGdVVEZMZFZOVmlILVl2SEh4WERBNE5SMWVuM1g5NnlmS3VDNHUwSUk2TUEybVh3YkFVT1BLWm5taXRiTU9ITmRhWDRndXJXUmFtVmZsOEtFRzV0Nk9pbzhQbkRUVXdrcE1UX0Vk?oc=5,,,aggregator,3,none
-fde32565250e,d45a85793d87,2026-12-29 10:17 UTC,Vulnerabilities & Patching,SonicWall,Security Affairs,Vulnerability Management; Identity Security Posture Management; Threat Intelligence,Article,"U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog",https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html,"Although its inclusion confirms that CISA considers the vulnerability exploited in the wild, publicly available information does not identify the attackers, describe a specific...","U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog.
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog:
-
-CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability
-
-CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability
-
-CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability
-
-The three vulnerabilities affect a content management platform, a remote-access appliance and a terminal emulation product. Their potential impact ranges from remote code execution and authentication bypass to unauthorized access to internal networks.
-
-The available evidence of exploitation differs significantly across the three cases. In particular, SonicWall has acknowledged suspected attacks, while the information available for the other two vulnerabilities does not establish a publicly attributed threat actor.
-
-The first flaw, tracked as CVE-2026-139968 (CVSS score of 9.8 under CVSS 3.1 and 9.3 under CVSS 4.0), affects Six Apart’s Movable Type content management platform. It is a code injection vulnerability that could allow a remote attacker to execute arbitrary Perl code without authentication. This means an attacker could potentially execute commands on a vulnerable server without first obtaining valid credentials.
-
-The vulnerability affects Movable Type and its Advanced and Premium editions. Six Apart released security updates on December 22, covering versions 9.3.3, 9.0.13 and 8.8.9, as well as Premium version 2.21. On December 24, JPCERT/CC reported that Six Apart had observed attacks exploiting CVE-2026-139968. The attacks have not been publicly attributed to a specific threat actor or cybercrime group. CISA added the vulnerability to its KEV catalog on December 28, requiring US federal civilian agencies to address it by December 31.
-
-The second flaw, tracked as CVE-2026-152654 (CVSS score of 9.8), affects SonicWall SMA 1000 Series appliances, including models 6210, 7210 and 8200v running vulnerable 12.4.x firmware. It is an authentication bypass in the REST API of the appliance’s management console. A remote attacker who can reach the management interface can access configuration data and modify security-related settings without authenticating.
-
-The consequences could be particularly serious when SSH is also accessible. An attacker may be able to modify SSH settings and obtain control of the underlying operating system, potentially compromising a device that provides remote access to corporate networks. SonicWall acknowledged suspected exploitation attempts but initially said that successful compromises of customer systems had not been confirmed. The vendor did not identify the attackers or disclose a responsible threat group. Its investigation guidance recommends checking for suspicious API requests, unfamiliar SSH logins, unauthorized SSH keys and unexpected accounts or scheduled tasks.
-
-The vulnerability affects firmware version 12.4.3-03670 and earlier releases in the affected branch. SonicWall released firmware 12.4.3-04052 as a fix and advised customers to restrict access to management interfaces and SSH if they cannot immediately install the update. CISA added CVE-2026-152654 to its KEV catalog on December 28, with a December 31 remediation deadline for federal civilian agencies.
-
-The third flaw, tracked as CVE-2026-155261 (CVSS score of 7.2 under CVSS 3.1 and 6.9 under CVSS 4.0), affects Rocket Terminal Emulator Web Edition (RTE Web), a product from Rocket Software used to provide browser-based access to terminal environments and backend systems. The vulnerability stems from a missing authentication check on a critical function. It allows remote, unauthenticated attackers to establish TCP connections through the vulnerable application using WebSockets.
-
-This weakness could turn an exposed RTE Web installation into a proxy for reaching other systems. Attackers could use it to enumerate internal networks and connect to hosts that would otherwise be inaccessible from the internet. This creates a potential pathway for reconnaissance and further attacks against internal infrastructure.
-
-According to the CVE record, all 10.x versions of RTE Web are affected. CISA added CVE-2026-155261 to its KEV catalog on December 28, setting December 31 as the remediation deadline for federal civilian agencies. Although its inclusion confirms that CISA considers the vulnerability exploited in the wild, publicly available information does not identify the attackers, describe a specific attack campaign or associate the exploitation with a known ransomware group. CISA also lists its use in ransomware campaigns as unknown.
-
-According to Binding Operational Directive (BOD) 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities, FCEB agencies have to address the identified vulnerabilities by the due date to protect their networks against attacks exploiting the flaws in the catalog.
-
-Experts also recommend that private organizations review the Catalog and address the vulnerabilities in their infrastructure.
-
-CISA has ordered U.S. federal civilian agencies to address the vulnerabilities by December 31, 2026.
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, CISA)",press,3,full
 8c94f4257ae4,8c94f4257ae4,2026-12-29 09:16 UTC,Vulnerabilities & Patching,SonicWall,Google News: SonicWall,N/A,Article,CISA confirms SonicWall auth bypass now exploited in attacks,https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjJHS0hNR2NNamhEQ0NHcllXd3RVaXhpaFVvUHlLQldMM1ZMQzNQOFhSZzBMTEdmbUpRZHVFTUJTN3lmS25NLWtjc1ZGRlVxWUdVNkxPRkk0aHBuYnUyR0FBZ1d3OTllaWlIMzBSWnNkWTBkS2F4eXVwclNtU1hmWjZIemFSblYydWE2dlFsVUstRmI2WUl0OHpFQzhWczBhSmJJcTJPX2xHVjRz?oc=5,,,aggregator,1,none
 3be065a013b4,3be065a013b4,2026-12-29 09:00 UTC,Vulnerabilities & Patching,SonicWall,Google News: SonicWall,N/A,Article,Cyber Today: CISA sets New Year’s Eve deadline for exploited SonicWall flaw,https://news.google.com/rss/articles/CBMilwFBVV95cUxQTjdIM1ZHdkRMcjU1aFNZb2Zsc0lJcVg1T0cyOU5kU0JOOFpyNFBkV2xaUENGeVZmVjc3WkVOQ2hVcXdkYnd2MzFPTjNIN1ZsYkI3U3pGUFZNaTRYc0c4bjN3U3VjdFk5cXAyZEpZUWNQSVdLZldkWjNaV01zX3BxbEtmTVlRaVdYd0E0NDZnOHBPT0RfS0pj?oc=5,,,aggregator,0,none
 068849afb272,d45a85793d87,2026-12-29 08:00 UTC,Vulnerabilities & Patching,SonicWall,Google News: SonicWall,Vulnerability Management,Article,CISA sets Dec. 31 deadline to patch exploited SonicWall SMA1000 flaw,https://news.google.com/rss/articles/CBMikgFBVV95cUxNck9ZN1YzUWFlYkdGMHlMS1liaUZ2TTc1a01NcUJkWEhzeDA0b01MS1gwWE9FSldvXzdock9kZmM0NENqa1dCQWxTZzBKZE1QVE9ITVpIdjAtTWFBLWxmOW5DVDFhc3NpaUJwMXF1VmFqMHJRRkJyaFVXalVfUWVaVDJXRWp1VUZIUHpQc3dEOTJMdw?oc=5,,,aggregator,3,none

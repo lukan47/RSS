@@ -1,8 +1,104 @@
-# CI Overwatch digest: 2026-12-31 22:17 PHT
-64 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-01 04:53 PHT
+67 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (64)
+## Policy, Legal & Compliance (67)
+### [NSA Cryptographic Update: Understanding the Cryptographic Risk Surface and Updating Your Security Posture to Combat New Threats](https://blog.checkpoint.com/security/nsa-cryptographic-update-understanding-the-cryptographic-risk-surface-and-updating-your-security-posture-to-combat-new-threats/)
+2026-12-31 · Check Point Blog · Check Point
+Evidence: first-party · single source · full text
+
+> AI has quickly altered that balance of power between attackers and defenders by accelerating mathematical research, vulnerability discovery, and exploit development
+
+On December 30, 2026, the National Security Agency (NSA) — joined by ODNI, ONCD, CISA, and NIST — moved from broad warning to concrete action. While the agencies’ initial December 2 announcement highlighted concerning developments in cryptographic research and urged faster post-quantum migration without naming targets, the latest joint statement provides the cyber community with much greater specificity, formally identifying particular cryptographic mechanisms for accelerated replacement, including deprecated Diffie-Hellman groups (such as IKE groups 22, 23, and 24), DSA, elliptic curve pairing-based cryptography, and certain prime field elliptic curves such as P-256 and Ed25519.
+
+Technology leaders (including Google) had already signaled which mechanisms were likely at risk. But what changed this week is the formal backing of U.S. government authorities. Even for organizations outside federal mandates, the NSA’s recommendations carry significant weight in setting global security expectations. More importantly, they underscore a broader reality: cryptography is embedded across virtually every layer of modern infrastructure.
+
+When executives think of encryption, they picture messaging apps, online payments, or VPNs. In practice, encryption underpins everything from bank transactions and critical infrastructure to internal server-to-server traffic. Understanding where these dependencies “live” is the first step in a complex, enterprise-wide transition.
+
+The Democratization of Vulnerability Discovery
+
+The catalyst behind this urgency, of course, is the processing speed we’re seeing in the latest AI models. Historically, uncovering significant weaknesses in cryptographic primitives required world-class researchers, deep mathematical expertise, and nation-state resources. AI has quickly altered that balance of power between attackers and defenders by accelerating mathematical research, vulnerability discovery, and exploit development.
+
+It is important to draw a distinction between a mathematical breakthrough and the immediate ability to exploit it. A discovery made by an advanced AI model does not instantly hand every attacker a key to break encryption. But, as findings become public and are folded into research, open-source tools, and future AI models, the barriers to entry drop considerably. As we’ve noted for some time, AI is making the capabilities that were once exclusive to nation-states far more accessible to smaller, less-resourced threat groups resulting in not just faster attacks, but a surge in the volume, sophistication, and accessibility of offensive cyber capabilities.
+
+Crypto Agility: Building for Continuous Change
+
+If there is one strategic lesson to take from the past month, it is that selecting today’s strongest encryption algorithm is not enough.
+
+Organizations must build for crypto agility, building a posture where they can quickly transition between cryptographic algorithms and protocols, doing so with minimal cost, complexity, and operational disruption.
+
+Anthropic’s recent mathematical research into post-quantum mechanisms reinforces why PQC cannot be viewed as a final endpoint. While existing PQC standards have not been broken, ongoing cryptographic research guarantees that standards will continue to evolve. Organizations should demand crypto agility from every technology vendor today, making it a core requirement in procurement, vendor selection, and enterprise architecture.
+
+Post-Quantum Adoption Is Already Underway
+
+Check Point has already seen a more than 120% increase in customer adoption of post-quantum protocols, driven by governments as well as enterprises in the chemical and information technology sectors.
+
+Following the NSA’s latest announcement, adoption is poised to accelerate rapidly across additional industries, making post-quantum readiness a defining strategic priority throughout 2027.
+
+We’ve Been Preparing for This Moment. Has Your Organization?
+
+Check Point began its post-quantum preparations in late 2023 and started executing its technology roadmap in 2024.
+
+Because of that early groundwork, we can respond to emerging risks by accelerating existing plans rather than starting from scratch. We now expect to complete our planned transition by Q1 2027, well ahead of our original end-of-2027 target, while expanding support for additional cryptographic algorithms.
+
+Across products where post-quantum capabilities have already been introduced, we provide supported alternative cryptographic mechanisms, enabling customers to transition depending on their products, versions, and configurations.
+
+Beyond post-quantum cyrypography itself, our product strategy centers on giving customers lasting flexibility to adapt to future cryptographic shifts while reinforcing a prevention-first, autonomous security posture.
+
+How Your Business Should Respond – A Simple Action Plan
+
+Cryptographic migration cannot happen overnight – so treat this development as a point of operational urgency, but not panic.
+
+Replacing a protocol frequently requires coordinated changes on both sides of a communication channel, and rushed, uncoordinated updates risk disrupting critical business operations.
+
+Organizations should work to address this immediately using a structured, risk-based approach:
+
+1. Map your exposure: Identify where the algorithms named in the NSA announcement appear across your infrastructure and third-party products.
+
+2. Transition or press vendors: Implement supported alternatives where available and where they are not, demand a clear solution and migration timeline from vendors. Where no alternative exists, consider temporarily restricting sensitive data over affected channels.
+
+3. Prioritize by risk: Focus remediation efforts using three core factors:
+
+Risk Factor
+
+Key Considerations
+
+Data sensitivity
+
+Customer records, payment card details, personal identifiers, financial and healthcare data
+
+External exposure
+
+Whether a system is internet-facing or confined to an internal network
+
+Business criticality
+
+Organizational dependence on the system and the impact of potential disruption
+
+Internet-facing systems handling sensitive data belong at the top of the queue, while lower-risk internal systems can follow in phased waves.
+
+By pairing disciplined risk prioritization with crypto-agile, preemptive security architectures, organizations can navigate 2027’s transition with confidence and resilience and be on firm footing for whatever cryptographic shift comes next.
+
+### [France prosecutors say suspect same hacker behind holiday cyberattacks](https://databreaches.net/2026/12/31/france-prosecutors-say-suspect-same-hacker-behind-holiday-cyberattacks/)
+2026-12-31 · Databreaches.net
+Evidence: press · single source · excerpt only
+
+> Clara Wright and Kilian Fichou report: French prosecutors said Thursday they suspected the “same malicous actor” was behind four cyberattacks that could have stolen the data of...
+
+Clara Wright and Kilian Fichou report: French prosecutors said Thursday they suspected the “same malicous actor” was behind four cyberattacks that could have stolen the data of millions of people during the year-end holidays. Paris prosecutor Laure Beccuau’s office said that it suspected the same hacker “OxRuby” was responsible for cyberattacks on the parliament and...
+
+### [NSA names the crypto algos AI has weakened, ruins NYE plans everywhere](https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764)
+2026-12-31 · The Register Security
+Evidence: press · single source · full text
+
+> Casting a pall over New Year's Eve festivities, the National Security Agency has decided to specify which cryptographic algorithms have been threatened by AI advancements,...
+
+Casting a pall over New Year's Eve festivities, the National Security Agency has decided to specify which cryptographic algorithms have been threatened by AI advancements, leaving defenders with plenty of work to do. A December 30 announcement from the NSA, CISA, NIST, the Office of the Director of National Intelligence, and the Office of the National Cyber Director highlights four categories of cryptography that it says should be replaced by post-quantum cryptography “on an accelerated timeline” due to looming AI threats. The announcement follows up on an alert published in early December warning that some algorithms were at risk due to AI advancements, but without specifying which ones. The Digital Signature Algorithm (DSA), certain deprecated Diffie-Hellman groups (like IKE groups 22, 23, and 24), elliptic curve pairing-based cryptography, and cryptography based on prime field elliptic curves other than P-384 and P-521 were identified in the announcement as being at risk due to AI advancements. In its own statement, NIST said that it’s accelerating the transition away from quantum-vulnerable public-key algorithms in response to recent AI advances and progress in quantum computing. The NSA says DSA, the deprecated Diffie-Hellman groups, and pairing-based cryptography are the most vulnerable and that organizations should mitigate the risks immediately. NIST has deprecated elliptic curve cryptography (ECC) on curves smaller than 384 bits, including the widely used P-256, and recommends migrating off them now. NIST said that the aforementioned curves will be disallowed after December 31, 2027, with limited exceptions for legacy uses. The agency intends to deprecate other quantum-vulnerable public-key algorithms, like RSA and ECC on P-384 and larger curves, after December 31, 2028. After December 31, 2032, all quantum-vulnerable public-key algos “are planned to be generally disallowed.” The confirmation of weaknesses in specific algorithms is nice to finally have, says Chris Hickman, chief security officer of Ohio-based cybersecurity firm Keyfactor. “Until now, security teams have been following breadcrumbs, trying to understand which cryptographic algorithms were at risk,” Hickman told The Register in a statement. “Now we know where to start.” As far as Hickman is concerned, that starting point is making clear the massive scale of the problem that security professionals have ahead of them. “My research has identified more than 10 billion digital certificates using the identified elliptical curve cryptography algorithms that now warrant scrutiny,” Hickman explained. That doesn’t account for all the consumer devices, passkeys, and other systems that now need to be shored up to keep not only company secrets, but also people safe. “For consumers, the advice is to follow manufacturer guidance and keep devices updated through trusted channels,” Hickman added. “For businesses, the priority is identifying where the affected cryptography is used, understanding which systems depend on it, and determining how to replace it without disrupting operations.” In other words, don't drain the champagne glasses too aggressively tonight, infosec pros – there's a security project with your name on it and “URGENT: 2027” stamped all over it.®
+
+### [Dutch Court Bans Meta Smart Glasses](https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html)
+2026-12-31 · Schneier on Security
+Evidence: press · 3 sources · no text
+
 ### [NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html)
 2026-12-31 · The Hacker News
 Evidence: press · single source · full text
@@ -3258,42 +3354,4 @@ SEE EVO IN ACTION
 Secure AI adoption at scale with Evo
 
 Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.
-
-### [FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools](https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/)
-2026-12-01 · Infosecurity Magazine
-Evidence: press · single source · full text
-
-> The Trump administration has launched a 90-day campaign to help government institutions and businesses protect critical infrastructure from AI-driven cyber-attacks
-
-The Trump administration has launched a 90-day campaign to help government institutions and businesses protect critical infrastructure from AI-driven cyber-attacks.
-
-This FBI-led initiative, Countershift, started on November 30 and will run until the beginning of March 2027.
-
-Involving all 55 FBI field offices, it will be available to organizations ranging from Fortune 100 companies and local businesses across several critical industries, including finance and utilities, to police departments and county government administrations.
-
-Announcing the new initiative in a video, Brett Leatherman, head of FBI Cyber, said his agency will walk beneficiaries of Countershift through six shifts defenders face today and provide them with a defensive action they can take for each.
-
-These six shifts are:
-
-Defend at machine speed
-
-Secure machine identities
-
-Secure the software
-
-Secure and harness AI
-
-Verify who gets access
-
-Operate through disruption
-
-Additional resources will also be available on a dedicated website.
-
-Leatherman said the initiative stemmed from the increasing adoption of AI-driven penetration testing tools – also known as agentic offensive frameworks (AOFs) – like ARTEX, CyberStrikeAI and Cairn.
-
-“In November, the FBI warned about a tool attackers were using to automate intrusions. In some cases, they went from targeting an organization to gaining privileged access in under three hours,” he recalled.
-
-On November 13, the Bureau published a Flash notice warning that attackers were using one of these tools, ARTEX, in cyber malicious campaigns targeting organizations globally since at least August 2026.
-
-More recently, on December 1, the US Cybersecurity and Infrastructure Security Agency (CISA) said in a new emergency bulletin that it had observed threat actors using AOFs including ARTEX, Cairn, PentAGI, HexStrike and CyberStrikeAI, to “accelerate and scale intrusions.”
 

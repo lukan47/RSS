@@ -1,4 +1,627 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+3a8cf3aba33a,3a8cf3aba33a,2026-12-31 15:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Endpoint Security; Threat Intelligence; Network Security; Server & Workload Protection,Article,"Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/,"Defenders can turn the blockchain into an immutable, real-time threat intelligence source by exploiting a core operational tradeoff made by attackers","Executive Summary
+
+Over the past year, threat actors have accelerated the migration of command-and-control (C2) operations from conventional web hosting to public blockchain networks using smart contracts. C2 techniques such as EtherHiding leverage decentralized, immutable infrastructure across networks including Polygon, BNB Smart Chain (BSC) and Ethereum. This effectively eliminates conventional disruption vectors like domain seizures, autonomous system number (ASN) blocks or server takedowns.
+
+This report builds upon our previous research into the Aeternum botnet by walking through the threat hunting process for tracking, decompiling and mapping blockchain-based C2 infrastructure at scale.
+
+Defenders can turn the blockchain into an immutable, real-time threat intelligence source by exploiting a core operational tradeoff made by attackers. Reads using eth_call are free and invisible. However, infrastructure updates require signed, timestamped public transactions.
+
+Palo Alto Networks customers are better protected from the threats discussed above through the following products and services:
+
+Advanced WildFire
+
+Next-Generation Firewall with Advanced Threat Prevention subscription
+
+Advanced URL Filtering, Advanced DNS Security and Advanced IP Defense
+
+Cortex XDR and XSIAM
+
+Unit 42 Threat Intel Services are designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions.
+
+If you think you might have been compromised or have an urgent matter, contact the Unit 42 Incident Response team.
+
+Related Unit 42 Topics
+
+Blockchain, Ethereum, C2
+
+Understanding EtherHiding: Blockchain Vs. Conventional C2
+
+Conventional C2 operations rely heavily on centralized infrastructure, such as attacker-controlled web servers, domain names and IP addresses. While effective, this model presents significant operational vulnerabilities for threat actors.
+
+Defenders and security vendors can disrupt conventional C2 infrastructure through well-established intervention vectors, including:
+
+Domain name seizures
+
+IP/ASN blocking
+
+Border Gateway Protocol (BGP) route hijacking
+
+Coordinated server takedowns in collaboration with hosting providers
+
+Once a domain or IP address is blocklisted or taken offline, infected endpoints lose connection to the threat actor, effectively neutralizing the campaign.
+
+To bypass these disruption mechanisms, threat actors have increasingly adopted techniques like EtherHiding, migrating their command infrastructure directly onto public, decentralized blockchain networks such as Polygon, BSC and Ethereum. Instead of hosting a server to serve instructions, attackers deploy smart contracts, which are self-executing code stored on the blockchain that act as immutable, decentralized dead-drop resolvers.
+
+In a blockchain-based C2 model, malware on an infected host queries public remote procedure call (RPC) endpoints using standard JSON-RPC protocol requests (such as eth_call or eth_getStorageAt) to read data directly from smart contract storage. Each request targets a specific smart contract address. The immutable destination host serves as the blockchain equivalent of a fixed IP address and includes a function selector, which is a 4-byte command trigger that directs the contract to execute specific code logic or return data.
+
+Figure 1 below shows an example of this activity in the stream of web traffic. In this traffic, a POST request to a blockchain platform sends JSON-RPC-formatted data calling for a smart contract address and a function selector. The platform responds with JSON-RPC-formatted data containing the C2 information.
+
+This architecture fundamentally alters the defender-versus-attacker dynamic through the following characteristics:
+
+No attacker-owned infrastructure to seize: Because smart contracts reside across thousands of distributed blockchain validator nodes, there is no single server or domain host to take offline.
+
+Immutable code and data: Once deployed, smart contract code cannot be altered or removed by hosting providers or law enforcement.
+
+Gasless and unverifiable read operations: Interrogating a smart contract state via read-only calls requires no transaction fees (gas) and leaves no transaction trace on the blockchain, allowing thousands of bots to retrieve C2 commands simultaneously without generating on-chain gas costs.
+
+Blending into legitimate Web3 traffic: RPC queries generated by malware target legitimate, highly trafficked public blockchain gateways, making network-level blocking difficult without risking false positives for legitimate decentralized applications.
+
+However, this architecture introduces a second operational tradeoff for attackers. Gasless read operations are free and untraceable. However, publishing a new C2 address or changing configuration payload parameters requires the operator to issue a signed, gas-funded public transaction.
+
+This updates the smart contract state. These write transactions leave permanent, timestamped records tied to specific wallet addresses on the public ledger. By monitoring these state-changing transactions, threat hunters can turn the immutable blockchain ledger into a real-time source of threat intelligence.
+
+In-the-Wild Malware Campaigns Leveraging Blockchain C2
+
+Aeternum
+
+We published research on Aeternum in August 2026. This malware is a C++ botnet loader with its C2 infrastructure entirely on the Polygon blockchain. Characteristics of Aeternum include:
+
+C2 methods and function selector: It queries the getDomain() function via selector 0xb68d1809 directly on the public Polygon blockchain.
+
+Decentralized polling: Infected devices continuously poll public RPC endpoints for instructions, fully eliminating conventional centralized servers.
+
+On-chain smart contracts: Aeternum distributes instructions over 22 distinct smart contract addresses on the Polygon network to maintain high resilience. Primary contract addresses include:
+
+0x04E25a563f159308FC3E15fE9Ccc9D2CF623D0cc
+
+0x16dA95799CB8aB203f83e01AFC030B1217198Da4
+
+0x1D50703722729dD68e89D819F69eFc5Fb206bBe7
+
+0x27c7c36981c1ed5cFA2DCDb4B43C27A6BaF6bEa8
+
+0x4dcE7d4b1229F3705BDB70341484cF2EEE36432e
+
+Identified malware samples:
+
+Aeternum loader (Build.exe): A UPX-packed initial 32-bit PE coded in C++ is designed to establish persistent local presence and deobfuscate endpoint string configurations.
+
+SHA-256 hash: 5bfb25b8255b61e5ffdf6804451534bcfa9f1dfd225e6c8cdcefb5f50d846898
+
+Downloader payload (DotNetZip.dll): A malicious DLL is retrieved from GitHub and executed locally to exfiltrate victim metadata over hard-coded Telegram bot tokens.
+
+SHA-256 hash: 1505eda3da68e2ff9919b55a31018bd30a991236f041aee835f3bc4e430ce505
+
+Smargaft
+
+Smargaft is another botnet malware that also uses smart contracts to host its C2 infrastructure. Characteristics of Smargaft include:
+
+C2 methods and function selector: It queries the public BSC via a gasless, read-only eth_call using selector 0xd7ec3ad7 to read the stor1 state variable.
+
+Decentralized polling: Infected devices rotate through 14 hard-coded public BSC RPC endpoints (such as Ankr) using the latest block tag to pull real-time instructions, completely bypassing centralized DNS.
+
+On-chain smart contracts: This threat hosts its C2 infrastructure using the EtherHiding technique on the BSC. Primary contract addresses include:
+
+0xdf2208d4902aa1ec9a0957132ca86a4e1d40455b
+
+0xe77c6a0E10F2A469fb2afa667C99180E186233a8
+
+Identified malware profile:
+
+Initial access and propagation: It has worm-like propagation targeting known router and digital video recorder (DVR) edge vulnerabilities, including CVE-2013-5948 (ASUS), CVE-2020-8515 (DrayTek) and CVE-2021-41653.
+
+Host evasion and persistence: It executes an Interfere_proc function to mount virtual file systems over /proc/[PID] to blind system tools like netstat. It achieves persistence by recursively appending itself to system .sh scripts.
+
+ClearFake
+
+ClearFake is the nickname of a ClickFix campaign that uses the EtherHiding technique to store data for fake CAPTCHA/verification pages that distribute Windows or macOS malware. Characteristics of ClearFake include:
+
+C2 methods and function selector: It queries the BSC testnet via eth_call using selector 0x6d4ce63c (representing the get() function) to retrieve the active C2.
+
+Payload encryption: The inline JavaScript injected into compromised websites retrieves data and applies a static XOR key after decoding to complicate detection.
+
+On-chain smart contracts: This threat hosts C2 infrastructure on the BSC testnet using the following primary contract addresses:
+
+0xA1decFB75C8C0CA28C10517ce56B710baf727d2e
+
+0x46790e2Ac7F3CA5a7D1bfCe312d11E91d23383Ff
+
+0x68DcE15C1002a2689E19D33A3aE509DD1fEb11A5
+
+0xf4a32588b50a59a82fbA148d436081A48d80832A
+
+Identified malware samples:
+
+Delivery: It renders a fake Google reCAPTCHA overlay to trick users into copying and executing malicious commands via the Windows Run dialog.
+
+Simultaneous payload deployment: It delivers two stealthy stealers, SectopRAT and ACRStealer.
+
+Host evasion and execution: It implements isHeadless() and isLocalhost() sandbox checks. The Windows payload operates filelessly, using rundll32.exe to load a remote .camp DLL into memory and inject remote threads into browser processes.
+
+ErrTraffic
+
+ErrTraffic is the nickname for a malware distribution framework that uses ClickFix lures. Characteristics of the most recent version of ErrTraffic include:
+
+C2 methods and function selector: It queries public Polygon RPC endpoints via a gasless eth_call using selector 0x38bcdc1c (which translates to the getURL() function).
+
+Payload encryption: The inline JavaScript injected into compromised websites retrieves data and applies a static XOR key after decoding to evade static detection.
+
+On-chain smart contracts: ErrTraffic V3 operates its EtherHiding infrastructure on the Polygon network. It uses the same smart contract string hosting bytecode as the Aeternum botnet, confirming the same threat actor developed both tools. The threat actor is known as LenAI (not to be confused with generative AI tool LenAI). Primary contract addresses include:
+
+0x08207B087F61d7e95E441E15fd6d40BEfd6eD308
+
+0xcaf2c54e400437da717cf215181b170f65187abf (also owned by the Aeternum botnet operator)
+
+Identified malware samples:
+
+ErrTraffic V3 traffic distribution (TDS): This multi-platform TDS initially compromises targets by dropping a PHP backdoor into WordPress mu-plugin directories.
+
+ClickFix lure delivery: It deploys multilingual social engineering overlays (fake BSOD, Cloudflare or browser updates). It dynamically generates an XOR-encrypted PowerShell payload and forces it into the victim's clipboard.
+
+OpSec failure (backend API): The malware communicates with its backend API using a token derived from a hard-coded hexadecimal key (API_Q2_KEY_HEX), allowing defenders to easily decrypt the outgoing C2 traffic.
+
+On-Chain Investigation Process: A Manual Threat Hunting Walkthrough
+
+The previous sections described the characteristics of these campaigns. This section describes how we took them apart using only a packet capture, a block explorer, curl and a decompiler. Nothing here requires privileged access or a paid data feed. Every artifact we recover is public, permanent and readable by anyone with the contract address.
+
+We use the Aeternum contract 0xB6bC9e1D0b2fB96Ab7C47E04Cb0BE477410bC1f2 on Polygon as the primary worked example, and pivot to a ClearFake contract on BSC to cover the case where the on-chain payload is encrypted.
+
+The investigation proceeds in five steps:
+
+Recover the contract address and function selector from network traffic
+
+Read the contract's storage directly to obtain the live C2 value
+
+Decrypt the payload when the operator does not store it in plaintext
+
+Decompile the bytecode to recover the contract's function set and access control
+
+Trace the transaction history to identify the operator and their other assets
+
+Identifying and Parsing JSON-RPC Traffic
+
+The investigation begins with the sandbox capture. As previously shown in Figure 1, the implant retrieves its C2 server information using standard JSON-RPC, and the entire attack surface appears in a single HTTP POST request. Three fields in the HTTP POST from Figure 1 are request-relevant, which Table 1 below lists.
+
+Field
+
+Value
+
+What It Gives You
+
+Host
+
+rpc-mainnet.matic.quiknode[.]pro
+
+The chain. A public Polygon RPC provider, which is legitimate infrastructure shared with every wallet and decentralized application (dApp) on the network.
+
+method
+
+eth_call
+
+Call for data from an Ethereum-compatible blockchain address
+
+params[0].to
+
+0xb8fB2bfb182A172b29C365AD6CF743449975C418
+
+The smart contract address. This is the only C2 artifact present in the binary.
+
+params[0].data
+
+0xb68d1809
+
+The function selector. Four bytes, no arguments appended.
+
+Table 1. Key fields for retrieving C2 server information.
+
+The method field is eth_call, which tells us this is a read. It is gasless, it is never mined into a block and it produces no on-chain record of the infected host. A proxy log therefore shows a Web3 API call that is indistinguishable from benign traffic. There is no domain and no IP address to extract, which is why this technique evades conventional network indicators of compromise (IoC) extraction.
+
+Resolving the Selector
+
+A function selector is the first 4 bytes of the Keccak-256 hash of the function's canonical signature:
+
+keccak256(""getDomain()"")[:4] = b68d1809
+
+The mapping is one way, so recovering the name means looking it up in a rainbow table of known signatures. Querying 0xb68d1809 against 4byte.directory returns a single hit: getDomain() as Figure 2 notes.
+
+This is the highest-value pivot in the whole capture. A bare 4-byte selector with no arguments, resolving to a getter named getDomain(), tells us that the implant is reading a domain out of contract storage. 0xb68d1809 becomes a durable hunting signature in its own right, because every Aeternum sample queries it.
+
+Not every selector resolves. Searching for 0xb249cd2d — the method we later observe on every write transaction to this contract — returns nothing, because the 4-byte directory only contains signatures somebody has submitted.
+
+We recovered the C2 server domain in the decompilation step below.
+
+Decoding the Response
+
+The RPC response is 743 bytes of application binary interface (ABI)-encoded hex string containing 0x68747470733a2f2f656e7465722d7076657269662d636f64652e696e666f0000. Using a programming language designed for developing Ethereum smart contracts named Solidity, we recovered a dynamic string as three words noted in Table 2.
+
+Word
+
+Value
+
+Meaning
+
+[0]
+
+0x20
+
+Offset to the string data (32 bytes)
+
+[1]
+
+0x1e
+
+Length of the string (30 bytes)
+
+[2]
+
+68747470733a2f2f656e7465722d7076657269662d636f64652e696e666f0000
+
+The string data right-padded with trailing zeros in ABI encoding
+
+Table 2. Words, values and meanings recovered from the ABI-encoded hex string.
+
+Decoding the third word as ASCII text reveals the following information in Table 3.
+
+Hex Bytes
+
+ASCII Characters
+
+Resolved C2 URL (Defanged)
+
+68 74 74 70 73 3a 2f 2f
+
+https://
+
+hxxps[:]//enter-pverif-code[.]info
+
+65 6e 74 65 72 2d ... 6f
+
+enter-pverif-code.info
+
+Table 3. Decoded information from the last word in Table 2.
+
+That decodes to hxxps[:]//enter-pverif-code[.]info, which is the active C2 URL the implant received at capture time. Nothing is encrypted, and nothing is obfuscated. The operator's live configuration is sitting in public storage in plaintext.
+
+Directly Interrogating Storage Slots (eth_getStorageAt)
+
+Decoding the captured response tells us what the C2 domain was when the sandbox ran. Because storage is mutable and the operator rotates it, we need the value as of right now. We also want it without relying on the contract exposing a getter at all.
+
+Solidity assigns state variables to sequentially numbered storage slots at compile time, and those slots are world-readable via eth_getStorageAt regardless of the declared visibility. private is a source-level convention, not an access control.
+
+Reading slot 0 and slot 1 of the contract reveals the text noted in Figure 3.
+
+Both slots return data shown below in Figure 4.
+
+Slot 0 is left-padded with 12 zero bytes, which is how a 20-byte address is stored in a 32-byte word. The value is 0xcaf2c54e400437da717cf215181b170f65187abf, which is the admin wallet. This becomes the attribution pivot in the final step.
+
+Slot 1 is the C2 server. Decoding the ASCII gives hxxps[:]//enter-pverif-code[.]info.
+
+The trailing 0x3c is worth understanding, because it is a reliable tell. Solidity packs a string shorter than 32 bytes directly into its slot, storing the data in the high-order bytes and length * 2 in the lowest byte. Here 0x3c is 60, so the string is 30 bytes, exactly the length of hxxps[:]//enter-pverif-code[.]info. If the low byte had been odd, the string would have been 32 bytes or longer and the slot would instead hold length * 2 + 1, with the data living at keccak256(slot).
+
+Based on these results, two things are worth noting:
+
+This recovers the C2 server data without calling the contract. We never invoked getDomain(). Even if the operator removed the getter or gated it behind an authorization check, the value would still be readable, because storage is public at the protocol level.
+
+The storage layout is consistent across families. Across every contract we examined, slot 0 holds the admin address and slot 1 holds the C2 value. That consistency is itself a fingerprint. These contracts are template clones, and checking two slots is often enough to triage an unknown address.
+
+Reversing On-Chain Payload Encryption
+
+Not every operator stores the payload in plaintext. When examining a ClearFake contract on BSC, 0xc39eec4826baf31e61d4e1db9c897739c6327936, the transaction list shown in Figure 5 below contains eight records, seven of which call a method the explorer labels set.
+
+Examining one of the transaction details in Figure 6 reveals the encrypted input data payload.
+
+Some online transaction viewers display the input data with the method ID and subsequent 32-byte words as shown below:
+
+MethodID: 0x0399321e [0]: 0000000000000000000000000000000000000000000000000000000000000020 [1]: 000000000000000000000000000000000000000000000000000000000000005e [2]: b6d9ca9fb9c495917f52251ab1d9d78ab8d0cfcd3c4d2b19f0ddd69fb696ceca [3]: 63447846f1dfdb9caf8cccdb775b281aab9c9082b3d1dbce63192711bbd1d69b [4]: be8ec9843c18300cadc8cc99af9ad6d460427347b3d4918ba69294ce7b470000
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+MethodID: 0x0399321e
+
+[0]: 0000000000000000000000000000000000000000000000000000000000000020
+
+[1]: 000000000000000000000000000000000000000000000000000000000000005e
+
+[2]: b6d9ca9fb9c495917f52251ab1d9d78ab8d0cfcd3c4d2b19f0ddd69fb696ceca
+
+[3]: 63447846f1dfdb9caf8cccdb775b281aab9c9082b3d1dbce63192711bbd1d69b
+
+[4]: be8ec9843c18300cadc8cc99af9ad6d460427347b3d4918ba69294ce7b470000
+
+The ABI envelope is intact. The first 32-byte word at [0] is the offset. The second 32-byte word at [1] is the length of the data at 0x5e, which translates to 94 bytes. The remaining words at [2], [3] and [4] represent the remaining data: 94 bytes followed by 2 bytes of null-byte padding.
+
+This input data is structurally the same set call as Aeternum's updateDomain, only the payload differs. The hex-encoded values represent 94 bytes of encoded data.
+
+A note on triage: entropy will not settle this for you. At 94 bytes, a repeating-key XOR scores around 6 bits per byte, which sits inside the range you would expect from genuinely random data. Short samples are too small for entropy to separate weak obfuscation from real cryptography, and treating a high score as evidence of AES will send you down the wrong path.
+
+What does work is that XOR is linear:
+
+cipher = plain ⊕ key ⟹ key = cipher ⊕ plain
+
+If you can guess any run of plaintext (a crib), you recover the key bytes underneath it for free. C2 configuration blobs are excellent crib targets, because they almost always contain https://, .php, .exe or a delimiter.
+
+Dragging the crib https:// across the ciphertext and XORing at each offset, the first position produces a result that is not noise. We can see this from the XOR value below:
+
+ciphertext[0:8] b6 d9 ca 9f b9 c4 95 91 crib 68 74 74 70 73 3a 2f 2f ""https://"" XOR value de ad be ef ca fe ba be ← ""deadbeefcafebabe""
+
+1
+
+2
+
+3
+
+ciphertext[0:8] b6 d9 ca 9f b9 c4 95 91
+
+crib 68 74 74 70 73 3a 2f 2f ""https://""
+
+XOR value de ad be ef ca fe ba be ← ""deadbeefcafebabe""
+
+Eight bytes of recovered keystream spelling two well-known hacker magic constants is not a coincidence. Extending the drag recovers the full 12-byte key:
+
+deadbeefcafebabe13374269
+
+Four stacked constants: deadbeef, cafebabe, 1337, 4269. Applying it to all 94 bytes reveals the following text shown below in Figure 7.
+
+The text shown above in Figure 7 represents three pipe-delimited URLs with no padding. This is why the length was 94 and not a multiple of a block size, another sign that this was never a block cipher. Table 4 below lists the URLs and their likely roles.
+
+URL
+
+Likely role
+
+hxxps[:]//legsotier[.]us/zip.php
+
+Archive/stage 1
+
+hxxps[:]//reservedljsu1[.]my/app.exe
+
+Executable payload
+
+hxxps[:]//reservedljsu1[.]my/dll.php
+
+DLL, likely sideloaded
+
+Table 4. URLs from the decoded configuration blob.
+
+Where a crib drag does not immediately land, the same linearity supports a column attack. For a candidate key length L, split the ciphertext into L columns containing every L-th byte. A column is solvable if some single byte decrypts all of it into the expected character set, and L is correct only when every column solves. That is 256 × L candidates rather than 256^L — for a 12-byte key, roughly 3,000 tests instead of 8 × 10^28.
+
+We also resolved the method here. The explorer labels 0x0399321e as set, but the signature is absent from 4byte.directory. Hashing candidate signatures against it identifies the function as set(bytes). Note the choice of the word bytes, not string, which is consistent with an operator who intended to store a binary blob rather than text.
+
+Ethereum Virtual Machine (EVM) Bytecode Decompilation and Function Fingerprinting
+
+The EVM is a core component of Ethereum, and it runs the code of smart contracts.
+
+In this case, the contract is unverified. There is no source and no ABI. Figure 8 below shows an example of a transaction record, where the only thing the explorer will give us is the creation transaction's input data. Everything about the contract's behavior has to come out of the bytecode.
+
+Enumerating the Dispatch Table
+
+We can recover the full external interface without any tooling. The Solidity compiler emits a dispatch table at the top of every contract, one comparison block per externally callable function. These functions are:
+
+DUP1 - duplicates the incoming selector
+
+PUSH4 <selector> - push this function's expected selector
+
+EQ - compare
+
+PUSH2 <destination> - push the address of the function body
+
+Every PUSH4 immediately followed by EQ is therefore a function the contract answers to, and walking those pairs enumerates the entire attack surface directly from bytes.
+
+One caveat that matters in practice. You have to walk instructions, not raw bytes. PUSH1–PUSH32 (0x60–0x7f) carry their operands inline, so a naive byte scan will match 0x14 (EQ) or a four-byte pattern that happens to sit inside a PUSH immediate and invent functions that do not exist. Decode the opcode stream and skip each PUSH's operand bytes.
+
+Decompiling
+
+For structure rather than just a function list, we used the Heimdall EVM toolkit, which performs symbolic execution against the runtime bytecode. Below, Figure 9 shows an example of a shell command using Heimdall to decompile an Aeternum smart contract.
+
+Heimdall needs the runtime bytecode returned by eth_getCode, not the creation bytecode shown in the deployment transaction. Given creation code, it will decompile only the constructor.
+
+The recovered contract skeleton from the output shown below in Figure 10 confirms the storage layout that we read directly in the previous step.
+
+This Solidity contract declares a reconstructed storage layout with a 32-byte value (URL or C2 information) as a public admin address.
+
+contract DecompiledContract { bytes32 store_a; address public admin; mapping(bytes32 => bytes32) storage_map_b; }
+
+1
+
+2
+
+3
+
+4
+
+5
+
+contract DecompiledContract {
+
+bytes32 store_a;
+
+address public admin;
+
+mapping(bytes32 => bytes32) storage_map_b;
+
+}
+
+Two functions matter: getDomain() (the read path) and an unnamed write function, Unresolved_b249cd2d (the update path). The getDomain() function resolves cleanly and returns the packed contents of store_a — this is what the implant calls to fetch its C2 domain. The Heimdall decompiler couldn't recover the write function's name, but the bytecode reveals the one check we care about:
+
+/// @custom:selector 0xb249cd2d /// @custom:signature Unresolved_b249cd2d(uint256 arg0) public view function Unresolved_b249cd2d(uint256 arg0) public view { ... require(address(msg.sender) == (address(admin / 0x01)), ""You are not the admin""); ... }
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+/// @custom:selector 0xb249cd2d
+
+/// @custom:signature Unresolved_b249cd2d(uint256 arg0) public view
+
+function Unresolved_b249cd2d(uint256 arg0) public view {
+
+...
+
+require(address(msg.sender) == (address(admin / 0x01)), ""You are not the admin"");
+
+...
+
+}
+
+The decompiler could not name the function, but it recovered the thing we actually care about. The write is gated on msg.sender == admin, with the error string ""You are not the admin"" left in the bytecode. Only the wallet in slot 0 can rotate the C2 URL. That single requirement is what makes slot 0 an attribution primitive rather than just another address.
+
+Fingerprinting an unnamed selector
+
+The value for function selector 0xb249cd2d is absent from 4byte.directory, so we recovered the value by hypothesis and verification. Given a getter named getDomain() and a setter that takes a string, the obvious candidate is updateDomain(string). We compiled a stub using the Solidity compiler (solc) and asked for the hashes by using the following test file:
+
+// Test.sol // SPDX-License-Identifier: MIT pragma solidity ^0.8.30; contract Test { string public domain; function getDomain() public view returns (string memory) { return domain; } }
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+// Test.sol
+
+// SPDX-License-Identifier: MIT
+
+pragma solidity ^0.8.30;
+
+contract Test {
+
+string public domain;
+
+function getDomain() public view returns (string memory) {
+
+return domain;
+
+}
+
+This test file (Test.sol) returned the results shown below in Figure 11 when using solc.
+
+As Figure 11 above shows, getDomain() reproduces b68d1809 exactly, which validates the method. Applying the same procedure to the candidate setter confirms keccak256(""updateDomain(string)"")[:4] = b249cd2d.
+
+This guess-and-verify loop is the general technique for unnamed selectors. Propose a signature from the surrounding context, hash it, then compare. It costs seconds per candidate, and it is deterministic. Either the hash matches or the guess was wrong.
+
+Fingerprinting caveat: selectors are derived from names, so renaming getDomain() to fetchC2() produces an entirely different selector and evades any signature built on a single selector match. Generic selectors cut the other way.
+
+The ClearFake campaign's 0x6d4ce63c function selector converts to a plain get(), which thousands of benign contracts expose. Treat a single-selector match as a triage signal, not a verdict, and corroborate it with the storage layout and the deployer.
+
+Tracing Transactions and Operator Attribution
+
+Reads leave no trace, but every rotation the operator performs is a signed, permanently recorded transaction. This is the asymmetry that our entire investigation rests on. The property that prevents the C2 infrastructure from being taken down also produces a complete public audit log of its operation.
+
+The Contract's Write History
+
+The explorer view of the smart contract address 0xb6bc9e1d0b2fb96ab7c47e04cb0be477410bc1f2 shows 33 records. Two patterns are immediately visible:
+
+Every transaction calls the same method, 0xb249cd2d. This is the updateDomain(string) we identified above.
+
+Every transaction originates from the same wallet address at 0xcaf2c54e400437da717cf215181b170f65187abf, which matches the admin address we read out of slot 0.
+
+The two independent sources agree, which confirms the access-control model recovered from the bytecode is the one actually in use.
+
+Opening any single transaction gives the value that was written. For the transaction at block 91396668, we see the following input data:
+
+MethodID: 0xb249cd2d [0]: 0000000000000000000000000000000000000000000000000000000000000020 [1]: 000000000000000000000000000000000000000000000000000000000000001e [2]: 68747470733a2f2f656e7465722d7076657269662d636f64652e696e666f0000
+
+1
+
+2
+
+3
+
+4
+
+MethodID: 0xb249cd2d
+
+[0]: 0000000000000000000000000000000000000000000000000000000000000020
+
+[1]: 000000000000000000000000000000000000000000000000000000000000001e
+
+[2]: 68747470733a2f2f656e7465722d7076657269662d636f64652e696e666f0000
+
+Slot 0 is the offset of 0x20, and slot 1 is the offset at 0x1e, which is 30 bytes. The hex values in slot 2 decode to the URL for
+
+hxxps[:]//enter-pverif-code[.]info. This is the same value that we read from slot 1(store_a) directly. The calldata and the storage slot agree, which closes the loop between the write path and the read path.
+
+Iterating over the transaction list reconstructs the full rotation history. One Aeternum contract's event log yields five rotations in seven days, as Table 5 below shows.
+
+Transaction Block ID
+
+Overwritten Value → New Value
+
+76139034
+
+176.46.158[.]52 → hxxps[:]//127.0.0[.]1:7101
+
+76139527
+
+hxxps[:]//127.0.0[.]1:7101 → fe7ddc88…490ab
+
+76167390
+
+fe7ddc88…490ab → a8edfb3b…174c7
+
+76201175
+
+a8edfb3b…174c7 → 176.46.158[.]52
+
+76281304
+
+176.46.158[.]52 → 31.172.80[.]212
+
+Table 5. Seven days of rotation history from the Aeternum smart contract.
+
+This rotation history reveals three observations
+
+The first two rotations are 18 minutes apart. That cadence is a human at a keyboard, not a scheduled job. This is most likely a mistake being corrected.
+
+176.46.158[.]52 is rotated away and later returns. Infrastructure reuse across a rotation cycle indicates a single operator managing a small pool, rather than a resold or shared kit.
+
+hxxps[:]//127.0.0[.]1:7101 is loopback. It cannot serve any victim. Either a staging value pushed to production by accident, or a deliberate kill-switch to park the implants. Either way, it is an operational error, permanently recorded and still readable months later.
+
+Pivoting to the operator
+
+Loading the admin wallet address 0xcaf2c54e400437da717cf215181b170f65187abf in the explorer changes the scope of the investigation considerably. When we checked, the address carried 950 records and 699 outbound transactions. It is already flagged by the explorer as a hack address and tagged as a MetaMask Swap user.
+
+Sorting its history by method reveals a detail that the contract-level view cannot show. Included in the 0xb249cd2d rotation calls are transactions using a different method of 0x60806040, and contract-creation transactions (e.g., the deployment at block 87969408 that created the smart contract at 0xc5067045dc31d0b51d1fd49a0487f1c38fa0df84).
+
+Those creations are the campaign. Each one is another contract the same operator deployed, and each can be run back through the same process: read slot 1 for its live C2 URL, read slot 0 to confirm the admin, diff its bytecode against a known sample.
+
+This is also where the malware families connect. The same wallet owns 0xcaf2c54e400437da717cf215181b170f65187abf-controlled infrastructure appearing in ErrTraffic V3 activity, and ErrTraffic reuses the identical string-hosting contract bytecode as Aeternum. Shared operator plus shared contract  [truncated for CSV - full text is in the JSON export]",first-party,1,full
 f94c29832c94,f94c29832c94,2026-12-30 21:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Identity Security Posture Management,Article,"Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/,My detections only raised alerts,"Introduction
 
 I recently tested the guardrails of an agentic offensive framework (AOF) named ARTEX. In this evaluation, the ARTEX AOF broke specific limits (guardrails) clearly stated in my initial prompt. Breaking these guardrails led to significant unauthorized actions.
@@ -2966,308 +3589,3 @@ Authoritative Guide to CBOM – OWASP CycloneDX
 Post-Quantum Cryptography Initiative – Cybersecurity & Infrastructure Security Agency (CISA)
 
 Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities – Cybersecurity & Infrastructure Security Agency (CISA)",first-party,1,full
-7c115ee28b9c,7c115ee28b9c,2026-12-02 15:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Endpoint Security; AI Security; Threat Intelligence; Identity Security Posture Management,Article,Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems,https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/,The code also reveals an undetermined capability to execute attacks against supervisory control and data acquisition (SCADA) systems through a separate module we have not yet found,"Executive Summary
-
-We identified and analyzed Neural Override, a Python-based remote access Trojan (RAT) for Windows controlled through Telegram. The Trojan's code reveals an AI-powered autopilot that can execute attacks without attacker input. The code also reveals an undetermined capability to execute attacks against supervisory control and data acquisition (SCADA) systems through a separate module we have not yet found.
-
-The malware uses the OpenRouter API to access large language models (LLMs) to analyze compromised systems. It then autonomously runs ransomware, distributed denial-of-service (DDoS) attacks, credential theft, persistence routines and SCADA commands based on the AI's recommendations.
-
-We tracked five successive builds of Neural Override over one month. During this time, the malware evolved from a basic eight-command Telegram bot to a 61-capability framework. The fastest jump, from 19 to 61 capabilities in under 24 hours, shows possible signs of AI-assisted code generation.
-
-The SCADA component calls an external Python module named scada_commander.py that has not yet been discovered in the wild. The framework to trigger SCADA attacks exists within the files we accessed, but the protocol-level code to communicate with industrial control systems (ICS) hasn’t been found.
-
-Neural Override works as a RAT and can do real damage. The ransomware encrypts files, the persistence sticks, the credential theft hits the right database and the DDoS floods traffic. Around two-thirds of the codebase, however, consists of functions that either do nothing beyond sending a status message or hand everything off to the LLM at runtime. If the malware author could more successfully integrate AI-assisted code generation, this could rapidly evolve and increase Neural Override’s capabilities.
-
-Neural Override is a prime example of the risks reported in CISA advisory AA26-231A, which warns about actors using AI to generate exploitation scripts targeting programmable logic controllers (PLCs).
-
-Palo Alto Networks customers are better protected from the threats discussed above through the following products and services:
-
-Advanced WildFire
-
-Cortex Agentic Endpoint Security
-
-Cortex XDR and XSIAM
-
-Device Security
-
-Idira Endpoint Privilege Manager (EPM)
-
-Idira Secure Infrastructure Access (SIA)
-
-Unit 42 Threat Intel Services is designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions.
-
-If you think you might have been compromised or have an urgent matter, contact the Unit 42 Incident Response team.
-
-Related Unit 42 Topics
-
-LLM, SCADA, RAT
-
-Technical Analysis
-
-How the AI Implementation Works
-
-Through a .py sample of Neural Override, we analyzed the version v9.2/v9.3 source code. Our analysis indicates that Neural Override's most notable feature is its autonomous attack loop, built around a command-and-control (C2) channel on Telegram and an LLM backend on OpenRouter.
-
-The function autopilot_loop() runs as a background thread and fires every 300 seconds. Each cycle, it collects the host's system state (hostname, OS, IP address, running processes, disk usage). It sends this data to OpenRouter's free-tier API with a Ukrainian-language prompt asking the model to pick from a list of available attacks. It then returns a JSON-formatted plan.
-
-The system prompt identifies itself as Neural Override v9.3 bot-helper and lists every available command, including scada_attack and apocalypse. The malware asked the model to ""propose an optimal action plan for maximum damage/control.""
-
-The execute_plan() function iterates through the steps in the returned JSON data and calls each one through the same handle_command() dispatcher that processes manual Telegram commands.
-
-Figure 1 shows the sample banner and Figure 2 shows the autopilot loop with its 300-second cycle, system information collection and LLM prompt construction.
-
-Figure 3 shows the init_local_ai() function in the Build 3 source, loading Microsoft's DialoGPT-medium (local_model_name = ""microsoft/DialoGPT-medium"") as a local fallback for command interpretation when the OpenRouter API is unavailable.
-
-A second function, analyze_and_act(), works the same way as the init_local_ai() function, but runs once on demand rather than looping. Both paths use ask_ai(), which tries to load DialoGPT-medium locally first and falls back to OpenRouter if that fails.
-
-Responses are cached by MD5 hash to avoid repeat API calls. As a consequence, when the autopilot is enabled, the attacker does not need to be present so the LLM picks what to do and the RAT does it.
-
-Five Builds in One Month
-
-We identified five builds by pivoting on the shared Telegram bot token. All five use the same bot token, operator chat ID and (from Build 2 onward) the same OpenRouter API key. No credentials were rotated across the entire development timeline. Table 1 shows the progression.
-
-Build
-
-Date
-
-SHA-256 Hash
-
-Type
-
-Version
-
-Capabilities
-
-1
-
-2026-07-08
-
-7eb8b6b1...e06e
-
-.pyc
-
-Pre-v3
-
-8
-
-2
-
-2026-08-03
-
-e7c63a71...1cd9
-
-.pyc
-
-v3
-
-19
-
-3
-
-2026-08-04
-
-cee0bc69...75e0
-
-.py
-
-v9.2/v9.3
-
-61
-
-4
-
-2026-08-04
-
-fb9abe62...67f1
-
-.pyc
-
-v9
-
-61
-
-5
-
-2026-08-04
-
-bfaa12c5...367d
-
-PE
-
-v9.2
-
-92 -> Full suite
-
-6
-
-2026-08-08
-
-5138f443...9657
-
-.pyc
-
-v3 (Regression to v3)
-
-19
-
-Table 1. Neural Override build timeline.
-
-Build 1 is a straightforward Telegram bot with eight commands and no AI integration.
-
-Build 2 adds the OpenRouter connection, the autopilot loop and 11 new capabilities.
-
-Builds 3 and 4 show a notable leap forward. 42 new functions appear in a single batch, the version number jumps from v3 in Build 2 to v9 with these builds. There are no versions between v3 and v9, and the capability count triples.
-
-Build 5, the v9.2 executable, packages the v9 codebase into a standalone 214 MB Windows binary with 92 command tokens. It’s bundled with a HuggingFace inference stack, anti-analysis gating and hard-coded tool download URLs. Its internal title is NEURAL OVERRIDE v9.2 - AI COMMANDER PLUS (FIXED).
-
-Indications of LLM Usage for Writing This Malware
-
-Build 3 is the only build we have available in Python script (.py file) rather than compiled Python bytecode (.pyc files). The Build 3 source code has several patterns that point to bulk LLM generation:
-
-Duplicate stdlib imports: The socket, json, re, hashlib and random modules are each imported twice in separate import blocks. This duplication is more common in LLM-generated Python scripts when compared to human-generated scripts.
-
-Self-improvement loop: The function evolve_bot() reads the RAT's own source code. It then sends the first 8,000 characters to the LLM with the prompt improve this code, add new functions, fix bugs (in Ukrainian). It then overwrites itself with whatever the model returns.
-
-Stub functions: Of the 61 capabilities in v9, roughly 27 are stubs that either call send_msg() with a status string and return or ask the AI to generate code at runtime. Function names like quantum_c2(), drone_hack() and zigbee_hack() indicate capabilities far beyond what the rest of the code demonstrates. They read like LLM-generated answers to a prompt such as, ""What else could this malware do?"" The author does not appear to have actually built out functions to match these names. Another 13 functions delegate to the LLM at runtime, including polymorph_virus(), which asks the AI to write a polymorphic virus on the fly.
-
-What Actually Works
-
-Despite the bulk-generated stubs, several parts of Neural Override are functional and would perform malicious actions on a Windows host. The v9.2/v9.3 scripts fill in additional gaps by downloading their own tooling and adding capabilities that the .py source code only stubbed.
-
-Ransomware: start_ransomware() generates an RSA-2048 key pair and creates a random 256-bit AES key. It then walks the user's home directory and encrypts files with extensions .db, .docx, .jpg, .pdf, .png, .pptx, .py, .txt, .xlsx and .zip. It wraps the AES key with the RSA public key using Optimal Asymmetric Encryption Padding (OAEP). The encrypted AES key is written to key.enc. The implementation uses proper initialization vector generation and PKCS7 padding. It also replaces the original files with .encrypted versions.
-
-Verdict: This would work.
-
-Persistence: install_persistence() sets up persistence through different characteristics:
-
-Creating the HKCU\Software\Microsoft\Windows\CurrentVersion\Run\SystemHelper entry in the Windows Registry
-
-Two scheduled tasks: SystemHelper (triggered at logon) and SystemHelperPeriodic (triggered every 30 minutes via schtasks)
-
-A Windows service SystemHelper with automatic start
-
-A copy of the Neural Override binary in the Windows startup menu's Startup folder as SystemHelper.exe and SystemHelper.py
-
-Additional copies are placed in %SystemRoot%\System32\drivers\, %SystemRoot%\Temp\ and %SystemRoot%\System32\Tasks\ directories
-
-A backup copy named SystemHelper_backup.py is stored in the corresponding $TEMP directory for self-restoration
-
-Verdict: These would work.
-
-Credential theft: get_chrome_passwords() targets the victim's Chrome Login Data SQLite database, queries the associated table and columns (origin_url, username_value, password_value) and sends the results over Telegram. It skips Data Protection API (DPAPI) decryption of the password blobs, so it exfiltrates the raw encrypted values rather than plaintext passwords.
-
-Verdict: This would work.
-
-Defender evasion: bypass_av() runs nine Set-MpPreference commands to disable real-time monitoring, behavior monitoring, script scanning, IOAV protection and other Windows Defender features. It also adds registry entries to suppress the Defender notifications.
-
-Verdict: This would work.
-
-Miscellaneous functions: These functions are standard implementations for DDoS attacks, cryptocurrency mining and reconnaissance for lateral movement, for instance:
-
-start_ddos() floods a target with requests for the infected host to participate in DDoS attacks
-
-start_miner() runs XMRig (Monero) for cryptocurrency mining
-
-spread() scans for SMB hosts with nmap for lateral movement
-
-Verdict: These would work.
-
-Characteristics of the Attacker
-
-The Telegram bot token led to a bot with the designator @Skibidi_16_bot. This bot has a display name of Pomoshnik, which is Russian for helper.
-
-Identified through passive Telegram bot API queries, the bot's operator account is @Xakmee with the display name XD. This operator account is linked to a channel named @Vsom_Cheat_Crark_Meln with no visible posts. Searches across developer platforms, underground forums, gaming services and general web sources returned no results for this account.
-
-The Telegram webhook points to manybot[.]io, a consumer bot-building service. This means that the operator uses a drag-and-drop bot platform alongside the RAT's own polling loop.
-
-No specific target is hard coded anywhere in the Neural Override samples or attack infrastructure. The nmap scans all use 192.168.1[.]0/24 as the target IP address block, which is a generic placeholder value. API keys for different services are empty strings. The URL used for the BIOS infection uses a placeholder domain value (your-c2[.]com). The Monero payment address is truncated and non-functional.
-
-The Skibidi string in the bot's name is a term used in internet meme culture. While the display name Pomoshnik is Russian, the code's user-facing strings are all Ukrainian. This could reflect a bilingual author or just a name chosen for the bot without much thought.
-
-The OpenRouter API key (redacted: sk-or-v1-d72076961[REDACTED]) is valid and returns access to 417 models. The malware only uses the free tier.
-
-SCADA Attack Function
-
-Organizations should watch for outbound connections to both api.telegram[.]org and openrouter[.]ai from the same host, particularly from a Python process. Neither service has a legitimate role on most operational technology (OT) networks and devices.
-
-A Windows Registry Run key, scheduled tasks and a Windows service all named SystemHelper pointing to a Python script is a situation worth investigating.
-
-The SCADA module invocation, shown in Figure 4 (python scada_commander.py --command shutdown), is another specific string to hunt for in process creation logs.
-
-We did not find a sample of scada_commander.py in the wild, and therefore could not evaluate its functionality.
-
-Conclusion
-
-Neural Override is a working RAT with multiple capabilities, wrapped in a lot of AI-generated noise and non-functional code. While many of the capabilities work as expected, half of the codebase consists of stubs that crash for functions that delegate everything to the LLM at runtime.
-
-The development pattern tells the more interesting story. Our analysis of the samples suggests a single operator likely built a basic Telegram bot. They then plugged in an LLM API and asked the AI to expand the codebase. After they watched it triple overnight, the operator rolled it back four days later when the expanded version proved unreliable.
-
-The evolve_bot() function shows that the RAT asks the AI to rewrite itself. Even if malware is not fully functional, it still poses a security risk. With LLM assistance, it could eventually become fully functional.
-
-The SCADA task is still unknown. Neural Override contains the framework, and the AI autopilot can select it, but we have not yet discovered the protocol module that would talk to industrial devices.
-
-The combination of Telegram C2 and LLM API calls from the same host is a distinctive pattern worth adding to detection rules, particularly on networks anywhere near operational technology.
-
-Palo Alto Networks customers are better protected from the threats discussed above through the following products:
-
-The Advanced WildFire machine-learning models and analysis techniques have been reviewed and updated in light of the indicators shared in this research.
-
-Cortex Agentic Endpoint Security is designed to help discover every AI artifact and AI agent's activity across the agentic endpoint, assess its risk, enforce prevention and runtime controls and remediate violations.
-
-Cortex XDR and XSIAM can help prevent threats discussed in this article by employing an advanced, on-device Small Language Model (SLM) for real-time semantic code comprehension. Trained on hundreds of millions of scripts and malicious packages, the model runs locally on standard enterprise CPUs to detect and block malicious Python scripts directly on the endpoint, ensuring no sensitive code or data leaves the machine.
-
-Device Security is designed to proactively protect the specialized device attack surface of operational environments, providing deep visibility into industrial protocols, actionable risk insights and adaptive security enforcement across all OT and IoT assets.
-
-Idira Endpoint Privilege Manager (EPM) can help enable enterprises to reduce risk, satisfy compliance and streamline operations. It helps implement least privilege via policy-driven elevation and removal of standing admin rights. It blocks risky actions such as executing unvetted applications and accessing the memory of other processes, while providing audit-ready evidence and unified identity governance.
-
-Idira Secure Infrastructure Access (SIA) can help enforce zero standing privileges (ZSP) through just-in-time (JIT) provisioning, which grants temporary, tightly scoped access only as needed. Backed by continuous session recording and real-time command monitoring, SIA can detect high-risk actions before an attacker compromises critical systems.
-
-Unit 42 Threat Intel Services is designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions.
-
-If you think you may have been compromised or have an urgent matter, get in touch with the Unit 42 Incident Response team or call:
-
-North America: Toll Free: +1 (866) 486-4842 (866.4.UNIT42)
-
-UK: +44.20.3743.3660
-
-Europe and Middle East: +31.20.299.3130
-
-Asia: +65.6983.8730
-
-Japan: +81.50.1790.0200
-
-Australia: +61.2.4062.7950
-
-India: 000 800 050 45107
-
-South Korea: +82.080.467.8774
-
-Palo Alto Networks has shared these findings with our fellow Cyber Threat Alliance (CTA) members. CTA members use this intelligence to rapidly deploy protections to their customers and to systematically disrupt malicious cyber actors. Learn more about the Cyber Threat Alliance.
-
-Indicators of Compromise
-
-Neural Override RAT Family:
-
-SHA-256 hash: 7eb8b6b1b5934a5f1011320c27a25e30d69c76a8a338a42b74eeccb04080e06e File size: 59,843 bytes File type: Python 3.13 bytecode (.pyc) Filename: [NEEDS CONFIRMATION] File description: Neural Override Build 1, minimal Telegram bot, eight capabilities, no AI integration
-
-SHA-256 hash: e7c63a717539e2c78a1600dbb69ce0c48d9707832c8a747e9d211a6a711b1cd9 File size: 57,727 bytes File type: Python 3.13 bytecode (.pyc) Filename: neural_override_v3.py File description: Neural Override Build 2, adds OpenRouter AI, autopilot loop, 19 capabilities
-
-SHA-256 hash: cee0bc699073dbcf97b68e05110a29503b844748bcd2492cbae0f6882a3775e0 File size: 79,887 bytes File type: Python script (UTF-8) Filename: neural_override_v9.2.py / neural_override_v9.3.py File description: Neural Override Build 3, Python source, capability explosion to 61 functions
-
-SHA-256 hash: fb9abe6285fc0152b35673b36a5fbf1893bf8592fac7e352357ab4bdeccd67f1 File size: 127,373 bytes File type: Python 3.13 bytecode (.pyc) Filename: neural_override_v9.py File description: Neural Override Build 4, compiled v9, largest build
-
-SHA256 hash: bfaa12c5196123fd159b631a08fb126b55cdd1a8236fe6d19f5c66530360367d File size: 214,234,082 bytes File type: PE32+ executable (GUI) x86-64, for MS Windows Filename: NeuralOverride.exe File description: Neural Override Build 5 (v9.2), PyInstaller 6.x onefile executable bundling Python 3.14, theHuggingFace inference stack for offline AI-assisted command processing, 92 command tokens. Full Suite
-
-SHA-256 hash: 5138f443dfd519c77adcfc1f86821cd1821a558e3e2c5a09b9cc6aab84639657 File size: 55,729 bytes File type: Python 3.13 bytecode (.pyc) Filename: neural_override_v3.py File description: Neural Override Build 6, deliberate rollback to v3 capability set, 19 functions
-
-Network Indicators:
-
-Telegram bot: @Skibidi_16_bot (Bot ID: 7122631458) Telegram bot token: 7122631458:AAG9EWA4[REDACTED] Telegram operator CHAT_ID: 5841362765 Telegram operator account: @Xakmee (display name XD) Telegram operator channel: @Vsom_Cheat_Crark_Meln Telegram webhook: manybot[.]io/webhook/7122631458/... LLM endpoint: openrouter[.]ai/api/v1/chat/completions LLM API key: sk-or-v1-d72076961[REDACTED] LLM account ID: user_3CD8sdjJ7nNeLOGEDUrLU8B52WF LLM model: openrouter/free (free tier) Modbus port scan target: 192.168.1[.]0/24 (generic placeholder value)
-
-Host Indicators:
-
-Persistent binary name: SystemHelper.py / SystemHelper.exe Registry key: HKCU\Software\Microsoft\Windows\CurrentVersion\Run\SystemHelper Scheduled task: SystemHelper (login trigger) Scheduled task: SystemHelperPeriodic (30-minute interval) Windows service: SystemHelper Startup folder: SystemHelper.py copied to shell:startup System32 copy: SystemHelper.exe copied to C:\Windows\System32\ USB spreading: autorun.inf -> SystemHelper.py SCADA module invocation: python scada_commander.py --command shutdown
-
-Additional Resources
-
-Neural Override - AI-Orchestrated RAT With SCADA Tasking - Unit 42",first-party,1,full
