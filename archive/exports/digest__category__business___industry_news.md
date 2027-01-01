@@ -1,4 +1,4 @@
-# CI Overwatch digest: 2027-01-01 04:53 PHT
+# CI Overwatch digest: 2027-01-01 09:58 PHT
 48 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
@@ -977,10 +977,6 @@ Organizations interested in learning more about partnering with CyLab and the Cy
 2026-12-17 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
-### [Accenture Makes a $667 Million Cybersecurity Move in Japan — Now All Eyes Are on Earnings](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWjI2ZFlaQ0pFOHNMN3lGMDg1NDItS2ZlVkdPN0dJU2tON3I2TEVNYlphYlc5NXFiNWdjQ1lHaEdzYl9pYmdVbTU2YUc3THZwTXhMTUxFT19PYXpSZXkwZC1LaGF0anJaM0J6YnpVOHpxN3dFUTdJbEN5Z001aHlZSmZxNE9NOXhiMmt6XzZfdDlMbUllTWIwTkEtMGgyQ2JBSDZOalFHSmo3Sm1OY2tVNnBmTWF1bmtGdmhFNVIxb3V2cjRWMUVPay1JRXhILURURmZWLU1xSldCb0RKRkE?oc=5)
-2026-12-16 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
 ### [Fortinet 2026 Security Awareness Report Reveals AI Threats Are Rising Faster Than Workforce Readiness](https://investor.fortinet.com/news-releases/news-release-details/fortinet-2026-security-awareness-report-reveals-ai-threats-are)
 2026-12-16 · Fortinet IR News · Fortinet
 Evidence: first-party · single source · excerpt only
@@ -1171,11 +1167,19 @@ Evidence: aggregator · aggregator only · no text
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
+### [NCC Group plc 2026 Q4 - Results - Earnings Call Presentation (NCCGF) 2026-12-10](https://news.google.com/rss/articles/CBMingFBVV95cUxQYkN5SWxLa0hKV0FVSXJBNnduRzZydUgxRGdiWTlHYm5jbXVoak90b3hhR2xwWU9SMFhwLURJbnNISGFmM3FPWEQyM1V2M0tOWExTNkhTeDFTM2RueE5adDZReVpJR0t2d3pGR3k2dl9yNjU4ZXlEZlNUSnNlTjM3U3FocU03S1kxSGRjME91U0laRlU4SzEtSWtiMWlUUQ?oc=5)
+2026-12-10 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
 ### [NCC Group shares slump as revenue falls and dividend set to decline](https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2lHZHl2a29VS3VCREJpZ0RTcEljVkQ5R2NEY2dkc0JlMy11RzdFVzcxSnEtM3dYVjFEZTcxczJ1WWFZTXFRUnlmaUdNeXZITXpJd3h3dFBTaUMxcVBKWFNNUWJuWHBreWhaT1FPVjJxQTdzM182WV9NR2dINGw0NkZYTk9QcmZMc1YtOExTbjlRN3ZBUzcwYllfanByYjhPRGJzbzdUTFhTcHduQUdZQ3J2alJwUzFHdVB1Zg?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group H2 Earnings Call Highlights](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEttdmtrdzRveUNybEZKTmZaUUwwdnFrMGlWYjltaEN1QWpreUJNUGtsTDhaQmc3QXVjRmdBZEZSSUoydi00UUVJVHkzM2VMNjVvblZVeUdUZm5TcnBRcTM4cDUwNGk5OERTZURMakk5VThDVW5KeUpEV001N2hxcmI0eEgyXzZReUgwTXFGLWlCc1UtcHc?oc=5)
+2026-12-10 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
+### [Earnings call transcript: NCC Group posts FY 2026 turnaround as shares sink 18.8%](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYVhSWEVscFBLTzJPSXVSMjhzVFBIbm01M21lbTdtUHlNcVB5ZXFWQUVla1c2VGF4R1I3VjVINk9sOFlKWVlGcWo0Y2cySGxRR1RVWFc1Z2lnT2hGX01MSTVZOUU3aUE2TXR6SzFYWnlVUzNHSVN3Q1MtM1dvOVN2QWVqVGhteTU4TzVRWHVJZnd1NkFMWE9kVnY1SUFSanVhNDRaUWJjME5qOGY3UEZRYnRpQ21wWS1TZ18wbWl1d0V0dThfakE0Z2N2Yzh5R3R0Q3BtMVdn?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
@@ -1384,12 +1388,4 @@ Evidence: first-party · single source · excerpt only
 > Collaboration brings together Crime Stoppers International’s global crime prevention mission and the Fortinet Training Institute’s free cybersecurity education for primary and...
 
 Collaboration brings together Crime Stoppers International’s global crime prevention mission and the Fortinet Training Institute’s free cybersecurity education for primary and secondary schools worldwide SUNNYVALE, Calif., Dec. 02, 2026 (GLOBE NEWSWIRE) -- News Summary Fortinet ® (NASDAQ: FTNT), a
-
-### [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](https://openai.com/index/expanding-our-salesforce-partnership)
-2026-12-02 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI’s...
-
-With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI’s proactive agents. The enhanced Salesforce plugin adds workflows from Marketing Cloud and Revenue Cloud alongside new Sales Cloud skills. Teams that already use Salesforce can spend less time pulling together customer information and more time responding to customer needs, improving campaigns and moving deals forward, without having to move their data or replace the processes they already use.
 

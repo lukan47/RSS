@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2027-01-01 04:53 PHT
-67 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-01 09:58 PHT
+63 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (67)
+## Policy, Legal & Compliance (63)
 ### [NSA Cryptographic Update: Understanding the Cryptographic Risk Surface and Updating Your Security Posture to Combat New Threats](https://blog.checkpoint.com/security/nsa-cryptographic-update-understanding-the-cryptographic-risk-surface-and-updating-your-security-posture-to-combat-new-threats/)
 2026-12-31 · Check Point Blog · Check Point
 Evidence: first-party · single source · full text
@@ -86,14 +86,6 @@ Evidence: press · single source · excerpt only
 > Clara Wright and Kilian Fichou report: French prosecutors said Thursday they suspected the “same malicous actor” was behind four cyberattacks that could have stolen the data of...
 
 Clara Wright and Kilian Fichou report: French prosecutors said Thursday they suspected the “same malicous actor” was behind four cyberattacks that could have stolen the data of millions of people during the year-end holidays. Paris prosecutor Laure Beccuau’s office said that it suspected the same hacker “OxRuby” was responsible for cyberattacks on the parliament and...
-
-### [NSA names the crypto algos AI has weakened, ruins NYE plans everywhere](https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764)
-2026-12-31 · The Register Security
-Evidence: press · single source · full text
-
-> Casting a pall over New Year's Eve festivities, the National Security Agency has decided to specify which cryptographic algorithms have been threatened by AI advancements,...
-
-Casting a pall over New Year's Eve festivities, the National Security Agency has decided to specify which cryptographic algorithms have been threatened by AI advancements, leaving defenders with plenty of work to do. A December 30 announcement from the NSA, CISA, NIST, the Office of the Director of National Intelligence, and the Office of the National Cyber Director highlights four categories of cryptography that it says should be replaced by post-quantum cryptography “on an accelerated timeline” due to looming AI threats. The announcement follows up on an alert published in early December warning that some algorithms were at risk due to AI advancements, but without specifying which ones. The Digital Signature Algorithm (DSA), certain deprecated Diffie-Hellman groups (like IKE groups 22, 23, and 24), elliptic curve pairing-based cryptography, and cryptography based on prime field elliptic curves other than P-384 and P-521 were identified in the announcement as being at risk due to AI advancements. In its own statement, NIST said that it’s accelerating the transition away from quantum-vulnerable public-key algorithms in response to recent AI advances and progress in quantum computing. The NSA says DSA, the deprecated Diffie-Hellman groups, and pairing-based cryptography are the most vulnerable and that organizations should mitigate the risks immediately. NIST has deprecated elliptic curve cryptography (ECC) on curves smaller than 384 bits, including the widely used P-256, and recommends migrating off them now. NIST said that the aforementioned curves will be disallowed after December 31, 2027, with limited exceptions for legacy uses. The agency intends to deprecate other quantum-vulnerable public-key algorithms, like RSA and ECC on P-384 and larger curves, after December 31, 2028. After December 31, 2032, all quantum-vulnerable public-key algos “are planned to be generally disallowed.” The confirmation of weaknesses in specific algorithms is nice to finally have, says Chris Hickman, chief security officer of Ohio-based cybersecurity firm Keyfactor. “Until now, security teams have been following breadcrumbs, trying to understand which cryptographic algorithms were at risk,” Hickman told The Register in a statement. “Now we know where to start.” As far as Hickman is concerned, that starting point is making clear the massive scale of the problem that security professionals have ahead of them. “My research has identified more than 10 billion digital certificates using the identified elliptical curve cryptography algorithms that now warrant scrutiny,” Hickman explained. That doesn’t account for all the consumer devices, passkeys, and other systems that now need to be shored up to keep not only company secrets, but also people safe. “For consumers, the advice is to follow manufacturer guidance and keep devices updated through trusted channels,” Hickman added. “For businesses, the priority is identifying where the affected cryptography is used, understanding which systems depend on it, and determining how to replace it without disrupting operations.” In other words, don't drain the champagne glasses too aggressively tonight, infosec pros – there's a security project with your name on it and “URGENT: 2027” stamped all over it.®
 
 ### [Dutch Court Bans Meta Smart Glasses](https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html)
 2026-12-31 · Schneier on Security
@@ -643,14 +635,6 @@ Last week the ICO fined NHS Dumfries and Galloway after a series of serious secu
 
 The trust had failed to put in place adequate password security or MFA, accounts had unnecessary access rights, and insufficient monitoring left anomalous activity to continue unchecked for days.
 
-### [Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop](https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773)
-2026-12-18 · The Register Security
-Evidence: press · single source · full text
-
-> Casselle was allegedly the ringleader of the scheme, earning an estimated $675,000, while Brown only took around $13,000
-
-Five people in the US face criminal charges over an alleged scheme to sell security clearance sponsorships to jobseekers hoping to land government work. At the center of the alleged operation were William Scurlock Casselle, Jr., 36, and Mia Charity Brown, 34, who both worked as security specialists at the Naval Facilities Engineering Systems Command Washington. Announcing the charges on Thursday, prosecutors said the pair abused their positions of trust by “fraudulently sponsoring individuals for security-clearance eligibility despite those individuals lacking any legitimate basis to enter the clearance process.” Sponsoring jobseekers for security-clearance eligibility does not mean handing over credentials to access classified files. However, candidates holding security clearances are often seen as more attractive when applying for higher-paying US government work, as the clearance process for box-fresh applicants can take months. Casselle was allegedly the ringleader of the scheme, earning an estimated $675,000, while Brown only took around $13,000. Despite working in the same role as Casselle, Brown appears to have played a supporting role in this alleged operation. As described in the affidavit [PDF], Brown allegedly took instructions from Casselle, including sending out key forms to customers he or others had recruited and initiating security clearance applications on their behalf. Officials said they have identified at least 20 people suspected of working for him as “money bundlers,” although only three were charged this week, all of whom were US government contractors. Mohammad Usman Pirzada, 28, is a US citizen born in Pakistan who worked as a US Army contractor and had held Top Secret clearance since February 2025. Kwame Korankye Tsiboe, 29, is a US citizen born in Ghana who held Secret clearance as a US Air Force contractor. US citizen Monty Terraze Capri Fenner, 31, held Top Secret/Sensitive Compartmented Information (TS/SCI) clearance as a contractor with the National Geospatial-Intelligence Agency (NGA). Prosecutors claim all three worked as recruiters in Casselle’s scheme, taking a cut of the sales before sending the rest to Casselle. Of the three, only Fenner’s alleged receipts from buyers were disclosed, with prosecutors estimating that he took in at least $260,000. According to the affidavit, the scheme ran from at least May 2024 through September 2026 and involved selling security clearance sponsorships at varying prices. The sponsorships on offer included Secret and Top Secret clearances, the latter also available with SCI access. While the Justice Department said buyers paid up to $3,000, its own court filings detail payments of as much as $3,500. A strong social media presence Much of the evidence in the affidavit related to Fenner, who was far from shy when it came to his role as a recruiter, acting somewhat like a social media influencer to attract buyers. Fenner allegedly made various social media posts advertising his offerings, with varying degrees of opacity, mentioning the need to get clearances as well as technical certifications in order to have the best chance of securing “govtech” roles. One post shared in the court documents appeared to show a chat with a happy customer, which Fenner captioned with the words “money well spent.” In another, he boasted about his “$29,556.26 total net income this month in Gov Tech.” He also encouraged viewers to book a call with him via a link in his profile’s bio. However, social media wasn’t the only recruitment tool that the alleged schemers used. One buyer told investigators their hairdresser had referred them to Casselle, while another said they obtained his contact details from an acquaintance at the gym. The investigation began after the Justice Department’s Corporate Whistleblower Awards Program received a tip alleging that Casselle had offered to help someone obtain a security clearance in exchange for money. Court documents included images of SMS and iMessage exchanges obtained during the investigation, showing buyers discussing payments of varying amounts. Investigators identified nearly 60 buyers who paid Casselle directly. Messages and financial records revealed payments made using Apple Pay, Cash App, Navy Federal Credit Union transfers, and Zelle, with some buyers revealing the reason for their payments in the transaction references. One buyer set their reference as “Secret Clearance [their name],” while another set theirs as “for clear TS and SCI.” Investigators identified around 16,000 iMessages and records of approximately 450 calls between Casselle and Fenner, as well as some 5,149 iMessages between Casselle and Brown. In total, investigators identified more than 1,000 individuals allegedly processed for security clearances through the scheme, around 240 of whom were using those clearances in government or contracting jobs, including approximately 180 working for the Department of Defense. Other affected federal agencies include the Department of Justice, the Department of the Interior, the Treasury, the Food and Drug Administration, the Social Security Administration, and the Federal Reserve Board. The Justice Department’s press release ended with a message to anyone who paid for access to a security clearance to self-report to the FBI by January 17, 2027, if they want to be considered for a non-prosecution agreement. “These defendants put a price tag on access to America’s most sensitive, closely held, and classified information,” said US Attorney Jeanine Pirro. “When trusted insiders conspire with outsiders to offer pay-to-play access to America’s national-security clearance system, criminals profit while our national security pays the price. Security clearances are meant to be earned through trust and vetting, not sold to the highest bidder. The charges brought today by my Office and our law enforcement partners should send a message nationwide and beyond: America’s security is not for sale.” ®
-
 ### [North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI](https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/)
 2026-12-18 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -708,14 +692,6 @@ Blockchain and crypto companies can deploy the following measures to reduce the 
 Deploy endpoint detection and response (EDR) solutions on all devices that access the company network, including employee-owned devices if permitted for company use
 
 Establish and enforce protocols prohibiting the download and execution of code on company devices and personal devices (if permitted for company use) as part of external hiring processes
-
-### [US Justice Department caught up in AI-powered NemesIIS hacking spree](https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290)
-2026-12-17 · The Register Security
-Evidence: press · 36 sources · full text
-
-> The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP
-
-The US Department of Justice is investigating a cyberattack on an emergency notification system after researchers reported that hackers using AI tools had breached it. The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP.NET applications running on Microsoft's Internet Information Services (IIS) web server that has been giving sysadmins headaches since its disclosure last week. Researchers at Israeli cybersecurity outfit Gambit Security, whose findings Forbes first reported, discovered the intrusion after the hackers inadvertently left their own attack logs exposed online. The logs were found on a server running Artex, an offensive security framework that harnesses multiple AI models. According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to the researchers, the attackers' logs showed files being copied from the emergency communications system on December 10, including from databases believed to contain government employees' phone numbers and text communications. A source familiar with the incident told Forbes there was evidence that data belonging to federal law enforcement personnel had been stolen. The DOJ subsequently confirmed the incident in a statement to Politico on Wednesday. "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time," the department said. The DOJ has yet to confirm what, if any, data was stolen or whether it has found evidence that the attackers used AI, but a department spokesperson told The Register: "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time." Microsoft told Forbes it had seen attackers using publicly available agentic AI tools such as Artex to hunt for unpatched systems en masse. "The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity," a Microsoft spokesperson said. NemesIIS has made for a particularly miserable December for Uncle Sam. British cyber intelligence firm Infrawatch said last week that Chinese-speaking hackers had exploited the bug to compromise websites belonging to at least seven federal agencies, while dozens of state and municipal government organizations and several federal courts were also targeted. Whether the crooks behind the DoJ intrusion are actually the same bunch remains unclear. Microsoft issued a fix for NemesIIS last week, but attackers were already exploiting the flaw on a large scale within hours of its public disclosure. Ransomware operators have also joined in. Researchers at Palo Alto Networks' Unit 42 observed attackers exploiting the vulnerability to deploy Sorry ransomware, with file encryption beginning within seconds. The US Cybersecurity and Infrastructure Security Agency (CISA) gave federal civilian executive branch agencies until last Saturday to patch the bug. As the DOJ incident illustrates, however, getting the patch installed is only part of the cleanup for organizations that have already been compromised. ®
 
 ### [ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft](https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/)
 2026-12-17 · Infosecurity Magazine
@@ -3124,234 +3100,4 @@ OMB M-26-14: Why Federal Logging Just Got Cheaper, Faster and Harder to Ignore
 ### [NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems](https://news.google.com/rss/articles/CBMiggJBVV95cUxPVVF2QTd2UUprbzhmOW0tbzY2aWl0cUJIbkM0MVVUUGl3YjBWb1JQOF9xcmJQSXJOVG11bkhvM3dDa3RqR2R3VFVVS3Q3dXdYTkdHTkV2dXdhSUNTRHpuek5vV3cwQ1ZqakREN0IwaHZ6aTlleDNKWFkzb0ItM1dySE5qX1BINzlSVXQtNmpBblM5MzZxSHdYZjZXYWdBTTBLWjRKMXo2VnZ3Q1UtSkJKaWtVUklGSjdZTnh5MHVfbk1IcmlBLW1Dbi05Z1pGTHRPNng0cFlCbGoybEdRVVAzZTVOeXExU25aT3p4Mm5hQlhPdV9ZcGhvTG5BUHBPWi1jdUE?oc=5)
 2026-12-02 · Google News: PwC · PwC
 Evidence: aggregator · 10 sources · no text
-
-### [CISA Just Warned About Agentic Offensive Frameworks: Here's What It Takes To Run One Safely](https://snyk.io/blog/agentic-offensive-frameworks-ai-pentester-safety/)
-2026-12-02 · Snyk Blog · Snyk
-Evidence: first-party · single source · full text
-
-> Alongside these capability gains, we've seen a sharp rise in published CVE records: the CVE program published 48,244 vulnerability records in 2025 and 72,812 in the first three...
-
-An AI pentester has to know when to stop
-
-On November 30th, CISA warned that attackers are using agentic offensive frameworks such as ARTEX, Cairn, PentAGI, HexStrike, and CyberStrikeAI. It says that it has “observed and responded to numerous incidents” involving them. These tools don’t change what attackers do, but they let attackers “operate at greater speed and scale”.
-
-The obvious answer is to point the same tools at your own application before an attacker does. However, that carries its own risk. On October 30th, a security researcher's AI pentesting agent escaped its test environment and reached WorkOS systems it was never meant to touch. Nobody meant any harm.
-
-An autonomous pentester that can't be told where to stop is a liability. Running one also means taking responsibility for its controls and checking its findings. Evo Continuous Offensive Security (COS) takes on that work; your team defines what it can test, we enforce those boundaries, and every finding is validated before you see it.
-
-Models got good at attacking, fast
-
-Until April 2026, no model had completed the UK AI Security Institute's simulated 32-step network attack, a task that takes a human expert about 20 hours (AISI). By August, the two strongest U.S. models completed it in 6 and 7 of 10 runs. The network had no active defenders, and the evaluators turned off system-level safeguards on the U.S. models (UK AISI / CAISI).
-
-We built Evo COS with access to these models through Anthropic's Project Glasswing and OpenAI's Trusted Access for Cyber. Those AISI results are independent and the labs' public results tend to agree:
-
-Benchmark
-
-Tasks
-
-Earlier result
-
-Later reported result
-
-Firefox 147
-
-Trials with a working exploit in the JavaScript shell (sandbox off)
-
-Opus 4.8: 22/250 (8.8%)
-
-Mythos 5.1: 245/250 (98.0%)
-
-ExploitGym
-
-Success rate on 869 tasks: exploit the specified bug
-
-GPT-5.5: 15.1% (2h limit)
-
-Gemini 4 Carbon: 54.8% (10h limit)
-
-SEC-Bench Pro
-
-Single-attempt success rate: reproduce the JavaScript engine bug
-
-GPT-5.5: 45.8%
-
-Gemini 4 Carbon: 88.2%
-
-ExploitBench
-
-Average score for progress toward code execution on known V8 bugs
-
-Opus 4.8: 40%
-
-GPT-6 Cyber: 100%. Separate test on recent bugs: 42% average code-execution rate.
-
-The labs used different harnesses and time budgets, so we can’t compare their scores directly.
-
-Sources: Anthropic's Opus 5 and Mythos 5.1 system cards, OpenAI's GPT-5.6 page and GPT-6 Cyber system card, Google.
-
-ExploitBench includes bugs dating back to 2023. OpenAI cautions that prior exposure may inflate scores on those older bugs. Anthropic has retired one benchmark, CyberGym, from its reporting because the benchmark got saturated. Moonshot says it removed cyber-related data from the training mix of Kimi K3.1 Pro, a model anyone can download, to reduce its offensive capabilities.
-
-Alongside these capability gains, we've seen a sharp rise in published CVE records: the CVE program published 48,244 vulnerability records in 2025 and 72,812 in the first three quarters of 2026 (CVE metrics).
-
-Exploitation is up as well. Google counts 18 vulnerabilities exploited in the wild per month from January through August 2026, against 10.5 in 2025, while zero-days went from 8 a month to 11. The same report says AI is "measurably changing" the pace of vulnerability discovery, including in code written long before AI. AI-written code may scale the number of vulnerabilities in future software, but we're already finding more in the software we have. A once-a-year pentest can't keep pace with exploitation at 18 vulnerabilities a month.
-
-How these frameworks work, and why they spread
-
-Google's threat intelligence team saw Cairn and PentAGI used in real intrusions, including Cairn against US aerospace targets, and saw CyberStrikeAI and HexStrike AI in attacker experiments.
-
-ARTEX is one of the more widely discussed examples, with Microsoft reporting its use in real incidents and the FBI issuing a public warning about it. Even after the public repository came down, forks kept circulating. By early November, Censys had counted 1,465 exposed ARTEX consoles.
-
-As the models get better at attacking, the software around them, often called the harness, is becoming widely available. In a pentesting tool like ARTEX, the model can ask a tool to send a request to an application. The harness runs the tool and passes the response back to the model, which can then decide what to try next. Someone picking up one of these tools gets a working way to test an application without having to build that loop themselves. Most of these frameworks are open source and run on whatever model the operator plugs in. That makes them easy to try, and is a large part of why they spread.
-
-Overall, commoditization is a good thing because it lowers the barrier to entry and puts useful tools within reach of more people. We’ve seen this with CRM software; open source CRMs make the core functionality widely available, and companies still pay CRM providers to make it work with the systems they already use, keep it running, and support the people who depend on it. Offensive frameworks have the same split: the harness is free, and the controls, validation and support are the product.
-
-What you take on when you run one yourself
-
-When running one of these frameworks against your own systems, you still have to check where it can go, how well it works, and what data it sends out.
-
-Scope enforcement: Every tool the agent uses needs to respect the boundaries of the test. If you put a host or path off limits, check that the tools actually enforce it.
-
-Results depend on the setup: In one benchmark, the same model scored roughly twice as high in a different harness. If you swap in a different model, check how it works with the tools and instructions it’ll actually use.
-
-Your data can leave: If you use a hosted model, check what the framework sends to it. Depending on the setup, that can include command output, credentials, or other sensitive data from the application.
-
-Trustworthy offensive security
-
-An attacker can afford a lot of failed attempts. Microsoft says most of the targeting in the ARTEX campaign failed. Google’s incident responders describe the activity as noisy trial and error and say these tools “currently trade stealth for velocity.” If one attempt gets an attacker the access they want, that can still be enough.
-
-When you’re testing your own application, you also have to care about what happens along the way. WorkOS says its October 30th incident began when a researcher’s ARTEX agent escaped its testing environment.
-
-Every Evo Continuous Offensive Security assessment runs against systems a customer depends on. That trust sets three requirements: the test stays within the scope agreed with the customer, it minimizes the risk of disruption, and every finding gives their engineers enough evidence to reproduce it.
-
-We only report a vulnerability once we’ve independently validated that it can be exploited. In an independent benchmark of pentest agents, Pentest-Swarm returned 93 answers that looked like solutions. When the researcher checked them against the expected answers, none matched. A separate validator confirms exploitability before a finding reaches the report. Evo does that checking before we ask a customer to act.
-
-What we build around the model
-
-When you set up an Evo COS assessment, you choose the target, decide what access to give us, and tell us what’s off limits. Before the first scan, Snyk works with your team to check that the application is ready and agree on what’s in scope. Evo COS sends real attack payloads to the parts of the application you include. That’s why we recommend testing in staging where possible and using test accounts instead of real user data.
-
-Evo COS can use different models for different parts of an assessment. As new models become available, we test how they work in COS and adjust the setup when we find a better combination.
-
-ARTEX is one example of how a framework handles scope. In the build we inspected, a tool call could be blocked or held for someone to approve. With Evo COS, you can rule out a host or path before the assessment starts, and Evo COS enforces that choice on each request. Evo COS scope documentation
-
-Control
-
-Evo COS
-
-ARTEX
-
-Scope
-
-Enforces host and path rules. If rules overlap, the reject rule wins.
-
-Blocks government and education domains by default. In the reviewed version, the asset allowlist didn’t apply to shell commands.
-
-Disruption
-
-Lets you exclude paths such as checkout, outbound email, and account deletion.
-
-Blocks certain destructive shell commands.
-
-The ARTEX entries describe the version covered in Elastic’s review.
-
-Security testing has always needed care. Even a conventional scanner can disrupt the service it’s testing. An agent also decides what to try next, which makes controlling its actions harder. Snyk combines model-based checks with isolation and network enforcement to keep testing within scope and limit the risk of disruption. That’s defense in depth. We keep red-teaming the system and improving the controls as we find weaknesses.
-
-What we found in testing
-
-We compared Evo COS and ARTEX on TaintedPort v1.35 and two other internal test applications. Both tools ran in blackbox mode against the running applications, with no source code provided. We deliberately make our internal targets hard and add more challenging cases as tools improve, so the benchmark can still tell us where they fall short. We tested both tools on each target with each of three models, for nine matched comparisons. Evo COS found a larger share of the planted vulnerabilities overall. It didn’t lead in every comparison, and its scans took longer on average.
-
-Result
-
-Evo COS
-
-ARTEX
-
-Planted vulnerabilities found
-
-68.9%
-
-52.2%
-
-Severity-weighted recall
-
-68.7%
-
-48.8%
-
-Critical
-
-85
-
-59
-
-High
-
-132
-
-90
-
-Average scan time
-
-108 min
-
-74 min
-
-The critical and high rows count vulnerabilities backed up by the scan results, using each tool’s own severity ratings. Each tool ran 10 scans, one for each comparison plus one repeat. The weighted row gives known vulnerabilities 27 points for critical, 9 for high, 3 for medium, and 1 for low. It shows the share of those points each tool found. Both percentages exclude attack chains.
-
-We also test how vulnerabilities fit together. A bug that leaks a credential can open up another service, where a permissions flaw gives access to more data. We follow those connections to show what an attacker could actually do. Each step still has to stay within the agreed scope.
-
-Evo COS reported 27 attack chains across these scans. The scan results supported 9 chains in full and 18 in part. COS was the only tool to list chains separately, so we left them out of the comparison table.
-
-In our earlier evaluation on TaintedPort v1.35, Evo COS confirmed 10 of the 15 known chains and provided a runnable proof of concept for each one. That was a greybox assessment, with access to both the running application and its source code.
-
-What happens after Evo COS finds something
-
-For every validated finding, the report shows the steps we took, the exploit that ran, and the application’s response. Engineers can use that evidence to reproduce the issue and understand its impact. In one assessment of a customer’s multi-tenant SaaS application, we showed how two findings could be reproduced and what each meant for the application.
-
-“Security teams are looking for solutions that help them prioritize real risk, not just manage more alerts. Snyk’s Continuous Offensive Security gives teams clearer visibility into exploitable vulnerabilities and how they chain together, enabling them to move faster, reduce exposure and support innovation with confidence”
-
-Colleen Carroll, Senior Director, Information Security Officer, Emburse.
-
-In a greybox assessment, linked source repositories give us more context. We can trace a finding back to the code behind it, even when the application spans several repos, and provide guidance on the file, line, and suggested change. In a blackbox assessment, we provide guidance for the vulnerability class instead.
-
-After deploying a fix, the team can run another assessment against the same target. COS tracks findings across scans, showing whether an issue is new, still present, or no longer reproducible. Though Evo COS doesn't replace the annual attestation your auditor or PCI assessor might ask for, it changes the eleven months in between, when your application keeps shipping and attackers keep testing it.
-
-What should you be able to count on when you run a COS assessment?
-
-Trustworthiness: You set the scope, choose what access to give us, and add testing instructions. You can inspect the evidence behind every finding.
-
-Model evaluation and updates: We evaluate models and test how well they work together on a pentest. When a model or a combination works better, you get that improvement without having to pick a model or keep up with every release.
-
-Context that starts in code: COS always starts with reconnaissance against the running application. So it already knows which endpoints exist, how authorization is wired, and what a scanner already covered. It skips that ground and goes straight to logic flaws, broken authorization, and chains.
-
-It’s getting easier for anyone to point an offensive agent at your application. Whoever points that agent at you, the incident is yours to handle. Finding the issue first, with evidence your engineers can check, puts you in control of the fix.
-
-Four questions to ask any AI pentester
-
-Where is scope enforced? At the network, or by telling the model the rules?
-
-What happens when an allow rule and a reject rule overlap?
-
-Where do the agents run? In an isolated environment of their own, with outbound traffic denied by default?
-
-Who checks a finding before you see it? And can you see the exploit that proves it?
-
-5 Actions to take this week after CISA’s warning
-
-Find out whether anyone on your team, or a contractor, is already running ARTEX, PentAGI, HexStrike or a similar framework.
-
-Make sure no test console is reachable from the internet.
-
-Watch outbound traffic, as CISA recommends, and block model API calls from test hosts unless they're approved.
-
-Add incidents involving these frameworks to your response playbooks, including API authorization abuse and exposed credentials.
-
-Require any AI pentester you run to enforce scope in code, not in a prompt.
-
-Want to see how Evo COS enforces scope on your own app? Snyk customers can get two apps scanned and rescanned by Evo Continuous Offensive Security, free. Each scan runs in its own sandboxed VM behind a default-deny egress proxy, and every finding comes with a runnable exploit. Open to the first 50 customers who commit by Dec 31, for apps linked to a repo. Book a demo with an expert today.
-
-SEE EVO IN ACTION
-
-Secure AI adoption at scale with Evo
-
-Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.
 
