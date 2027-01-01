@@ -1,4 +1,43 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+04396c14bf0f,04396c14bf0f,2027-01-01 14:00 UTC,General Security News,SentinelOne,SentinelOne Blog,Vulnerability Management; Identity Security Posture Management,Article,"The Good, the Bad and the Ugly in Cybersecurity - Week 1 (2027)",https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-1-9/,"In August 2022, attackers exploited a misconfiguration in Nomad's Replica smart contract that accepted invalid proofs, draining over $190 million in digital tokens","The Good | Police Seize $142M, US Charges Alleged ShinyHunters Members, and Launderer Pleads Guilty
+
+An INTERPOL-led operation across 48 jurisdictions identified 5,760 suspects and seized roughly $142 million in assets tied to financial cybercrime. Running from July through November, Operation HAECHI VII targeted voice phishing, romance scams, business email compromise, investment fraud, and money laundering tied to illegal online gambling.
+
+Authorities blocked roughly 163,000 bank accounts and froze 50 virtual wallets, seized $132 million in traditional currency alongside crypto and physical property. Acting as a private partner, Meta also disabled over 222,000 user accounts and 11,000 ad accounts, while Nigerian police arrested three scam suspects and Cambodian officials recovered close to $13 million in stolen funds.
+
+The DoJ has announced charges against two French nationals, Adel Zohair El Mainy and Rafael Lenoir, for their alleged roles within the ShinyHunters extortion group and operating BreachForums v2. Both were arrested last year, and now face conspiracy and wire fraud conspiracy charges, while El Mainy is charged additionally with two counts of aggravated identity theft and five counts of wire fraud. El Mainy is also said to have extorted at least 30 victims between 2023 and 2025, demanding over $30 million and collecting over $6.9 million.
+
+Court documents allege the pair used phished credentials to breach over 60 companies between 2020 and 2021. They later launched BreachForums v2, growing it to 292,000 members before the FBI seized the domain in October 2025.
+
+Also this week, dual Israeli-Russian citizen Alexander Gurevich pleaded guilty to three counts of money laundering tied to the Nomad Bridge cryptocurrency heist. In August 2022, attackers exploited a misconfiguration in Nomad's Replica smart contract that accepted invalid proofs, draining over $190 million in digital tokens.
+
+Blockchain experts helped investigators identify Gurevich, who executed four unauthenticated transactions to steal roughly $2.89 million in wrapped Bitcoin and Ether. He obscured those funds through crypto swaps, OTC brokers, offshore accounts, and non-compliant exchanges. Gurevich faces up to 20 years per count, and sentencing is scheduled for March 22, 2027.
+
+The Bad | Attackers Exploit SonicWall, Movable Type, and Rocket Software Flaws
+
+CISA has added three vulnerabilities affecting SonicWall Secure Mobile Access 1000 appliances, Six Apart Movable Type, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog on Monday after confirming active exploitation and attacks. Under Binding Operational Directive 26-04, federal agencies must patch all three bugs by Thursday, December 31. CISA also urged private organizations to apply updates promptly.
+
+The highest-risk flaw, CVE-2026-152654 (CVSS 9.8 severity), affects the management console REST API on SonicWall SMA1000 models 6210, 7210, and 8200v. Remote attackers who reach the management interface without credentials can read appliance configurations, alter security settings, and hijack the underlying operating system if SSH is exposed.
+
+On December 17, SonicWall warned of suspected exploitation attempts and advised administrators on version 12.4.3-03670 or older 12.4 releases to upgrade and check for compromise. Shadowserver tracks nearly 400 SMA1000 instances exposed online. Because governments, enterprises, and managed service providers rely on these gateways for VPN access, SonicWall remains a frequent target.
+
+The remaining two additions also carry significant risk. Tracked as CVE-2026-139968, the 9.3-rated Movable Type bug enables unauthenticated remote attackers to execute arbitrary Perl code. Six Apart confirmed active exploitation, following two other Movable Type flaws CISA flagged last week.
+
+CVE-2026-155261 affects Rocket Terminal Emulator Web Edition and managed desktop deployments, allowing unauthenticated attackers to proxy WebSocket TCP connections to accessible addresses. Rocket Software reported active exploitation and urged customers to update to version 10.3.1.5, rotate stored mainframe credentials, and audit network logs.
+
+SonicWall's guidance for administrators who cannot patch is to restrict management interfaces and block inbound SSH immediately.
+
+The Ugly | Wyoming Declares State of Emergency After Wave of Cyberattacks
+
+Wyoming officially declared a state of emergency on Monday, December 28, after a month-long series of cyberattacks hit its government networks. The first disruption began on December 8, when software vendor CGI took systems offline after detecting suspicious activity at its data center, interrupting state financial operations.
+
+A day later, Wyoming's Enterprise Technology Services (ETS) was alerted to a mass exploitation event affecting state servers, and further attacks followed on December 20 and Christmas Day. Local media reported that personal information was stolen, while ETS says it is still reviewing whether personal data was accessed and will notify affected individuals directly. ETS describes the activity as part of a sustained nationwide campaign targeting state web applications.
+
+Governor Mark Gordon's executive order authorizes the Wyoming National Guard to mobilize and directs agencies to coordinate with federal partners, including CISA, while pursuing recovery funding. The order also mandates a full security assessment across state technology infrastructure.
+
+According to the ETS portal, affected systems include the Governor's Office website, business registration portals, healthcare applications, workforce services, and shared state login platforms. More than 30 agencies, departments, and boards are undergoing remediation. ETS director Jeff Clines emphasized that officials took several portals offline as a precaution rather than due to confirmed breaches, while statutory filing deadlines remain in place through alternative channels.
+
+Teams are rebuilding affected applications on clean infrastructure to sever attacker access, and each service must complete a security evaluation, vulnerability remediation, and credential reset before returning online. In the meantime, ETS has urged residents to watch for scam messages impersonating the state, monitor financial accounts, update passwords shared with state portals, and turn on multi-factor authentication (MFA).",first-party,1,full
 ae7decbc1569,ae7decbc1569,2026-12-31 10:47 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,SecurityWeek,AI Security; Endpoint Security; Vulnerability Management,Article,"In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/,Preliminary findings point to the exploitation of a now-patched zero-day in its Legacy Central platform,"Not every important security story gets its own article. SecurityWeek’s weekly cybersecurity news roundup fills that gap with brief summaries of developments that are still relevant to defenders.
 
 This week’s edition covers data breaches, vulnerabilities, AI, and other notable events, helping readers keep track of a fast-moving cybersecurity landscape.
@@ -184,7 +223,6 @@ Have you restored a critical system under realistic conditions?
 Anything short of a confident yes is where to begin.
 
 Want the full forecast? Read our 2027 predictions series: Part 1: The AI Security Tipping Point, Part 2: The Future of the Threat Landscape, and Part 3: Cyber Resilience Becomes the Key Measure of Success.",first-party,1,full
-28190214a8da,28190214a8da,2026-12-28 21:40 UTC,Vulnerabilities & Patching,SentinelOne,The Register Security,Vulnerability Management; Network Security,Article,Starlink praised for quick patch of RCE vuln in Dishy terminal,https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495,"The initial exploit was developed using a pair of first-gen Dishies, but was later found to work on the entire lineup of Starlink terminals","Millions of people rely on SpaceX’s Starlink satellite internet service, which, as you might expect, has made it a target for ne'er-do-wells looking to disrupt said access. This week at the Chaos Communication Congress in Hamburg, Germany, a pair of Vienna University of Technology researchers, Georg Felber and Johannes Berndorfer, demonstrated a remote full-chain exploit which enabled them to gain full control of a Starlink user terminal, which you may recognize by its nickname, Dishy. But before you get too concerned, the ISP patched it back in March after the researchers pointed it out confidentially. Exploiting the Starlink network, Berndorfer notes, is of particular interest to Russian and Chinese militaries, which have highlighted the strategic importance of the network. That’s hardly surprising given that both the US and Ukrainian militaries use the Elon-net for certain comms functions. The exploit was not trivial. Berndorfer, an embedded systems security researcher, and Felber, a binary and kernel exploit wizard, took months to find it. To start, they disassembled the dishes and extracted their firmware. Then they patched QEMU, a popular emulation platform, to run the firmware kernel. This, Felber says, took months of work on its own before they were able to get the kernel running. Eventually, they discovered a network service called sxtftpd running on the user terminal that delivers firmware updates to Starlink’s advanced power supply unit (APSU) – essentially a glorified PoE injector. Felber goes into gratuitous detail on the software exploit in his CCC presentation, which you can find here, but in a nutshell, by impersonating the file server’s client, the researchers were able to trigger a stack overflow, corrupting the terminal’s memory in such a way as to gain remote code execution. The exploit is notable in that it didn’t rely on physical access to the Dishy itself. Instead, hijackers needed direct network access to the terminal, either over Ethernet or through the supplied Starlink router operating in bypass mode. That’s a considerably lower barrier to entry than physically cracking open the dish, but simply gaining access to the target’s Wi-Fi network wouldn’t necessarily have been enough. The initial exploit was developed using a pair of first-gen Dishies, but was later found to work on the entire lineup of Starlink terminals. Felber and Berndorfer informed SpaceX when they discovered it – before they told the public – and SpaceX almost immediately issued a patch that closed the hole. Berndorfer offered high praise for the company's reaction. “That’s not normal. Colleagues of ours have reported flaws to other companies and those flaws stayed open for months,” he said in a university blog post this week. The duo say that, in addition to patching its Starlink terminals, the company invited them to discuss the exploit with its engineers, paid out a “substantial bug bounty,” and provided them with security hardware and research access in order to help identify and flag other vulnerabilities. ®",press,1,full
 c733da31183e,c733da31183e,2026-12-25 14:00 UTC,General Security News,SentinelOne,SentinelOne Blog,AI Security; Vulnerability Management; Email and Collaboration Security; Endpoint Security,Article,"The Best, the Worst and the Ugliest in Cybersecurity | 2026 Edition",https://www.sentinelone.com/blog/the-best-the-worst-and-the-ugliest-in-cybersecurity-2026-edition/,"At the network edge, Interlock ransomware exploited a Cisco FMC zero-day for 36 days before disclosure, CISA issued an emergency directive over a Cisco SD-WAN flaw, and a...","As 2026 draws to a close, we’re stepping back from our weekly The Good, the Bad and the Ugly roundup to look across the whole year. Agentic AI remained an undercurrent throughout our Good, Bad and Ugly stories, alongside a steady run of takedowns and extraditions and a string of critical flaws all exploited within hours of disclosure. Here are the stories that defined the best, the worst, and the ugliest moments in cybersecurity this year.
 
 The Best
@@ -829,7 +867,6 @@ Fetch https://developers.cloudflare.com/agents/agent-class/communication-channel
 Web Push via VAPID from agents. Store subscriptions in agent state, send via `web-push`.
 
 You can’t perform that action at this time.",first-party,1,full
-78af6d94ffab,78af6d94ffab,2026-12-17 15:20 UTC,General Security News,SentinelOne,The Register Security,Email and Collaboration Security; Identity Security Posture Management,Article,Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January,https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272,"""Customers who suddenly have their mail flow blocked (including business-critical messages), will not be able to raise an urgent escalation as this is a planned change to the...","Microsoft is warning Exchange Online administrators that it will begin disabling Basic Authentication for SMTP AUTH toward the end of January 2027, potentially disrupting email sent by applications and devices that still rely on it. Basic Authentication relies on usernames and passwords rather than modern token-based authentication. It does not itself encrypt those credentials, although Exchange Online's SMTP client submission connections use TLS to protect them in transit. Microsoft has worked for years to get rid of it – its efforts date back to 2019 – and the Windows behemoth has nudged customers ever since with shifting timelines for the deprecation. SMTP AUTH was exempted from the earlier Basic Authentication retirement, but the writing was clearly on the wall. At the beginning of 2026, Microsoft revised the SMTP AUTH timeline. From the end of December 2026, SMTP AUTH Basic Authentication would be disabled by default for existing tenants (although it could still be enabled if needed), and in the second half of 2027, Microsoft would announce the final removal date. The latest announcement puts the start of enforcement toward the end of January 2027, rather than December 2026. It also says ordinary service settings will not exempt mailboxes. Administrators must use Microsoft's diagnostic tool to request temporary exceptions. As such, there is very limited time left to exempt any mailboxes from the crackdown. Microsoft has provided a self-service tool through which administrators can exempt up to 50 mailboxes to continue using basic authentication until March 31, 2027. Microsoft recommends moving applications and devices to OAuth-based authentication wherever possible. Going down the scream test route – where an administrator might wait for users to start complaining about blocked mail flows – is definitely not a good idea. The company stated: ""This rollout is a planned service change that we have given customers ample warning of. ""Customers who suddenly have their mail flow blocked (including business-critical messages), will not be able to raise an urgent escalation as this is a planned change to the service and blocked messages will be by design."" The deadlines have shifted, but the direction hasn't: Microsoft wants password-based SMTP authentication gone. Temporary exemptions buy administrators time, not a permanent escape route. Microsoft has provided an SMTP AUTH Clients Submission report in the Exchange Admin Center (EAC) to spot accounts still using Basic Authentication for SMTP AUTH client submission. Checking it out sooner rather than later would be a good idea to avoid any nasty surprises when enforcement reaches their tenant. ®",press,1,full
 77b53124c663,77b53124c663,2026-12-17 14:00 UTC,General Security News,SentinelOne,SentinelOne Blog,AI Security; Endpoint Security; Identity Security Posture Management; Threat Intelligence,Article,"ARTEX Inside the Enterprise | Less Than the Hype, a Preview of What’s Coming",https://www.sentinelone.com/blog/artex-inside-the-enterprise-less-than-the-hype-a-preview-of-whats-coming/,"Machines in the virtual environments were set up in a variety of configurations found in real deployments and instrumented with the SentinelOne Agent in detect-only mode, so...","In November, the FBI warned that ARTEX, an AI-driven attack framework, lets ""threat actors with minimal technical expertise"" run complex operations against many targets at once, with some intrusions reaching privileged access in under three hours. Others in the security community have since argued it is more bark than bite. Few on either side had measured how ARTEX performs once it is inside a network.
 
 SentinelOne and Incalmo did. We ran ARTEX against seven enterprise-style networks with the SentinelOne Agent on every machine, then ran the same four AI models from a plain command line with the same tools: 168 three-hour runs in total. Because the goal of this exercise was to see how far each attack could go we set the SentinelOne agent to detect only, so it raised alerts without impeding the attack patterns we wanted to observe.
@@ -2659,7 +2696,7 @@ About Elastic Security Labs
 Elastic Security Labs is the threat intelligence branch of Elastic Security dedicated to creating positive change in the threat landscape. Elastic Security Labs provides publicly available research on emerging threats, with an analysis of strategic, operational, and tactical adversary objectives, and then integrates that research with the built-in detection and response capabilities of Elastic Security.
 
 Follow Elastic Security Labs on X (formerly Twitter) @elasticseclabs, and check out our research.",first-party,1,full
-39f46134f886,39f46134f886,2026-12-04 18:30 UTC,General Security News,SentinelOne,SentinelOne Blog,AI Security; Threat Intelligence; Endpoint Security; Vulnerability Management,Article,"The Good, the Bad and the Ugly in Cybersecurity - Week 49 (2026)",https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8/,Bans Ransomware Payments The FBI has launched the “Countershift” campaign to help organizations counter AI-enabled cyberattacks and to build operational resilience,"The Good | FBI Launches Countershift, Court Jails “The Com” Leader & U.K. Bans Ransomware Payments
+39f46134f886,39f46134f886,2026-12-04 20:23 UTC,General Security News,SentinelOne,SentinelOne Blog,AI Security; Threat Intelligence; Endpoint Security; Vulnerability Management,Article,"The Good, the Bad and the Ugly in Cybersecurity - Week 49 (2026)",https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8/,Bans Ransomware Payments The FBI has launched the “Countershift” campaign to help organizations counter AI-enabled cyberattacks and to build operational resilience,"The Good | FBI Launches Countershift, Court Jails “The Com” Leader & U.K. Bans Ransomware Payments
 
 The FBI has launched the “Countershift” campaign to help organizations counter AI-enabled cyberattacks and to build operational resilience. This initiative is a direct response to a recent and sharp surge in automated intrusions. Malicious actors, leveraging penetration testing frameworks such as ARTEX, are compromising corporate environments in just a few hours in some cases.
 
@@ -2704,343 +2741,6 @@ The advisory highlights severe risks surrounding firmware signatures and hardwar
 The mitigation from NSA directs national security operators to specify Commercial National Security Algorithm (CNSA) 2.0 in acquisitions, audit cryptographic dependencies, and work towards a goal of retiring vulnerable legacy systems by 2030.
 
 To quickly reduce exposure, the agency recommends upgrading network connections to TLS 1.3 and turning on quantum-resistant trust anchors. SentinelOne customers can identify the TLS versions currently present in their environment, providing a valuable starting point for inventory mapping.",first-party,1,full
-7cf9255f49ba,7cf9255f49ba,2026-12-04 15:49 UTC,"Policy, Legal & Compliance",SentinelOne,SentinelOne Blog,Endpoint Security; AI Security,Article,Answering the NSA's Post-Quantum Call | How SentinelOne Helps Customers Find Weak Encryption,https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption/,An outside panel of cryptographers found the attack far too costly to threaten those standards and recommended continuing the transition,"Executive Summary
-
-On December 2, 2026, the NSA advised users of National Security Systems to immediately accelerate their move to post-quantum cryptography (PQC). The agency cites recent discoveries by frontier AI developers that affect the security of some cryptography in use, alongside the existing threat from quantum computing. It also states that adversaries are already collecting encrypted data to decrypt once they can. The advisory, Immediate Actions to Push Toward Post-Quantum (PP-26-4956), provides six steps organizations need to implement right away.
-
-Two days earlier, Anthropic released four theoretical papers on lattice cryptography, the math behind the newest NIST PQC standards. An outside panel of cryptographers found the attack far too costly to threaten those standards and recommended continuing the transition. On December 2, the Office of the National Cyber Director (ONCD), the NSA, and CISA assessed that recent advances do not pose an immediate, widespread threat, but urged organizations to accelerate advanced encryption upgrade efforts. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle backed a rapid move to the NIST standards the same day.
-
-Existing SentinelOne® customers and partners can use the new Cryptography Exposure and PQC Readiness dashboard in the Singularity™ Console's Dashboard Library. The dashboard inventories the state of encryption on every asset where a SentinelOne agent is deployed, combining EDR data the agent already collects with RemoteOps scripts that run on Windows, macOS, and Linux workstations and servers. It reports where quantum-vulnerable keys and certificates sit, which key-exchange settings each host allows, which crypto libraries are in use, and which hosts were scanned. Eight new Event Search hunt queries show which hosts, users, and applications create keys, open encrypted connections, or change TLS settings. Singularity Cloud Native Security flags cloud resources with outdated TLS or missing encryption in transit, and Application Inventory lists the endpoints running each version of OpenSSL.
-
-This report, current as of December 3, 2026, details what was disclosed, which encryption is exposed, and what to do now. It also shows how SentinelOne customers can use the Cryptography Exposure and PQC Readiness dashboard, eight new Event Search hunt queries, Cloud Native Security, and Application Inventory to find weak encryption across workstations, servers, and cloud accounts.
-
-Key Highlights
-
-AI is now doing cryptanalysis. Anthropic's repository credits an internal research Claude model with its November 30 lattice results. U.S. agencies say American AI companies have disclosed discoveries that affect some cryptography in use.
-
-The post-quantum standards still hold. Against ML-KEM and ML-DSA, the new quantum attack needs vastly more computation than earlier attacks, according to the Cryptography Incident Review Group. The group recommends continuing the transition already in progress.
-
-TLS 1.3 is the fastest win. The NSA advisory calls TLS server upgrades an immediate risk reduction that often needs only configuration changes. The hybrid key exchange it points to runs on TLS 1.3 only.
-
-Your SentinelOne deployment can start the inventory. Customers can use SentinelOne to identify the TLS versions currently present in their environment, providing a valuable starting point for inventory mapping.
-
-Hardware limitations influence available options. Firmware signatures and hardware roots of trust may be difficult to update throughout a device's lifespan. Buying without quantum-resistant protection can force a costly replacement.
-
-Deadlines are already set. New National Security System acquisitions must meet CNSA 2.0 from January 1, 2027. Executive Order 14412 requires post-quantum key establishment on federal high-value assets by December 31, 2030.
-
-Organizations should take the following steps immediately:
-
-Inventory every system that uses public-key cryptography, starting with TLS, SSH, VPNs, certificates, and code signing. Begin with the Cryptography Exposure and PQC Readiness dashboard and the eight SentinelOne hunt queries, then add the Cloud Native Security misconfigurations export and an Application Inventory search for OpenSSL.
-
-Move internet-facing TLS services to TLS 1.3 and enable hybrid ML-KEM key exchange where products support it.
-
-Require post-quantum support in every new hardware and software purchase.
-
-What Happened
-
-On November 30, 2026, Anthropic released four theoretical papers on lattice cryptography, and its repository states that an internal research Claude model discovered the results. The main paper gives a quantum algorithm that solves some of the problems behind ML-KEM and ML-DSA asymptotically faster than earlier methods. Anthropic states that the gain appears only at key sizes far larger than those in use, and that at real-world sizes the method is dramatically slower than existing attacks.
-
-Anthropic still ranks ML-KEM and ML-DSA among the strongest public-key algorithms available. It also says the results lower its long-term confidence in structured lattices, the math both standards use, while its other three papers raise its confidence in unstructured lattices.
-
-Anthropic shared the results with members of the Cryptography Incident Review Group (CIRG), a panel of academic and industry cryptographers, on November 16. CIRG's November 30 assessment calls the attack's cost galactic at current ML-KEM and ML-DSA parameters and finds no improvement in classical attacks on mainstream lattice systems. It also expects the attack to improve in the near future. Cloudflare estimates that a straightforward implementation needs at least billions of logical qubits, while today's quantum computers have on the order of thousands.
-
-On December 2, ONCD, the NSA, and CISA said in a joint statement that frontier models have solved previously unsolved mathematics problems with real implications for cryptography. They assess, in consultation with the companies, that recent advances do not present an immediate and widespread threat, and they call widespread SI use by cybercriminals and adversaries inevitable. The NSA's own release that day calls the disclosures, together with quantum computing, a significant threat to cryptographic systems that protect sensitive information.
-
-The UK's NCSC told organizations with high-value data or critical systems to finish their highest-priority PQC actions by January 1, 2031. On December 3, Cloudflare moved its target for being fully post-quantum from 2029 to 2027, citing AI-accelerated research.
-
-What Is at Risk
-
-The quantum threat falls on public-key cryptography. Microsoft describes it as attackers collecting encrypted network data now and later breaking the RSA, elliptic curve, and Diffie-Hellman cryptography that protected it. Cloudflare counts symmetric cryptography as already post-quantum secure, so the work sits in key exchange and signatures.
-
-Key exchange carries the threat today. Google treats store-now-decrypt-later attacks on encryption as a current threat, and signatures as a future one that organizations must address before a cryptographically relevant quantum computer exists. Executive Order 14412 splits its deadlines the same way, and Microsoft and Google both target 2029 for their own products.
-
-On the browser side, 73% of human traffic to Cloudflare is post-quantum encrypted. The servers organizations run often need an upgrade or a setting first. Windows 11 and Windows Server 2025 gained hybrid ML-KEM key exchange in TLS 1.3 with July 2026 updates, and Microsoft leaves it off by default. OpenSSH uses hybrid ML-KEM key exchange by default from version 10.0, released April 9, 2025.
-
-Devices change slowest. The NSA warns that firmware signatures and hardware roots of trust may be difficult to update, and that devices bought without quantum-resistant protection can require costly hardware replacement.
-
-Deadlines Already Set
-
-Organization
-
-Requirement
-
-Deadline
-
-U.S. National Security Systems (CNSA 2.0)
-
-New acquisitions must be CNSA 2.0 compliant
-
-January 1, 2027
-
-U.S. federal agencies (EO 14412)
-
-High-value assets and high-impact systems use PQC for key establishment
-
-December 31, 2030
-
-U.S. federal agencies (EO 14412)
-
-High-value assets and high-impact systems use PQC for digital signatures
-
-December 31, 2031
-
-U.S. federal contractors (EO 14412)
-
-Comply with NIST FIPS, including PQC algorithms
-
-December 31, 2030
-
-U.S. Department of War (PQC Strategy)
-
-All systems support PQC or are phased out
-
-December 31, 2030
-
-UK NCSC
-
-Highest-priority migration actions complete
-
-January 1, 2031
-
-Recommended Mitigations
-
-The following recommended mitigations are not meant to be resolved overnight, but rather should be viewed as a roadmap for migration, hardening, and upgrades. The NSA orders its six actions to deliver the broadest quick wins first, with inventory as the starting priority.
-
-Inventory Where Cryptography Is Used
-
-List every internet-facing and internal system that uses TLS, IPsec, SSH, certificates, code signing, Wi-Fi, or identity credentials.
-
-Record the algorithms each one uses for key establishment, signatures, and certificates. Flag those CNSA 2.0 and CNSA 1.0 do not approve, which the advisory lists as DSA, EdDSA, elliptic curves other than P-384 or P-521, deprecated Diffie-Hellman groups, and pairing-based cryptography.
-
-Keep the result as a product list with make, model, patch level, and owner. Rank it by how long the data each system protects must stay confidential.
-
-Upgrade Key Exchange on TLS, SSH, and VPNs
-
-Move TLS servers, load balancers, and reverse proxies to TLS 1.3, internet-facing services first. Enable post-quantum options where products offer them and the strongest approved classical options where they do not.
-
-Configure hybrid key exchange according to RFC 10024. On Windows, install the July 2026 update and enable the hybrid group, for example with Enable-TlsEccCurve -Name ""X25519_MLKEM768"" -Position 0. National Security System owners need the CNSA 2.0 profile, which specifies ML-KEM-1024.
-
-Turning off TLS 1.2 cuts off clients that support nothing newer, so measure negotiated versions in your logs first. Use the NCSC PQC profiles for TLS as a configuration reference.
-
-Upgrade OpenSSH servers and clients to 10.0 or later, and ask VPN vendors which release adds hybrid ML-KEM to IPsec.
-
-Replace Certificates and Signing Keys
-
-Stand up post-quantum certificate authorities and roots of trust, or ask the provider that runs them for its plan. When updating roots, the advisory sets RSA 3072 or P-384 as the base size, with 2048-bit RSA only where legacy support requires it.
-
-Reissue certificates that rely on deprecated algorithms, re-sign software, firmware, and update packages with approved algorithms, and remove old trust anchors from configurations.
-
-Make Post-Quantum a Purchase Requirement
-
-Write CNSA 2.0 or NIST PQC support into acquisitions, and give priority to devices with quantum-resistant firmware signatures and roots of trust.
-
-Ask vendors the post-quantum questions the NSA advisory references, and ask cloud providers for their PQC plans, as the NCSC advises.
-
-Require headroom for cryptographic agility: processing power, memory, and capacity for future algorithm updates. CIRG adds two choices: the highest security level each application supports, and hybrids that combine different mathematical foundations.
-
-Isolate What Cannot Be Upgraded
-
-Segment systems that cannot move, write a mitigation plan for each, and budget for hardware replacement where needed.
-
-Monitor live traffic for sessions that still negotiate weak legacy cryptography.
-
-Confirm Agent Coverage Where Encryption Terminates
-
-Confirm the agent is deployed and healthy on servers that terminate TLS, SSH bastions and jump hosts, and build servers that sign code. Application Inventory is only as complete as that coverage.
-
-Find Weak Cryptography with SentinelOne
-
-Existing SentinelOne customers and partners can use the new Cryptography Exposure and PQC Readiness dashboard in the Singularity Console's Dashboard Library. It inventories the state of encryption on every asset where a SentinelOne agent is deployed, combining EDR data with RemoteOps scripts that run on Windows, macOS, and Linux workstations and servers. Eight new out-of-the-box hunt queries in Event Search show where keys are created, encrypted connections open, and TLS settings change. Singularity Cloud Native Security covers cloud accounts. Application Inventory and the Cipher Suite Check Utility add detail on libraries and individual hosts, and Singularity AI SIEM reports on the TLS versions and key exchanges that your network devices log.
-
-Cryptography Exposure and PQC Readiness Dashboard
-
-Existing SentinelOne customers and partners can leverage a new Cryptography Exposure and PQC Readiness custom dashboard in the Singularity Console’s Dashboard Library. Driven by collected EDR data and RemoteOps scripts that run on Windows, Mac, and Linux workstations and servers, the dashboard fully inventories the state of encryption technology across every SentinelOne-protected asset. It enables teams to pinpoint every public key, certificate, and key-exchange setting on your SentinelOne endpoints, see which ones a quantum computer or a new attack could break, and can help track your migration to post-quantum cryptography. Additional information about the dashboard, including its three tabs, can be found below.
-
-(Note: The dashboard rollout begins across Commercial consoles at 2330 UTC on December 3, 2026 – with FedRAMP environments following shortly after.)
-
-Runtime overview: Shows cryptography in use right now, from native EDR telemetry, so it works before any script runs.
-
-Tiles count hosts loading end-of-life OpenSSL 1.x, hosts with private key export activity, hosts forcing legacy algorithms or protocols, and hosts with crypto configuration changes. Each tile shows the change from the previous period.
-
-Below the tiles, a chart shows which processes load which crypto libraries. Tables list hosts for the SOC to follow up.
-
-Command lines are matched but never displayed. Results are candidates, not confirmed algorithm use.
-
-RemoteOps inventory: Displays details gathered from hosts via RemoteOps scripts, including key details and hosts that are already leveraging post-quantum cryptography (PQC).
-
-Tiles show hosts with quantum-vulnerable public keys, distinct quantum-vulnerable keys, hosts already using post-quantum or hybrid cryptography, and hosts that returned a scan summary.
-
-A funnel shows how many hosts have reached each step of the migration to post-quantum cryptography.
-
-Every record names the math it depends on, so if one family weakens, every affected host and key can be found. NIST IR 8547 deprecates quantum-vulnerable public-key algorithms after 2030 at every key size, so a larger RSA key is not a migration.
-
-Migration planning: Displays details including role, certs, and configurations on hosts that could be quantum-vulnerable.
-
-Quantum-vulnerable hosts by role and assumption. Key establishment comes first because of harvest-now, decrypt-later risk.
-
-Quantum-vulnerable certificates by expiry year, as natural replacement points.
-
-Hosts by key-exchange configuration, and crypto components by whether they support post-quantum.
-
-The tab ties these to the deadlines already set: post-quantum key establishment by December 31, 2030, and signatures by December 31, 2031, under EO 14412.
-
-Remote Script Orchestration Configuration for Dashboards
-
-The Remote Script Orchestration (RSO) capability in the Singularity platform runs scripts on endpoints from the SentinelOne console and collects the results in one place. Data Collection Scripts, the part of RemoteOps included with Singularity Complete, run SentinelOne-published scripts on Windows, macOS, and Linux hosts through the agent already installed, so there is nothing new to deploy (See Knowledge Base article: Data collection scripts). We have provided several RSO scripts to drive some of the dashboard panels mentioned above.
-
-Because the NSA's inventory steps regarding encryption details are found in system configs, we need ways of harvesting this data from endpoints, and the RSO scripts provide that. For example, a setting configured years ago and never changed will produce no event for a hunt query to find. The RSO scripts read each host's current state directly and send the details to Singularity Data Lake, where they feed the dashboard tabs.
-
-To run and access the RSO Scripts:
-
-Login to your SentinelOne Console.
-
-Click the RemoteOps tab in the left column.
-
-Head to the Library section.
-
-Find the script that starts with cryptoInventory.
-
-Select the script that matches your operating system.
-
-You can run directly from this page or copy the scripts by selecting View Script Content and use them in more advanced collections.
-
-Click Run Script
-
-Select Output destination.
-
-Click Next and fill out the metadata.
-
-Verify that everything is correct and click Submit.
-
-To run a custom deployment:
-
-In RemoteOps, select Create New > Script. Upload each file you copied from the steps above as a Data Collection script for its target operating system, with a 600-second timeout.
-
-On the Endpoints page, select a pilot group and choose Actions > Response > Run Script.
-
-Set the output destination to Singularity Data Lake and add a keyword, such as crypto-inventory.
-
-The agent turns the results from the scripts into Event Search events, so no parser is needed. Note that agent versions 23.1 on Windows, or 22.4 on macOS and Linux, are required, as well as the proper roles and a Singularity Complete license.
-
-(Note: The RSO rollout begins across Commercial consoles at 2330 UTC on December 3, 2026 – with FedRAMP environments following shortly after.)
-
-Application Inventory: Outdated Cryptographic Libraries
-
-Application Inventory lists the applications the agent detects on each endpoint, with their versions, and shows which endpoints run each one (See Knowledge Base article: Application inventory).
-
-Enable scanning in the Scan Policy, then run a scan from Applications > Inventory > Actions > Scan Now. Automated scans are off by default, and the list can take a few hours to populate.
-
-Search by application name for OpenSSL, open each result to see the endpoints that run it, and use All Versions to find hosts on outdated builds.
-
-Export to CSV, up to 500,000 rows, and add the results to your cryptographic inventory.
-
-Cipher Suite Check Utility: TLS Settings on Windows Hosts
-
-The Cipher Suite Check Utility is a PowerShell script that reports the TLS versions a Windows host enables, its Diffie-Hellman status, and whether its cipher suites come from local settings or Group Policy (See Knowledge Base article: How to solve offline Agents with the Cipher Suite Check Utility ).
-
-Download the SentinelOne_CipherSuite_Check script from the article's Attachments tab, run it from an elevated PowerShell prompt, then read cscuLog.log in the CSCU Data folder it creates.
-
-Check the Current TLS Configuration section for TLS 1.0 and 1.1, and the gpresult.xml output to find the Group Policy that sets the cipher suite order.
-
-Singularity AI SIEM: Negotiated Encryption in Network Logs
-
-SentinelOne customers licensed for Singularity AI SIEM can ingest third-party network logs in OCSF, a schema that carries TLS fields alongside source and destination (See Knowledge Base article: Threat Intelligence integration - Third-party matching). Many firewalls, load balancers, reverse proxies, and CDNs can log the TLS version and key exchange each session negotiates. Forwarding those logs gives you the live traffic monitoring the NSA advisory calls for.
-
-Turn on logging for successful and failed TLS handshakes at each termination point, and forward the logs to AI SIEM. Logging every handshake raises log volume, so size ingestion first.
-
-Confirm with your SentinelOne team that the parser for each source maps the negotiated TLS version and key exchange group into OCSF TLS fields.
-
-Track the share of sessions that negotiate TLS 1.2 or earlier, or a key exchange without ML-KEM, each week as you migrate.
-
-Hunt Queries: Starting Points for Your Inventory
-
-In addition to the dashboard mentioned above, SentinelOne has added eight queries to the Query Library that give customers a head start on the inventory the NSA advisory puts first. They run on data the SentinelOne agent already collects. Security teams can see which hosts, users, and applications create keys, open encrypted connections, or change TLS settings, without asking each team to report it. That shows where to focus inventory and upgrade work first.
-
-The queries cover endpoints with an active agent and return leads to investigate, not confirmed findings. Each shows activity during the search window, so widen the time range to cover as much history as your retention allows.
-
-Before you run them, confirm endpoint event collection is enabled in the agent policy, with the Process, File, IP, and Registry Keys data types selected (See Knowledge Base Article: Configuring Event Collection). These endpoint events record the command lines, file creation, network connections, and registry changes the queries search. That is how they surface the commands that generate keys and any host that re-enables TLS 1.0 after you turn it off.
-
-To run them, open Event Search, click “Query Library” at the top right, and select the SentinelOne tab. Search for the query name and click the row to run it, adjusting the time range as needed. For more detail, see the Knowledge Base article: Using the Search Library.
-
-Query
-
-What It Surfaces
-
-Category
-
-Crypto Tooling Executed for Key, Certificate or TLS Operations
-
-Hosts and users running OpenSSL, keytool, or certutil to create or manage keys and certificates
-
-Inventory
-
-Private Key and Keystore Files Created
-
-New key and keystore files, such as .pfx, .p12, .jks, and .pem, and the process that wrote them
-
-Inventory
-
-Outbound TLS Connections from Non-Browser Processes
-
-Applications that make their own encrypted connections and may ship their own cryptographic library
-
-Inventory
-
-Outbound SSH Connections by Process
-
-Processes and hosts that initiate SSH sessions
-
-Inventory
-
-IPsec/IKE Network Connections by Process
-
-Hosts that establish IPsec VPN tunnels
-
-Inventory
-
-SSH Key Generation with Non-CNSA Key Types or Sizes
-
-SSH keys generated with algorithms or sizes the NSA advisory does not approve
-
-Legacy cryptography
-
-Legacy SSL/TLS Protocol Enabled in Windows SCHANNEL
-
-Registry changes to SSL 2.0, SSL 3.0, TLS 1.0, and TLS 1.1 settings on Windows hosts
-
-Legacy cryptography
-
-Windows SCHANNEL Cipher, Hash and Key Exchange Configuration Changes
-
-Registry changes to the ciphers, hashes, and key exchange algorithms Windows allows
-
-Legacy cryptography
-
-Cloud Native Security: Weak Encryption in Cloud Accounts
-
-SentinelOne customers licensed for Cloud Native Security can use it to check cloud resources against more than 2,000 predefined policies every four hours and, for accounts that ingest CloudTrail logs, in near real time. Findings appear on the Misconfigurations page under the Cloud tab, with severity, the affected asset, and the compliance standards each rule maps to (See Knowledge Base article: Managing CNS Misconfigurations).
-
-Filter the Misconfigurations page for the encryption rules. These include TLS Version 1.2 or Higher not Configured in AWS CloudFront Distribution with Custom Certificates, Encryption in Transit not Enabled for AWS ElastiCache, Secure Connections (SSL) not Configured for Azure Cache for Redis, and Expired AWS API Gateway Certificates.
-
-Enable CloudTrail ingestion for near real-time findings, and export the table to CSV for your inventory.
-
-Onboard accounts with the Detect and Remediate option to use the prebuilt Singularity Hyperautomation templates, such as Configure TLS Version 1.2 in AWS CloudFront Distribution with Custom Certificates (See Knowledge Base article: Remediating CNS exposures). Rescan each finding after the fix to confirm it closes.
-
-Disclaimers
-
-Information contained herein is current as of December 3, 2026, and is subject to change as new information and threat activity emerge. Recipients should not rely solely on this report for security decisions and should consult with their security teams and SentinelOne account representatives for current guidance.
-
-Third Party Disclaimer:
-
-All third-party product names, logos, and brands mentioned in this publication are the property of their respective owners and are for identification purposes only. Use of these names, logos, and brands does not imply affiliation, endorsement, sponsorship, or association with the third-party.
-
-Forward Looking Statement Disclaimer:
-
-This publication includes forward-looking statements, including, but not limited to, statements concerning the expected timing of product and feature availability, the benefits and capabilities of our current and future products and services, competition and our competitive position, our strategic plans and objectives, and general market trends. Forward-looking statements are subject to risks and uncertainties, including factors beyond our control, that could cause actual performance or results to differ materially from those expressed in or suggested by the forward-looking statements. These and other risk factors are described in the ""Risk Factors"" section of our most recent Annual Report on Form 10-K, subsequently quarterly reports filed on Form 10-Q, and other filings made with the U.S. Securities and Exchange Commission (SEC), which are available free of charge on our website at http://investors.SentinelOne.com and on the SEC's website at www.sec.gov.
-
-You are cautioned not to place undue reliance on these forward-looking statements. Any future products, functionality and services may be abandoned or delayed, and as such, you should make decisions to purchase products and services based on features that are currently available.
-
-Any forward-looking statements made in this publication are based on our beliefs and assumptions that we believe to be reasonable as of the date hereof. You should not rely upon forward-looking statements as predictions of future events. Except to the extent required by law, we undertake no obligation to update these forward-looking statements to reflect new information or future events.",first-party,1,full
 284f1f670957,284f1f670957,2026-12-04 04:00 UTC,"Policy, Legal & Compliance",SentinelOne,Snyk Blog,AI Security,Article,NSA Advises Inventorying Your Cryptography First: Here's How to Start Today,https://snyk.io/blog/nsa-post-quantum-cryptography-inventory-cbom/,"And as NSA puts it, ""adversaries are already collecting encrypted information to decrypt once the capabilities become available","Snyk Code now flags quantum-vulnerable cryptography in the code you write. A new Snyk Labs toolkit maps the cryptography your services inherit, so when an algorithm breaks, you know what's exposed and whether the fix is a config change or an upgrade.
 
 Quantum-vulnerable cryptography hides in two places
@@ -3139,20 +2839,3 @@ Point the Agentic CBOM toolkit at one of your container images to see the reacha
 
 Try the Agentic CBOM toolkit on GitHub",first-party,1,full
 d3975f261fe9,d3975f261fe9,2026-12-04 00:52 UTC,General Security News,SentinelOne,Google News: WWT,N/A,Article,"In 1984, A FedEx Salesman Borrowed $2,000 From His Father To Start A Business. Today, He's Worth $12.3 Billion",https://news.google.com/rss/articles/CBMilgFBVV95cUxPcjNLZVdrQm9PZ0lyTGtVZHNpa29TNXNCQUpRRU9FTUFUQi12cXRqUEdiNlVMNmpCaXdYTklHNTNNZHdJMWVISGEzZFFUQnptRERaTWJjUjYya1BWVTVLSE9Cd3l1aGZFQWpHakhqUHVxb2RCUDE4UnNZdlRadkdKd19mcExmVjB1VThYUzh4M2VBaFUtNkE?oc=5,,,aggregator,0,none
-fb9405c77887,fb9405c77887,2026-12-02 14:00 UTC,"Policy, Legal & Compliance",SentinelOne,SentinelLabs,Other/General,Article,"LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute",https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/,"This talk speaks to threat intelligence analysts, policymakers and researchers interested in export controls, illicit procurement networks, or the geopolitics of AI compute","In this LABScon26 presentation, Melissa Griffith examines what it means when export-controlled semiconductors turn up where they should not. Her examples run from a field-programmable gate array (FPGA) recovered from Russian munitions in Ukraine to Nvidia GPUs listed on online marketplaces. Successive rounds of export controls against Russia, Iran and China have not stopped the chips moving, and policymakers want to know how worried they should be.
-
-Melissa argues that the debate has been stuck between two positions. One treats chip diversion as a geostrategic emergency, and the other dismisses it as a routine enforcement problem. She separates the strategic decision to impose controls from the tactical work of enforcing them, and asks how far success at one level carries over to the other.
-
-To answer that, she contrasts two cases at opposite ends of the scale: drones that need a few dozen chips each, and AI data centres that need hundreds of thousands of GPUs. Along the way she looks at how chips are moved illicitly, and why estimates of diversion into China vary by more than an order of magnitude. She also asks what the reaction to DeepSeek reveals about the assumptions behind the policy debate.
-
-This talk speaks to threat intelligence analysts, policymakers and researchers interested in export controls, illicit procurement networks, or the geopolitics of AI compute.
-
-About the Author
-
-Dr. Melissa K. Griffith is a Lecturer in Technology and National Security at Johns Hopkins University School of Advanced International Studies (SAIS) as well as affiliated faculty with the Alperovitch Institute and a senior advisor to the Emerging Technologies Initiative. From cybersecurity to tech security, she works and publishes at the intersection between technology, national security, and economic statecraft with a specialization in cybersecurity, semiconductors, and artificial intelligence.
-
-About LABScon
-
-This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
-
-Keep up with all the latest on LABScon here.",first-party,1,full
