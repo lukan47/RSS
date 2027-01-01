@@ -493,12 +493,13 @@ BOARD_CSS = r"""
   .bd-sw input:focus-visible + i { outline: 2px solid var(--th-7fb4ff-c); outline-offset: 2px; }
   .bd-pf { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--th-222638-x); font-size: .7rem; color: var(--th-7d8299-x); }
   .bd-link { background: none; border: 0; padding: 0; font: inherit; font-size: .76rem; color: var(--th-7fb4ff-c); cursor: pointer; text-decoration: underline; }
-  .bd-board { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); grid-auto-flow: dense; gap: 14px; padding: 16px 24px 0; align-items: start; }
+  .bd-board { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); grid-auto-rows: 8px; grid-auto-flow: dense; gap: 0 14px; padding: 16px 24px 0; align-items: start; }
+  .bd-board > .bd-w { align-self: start; }
   .bd-w { background: var(--th-1a1d27-bg); border: 1px solid var(--th-2a2d3e-b); border-radius: 10px; padding: 14px 16px; min-width: 0; }
   .bd-w[hidden] { display: none; }
   html[data-theme="light"] .bd-w { box-shadow: 0 1px 2px rgba(20,30,50,.06); }
-  .bd-wide, #w-kpi { grid-column: 1 / -1; }
-  @media (min-width: 1180px) { .bd-wide { grid-column: span 2; } #w-kpi, #w-movers, #w-trending, #w-health { grid-column: 1 / -1; } }
+  #w-kpi, #w-health { grid-column: 1 / -1; }
+  @media (min-width: 780px) { #w-trending { grid-column: span 2; } }
   #w-kpi { background: transparent; border: 0; padding: 0; }
   #w-kpi .bd-wh { display: none; }
   .bd-wh { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
@@ -678,6 +679,23 @@ BOARD_JS = r"""
     });
     more.addEventListener('click', function () { expanded = !expanded; draw(); });
     draw();
+  });
+
+  // ── Masonry: each widget spans as many 8px rows as it is tall, so widgets of different heights pack into columns ──
+  safe(function () {
+    var board = $('bd-board'); if (!board) return;
+    var ROW = 8, GAP = 14;
+    function span(w) { w.style.gridRowEnd = 'span ' + Math.max(1, Math.ceil((w.getBoundingClientRect().height + GAP) / ROW)); }
+    function all() { return Array.prototype.slice.call(board.querySelectorAll('.bd-w')); }
+    function relayout() { all().forEach(span); }
+    if (window.ResizeObserver) {
+      var ro = new ResizeObserver(function (es) { es.forEach(function (e) { span(e.target); }); });
+      all().forEach(function (w) { ro.observe(w); });
+    }
+    window.addEventListener('resize', relayout);
+    window.addEventListener('load', relayout);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(relayout);
+    relayout();
   });
 
   // ── history select ──
