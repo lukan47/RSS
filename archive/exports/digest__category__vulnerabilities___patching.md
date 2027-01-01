@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2027-01-01 20:54 PHT
-276 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-01 21:07 PHT
+278 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Vulnerabilities & Patching (276)
+## Vulnerabilities & Patching (278)
 ### [AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html)
 2027-01-01 · The Hacker News
 Evidence: press · single source · full text
@@ -230,10 +230,6 @@ Evidence: aggregator · 6 sources · no text
 ### [Trellix HX and vCenter Flaws Exploited: What to Patch](https://news.google.com/rss/articles/CBMiggFBVV95cUxNY1NqVGhiS3N6RFlMXzdtRXN1OEhuVlhTZktrNmIydVV3b2FBdHk0cndTRFFtMm9TeXBBczFzZklYS1JfYURxd2FOcTJac216UjNlclMxay1NSzgtaW9lRGV5TmJScHlzbDZ5ekUxdi1nZTBBTGUtc0t0STVTOF9rZTFB?oc=5)
 2026-12-31 · Google News: Trellix · Trellix
 Evidence: aggregator · 6 sources · no text
-
-### [Trellix HX under attack, CISA orders patch by January 2](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEYxdEJPWnFvTEZid2tjTFVhX09TU2JCRGV0UFlkNmw4RVFJOW81SXJvcDVUT2llZ3F6MGlNbHJkNkFZVGdNMWxLc1o1MlpoVnFxaFl2VmZHV2ZvNDN1c3Z3Z2ROR1I5VGlIVGUyWXhsaDNvR1ZlMkx4MzZ5SHduVzU3cFR6b183LXNpMnF3?oc=5)
-2026-12-31 · Google News: Trellix · Trellix
-Evidence: aggregator · aggregator only · no text
 
 ### [CISA Adds One Known Exploited Vulnerability to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog)
 2026-12-31 · CISA Advisories
@@ -2121,6 +2117,10 @@ The bypass needs IPv6 fragments from the internet to reach an unpatched server a
 
 Until a distribution update arrives, the only temporary measure in the advisories reviewed is Red Hat's mitigation guidance: disable IPv6 where it is not needed, with the warning that this breaks applications, services, and container networking that depend on it. When updates do arrive, check your distribution's entries for CVE-2026-157642 and CVE-2026-139281 separately.
 
+### [CISA Flags Active Exploitation of Three Critical Bugs, Sets Dec. 31 Patch Deadline](https://news.google.com/rss/articles/CBMidkFVX3lxTE1Va2VKM2YwNFBBMktYenZMTG00LTI3ZVBDZ2dFcG5yU25HUnpKUlJaOWFtaWpOWi0xNGRCWjRFcjB5QmVaU3ByRzhEMmkydHNVT1Fnbm8zVkRJMkRxR3h5UzdPMk9NWUFvbm1hQm1ZYkV3VmhTLWc?oc=5)
+2026-12-29 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
+
 ### [Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)
 2026-12-29 · The Hacker News
 Evidence: press · single source · full text
@@ -2568,10 +2568,6 @@ The flaw does not yet carry a CVE identifier. The five SOGo CVE entries publishe
 The release notes do not say what the attack reports contain, how many servers were hit, or whether any mail was read, and they give no indicators for administrators to check logs against. Credit for the report and the nginx rules goes to a researcher using the handle TeamAggroDEV.
 
 SOGo has been a target before: a zero-click flaw, CVE-2026-8496, was exploited earlier this year and fixed in version 5.12.8.
-
-### [CISA Adds Exploited Movable Type, SonicWall SMA1000 and Rocket Terminal Emulator Flaws to KEV](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLVluSXZNb0N5QTNlemY4a1dnSXZkRkVxWFIyd0JhaFJmYXRkVWVJQXc5OU43RnVqUmVzNjNBalhJMUZRVlBhTFpFTHZxSXU1S24wWXRXOHROenVwUGJrXzM0WjQ2bFNNbDJycGoyMU5Gc1ZTbnZObWEzdjVhV1N5R2pkZGZDMmtwWXU5eDBlbzNMQUdUU1ExVjZoaXNmenQ2OXk0M0VkYmJGQlVQMzNQdGYtUUxMQkkwMFdjZDdOS0V5LWpScGxkTmpIbGxyMFhudlE?oc=5)
-2026-12-28 · Google News: SonicWall · SonicWall
-Evidence: aggregator · 3 sources · no text
 
 ### [Starlink praised for quick patch of RCE vuln in Dishy terminal](https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495)
 2026-12-28 · The Register Security · SentinelOne
@@ -3334,6 +3330,10 @@ Check Point Exposure Management connects rapid reporting, asset context, AEV val
 The outcome is a response teams can account for: affected assets identified, priorities supported by evidence, protection confirmed, and remaining fixes assigned.
 
 Schedule a demo to see how Check Point Exposure Management turns critical-vulnerability intelligence into verified protection.
+
+### [Trellix HX Zero-Days: When the Security Console Becomes the Breach Path](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFJQMS1MT2liQnl0enQyS3dkVUVCYThPVkhTSkNyYVNnNHd3dkxIaXRneHVwX1d2dEIybHM4TS1uelZzTTlPendNX0haY2pyS0o0TXg5RmVWTFpzempUbEMwcGRMd2FoN3FDOG83N3JzT2dGT0FvVzhxMXdNT3NoenFPWlM5SEo2dEVuYy1DdjZNNXNSUUNBYmtwTVRyUnVKUHB3TnhiM1RETDRZYmc?oc=5)
+2026-12-25 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
 
 ### [Cybersecurity News: Haechi cybercrime takedown, MongoDb flaw warning, Trellix HX flaws](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMThrUDVYU09OVFZSaFFOQVZlVk55NEZ4RnFTUkR6a2FNMldSQmIxQlRCczJ0blotTEZEcjhnSmVIXzFnMjR1S0VVaWNrakprMDJlZXhmMXAzMGY4MnJpaDBzLUM5WVE3YUZ4cXdORjRWNnpzbmRqTDdFVk5Zc3BsTXRJYWlrNlBwb1ZSOFNsTy02SjJObEs5MDBzc0U3SG5oTzhFcjFKZFB4cm8?oc=5)
 2026-12-25 · Google News: Trellix · Trellix
@@ -4800,6 +4800,10 @@ Companies deploying agents can reduce this exposure by isolating execution envir
 Remediating known vulnerabilities in the software agents interact with can reduce the opportunities for unintended exploitation.
 
 A vulnerability can sit unexploited in an internal system for years. The introduction of an autonomous agent with access to that system may change its exposure overnight, without any change to the software itself. The VertEx experiments demonstrate how this can happen in the course of an entirely legitimate assignment, without the person who delegated the work ever finding out.
+
+### [Booz Allen Hamilton awarded $29M Air Force Life Cycle Management Center Combat Effectiveness, Survivability, and Vulnerability Support task](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSFNCV3RLOGtEX0g0VksybUxLdXdnU01FTXdFZ05zbEJ3YVZ1VTFwVFFlQm5sMDloX3JXM0pkeUhGSVNsaURlNE1Yb2Nja015dzFxRkxnVFdCa3pCaTlLeVFIUG51ZWI0OUQ2dGtTSm51WFJMeHJxbC15VVRmNnR3cEVoc0JWTGdDRHhlTEZnMElsQS1PRnZkclFyTk10d3JyTWJkYzRyNXNtSGVpanZUV1Q2SzlmRlpISnpmZG1BUHlnOXpENlltQ0FXU3pjeldDUlBqSTBjMFdPcjVnYUF1UTRLX3NwR2hZVzd0Z2wtODAxeWM?oc=5)
+2026-12-23 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
 
 ### [Defending against a critical JSON.parse vulnerability in Node.js](https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/)
 2026-12-23 · Microsoft Security Blog · Microsoft Security
@@ -10725,6 +10729,10 @@ Revision History
 
 Initial Release Date: 2026-12-17
 
+### [Microsoft Confirms IIS2Bleed Attacks After 'Less Likely' Rating: CVE-2026-145705](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNjF4WG8xMnhFMEV3RGxPdS15MzRZSFZ2bnVnQ1hMNTBTUGJrUE1hMGlnUmw1ZEZxLW5aSjZTVVhjZVl0UWVTLVhCZklIRUhiNmpYVU1mTDRDdmJhcl9JVEllUk5KOFVKTGFrUTU1Z3dNV3JLcHpOUWpTQUE2MFh5cWJYMHpDWXUwR0F2c3IxTTlmaVNtQzhHSEZkQWQwRnNiSHdEdllrSXpYeGw5ZzEteURBcnhUZw?oc=5)
+2026-12-17 · Google News: Kudelski Security · Kudelski Security
+Evidence: aggregator · 36 sources · no text
+
 ### [Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)](https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4)
 2026-12-17 · Rapid7 Blog · Rapid7
 Evidence: first-party · single source · full text
@@ -11212,6 +11220,10 @@ Resources
 PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 Released
 
 Last Update: December 17, 2026 10:30am PT
+
+### [CISA Adds IIS2Bleed and 21 Other Exploited Flaws to KEV: Patch Windows Servers](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUW5RZVhlTG11R2dXZ0NiaHc0NU9pS1dOaE44YTlmUDFZVUg0X1pDQ3pmMlU3dkp4S2dpd2sxVHJiSTlLRXRfSlBFa1NpQUhWSHNVZG1HZlNsSU0zNjgtS19CS1pxMXJwdlhvcHBvYUxfdUZOZ1FmRVlpMUctUkpCVDBhMWoxeHY2eTBoeDVfRDBvdUlCYlhqdGluc3dnYmlsdFlLaWVUQU5pLXdvOU9OUjF4a3pIdw?oc=5)
+2026-12-16 · Google News: Kudelski Security · Kudelski Security
+Evidence: aggregator · 36 sources · no text
 
 ### [Critical Fortinet authentication bypass flaw under attack](https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115)
 2026-12-16 · The Register Security · Fortinet
@@ -20941,6 +20953,20 @@ In this environment, they said that defenders should treat a patch commit, a dow
 
 “For simple bug classes, you should assume a working exploit exists from that point in time. Teams should consider how their security operations can be updated to embed AI to help combat the speed and velocity of threats,” they added.
 
+### [Apache HTTP Server Vulnerabilities (CVE-2026-130807 / 2.4.72 Advisory)](https://sec.okta.com/articles/2026/12/apache-http-server-vulnerabilities-cve-2026-130807-advisory/)
+2026-12-15 · Okta Blog · Okta
+Evidence: first-party · 2 sources · full text
+
+> Among these, a critical use-after-free (UAF) vulnerability in mod_ssl (tracked as CVE-2026-130807) allows an unauthenticated remote attacker to crash the server’s child...
+
+What happened?
+
+On December 9, 2026, the Apache Software Foundation published a security advisory regarding 14 vulnerabilities fixed in Apache HTTP Server 2.4.72. Among these, a critical use-after-free (UAF) vulnerability in mod_ssl (tracked as CVE-2026-130807) allows an unauthenticated remote attacker to crash the server’s child processes or potentially execute arbitrary code by sending a TLS protocol error over an active HTTP/2 connection. The advisory also addresses eight sibling vulnerabilities affecting version 2.4.71 which span critical HTTP/2 memory corruption, certificate-validation bypasses, and authentication-caching race conditions — prompting recommendations to upgrade to version 2.4.72 to mitigate risk.
+
+Okta’s response
+
+The necessary patches have been deployed across Okta’s production environments. Auth0 environments were not affected and did not require patching.
+
 ### [Outrunning AI-Enabled Attacks: Closing the Speed Gap in Patching and Incident Response](https://www.sophos.com/en-us/blog/outrunning-ai-enabled-attacks-closing-the-speed-gap-in-patching-and-incident-response)
 2026-12-15 · Sophos Blogs · Sophos
 Evidence: first-party · single source · full text
@@ -21110,20 +21136,6 @@ Verizon 2026 DBIR coverage: SecurityWeek, TechTarget, Qualys, Veracode
 NIST, Cyber AI Profile, IR 8596 preliminary draft (December 2025)
 
 Search snippets and secondary coverage, not the full Verizon, Sophos, IBM, ReliaQuest or VulnCheck reports, were the basis for several of those figures. CSF 2.0, the AI RMF, ATLAS and SP 800-61 Rev. 3 are described from general knowledge of the standards, not from pages opened for this article.
-
-### [Apache HTTP Server Vulnerabilities (CVE-2026-130807 / 2.4.72 Advisory)](https://sec.okta.com/articles/2026/12/apache-http-server-vulnerabilities-cve-2026-130807-advisory/)
-2026-12-15 · Okta Blog · Okta
-Evidence: first-party · 2 sources · full text
-
-> Among these, a critical use-after-free (UAF) vulnerability in mod_ssl (tracked as CVE-2026-130807) allows an unauthenticated remote attacker to crash the server’s child...
-
-What happened?
-
-On December 9, 2026, the Apache Software Foundation published a security advisory regarding 14 vulnerabilities fixed in Apache HTTP Server 2.4.72. Among these, a critical use-after-free (UAF) vulnerability in mod_ssl (tracked as CVE-2026-130807) allows an unauthenticated remote attacker to crash the server’s child processes or potentially execute arbitrary code by sending a TLS protocol error over an active HTTP/2 connection. The advisory also addresses eight sibling vulnerabilities affecting version 2.4.71 which span critical HTTP/2 memory corruption, certificate-validation bypasses, and authentication-caching race conditions — prompting recommendations to upgrade to version 2.4.72 to mitigate risk.
-
-Okta’s response
-
-The necessary patches have been deployed across Okta’s production environments. Auth0 environments were not affected and did not require patching.
 
 ### [Critical Vite dev server flaw CVE-2026-140097 exploited to deploy Havoc C2 implant](https://orca.security/resources/blog/critical-vite-dev-server-flaw-cve-2026-140097-exploited-to-deploy-havoc-c2-implant/)
 2026-12-14 · Orca Security Blog · Orca Security
@@ -25201,10 +25213,6 @@ Evidence: aggregator · 36 sources · no text
 2026-12-10 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · 36 sources · no text
 
-### [Windows 11 KB5143579 Emergency Update Fixes IIS Access Bypass, Flags Autodesk Sync Issue](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcTUzUS1BMHJJYkhEOGM0aHJlQXFuQWZZYTZEamN5YTl3M3oxVEwwZS05bE0yRF9seG9ESmVGLVZySWZxQ3BfZkpMXzFKTEhkX1V5azgzbU9hWWRET1djMl9WN0d4NElNSy1OMDRHcUFFQzBiWXN6eGNaaXh5TF9wR0RzUEU2NGY4b0Q3SDFwaUROQ0NVMnNzSHo2aFUyeU5XQ2ZiZ21CNEV1bWFnOEVRdzY4WFhNRXhNMXIwWWZvSmNIRVk?oc=5)
-2026-12-10 · Google News: Kudelski Security · Kudelski Security
-Evidence: aggregator · aggregator only · no text
-
 ### [Testing ubiquitous binary formats, Part 1: zlib(s)](https://projectzero.google/2026/12/ubiquitous-binary-zlib.html)
 2026-12-10 · Google Project Zero
 Evidence: first-party · single source · full text
@@ -25698,7 +25706,7 @@ N2K CyberWire helps you reach the industry’s most influential leaders and oper
 The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
 
 ### [Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed](https://blog.cloudflare.com/new-security-audit-skill/)
-2026-12-09 · Cloudflare Security · Cloudflare
+2026-12-09 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > We see AI-driven exploitation in our own bug bounty reports, and we know we’re not the only ones
