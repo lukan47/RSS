@@ -4312,6 +4312,9 @@ def compute_baseline(entries: list[dict], by: str, window: int = 7, weeks: int =
     collected during the baseline, and weeks where collection had a gap, are left out so the comparison stays fair.
     """
     dated = [(date.fromisoformat(e["date"][:10]).toordinal(), e) for e in entries if e.get("date")]
+    # A future-dated item (e.g. a virtual event listed by its event date) must not become "today" for the window
+    today_cap = datetime.now(timezone.utc).date().toordinal() + 1  # future-dated guard
+    dated = [(o, e) for o, e in dated if o <= today_cap]
     if not dated:
         return None
     ordinals = sorted(o for o, _ in dated)

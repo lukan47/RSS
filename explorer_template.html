@@ -445,7 +445,9 @@ __MODAL_JS__
     opts = opts || {};
     var by = opts.by || $('bl-by').value, W = opts.W || parseInt($('bl-window').value, 10), N = opts.N || parseInt($('bl-weeks').value, 10);
     var dated = list.filter(function (a) { return a.date; });
-    var allDays = all.filter(function (a) { return a.date; }).map(function (a) { return dayNum(a.date); }).sort(function (x, y) { return x - y; });
+    // future-dated items (e.g. a virtual event listed by its event date) must not become "today" for the window
+    var todayCap = Math.floor(Date.now() / DAY_MS) + 1;
+    var allDays = all.filter(function (a) { return a.date; }).map(function (a) { return dayNum(a.date); }).filter(function (n) { return n <= todayCap; }).sort(function (x, y) { return x - y; });
     if (!allDays.length) return { rows: [], meta: { by: by, W: W, N: N, days: 0 } };
     var anchor = allDays[allDays.length - 1];
     var dataStart = allDays[Math.floor(allDays.length * 0.01)];
