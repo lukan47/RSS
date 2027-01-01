@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2027-01-01 21:07 PHT
-51 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-01 21:18 PHT
+52 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Product & Roadmap (51)
+## Product & Roadmap (52)
 ### [Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html)
 2026-12-31 · The Hacker News
 Evidence: press · single source · full text
@@ -899,8 +899,24 @@ Rashmi Thakkar
 
 Rashmi is a Sr. Technical Account Manager at AWS who specializes in Perimeter Protection, with a focus on AWS WAF and AWS Shield Advanced. She helps organizations design and strengthen their edge security, building protections that fit their applications, traffic patterns and threat landscape. She works closely with customers to help them get the most out of AWS, improving their security posture, resilience and operational efficiency.
 
+### [Introducing OpenAI Voyager](https://openai.com/index/voyager)
+2026-12-21 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> GPT-Ada is the first that’s made us more ambitious
+
+“GPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that, for us, have not been possible with previous models. This inflection point in AI-driven design has arrived faster than anticipated, and we look forward to seeing how this evolves.”
+
+“I’ve spent two weeks testing GPT-Ada on my toughest engineering problems, and it’s the biggest jump I’ve seen between generations of models. It got further in two hours than previous versions did in days.”
+
+“Until now, AI made us faster at what we already knew how to do. GPT-Ada is the first that’s made us more ambitious. A single filmmaker can now direct work that once took a team of specialists in 3D modeling, simulation, lighting, and compositing. We’re building entire stories around shots we once would have ruled out.”
+
+“Game development will never be the same. Working with GPT-Ada has been one of those ‘gradually, then all at once’ moments for us. The most exciting thing might be how many ideas we can now just try.”
+
+“GPT-Ada has unlocked new capabilities for us through its speed and token efficiency on our hardest engineering tasks. It demonstrates the skill and reasoning of an experienced PCB layout engineer, jointly optimizing placement and routing for demanding high-speed, mixed-signal boards and designs with tight power constraints. It does this at a pace we haven’t seen in traditional PCB design, allowing us to explore more design options, run far more iterations through simulation and DFM checks, and achieve better results in a fraction of the time.”
+
 ### [Introducing global rate limiting](https://blog.cloudflare.com/global-rate-limiting/)
-2026-12-21 · Cloudflare Blog · Cloudflare
+2026-12-21 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > This capacity also allows us to absorb huge DDoS attacks without customers noticing
@@ -974,22 +990,6 @@ Global rate limiting is currently in early access. Longer term, we plan to make 
 Acknowledgments
 
 Bringing this project to where it is today has taken almost a year of effort from multiple highly talented people. We’d particularly like to acknowledge Aditi Paul, Brad Swenson, and Peter Sutherland for being heavily involved in the early stages and building out the initial version, Harsh Saxena for providing the product insight needed to guide this large project, Malcolm Roalson for building out the discovery service during his internship, Herman Sildnes for helping us integrate with FL2, and Luis Miglietti, Laurence Welch, and Fabienne Semeria for their continued leadership, support, and belief in the project.
-
-### [Introducing OpenAI Voyager](https://openai.com/index/voyager)
-2026-12-21 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> GPT-Ada is the first that’s made us more ambitious
-
-“GPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that, for us, have not been possible with previous models. This inflection point in AI-driven design has arrived faster than anticipated, and we look forward to seeing how this evolves.”
-
-“I’ve spent two weeks testing GPT-Ada on my toughest engineering problems, and it’s the biggest jump I’ve seen between generations of models. It got further in two hours than previous versions did in days.”
-
-“Until now, AI made us faster at what we already knew how to do. GPT-Ada is the first that’s made us more ambitious. A single filmmaker can now direct work that once took a team of specialists in 3D modeling, simulation, lighting, and compositing. We’re building entire stories around shots we once would have ruled out.”
-
-“Game development will never be the same. Working with GPT-Ada has been one of those ‘gradually, then all at once’ moments for us. The most exciting thing might be how many ideas we can now just try.”
-
-“GPT-Ada has unlocked new capabilities for us through its speed and token efficiency on our hardest engineering tasks. It demonstrates the skill and reasoning of an experienced PCB layout engineer, jointly optimizing placement and routing for demanding high-speed, mixed-signal boards and designs with tight power constraints. It does this at a pace we haven’t seen in traditional PCB design, allowing us to explore more design options, run far more iterations through simulation and DFM checks, and achieve better results in a fraction of the time.”
 
 ### [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 2026-12-21 · Anthropic News · Anthropic
@@ -1657,6 +1657,24 @@ Claude 3D Builds: Claude 3D Builds is a new artifact type for designing 3D objec
 
 Fast mode: Fast mode is available for Opus 5.6 on Google Cloud and is coming soon to the native Claude Platform. It runs at up to 2.5x the speed and costs $8 per million input tokens and $40 per million output tokens.
 
+### [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)
+2026-12-21 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> ” “Intel silicon is the foundation of the world’s computing infrastructure, and that foundation is only as secure as the firmware that commands it
+
+“GPT‑6.2 Cyber solves complex problems in significantly less time than previous frontier models, sometimes succeeding where other models had spent days trying before eventually giving up. It is by far the best model we’ve used for long, complex exploit development tasks. What makes GPT‑6.2 Cyber particularly impressive is its breadth of capabilities across mathematics, formal reasoning, cybersecurity, and engineering, while still being able to communicate clearly. The latter is often underrated but is incredibly important when humans and AI conduct research together. This is a truly elite model. We’re amazed by what it can do.”
+
+“GPT‑6.2 Cyber is the most performant cyber model we have ever evaluated. We’re already hard at work using it to secure critical US Government infrastructure.”
+
+“Method is frequently deployed against challenging security workloads such as large application vulnerability research or security architecture refactorization - GPT‑6.2 Cyber has unlocked a new step change in outcomes possible in our system.”
+
+“Security is foundational to everything we build at NETGEAR. Through our partnership with OpenAI, we are excited to deploy NETGEAR’s decades of networking expertise with OpenAI’s advances in frontier AI-powered firmware analysis across our Consumer and Enterprise products, reinforcing our commitment to protecting customers and raising the bar for the industry.”
+
+“Intel silicon is the foundation of the world’s computing infrastructure, and that foundation is only as secure as the firmware that commands it. We see an incredible opportunity to proactively strengthen this foundation at every level by pairing Intel’s deep, hardware-level architecture expertise with OpenAI’s advanced model reasoning to create a paradigm shift in firmware security.”
+
+“What impresses me most about OpenAI’s Cyber models is how little direction they need. We can give them a research question and watch them develop hypotheses, run experiments, and come back with working demonstrations of security failures. With GPT‑6.2 Cyber, our security engineers have been able to pursue the ten other leads they never had time to investigate.”
+
 ### [Introducing Sysdig’s CLI Scanner MCP Mode](https://www.sysdig.com/blog/introducing-sysdigs-cli-scanner-mcp-mode)
 2026-12-21 · Falco / Sysdig Blog · Falco / Sysdig
 Evidence: first-party · single source · full text
@@ -1692,24 +1710,6 @@ From “you have vulnerabilities” to “here’s the fix”
 Shift left has always been about bringing security to where the code is written. For most teams, that has meant the earliest stages of the software development lifecycle, and shift-left security has involved scanning every build and blocking what fails. Today, more software is built with AI coding agents, and these tools are where developers spend their time. With MCP mode, Sysdig becomes part of that workflow, so finding and fixing vulnerabilities happens in the same place the code does. Instead of just telling your developers what’s vulnerable, Sysdig works with them to fix the problem inside the tools they already use.
 
 Sysdig’s CLI Scanner MCP Mode is available now. If your team already uses the CLI Scanner, just update to v1.33.0 or later and connect it to your AI coding tool. Request a demo to see it in action, or learn how to set it up today.
-
-### [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)
-2026-12-21 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> ” “Intel silicon is the foundation of the world’s computing infrastructure, and that foundation is only as secure as the firmware that commands it
-
-“GPT‑6.2 Cyber solves complex problems in significantly less time than previous frontier models, sometimes succeeding where other models had spent days trying before eventually giving up. It is by far the best model we’ve used for long, complex exploit development tasks. What makes GPT‑6.2 Cyber particularly impressive is its breadth of capabilities across mathematics, formal reasoning, cybersecurity, and engineering, while still being able to communicate clearly. The latter is often underrated but is incredibly important when humans and AI conduct research together. This is a truly elite model. We’re amazed by what it can do.”
-
-“GPT‑6.2 Cyber is the most performant cyber model we have ever evaluated. We’re already hard at work using it to secure critical US Government infrastructure.”
-
-“Method is frequently deployed against challenging security workloads such as large application vulnerability research or security architecture refactorization - GPT‑6.2 Cyber has unlocked a new step change in outcomes possible in our system.”
-
-“Security is foundational to everything we build at NETGEAR. Through our partnership with OpenAI, we are excited to deploy NETGEAR’s decades of networking expertise with OpenAI’s advances in frontier AI-powered firmware analysis across our Consumer and Enterprise products, reinforcing our commitment to protecting customers and raising the bar for the industry.”
-
-“Intel silicon is the foundation of the world’s computing infrastructure, and that foundation is only as secure as the firmware that commands it. We see an incredible opportunity to proactively strengthen this foundation at every level by pairing Intel’s deep, hardware-level architecture expertise with OpenAI’s advanced model reasoning to create a paradigm shift in firmware security.”
-
-“What impresses me most about OpenAI’s Cyber models is how little direction they need. We can give them a research question and watch them develop hypotheses, run experiments, and come back with working demonstrations of security failures. With GPT‑6.2 Cyber, our security engineers have been able to pursue the ten other leads they never had time to investigate.”
 
 ### [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2)
 2026-12-18 · OpenAI Blog
@@ -3859,7 +3859,7 @@ A new certificate format that makes post-quantum certificates practical on the w
 
 The post Silverfort’s post-quantum readiness plan and roadmap: A letter from our CISO appeared first on Silverfort.
 
-### [Crogl Expands U.S. Military Cyber Defense Work Through Army’s Project Griffin](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYW8xdUh1dzkyRDBhc3VqSG1KV2l5MTMzY2UxUzdNaENleXEyOUpwYmt2amoweWd2SWJuRVFEbUJHc0MtdlBaOGZxeFhURk9LbHZsVUc2dlpNWTNDcnNmVUhYV2tQMVprS2VobHZydDJ1a2xNa1dBSmdlNzc0ZTNYRXptclU2YkpzTktoQlFlM1RZN1dBeklfSkRB?oc=5)
+### [Crogl Expands U.S. Military Cyber Defense Work Through Army’s Project Griffin](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZk84MzM4WnZIejdEU2hBM1hjRkc4SmdKQWh1WUhFYlp5N0lNenZSTlc0Q0Z4cmJldGdicjRDRHBaTGlPRnQ1cVE0d21lZTNnQlN2NTFjVGIweXJBR2JmeWljS0pneFVDTjZjb1otS2t0YmlZbGJBX013bzdzZnpBSGYwdDhSck9zQ3JSeGxTaUFhRzh3ay1rNFFhRlN6Nzk5R1Y0SGoxX28tZ0wtVTZDa2JHRmo3MjRERDBlTEQ5dzNEZkQ5emp2UWNEOTFYR0tDaXBJQUhhWmtRQUFoZ0FDa2V3?oc=5)
 2026-12-15 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
@@ -4937,6 +4937,10 @@ Chinmaee Parulekar
 
 Chinmaee is a Compliance Program Manager at AWS. She has 6 years of experience in information security. Chinmaee holds a Master of Science degree in Management Information Systems and professional certifications such as CISA, HITRUST CCSF.
 
+### [TerraFlow Energy Announces AI Infrastructure Center of Excellence in Collaboration with Dell Technologies, NVIDIA, WWT and DG Matrix](https://news.google.com/rss/articles/CBMilAJBVV95cUxNbF9BU1plbnpQOEtIaVk0c2dRUklHTTF0M2tSTU5ya0ZUNnA0Qk5NdHdFSTE1Y3FmOTF5cXpVQ1RtU3dsNVlpZmNRVlFJazBNaXN6cDI2Y29Oek5va0lkOW00eTlkMlptVVltc3p3a1hBd1M4akZybmNzYUdvM0tnZ3FoTndLVzdXeEtOSVViUEJPR0pqMjVwTXNiLTI1dXFlbEFDY1J2THZNVUIyZ3BEdTI0Z0lGNU5XY2tRVXpmSmVfeUNvLXpJQUhBVkpLbGROMlVQdXJfeFkwWVVqOS1IU2lXWlQ0dGFqei10WDdnNWhKMEJlSHRoZzJNMVoxcjlLc0Z1TzM0UVdteU1uWDhpVzB2bnk?oc=5)
+2026-12-08 · Google News: WWT · Secureworks
+Evidence: aggregator · aggregator only · no text
+
 ### [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access)
 2026-12-08 · OpenAI Blog
 Evidence: first-party · single source · full text
@@ -4944,6 +4948,50 @@ Evidence: first-party · single source · full text
 > Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise
 
 Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise. The agreement arrives amid accelerating adoption of OpenAI models like GPT‑6 Astra and GPT‑6.2 Sol among financial institutions, banks, and hedge funds.
+
+### [Claude Tag is now generally available in Slack](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)
+2026-12-08 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats
+
+Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats.
+
+When you invite Claude to a channel, it can understand conversations and threads, so it can jump in or take on work without needing anyone to explain the larger context. Claude participates like another member of the team and adapts as new messages come in, so your team can steer it together or it can pick up where somebody left off.
+
+Today, more than 20,000 organizations in over 100 countries use Claude Tag each week, and they have new capabilities and admin controls we've added since its initial beta (opens in new tab) release in June. Users can let Claude use their personal connectors (opens in new tab) for their own requests and add it to group DMs. Admins can now turn Claude Tag on in Slack Connect channels (opens in new tab). On Enterprise, admins also get delegated administration and the Claude Tag API (opens in new tab), in beta, to manage Claude Tag and its access.
+
+What teams get done in a thread
+
+Claude decides when to step in based on the channel's recent messages, its memory, and the instructions your team gives it. It keeps notes for each channel that members can correct, so over time it builds up context on how your team works and draws on it to decide whether to join in untagged (opens in new tab). To turn that off, set the channel to Only when @-mentioned.
+
+With specific instructions, given simply by talking to it, Claude can take on more behaviors and roles unique to your organization. An engineering team with GitHub connected can report a bug and get a draft pull request back (opens in new tab). With a warehouse like Snowflake connected, anyone in the channel can ask a data question in plain language and get a query and a chart (opens in new tab), the way our own teams do.
+
+Many teams have set up Claude to be their first responders for triaging and investigating on-call alerts, bug reports, and support requests. About four in five of its incident investigations start without anyone tagging it.
+
+Once you set it up to watch your alerts (opens in new tab), Claude can investigate with the tools you’ve connected, and when it picks up an alert it typically replies in under a minute.
+
+“Our teams are using Claude Tag to move from a production alert in Slack to investigation, a pull request, human review, and ultimately resolution,” said Alex Devkar, SVP of Engineering and Analytics at Carvana. Alert volume in its retail science channel dropped 56% (opens in new tab) as Claude helped teams address recurring root causes rather than clear the same alerts over and over.
+
+When roughly 44 tests on one of our own new services at Anthropic stopped running, Claude traced it to a feature flag (opens in new tab) turned on that morning and confirmed the error rate was back to baseline once the team reverted it.
+
+Roll it out with control and visibility
+
+Claude starts with no access of its own to your external systems, and admins choose which channels share each connector they add. The first credential saved for a service on the connectors tab applies across all of Slack. Each member can also connect their own accounts, like a calendar, drive, or a CRM, so Claude can do more for them. Claude can be set up to work in channels under its own service accounts (opens in new tab) that show in each tool's audit log, and anything it does with a member's own connectors is recorded under that member's name.
+
+Anthropic-hosted channel sessions run in a sandbox, and the credentials admins add aren't placed in it. By default, Claude can search public channels it isn't in. An Owner can limit that search access, and search doesn't include private channels.
+
+Anyone in the paired workspace can tag Claude until an Owner limits it (opens in new tab), and it stays off in guest and Slack Connect channels until an admin turns it on. A permission checker in channels can also flag or stop an action Claude is about to take.
+
+Adding Claude to Slack has no per-seat charge, and work in channels and group DMs bills by usage under spend limits (opens in new tab) where available. One-to-one DMs from a connected account bill to that person's seat, outside those limits.
+
+Getting started
+
+Claude Tag is available on Team and Enterprise plans. An Owner sets up Claude Tag and turns it on (opens in new tab) by pairing your workspace and setting a spend limit. Team plans buy usage credits first.
+
+Claude Tag isn't available to organizations with zero data retention, customer-managed encryption keys, or the HIPAA configuration for Claude Code and Cowork, and it doesn't support data residency. It isn't covered by the BAA, so it's only for work that doesn't involve protected health information. The Help Center (opens in new tab) and security and data docs (opens in new tab) cover the details.
+
+Start with a busy triage or on-call channel: add Claude there and tag it on the next request.
 
 ### [Same Playbooks, Greater Scale: Introducing the Insikt Group Agent](https://www.recordedfuture.com/blog/insikt-group-agent)
 2026-12-08 · Recorded Future · Recorded Future
@@ -5062,50 +5110,6 @@ The AI framework lists cover ARTEX, CyberStrikeAI, PentAGI, and others, and new 
 Each entry carries the details that assist an analyst to decide what to do next:
 
 Figure 1: Fields in each entry of the Agentic Offensive Framework Risk Lists
-
-### [Claude Tag is now generally available in Slack](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)
-2026-12-08 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats
-
-Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats.
-
-When you invite Claude to a channel, it can understand conversations and threads, so it can jump in or take on work without needing anyone to explain the larger context. Claude participates like another member of the team and adapts as new messages come in, so your team can steer it together or it can pick up where somebody left off.
-
-Today, more than 20,000 organizations in over 100 countries use Claude Tag each week, and they have new capabilities and admin controls we've added since its initial beta (opens in new tab) release in June. Users can let Claude use their personal connectors (opens in new tab) for their own requests and add it to group DMs. Admins can now turn Claude Tag on in Slack Connect channels (opens in new tab). On Enterprise, admins also get delegated administration and the Claude Tag API (opens in new tab), in beta, to manage Claude Tag and its access.
-
-What teams get done in a thread
-
-Claude decides when to step in based on the channel's recent messages, its memory, and the instructions your team gives it. It keeps notes for each channel that members can correct, so over time it builds up context on how your team works and draws on it to decide whether to join in untagged (opens in new tab). To turn that off, set the channel to Only when @-mentioned.
-
-With specific instructions, given simply by talking to it, Claude can take on more behaviors and roles unique to your organization. An engineering team with GitHub connected can report a bug and get a draft pull request back (opens in new tab). With a warehouse like Snowflake connected, anyone in the channel can ask a data question in plain language and get a query and a chart (opens in new tab), the way our own teams do.
-
-Many teams have set up Claude to be their first responders for triaging and investigating on-call alerts, bug reports, and support requests. About four in five of its incident investigations start without anyone tagging it.
-
-Once you set it up to watch your alerts (opens in new tab), Claude can investigate with the tools you’ve connected, and when it picks up an alert it typically replies in under a minute.
-
-“Our teams are using Claude Tag to move from a production alert in Slack to investigation, a pull request, human review, and ultimately resolution,” said Alex Devkar, SVP of Engineering and Analytics at Carvana. Alert volume in its retail science channel dropped 56% (opens in new tab) as Claude helped teams address recurring root causes rather than clear the same alerts over and over.
-
-When roughly 44 tests on one of our own new services at Anthropic stopped running, Claude traced it to a feature flag (opens in new tab) turned on that morning and confirmed the error rate was back to baseline once the team reverted it.
-
-Roll it out with control and visibility
-
-Claude starts with no access of its own to your external systems, and admins choose which channels share each connector they add. The first credential saved for a service on the connectors tab applies across all of Slack. Each member can also connect their own accounts, like a calendar, drive, or a CRM, so Claude can do more for them. Claude can be set up to work in channels under its own service accounts (opens in new tab) that show in each tool's audit log, and anything it does with a member's own connectors is recorded under that member's name.
-
-Anthropic-hosted channel sessions run in a sandbox, and the credentials admins add aren't placed in it. By default, Claude can search public channels it isn't in. An Owner can limit that search access, and search doesn't include private channels.
-
-Anyone in the paired workspace can tag Claude until an Owner limits it (opens in new tab), and it stays off in guest and Slack Connect channels until an admin turns it on. A permission checker in channels can also flag or stop an action Claude is about to take.
-
-Adding Claude to Slack has no per-seat charge, and work in channels and group DMs bills by usage under spend limits (opens in new tab) where available. One-to-one DMs from a connected account bill to that person's seat, outside those limits.
-
-Getting started
-
-Claude Tag is available on Team and Enterprise plans. An Owner sets up Claude Tag and turns it on (opens in new tab) by pairing your workspace and setting a spend limit. Team plans buy usage credits first.
-
-Claude Tag isn't available to organizations with zero data retention, customer-managed encryption keys, or the HIPAA configuration for Claude Code and Cowork, and it doesn't support data residency. It isn't covered by the BAA, so it's only for work that doesn't involve protected health information. The Help Center (opens in new tab) and security and data docs (opens in new tab) cover the details.
-
-Start with a busy triage or on-call channel: add Claude there and tag it on the next request.
 
 ### [Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS](https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/)
 2026-12-07 · AWS Security Blog · Splunk

@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2027-01-01 21:07 PHT
-278 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-01 21:18 PHT
+277 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Vulnerabilities & Patching (278)
+## Vulnerabilities & Patching (277)
 ### [AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html)
 2027-01-01 · The Hacker News
 Evidence: press · single source · full text
@@ -2117,10 +2117,6 @@ The bypass needs IPv6 fragments from the internet to reach an unpatched server a
 
 Until a distribution update arrives, the only temporary measure in the advisories reviewed is Red Hat's mitigation guidance: disable IPv6 where it is not needed, with the warning that this breaks applications, services, and container networking that depend on it. When updates do arrive, check your distribution's entries for CVE-2026-157642 and CVE-2026-139281 separately.
 
-### [CISA Flags Active Exploitation of Three Critical Bugs, Sets Dec. 31 Patch Deadline](https://news.google.com/rss/articles/CBMidkFVX3lxTE1Va2VKM2YwNFBBMktYenZMTG00LTI3ZVBDZ2dFcG5yU25HUnpKUlJaOWFtaWpOWi0xNGRCWjRFcjB5QmVaU3ByRzhEMmkydHNVT1Fnbm8zVkRJMkRxR3h5UzdPMk9NWUFvbm1hQm1ZYkV3VmhTLWc?oc=5)
-2026-12-29 · Google News: SonicWall · SonicWall
-Evidence: aggregator · aggregator only · no text
-
 ### [Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)
 2026-12-29 · The Hacker News
 Evidence: press · single source · full text
@@ -2568,6 +2564,10 @@ The flaw does not yet carry a CVE identifier. The five SOGo CVE entries publishe
 The release notes do not say what the attack reports contain, how many servers were hit, or whether any mail was read, and they give no indicators for administrators to check logs against. Credit for the report and the nginx rules goes to a researcher using the handle TeamAggroDEV.
 
 SOGo has been a target before: a zero-click flaw, CVE-2026-8496, was exploited earlier this year and fixed in version 5.12.8.
+
+### [CISA Adds Exploited Movable Type, SonicWall SMA1000 and Rocket Terminal Emulator Flaws to KEV](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLVluSXZNb0N5QTNlemY4a1dnSXZkRkVxWFIyd0JhaFJmYXRkVWVJQXc5OU43RnVqUmVzNjNBalhJMUZRVlBhTFpFTHZxSXU1S24wWXRXOHROenVwUGJrXzM0WjQ2bFNNbDJycGoyMU5Gc1ZTbnZObWEzdjVhV1N5R2pkZGZDMmtwWXU5eDBlbzNMQUdUU1ExVjZoaXNmenQ2OXk0M0VkYmJGQlVQMzNQdGYtUUxMQkkwMFdjZDdOS0V5LWpScGxkTmpIbGxyMFhudlE?oc=5)
+2026-12-28 · Google News: SonicWall · SonicWall
+Evidence: aggregator · 3 sources · no text
 
 ### [Starlink praised for quick patch of RCE vuln in Dishy terminal](https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495)
 2026-12-28 · The Register Security · SentinelOne
@@ -10728,10 +10728,6 @@ No known public exploitation specifically targeting these vulnerabilities has be
 Revision History
 
 Initial Release Date: 2026-12-17
-
-### [Microsoft Confirms IIS2Bleed Attacks After 'Less Likely' Rating: CVE-2026-145705](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNjF4WG8xMnhFMEV3RGxPdS15MzRZSFZ2bnVnQ1hMNTBTUGJrUE1hMGlnUmw1ZEZxLW5aSjZTVVhjZVl0UWVTLVhCZklIRUhiNmpYVU1mTDRDdmJhcl9JVEllUk5KOFVKTGFrUTU1Z3dNV3JLcHpOUWpTQUE2MFh5cWJYMHpDWXUwR0F2c3IxTTlmaVNtQzhHSEZkQWQwRnNiSHdEdllrSXpYeGw5ZzEteURBcnhUZw?oc=5)
-2026-12-17 · Google News: Kudelski Security · Kudelski Security
-Evidence: aggregator · 36 sources · no text
 
 ### [Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)](https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4)
 2026-12-17 · Rapid7 Blog · Rapid7
@@ -25706,7 +25702,7 @@ N2K CyberWire helps you reach the industry’s most influential leaders and oper
 The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
 
 ### [Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed](https://blog.cloudflare.com/new-security-audit-skill/)
-2026-12-09 · Cloudflare Blog · Cloudflare
+2026-12-09 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > We see AI-driven exploitation in our own bug bounty reports, and we know we’re not the only ones
