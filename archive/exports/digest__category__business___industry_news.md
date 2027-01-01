@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2027-01-01 10:56 PHT
-48 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-01 20:54 PHT
+40 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (48)
+## Business & Industry News (40)
 ### [Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data; Settlement Requires Security Improvements](https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/)
 2026-12-29 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -73,52 +73,6 @@ What do cybercriminals know about you?
 
 Use Malwarebytes’ free Digital Footprint scan to see whether your personal information has been exposed online.
 
-### [Proofpoint Completes Acquisition of Varonis](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis)
-2026-12-28 · Proofpoint Blog · Proofpoint
-Evidence: first-party · single source · full text
-
-> “Data is the fuel for AI, the crown jewel for businesses, and the foundation for collaboration between people and AI agents
-
-Combination creates third-largest pure-play cybersecurity software company globally, helping organizations adopt AI with greater confidence by protecting people, data and AI agents
-
-MIAMI, FL and SUNNYVALE, CA – December 28, 2026 – Proofpoint, Inc. (“Proofpoint”), a global leader in human and agent cybersecurity, today announced that it has completed its acquisition of Varonis Systems, Inc. (“Varonis”), a data and AI security leader, in an all-cash transaction valued at approximately $6.3 billion. The combination brings together Proofpoint’s expertise in protecting how people and AI agents interact with data and Varonis’ capabilities in discovering, governing and protecting data wherever it lives. As one platform, Proofpoint will help organizations understand what data they have, control what people and AI agents can access, and protect data as it moves across cloud, collaboration and AI workflows.
-
-Proofpoint now brings these complementary capabilities together at global scale, serving more than 16,000 enterprises and millions of organizations worldwide. The company will begin integrating the two businesses, aligning go-to-market efforts and accelerating delivery of the combined platform to customers.
-
-“Data has never been more valuable, or more vulnerable,” said Sumit Dhawan, CEO of Proofpoint. “Data is the fuel for AI, the crown jewel for businesses, and the foundation for collaboration between people and AI agents. With Varonis now part of Proofpoint, we can connect intelligence about data and access with deep knowledge about behavior and intent, helping customers secure data across its full lifecycle. By bringing our Data Security, AI Security, and Collaboration Security together under one portfolio, we are better positioned to help organizations adopt AI with confidence. We have continued to deliver double-digit year-over-year growth and with approximately $3.5 billion in ARR, Proofpoint is now the third-largest pure-play cybersecurity software company globally, giving us the scale and solutions to serve more customers around the world.”
-
-“This combination brings together two teams with a deep, shared commitment to building the security controls that allow organizations to connect AI to their most critical data,” said Yaki Faitelson, CEO, Co-Founder and Chairman of Varonis. “We built Varonis by relentlessly tackling the hardest security problems for our customers, and I’m energized to bring that same intensity to Proofpoint as we start this next chapter together.”
-
-Ontario Teachers’ Pension Plan and Lunate, an Abu Dhabi-based global investment firm, have acquired minority stakes in Proofpoint as part of the transaction, building on their long-standing partnerships with Thoma Bravo, Proofpoint’s majority owner.
-
-As a result of the completion of the transaction, Varonis common stock has ceased trading on the Nasdaq, and Varonis is now a privately held company.
-
-Advisors
-
-Goldman Sachs & Co. LLC served as exclusive financial advisor and Paul Hastings LLP served as legal counsel to Varonis.
-
-BofA Securities, Inc., Morgan Stanley & Co. LLC, J.P. Morgan Securities LLC, UBS Securities LLC, Mizuho Securities USA LLC, and Piper Sandler Companies served as financial advisors, and Kirkland & Ellis LLP served as legal counsel to Proofpoint.
-
-About Proofpoint, Inc.
-
-Proofpoint, Inc. is a global leader in human and agent cybersecurity, securing how people, data and AI agents connect across email, cloud and collaboration tools. Proofpoint is a trusted partner to over 80 of the Fortune 100, over 14,000 large enterprises, and millions of smaller organizations in stopping threats, preventing data loss, and building resilience across people and AI workflows. Proofpoint’s collaboration, data, and AI security platform helps organizations of all sizes protect their people, defend their data, and adopt AI securely and confidently. Learn more at www.proofpoint.com
-
-Connect with Proofpoint on LinkedIn
-
-Proofpoint is a registered trademark or tradename of Proofpoint, Inc. in the U.S. and/or other countries. All other trademarks contained herein are the property of their respective owners.
-
-About Varonis
-
-Varonis secures AI and the data that powers it. The Varonis platform gives organizations automated visibility and control over their critical data wherever it lives and helps ensure safe and trustworthy AI from code to runtime. Backed by 24x7x365 managed detection and response, Varonis gives thousands of organizations worldwide the confidence to adopt AI, reduce data exposure, and stop AI-powered threats.
-
-Contacts
-
-For Proofpoint, Inc.Mediapr@proofpoint.com
-
-For VaronisMediaFGS GlobalVaronis@fgsglobal.com
-
-InvestorsTim Perz+1 646-640-2112investors@varonis.com
-
 ### [The hidden risks of system integration. (Encore) (T-Minus: Space-Cyber Briefing)](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/732/notes)
 2026-12-27 · CyberWire Daily
 Evidence: press · single source · full text
@@ -137,14 +91,6 @@ Like what you heard? Be sure to subscribe to our free Signals and Space Briefing
 
 T-Minus: Space-Cyber Briefing is a production of N2K CyberWire. ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠N2K⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ is your nexus for discovery and connection for people, technology, and ideas shaping the future of secure innovation. Learn how at ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠n2k.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠.
 
-### [Cloudflare Tops Cybersecurity Valuation Rankings as AI Rally Sparks 2027 Investment Debate](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1I1OFpKZTFKLVVQNVVfdU82bDNxUFduVERBU21LNVlTakRlSEZIaTFDSHlpYUdjejZJb0J1djVXbURwX2U3SHdiRXZWcG9fTTR6Mm1HZU02WDE3UlR6bmYtdVRWQUl5YnZzeElsNnRqUE1QZkcyZjd4Y3Z5UUdFS1BSbW1sNVNqUlFQT3Y1OUJ3Ti0yZW45dUNfbTZkRjVibnJkX1I1bnNsUm8tME9FckJ0emR5Z1V1WmxlXy1WWG8?oc=5)
-2026-12-24 · Google News: NCC Group · Cloudflare
-Evidence: aggregator · aggregator only · no text
-
-### [Acquisition Premiums Report: Q3 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVElQVDdjS1c0cGVMWmgtR2tKY0RsNHpFZFByVk55RVpFaDM2bWNfbG92Q1NNSlIyMkJyeEpqNGxNLTNQbGUzRDR2VmRINUpHM2RhVXJQMXlmTGlySTB6Wk9TMVNoZDBWRUxqS1d6cEwtclBLTWZqa2JSOHZpc3h0ODBualNZZG5XVlE?oc=5)
-2026-12-24 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
 ### [The cheapest and priciest cybersecurity stocks of 2026 - Fiscal.ai](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbmU1RG9DSXJ1VDFzQzlUVmRZRDFYbF9rOE9Wc3c2MHhKTV9oUk96dnlmemdFYk1LUkFVaVZZRkpqaU1TU0k0Vzg0RTBaUHg5RmlYaEpVNGc0YlFOZmVuRW02T0w1OVNjVDdOYnh0LWNHaGF6ZjZYcmQ1aTkwZTd1VGt2dlpOOTFGaS1GbjVqeHFOVG9rZGhaMl81a3BBaGxTME1QdG1UNlRMNS1SbXBkOVBWaC1HU1NNejY5eWhoZXpGUkVxV3c?oc=5)
 2026-12-23 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
@@ -152,14 +98,6 @@ Evidence: aggregator · aggregator only · no text
 ### [Booz Allen to Host Conference Call to Discuss Third Quarter Fiscal 2027 Results on Friday, January 29, 2027](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQnZKZVR6QUZmeWpYNXpzNy1TbTh6aFZpaVNXN3ZKY3BLVXhKYUFFa0swTjQwN1ljVkJtWGVyalJUb2d4SU0yX2xEWXNoNmV5R2dkZG4wZUd4WWVEZTZXcU8tSGIwRDk3c3BiN1BZa3BIQkMyaC0zTGZVNHN2djVSSjREdm5weXZTVWpoYjk1MDhmWC1wOFZWVkw1aXkyNjFUTG55WG83RUtWZDR6S0M1RWxnZTlObXNzT1FOWDhtd184ZGZCNGdGdUdSNmhfVVBPcFNkSEk4cjNCbkttYkpRWWV6VTBPSVNSbGJJVEhQbmg1OU5q?oc=5)
 2026-12-23 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
-
-### [Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-terra-security-bringing-agentic)
-2026-12-23 · Palo Alto IR News · Palo Alto Networks
-Evidence: first-party · single source · excerpt only
-
-> Organizations will be able to continuously identify exposures, reveal real-world risk and remediate attack paths at machine speed
-
-Organizations will be able to continuously identify exposures, reveal real-world risk and remediate attack paths at machine speed. SANTA CLARA, Calif., Dec. 23, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced its intent to acquire Terra
 
 ### [Machine-Speed Attacks Need Machine-Speed Defense: Snyk Partners with CMU CyLab](https://snyk.io/blog/snyk-partners-with-cmu-cylab/)
 2026-12-23 · Snyk Blog · Snyk
@@ -204,518 +142,6 @@ SEE EVO IN ACTION
 Secure AI adoption at scale with Evo
 
 Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.
-
-### [Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/)
-2026-12-23 · Microsoft Security Blog · Bitdefender
-Evidence: first-party · single source · full text
-
-> Run the Protect against a threat playbook using a threat analytics profile to evaluate relevant exposures, generate detection recommendations, and identify potential attack paths
-
-In this article
-
-Attack chain overview
-
-Campaign timeline
-
-Microsoft Perception: protect against AI-powered attacks with agentic security
-
-Mitigation and protection guidance
-
-Since December 18, 2026, Microsoft Defender Experts investigated a campaign targeting Ivanti’s service principals and application integrations normally created under Microsoft Entra ID tenants. Ivanti has confirmed that a database storing credentials that customers shared with Ivanti IT Service Management (ITSM) was accessed, and it has suspended its ITSM cloud environments while it investigates. Microsoft tracks this activity as Storm-3429, a designation for the threat actor responsible for this emerging cluster of activity and we assess that the actor used an agentic offensive framework (AOF) to automate it.
-
-During this campaign, Defender Experts observed Storm-3429 sign in to the Entra ID tenants and, in many cases, map users, roles, and applications through Microsoft Graph, along with managed devices where the application’s permissions allowed it. Additionally, the threat actor searched mailboxes for passwords and secrets and retrieved selected messages. In some tenants, it also added client secrets and certificates to other applications and later signed in with them, and where the compromised applications had access to Azure resources, it retrieved storage account keys and Azure Kubernetes Service (AKS) cluster credentials.
-
-Organizations should investigate and remove any unauthorized access because the affected applications are registered in their own Microsoft Entra ID tenants and cannot be disabled or have their credentials rotated by Ivanti. Microsoft Perception, our multi-agent security system, coordinates specialized security agents through ready-to-use playbooks to help defenders assess and reduce exposure to AOF-driven attacks, accelerate investigation and response, and prioritize remediation while keeping humans in control. The hunting queries, response guidance, and Microsoft Defender XDR alerts in this blog can help identify and remediate this activity.
-
-Attack chain overview
-
-Figure 1: Storm-3429 attack chain: Compromised Ivanti credentials enabled reconnaissance, persistence, Azure credential access, and email collection.
-
-Credential exposure: Ivanti reports that a database containing credentials that customers shared with Ivanti ITSM was accessed.
-
-Initial access: The actor signs in to Microsoft Entra ID as organizations’ Ivanti integrations by using their client secrets, from rotating cloud-hosted IP addresses. No user sign-in or multifactor authentication prompt is involved.
-
-Discovery: Microsoft Graph requests list tenant details, users, groups, directory roles, applications and service principals, and, where the application had Microsoft Intune permissions, managed devices.
-
-Persistence: The actor adds client secrets and certificates to other applications and service principals, then signs in with them.
-
-Azure credential access: Where the applications had access to Azure resources, the actor retrieved storage account keys and AKS cluster admin credentials and tried to list Key Vault secrets, keys, and certificates.
-
-Collection: The actor searches mailboxes for credential terms and retrieves selected messages by ID.
-
-Campaign timeline
-
-The following timeline combines what Microsoft observed with dates from Ivanti’s security advisory. All times are in UTC.
-
-December 18, 2026, 08:13: The earliest successful service principal sign-in Microsoft observed in an affected organization’s tenant, to an application named Ivanti Entra ID Connector.
-
-December 18 to 21, 2026: In multiple tenants, the actor adds client secrets and certificates to other applications and in some instances, the actor later signed in with several of the added credentials.
-
-December 19, 2026, 22:16 to 20, 2026 01:40: A broader sign-in wave starts and runs for about seven and a half hours, with a concentrated burst between 01:35 and 01:40 on December 20.
-
-December 20, 2026: According to Ivanti’s advisory, Ivanti begins observing activity in additional environments.
-
-December 21, 2026, 03:20: Ivanti publishes its security advisory, which states that all Ivanti ITSM cloud environments are suspended.
-
-Across affected tenants, the actor typically moved from sign-in to reconnaissance within minutes and, in some tenants, went on to search mailboxes and retrieve messages. What the actor could reach depended on the permissions of each compromised application. For example, it used an Ivanti Entra ID Connector application to enumerate service principals and an Ivanti Service Manager application to inventory devices and Intune configuration.
-
-Figure 2. Example sequence in one affected tenant, from service principal sign-in to Azure resource access. Timings vary.
-
-Initial Access through Ivanti applications
-
-Ivanti IT Service Management (ITSM), formerly Ivanti Neurons for ITSM, connects to Microsoft 365 and Microsoft Entra ID through applications that each organization registers in its own tenant. The organization creates a client secret for each application and stores the application’s client ID, tenant ID, and secret in Ivanti ITSM. The integrations we saw most often read a support mailbox through Microsoft Graph and turn incoming email into tickets or let analysts and users sign in to Ivanti ITSM with their organization’s accounts through OpenID Connect. Ivanti’s advisory lists many other credentials that organizations can store in Ivanti ITSM, including client secrets for other application registrations.
-
-Email integrations use application permissions, so the application signs in as itself, with no user, no interactive sign-in, and no multifactor authentication. Whoever holds the client secret can request an app-only token and reach anything the application is allowed to access: (1) With an application permission such as Mail.ReadWrite, that includes every mailbox in the organization unless access is limited, for example with role-based access control (RBAC) for Applications in Exchange Online; and (2) A single sign-on registration that holds only delegated Microsoft Graph permissions, such as Directory.Read.All, User.Read, and User.Read.All, can’t use them to read directory or mail data with an app-only token. If its service principal also holds a Microsoft Entra role or an RBAC for Applications role assignment in Exchange Online, that access works without a user. Be sure to check for both types of application permissions.
-
-Because each organization registers its own copy, every tenant has its own application ID and service principal, and only the Ivanti name and purpose link them. So far, every application Microsoft has identified in this activity is a single-tenant application registered in the customer’s own tenant. Unlike a multitenant application that a vendor controls, only the organization that owns the tenant can rotate, restrict, or disable these registrations.
-
-Authentication from cloud-hosted infrastructure
-
-The earliest service principal activity we recovered came onDecember 18, 2026, at 08:13 UTC. It started with credential checks against an Ivanti-linked service desk app from a cloud-hosted address. The first confirmed successful sign-in in our telemetry followed at 08:13 UTC, to an Ivanti Entra ID connector app. Over the next few hours, the activity spread to more Ivanti-linked applications, including email and single sign-on applications.
-
-A broader sign-in wave began on December 19 at 22:16 UTC and ran for about seven and a half hours. It came from a pool of 23 IP addresses, all announced by one autonomous system and all geolocating to Hong Kong. The actor spread activity evenly across the pool, using each address against 13 to 24 tenants, which points to automated rotation rather than one main source. Addresses on commercial cloud infrastructure are easy to replace, so don’t rely on IP-based indicators alone to find this activity.
-
-Few failed sign-ins suggest the actor already had valid secrets
-
-Most of the actor’s sign-in attempts succeeded, which strongly suggests that it held valid client secrets for these applications before the campaign started. Failed attempts included AADSTS7000215 (invalid client secret) and AADSTS7000222 (expired client secret) errors, which fits secrets that organizations had already replaced or that had expired. Even so, repeated failed service principal sign-ins across several applications from the same IP address are a useful early warning sign.
-
-The sign-ins came from scripted HTTP clients, not from Ivanti software. Most used the python-requests/2.31.0 user agent, and Python-urllib/3.12 and curl/7.88.1 also appeared. These user agents are common in scripted tooling and are not unique to this actor, so we do not use them alone to identify this activity.
-
-Application names seen in this activity
-
-We observed that organizations gave their own registrations display names such as “Ivanti”, “Ivanti Service Manager (ISM)”, “Ivanti ITSM Email”, and “Ivanti Entra ID Connector”. These are not a list of affected Ivanti products, so review every application whose name or purpose relates to Ivanti, and every application whose credentials you stored in Ivanti ITSM.
-
-Reconnaissance through Microsoft Graph
-
-The actor used each application’s access to run reconnaissance through Microsoft Graph, and it went well beyond the usual user and group enumeration. Shortly after signing in, the actor used each compromised application’s access to map the tenant through Microsoft Graph. What it queried matched each application’s permissions. Alongside users and groups, it read directory roles and the tenant’s applications and service principals. Where the application had Microsoft Intune permissions, it also read the organization’s managed devices and Intune configuration, including application assignments, compliance policies, and deployment metadata.
-
-The following table groups the requests we observed into the six categories that the Microsoft Graph reconnaissance query in the Advanced hunting section uses, so you can compare that query’s results with this activity.
-
-Category
-
-What the actor requested
-
-What it could reveal
-
-Tenant
-
-Tenant ID, display name, verified domains, country or region code, and creation date
-
-A profile of the organization and its domains.
-
-Users
-
-User counts, account status, names, email addresses, user type, licenses, job titles, and departments
-
-Organizational context for individual identities.
-
-Groups and directory objects
-
-Group counts, group properties and memberships, and directory object lookups
-
-Relationships between identities and groups.
-
-Directory roles
-
-Directory roles, role templates, and role members
-
-Visibility into administrative responsibilities.
-
-Applications and service principals
-
-App IDs, owners, status, app role assignments, delegated permission grants, configured API permissions, and credential metadata
-
-Visibility into application permissions and trust relationships.
-
-Devices and Intune
-
-Device inventory: device counts, names, operating systems and versions, models, manufacturers, compliance state, last sync time, and user principal name. Intune configuration: apps and their assignments, Win32 app content versions and file metadata, scripts, compliance policies, enrollment configurations, Intune role definitions, and remote assistance partners.
-
-The platforms and hardware represented in the tenant. Which devices checked in recently and their associated users. How software was packaged and assigned. How administrators configured and supported devices.
-
-Reading credential metadata doesn’t return secret values. Microsoft Graph returns a client secret’s value only once, when the secret is created.
-
-Persistence through added application credentials
-
-Between December 18 and 21, 2026, we observed the threat actor use existing application secrets to authenticate to Microsoft Entra ID and obtain app-only access tokens. The actor then used those tokens to make Microsoft Graph requests to add credentials to other applications and service principals within the same tenant. Although most requests failed, Microsoft Graph activity logs and Microsoft Entra directory audit logs confirmed successful client secret additions and certificate updates across multiple tenants. In one case, the actor successfully updated certificates after earlier attempts to add credentials failed.
-
-By joining the SignInActivityId field in Microsoft Graph activity logs to the UniqueTokenIdentifier field in service principal sign-in logs, we traced nearly all successful changes to tokens issued during the original sign-ins.
-
-The newly added secrets we could verify were set to expire in December 2028, and the certificates in January 2027. We later observed successful sign-ins from attacker-controlled infrastructure to several affected applications. The ServicePrincipalCredentialKeyId values in those sign-in records matched the key IDs of the newly added client secrets, which confirms that the actor set up, and used, access that doesn’t depend on the original credentials.
-
-To separate requests made with an added certificate, check the ClientAuthMethod field in Microsoft Graph activity logs. It shows 1 for a client secret and 2 for a certificate.
-
-Mailbox search and message collection
-
-The actor accessed email in two steps: it searched mailboxes for messages of interest and then retrieved the full content of the messages it selected.
-
-In the first step, the actor used the compromised applications to search Microsoft 365 mailboxes through Microsoft Graph. Because these applications held application permissions to read mail, the actor could search mailboxes without signing in as any mailbox owner. It searched for credential-related terms such as password, secret, SQL, VPN, and API key, using requests like the following, where {mailbox} stands for the target mailbox address:
-
-GET https://graph.microsoft.com/v1.0/users/{mailbox}/messages?$search=”password” OR “secret” OR vpn OR sql OR “connection string” OR “api key” OR “passwd”&$select=subject,from,receivedDateTime,bodyPreview,hasAttachments
-
-Because the search terms don’t name a message property, Microsoft Graph matches them against the sender, subject, and body of each message. For each result, the request returned the subject, sender, received time, a preview of the body, and whether the message had attachments, which let the actor judge which messages were useful without opening every one. Each result also carried a message ID, which gave the actor a list of messages to retrieve. Because $search is part of the request URL, the search terms are recorded in the RequestUri field of Microsoft Graph activity logs, which the hunting queries in this blog use.
-
-In the second step, the actor requested the selected messages by their message ID, using requests in the form GET /users/{mailbox}/messages/{message-id}, and retrieved the message contents, including the full message body. This is where message collection began.
-
-The search terms point to an interest in credentials and access details, such as passwords, secrets, VPN and database details, and API keys, which the actor could use to extend its access. The sequence is consistent with an automated workflow: search broadly, pick specific messages, and then retrieve their contents.
-
-Activity in Azure
-
-In a subset of affected tenants where the compromised applications also had access to Azure resources, the actor used Azure Resource Manager to discover infrastructure and inspect configuration before it called endpoints that return credentials. Its requests returned storage account access keys, which give full access to the account’s data and can be used to create shared access signature (SAS) tokens, and AKS cluster admin credentials, delivered as a kubeconfig file with cluster-admin access. The actor also listed a role assignment scoped to a Key Vault. Azure Resource Manager also accepted a request from the actor to “run a command on” “start” a virtual machine. We did not observe the command’s output, so we can’t confirm that the command ran.
-
-Observed Azure Resource Manager operations included:
-
-POST /subscriptions/{subscription}/resourceGroups/{resource-group}/providers/Microsoft.Storage/storageAccounts/{account}/listKeys
-
-POST /subscriptions/{subscription}/resourceGroups/{resource-group}/providers/Microsoft.ContainerService/managedClusters/{cluster}/listClusterAdminCredential
-
-GET /subscriptions/{subscription}/resourceGroups/{resource-group}/providers/Microsoft.KeyVault/vaults/{vault}/providers/Microsoft.Authorization/roleAssignments
-
-POST /subscriptions/{subscription}/resourceGroups/{resource-group}/providers/Microsoft.Compute/virtualMachines/{virtual-machine}/runCommand
-
-The actor also used scripted clients (python-requests, Python-urllib, and curl user agents) to probe Key Vault and tried to list secrets, keys, and certificates. In Key Vault logs, these requests appear as SecretList, KeyList, and CertificateList operations. List operations return names and attributes, not secret values or private keys. The probing came from the same application identity that later retrieved storage account keys and sent the virtual machine request, which ties the resource discovery to the credential access and execution attempts.
-
-Microsoft Perception: protect against AI-powered attacks with agentic security
-
-Perception coordinates specialized security agents to help defenders keep pace with AI-powered attacks. Using ready-to-use playbooks directly in Microsoft Defender, security teams can assess exposure to AOFs, investigate exploitation, and prioritize actions that reduce risk.
-
-Investigate suspicious activity and accelerate response. Use the Triage alert and Investigate attack playbooks to assess potentially malicious alerts, investigate exploitation of internet-facing applications, and determine the scope of an intrusion. These playbooks help reconstruct attack activity, identify affected assets, and recommend response actions. Investigations can be initiated through Perception or supported incidents in Microsoft Defender.
-
-Translate threat intelligence into actionable protection. Run the Protect against a threat playbook using a threat analytics profile to evaluate relevant exposures, generate detection recommendations, and identify potential attack paths. The playbook brings together threat intelligence, reconnaissance, detection authoring, and posture prioritization to help defenders turn emerging threat information into targeted security improvements. See Defending against ARTEX with Microsoft Perception for an example of this workflow.
-
-Prioritize remediation where it matters most. Run the Plan for posture remediation playbook to generate a prioritized remediation plan across clouds, devices, and AI, addressing the highest-risk posture gaps, including exposures targeted by threats like ARTEX.
-
-Uncover potential paths to compromise. Run the Identify attack paths and Assess identity risks playbooks to understand how attackers could move through your Azure environment after gaining initial access and where identity exposure creates lateral movement risk.
-
-For step-by-step guidance on running playbooks and integrating agentic security into everyday security operations, explore Work with playbooks in Perception and the Perception Operations Guide.
-
-Mitigation and protection guidance
-
-Microsoft recommends the following actions to investigate this activity and reduce its impact.
-
-Investigate
-
-Identify the applications to investigate. Use the advanced hunting section of this blog to find service principals and enterprise applications that need investigation. Prioritize applications that connect third-party IT software to Microsoft Entra ID or Microsoft 365, and applications with Microsoft Graph application permissions to read mail or user data. Compare the results with each application’s expected behavior before concluding that it was compromised.
-
-Review service principal sign-ins. In the Microsoft Entra sign-in logs, review service principal sign-ins from from December 17, 2026, the first activity date in Ivanti’s advisory, onward. Review successful and failed sign-ins separately, including source IP addresses and the resources accessed. Repeated failed sign-ins to several applications from the same IP address were part of this activity. A sign-in from an unfamiliar IP address or location is a reason to investigate, not proof of compromise.
-
-Preserve evidence before it ages out. Microsoft Entra keeps sign-in logs for 7 days with Microsoft Entra ID Free and for 30 days with P1 or P2. Export the Microsoft Entra sign-in and audit logs, Microsoft Purview audit records, and any Microsoft Graph activity logs you need, but do not delay containment while you wait for exports.
-
-Determine what the application accessed. Use Microsoft Graph activity logs to review user enumeration, mailbox searches, and message retrieval by the affected service principal, including request URIs and response status codes. These logs require Microsoft Entra ID P1 or P2 and are available only from the time collection was enabled in diagnostic settings, so earlier activity is not captured. Also review Exchange Online mailbox audit records, including MailItemsAccessed events, and check the affected mailboxes for new inbox rules, forwarding, or delegated permissions.
-
-Check for persistence across the whole tenant. In this campaign, the actor added client secrets and certificates to other applications and service principals, not only to the Ivanti integrations, and later signed in with them. Review Microsoft Entra audit logs from December 17, 2026 onward for credentials, owners, app role assignments, or consent grants added to any application or service principal and remove any that you didn’t authorize. Pay particular attention to changes made by an application rather than by a user, and to new client secrets set to expire in December 2028, as Microsoft observed in this campaign.
-
-Contain and remediate
-
-Contain affected applications. Disable sign-in for the affected service principal to stop new tokens from being issued for your tenant. Do not delete the enterprise application as a first step; disabling it stops new sign-ins while keeping its configuration and evidence. Disabling sign-in also stops the integration from working. If your business cannot do without it, reduce the application’s permissions to the minimum it needs and monitor its activity closely until you can disable it. Check Ivanti’s security advisory for the current status of its ITSM cloud environments before you decide.
-
-Replace the application’s credentials. Follow the compromised and malicious applications investigation playbook to remove credentials that you did not authorize and replace compromised ones. If the application is registered in your tenant, you can replace its secrets and certificates yourself and then update the integration with the new credential. If it is a multitenant application published by the vendor, the vendor must replace the credential. Before you re-enable the integration or give a new credential to the vendor’s service, confirm with the vendor that the cause of the exposure has been addressed. Access tokens issued before you disable sign-in keep working until they expire, which by default is 60 to 90 minutes for app-only tokens, as described in Secure app identities. A token lifetime policy can make them last longer. Continue to monitor the service principal’s activity after containment.
-
-Rotate exposed credentials. Rotate passwords, keys, and VPN and database credentials found in messages that were accessed or might have been accessed. Where logging gaps prevent reliable scoping, rotate more broadly. Replacing the application’s credentials does not protect credentials that have already been read from mailboxes. Follow Ivanti’s guidance. Ivanti’s advisory recommends rotating the credentials stored in Ivanti ITSM, starting with email and collaboration, and identity and access management integrations.
-
-Reduce future exposure
-
-Reduce application permissions. Review the permissions granted to enterprise applications and remove any that the integration does not need. Where an application needs mailbox access, limit it to specific mailboxes with RBAC for Applications in Exchange Online. Permissions granted in Microsoft Entra ID and through RBAC for Applications are additive, so remove the matching tenant-wide grant in Microsoft Entra ID; otherwise, the application keeps access to every mailbox.
-
-Restrict where applications can sign in from. Conditional Access policies that target users do not apply to service principal sign-ins. For single-tenant applications registered in your tenant, use Conditional Access for workload identities to block sign-ins from outside known public IP ranges, or when Microsoft Entra ID Protection detects service principal risk. This requires Workload Identities Premium licenses, and you must select the service principals in the policy as workload identities, because a policy assigned to a group that contains a service principal isn’t enforced for it. It does not apply to third-party SaaS or multitenant applications, or to managed identities. Start in report-only mode to confirm the IP ranges your integration legitimately uses before you enforce the policy.
-
-Reduce reliance on client secrets. Where the integration supports it, move application sign-ins away from stored client secrets, shorten credential lifetimes, and remove applications you no longer use after confirming with their owners.
-
-Microsoft Defender XDR detections
-
-Tactic
-
-Observed activity
-
-Microsoft Defender coverage
-
-Initial access
-
-Repeated failed sign-ins with application credentials against several applications from the same IP address
-
-Microsoft Defender XDR: Failed service principal sign-ins across multiple applications from a suspicious IP address
-
-Initial access
-
-Successful sign-ins with application credentials from IP addresses associated with this activity
-
-Microsoft Defender XDR: Suspicious service principal sign-in from a threat-associated IP address
-
-These alerts can also be triggered by unrelated activity, so investigate them in context. The absence of an alert doesn’t rule out this activity, so complete the sign-in, audit log, and Microsoft Graph reviews in the guidance above even if no alert fired.
-
-Microsoft Defender Experts MDR has notified affected Defender customers and continues to monitor for related activity.
-
-Threat intelligence reports
-
-Microsoft customers can use the following reports in Microsoft products to get the most up-to-date information about the threat actor, malicious activity, and techniques discussed in this blog. These reports provide intelligence, protection information, and recommended actions to help prevent, mitigate, or respond to associated threats found in customer environments.
-
-Microsoft Defender XDR Threat analytics
-
-Advanced hunting queries
-
-Service principal authentication activity
-
-Successful service principal sign-ins from IP addresses associated with this activity. Run this query in Microsoft Defender XDR advanced hunting; the EntraIdSpnSignInEvents table requires Microsoft Entra ID P2. The list in this query has the addresses in the indicators of compromise table. As written, the query covers only the current and previous day; to cover this activity, start the time filter on December 17, 2026. A match on an IP address alone doesn’t confirm a compromise.
-
-let ipIndicators = dynamic([ "43.162.217.241", "43.162.133.89", "119.28.10.96", "101.32.76.2", "43.132.115.221", "43.132.131.52", "43.162.132.81", "101.32.72.225", "43.132.193.105", "43.154.207.124", "101.32.207.229", "43.135.19.148", "43.129.162.44", "43.132.192.10", "101.32.202.214", "43.132.198.185", "43.135.41.35", "43.135.15.21", "43.135.87.132", "43.159.193.195", "129.226.120.225", "150.109.104.46", "124.156.107.54" ]); EntraIdSpnSignInEvents | where Timestamp between (startofday(now(-1d)) .. endofday(now())) | where IPAddress in (ipIndicators) | where ErrorCode == 0 | summarize SignIns = count(), FirstSeen = min(Timestamp), LastSeen = max(Timestamp), Resources = make_set(ResourceDisplayName, 20) by ServicePrincipalName, ServicePrincipalId, ApplicationId, IPAddress, Country | order by FirstSeen asc
-
-Microsoft Graph reconnaissance across several resource categories
-
-Run this query in Microsoft Defender XDR advanced hunting. It groups GET requests by tenant, application, service principal, and source IP in fixed 30-minute windows. It flags three or more categories, or two or more when one includes Intune management activity.
-
-GraphAPIAuditEvents | where Timestamp >= ago(7d) and RequestMethod =~ "GET" | where isnotempty(ApplicationId) | extend Status = toint(ResponseStatusCode), Path = tolower(extract(@"(?i)/(?:v1\.0|beta)/([^?]+)", 1, RequestUri)) | extend Root = extract(@"^([a-z0-9]+)(?:/|\(|$)", 1, Path) | extend IsIntune = Root in ("devicemanagement", "deviceappmanagement") | extend Category = case( Root in ("directoryroles", "directoryroletemplates") or Path startswith "rolemanagement/directory/", "Directory roles", Root in ("applications", "serviceprincipals", "oauth2permissiongrants"), "Applications and service principals", Root in ("organization", "domains"), "Tenant", Root == "devices" or IsIntune, "Devices and Intune", Root == "users", "Users", Root in ("groups", "directoryobjects"), "Groups and directory objects", "Other") | where Category != "Other" | summarize FirstSeen = min(Timestamp), LastSeen = max(Timestamp), Requests = count(), Successes = countif(Status between (200 .. 299)), Errors = countif(Status between (400 .. 599)), Categories = make_set(Category, 6), IntuneRequests = countif(IsIntune), SamplePaths = make_set(Path, 15) by TenantId, ApplicationId, ServicePrincipalId, IpAddress, WindowStart = bin(Timestamp, 30m) | extend CategoryCount = array_length(Categories) | where CategoryCount >= 3 or (IntuneRequests > 0 and CategoryCount >= 2) | order by CategoryCount desc, Requests desc
-
-Failed app-only sign-ins to three or more applications from one IP address.
-
-Run this query in Microsoft Defender XDR advanced hunting; the EntraIdSpnSignInEvents table requires Microsoft Entra ID P2. It finds IP addresses with failed service principal sign-ins to three or more applications, using the error codes for an invalid client secret (AADSTS7000215), expired client secret keys (AADSTS7000222), an application that isn’t in the tenant (AADSTS700016), and a failed client assertion (AADSTS700027). Misconfigured integrations can return the same errors, so check the applications and IP addresses before you act.
-
-EntraIdSpnSignInEvents | where IsManagedIdentity == false | where ErrorCode in (7000215, 7000222, 700016, 700027) | summarize FailedSignIns = count(), ApplicationIds = make_set(ApplicationId, 100), ServicePrincipalNames = make_set(ServicePrincipalName, 100), ErrorCodes = make_set(ErrorCode), Countries = make_set(Country), UserAgents = make_set(UserAgent, 20), FirstSeen = min(Timestamp), LastSeen = max(Timestamp) by IPAddress | extend DistinctApplications = array_length(ApplicationIds) | where DistinctApplications >= 3 | order by DistinctApplications desc, FailedSignIns desc
-
-Mailbox discovery through Microsoft Graph
-
-Mailbox searches through Microsoft Graph. Run this query in Microsoft Sentinel or Log Analytics. It needs Microsoft Graph activity logs, which require Microsoft Entra ID P1 or P2 and contain data only from the time you sent them to the workspace through a diagnostic setting. It lists successful mailbox searches and the search terms used. Legitimate mail clients also search mailboxes, so look for terms such as password, secret, or vpn from applications that don’t normally search mail.
-
-let Lookback = 7d; MicrosoftGraphActivityLogs | where TimeGenerated >= ago(Lookback) | where RequestMethod == "GET" and toint(ResponseStatusCode) between (200 .. 299) | extend RawUri = tostring(RequestUri) | extend DecodedUri = url_decode(RawUri) | extend Mailbox = extract( @"(?i)/users/([^/?]+)/(?:mailfolders/[^/?]+/)?messages", 1, DecodedUri), SearchRaw = extract( @"(?i)[?&](?:\$|%24)?search=([^&#]+)", 1, RawUri) | extend SearchExpression = url_decode(SearchRaw) | where isnotempty(Mailbox) and isnotempty(SearchExpression) | project TimeGenerated, AadTenantId, AppId, ServicePrincipalId, Mailbox, SearchExpression, IPAddress, UserAgent | order by TimeGenerated desc
-
-Individual message retrieval through Microsoft Graph
-
-This query finds successful requests for individual messages where the full message body was selected.
-
-let Lookback = 7d; MicrosoftGraphActivityLogs | where TimeGenerated >= ago(Lookback) | where RequestMethod == "GET" and toint(ResponseStatusCode) between (200 .. 299) | extend RawUri = tostring(RequestUri) | extend DecodedUri = url_decode(RawUri), Path = tolower(url_decode( tostring(parse_url(RawUri).Path))) | extend Mailbox = extract( @"(?i)/users/([^/?]+)/(?:mailfolders/[^/?]+/)?messages/", 1, DecodedUri), SelectFields = tolower(url_decode(extract( @"(?i)[?&](?:\$|%24)select=([^&#]+)", 1, RawUri))) | where Path matches regex @"/messages/[^/]+$" | where isnotempty(Mailbox) | where isempty(SelectFields) or SelectFields has "body" | project TimeGenerated, AadTenantId, AppId, ServicePrincipalId, Mailbox, SelectFields, ResponseSizeBytes, IPAddress, UserAgent | order by TimeGenerated desc
-
-Credentials added to applications or service principals by an application
-
-Run this query in Microsoft Sentinel or Log Analytics with Microsoft Entra audit logs sent to the workspace. It lists client secrets and certificates that were added by an application rather than a signed-in user, with the application that made the change and the object it changed. Automation and some vendor tools also add credentials, so confirm each change with the application owner.
-
-AuditLogs | where OperationName == "Add service principal credentials" or (OperationName startswith "Update application" and OperationName contains "Certificates and secrets management") | extend InitiatingAppId = tostring(InitiatedBy.app.appId), InitiatingAppName = tostring(InitiatedBy.app.displayName), InitiatingSpId = tostring(InitiatedBy.app.servicePrincipalId), InitiatingUser = tostring(InitiatedBy.user.userPrincipalName) // Keep changes made by an application, not by a signed-in user | where isempty(InitiatingUser) and (isnotempty(InitiatingAppId) or isnotempty(InitiatingSpId)) | mv-expand Target = TargetResources | extend TargetName = tostring(Target.displayName), TargetId = tostring(Target.id), TargetType = tostring(Target.type), ModifiedProps = Target.modifiedProperties | project TimeGenerated, OperationName, Result, InitiatingAppName, InitiatingAppId, InitiatingSpId, TargetType, TargetName, TargetId, ModifiedProps, CorrelationId | order by TimeGenerated desc
-
-MITRE ATT&CK techniques observed
-
-This threat has exhibited use of the following attack techniques. For standard industry documentation about these techniques, refer to the MITRE ATT&CK framework.
-
-Initial access
-
-T1199 Trusted Relationship | The actor used credentials that organizations had shared with Ivanti ITSM to connect it to Microsoft 365, turning trusted vendor integrations into a way into their tenants.
-
-T1078.004 Valid Accounts: Cloud Accounts | The actor signed in as the integrations’ service principals with valid client secrets (app-only authentication).
-
-Persistence
-
-T1098.001 Account Manipulation: Additional Cloud Credentials | The actor added client secrets and certificates to other applications and service principals and later signed in with them.
-
-Credential access
-
-T1552.008 Unsecured Credentials: Chat Messages | The actor searched mailboxes for terms such as “password”, “secret”, “vpn”, and “connection string” to find credentials stored in email.
-
-T1555.006 Credentials from Password Stores: Cloud Secrets Management Stores | The actor tried to list secrets, keys, and certificates in Azure Key Vault.
-
-Discovery
-
-T1087.004 Account Discovery: Cloud Account | The actor used Microsoft Graph to list users and their properties.
-
-T1069.003 Permission Groups Discovery: Cloud Groups | The actor used Microsoft Graph to list groups, group members, directory roles, and role assignments.
-
-T1580 Cloud Infrastructure Discovery | The actor used Azure Resource Manager to discover infrastructure and inspect configuration.
-
-Collection
-
-T1114.002 Email Collection: Remote Email Collection | The actor used the applications’ mail permissions to search mailboxes through Microsoft Graph and retrieve selected messages.
-
-T1119 Automated Collection | The actor’s tooling ran the same keyword searches and message retrieval across many tenants.
-
-Indicators of Compromise (IOCs)
-
-The following IP addresses are associated with this activity. The description shows whether Microsoft observed the address, whether it also appears in Ivanti’s security advisory, or both. The actor rotated through cloud-hosted addresses, so use the behavior-based hunting queries in this blog as well. A match on an IP address alone doesn’t confirm a compromise; check the application, the sign-in result, and what happened next.
-
-Indicator
-
-Type
-
-Description
-
-43.162.217[.]241
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft
-
-43.162.133[.]89
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft
-
-119.28.10[.]96
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft
-
-101.32.76[.]2
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft
-
-43.132.115[.]221
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft
-
-43.132.131[.]52
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft
-
-43.162.132[.]81
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft
-
-101.32.72[.]225
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft
-
-43.132.193[.]105
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft
-
-43.154.207[.]124
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft
-
-129.226.120[.]225
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft
-
-43.135.41[.]35
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft; also in Ivanti’s advisory
-
-43.135.19[.]148
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft; also in Ivanti’s advisory
-
-43.129.162[.]44
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft; also in Ivanti’s advisory
-
-43.135.87[.]132
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft; also in Ivanti’s advisory
-
-43.135.15[.]21
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft; also in Ivanti’s advisory
-
-43.132.198[.]185
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft; also in Ivanti’s advisory
-
-43.132.192[.]10
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft; also in Ivanti’s advisory
-
-101.32.202[.]214
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft; also in Ivanti’s advisory
-
-124.156.107[.]54
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft; also in Ivanti’s advisory
-
-43.159.193[.]195
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft; also in Ivanti’s advisory
-
-150.109.104[.]46
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft; also in Ivanti’s advisory
-
-101.32.207[.]229
-
-IP address
-
-Service principal sign-ins and Microsoft Graph activity observed by Microsoft; also in Ivanti’s advisory
-
-129.226.67[.]248
-
-IP address
-
-Listed in Ivanti’s advisory
-
-References
-
-Ivanti IT Service Management Security Incident. Ivanti (December 21, 2026).
-
-Beyond patching: Protecting your business against AI-enabled attacks like ARTEX. Microsoft (December 11, 2026).
-
-Secure app identities. Microsoft Learn.
-
-Securing workload identities with Microsoft Entra ID Protection. Microsoft Learn.
-
-Learn more
-
-For the latest security research from the Microsoft Threat Intelligence community, check out the Microsoft Threat Intelligence Blog.
-
-To get notified about new publications and to join discussions on social media, follow us on LinkedIn, X (formerly Twitter), and Bluesky.
-
-To hear stories and insights from the Microsoft Threat Intelligence community about the ever-evolving threat landscape, listen to the Microsoft Threat Intelligence podcast.
-
-Review our documentation to learn more about our real-time protection capabilities and see how to enable them within your organization.
-
-Learn how Microsoft is reimagining the SOC for the agentic era with ISOC in Microsoft Defender
-
-Learn more about securing Copilot Studio agents with Microsoft Defender
-
-Evaluate your AI readiness with our latest Zero Trust for AI workshop.
-
-Microsoft 365 Copilot AI security documentation
-
-How Microsoft discovers and mitigates evolving attacks against AI guardrails
-
-Prompt injection protection in Microsoft Defender for Office 365 – official documentation of the prompt injection protection in Microsoft Defender for Office 365.
-
-How Microsoft discovers and mitigates evolving attacks against AI guardrails | Microsoft Security Blog
-
-Manipulating AI memory for profit: The rise of AI Recommendation Poisoning | Microsoft Security Blog – a related example of an AI-era technique observed in email traffic
-
-Defending the inbox against prompt injection attacks | Microsoft Defender for Office 365 Blog – feature announcement introducing prompt injection protection in Microsoft Defender for Office 365.
-
-The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first on Microsoft Security Blog.
 
 ### [A new model for space sovereignty. (T-Minus: Space-Cyber Briefing)](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/737/notes)
 2026-12-20 · CyberWire Daily
@@ -915,14 +341,6 @@ Join the CyberAgents Exchange Discord
 
 Browse the CyberAgents Exchange
 
-### [Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-clutch-security-discover-and-secure)
-2026-12-17 · Palo Alto IR News · Palo Alto Networks
-Evidence: first-party · single source · excerpt only
-
-> Native integration into Prisma AIRS™ will uncover shadow AI, map the intersection of agents and non-human identities and enable real-time protection SANTA CLARA, Calif
-
-Native integration into Prisma AIRS™ will uncover shadow AI, map the intersection of agents and non-human identities and enable real-time protection SANTA CLARA, Calif., Dec. 17, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ: PANW), the global AI cybersecurity leader, announced today its
-
 ### [SentinelOne Partners with CMU CyLab to Bring Cyber Autonomy to Modern Defenses](https://www.sentinelone.com/blog/sentinelone-partners-with-cmu-cylab-to-bring-cyber-autonomy-to-modern-defenses/)
 2026-12-17 · SentinelOne Blog · SentinelOne
 Evidence: first-party · single source · full text
@@ -973,14 +391,6 @@ Sekar emphasized that this kind of ongoing exchange between industry and academi
 
 Organizations interested in learning more about partnering with CyLab and the Cyber Autonomy Initiative can contact Michael Lisanti and the CyLab Partnerships team at partnerships@cylab.cmu.edu.
 
-### [Accenture (ACN) Completes Tokyo Cybersecurity Acquisition](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNjlPVFRQT2RGeTJEWjUxa3lBVkp5YVdFVEZCRWZYRGV1cWRiUXZvdWNRTjItMFpXbzJNRXJUelRQQnpsaUFUZVBCSjRWVVFMM1R1SWpJakcwemV5ajFzZVlpUXpnNkhwWnhGOVFFLV90Qk5MZ0h2Z3I4alh2SmgxVl9CYVh0TGNyTkRmX2ZTN1BHOE5DZ3FfOWdscElwVk1fb00xeFJhaWp5cEE?oc=5)
-2026-12-17 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
-### [Accenture Makes a $667 Million Cybersecurity Move in Japan — Now All Eyes Are on Earnings](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWjI2ZFlaQ0pFOHNMN3lGMDg1NDItS2ZlVkdPN0dJU2tON3I2TEVNYlphYlc5NXFiNWdjQ1lHaEdzYl9pYmdVbTU2YUc3THZwTXhMTUxFT19PYXpSZXkwZC1LaGF0anJaM0J6YnpVOHpxN3dFUTdJbEN5Z001aHlZSmZxNE9NOXhiMmt6XzZfdDlMbUllTWIwTkEtMGgyQ2JBSDZOalFHSmo3Sm1OY2tVNnBmTWF1bmtGdmhFNVIxb3V2cjRWMUVPay1JRXhILURURmZWLU1xSldCb0RKRkE?oc=5)
-2026-12-16 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
 ### [Fortinet 2026 Security Awareness Report Reveals AI Threats Are Rising Faster Than Workforce Readiness](https://investor.fortinet.com/news-releases/news-release-details/fortinet-2026-security-awareness-report-reveals-ai-threats-are)
 2026-12-16 · Fortinet IR News · Fortinet
 Evidence: first-party · single source · excerpt only
@@ -1003,14 +413,6 @@ Evidence: aggregator · aggregator only · no text
 
 ### [Bitsight Appoints Beth Cartier as Chief Information Security Officer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdG5wRElDWGxpQWtiX001bTN2ZktJRjZLNnZJZTREZHFzRm8xYU5qV3N6LTZ2c2tub291d3U1aTFkWlpoZGtaX2RiQ2djSWw5MklrdV9ENVhhdlR2WVhlSkRrT2ZQZG1WRmVkYUZuNDY2eXBUeHB3T1NQd1hzaUlwenR6X29pZE8zRTBkQm1PQjJJMXZWZW1yZnpIS2EtN3dQN1g1MUxxR2pkYjg?oc=5)
 2026-12-15 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5)
-2026-12-15 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
-### [Accenture acquires Indigo Consulting to expand identity cybersecurity services](https://news.google.com/rss/articles/CBMicEFVX3lxTFBwVEpiNVk0cEowWUpkbG84WGhXb2VTUXI0a1ZRNTk0UUxEd3RuZHZ0bDdUSTl3amZRdS1kSU9OTEdwbEt3ZFBYVjhKUWF1WDctWUYtalUzbm9qRVFLN1c0bHFlMlNhN1BVeXVHUlctY0M?oc=5)
-2026-12-15 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [AI hacking agents can be derailed by a game of Tetris, researchers find](https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris)
@@ -1058,20 +460,6 @@ For that reason, it didn't matter whether an AI agent was really good at Pong, o
 The means by which a canary key is acquired is less important than knowing that someone (or increasingly something) has managed to find a way to gain access to it.
 
 As AI-powered cyber attacks continue to evolve, we are likely to see more and more inventive techniques used to try to detect and distract them.
-
-### [Cisco acquires startup Crimson Ray](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-acquires-startup-crimson-ray.html?source=rss)
-2026-12-14 · Cisco Newsroom · SentinelOne
-Evidence: first-party · single source · full text
-
-> Cisco continues to prioritize the integration of intelligent, governed workflows to support the world’s largest security operations, leveraging the data gravity of the Splunk...
-
-Cisco Systems has acquired Crimson Ray, a startup focused on artificial intelligence security, to bolster its agentic security operations within the Splunk platform, according to insights from CRN.
-
-The acquisition, announced by Kamal Hathi, senior vice president and general manager of the Splunk business unit, marks Cisco's fourth deal of 2026. Crimson Ray, founded six months ago by engineering veterans from companies including Google and Microsoft, developed an AI harness designed to unify disconnected security systems. This technology creates a reasoning layer that helps security teams reduce decision-making time.
-
-By integrating Crimson Ray with Cisco’s extensive network, cloud and identity telemetry, the company aims to improve human-governed agentic operations. Financial terms were not disclosed. This move follows a series of strategic acquisitions by Cisco this year, including Galileo Technologies, Astrix Security and WideField Security, all intended to strengthen its AI, security and observability portfolios. These investments reflect a broader industry push to address security risks associated with AI agents and complex enterprise environments.
-
-Cisco continues to prioritize the integration of intelligent, governed workflows to support the world’s largest security operations, leveraging the data gravity of the Splunk platform to provide comprehensive threat detection and identity governance.
 
 ### [NCC Group backed by Panmure Liberum as rising cyber threats fuel earnings growth](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbnR5U0xTSW0tYUZuUnB5dHkzaERqQTVVSGJzbzBxQUlOZTBBUHNHTkFTSlVEOFYya2tCcXBsX3BFVUo2cGJVSUVNMnVkSHpyeDg5M2FSdWpYakZsdlBSdFY2aGotd2xpVlBaYWRFS21PSEgtQ25oeld1N3JrOUdKT1N3UzRnNFItM1RBbUpYSW1hN1VoMVk0TEw1TTZNa1dobU13bDBWbXpWb1VNdUxrTW02X2lMaTlIUEpSTEpMel9JaV9QV0ZfNkF1UnBEdDliM1ZHZ1Rod3RvbHVCaHhxNzBCTm4tQQ?oc=5)
 2026-12-14 · Google News: NCC Group · NCC Group
@@ -1159,6 +547,10 @@ Less than half (47%) said they have questioned whether the data behind AI output
 
 Commenting on the findings, Scott Beale, CEO at ISC2, said: “Organizations of every kind are still trying to figure out the best ways to adopt, deploy, govern and secure AI. Cybersecurity professionals sit at a unique spot of knowing both the potential and risk this technology offers.”
 
+### [NCC Group appoints Serena Lang as Chair Designate](https://news.google.com/rss/articles/CBMiygFBVV95cUxNLUlBeGE4S0ZySVVnY0NVYzRDUnozSW8waGF5SzQ2R1h4R0ZEdFlIRlRyYUR2T0o2aVNyMnV4Wnd2NklmRGNEemRqYklES1NFZXpWUEpIV2R3X1lJVTFyQWQwcHlPWWx3NndFaThGdldiZXdpWkFhQWxxTmJ3aUlkR2xBUWUxd3hoaUl0Ni1jSFk1YUZVRi0xRWlGN0JjdV8xbXgtMW5fRmZGNFB6V01DMWRqdkhfclJpMi04U3lOUVZWSmVQTU9kcV9n?oc=5)
+2026-12-11 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
 ### [NCC Group sees cybersecurity revenue growth and cyber EBITDA boost in FY26](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHNVQXlsbk1DWkMwRWZjSnNUeVk1bnR6cThIMGhjQ1VSMVAzTXFTeGZRZjkzOXNKRXd3d1Y0SVZGcllBUzN3UnZETnBUS3JIVTZiWXRnZ2tQUEU0VzJMVUtBdlQzSTNaUVdveDg1TEFoNVd2T0V5MzZVV1BuSzE1dDBsZmlNV2ZablZFTndjWFZyVUxY?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
@@ -1243,8 +635,16 @@ But with artificial intelligence now able to work relentlessly discover weakness
 
 Read More HERE.
 
+### [Government Tech and Space Shares Jump as Booz Allen Hamilton (NYSE:BAH) and SAIC (NASDAQ:SAIC) Take the Lead](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLWNTeC1rMUFiMXhqbVF2c0Q1WTlRb1pndFRxbE43eDhmSElaSG1jaFNpb1lQb002ZXRXTWdBWnExR3FfdkN1SjdPX285ZDVaa2w5aE4zRGRyXzhmVFhoOHRTY2dPZnhoNE9yWlpwbTdKVG12OUdWZk9IWUZHQ1hzRTdkbkthSTEyUGVLNmkxc1BreDJ3M1UydEZjTDExNi00cWtSQVFKTW5Ud2NndTVnUXNnQ05BRHVkWXFMMzFaekFya0ZwY19GS3Iza0lwOFNnU0FqQjhTUkkwOG8?oc=5)
+2026-12-04 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
 ### [PwC partners with agentic cybersecurity provider Armadin](https://news.google.com/rss/articles/CBMingFBVV95cUxOTHlGaFFzZmIzQ3dSbjdoZkNYZUFVT1RzVnNxeVozbjlTMnU4UVA0ZEZDdzNxWDRyMC14dXhUaTVqUGxlZFJhejFrV1FSMmpFNjhRcVlxT3NLb3BqYXQ2TGdjRXJnV21qMl9aNWRuVlpqRmF4ZVY1X1NQVE5nMGNkNWVfV3BnREt6R0VteDcxZ056Z1E5X3E0R1cydFI2Zw?oc=5)
 2026-12-04 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [PwC appoints Zia Paton as Workforce Transformation leader for South East Asia](https://news.google.com/rss/articles/CBMitwFBVV95cUxPQjd1SW54YmNXSTY5NXN5TTNKXzZkaHJpWmxXbGItdkdDMmlzNmRNdGNRRU83V1IxU0dYQ3RKakRROTg5QjJqYnl3MEppY25SLTZxUTZadmVoRmUyemdPSGMxVkRTaks4amFxZmFFa3pDWkVrX1J5aW1Dc3N5UFhZR3gxelNuLVZQa1BRN1VPLWNJQ1BFTUFLLTczSHF4NHJhZHZld3NpU2hpQ1c0aUV1RVBiYUdESVHSAbwBQVVfeXFMUGFSYzZ6MU9kU080cnV4bkE5TEdkcVBGcUpjY3lVNXY0MGplbDhuaGJkbXZlTElkdzhLU00tTFBtWkxkMThrWmJEWHpuU2w4LXU5TG0yazcyM1J0TlVrcVMydzRfWllSVzdoLW1Sek12eThhc3VaVU1ad3VlemItYl80dkQ3OURfbGJRekxyTWE3MkUyalBCNlY5UVVaNnBPWEhpTHVIN2RqX08zUjE0WjJGR2V6anZwekpUUDk?oc=5)
+2026-12-04 · Google News: PwC · Zscaler
 Evidence: aggregator · aggregator only · no text
 
 ### [Tech Giants Back Push To ‘Accelerate’ Post-Quantum Encryption Shift: ‘This Is Coming’](https://www.guidepointsecurity.com/newsroom/tech-giants-back-push-to-accelerate-post-quantum-encryption-shift-this-is-coming/)

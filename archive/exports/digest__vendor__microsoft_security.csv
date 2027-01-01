@@ -1,4 +1,43 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+0d1c023fe7be,0d1c023fe7be,2027-01-01 12:32 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,The Hacker News,Identity Security Posture Management; Vulnerability Management,Article,"Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html,"""Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,"" the company said in...","Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.
+
+""Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,"" the company said in an advisory.
+
+""Foxit is working to contain the incident, monitoring its production systems, and investigating the full scope. Foxit has released an emergency hotfix for the Foxit Admin Console vulnerability.""
+
+Foxit also noted that the hotfix does not revoke existing credentials, requiring Admin Console customers to perform the following actions -
+
+Check for unauthorized sign-ins from the IP address ""149.88.98[.]71""
+
+Revoke the client secret on the app registration created for Foxit single sign-on (SSO) / directory synchronization, along with any older Foxit secrets that are no longer in use.
+
+Pause directory sync, and do not add a new secret until further notice.
+
+Review the application's permissions and activity.
+
+Export and preserve audit and sign-in logs before their retention period expires.
+
+Foxit said that deleting the secret stops directory sync, but pointed SSO sign-in keeps working unless users also disable the enterprise app.
+
+""Check what the app could reach,"" it said in a Reddit comment. ""Review its API permissions and admin consent, any Entra directory roles, and any Azure role assignments. If it holds only directory read permissions (User.Read.All, Group.Read.All, GroupMember.Read.All), the likely exposure is directory data such as your user and group list. An Azure role or mail permission warrants a full investigation.
+
+""Check what it did. Review the Entra audit log and Microsoft Graph activity logs for that app on December 31, plus the Azure Activity Log if the app holds an Azure role. Look for data access, new credentials or permission changes.""
+
+The development comes after Huntress, in a post shared on Reddit, said it has seen 400 attempts with 237 successful logins thus far across its fleet.
+
+""On Dec 31, from 07:18 to 07:34 UTC, one address (149.88.98[.]71, user agent python-requests/2.34.2) signed in with client secrets to Foxit apps in 100 different tenants. That is 591 sign-ins in 16 minutes,"" it said.
+
+""It ran in two passes. First, one Microsoft Graph token request per tenant to test each secret (07:18 to 07:26 UTC). Then, where the secret worked, token requests for Azure Resource Manager, Key Vault, Storage, Cognitive Services, Machine Learning and Exchange Online (07:27 to 07:34 UTC).""
+
+According to a timeline of events shared by Foxit, the first sign of unauthorized activity linked to the incident dates back to November 24, 2026, with unusual activity detected in the Foxit Admin Console on December 29 at 2:52 p.m. Pacific Time.
+
+On December 31, 2026, Foxit said it blocked known IP addresses used in the attack and began notifying customers. It's currently not known how many users are affected.
+
+""An exposed client secret could allow access to directory information through Microsoft Graph, depending on the application's permissions,"" it noted.
+
+""Foxit also observed unauthorized sign-ins to Microsoft Entra ID applications. Foxit is still investigating which customers were affected, what other data was accessed, and whether other integrations or Foxit systems were affected.""
+
+(This is a developing story. Please check back for more information.)",press,1,full
 1b92cec7f682,1b92cec7f682,2026-12-31 20:00 UTC,General Security News,Microsoft Security,Microsoft Security Blog,AI Security; Vulnerability Management,Article,Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash,https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/,"Together, these integrations bring cost-efficient security intelligence to vulnerability discovery and proactive security testing, helping organizations identify and address...","AI is fundamentally changing the economics of cyberattacks. Attackers can pursue more targets, discover exploitable weaknesses, and adapt their techniques at increasingly lower costs. For defenders, the challenge is not only keeping pace with these attacks but doing so economically across their entire digital estate.
 
 Recent research from CyberWarBench highlights an emerging economic asymmetry in AI-powered cyber operations. In controlled experiments, the highest-scoring open-weight attacker operated at a median inference cost of just $0.58 per run, while the highest-scoring defender, Claude Mythos 5.2, incurred a median inference cost of $13.05 per run, roughly 22 times higher in specific evaluations. Although these figures reflect different tasks and do not establish a universal attack-to-defense cost ratio, they illustrate the fundamental challenge: capable offensive AI can operate at very low marginal cost, while high-performing AI-powered defense may require substantially greater inference expenditure. Recent Microsoft Threat Intelligence research further illustrates this challenge, identifying a five-day campaign targeting 25 distinct hostnames belonging to financial institutions, with an estimated AI inference cost of approximately $30 over the entire campaign.
@@ -1934,7 +1973,7 @@ For years, cloud security teams have been told attackers are getting faster. CIS
 The defenders who win will be the ones who see their whole estate, understand which gaps form real attack paths, and close them before an agent finds them.
 
 Interested in learning more about the Orca Platform? Schedule a personalized 1:1 demo.",first-party,1,full
-92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Blog,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
+92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Security,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
 
 Our legal terms should reflect this new era and the way our customers increasingly use our services. So today we are publishing updates to our Enterprise Subscription Agreement (ESA), Self-Serve Subscription Agreement (SSA), and Privacy Policy to help us more clearly describe how we handle data, including to support our customers with solutions that react to threats in real time. For customers on our standard terms, the updates will take effect on January 15, 2027.
 

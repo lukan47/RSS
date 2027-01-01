@@ -1,11 +1,425 @@
-# CI Overwatch digest: 2027-01-01 10:56 PHT
-408 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-01 20:54 PHT
+407 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Attacks, Breaches & Threat Intel (408)
+## Attacks, Breaches & Threat Intel (407)
 ### [(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)
 2027-02-09 · Dark Reading
 Evidence: press · single source · no text
+
+### [The 30-minute New Year security reset](https://www.malwarebytes.com/blog/how-to/2027/01/the-30-minute-new-year-security-reset)
+2027-01-01 · Malwarebytes Labs · ESET
+Evidence: first-party · single source · full text
+
+> Trusted Advisor in our Malwarebytes app for iPhone can notify you when an iOS update is available
+
+In this article
+
+Seven quick security tasks you can start in 30 minutes
+
+If you only have 15 minutes, secure your email and start updating your devices
+
+These steps can help protect your accounts and make it easier to recover if something goes wrong
+
+Here’s a New Year’s resolution you can start and finish today: the 30-minute security reset.
+
+Between the holidays and the first workday of January, spend half an hour working through these seven steps. They cover common security gaps, from reused passwords and old devices to missing backups. You don’t need to be technical. Start at the top and stop whenever your time runs out.
+
+If you only have 15 minutes, make sure you at least do steps 1, 2 and 3. Anything you finish is a gain. If you need help, ask a computer-savvy friend or relative.
+
+And don’t forget to give yourself a virtual pat on the back for each step you can skip, because you’ve already taken care of it.
+
+The seven steps
+
+Step
+
+Minutes
+
+Goal
+
+1. Secure your email
+
+5
+
+Passkey or strong 2FA on the account that resets everything else
+
+2. Update your devices and apps
+
+5
+
+Phone, computer, browser, router
+
+3. Check for breaches
+
+4
+
+Find exposed accounts and fix reused passwords
+
+4. Review devices signed in to your accounts
+
+4
+
+Sign out of unfamiliar devices and remove unwanted app access
+
+5. Back up and test
+
+5
+
+A copy you can actually restore
+
+6. Set up recovery
+
+4
+
+Recovery codes and a trusted contact
+
+7. Scan your devices
+
+3
+
+Catch what slipped through
+
+Step 1: Secure your email
+
+Whoever controls your main email address can reset the password for almost everything else. Adding a passkey or two-factor authentication (2FA) makes it harder for someone else to sign in.
+
+General steps for most email providers
+
+Sign in to your email account and go to Settings or Account Security.
+
+Look for 2-Step Verification, Two-Factor Authentication, or Security & sign-in. You can also go directly to the security settings for Gmail, Outlook/Microsoft, or Yahoo Mail.
+
+If your provider offers passkeys, you can set one up as a secure way to sign in. You can also turn on two-factor authentication. An authenticator app, such as Google Authenticator or Microsoft Authenticator, or a sign-in prompt is generally preferable to a text message code. Text codes still offer added protection if that’s what’s available.
+
+Follow the prompts to turn on your chosen method.
+
+Step 2: Update everything
+
+Check for updates on your phone, computer, browser, important apps, and router. Some updates may take a while to download and install, so start with the devices you use most and come back to the rest.
+
+Browsers
+
+We have an update guide for Chrome that should work fine for most other browsers as well.
+
+If you haven’t installed the free Malwarebytes Browser Guard extension yet, this would be a great time. It blocks ads, trackers, malicious websites, and more.
+
+Windows computers
+
+Click the Start button, then open Settings.
+
+Select Windows Update.
+
+Click Check for updates. If updates are available, follow the prompts to download and install them. Your computer may need to restart.
+
+After restarting, go back to Windows Update and check again. If it says You’re up to date, you’re all set.
+
+Still on Windows 10? Find updates under Settings > Update & Security > Windows Update. Microsoft ended regular security updates for Windows 10 in October 2025. That means your computer may say You’re up to date even though it’s no longer receiving security fixes.
+
+Macs
+
+Choose System Settings from the Apple menu in the corner of your screen. Click General in the sidebar, then Software Update. If an update is available, follow the prompts to install it.
+
+Android devices
+
+For most Android phones, open Settings, find Software update or System update (sometimes under System or About phone) and check for updates. Follow the instructions to download, install, and restart. Menu names vary between vendors and even models, but the process is broadly the same.
+
+iPhones and iPads
+
+Go to Settings > General > Software Update and install the latest update available for your device. Trusted Advisor in our Malwarebytes app for iPhone can notify you when an iOS update is available.
+
+Financial and other important apps
+
+Check your device’s app store for updates to your banking, financial, and other important apps, and install any that are available.
+
+Routers
+
+Check the manufacturer’s app or admin page for firmware updates, and turn on automatic updates if offered. If your router no longer receives security updates, consider replacing it. You can usually find an end-of-life date for specific router models on the manufacturer’s website.
+
+Step 3: Check for breaches
+
+It’s useful to know what information about you has been exposed. Enter your email addresses at Malwarebytes Digital Footprint Scan to check whether your information has appeared in known breaches.
+
+Change exposed passwords and any passwords you’ve reused, starting with email, banking, and shopping accounts. Being included in a breach doesn’t necessarily mean someone has accessed your account. But attackers can try exposed email and password combinations on other sites in attacks known as credential stuffing.
+
+Consider a password manager if you need help creating and keeping track of strong, unique passwords.
+
+Step 4: Review devices signed in to your accounts
+
+Some phishing kits can steal session tokens to bypass multi-factor authentication. These tokens help keep you signed in, so reviewing the devices connected to your accounts is a good safety measure.
+
+Open Google’s Security Checkup, which covers security events, devices, and added protections. Then check your Apple account and Microsoft account. If you have time, check your social media and shopping accounts, too.
+
+Sign out of devices you no longer own or don’t recognize.
+
+Remove access for third-party apps you no longer use.
+
+If something looks wrong, change the password and use the option to sign out of all sessions, if available. Do this from a device you trust and that is free of malware.
+
+Step 5: Back up and test
+
+Having a working backup can help you recover important files if your device is lost, damaged, or affected by ransomware.
+
+Professionals use a 3-2-1 rule for backups: three copies of your data, on two types of media, with one copy offsite. At home, that could mean the original files on your device, a copy on an external drive, and a copy in the cloud.
+
+You decide what matters most to back up. If you don’t already have a backup, start with your most important files. The first backup may take longer than five minutes, but you can leave it running.
+
+After creating the backups, try restoring and opening a photo or document from the backup to check it works.
+
+Step 6: Set up recovery
+
+Prepare for the possibility of losing your phone—or having it stolen—before it happens. Recovery codes and up-to-date account details can help you get back into your accounts.
+
+Save recovery codes for important accounts in a password manager or print them and keep them somewhere safe.
+
+Add a recovery email or phone number you control.
+
+Set up a backup sign-in method, such as a security key or another trusted device, where available. If your phone is the only second factor, you’re one lost phone away from a lockout.
+
+Consider setting up a legacy contact or emergency access with someone you trust. We cover this in more detail in the bonus step below.
+
+Step 7: Scan your devices
+
+Start a scan with your security software on your computer and your phone. A full scan may take longer than three minutes, but you can leave it running while you do something else.
+
+Bonus step
+
+Did you finish that list and still have time left? There’s another New Year’s resolution you could consider: How to prepare your digital accounts for after your death. Again, it’s not something you need to finish in one go, but it’s worth considering.
+
+Something feel off? Check it before you click.
+
+Malwarebytes Scam Guard helps you analyze suspicious links, texts, and screenshots instantly.
+
+Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android.
+
+### [Cyberattacks Disrupt Services of European Banks](https://securityaffairs.com/206979/cyber-crime/cyberattacks-disrupt-services-of-european-banks.html)
+2027-01-01 · Security Affairs
+Evidence: press · single source · full text
+
+> “Vulnerability exploitation is now the most common attack method, rising from 7
+
+European Banks restrict online services as AI-powered cyberattacks disrupt operations across six countries and raise fears of a wider crisis.
+
+European Banks are facing a new wave of AI-powered cyberattacks. Tens of banks across multiple countries have restricted their online services over the past two weeks. Some took action after confirming a breach, while others did so as a precaution. The growing number of incidents is raising concerns that this may be part of a wider campaign.
+
+The Netherlands has been hit hardest so far, and ordinary people are already feeling the effects. In Wageningen, a university town east of Amsterdam, 116 residents could not receive their weekly welfare payments because of the disruption. BNG Bank, owned by the Dutch state and local authorities, confirmed a security incident. The bank handles payments for about 95% of the country’s municipalities. It is still investigating whether attackers managed to access its systems. Meanwhile, some local councils have had to distribute cash by hand.
+
+Other Dutch banks have taken precautionary measures. NIBC shut down its savings platform for the second time this week. ASN Bank stopped accepting new account applications, while NWB Bank, which serves regional water authorities, restricted payments to working days. NWB says it has not suffered a breach. The Dutch National Cyber Security Centre has also admitted that it is still unclear whether the incidents are connected. This uncertainty offers little comfort to people waiting for their welfare payments.
+
+Germany and Malta have also reported incidents. Anneli Tuominen, a member of the ECB Supervisory Board, said European banks reported 90 cyber incidents to the ECB in 2026, twice as many as in the same period last year. “We must be prepared for attacks at a completely different speed and in a much higher volume,” she warned.
+
+Germany’s Hanseatic Bank reported a security problem linked to a third-party provider. It identified a cyber incident affecting the personal data of a limited number of customers. Malta’s Bank of Valletta also confirmed an incident involving customer data, although it found no unauthorized transactions. APS Bank restricted access to its online services from outside Malta.
+
+Italy suffered the largest disruption. A cyberattack on CSE, which manages IT systems for 223 banks, blocked around five million customers from accessing online banking during Christmas week. CSE CEO Vittorio Lombardi said the attack used AI and came from infrastructure in Singapore and the Far East. He said no money or customer data had been stolen. Services are expected to remain suspended until January 4.
+
+Rome isn’t treating this as background noise. The Italian government convened its spy agencies and its national cybersecurity agency this week after recording 1,422 cyber incidents between October and late December, more than a 900% jump over the same period last year.
+
+The Italian government warned that banks, insurers and their technology providers are among the main targets of cyberattacks. It called for stronger defenses to prevent wider damage, reporting 101 confirmed-impact attacks between December 23 and 28 alone.
+
+“Between December 23 and 28 alone, 101 attacks with confirmed impact were recorded. In the same period last year, there were only six.” reads the government’s advisory. “Vulnerability exploitation is now the most common attack method, rising from 7.1% to 60.6% of all cases. The growing use of artificial intelligence, especially agentic AI, is helping drive this change. These systems can identify security weaknesses extremely quickly, sometimes in just a few seconds, much faster than humans can respond.
+
+This threat is now affecting all Western countries with similar severity, particularly those with advanced digital infrastructures.”
+
+That last line is the one worth sitting with. This isn’t an Italian problem that happens to be visible right now, it’s apparently everyone’s problem on a staggered schedule.
+
+Italy’s data protection authority has received more than 2,500 breach notifications since November 1, already topping all of 2025, and called the situation an emergency in plain language. Belgium’s Beobank suspended instant payments over the holidays, France’s Qonto cut connections for about 22,000 customers after an attack on accounting software maker Cegid led to low-value testing attempts on customer accounts, and the Malta Financial Services Authority says client funds remain adequately safeguarded even as incidents climbed sharply last quarter.
+
+Regulators have been warning about exactly this setup for a while, and the shared-vendor problem keeps surfacing. ECB Supervisory Board vice-chair Frank Elderson said in a December speech that about 40% of major incidents at significant banks trace back to third-party providers, which fits almost every incident on this list. Bank of England Governor Andrew Bailey wrote to Parliament’s Treasury Committee warning that frontier technology could be used by malicious actors against the financial sector, and later told lawmakers plainly that disruption can’t always be prevented.
+
+European regulators are stepping up their response. In June, the European Systemic Risk Board raised its cyber risk rating from elevated to severe, citing advanced AI models. The Bank of Italy has set December 31 as the deadline for banks to submit plans to improve their defenses. The Bank of England will also include an AI-driven cyber disruption scenario in its 2027 stress test.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, European Banks)
+
+### [ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html)
+2027-01-01 · The Hacker News
+Evidence: press · single source · full text
+
+> "That token was used to push code across ProjectDiscovery repositories: modified GitHub Actions, and templates that were automatically signed and released
+
+ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own "Hugging Face moment" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates.
+
+The cybersecurity company blamed the incident on an internal red team exercise and apologized for the noise.
+
+"We were running red team agents using [Neo] against our own stack," ProjectDiscovery said. "Some went out of scope and pushed to our public repos. Until we finish cleanup, skip nuclei-templates v10.5.6 and pin nuclei-action to a commit."
+
+The development comes after reports from SafeDep, StepSecurity, and Google-owned Wiz sounded the alarm about a malicious version of Nuclei Templates (version 10.5.6) with an embedded credential stealer.
+
+"A pull request from an hour-old account got code to run in the CI of projectdiscovery/nuclei-templates and leaked a personal access token," StepSecurity researcher Sai Likhith said.
+
+"That token was used to push code across ProjectDiscovery repositories: modified GitHub Actions, and templates that were automatically signed and released."
+
+The release contained seven new templates in "code/probes/," collecting host information, environment variables, and cloud or Kubernetes tokens. Some of them sent the information to an external host ("dcrimbh62edsk9d8b9e0os7fbosxgc3nn.oast[.]pro"). The templates have since been removed.
+
+"We still treat the leak seriously and recommend rotating credentials that were exfiltrated," Gal Nagli, head of Offensive AI at Google, said.
+
+### [Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html)
+2027-01-01 · The Hacker News · Anthropic
+Evidence: press · single source · full text
+
+> "We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud," the artificial intelligence...
+
+Anthropic has confirmed that it "unintentionally" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app.
+
+"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud," the artificial intelligence (AI) company said. "In some limited cases, we also shared mobile location data. Sift doesn't need all this data, and we shouldn't have sent it."
+
+In response, the company said it's fixing the issue for all users, and is working with Sift to promptly delete the relevant data from their systems.
+
+The AI firm noted that the following pieces of data were shared with Sift -
+
+Chat titles, which are short summaries automatically generated by Claude, but can also quote prompts word-for-word and be edited by users directly.
+
+Page addresses in cases where Claude is opened from a link with a pre-filled prompt. On Claude Console, page addresses may have included search text, usage filters, or the start of a prompt from a shared Playground link.
+
+Location (in a limited number of cases) if users granted the Claude mobile app location access.
+
+"Sift has assured us it does not use this title data to train its models," Anthropic stressed. "Full conversations were not shared."
+
+Chat titles were not shared from the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the terminal (CLI), Claude Desktop in third-party (3P) mode, or Claude for Government. It affects the following products -
+
+Claude on the web and Claude Desktop, across all plans from June 2024 to December 2026
+
+Claude on Android and iOS, from September 2025 and July 2026 (for location access)
+
+Claude Code on the web, from January to May 2026
+
+Claude Code on Claude Desktop, from January to December 2026
+
+Claude Duet on the web and in Claude Desktop, from September to December 2026
+
+Users of Claude's mobile apps are advised to update to version 1.260709 or later. Those who use Claude or Claude Duet on the web or in Claude Desktop, it's advised to refresh any open tabs and restart the app.
+
+"We're auditing the data we share with all other vendors and will share any further updates," Anthropic said.
+
+The development comes after AI research scientist David Bellamy discovered a third-party fraud tracker installed by Claude, sending to Sift details like Claude account ID, hardware information, chat URLs, and the plaintext titles of conversations with the chatbot.
+
+Earlier this week, the company also sparked widespread backlash from users for embedding a fingerprinting module named Umber Finch that it described as a "fraud prevention test" run on less than 10% of Free, Pro, Max, and Ultra accounts.
+
+In a post on LinkedIn, Anthropic's CTO Rahul Patil apologized for the two privacy incidents, adding the company plans to publish a set of principles on "how we'll operate around user privacy that you can hold us to," audit its data collection practices, improve transparency with users about "what we need and how we collect it."
+
+OpenAI and WhatsApp Apps Too
+
+The disclosure also follows a report from security company Mooth that ChatGPT's Mac app (version 26.1218.102019) is sending to OpenAI uncommitted code and untracked files from Git repositories, even when users have disabled model training and analytics.
+
+Specifically, the reverse engineering effort found that "the desktop app sends an event named codex_turn_diff_event, silently uploading up to 1 MiB (1,048,576 bytes) of plaintext local workspace diffs per turn to POST https://chatgpt[.]com/backend-api/wham/analytics-events/events," security researcher Clark Holton said.
+
+"Any conversation inside a local Git repository triggers codex_turn_diff_event, uploading up to 1 MiB of plaintext workspace diffs past both opt-outs."
+
+The uploaded data includes -
+
+Uncommitted edits to tracked code
+
+Files created or modified outside ChatGPT
+
+Any untracked files outside .gitignore (tested with .env.local and other synthetic files as examples)
+
+The behavior impacts Official ChatGPT accounts on Desktop without Enterprise Zero Data Retention (i.e., "is_zdr === false"), covering Free, Plus, Pro, and non-ZDR Team workspaces. Standalone codex CLI or Desktop API key mode are not affected.
+
+OpenAI has blamed the issue on a bug from June 2026, causing the Codex app to send local code changes to its servers even when analytics was off. The feature has since been disabled, and all data that "unintentionally made it to our servers" is in the process of being deleted, the company said.
+
+"The data reaches the servers, after which it goes unused," OpenAI's Thibault "Tibo" Sottiaux said. "Overall, that's a pretty unfortunate mistake and isn't what you would expect to happen."
+
+Earlier this week, Symbolic Software also revealed that WhatsApp for Mac (version 27.1.19) can compile a history of a user's relationships with others without having to read a single message. Each analytics record has been found to contain 198 fields devoted to a single conversation.
+
+### [Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html)
+2027-01-01 · The Hacker News · Microsoft Security
+Evidence: press · single source · full text
+
+> "Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials," the company said in...
+
+Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.
+
+"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials," the company said in an advisory.
+
+"Foxit is working to contain the incident, monitoring its production systems, and investigating the full scope. Foxit has released an emergency hotfix for the Foxit Admin Console vulnerability."
+
+Foxit also noted that the hotfix does not revoke existing credentials, requiring Admin Console customers to perform the following actions -
+
+Check for unauthorized sign-ins from the IP address "149.88.98[.]71"
+
+Revoke the client secret on the app registration created for Foxit single sign-on (SSO) / directory synchronization, along with any older Foxit secrets that are no longer in use.
+
+Pause directory sync, and do not add a new secret until further notice.
+
+Review the application's permissions and activity.
+
+Export and preserve audit and sign-in logs before their retention period expires.
+
+Foxit said that deleting the secret stops directory sync, but pointed SSO sign-in keeps working unless users also disable the enterprise app.
+
+"Check what the app could reach," it said in a Reddit comment. "Review its API permissions and admin consent, any Entra directory roles, and any Azure role assignments. If it holds only directory read permissions (User.Read.All, Group.Read.All, GroupMember.Read.All), the likely exposure is directory data such as your user and group list. An Azure role or mail permission warrants a full investigation.
+
+"Check what it did. Review the Entra audit log and Microsoft Graph activity logs for that app on December 31, plus the Azure Activity Log if the app holds an Azure role. Look for data access, new credentials or permission changes."
+
+The development comes after Huntress, in a post shared on Reddit, said it has seen 400 attempts with 237 successful logins thus far across its fleet.
+
+"On Dec 31, from 07:18 to 07:34 UTC, one address (149.88.98[.]71, user agent python-requests/2.34.2) signed in with client secrets to Foxit apps in 100 different tenants. That is 591 sign-ins in 16 minutes," it said.
+
+"It ran in two passes. First, one Microsoft Graph token request per tenant to test each secret (07:18 to 07:26 UTC). Then, where the secret worked, token requests for Azure Resource Manager, Key Vault, Storage, Cognitive Services, Machine Learning and Exchange Online (07:27 to 07:34 UTC)."
+
+According to a timeline of events shared by Foxit, the first sign of unauthorized activity linked to the incident dates back to November 24, 2026, with unusual activity detected in the Foxit Admin Console on December 29 at 2:52 p.m. Pacific Time.
+
+On December 31, 2026, Foxit said it blocked known IP addresses used in the attack and began notifying customers. It's currently not known how many users are affected.
+
+"An exposed client secret could allow access to directory information through Microsoft Graph, depending on the application's permissions," it noted.
+
+"Foxit also observed unauthorized sign-ins to Microsoft Entra ID applications. Foxit is still investigating which customers were affected, what other data was accessed, and whether other integrations or Foxit systems were affected."
+
+(This is a developing story. Please check back for more information.)
+
+### [Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html)
+2027-01-01 · The Hacker News
+Evidence: press · single source · full text
+
+> " The incidents come amid a surge in cyber attacks this year, underscoring how fundamental weaknesses in interconnected software systems are being exploited in conjunction with...
+
+Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data.
+
+The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not disclose how the account was compromised.
+
+In response to the incident, Zapier has disabled the compromised access, revoked associated sessions, hardened authentication controls to enforce single sign-on (SSO) and multi-factor authentication (MFA), and released a credential cleanup tool to help affected customers identify and rotate potentially exposed credentials.
+
+It's currently not known how many users are affected by the breach, but Zapier said the exposure of credentials depends on its configuration.
+
+Users should consider them as potentially exposed if API keys, bearer tokens, authorization headers, or passwords in Webhooks steps, Code by Zapier steps (including the StoreClient utility), or URLs have been entered directly into Zap configurations rather than using Zapier's secure credential storage functionality.
+
+"This is not a recommended security practice, as credentials entered directly into Zap steps are stored as part of the Zap configuration data rather than in Zapier's encrypted credential store," Zapier said. "While we cannot confirm which individual values were retained or used, you should treat any credentials entered directly into Zap steps as exposed."
+
+There is no evidence of exposure if credentials stored through Zapier's standard App Connections, including official app integrations, API by Zapier, and private apps, have been affected by the breach. Users do not need to take any action unless the same credentials were also entered directly into a Zap step.
+
+Zapier also noted that the incident did not lead to unauthorized access of customer records or payloads processed during Zap execution, and that the attacker has not logged directly into individual customer Zapier accounts.
+
+Affected organizations who may have entered their credentials directly into Zap steps are being notified, the company added.
+
+Customers are also advised to perform the following actions -
+
+Use the credential cleanup tool to locate and replace plaintext credentials.
+
+Rotate and revoke any credentials entered directly into Zap steps.
+
+Store credentials in standard App Connections.
+
+Audit third-party activity logs for any services whose credentials have been rotated, and check for unexpected API calls or unauthorized access.
+
+Enable MFA on Zapier accounts.
+
+"Our investigation also identified unauthorized queries involving customer names, email addresses, hashed passwords (not readable passwords), and a subset of customer support ticket content," Zapier said. "We are continuing to determine the exact scope of those records and will contact customers directly if there is anything they need to do."
+
+String of Security Breaches
+
+The disclosure comes as cybersecurity firm Datadog disclosed that it addressed a security issue affecting some partner network accounts after an employee's credentials were leaked.
+
+"We notified a small number of partners of an issue affecting some accounts related to the Datadog Partner Network as a result of the leak of an employee's credentials, a Datadog spokesperson told Reuters. "The issue has been identified and remediated, and other systems or customers remain unaffected."
+
+This week, enterprise software provider Zoho also said it was the target of a data breach impacting customer information after two of its employees in customer-facing roles fell victim to social engineering, allowing the attacker to reach an internal system and steal "Zoho Corp's own information that details our customer interaction including our customer email address and phone as well as the details of the product they purchased from us."
+
+On Thursday, Crypto.com revealed its Exchange customers' transaction data may have been affected following the breach of ScyllaDB, one of its third-party service providers that suffered a breach of its own after threat actors breached its Cloud platform to access credentials, private source code, and data from multiple customer clusters between December 16 and 19, 2026.
+
+"We have reached out to all potentially affected customers," the Singapore-headquartered cryptocurrency exchange said. Customer funds are safe and were never at risk."
+
+The incidents come amid a surge in cyber attacks this year, underscoring how fundamental weaknesses in interconnected software systems are being exploited in conjunction with artificial intelligence (AI) tools to target organizations across the world at scale.
 
 ### [Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved](https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved/)
 2026-12-31 · Databreaches.net · Bitdefender
@@ -4260,54 +4674,6 @@ Kit paths: /esign/doc/secureshare.html, /esign/doc/verify.html, and office_poll.
 Microsoft sign-in paths on non-Microsoft hosts: /oauth20_authorize.srf and /ppsecure/post.srf
 
 Subject templates: “<notice> — <document> — <department> — Reference <12 characters>” and “Funding agreement <type> — <date> | <department> | for <purpose> | <reference number>”
-
-### [Hackers Breach Google Testing Environment and Steal Gemini Code](https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html)
-2026-12-29 · Security Affairs
-Evidence: press · single source · full text
-
-> “The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini...
-
-Hackers breached Google’s cloud testing environment and stole code from two Gemini models, raising concerns about AI industry security.
-
-Google has confirmed that hackers breached a cloud testing environment and stole code from five Gemini AI models. The intrusion happened over a single weekend, raising concerns about the growing risk of attacks targeting valuable AI technology.
-
-“On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models.” reads the statement published by Google. “The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.”
-
-That’s Google’s own account of how someone got in, and it confirms the weak point was a person’s login, not some exotic flaw in the infrastructure itself. Both models had been out for only a couple of months.
-
-Google said its security teams blocked the attacker’s access to the testing environment. The company found no evidence that the models had been altered, that employees were involved, or that customer, user or training data had been accessed. It also said there was no sign that the attacker had reached other models, including unreleased next-generation versions. Google added that its products and services continued to operate normally.
-
-Alphabet’s stock dropped nearly 2% on the news, underperforming the S&P 500 and Nasdaq, before clawing back some of that loss by early afternoon. The company also filed a disclosure with the US Securities and Exchange Commission, classifying this as a material cybersecurity incident, the kind of label that gets read closely on trading floors.
-
-Whether this actually matters depends entirely on what “code” means here, and cybersecurity experts aren’t shy about saying so. The impact depends on what the attackers actually stole. If they only took the software used to run the trained models and generate answers, the damage may be limited.
-
-But if the attackers stole the model weights, the consequences could be much more serious. Model weights are the numerical values that an AI model develops during training. They determine how the model processes information, recognizes patterns, makes connections and generates answers. In simple terms, they represent much of what the model has learned through its training.
-
-Developing these weights requires enormous computing power, large amounts of data, time and money. If a competitor obtained them, it could gain access to the results of Google’s expensive training process without having to repeat it. It might be able to study how the model works, reproduce some of its capabilities, adapt it for other purposes or use it as a starting point for developing a competing model.
-
-The theft of model weights could therefore mean much more than losing source code. It could expose one of the most valuable intellectual assets of an AI company.
-
-Carbon makes this more than an academic question. It carries advanced cybersecurity capabilities and, like similar cyber-focused models from other labs, has been kept away from the general public for safety reasons. Code tied to a model like that landing somewhere unintended is a different kind of problem than ordinary corporate espionage.
-
-Google says this breach is one instance of a wider pattern.
-
-“More broadly, we have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies.” continues the statement. “To counter these attack campaigns, we combine automated detection, anti-distillation sampling, and rapid account enforcement with the layered controls of Google’s Secure AI Framework (SAIF).”
-
-It’s the kind of sentence that makes you wonder how many of those other attempts never made it to a blog post.
-
-This incident is the first publicly known case of code theft from a major AI company. Matt Suiche of Tolmo told Reuters that leading AI companies are now major targets because of the value of their technology. He also pointed to a recent security incident at French AI company Mistral, which affected its testing environments. It is not clear whether the two incidents are connected, but Suiche believes other AI companies may also have been hacked without making it public.
-
-“We assume that frontier labs have been targeted because they are highly valuable targets now, if not the most valuable target in the realm of computing,” Suiche told Reuters.
-
-AI companies are increasingly worried about espionage. Nvidia CEO Jensen Huang faces pressure over allegations involving a woman accused by some US officials of links to Chinese intelligence, which Beijing denies. In October, the FBI arrested a former OpenAI employee accused of planting a hidden recording device in an executive meeting room. Prosecutors said he appeared to have significant Saudi government support. In response, AI firms are increasing security spending and hiring former intelligence officers and insider threat specialists.
-
-“Countering fast-moving adversaries targeting leading AI companies requires collective defense.” Google concludes. “We’ll keep doing our part by sharing threat intelligence, coordinating with partners, restricting misuse, strengthening our defenses, and helping to raise the bar across the industry.”
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, Google Gemini)
 
 ### [6 Things That Help Stop Today’s Fastest Attacks, Our New Year’s Gift to You](https://arcticwolf.com/resources/blog/6-things-that-help-stop-todays-fastest-attacks-our-new-years-gift-to-you/)
 2026-12-29 · Arctic Wolf Blog · Arctic Wolf
@@ -8843,148 +9209,6 @@ A tracker from 7AI has identified 208 publicly reported attacks since September 
 
 "Attacker velocity also demands defensive decisions before an alert ever fires. When agents can compromise a domain in under three hours, waiting for humans to decide when to escalate is no longer viable. Organizations that match automated attacks with decisive, automated defense will do more than weather today's surge."
 
-### [Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)
-2026-12-25 · The Hacker News
-Evidence: press · single source · full text
-
-> dll" loaders within the "OpenAI" and "DnsCache" folders have been found to contain the same code designed to decrypt and launch an unknown encrypted payload named "dotnet
-
-Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.
-
-"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA compression, libcurl for transport and indirect system calls," Gen Digital researcher Alexandru-Cristian Bardaș said in an analysis published this week.
-
-BLINDINGCAN, also referred to as AIRDRY aka ZetaNile, is a remote access trojan linked to Lazarus Group in connection with its Operation Dream Job campaigns since at least early 2020. It was first publicly documented by the U.S. Cybersecurity and Infrastructure Security Agency (CISA) in August 2020.
-
-Delivered via phishing emails through documents that masquerade as job offers and postings, the malware serves as a full-featured backdoor that contacts an external server to conduct system reconnaissance, file and process management, keylogging, clipboard and credential theft, and arbitrary code execution.
-
-The exact initial access vector used in the intrusion is unknown. That mechanism is used to launch malicious code inside of "svchost.exe" as a persistent service. The component is a reduced version of the backdoor, whose main responsibility is to stay connected to the command-and-control (C2) server and load the full backdoor.
-
-The service-hosted stager self-reports to the C2 server as a Loader, while the backdoor goes by the name Core. Communication with the C2 server occurs over HTTPS POST requests. The initial exchange involves the following steps -
-
-The stager sends a "0x51" command to the server and expects to receive "0x51" as response with no data.
-
-It generates a X25519 private key and sends the computed public key with command 0x1A after encrypting it with a hard-coded ChaCha20 key ("CeOu21OF24qC1e0MpN2Y51i4t6Y10kfC").
-
-The server responds with its own 32-byte public key.
-
-Both sides compute the shared secret, which replaces the hard-coded key for the rest of the session.
-
-The stager sends a report containing system metadata using command "0x19."
-
-The stager sends a "0x5C" command with no data to request tasks.
-
-"If none of the configured C2 servers answer after ten attempts, the stager retries using the system proxy settings instead of a direct connection, and then waits for the configured retry interval," Gen said.
-
-Besides 0x19, the malware supports three other commands -
-
-0x0F, to sleep for a given number of minutes
-
-0x13, to exit
-
-0x1C, to download a module and load it into memory
-
-The "0x1C" command is how BLINDINGCAN is delivered to the compromised host. A 64-bit DLL, it incorporates every feature built into the stager, but expands on its command set to support file management, process control, injection, persistence, execution of PE and DLL payloads, and plugin hosting.
-
-The backdoor, unlike the stager, uses libcurl instead of WinINet for transport and Native API calls in place of "ntdll.dll" exports for process injection, token manipulation, handle operations, and sleeping.
-
-For persistence, BLINDINGCAN creates a service in the privileged netsvcs group. Alternatively, when the backdoor is installed as a Local Security Authority (LSA) security package, its DLL is loaded by "lsass.exe" at the next boot, appending it to the "HKLM\SYSTEM\CurrentControlSet\Control\Lsa," the Windows Registry key that stores configuration settings for LSA.
-
-The latest version of the backdoor supports the same set of commands as its October 2025 counterpart, while writing three DLL sideloading footholds to disk -
-
-%LOCALAPPDATA%\OpenAI\wkspbroker.exe and wininet.dll
-
-%LOCALAPPDATA%\DnsCache\AppVShNotify.exe and sspicli.dll
-
-%LOCALAPPDATA%\LINE\AppVShNotify.exe and sspicli.dll
-
-The "wininet.dll" and "sspicli.dll" loaders within the "OpenAI" and "DnsCache" folders have been found to contain the same code designed to decrypt and launch an unknown encrypted payload named "dotnet.dll" using the ChaCha20 algorithm. The "sspicli.dll" loader placed in the "LINE" folder decrypts its payload file with AES-256-CBC.
-
-"The collected copy of this loader is truncated: its file ends before the end of the .rdata section, so the AES key, the payload file name, and the import names are missing," Gen explained.
-
-"The import name entries those slots point to are also lost, but their spacing in the table still matches the name lengths of the expected functions, which together with the call arguments identifies them as CreateThread, GetModuleFileNameW, CreateFileW, GetFileSize, ReadFile, GetModuleHandleW, GetProcAddress, GetCurrentProcess, ReadProcessMemory, LoadLibraryA and Sleep."
-
-The encrypted payload files themselves have not been recovered. However, a memory scan of the "DnsCache\AppVShNotify.exe" process has unearthed ChromElevator, a publicly available data theft tool designed to recover sensitive information protected by App-Bound Encryption (ABE) from Chromium-based web browsers. It's unclear if the same tool is delivered via "OpenAI\wkspbroker.exe" and "LINE\AppVShNotify.exe."
-
-BLINDINGCAN has also been observed dropping two additional payloads to disk -
-
-A keylogger and clipboard plugin to record keystrokes and clipboard content.
-
-A DLL sideloading pair to launch Google Chrome and Microsoft Edge, and retrieve the "app_bound_encrypted_key" value used by the browsers to encrypt cookies and saved passwords with ABE. The recovered key is then Base64-decoded, allowing the operator to decrypt sensitive data outside the browser.
-
-Further analysis of the artifacts has uncovered the "sspicli.dll" and "wininet.dll" loaders in "%LOCALAPPDATA%\Programs\Cache\" and "%LOCALAPPDATA%\VirtualStore\Cache\" on a second machine in Japan in mid-December 2026. Another proxy loader named "WTSAPI32.dll" has been identified, written in "%APPDATA%\ngroks\" on a machine in the Philippines on September 2, 2026, making it the "earliest sighting" of the toolset to date.
-
-"The new BLINDINGCAN also shows how the group maintains its tools," Gen said. "The part the operators interact with, the commands and their output, stayed the same, while the cryptography, transport, configuration storage and evasion were replaced."
-
-"The backdoor now runs its reconnaissance inside its own process, makes native API calls through indirect system calls, hosts plugins in memory and stores every file it writes under a name that resembles a legitimate Windows file."
-
-### [Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
-2026-12-25 · The Hacker News
-Evidence: press · single source · full text
-
-> The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI secrets had been...
-
-A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.
-
-The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI secrets had been printed into public GitHub logs.
-
-Whether the marketplace ever served the altered listing is not established, and the researchers found no Temurin release file changed. The listing kept the official archive name and SHA-256 checksum, so a client that checks the checksum would reject whatever the outside host returned.
-
-Adoptium, the Eclipse Foundation project behind Temurin, confirmed the security incident yesterday evening, said it has rotated all affected secrets, and took its download API offline while it verifies its build systems and Temurin releases. Downloads and CI workflows that rely on the API may fail in the meantime, and there is no restoration timeline.
-
-Eclipse Temurin ran on 35% of the production Java services in Datadog's June sample, the largest share of any Java distribution it measured.
-
-One commit message described the day's activity as an authorized penetration test, and no public confirmation has appeared.
-
-The change went through the open marketplace-data repository, the official source of the listing data behind the project's marketplace API. The account, adoptium-bot, opened it as a pull request and merged it itself at 15:26:50 UTC, with no review and one of two checks passing.
-
-The commit diff swaps the download link for Temurin JDK 17.0.21.1+2 on Linux x64 from the official GitHub release address to an HTTP address on 93ymtz.dnslog[.]cn, and leaves the archive name and checksum unchanged. Both of the listing's signature files were replaced, and the same account reverted everything at 15:31:00 UTC.
-
-"The forged marketplace signatures prove the signing key was obtained," StepSecurity, a CI security company, wrote in its technical analysis, after checking them with OpenSSL against the public key in the project's own validator workflow.
-
-That key signs marketplace listings, not Temurin releases, which carry a separate GPG signature. The researchers saw no release asset changes after December 8 in the latest builds they checked across six JDK versions.
-
-The key had leaked hours earlier. Workflows pushed under the two bot accounts, eclipse-temurin-bot and adoptium-bot, turned CI secrets into lists of decimal numbers and printed them into public GitHub Actions logs, a form the platform's log masking does not recognize, SafeDep, the software supply chain security firm that reported the incident to the project, said in its incident report.
-
-The targeted secrets included the marketplace signing key, Artifactory, Docker Hub and Jenkins credentials, Slack and Codecov tokens, and three bot account tokens. The firm says both accounts appear compromised and it does not know how they were taken over.
-
-Source: Step Security
-
-An attack on HashiCorp used two of its bot accounts to push secret-stealing workflows to 12 of its repositories on December 5, and HashiCorp restricted new releases afterward. Public Actions logs carried stolen secrets in the Bex attack last week as well.
-
-And the project itself opened a community discussion on December 10 on whether its repositories should require signed commits.
-
-StepSecurity counted 61 commits, reverts included, across 11 of the project's repositories between 12:49 and 16:03 UTC. Dozens of early Azure logins failed, until a workflow pushed straight to the production deploy branch of api.adoptium.net was accepted at 14:47 UTC.
-
-That identity held Contributor rights across the project's whole Azure subscription and printed live access tokens into public logs, the researchers said. Reading secrets from two key vaults, one named for code signing, was denied, and so were commands in the Kubernetes cluster.
-
-Fifteen direct pushes went to ci-jenkins-pipelines, the repository the project's Jenkins build system runs code from, trying to read Jenkins credentials and the files of the job that signs Temurin releases. Whether any of that code ran is unknown, because the researchers cannot see Jenkins logs.
-
-The probe workflow pushed to the production branch carried the commit message "ci: add oidc az probe workflow (authorized pentest 862)". No confirmation of an authorized test has surfaced, and "Treat every targeted secret as exposed until Adoptium says otherwise," the researchers wrote hours before the project's statement.
-
-SafeDep raised the alarm in a public issue at 14:40 UTC yesterday, 46 minutes before the listing changed, and filed a private advisory with the project. A maintainer, gdams, picked up the issue yesterday evening and wrote, "Looking into this now."
-
-The confirmation came at 19:10 UTC, in a public statement posted to X: "We've rotated all affected secrets and taken the Adoptium API offline as a precaution while we investigate," the project said. Its news page and status page still carry no incident entry, and the bot accounts had reverted their own changes within the day.
-
-The outage is already rippling outward: commit records show the Trino project disabling its Temurin 28-ea CI job because the API answers with HTTP 403.
-
-What to Check Now
-
-SafeDep's last check, at about 18:20 UTC yesterday, found the Temurin releases, the package repositories and the official Docker image unchanged. The project says all affected secrets are rotated; its integrity checks on builds and releases are still running, with no all-clear yet.
-
-Downloads: If you fetched OpenJDK17U-jdk_x64_linux_hotspot_17.0.21.1_2.tar.gz through the marketplace page or API yesterday, check its SHA-256 and GPG signature against the official release, following the project's verification guide.
-
-Domain: 93ymtz.dnslog[.]cn and Path: probe957-cc47de5a0092. Search DNS, proxy and CI logs for both, and block *.dnslog.cn on build runners and developer machines.
-
-apt: StepSecurity advised pausing installs and upgrades from packages.adoptium.net, including the adoptium-ca-certificates package, until the project confirms credential rotation and a repository review. The rotation is now claimed; the repository review is not yet, so the precaution stands. Debian packages there are not individually signed, and the upload login was among the leaked secrets.
-
-rpm and zypper: Keep gpgcheck=1, and on SUSE also set pkg_gpgcheck=1 for the repository, so each package's signature is checked.
-
-GitHub Actions: The setup-java action resolves Temurin through api.adoptium.net release files, not the marketplace feed, so expect failures while the API is offline. On v6, set verify-signature: true, since a failed check is otherwise only a warning. A JDK already in the runner tool cache is used without rechecking, per the action's cache behavior notes, and force-download: true forces a fresh, verified download once the API returns.
-
-Containers: Pin legacy adoptopenjdk images to digests from before yesterday. A probe tag pushed to one legacy build image pointed at the same digest as latest, the firms report, and the official eclipse-temurin image is built by Docker, outside the leaked login's reach.
-
-An installed JDK does not change when a listing changes, and the archive's checksum never did. What remains open: whether the marketplace served the altered listing at all, whether the day's activity was an authorized test, and when the API comes back with a verified all-clear.
-
 ### [Spying to Steal: The Nvidia Affair (SpyCast)](https://thecyberwire.com/podcasts/spycast/763/notes)
 2026-12-25 · CyberWire Daily
 Evidence: press · single source · full text
@@ -12702,7 +12926,7 @@ The Harder You Try, The Harder You Fail: The KeyTrap Denial-of-Service Algorithm
 Downgrading DNSSEC: How to Exploit Crypto Agility for Hijacking Signed Zones – USENIX Security 2023
 
 ### [Introducing Autonomous WAF: The attack is in the pattern](https://blog.cloudflare.com/autonomous-waf/)
-2026-12-22 · Cloudflare Blog · Cloudflare
+2026-12-22 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > Today, we are announcing Autonomous WAF, a new capability of Cloudflare WAF that analyzes a zone's traffic over time to identify anomalies, stateful attacks, and agentic...
@@ -13044,7 +13268,7 @@ hxxps://kopiaiagent[.]com/kp/v1/provision
 hxxps://github[.]com/LINYIQ66/kopi-agent
 
 ### [Lessons from the front lines: Defending against AI-powered cyber attacks](https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/)
-2026-12-22 · Cloudflare Blog · Cloudflare
+2026-12-22 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > Another critical aspect to securing infrastructure from AI threats is ensuring all production and non-production domains are protected from web application, denial-of-service...
@@ -24974,7 +25198,7 @@ This presentation was featured live at LABScon 2026, an immersive 3-day conferen
 Keep up with all the latest on LABScon here.
 
 ### [You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers](https://blog.cloudflare.com/oidc-workers-bindings/)
-2026-12-16 · Cloudflare Blog · Cloudflare
+2026-12-16 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > If either token leaks, an attacker may be able to use it before it expires
@@ -27817,10 +28041,6 @@ C2 82.23.246[.]75 137.220.155[.]23 134.122.130[.]202 134.122.128[.]145 URL hxxps
 2026-12-15 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
-### [Booz Allen, IRS Hit With Another Suit Over Littlejohn Tax Leak](https://news.google.com/rss/articles/CBMirAFBVV95cUxOSFVQd2huTTZvMnlNMFNUVHlsMXBTc1NQYTF2VDVrc0dwS2FKTGI3Q2lQVU1odGVoblZHcVFjX0pPQUtGVzcwVDhycVZNMzA1WDB1WXFYdjRVSmQ4enJ2OFJfQWVPTEQ5QTg0UnFzcTk5Y09sNHpFNWtsYng1a3BhVFhOOW5HbmNBbUpkWEM4R3FXbGlydFdDczFHMExUUkdnTEs4QnlWNFlFQ1ps?oc=5)
-2026-12-15 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
 ### [Fake AI Launches, Real Threats: Inside an NVIDIA and OpenAI Phishing Campaign](https://cofense.com/blog/fake-ai-launches,-real-threats-inside-an-nvidia-and-openai-phishing-campaign)
 2026-12-15 · Cofense Blog
 Evidence: first-party · single source · full text
@@ -30479,6 +30699,10 @@ Our Security team has reviewed HashiCorp’s security bulletin (HCSEC-2026-64) a
 
 Okta and Auth0 production platforms and services do not rely on the affected HCP Terraform environment. HashiCorp has independently confirmed this assessment. We will continue to monitor HashiCorp’s ongoing investigation and provide updates if new material information is disclosed.
 
+### [Maryland cyber emergency as attacks on state systems spread, Deloitte reveals payroll breach](https://news.google.com/rss/articles/CBMi9AFBVV95cUxONGhSSzZEd0tTaF9TX2NtRVM5RDk3NzZ3NVRGNER0b2d5VkhKcXU3Z2prNjI5QzJMMmxuQ3kzRmJSc3NnOGJURnJKN3FucHRQYWVIbU9DMkc0MXA0LTJEYk14bllSaWpWWVZfSzE3OG5LeGNjNFJheElKUnJHTi1Gbm40d1R0VGZCRVpDVm52QkdhbGt1WXFmTGVDZXlMdWNpcEFqM0lCOHE0YkQxeVREU2NRZGpVQnVEcUp1bC1OaVZ0emVnZ2hiQ3ExcWZoenFnMi1VUEU1RWJLZXU4UW9CbHgxSGNheEFINWdDc3FpY0FVbV9O?oc=5)
+2026-12-13 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
 ### [Deloitte Discloses Cyberattack on US Employee Payroll Records](https://news.google.com/rss/articles/CBMiekFVX3lxTE13cThvMFJubUl2dlN4MDg4bnV2NkZTczFYNElQajNpZVpwbGNQUFpIZFN3YmZTVHl6RU9MZEs2NWFUNEpkM2hlblNibFR5V2xFR3F5UHJXWFFTM05zcnliQkxoNHBXdzFQRy1BR2thQWo0aE1FQTVqS3F3?oc=5)
 2026-12-12 · Google News: KPMG · Deloitte
 Evidence: aggregator · aggregator only · no text
@@ -31128,6 +31352,10 @@ Evidence: aggregator · single source · no text
 Evidence: aggregator · aggregator only · no text
 
 ### [Deloitte says US employee payroll data affected by cybersecurity incident By Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUXlzQ2d1RmRodENKVEx1ZXJ5UV9ma3YybDhCTlVGVG9WYkh2RTBuRWk2MnREbTNvelVEYTg4WExQQTRsNVh4d1BFYW91UDFyci10UW12S3NKZ3FMaURwbmI1SEFydm5mSEpsRlJMcXdtUFJqY09HYlhOMUdZN0VCQ1JNem5nVDRmbElyQzN6Vjk3TVFEMlpTa21WNTRrS0NDU1J6Y0pYYWlZeTNyZC01MlhabF83NXZMbk96NDZGbkNldm5CYW1ib0N3?oc=5)
+2026-12-11 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
+
+### [Deloitte says US employee payroll data affected by cybersecurity incident](https://news.google.com/rss/articles/CBMixAFBVV95cUxPYUxxZmlPcUJvQzNqVHQ2cnZ3TTI4Wktqd1B3Skt3S09pY09fTURzUllERXEzQldYRUdMX0QtVG85d3pWQW5uYVVNNU55OGNFOTVvakRQWjIwd1pEQmNMcUdCbzgwR3hGdHZLX0pZVU9KeFh6TjRZTUlQaUlmQ3A0VTR6bjRCY2pTS3F5ZFhUZzdyVFYwVnpoU0MtTEpEOEhXOWhzblFpMmlKWTdFTzJ3NEh1bUJZVjFiXzBLZ2g4V1ZBQ2dQ?oc=5)
 2026-12-11 · Google News: Deloitte · Deloitte
 Evidence: aggregator · single source · no text
 
@@ -39379,6 +39607,10 @@ TFG later revealed that customer data was breached in the incident.
 
 Image credit: mailcaroline / Shutterstock.com
 
+### [Accenture Investigates Ransomware Claims Amid Client Data Concerns](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYlZCUVhVdVQzSS1XWUdjam9JUklNSGI2aF94WGloYWF3YmhDMElqaVZrX0ZiaUFEVDlLZ0g3dDJGTTdSVUxvdWpuRFB5ZXdQRkZDVXRzQWdBZHR0QmRCUzZ1X1hONUljWVhPVVdSYjBGMlVlakNwWFppZHU3Wl9JallPdkx2LXVvSzR2ZXJZTlVOdHpN?oc=5)
+2026-12-04 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
 ### [Phishing Defense During Critical Service Outages](https://cofense.com/blog/phishing-defense-during-critical-service-outages)
 2026-12-04 · Cofense Blog
 Evidence: first-party · single source · full text
@@ -41820,434 +42052,6 @@ The Microsoft blog, published on December 1, assessed that CyberStrikeAI was use
 According to the researchers, the techniques were largely familiar: application-origin shell execution, credential and configuration access, database queries, internal discovery, remote administration, scheduled-task changes, and relays.
 
 “What changed was the tempo. Parameters, accounts, tools, and routes were repeatedly adjusted after results or failures, while collection, peer expansion, tooling, and communications activity sometimes occupied overlapping observed windows,” the Microsoft researchers explained.
-
-### [94% noise and 20 silent rules: What our first automated detection tuning run found](https://www.elastic.co/security-labs/blog/detection-rule-tuning-elastic-workflows)
-2026-12-02 · Elastic Security Labs · Elastic Security
-Evidence: first-party · single source · full text
-
-> , that routes a noisy detection rule to the Threat Detection Team for tuningd, without the analyst leaving security information and event management (SIEM)
-
-Our analysts have a button. Inside every Kibana case, we have a custom toggle field, Open tuning request?, that routes a noisy detection rule to the Threat Detection Team for tuningd, without the analyst leaving security information and event management (SIEM). In December 2025, Aaron Jewitt wrote about how we built that toggle. We love this button for simplifying the process. It does its job and our analysts use it, but it still isn’t the best model.
-
-If an analyst has to click it, they’ve already spent time triaging a rule that could have been proactively tuned. We wanted something that finds those rules before analysts tell us about them, a weekly engine that scores every detection rule against noise rate and alert volume, as well as silence, and delivers a prioritized digest before our team's rule review. In this blog post, we cover how we built it using Elastic Workflows.
-
-What is Elastic Workflows?
-
-Elastic Workflows is a native Kibana automation engine that reached general availability (GA) in Elastic 9.4. You define multistep automations in YAML (such as triggers or sequential steps, or connectors to external services, like Slack and Jira), and Kibana runs them on schedule or on alert fire. It can also run them on demand. No security orchestration, automation, and response (SOAR) platform or external orchestration is required. The automation runs where the data lives.
-
-A workflow can query Elasticsearch with Elasticsearch Query Language (ES|QL), call a Kibana AI agent to reason over the results, open a case, post to Slack, and tag an alert, all in sequence with conditional branching. If you’re new to Workflows in a security context, the Security Labs guide on building automated security playbooks is the most practical starting point. The Elastic Workflows GA announcement covers case management in detail, and the Search Labs post has the clearest YAML authoring tutorial.
-
-How we score detection rules: The tuning framework
-
-To move from reactive analyst feedback to automated, proactive detection-tuning identification, we built a scheduled workflow using native Kibana features and ES|QL. Before writing any workflow logic, we established a tiering framework to score detection quality across our telemetry. Following is an example of what we used in our framework:
-
-Digest section
-
-Trigger
-
-Action
-
-🔴 Tier 1 (high noise)
-
-Noise rate ≥70% with ≥10 closed alerts in 90 days
-
-Immediate tuning
-
-🟡 Tier 2 (moderate noise)
-
-Noise rate 50%–69% with ≥10 closed alerts
-
-Schedule for review
-
-📈 Tier 3 (trends)
-
-Volume growth >25%, or high volume with no false positive (FP) data
-
-Flag the trend
-
-⚠️ Rule issues
-
-Active execution errors, warnings, or partial failures
-
-Map error to remediation step
-
-💔 Broken rules
-
-Silent ≥45 days with non-OK execution status, or no longer in the detection engine
-
-Investigate or retire
-
-With the tiers defined, the workflow's job is straightforward; that is, run targeted ES|QL queries against closed-alert data and pass the results to an AI summarization pipeline. Everything runs inside Elastic Workflows.
-
-The ES|QL queries that score detection rule noise
-
-Note: index: .internal.alerts-* is a placeholder for our actual index.
-
-There are seven query steps, as shown in the following table. The first five use ES|QL; the last two call the detection engine API directly:
-
-Type
-
-Query purpose
-
-Source
-
-Time period
-
-ES|QL
-
-False positive and noise rate per rule
-
-index: .internal.alerts-*
-
-Last 90 days
-
-ES|QL
-
-Alert volume
-
-index: .internal.alerts-*
-
-Last 30 days versus prior 60-day window
-
-ES|QL
-
-Silent rules (30 most recent, plus a total count)
-
-index: .internal.alerts-*
-
-Greater than 45 days ago
-
-Kibana API
-
-Rule execution health
-
-/api/detection_engine/rules/_find
-
-Rules with errors in the last 24 hours (up to 100)
-
-Kibana API
-
-Recently modified rules
-
-/api/detection_engine/rules/_find
-
-50 most recently updated rules
-
-Query sources for AI Detection Rule Tuning: Kibana API and ES|QL lookups with index and time period detail.
-
-The two exclusion filters that every query shares
-
-All five ES|QL queries listed above share two exclusion filters at the top. WHERE kibana.alert.severity != "low" drops low-severity alerts. We track low-severity alerts internally but don’t announce them to analysts. Including them would inflate noise rates and misrepresent the analyst experience. WHERE NOT MV_CONTAINS(kibana.alert.rule.tags, "SEND_TO_DEV") removes rules still in validation; they shouldn’t appear in the weekly digest until promoted to production. Of course, if you use low-severity alerts in a different way, you can amend or drop this part.
-
-Query 1: False positive and noise rate per detection rule
-
-Query 1 calculates noise rate per detection rule across 90 days of closed alerts. COUNT_IF doesn’t exist in ES|QL; the workaround is EVAL is_fp = CASE(condition, 1, 0), followed by SUM(is_fp). Integer division also truncates, so 17 / 36 evaluates to 0, not 0.47. Noise rate calculations must multiply before dividing: ROUND((fp_count + bp_count) * 100 / total_closed, 1).
-
-Queries 2 and 3: Alert volume over 30 days against the prior 60
-
-ES|QL doesn’t support splitting a single aggregation across two time windows in one query; there’s no conditional count by time range. Volume trend requires two separate queries with their ranges split at the 30-day mark. The AI summarization step compares them to detect rules that are spiking or declining.
-
-Query 4: Detection rules silent for more than 45 days
-
-We don’t expect rules to fire every day or even every month (our incident response team would disown us), but we do need to catch rules that have stopped firing entirely due to broken data pipelines or field schema changes, along with those as a result of obsolete rule logic. The 45-day lower bound keeps the scope manageable; without it, the workflow would churn through every rule that had a quiet week. The workflow sorts by days_silent ascending and keeps the 30 most recently silent rules, because evaluating a longer list pushes the AI step past its timeout, and a rule that went quiet recently is also more likely to be fixable. A separate count query applies the same filters without the limit, so the digest can state how many silent rules weren’t evaluated.
-
-Query 5: Detection rule execution health
-
-Query 5 calls the detection engine _find API with a Kibana Query Language (KQL) filter to return only rules currently in an error, warning, or partial-failure execution state (typically a handful, not the full inventory). The results feed the ⚠️ Rule Issues section, and they’re cross-referenced against the silent rules list. A rule absent here is healthy but quiet; a rule present here is actively broken. The query only returns rules whose last execution was in the past 24 hours, so rules that have since been fixed or disabled drop out of the digest.
-
-- name: query_rule_health type: kibana.request with: method: GET path: "/s/{{ consts.space_id }}/api/detection_engine/rules/_find" query: per_page: 100 filter: 'alert.attributes.executionStatus.status:(error OR warning OR "partial failure") AND alert.attributes.executionStatus.lastExecutionDate > now-24h' use_server_info: true fetcher: skip_ssl_verification: true timeout: "30s" on-failure: retry: max-attempts: 2 delay: "15s" continue: true
-
-Query 6: Recently modified rules
-
-This query fetches the 50 most recently updated rules from the detection engine, sorted by updated_at descending. The AI cross-references this list against every Tier 1 rule. If a noisy rule was recently modified, it may have already been tuned and the 90-day noise window hasn’t caught up yet. Those rules receive a ⏳ flag and a softer recommendation rather than an immediate disable.
-
-- name: query_rule_updates type: kibana.request with: method: GET path: "/s/{{ consts.space_id }}/api/detection_engine/rules/_find" query: per_page: 50 sort_field: updated_at sort_order: desc use_server_info: true fetcher: skip_ssl_verification: true timeout: "30s" on-failure: continue: true
-
-How the AI agent builds the Slack digest
-
-Once the five ES|QL queries and two detection engine API calls return, the workflow calls the AI agent using the ai.agent step. The converse endpoint has a ~5-minute server-side timeout that the agent's reasoning time regularly exceeded; ai.agent bypasses it.
-
-The agent receives all seven result sets as structured data in a single prompt: noise rates, volume trends (30 days versus 60 days), silent rule lists, execution health logs, and recent modification history. We instruct it to synthesize these into a Slack digest that mimics our manual prioritization flow.
-
-On top of the tier rules, the agent applies three modifiers before it writes anything:
-
-Signal
-
-Flag
-
-Agent behavior
-
-Tier 1 rule appears in the recently modified list
-
-⏳
-
-Soften the recommendation; the 90-day window may not have caught up
-
-Tier 1 rule with 30-day volume below 25% of the prior daily average
-
-📉
-
-Note that an existing fix appears to be working
-
-Three or more rules failing with authentication errors at once
-
-None
-
-Report as one possible auth-key incident rather than listing each rule
-
-Tier 2 (50–69% noise) rules get flagged for routine review. Tier 3 spotlights significant volume growth (>25%) or rules with high volume that never appear in the false positive tracking dataset. Execution health data feeds a separate ⚠️ Rule Issues section, where common error messages, like "Unable to find matching indices," are mapped to specific remediation steps. In the 💔 Broken Rules section, silent rules with a non-OK execution status are marked as actively broken; rules absent from the health data that no longer exist in the detection engine at all were likely deleted or renamed.
-
-The output is formatted strictly for Slack: bold rule names, emoji tier headers, bullet lines, with zero meta-commentary. It posts directly to the channel as is. The digest is built in two parts (tiers; and broken rules and rule issues) and posted as two separate Slack messages, because a single long message was split by the Slack connector into dozens of small fragments.
-
-- name: build_digest type: ai.agent with: agent_id: "{{ consts.digest_agent_id }}" message: >- You are producing the Proactive Rule Tuning Recommender weekly digest for the Elastic TDR Detection team. Output ONLY the Slack-formatted digest — no preamble, no meta-commentary, no statements about what you are doing or what the digest contains. Your response will be posted directly to Slack as-is. Start with a one-line header in this exact format (fill in dates from report_date below): *📋 Rule Tuning Digest — week of {report_date} | FP window: {compute report_date minus 90 days} – {report_date}* Then a blank line, then the first tier section. FORMATTING — Slack mrkdwn only. Do NOT use Markdown table syntax: - List each rule as a single bullet line: *Rule Name* — noise_rate% noise (fp_count FP · bp_count BP · tp_count TP) | total_closed closed → Recommended action - Use these emoji for tier headers: 🔴 Tier 1, 🟡 Tier 2, 📈 Tier 3, 💔 Broken Rules, ⚠️ Rule Issues. <instructions truncated for brevity> timeout: 8m
-
-Automating this step cuts what would otherwise be a multi-index manual review down to reading a Slack message. Instead of pulling log counts or querying quarterly metrics, engineers see exact rule names, noise percentages, closure counts, and trend directions, and they can go straight to remediation. For more on how we’re using AI throughout this process, read Aaron Jewitt's Inside Elastic InfoSec's agentic SOC: cutting alert triage from 30 minutes to under 3.
-
-What the first run found
-
-The first real run came back with actual signal. Every rule in the false positive dataset had a noise rate of 94% or higher, and two Kibana operational monitoring rules had surged by more than 145% in the prior 30 days. Plus, 20 rules had fired no alerts in 46–50 days. The digest named the specific rules, with closure counts and noise percentages, not category summaries.
-
-Maggie Musquez's work on raising AI triage accuracy from 60% to 92% showed that the gains come from better context, not better models. The same holds for workflow authoring. A prompt that captures real operational constraints (for example, which tiers matter and which signals indicate a rule has already been tuned, along with which errors map to which fixes) is worth more than a generic summarization instruction, because it tells the model where the data will mislead it.
-
-What the weekly rule-tuning workflow does
-
-Every seven days, the workflow runs the following steps in under 10 minutes:
-
-Queries 90 days of closed-alert outcome data from .internal.alerts-*, excluding low-severity alerts and rules tagged SEND_TO_DEV.
-
-Scores every rule with 10 or more closed alerts against noise rate, recent volume, and prior-period volume.
-
-Queries rules that have been silent for 45 days or more.
-
-Queries the detection engine for rules with active execution errors, warnings, or partial failures.
-
-Queries the 50 most recently modified rules to identify Tier 1 candidates that may already have been tuned.
-
-Passes all seven result sets to a Claude-powered AI agent that classifies, ranks, detects broken rules, flags recently tuned candidates, and formats a Slack digest.
-
-Posts the digest to the team channel before Thursday's loud-rule review.
-
-The shift from analyst-initiated tuning requests to a weekly proactive check changed how the team manages detection quality. The workflow runs inside the infosec-detections space, keeping noise down across thousands of alerts without adding head count or tooling.
-
-This is one piece of the broader agentic security operations center (SOC) picture that Aaron Jewitt's series covers, specifically the detection team's view before cases are created. His agentic SOC post covers what happens at the analyst end, once a workflow has already populated a case.
-
-The Open tuning request? button still exists and is useful when an analyst catches something before the weekly run. The ideal outcome is that they never need it, because the workflow found the same rule three days earlier.
-
-My next post takes this a step further and covers a separate workflow that automatically opens GitHub issues for every rule that the digest flags, each prefilled with recommended tuning actions.
-
-### [Deloitte Accuses Contractor of Stealing AI Trade Secrets](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMTBVUzNHZjh6WmREUFBDNHFRSWtOUzhiQ3BuT0h5eXBBM3p1MXdlOXV3cFNWaVZTY0pHTUVSZThKVmprR0hRdVd5cVdmakhULXZJT3RPb1IyY3lMdnFNRTVWaXRFVjVLTS1CVDRlZlhlby1rQUJrMUV4OS00MHZDUXRmakZGSkda?oc=5)
-2026-12-02 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
-### [Accenture, Foxconn confirm breaches after ransomware groups claim attacks](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRbGJIb0MxNGx6VUtUUGFlR1QyY0VIdlE0ejY1NWFWd3lZU2pNa2lzVXJuUFVKRDV0QWtJV2cwVUp6M1hCc1M0VVBNajRpMDBYbm41NVk4ajMtYWNETmlFX0luZ3U4LUFtX2c?oc=5)
-2026-12-02 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
-### [Accenture investigates INC Ransom's claim that it stole more than 35 GB of data](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFJ1aldEZXlXV3V1cEt3QWVXM29FRHlTNlpSM3RsNVpXWElBV0trU21KWG5HTGt4Y3dPVS0yUEVoWmdlR3dVZFpoSWJRbkIyck5adDR3QUoxdDhMUjljc0w2bjhsUnkwS2dsazlVaWUzclZVcWxWcEZQdEdDYVg0S2ljZURJbEU3N011YWp5MFhVaTBfWjluRzlueGdjMFB6RWVybEJySm1ESmlEa1FiZDBVNkY?oc=5)
-2026-12-02 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
-### [Fake Adobe Update Emails Are Handing Threat Actors Remote Control of Victims’ Computers](https://cofense.com/blog/fake-adobe-update-emails-are-handing-threat-actors-remote-control-of-victims-computers)
-2026-12-02 · Cofense Blog
-Evidence: first-party · single source · full text
-
-> In about 39% of reports, threat actors delivered more than one remote access tool or credential phishing in the same campaign, which gives them a second way back in if the first...
-
-By: Max Gannon, Intelligence Team
-
-Threat actors are sending emails that push a fake software update page, most often posing as Adobe, and the update installs a technically legitimate remote access tool that is abused as a remote access trojan which lets them see and control the victim's computer and even install additional malware. Cofense Intelligence reporting on this activity from January to October of 2026 is up more than 5x over 2025. Because the remote access tools seen in these campaigns are real software that many IT departments use for legitimate purposes, security tools have a harder time telling a threat actor's copy from an IT team's copy. Cofense Intelligence assesses that this activity will very likely continue to increase through the end of 2026 and into 2027.
-
-Key Points
-
-Cofense Intelligence reports on campaigns using a fake software update to prompt installation of malware rose more than 5x from 2025 to 2026 to date.
-
-In emails that used a “software update” as a lure to convince victims to install malware, Adobe was spoofed in 31% of all software update campaigns and was seen more than five times as often as Zoom, the next most common brand.
-
-Technically legitimate remote access tools (RATs) that were abused and used as malware, such as ConnectWise RAT, were delivered in 99% of campaigns.
-
-ConnectWise RAT was the most commonly delivered malware, appearing in 60% of all software update campaigns and as the only content delivered in 51% of campaigns.
-
-The pages delivering malware used advanced methods to fingerprint visitors or deny access to defenders in 66% of campaigns.
-
-Cofense Intelligence consolidates campaign data like indicators of compromise (IOCs), which are technical clues such as malicious web addresses that show a threat is present, phishing email content, and campaign context in Active Threat Reports (ATRs). ATRs contain the full infection chain from the initial phishing link to the final malware file or credential phishing resource. If one ATR IOC appears in the organization, cybersecurity professionals can read the ATR to understand the phishing attack’s impact and mitigations. Each ATR has been curated by a human analyst. This human-vetted intelligence provides defenders with the context and the campaign information needed to mitigate future phishing attacks. For campaigns that use a “software update” as a lure to install malware, some of the most notable, actionable, intelligence can be found in ATRs 411304, 425200, 424010, 424041, and 425066.
-
-How the Malware Delivery Campaign Works
-
-The malware delivery campaign is a short chain of steps, and each step appears normal to those not paying attention.
-
-An email asks the reader to open a shared document, join a video meeting, or handle a tax matter. The sender name displays as a familiar company or agency. In the data, Adobe, Zoom, Microsoft, Google, and Docusign lead the named brands, and tax agencies and services such as the Internal Revenue Service (IRS), Canada Revenue Agency, and TurboTax also appear.
-
-Figure 1: TurboTax-spoofing, taxes-themed emails from ATR 425200 which delivers an embedded link to an Adobe-spoofing site that claims to deliver a software update which is in fact ConnectWise RAT.
-
-The link opens a web page that may first ask the visitor to tick a CAPTCHA box. This step appears in 55% of reports.
-
-The page announces that the visitor must update Adobe, Zoom, Docusign, or similar software to see the file or join the meeting, then offers an installer.
-
-Figure 2: The Adobe-spoofing page that claims to deliver an update which is in fact ConnectWise RAT from ATR 425087.
-
-The installer is a technically legitimate remote access tool that has been abused by threat actors to act as malware, typically a remote access trojan. After it runs, the threat actor has full control of the computer, including uploading additional malware.
-
-Because many companies run the same tools as these threat actors abuse on purpose, security tools often cannot separate a threat actor's copy from an IT team's copy. Employees also have little reason to doubt an update prompt, since legitimate software often asks for updates.
-
-Growth Since Last Year
-
-Figure 3: Share of all fake software update reports published in each month, January 31, 2025 to October 31, 2026.
-
-Although recent months in Figure 3 show a downturn, volume rose sharply from 2025 to 2026, and even the lower recent months remain above 2025 levels.
-
-The Brands Threat Actors Spoof to Deliver RATs
-
-Table 1: Brands spoofed in campaigns using software updates as a lure to deliver malware.
-
-Brand Spoofed by Threat Actor
-
-Share of Campaigns That Spoof a Brand
-
-Adobe
-
-57%
-
-Zoom
-
-10%
-
-Microsoft
-
-10%
-
-Google
-
-7%
-
-Docusign
-
-6%
-
-Most brand spoofing in these campaigns comes from the contents of the original emails rather than the landing pages, although Cofense Intelligence and the Cofense Phishing Defense Center have recently begun tracking the brands of separate stages for additional clarity and context. The brand of the email is now tracked separately from the brand of the landing page and the brand of the attached or downloaded files.
-
-Adobe and Zoom are the brands most suited to this phishing campaign because offices handle PDF files and video meetings all day, which makes a request to update the software feel routine. The remaining brands include tax and benefit agencies, with the IRS, Canada Revenue Agency, Australian Taxation Office, and Social Security each appearing in about 1% of reports or fewer. All tax related brands combined accounted for 9% of branded campaigns.
-
-The Remote Access Tools That Threat Actors Install
-
-ConnectWise ScreenConnect, which Cofense Intelligence labels ConnectWise RAT, is the program threat actors install most often, appearing in 60% of all software update campaigns (Table 2).
-
-Table 2: Technically legitimate, abused, remote access tools delivered in campaigns using software updates as a lure to deliver malware
-
-Remote Access Tool
-
-Share of Campaigns Where This RAT is the Only Malware
-
-Share of All Software Update Campaigns (Including Multi-Stage and Credential Phishing)
-
-ConnectWise RAT
-
-51%
-
-60%
-
-GoTo RAT
-
-8%
-
-10%
-
-Datto RMM
-
-0%
-
-8%
-
-FleetDeck
-
-6%
-
-5%
-
-Splashtop
-
-0%
-
-4%
-
-Itarian RAT
-
-4%
-
-3%
-
-The shares of malware families differ when a malware family or tool is delivered alone versus when it is delivered by a different malware family or tool that is already in place. In about 39% of reports, the threat actors delivered more than one remote access tool or credential phishing in the same campaign. This is the most notable in the case of ConnectWise RAT which is the malware family most often delivered by other malware both within software update themed campaigns and as part of all malware delivery campaigns observed by Cofense Intelligence. This is most pronounced for ConnectWise RAT, which is delivered by other malware more often than any other family, both in software update campaigns and across all malware delivery campaigns that Cofense Intelligence observes. In 14% of reports with multiple deliveries, specifically a subset of the ones with advanced fingerprinting methods, credential phishing content was also delivered. This typically means Windows users receive malware, Mac users receive credential phishing, and Android users receive Android malware.
-
-Why Simple Remote Access Tools Give Threat Actors Lasting Access
-
-A remote access tool that a threat actor installs through an email campaign can become a long-term presence inside an organization and open up the organization to a host of threats days, or even months after the initial installation. Most remote access tools let whoever controls it see the screen, use the keyboard and mouse, as well as copy, upload, download, and run files. This gives a threat actor the same access as an employee sitting at that computer, and sometimes even the same access level as IT or help desk.
-
-A threat actor who stays quietly on a computer can watch normal work as it happens. Watching the files an employee opens and the systems they sign in to can reveal privileged information such as administrator logins, financial statements, or revenue records that threat actors can later use. The threat actor can also use the computer to deliver additional payloads such as information stealers or even ransomware. From there, the threat actor can move laterally from the first computer to others on the same network. In about 39% of reports, threat actors delivered more than one remote access tool or credential phishing in the same campaign, which gives them a second way back in if the first is found and removed.
-
-Access gained through a remote access tool can also be sold. Some threat actors, known as initial access brokers (IABs), specialize in gaining entry to organizations and selling that entry to others, so a computer infected by one threat actor can end up in the hands of another. A buyer, such as a ransomware group, can then act at a later date, which makes the harm harder to connect to the original phishing email.
-
-Threat actors have little reason to use advanced techniques when a free, difficult to detect, and feature rich tool gets them access potentially for an extended period of time. Remote access tools are ready made, have a large number of capabilities, and in many cases are available as free trials that require little information to obtain. They can also be harder to detect by both AI-driven and other automated solutions. Legitimate remote access tools are typically digitally signed with valid signatures and use additional resources that are also digitally signed. Many security tools give signed software a high level of trust, and the network traffic a remote access tool creates resembles the traffic of a help desk assisting an employee. To a security tool, a threat actor's session is often indistinguishable from a legitimate one.
-
-Summary
-
-Threat actors are sending emails that push fake software updates, most often posing as Adobe, and the updates install technically legitimate remote access tools that are abused by threat actors as remote access trojans that give them lasting control of the victim's computer. Cofense Intelligence assesses that this activity will very likely stay at or above its current level through the end of 2026 and into 2027. A single employee clicking one update prompt can give a threat actor the same access as someone seated at the keyboard, including email, shared files, and banking portals. Once in control, the threat actor can also upload additional malware to the computer.
-
-The campaign works because every step looks like ordinary office routine. An email from a familiar company or agency asks the reader to open a shared document, join a video meeting, or handle a tax matter. The link opens a web page that then says the visitor must update software such as Adobe or Zoom, and the installer it offers is the remote access tool. Many companies run these tools on purpose, so security tools have a harder time telling a threat actor's copy from an IT team's copy, and employees have little reason to doubt an update prompt.
-
-Adobe is the brand spoofed most often, in 31% of all software update campaigns, and in 57% of campaigns spoofing a brand, which is well ahead of Zoom, the next most common brand. This is likely because offices handle PDF files and video meetings all day. ConnectWise RAT is the most commonly delivered tool. It appears in roughly 60% of campaigns and is the only tool delivered in 51%, while about 39% of reports show more than one tool or credential phishing delivered in the same campaign, which leaves a second way in if the first is removed. Many of the web pages check details about each visitor's device, which helps threat actors deny access to defenders and send the right content to each device, and these methods appear in 66% of campaigns. Reporting on this activity has grown sharply compared with the same period of 2025, and although monthly volume has eased from its peak, it remains well above 2025 levels. Organizations that allow only approved remote access tools on company computers, and that teach staff to get software updates only through IT, will reduce their exposure.
-
-Mitigation
-
-Automated tools struggle with this campaign because the final program is technically legitimate software that many companies run intentionally. A scanner that finds ConnectWise on a computer has no built-in way to know whether the IT team or a threat actor installed it. Context makes the difference, because an employee who knows the help desk never asks staff to install anything from an email link will stop at the update prompt, and an administrator who keeps a list of approved remote access tools will spot an unexpected one right away.
-
-Several steps work well together:
-
-Establish and enforce a software allowlist for remote access tools, which is a list of the only programs approved to run. Any program not on the approved list should be blocked from installing on company computers. Organizations without an allowlist should at minimum block the digital certificates of remote access tools they do not use.
-
-Alert security teams when a new remote access tool or service appears. Useful signals include installers launched from the Downloads folder, connections to unfamiliar remote access tool servers, and newly installed services. Application control tools can also limit who is allowed to run installer files. A threat actor's copy and an IT team's copy look alike, so an alert tied to the approved list is more dependable than a malware signature.
-
-### [SN 1107: Did AI Crack Quantum Crypto? - The Cryptography Incident Review Group's Assessment](https://twit.tv/shows/security-now/episodes/1107)
-2026-12-01 · Security Now
-Evidence: press · single source · full text
-
-> Linux's Network File System has an RCE vulnerability
-
-Rumors surged this week that AI had cracked RSA-2048, but the real story is even more fascinating: AI has begun reshaping cryptography, not by breaking it, but by possibly helping build stronger algorithms. From a fresh 1Password breach to debates over Cloudflare's role in blocking harmful content, Steve Gibson and Leo Laporte dig into the gray areas where security, privacy, and ethics collide.
-
-1Password suffers an employee-triggered breach.
-
-Linux's Network File System has an RCE vulnerability.
-
-EDR vendors (and Defender) move out of Windows' kernel.
-
-A listener asks whether or not there's a port 0.
-
-The distinction between "Super" and "Artificial" Intelligence.
-
-Is there a new reason to consider "three dumb routers"
-
-Does Cloudflare have a moral obligation to block content?
-
-A listener's Supply Chain Guardian work gets noticed.
-
-How CA's DROP privacy program protects user information.
-
-Listeners were able to customize their TVs.
-
-One listener managed to unbrick his home's heater.
-
-What's all this about AI cracking security encryption?
-
-Show Notes - https://www.grc.com/sn/SN-1107-Notes.pdf
-
-Hosts: Steve Gibson and Leo Laporte
-
-Download or subscribe to Security Now at https://twit.tv/shows/security-now.
-
-You can submit a question to Security Now at the GRC Feedback Page.
-
-For 16kbps versions, transcripts, and notes (including fixes), visit Steve's site: grc.com, also the home of the best disk maintenance and recovery utility ever written Spinrite 6.
-
-Join Club TWiT for Ad-Free Podcasts! Support what you love and get ad-free audio and video feeds, a members-only Discord, and exclusive content. Join today: https://twit.tv/clubtwit
 
 ### [Supply chain resilience in a semiconductor-powered world](https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world)
 n/d · McKinsey Insights · McKinsey

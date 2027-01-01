@@ -1,8 +1,116 @@
-# CI Overwatch digest: 2027-01-01 10:56 PHT
-1560 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-01 20:54 PHT
+1428 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Vulnerabilities & Patching (397)
+## Vulnerabilities & Patching (276)
+### [AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html)
+2027-01-01 · The Hacker News
+Evidence: press · single source · full text
+
+> For agentic pentesting, that shifts the focus of 2027 from discovery to validation and prioritization, which means proving which findings are exploitable, which critical CVEs...
+
+Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and newly disclosed vulnerabilities in the environments they were meant to assess.
+
+Security experts and researchers are noticing the change. According to the 2026 Verizon Data Breach Investigations Report (DBIR), only 26% of CISA's Known Exploited Vulnerabilities were remediated last year. This is a 12% drop from the number of remediated vulnerabilities last year. A test scheduled once a year cannot close a gap that is measured in weeks on the defender's side and in negative days on the attacker's.
+
+If 2026 was the year organizations adopted AI pentesting, 2027 is the year they find out whether it holds up when it runs unattended against live production environments. The security teams that come out ahead will be the ones that pair capable AI with clear rules of engagement, an evidence standard for every finding, and a remediation workflow built around exploitable results, using autonomous testing that keeps their people in the loop.
+
+What Is AI-Powered Penetration Testing?
+
+AI-powered penetration testing uses AI agents to autonomously carry out tests and tasks, including reconnaissance, validation, and remediation. These AI penetration testing solutions can detect tactics and techniques, like privilege escalation, and chain weaknesses into attack paths.
+
+Vulnerability Discovery is No Longer the Problem
+
+Vulnerability discovery is now largely automated, and the volume of findings it produces routinely exceeds what security teams can investigate, let alone fix. To make matters worse, only a small fraction of what automated scanners flags is ever exploited, creating a backlog of triage debt that doesn't reflect priority levels or real security risk levels in any way.
+
+The wrong AI-powered continuous testing solution can also make things worse for security analysts because the growing backlog creates more noise with every retest. The right solutions provide proof of exploitation that is specific enough to consistently reproduce and verify the issue.
+
+In practice, each finding should include:
+
+Request and response pairs showing how the target actually behaved
+
+Screenshots and command output captured during exploitation
+
+The step-by-step attack path, from initial access to impact
+
+Mapping to the relevant MITRE ATT&CK techniques
+
+That standard also changes what reaches leadership. The number of remediated vulnerabilities says little about whether a security team has actually closed proven attack paths, and it's why boardrooms should be measuring security team performance on the number of exploitable vulnerabilities have been closed.
+
+For agentic pentesting, that shifts the focus of 2027 from discovery to validation and prioritization, which means proving which findings are exploitable, which critical CVEs are reachable in a specific environment, and which fixes will break the most dangerous attack paths first.
+
+Rules of Engagement Belong in the Platform, Not the AI
+
+In a traditional engagement, rules of engagement live in a statement of work and are enforced by the judgment of the tester who reads it. With the autonomous and continuous testing implemented today, LLMs' abilities to handle SOWs remain unproven. Arrangements can also fail when people fail to consult the SOW before each action, so the boundaries have to be configured in the testing platform and enforced as hard limits that the AI cannot reason its way past.
+
+Before any autonomous testing touches production, security teams should define asset-level scope, which includes both in-scope assets (like IP addresses, domains, hostnames, applications, and API endpoints in scope) and anything that should be excluded. Teams should also not have to worry about an AI going rogue with testing intensity (how aggressively each environment can be tested, so fragile or business-critical systems are handled conservatively).
+
+What to Ask an AI Pentesting Vendor
+
+Claims about agentic AI and validated exploits have become common enough across AI pentesting tools that they no longer distinguish one approach from another. The following questions give security teams a way to test those claims during evaluation and proof of value:
+
+Is every reported finding verified as exploitable, and does a human verify the evidence?
+
+Does the tool ask for approval before lateral movement or privilege escalation?
+
+Can testing be paused or stopped immediately, and does it stay within the assets the organization has authorized?
+
+Does each finding include documented evidence, such as screenshots, proof-of-concept exploits, and payload records, along with MITRE ATT&CK mapping?
+
+Is retesting built in, so teams can confirm that fixes held?
+
+What is the AI trained on, and how much real-world penetration testing data stands behind it?
+
+A 90-Day Template for Autonomous Pentesting in 2027
+
+Organizations adopting or expanding AI pentesting in the first quarter of 2027 can build confidence in stages before testing runs broadly across production. A 12-week rollout might look like this:
+
+Weeks 1-2: Inventory critical assets and map the attack paths that lead to them, noting what changed across the environment in 2026, such as new applications, acquisitions, and newly exposed services.
+
+Weeks 3-4: Write the rules of engagement, covering scope, testing intensity, approvers, stop authority, and excluded assets.
+
+Weeks 5-8: Pilot on one bounded segment, such as the external perimeter or a single application estate, and baseline metrics such as exploitable findings, time to validate, and mean time to remediate.
+
+Weeks 9-12: Connect findings and retests to the ticketing workflow, expand scope based on what the pilot showed, and report the quarter's results to leadership as validated attack paths rather than vulnerability counts.
+
+How BreachLock Can Help
+
+Breach360 delivers AI-powered penetration testing: autonomous testing with human-verified exploit evidence. Trained on more than 40,000 expert-led penetration tests, it was built around the operating model described above, with controls that keep security teams in charge of what the AI does in their environment.
+
+Breach360 deploys agentlessly and tests only the assets an organization authorizes, selected by IP address, domain, hostname, application, or API endpoint. It asks for approval before privilege escalation or lateral movement, and teams can pause or stop testing at any time, so the rules of engagement are enforced by the platform rather than left to the AI's judgment.
+
+Every finding Breach360 reports is confirmed exploitable and documented with screenshots, proof-of-concept exploits, payload records, and MITRE ATT&CK mapping, and unlimited retests let teams confirm that their fixes held. Coverage spans internal and external web applications, networks, and API endpoints.
+
+With exploitation now outpacing patch cycles, the organizations that set this operating model in the first quarter of 2027 will spend the rest of the year fixing proven exposures instead of triaging findings. To learn more, you can connect with a security expert here.
+
+### [CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html)
+2027-01-01 · The Hacker News
+Evidence: press · 5 sources · full text
+
+> Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform
+
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.
+
+The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027.
+
+"Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login," CISA said.
+
+"This can be used to create an Administrator API application, reset administrator passwords, and delete tickets."
+
+The development comes as the British software company acknowledged that it has detected exploitation of the flaw against some unpatched self-hosted instances of the Professional Services Automation (PSA) platform, urging self-hosted customers to take their instance offline and update to versions 2.250.115 (stable) and 2.264.9 (beta).
+
+Earlier this week, threat intelligence firm Lupovis also said it observed a threat actor targeting a single Halo tenant between December 2 and 4, 2026, using the same ticket-creation functionality on HaloPSA well before details of the Halo2Shell became public.
+
+In an update to its advisory, Halo said the customer associated with the hosted instance reported the incident to the company, and that it's treating it as a separate case.
+
+"It created test tickets through anonymous ticket creation, which was then switched off on that instance," Halo said. "We found no evidence of a working token, administrator access or access to customer data, and it did not use the published vulnerability, so we are treating it as separate from this incident and have started an investigation."
+
+Halo also noted that it's seeing widespread automated scanning of its platform using agentic offensive frameworks (AOFs) like ARTEX, which has been put to use by both state-backed and financially motivated groups shortly after the tool was publicly released as a penetration testing tool in July 2026.
+
+The company has since temporarily taken trial instances offline and disabled anonymous and unauthenticated functionality, as it continues its hardening efforts.
+
+"We recommend that all customers enforce single sign-on or multi-factor authentication for agents, and review their API applications, removing any that are unused, ensuring they are using the necessary privileges only," Halo said.
+
 ### [CISA flags actively exploited VMware vCenter and Trellix flaws, sets January patch deadline](https://news.google.com/rss/articles/CBMiowFBVV95cUxPWlFBcm95Z1d6UDBiaWYzRjhWMzVLSEIyTXlqdUZyLWxFUG51ZVNJcmZfejJWTWJpN05ldUVtWW10YkhDY2RINjZvNjV3VHRMMzQ1aVNXVGdFeWRBYmpIY1hFWmo4VnV3QU5zczhTdGV5WWJGYnpSWXJoZGZTN0twazkwZU1Kcl9ZdDNhZjF2bjA2bWZFNDRRRnUyUUNHLXctNG84?oc=5)
 2026-12-31 · Google News: Trellix · Trellix
 Evidence: aggregator · 6 sources · no text
@@ -123,6 +231,10 @@ Evidence: aggregator · 6 sources · no text
 2026-12-31 · Google News: Trellix · Trellix
 Evidence: aggregator · 6 sources · no text
 
+### [Trellix HX under attack, CISA orders patch by January 2](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEYxdEJPWnFvTEZid2tjTFVhX09TU2JCRGV0UFlkNmw4RVFJOW81SXJvcDVUT2llZ3F6MGlNbHJkNkFZVGdNMWxLc1o1MlpoVnFxaFl2VmZHV2ZvNDN1c3Z3Z2ROR1I5VGlIVGUyWXhsaDNvR1ZlMkx4MzZ5SHduVzU3cFR6b183LXNpMnF3?oc=5)
+2026-12-31 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
+
 ### [CISA Adds One Known Exploited Vulnerability to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog)
 2026-12-31 · CISA Advisories
 Evidence: first-party · single source · full text
@@ -170,6 +282,14 @@ Fedorov also said GitHub plans to publish a detailed report about the issue at a
 ### [CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix](https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbHk0Qm5Md25hMXNwUURLempSNVVOVDN1VmNzbDN4X2F1bnRnTUQ1Y19pVTZIUXBvUXB2UHF3RHJxTEJtdkxqTnpJTHJnVHo5UmhWUW5fRmhRNUhUX2NoeVJ6bzZmTXVSY0hxN2pNWVdjMWt4SGN2ckdB0gF_QVVfeXFMUGhJRmcySGFlbkdnQXNnZkZRX3luMHZ3VklmcTNrZENYTWtJSVhWSjFpanQzRS11N3BHQXFfVHJsWlZRMHJNSkZsM0w2ZGxZM3VLV1M1OXZOUjFOZHpqNFZ2M204ajdBLURaTHJXSUJiNFF2XzJjSm94VGJkVktnVQ?oc=5)
 2026-12-31 · Google News: Trellix · Trellix
 Evidence: aggregator · 6 sources · no text
+
+### [(Previdian) CVE-2026-159932 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-159932)
+2026-12-31 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
+
+> " } ), "tags": ( "x_known-exploited-vulnerability", "x_open-source" ), "title": "WordPress Profile Builder plugin \u003c 4
+
+{ "containers": { "cna": { "affected": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "profile-builder", "product": "Profile Builder", "vendor": "Cozmoslabs", "versions": [ { "changes": [ { "at": "4.1.1", "status": "unaffected" } ], "lessThan": "4.1.1", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "Charles Vosburgh | Patchstack Bug Bounty Program" } ], "datePublic": "2026-12-29T10:45:09.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Cozmoslabs Profile Builder profile-builder allows Code Injection.\u003cp\u003eThis issue affects Profile Builder: from n/a before 4.1.1.\u003c/p\u003e" } ], "value": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Cozmoslabs Profile Builder profile-builder allows Code Injection.This issue affects Profile Builder: from n/a before 4.1.1." } ], "impacts": [ { "capecId": "CAPEC-242", "descriptions": [ { "lang": "en", "value": "Code Injection" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 8.2, "baseSeverity": "HIGH", "confidentialityImpact": "LOW", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-80", "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-31T11:00:16.406Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/plugin/profile-builder/vulnerability/wordpress-profile-builder-plugin-4-1-1-content-injection-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress Profile Builder plugin to the latest available version (at least 4.1.1)." } ], "value": "Update the WordPress Profile Builder plugin to the latest available version (at least 4.1.1)." } ], "tags": [ "x_known-exploited-vulnerability", "x_open-source" ], "title": "WordPress Profile Builder plugin \u003c 4.1.1 - Content Injection vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2026-159932", "datePublished": "2026-12-31T11:00:16.406Z", "dateReserved": "2026-12-25T13:03:18.910Z", "dateUpdated": "2026-12-31T11:00:16.406Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "nvd": { "cve": { "affected": [ { "affectedData": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "profile-builder", "product": "Profile Builder", "vendor": "Cozmoslabs", "versions": [ { "changes": [ { "at": "4.1.1", "status": "unaffected" } ], "lessThan": "4.1.1", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "source": "audit@patchstack.com" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Cozmoslabs Profile Builder profile-builder allows Code Injection.This issue affects Profile Builder: from n/a before 4.1.1." } ], "id": "CVE-2026-159932", "lastModified": "2026-12-31T11:18:11.857", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 8.2, "baseSeverity": "HIGH", "confidentialityImpact": "LOW", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 4.2, "source": "audit@patchstack.com", "type": "Secondary" } ] }, "published": "2026-12-31T11:18:11.710", "references": [ { "source": "audit@patchstack.com", "url": "https://patchstack.com/database/wordpress/plugin/profile-builder/vulnerability/wordpress-profile-builder-plugin-4-1-1-content-injection-vulnerability?_s_id=cve" } ], "sourceIdentifier": "audit@patchstack.com", "vulnStatus": "Deferred", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-80" } ], "source": "audit@patchstack.com", "type": "Primary" } ] } } } }
 
 ### [Third VMware vCenter Flaw Flagged as Exploited in Two Months](https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/)
 2026-12-31 · SecurityWeek
@@ -711,7 +831,7 @@ Express 7 (Version 5.2.17 and earlier), patched in version 5.2.18 or later
 
 UniFi OS Server (Version 6.0.24 and earlier), patched in version 6.0.27 or later
 
-### [CISA Adds Eight Exploited Trellix, PaperCut and VMware vCenter Flaws to KEV Catalog](https://news.google.com/rss/articles/CBMivAFBVV95cUxPbDZSZ1NxbDMxeGNVV2JKMGk0RS1rYXRFV0JnNzlCYWpIWUk5WDJyLXI5YmNNeC1KMVM0MlJsS3lyMGY4T3hzaVh4ZnVuX0J1bkpfZEh6RkRIM1FVR25PcUF0N3lXZlNyVENZaDBqaXpMNF85Skhia0pRdUtVNU1PUGE4YVdoYW14dnUxRTJ2d0Zoc1dNVXZMMjVWcHdqclFrQUpxcUpva2xRb1RBcG9VUGRJclllcUJqOVJTSw?oc=5)
+### [CISA Adds Eight Exploited Trellix, PaperCut and VMware vCenter Flaws to KEV Catalog](https://news.google.com/rss/articles/CBMixAFBVV95cUxOM29nNUhRLWVETVFoV193aUxwQmxRNzVWQktEbG1fUW5qNWRGOFhaajRiRmlWQU9peU9iZWJmdldKekdYeF9NNDJ3THVtbHhNQlB1cDNwX2NHSG9CVHdTRkVCWVFaVmsxREd6VTlDVGluaUVnclZuYkRVZk1rWHo4UHY2QzktZEFRalNoQkR4dzljbmFoYVVWMHQ0cGNFM0ptU0t5dF84bWwxZ2k2Y3RSWno5NVpDQ0JVMzJleFJfUm0zV2RD?oc=5)
 2026-12-30 · Google News: Trellix · Trellix
 Evidence: aggregator · 6 sources · no text
 
@@ -1435,14 +1555,6 @@ Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux
 
 Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks
 
-### [(Previdian) CVE-2026-57323 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-57323)
-2026-12-30 · CIRCL KEV (exploited CVEs)
-Evidence: first-party · single source · full text
-
-> 000Z", "descriptions": ( { "lang": "en", "supportingMedia": ( { "base64": false, "type": "text/html", "value": "Missing Authorization vulnerability in bPlugins Flash \u0026...
-
-{ "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-57323", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-06-26T16:45:13.206275Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-06-26T16:45:33.682Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "html5-video-player", "product": "Flash \u0026 HTML5 Video", "vendor": "bPlugins", "versions": [ { "changes": [ { "at": "2.11.1", "status": "unaffected" } ], "lessThanOrEqual": "2.11.0", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "Nabil Irawan | Patchstack Bug Bounty Program" } ], "datePublic": "2026-06-26T09:58:53.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Missing Authorization vulnerability in bPlugins Flash \u0026 HTML5 Video html5-video-player allows Exploiting Incorrectly Configured Access Control Security Levels.\u003cp\u003eThis issue affects Flash \u0026 HTML5 Video: from n/a through 2.11.0.\u003c/p\u003e" } ], "value": "Missing Authorization vulnerability in bPlugins Flash \u0026 HTML5 Video html5-video-player allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Flash \u0026 HTML5 Video: from n/a through 2.11.0." } ], "impacts": [ { "capecId": "CAPEC-180", "descriptions": [ { "lang": "en", "value": "Exploiting Incorrectly Configured Access Control Security Levels" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 5.8, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-862", "description": "Missing Authorization", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-30T06:59:40.901Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/plugin/html5-video-player/vulnerability/wordpress-flash-html5-video-plugin-2-11-0-broken-access-control-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress Flash \u0026 HTML5 Video plugin to the latest available version (at least 2.11.1)." } ], "value": "Update the WordPress Flash \u0026 HTML5 Video plugin to the latest available version (at least 2.11.1)." } ], "tags": [ "x_known-exploited-vulnerability", "x_open-source" ], "title": "WordPress Flash \u0026 HTML5 Video plugin \u003c= 2.11.0 - Broken Access Control vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2026-57323", "datePublished": "2026-06-26T14:53:01.979Z", "dateReserved": "2026-06-24T12:45:08.529Z", "dateUpdated": "2026-12-30T06:59:40.901Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2026-57323", "date": "2026-12-31", "epss": "0.00221", "percentile": "0.12742" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "html5-video-player", "product": "Flash \u0026 HTML5 Video", "vendor": "bPlugins", "versions": [ { "changes": [ { "at": "2.11.1", "status": "unaffected" } ], "lessThanOrEqual": "2.11.0", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "source": "audit@patchstack.com" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "Missing Authorization vulnerability in bPlugins Flash \u0026 HTML5 Video html5-video-player allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Flash \u0026 HTML5 Video: from n/a through 2.11.0." }, { "lang": "es", "value": "Control de acceso roto no autenticado en Flash y Video HTML5 versiones menor o igual que 2.11.0." } ], "id": "CVE-2026-57323", "lastModified": "2026-12-30T07:18:13.707", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 5.8, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 1.4, "source": "audit@patchstack.com", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2026-57323", "options": [ { "exploitation": "none" }, { "automatable": "yes" }, { "technicalImpact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-06-26T16:45:13.206275Z", "version": "2.0.3" } } ] }, "published": "2026-06-26T15:16:48.980", "references": [ { "source": "audit@patchstack.com", "url": "https://patchstack.com/database/wordpress/plugin/html5-video-player/vulnerability/wordpress-flash-html5-video-plugin-2-11-0-broken-access-control-vulnerability?_s_id=cve" } ], "sourceIdentifier": "audit@patchstack.com", "vulnStatus": "Deferred", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-862" } ], "source": "audit@patchstack.com", "type": "Secondary" } ] } }, "vulnrichment": { "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-57323", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-06-26T16:45:13.206275Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-06-26T16:45:30.500Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "html5-video-player", "product": "Flash \u0026 HTML5 Video", "vendor": "bPlugins", "versions": [ { "changes": [ { "at": "2.11.1", "status": "unaffected" } ], "lessThanOrEqual": "2.11.0", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "Nabil Irawan | Patchstack Bug Bounty Program" } ], "datePublic": "2026-06-26T09:58:53.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Missing Authorization vulnerability in bPlugins Flash \u0026 HTML5 Video html5-video-player allows Exploiting Incorrectly Configured Access Control Security Levels.\u003cp\u003eThis issue affects Flash \u0026 HTML5 Video: from n/a through 2.11.0.\u003c/p\u003e" } ], "value": "Missing Authorization vulnerability in bPlugins Flash \u0026 HTML5 Video html5-video-player allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Flash \u0026 HTML5 Video: from n/a through 2.11.0." } ], "impacts": [ { "capecId": "CAPEC-180", "descriptions": [ { "lang": "en", "value": "Exploiting Incorrectly Configured Access Control Security Levels" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 5.8, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-862", "description": "Missing Authorization", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-30T06:59:40.901Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/plugin/html5-video-player/vulnerability/wordpress-flash-html5-video-plugin-2-11-0-broken-access-control-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress Flash \u0026 HTML5 Video plugin to the latest available version (at least 2.11.1)." } ], "value": "Update the WordPress Flash \u0026 HTML5 Video plugin to the latest available version (at least 2.11.1)." } ], "tags": [ "x_known-exploited-vulnerability", "x_open-source" ], "title": "WordPress Flash \u0026 HTML5 Video plugin \u003c= 2.11.0 - Broken Access Control vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2026-57323", "datePublished": "2026-06-26T14:53:01.979Z", "dateReserved": "2026-06-24T12:45:08.529Z", "dateUpdated": "2026-12-30T06:59:40.901Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2" } } }
-
 ### [(Previdian) CVE-2025-66088 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2025-66088)
 2026-12-30 · CIRCL KEV (exploited CVEs)
 Evidence: first-party · single source · full text
@@ -1458,6 +1570,14 @@ Evidence: first-party · single source · full text
 > _s_id=cve" } ), "tags": ( "x_known-exploited-vulnerability" ), "title": "WordPress Tourimo theme \u003c= 1
 
 { "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2025-58892", "options": [ { "Exploitation": "none" }, { "Automatable": "no" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-04-27T19:11:22.702368Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-04-27T19:11:25.031Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://themeforest.net", "defaultStatus": "unaffected", "packageName": "tourimo", "product": "Tourimo", "vendor": "ThemeREX Group", "versions": [ { "lessThanOrEqual": "1.2.3", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "Tran Nguyen Bao Khanh (VCI - VNPT Cyber Immunity) | Patchstack Bug Bounty Program" } ], "datePublic": "2025-08-23T14:00:24.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Improper Control of Filename for Include/Require Statement in PHP Program (\u0027PHP Remote File Inclusion\u0027) vulnerability in ThemeREX Group Tourimo tourimo allows PHP Local File Inclusion.\u003cp\u003eThis issue affects Tourimo: from n/a through 1.2.3.\u003c/p\u003e" } ], "value": "Improper Control of Filename for Include/Require Statement in PHP Program (\u0027PHP Remote File Inclusion\u0027) vulnerability in ThemeREX Group Tourimo tourimo allows PHP Local File Inclusion.This issue affects Tourimo: from n/a through 1.2.3." } ], "impacts": [ { "capecId": "CAPEC-252", "descriptions": [ { "lang": "en", "value": "PHP Local File Inclusion" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "HIGH", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 8.1, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-98", "description": "Improper Control of Filename for Include/Require Statement in PHP Program (\u0027PHP Remote File Inclusion\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-30T07:01:49.279Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/theme/tourimo/vulnerability/wordpress-tourimo-theme-1-2-3-local-file-inclusion-vulnerability?_s_id=cve" } ], "tags": [ "x_known-exploited-vulnerability" ], "title": "WordPress Tourimo theme \u003c= 1.2.3 - Local File Inclusion vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2025-58892", "datePublished": "2025-12-18T07:21:53.352Z", "dateReserved": "2025-09-05T10:50:25.874Z", "dateUpdated": "2026-12-30T07:01:49.279Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2025-58892", "date": "2026-12-31", "epss": "0.00574", "percentile": "0.48667" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "collectionURL": "https://themeforest.net", "defaultStatus": "unaffected", "packageName": "tourimo", "product": "Tourimo", "vendor": "ThemeREX Group", "versions": [ { "lessThanOrEqual": "1.2.3", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "source": "audit@patchstack.com" } ], "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:ancorathemes:tourimo:*:*:*:*:*:wordpress:*:*", "matchCriteriaId": "D8B92B9A-0EB5-4B60-9EBC-F39F5CDB4278", "versionEndIncluding": "1.2.3", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "Improper Control of Filename for Include/Require Statement in PHP Program (\u0027PHP Remote File Inclusion\u0027) vulnerability in ThemeREX Group Tourimo tourimo allows PHP Local File Inclusion.This issue affects Tourimo: from n/a through 1.2.3." } ], "id": "CVE-2025-58892", "lastModified": "2026-12-30T07:18:05.130", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "HIGH", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 8.1, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 2.2, "impactScore": 5.9, "source": "audit@patchstack.com", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2025-58892", "options": [ { "exploitation": "none" }, { "automatable": "no" }, { "technicalImpact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-04-27T19:11:22.702368Z", "version": "2.0.3" } } ] }, "published": "2025-12-18T08:15:58.423", "references": [ { "source": "audit@patchstack.com", "url": "https://patchstack.com/database/wordpress/theme/tourimo/vulnerability/wordpress-tourimo-theme-1-2-3-local-file-inclusion-vulnerability?_s_id=cve" } ], "sourceIdentifier": "audit@patchstack.com", "vulnStatus": "Modified", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-98" } ], "source": "audit@patchstack.com", "type": "Secondary" } ] } }, "redhat_vex": { "current_release_date": "2026-04-23T19:54:53+00:00", "cve": "CVE-2025-58892", "id": "CVE-2025-58892", "initial_release_date": "2025-01-01T00:00:00+00:00", "product_status:known_not_affected": "1", "source": "Red Hat CSAF VEX", "status": "final", "title": "WordPress Tourimo theme \u003c= 1.2.3 - Local File Inclusion vulnerability", "url": "https://security.access.redhat.com/data/csaf/v2/vex/2025/cve-2025-58892.json", "version": "3" }, "vulnrichment": { "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2025-58892", "options": [ { "Exploitation": "none" }, { "Automatable": "no" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-04-27T19:11:22.702368Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2025-12-18T17:08:08.188Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://themeforest.net", "defaultStatus": "unaffected", "packageName": "tourimo", "product": "Tourimo", "vendor": "ThemeREX Group", "versions": [ { "lessThanOrEqual": "1.2.3", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "Tran Nguyen Bao Khanh (VCI - VNPT Cyber Immunity) | Patchstack Bug Bounty Program" } ], "datePublic": "2025-08-23T14:00:24.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Improper Control of Filename for Include/Require Statement in PHP Program (\u0027PHP Remote File Inclusion\u0027) vulnerability in ThemeREX Group Tourimo tourimo allows PHP Local File Inclusion.\u003cp\u003eThis issue affects Tourimo: from n/a through 1.2.3.\u003c/p\u003e" } ], "value": "Improper Control of Filename for Include/Require Statement in PHP Program (\u0027PHP Remote File Inclusion\u0027) vulnerability in ThemeREX Group Tourimo tourimo allows PHP Local File Inclusion.This issue affects Tourimo: from n/a through 1.2.3." } ], "impacts": [ { "capecId": "CAPEC-252", "descriptions": [ { "lang": "en", "value": "PHP Local File Inclusion" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "HIGH", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 8.1, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-98", "description": "Improper Control of Filename for Include/Require Statement in PHP Program (\u0027PHP Remote File Inclusion\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-30T07:01:49.279Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/theme/tourimo/vulnerability/wordpress-tourimo-theme-1-2-3-local-file-inclusion-vulnerability?_s_id=cve" } ], "tags": [ "x_known-exploited-vulnerability" ], "title": "WordPress Tourimo theme \u003c= 1.2.3 - Local File Inclusion vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2025-58892", "datePublished": "2025-12-18T07:21:53.352Z", "dateReserved": "2025-09-05T10:50:25.874Z", "dateUpdated": "2026-12-30T07:01:49.279Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2" } } }
+
+### [(Previdian) CVE-2026-57323 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-57323)
+2026-12-30 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
+
+> 000Z", "descriptions": ( { "lang": "en", "supportingMedia": ( { "base64": false, "type": "text/html", "value": "Missing Authorization vulnerability in bPlugins Flash \u0026...
+
+{ "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-57323", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-06-26T16:45:13.206275Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-06-26T16:45:33.682Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "html5-video-player", "product": "Flash \u0026 HTML5 Video", "vendor": "bPlugins", "versions": [ { "changes": [ { "at": "2.11.1", "status": "unaffected" } ], "lessThanOrEqual": "2.11.0", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "Nabil Irawan | Patchstack Bug Bounty Program" } ], "datePublic": "2026-06-26T09:58:53.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Missing Authorization vulnerability in bPlugins Flash \u0026 HTML5 Video html5-video-player allows Exploiting Incorrectly Configured Access Control Security Levels.\u003cp\u003eThis issue affects Flash \u0026 HTML5 Video: from n/a through 2.11.0.\u003c/p\u003e" } ], "value": "Missing Authorization vulnerability in bPlugins Flash \u0026 HTML5 Video html5-video-player allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Flash \u0026 HTML5 Video: from n/a through 2.11.0." } ], "impacts": [ { "capecId": "CAPEC-180", "descriptions": [ { "lang": "en", "value": "Exploiting Incorrectly Configured Access Control Security Levels" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 5.8, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-862", "description": "Missing Authorization", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-30T06:59:40.901Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/plugin/html5-video-player/vulnerability/wordpress-flash-html5-video-plugin-2-11-0-broken-access-control-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress Flash \u0026 HTML5 Video plugin to the latest available version (at least 2.11.1)." } ], "value": "Update the WordPress Flash \u0026 HTML5 Video plugin to the latest available version (at least 2.11.1)." } ], "tags": [ "x_known-exploited-vulnerability", "x_open-source" ], "title": "WordPress Flash \u0026 HTML5 Video plugin \u003c= 2.11.0 - Broken Access Control vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2026-57323", "datePublished": "2026-06-26T14:53:01.979Z", "dateReserved": "2026-06-24T12:45:08.529Z", "dateUpdated": "2026-12-30T06:59:40.901Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2026-57323", "date": "2026-12-31", "epss": "0.00221", "percentile": "0.12742" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "html5-video-player", "product": "Flash \u0026 HTML5 Video", "vendor": "bPlugins", "versions": [ { "changes": [ { "at": "2.11.1", "status": "unaffected" } ], "lessThanOrEqual": "2.11.0", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "source": "audit@patchstack.com" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "Missing Authorization vulnerability in bPlugins Flash \u0026 HTML5 Video html5-video-player allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Flash \u0026 HTML5 Video: from n/a through 2.11.0." }, { "lang": "es", "value": "Control de acceso roto no autenticado en Flash y Video HTML5 versiones menor o igual que 2.11.0." } ], "id": "CVE-2026-57323", "lastModified": "2026-12-30T07:18:13.707", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 5.8, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 1.4, "source": "audit@patchstack.com", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2026-57323", "options": [ { "exploitation": "none" }, { "automatable": "yes" }, { "technicalImpact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-06-26T16:45:13.206275Z", "version": "2.0.3" } } ] }, "published": "2026-06-26T15:16:48.980", "references": [ { "source": "audit@patchstack.com", "url": "https://patchstack.com/database/wordpress/plugin/html5-video-player/vulnerability/wordpress-flash-html5-video-plugin-2-11-0-broken-access-control-vulnerability?_s_id=cve" } ], "sourceIdentifier": "audit@patchstack.com", "vulnStatus": "Deferred", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-862" } ], "source": "audit@patchstack.com", "type": "Secondary" } ] } }, "vulnrichment": { "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-57323", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-06-26T16:45:13.206275Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-06-26T16:45:30.500Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "html5-video-player", "product": "Flash \u0026 HTML5 Video", "vendor": "bPlugins", "versions": [ { "changes": [ { "at": "2.11.1", "status": "unaffected" } ], "lessThanOrEqual": "2.11.0", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "Nabil Irawan | Patchstack Bug Bounty Program" } ], "datePublic": "2026-06-26T09:58:53.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Missing Authorization vulnerability in bPlugins Flash \u0026 HTML5 Video html5-video-player allows Exploiting Incorrectly Configured Access Control Security Levels.\u003cp\u003eThis issue affects Flash \u0026 HTML5 Video: from n/a through 2.11.0.\u003c/p\u003e" } ], "value": "Missing Authorization vulnerability in bPlugins Flash \u0026 HTML5 Video html5-video-player allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Flash \u0026 HTML5 Video: from n/a through 2.11.0." } ], "impacts": [ { "capecId": "CAPEC-180", "descriptions": [ { "lang": "en", "value": "Exploiting Incorrectly Configured Access Control Security Levels" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 5.8, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-862", "description": "Missing Authorization", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-30T06:59:40.901Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/plugin/html5-video-player/vulnerability/wordpress-flash-html5-video-plugin-2-11-0-broken-access-control-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress Flash \u0026 HTML5 Video plugin to the latest available version (at least 2.11.1)." } ], "value": "Update the WordPress Flash \u0026 HTML5 Video plugin to the latest available version (at least 2.11.1)." } ], "tags": [ "x_known-exploited-vulnerability", "x_open-source" ], "title": "WordPress Flash \u0026 HTML5 Video plugin \u003c= 2.11.0 - Broken Access Control vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2026-57323", "datePublished": "2026-06-26T14:53:01.979Z", "dateReserved": "2026-06-24T12:45:08.529Z", "dateUpdated": "2026-12-30T06:59:40.901Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2" } } }
 
 ### [CISA Warns of SonicWall Authentication Bypass Flaw Exploited in Attacks](https://news.google.com/rss/articles/CBMidkFVX3lxTE8tSjNLQzhKc1ZxZjNNLVQ2REFURGdfNHdTVUdrX1hBeEhNVXNOOFlfOVZwYUlGbV9XbTExbm9xQTBWeWotanpGUkFvNHUycGlYd0RnaV9lZHRnUjZOeU1XUjVDTjdTTHhMMzJPVHFGVzdhOGJfcWfSAXtBVV95cUxQZnNQOUhfLWVKMlU1QTRNcW96UWlDT2Q4UVpOZE5UN1MtYVdWd0N6WXpnTFczMnNiR0NRXzlpMnhYY1pfa3ZBaVltUzRaVDJLZl9IWUtWbjFHVU9WUXozUXMyRTJhZlZfRnptRm5ZVDN4d2ZKak12a196OGM?oc=5)
 2026-12-30 · Google News: SonicWall · SonicWall
@@ -2000,10 +2120,6 @@ In the company's video, a direct connection to TCP port 2222 on an Ubuntu 24.04 
 The bypass needs IPv6 fragments from the internet to reach an unpatched server and go through connection-tracking reassembly, and what an attacker can reach depends on what the firewall already permits. The researchers reproduced it on Ubuntu and Arch Linux. How many internet-facing systems could be reached this way is not established, and nothing in the demonstration covers IPv4 rules, separate firewall appliances, or cloud security groups.
 
 Until a distribution update arrives, the only temporary measure in the advisories reviewed is Red Hat's mitigation guidance: disable IPv6 where it is not needed, with the warning that this breaks applications, services, and container networking that depend on it. When updates do arrive, check your distribution's entries for CVE-2026-157642 and CVE-2026-139281 separately.
-
-### [CISA Flags Active Exploitation of Three Critical Bugs, Sets Dec. 31 Patch Deadline](https://news.google.com/rss/articles/CBMidkFVX3lxTE1Va2VKM2YwNFBBMktYenZMTG00LTI3ZVBDZ2dFcG5yU25HUnpKUlJaOWFtaWpOWi0xNGRCWjRFcjB5QmVaU3ByRzhEMmkydHNVT1Fnbm8zVkRJMkRxR3h5UzdPMk9NWUFvbm1hQm1ZYkV3VmhTLWc?oc=5)
-2026-12-29 · Google News: SonicWall · SonicWall
-Evidence: aggregator · aggregator only · no text
 
 ### [Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)
 2026-12-29 · The Hacker News
@@ -3219,175 +3335,9 @@ The outcome is a response teams can account for: affected assets identified, pri
 
 Schedule a demo to see how Check Point Exposure Management turns critical-vulnerability intelligence into verified protection.
 
-### [Trellix HX Zero-Days: When the Security Console Becomes the Breach Path](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFJQMS1MT2liQnl0enQyS3dkVUVCYThPVkhTSkNyYVNnNHd3dkxIaXRneHVwX1d2dEIybHM4TS1uelZzTTlPendNX0haY2pyS0o0TXg5RmVWTFpzempUbEMwcGRMd2FoN3FDOG83N3JzT2dGT0FvVzhxMXdNT3NoenFPWlM5SEo2dEVuYy1DdjZNNXNSUUNBYmtwTVRyUnVKUHB3TnhiM1RETDRZYmc?oc=5)
-2026-12-25 · Google News: Trellix · Trellix
-Evidence: aggregator · aggregator only · no text
-
-### [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
-2026-12-25 · The Hacker News
-Evidence: press · single source · full text
-
-> Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said
-
-Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.
-
-It called the loss "a small amount" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected.
-
-"Earlier this morning we detected a deposit processing bug that was exploited to take a small amount of our corporate cash," the exchange's chief security officer, Jeff Lunglhofer, said in a post on X.
-
-The exchange is pursuing the people responsible. "Thanks to everyone helping out on this on Christmas day, of all days," Lunglhofer added.
-
-A deposit service determines when an incoming payment earns a credit to an account, so a flaw there can cost a platform its own money even when no account or system is compromised.
-
-The exchange has not explained how the bug was used or released any technical details of the failure.
-
-On-chain trackers began flagging unusual withdrawals hours before the company spoke. An analyst posting as MLM Onchain wrote in a public post that one entity withdrew about $80 million from Coinbase over a few hours, mostly in the stablecoin USDC, and swapped it for roughly 38,000 ether and 18.7 million DAI, another stablecoin.
-
-In an earlier report, blockchain-tracking service Lookonchain counted more than $86 million withdrawn across 40 wallets it said were possibly owned by the same person, a pattern it called "a bit suspicious" at the time.
-
-A follow-up report put the theft at about $85.6 million, all of it now swapped into 42,454 ether and 18.68 million DAI.
-
-Coinbase has not provided a figure and has not confirmed any connection between the bug and the withdrawals that the trackers flagged.
-
-The company statement was sent in response to an X post circulating the analyst's figures, and Lunglhofer's second statement followed about an hour later. The exchange referred a Cointelegraph inquiry about the withdrawals back to those statements.
-
-Corporate cash is kept separate from customer money on the exchange's books. Its most recent quarterly filing listed $8.6 billion in cash and cash equivalents as of September 30, held separately from $4.46 billion in customer custodial funds.
-
-The company says it is working to recover the money. It has not reported getting any of it back so far.
-
-### [Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html)
-2026-12-25 · The Hacker News
-Evidence: press · single source · full text
-
-> It opens a connection to the database server that a visitor names before checking the login, and the password is checked only afterward, so a strong password does not block the...
-
-Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.
-
-The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships.
-
-Updating the usual way is not yet enough for Docker users. Shortly after 3:30 p.m. UTC today, the image's latest tag still pointed at 6.3.2, an affected release whose standard build installs the driver the attack needs.
-
-The current tags were pushed last week, before the fix existed. Docker Hub counts more than 100 million pulls of the image, a figure for downloads rather than running copies.
-
-No attacks on real installations had been publicly reported by publication time, though the advisory includes a working proof of concept.
-
-The flaw lies in the order in which Adminer does its work. It opens a connection to the database server that a visitor names before checking the login, and the password is checked only afterward, so a strong password does not block the attack.
-
-A NUL byte, a character that marks the end of a text string, placed in the database name does the rest. PHP cuts the connection string at that byte and a closing quote is lost, so the user name the visitor typed is read as connection options, according to the security advisory.
-
-One of those options makes OpenSSL load a file as a program library, and the visitor sends that file in the same request. In the published test, the uploaded file ran a test command as the adminer account inside the official image.
-
-Version 6.3.1 added a NUL check to the plain pgsql driver, but the PDO variant had none. A request parameter lets a visitor pick the PDO path even where both are installed. Version 6.3.4 puts the check in the shared PDO code, which the advisory says covers every PDO driver.
-
-Every Adminer release through 6.3.3 is in the affected range. The published attack needs four things to be true: the pdo_pgsql driver is present, the web server can open a connection out to a host the attacker controls, the temporary directory allows programs to run, and OpenSSL 3.x with engine support is in use.
-
-Both official 6.x Docker builds install that driver. The advisory reports the attack shown on the 6.3.3, 6.3.2, 5.4.2, and 5.0.6 images and, with 6.3.3, on Debian 13 under Apache with mod_php and under nginx with PHP-FPM.
-
-An organization that uses Adminer only for MySQL can still have the PostgreSQL driver installed. Whether the driver is present depends on the PHP runtime, not on which database the team uses.
-
-Code run this way runs as the web server's account, not as root. In the Docker image, that account owns the web directory, so an attacker could change Adminer itself and collect the database logins entered into it, the advisory says. No escape to the Docker host has been demonstrated.
-
-The flaw had no CVE number as of publication time. It is tracked as GHSA-ppcf-545x-q33p and, on the Packagist registry, as PKSA-spqx-vywz-bqz9, and it was reported by a researcher credited as thecasual.
-
-The same release separately fixes GHSA-g58q-jvwr-x3pg, a flaw in which importing a database dump could execute text from a table row as the administrator's own SQL on MySQL and MariaDB.
-
-What to do depends on how Adminer runs:
-
-Replace the deployed PHP file with the 6.3.4 release or later, and look for any old copies kept under other filenames. The 5.x line is inside the affected range, and the project listed no fixed 5.x release at publication time.
-
-Until the update is in place, limit who can access the login page at the network or web server level. "The login-ip plugin does not stop it," the advisory says, and it lists HTTP authentication in front of Adminer and blocking requests with %00 in the query string as options it has not tested.
-
-On Docker, confirm the application version inside the running container and recreate the container rather than only pulling, because the tag listing and the official build manifest still mapped latest to 6.3.2 at the time of the check.
-
-Search web access logs for requests where the db parameter carries %00 and the user name carries sslkey, then trace the maintainer's own tests left.
-
-Treat the update as a first step where a login page was exposed. Patching does not undo earlier tampering, so compare the deployed files with known-good copies and change database logins that were created during an installation that may have been tampered with.
-
-Flaws that fire before Adminer's login check have piled up this year. July brought an unauthenticated code execution flaw through the Microsoft SQL Server driver, whose severity vector today's advisory reuses, and September brought two pre-authentication server-side request forgery flaws in the Elasticsearch and ClickHouse drivers, per the project's advisory record.
-
-Attackers have used Adminer flaws before. An earlier Adminer flaw, a server-side request forgery tracked as CVE-2021-21311, has sat in CISA's Known Exploited Vulnerabilities catalog since September 2025.
-
 ### [Cybersecurity News: Haechi cybercrime takedown, MongoDb flaw warning, Trellix HX flaws](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMThrUDVYU09OVFZSaFFOQVZlVk55NEZ4RnFTUkR6a2FNMldSQmIxQlRCczJ0blotTEZEcjhnSmVIXzFnMjR1S0VVaWNrakprMDJlZXhmMXAzMGY4MnJpaDBzLUM5WVE3YUZ4cXdORjRWNnpzbmRqTDdFVk5Zc3BsTXRJYWlrNlBwb1ZSOFNsTy02SjJObEs5MDBzc0U3SG5oTzhFcjFKZFB4cm8?oc=5)
 2026-12-25 · Google News: Trellix · Trellix
 Evidence: aggregator · aggregator only · no text
-
-### [Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html)
-2026-12-25 · The Hacker News
-Evidence: press · single source · full text
-
-> An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the...
-
-An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.
-
-The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices use in place of OpenSSL.
-
-Client certificate authentication, often called mutual TLS or mTLS, requires a server to verify every connecting client against a list of trusted certificate issuers. In his tests, each of the three flaws allowed a client who should have failed that check to get through.
-
-Two of the flaws were fixed in wolfSSL 5.9.4, dated September 25, and the third in 5.9.6 last week, according to his report. A review by The Hacker News of the project's release notes, changelog, and advisory index found no dedicated CVE identifier for any of the three, so a team that tracks wolfSSL fixes by CVE would not learn that client authentication was affected.
-
-Agarwal described the three bypasses in a disclosure post to the oss-security mailing list, with results from nginx 1.28.1 built against wolfSSL and configured with ssl_verify_client on, the setting that requires and verifies a client certificate.
-
-That verification is off by default, per the nginx documentation, and the project publishes integration patches to build nginx using the library instead of OpenSSL.
-
-In the first case, a certificate authority sent by the client stayed trusted after a failed connection until the server's worker process was replaced, the post says. On wolfSSL 5.9.4, the server answered that client's next request with HTTP 200 and recorded the verification as a success. On 5.9.6, both requests returned 400.
-
-In the second, certificates from the server's own chain counted as trusted issuers for clients. In the test, a client certificate issued under that unintended trust was accepted on 5.9.2 and rejected on 5.9.4.
-
-In the third, a session resumed under TLS 1.3 accepted a client's identity without proof that the client held the matching key. A request on 5.9.2 went through as another user, and on 5.9.4 the resumed handshake failed.
-
-The results come from one tested integration.
-
-No independent confirmation or reports of attacks had surfaced by publication, and the post says nothing about nginx built with OpenSSL.
-
-What Affected Teams Should Do
-
-The report gives these ranges, and the code changes behind the two 5.9.4 fixes appear in the 5.9.4 release notes as certificate parsing and handshake fixes.
-
-Reported flaw
-
-wolfSSL releases affected
-
-First fixed release
-
-A certificate authority sent by the client stayed trusted
-
-4.2.0 to 5.9.4
-
-5.9.6
-
-The server's own chain certificates counted as trusted client issuers
-
-3.11.0 to 5.9.2
-
-5.9.4
-
-A resumed TLS 1.3 session accepted an unproven client identity
-
-5.2.0 to 5.9.2
-
-5.9.4
-
-Find the services where wolfSSL checks client certificates. Confirm the library, version, and build from deployment records or the supplier, because an nginx version on its own does not show exposure.
-
-Move those services to wolfSSL 5.9.6 or a build that contains all three changes. A stock 5.9.4 build still carries the trust flaw the report describes.
-
-Rebuild applications and container images that link wolfSSL statically, then restart the services so that old worker processes exit.
-
-Security fixes go to the current and the immediately prior stable release under the project's support policy. Older branches get fixes only under commercial support.
-
-The project's code history explains the chain fix: a chain-handling change in 5.9.4 keeps the certificates a server presents as its own chain out of the trust store. The report ties the resumption bypass to a set of handshake fixes in the same release, which among other changes stopped connections that use a pre-shared key from accepting certificate messages.
-
-The post points to a separate trust-store change for the trust flaw. It limits a certificate authority waived by an application's verify callback to that one certificate exchange, instead of adding it to the shared certificate manager. That change is not named in the 5.9.6 release notes or changelog, and its presence in the release rests on the researcher's before-and-after test.
-
-wolfSSL, the company behind the library, decides CVE assignment itself. Its security policy says it files CVEs for defects with meaningful security impact on realistic deployments, and it treats a reporter's proposed severity as input rather than a final answer.
-
-The 5.9.4 and 5.9.6 notes list 11 and 19 CVEs, and none describes these three behaviors. The nearest matches are different flaws.
-
-CVE-2026-154342 and CVE-2026-154343 cover client authentication on resumed sessions and were fixed in 5.9.6 by one later change, while the resumption bypass in the post was fixed in 5.9.4. The first of the pair is rated Low on the vendor's advisory index, and its CVE record points at a different pull request. CVE-2026-93304, fixed in the same set of handshake changes, covers a TLS 1.2 client flaw.
-
-The post also quotes the vendor's replies to other reports Agarwal filed. In one, the vendor wrote, "We do not retroactively issue CVEs once fixes are public." Those replies concern other tickets, and none of the records reviewed says what the vendor decided about these three.
-
-He proposes a severity score of 9.1 out of 10 for each of the three, and no vendor rating for them appears in the records reviewed. The company's machine-readable advisories are organized one document per CVE, so a feed or scanner built on them has no entry that points at these behaviors.
 
 ### [CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor](https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor)
 2026-12-25 · Tenable Blog · Tenable
@@ -3624,60 +3574,6 @@ Ubuntu: Bug #2194102, backdoor in anacron for Ubuntu 26.10 and 27.04
 Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.
 
 Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.
-
-### [iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
-2026-12-25 · The Hacker News
-Evidence: press · 2 sources · full text
-
-> The firm says the opened PDF was only the first step, and that three further exploits, one in the PDF viewer, a sandbox escape and a kernel exploit, then took control of the...
-
-A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.
-
-Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.
-
-Research by the firm's Stefan Esser found the flaw also broke the identity check in AirDrop's TLS handshake, removing the prompt that normally lets a recipient decline a file.
-
-Impersonating an owner required proximity, an iPhone with AirDrop enabled, and two records tied to the owner's Apple Account: the account certificate and a signed validation record. The owner's private key was not needed, he said.
-
-AirDrop treats the two cases differently. A transfer from a saved contact shows a prompt the recipient must tap to accept, while a file sent between devices signed in to the same Apple Account is accepted automatically, according to the company's own AirDrop documentation. A sender accepted as the owner gets that automatic path, and a contact's request still shows the normal prompt, the research found.
-
-The needed records are not hard to get. A saved contact can collect a phone's certificate and validation record during AirDrop's discovery step, with nothing shown on screen, and material from any other device on the same account works too.
-
-The bug itself lies in Apple's build of BoringSSL, an open-source TLS library. A certificate that failed to parse was silently dropped, and the next certificate in line was treated as the real one, so a broken leaf certificate followed by the owner's genuine records passed the check, according to the firm's technical analysis. The fix listed in Monday's security advisory makes that parse failure fatal.
-
-The upstream library is not affected. Its maintainers said in a BoringSSL advisory that the defect sits only in this build and that other software using the library needs no action.
-
-In the GitHub advisory database, the flaw carries a CVSS score of 8.1. That rating covers the certificate issue itself, not any AirDrop attack built on it.
-
-Calif demonstrated the attack on an iPhone 18 Pro running iOS 27.3 with AirDrop set to Contacts Only: a laptop posing as the owner sent a PDF, and the phone accepted and opened it. An iPhone 15 Pro on iOS 27.2.1 also accepted and opened the same-account file automatically.
-
-Published unified log entries back the consent bypass: on iOS 27.3 the error Failed to extract certificate #0 is followed by Found same account match, an accepted transfer and an app opening the file. On a patched phone, the same error results in a fatal TLS alert, and the forged identity is rejected.
-
-The firm says the opened PDF was only the first step, and that three further exploits, one in the PDF viewer, a sandbox escape and a kernel exploit, then took control of the test phone. It has withheld all three, the logs stop at the file opening, and the takeover has not been independently verified.
-
-A video the firm posted on November 3 had already shown an iPhone 18 Pro with Lockdown Mode on being compromised through a PDF sent over AirDrop, with no details released at the time. The certificate flaw itself drew little attention on this front: it shipped in the same round of December patches that made news for an exploited MobileBackup flaw, and its advisory said nothing about AirDrop.
-
-Installing the update closes the impersonation route, but not every route. An iPhone's AirDrop private key is an RSA key readable by the sharingd process and not stored in the Secure Enclave, so an attacker who has already compromised one device on an Apple Account can copy it, according to the research.
-
-That path does not rely on the certificate flaw, and the update does not close it, the report says. In the firm's test, stolen credentials got a PDF accepted and opened on a phone running iOS 27.3.1. A stolen validation record keeps working for 30 days, and no limit was found on requesting new ones.
-
-Esser also says a separate bug, unrelated to TLS, lets a nearby stranger trigger the same no-tap delivery on iOS 27.3.1, and that the team is "reporting it to Apple and will write about it once it's fixed." No further details have been disclosed.
-
-Lockdown Mode blocked automatic acceptance during testing and displayed a prompt, though the forged sender still appeared to be trusted.
-
-Calif recommends updating every device signed in to the same Apple Account, not just the phone in hand, and switching AirDrop to Receiving Off on any device that cannot be updated. Receiving Off also helps where a private key has already been stolen. Unexpected AirDrop requests should be declined even when the sender's name looks familiar.
-
-For hardware that cannot run iOS 27.3.1, the same certificate fix shipped on Monday in:
-
-iOS 18.7.13 and iPadOS 18.7.13, the older-device updates for iPhone XS, iPhone XS Max, iPhone XR and iPad (7th generation)
-
-iPadOS 26.7.5 and iPadOS 17.7.12 for earlier iPad models
-
-macOS, Safari, tvOS, watchOS, visionOS, HomePod and HomeView updates, collected in the company's release index
-
-The AirDrop tests covered iPhones. On the other platforms, the list shows where the certificate fix is available.
-
-As of publication, no report of attacks using the technique had surfaced in public sources, no independent reproduction of the chain had been published, and no public response from the company to the AirDrop findings had appeared.
 
 ### [Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities](https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities)
 2026-12-24 · Tenable Blog · Tenable
@@ -4904,10 +4800,6 @@ Companies deploying agents can reduce this exposure by isolating execution envir
 Remediating known vulnerabilities in the software agents interact with can reduce the opportunities for unintended exploitation.
 
 A vulnerability can sit unexploited in an internal system for years. The introduction of an autonomous agent with access to that system may change its exposure overnight, without any change to the software itself. The VertEx experiments demonstrate how this can happen in the course of an entirely legitimate assignment, without the person who delegated the work ever finding out.
-
-### [Booz Allen Hamilton awarded $29M Air Force Life Cycle Management Center Combat Effectiveness, Survivability, and Vulnerability Support task](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSFNCV3RLOGtEX0g0VksybUxLdXdnU01FTXdFZ05zbEJ3YVZ1VTFwVFFlQm5sMDloX3JXM0pkeUhGSVNsaURlNE1Yb2Nja015dzFxRkxnVFdCa3pCaTlLeVFIUG51ZWI0OUQ2dGtTSm51WFJMeHJxbC15VVRmNnR3cEVoc0JWTGdDRHhlTEZnMElsQS1PRnZkclFyTk10d3JyTWJkYzRyNXNtSGVpanZUV1Q2SzlmRlpISnpmZG1BUHlnOXpENlltQ0FXU3pjeldDUlBqSTBjMFdPcjVnYUF1UTRLX3NwR2hZVzd0Z2wtODAxeWM?oc=5)
-2026-12-23 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
 
 ### [Defending against a critical JSON.parse vulnerability in Node.js](https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/)
 2026-12-23 · Microsoft Security Blog · Microsoft Security
@@ -6955,6 +6847,10 @@ Evidence: aggregator · 3 sources · no text
 2026-12-18 · Google News: SonicWall · SonicWall
 Evidence: aggregator · single source · no text
 
+### [Critical SonicWall Authentication Bypass Vulnerability Actively Exploited in Attacks](https://news.google.com/rss/articles/CBMijwFBVV95cUxOTE1sY2tybXdDb2JwZ3M3NkF0N250dDNzOUdqcmR0U3hqZFZYZTZDNEtRUnFMZm9fNzEyanRIN0tzdnRmOUw4QXFiZUZ1VWhmQjMtOEtTTWVLQmZOTnFUZF9RY1hlZ3A5bUsxNUpHeUV5ZFkxRkVXVTAzN01KczhkR09OZVY1S3ZyR1FhRF84a9IBlAFBVV95cUxNX1RwMHkyekpTdGJONTFlU3YwaEVlYWFESS1ZaFl5S2E2cUZ1RmVpQ0VDYW9IbF9lMjRJZU1scUpDMWRqb20tTHo2THVKeHVVaUxLUkJjY0pQMTVVQ1VBaUU4Zmh2SWFqbnY4VkRlY2NwMVUzeXRJNXNmdHl0Z1cydEkxOUFhUlFMcDVYbkhmcEFwTlIt?oc=5)
+2026-12-18 · Google News: SonicWall · SonicWall
+Evidence: aggregator · 36 sources · no text
+
 ### [SonicWall SMA 1000, CISA confirms attacks on CVE-2026-152654](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFNjcVltLXFmdE1qY3pWU3NhNlMyZ1duQjhXR0FxVXl6cDhpdjBLTzBxemM4Y1pENmZLWXc5THc2OU1HSm1sbnVYekI4RnFZdUdDZmY5RmxlQjlIMHJYZmRBOEdWY0FWQjhVNTZfVFBJeFlUYUl2RVhscUhHNk1xYzlVSWtXcTRKdDg1XzlaalFyem9ZN2FnZXdOaDk1MlR3eDBr?oc=5)
 2026-12-18 · Google News: SonicWall · SonicWall
 Evidence: aggregator · 3 sources · no text
@@ -7044,34 +6940,6 @@ Conclusion
 The interaction between RSS and IPv4 fragmentation can be used to cause concurrent processing of incoming packets related to a single TCP flow; this can be relevant for triggering concurrency bugs in the network stack and should be taken into account when assessing severity and impact of such issues.
 
 Concurrency in the network stack can also be relevant for timing attacks; I will cover this topic in a later post.
-
-### [ZDI-26-1285: Apache Pinot create Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1285/)
-2026-12-18 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apache Pinot
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability.
-
-The specific flaw exists within the implementation of the create method. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the service account.
-
-Additional Details
-
-Apache has issued an update to correct this vulnerability. More details can be found at: https://lists.apache.org/thread/d9mz03wlh1by1hkx490wm7q0r1foggho
-
-Disclosure Timeline
-
-2026-11-19 - Vulnerability reported to vendor
-
-2026-12-18 - Coordinated public release of advisory
-
-2026-12-18 - Advisory Updated
-
-Credit
-
-Rocco Calvi (@TecR0c) with TecSecurity
 
 ### [How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'](https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061)
 2026-12-18 · The Register Security
@@ -10857,76 +10725,6 @@ Revision History
 
 Initial Release Date: 2026-12-17
 
-### [WhatsApp scammers exploit stolen Hostelworld booking details](https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details)
-2026-12-17 · Malwarebytes Labs
-Evidence: first-party · 2 sources · full text
-
-> Security researcher Joshua Rogers shared a notification Hostelworld sent to affected guests and partner hostels, explaining that an unauthorized third party exploited an IT...
-
-.kadence-column499319_3d8937-f9 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column499319_3d8937-f9 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column499319_3d8937-f9 > .kt-inside-inner-col{flex-direction:column;}.kadence-column499319_3d8937-f9 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column499319_3d8937-f9 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column499319_3d8937-f9 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column499319_3d8937-f9{position:relative;}@media all and (max-width: 1024px){.kadence-column499319_3d8937-f9 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column499319_3d8937-f9 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
-
-In this article
-
-A Hostelworld breach exposed travelers’ personal and booking details
-
-Scammers are using stolen data to send convincing WhatsApp messages
-
-Verify booking requests directly with your hostel
-
-Hostelworld, a platform that lists about 16,500 hostels in more than 180 countries, has confirmed a data breach.
-
-Security researcher Joshua Rogers shared a notification Hostelworld sent to affected guests and partner hostels, explaining that an unauthorized third party exploited an IT security weakness in its booking systems on December 10. The company says it fixed the weakness within hours of identifying it, but it didn’t disclose when it discovered the breach.
-
-Although The Sun reports that roughly 300,000 customers were affected, no official numbers have been released.
-
-Hostelworld says the exposed data is limited to:
-
-Name
-
-Email address
-
-Phone number
-
-Booking date
-
-The property booked
-
-It says passwords, profile photos, activity data, and payment or banking details were not involved.
-
-Affected customers reported receiving scam messages on WhatsApp that included their exact arrival and departure dates. The messages use customers’ real names, hostel names, and stay dates, and tell them to confirm their booking through a link or risk losing it. The link leads to a fake payment page that Rogers says arrives prefilled with the victim’s name, email address, and phone number.
-
-Some customers told The Sun they handed over card details and lost money.
-
-Scam or legit? Scam Guard knows.
-
-TRY IT NOW
-
-How to stay safe
-
-Even if a WhatsApp message contains accurate booking details, don’t assume it’s genuine. If you’re worried about losing your reservation, contact the hostel directly using the details in your original booking confirmation email.
-
-The Hostelworld website explicitly states:
-
-“If you receive a WhatsApp message about your booking, please be cautious. Hostelworld does not use WhatsApp to communicate about reservations.”
-
-Its advice is to:
-
-Avoid replying or clicking any links in the message.
-
-Check the official contact details in your booking confirmation email.
-
-Always use verified channels, such as the hostel contact information provided in your confirmation email and the Hostelworld app.
-
-If you’ve submitted financial details or made a payment in response to one of the WhatsApp messages:
-
-Contact your bank or card provider immediately: If you’ve shared your card details or made a payment, explain what happened and ask about securing your account and recovering any money lost.
-
-Freeze your credit report: If you’re in the US, a credit freeze restricts access to your credit report, making it harder for someone to open new credit accounts in your name. Credit freezes must be set (and lifted) at each of the three bureaus.
-
-Set up identity and credit monitoring: Identity monitoring alerts you if your personal information is found being illegally traded online, and can help you recover after. Credit monitoring tracks your credit report and borrowing behavior and alerts you to suspicious activity. A breached company may offer these services to you, but you can also get different levels of identity and credit monitoring, depending on your needs.
-
-Let’s face it, an incognito window can only do so much. Breaches, dark web trading, credit fraud. Malwarebytes Identity Theft Protection monitors for all of it, alerts you fast, and comes with identity theft insurance.
-
 ### [Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)](https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4)
 2026-12-17 · Rapid7 Blog · Rapid7
 Evidence: first-party · single source · full text
@@ -11348,390 +11146,6 @@ Evidence: aggregator · aggregator only · no text
 ### [Trellix HX Console Flaw Lets Attackers Run Commands Without a Login: Confirm Hotfixes Now](https://news.google.com/rss/articles/CBMizAFBVV95cUxQeWZXbFYyT2FQc0p3MzdzRnFHdjZJOWt4eW9GQVlWaHEzRUJwbVE5NDZNMldUck5wMnMzNmhmZDFOMy03VUdmRG5TQUhrLTVtQ0s1a3c1bDZMWFVWY3pOZ2JmNGNIb1JzZWZmeEhzTl9tY1lIQWlGX2ZCaTJxOWhlTERIMGVPdlBZSW5xODluaXkyVHJRTVRZRjJBTXJmb3h4MUxKVkRRNUI3N2VZbVJURzdscFZndXloTVNZcHVTTHNhb0pKZk5OYnVRZWE?oc=5)
 2026-12-17 · Google News: Trellix · Trellix
 Evidence: aggregator · aggregator only · no text
-
-### [ZDI-26-1284: VMware Workstation vmware-authd Use of Untrusted Environment Variable Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1284/)
-2026-12-17 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
-
-Vulnerability Details
-
-This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
-
-The specific flaw exists within the VMware Authorization Service. The issue results from the use of an untrusted environment variable. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of SYSTEM.
-
-Additional Details
-
-VMware has issued an update to correct this vulnerability. More details can be found at: https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937
-
-Disclosure Timeline
-
-2026-09-03 - Vulnerability reported to vendor
-
-2026-12-17 - Coordinated public release of advisory
-
-2026-12-17 - Advisory Updated
-
-Credit
-
-Nicholas Zubrisky (@NZubrisky) of TrendAI Zero Day Initiative
-
-### [ZDI-26-1283: VMware Workstation vmware-authd Link Following Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1283/)
-2026-12-17 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
-
-Vulnerability Details
-
-This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation Pro. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
-
-The specific flaw exists within the VMware Authorization Service. By creating a drive redirection, an attacker can abuse the service to load a library from an unsecured location. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of SYSTEM.
-
-Additional Details
-
-VMware has issued an update to correct this vulnerability. More details can be found at: https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937
-
-Disclosure Timeline
-
-2026-09-03 - Vulnerability reported to vendor
-
-2026-12-17 - Coordinated public release of advisory
-
-### [ZDI-26-1282: VMware Workstation HGFS Link Following Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1282/)
-2026-12-17 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> An attacker must first obtain the ability to execute low-privileged code on the target guest system in order to exploit this vulnerability
-
-Vulnerability Details
-
-This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target guest system in order to exploit this vulnerability.
-
-The specific flaw exists within the HGFS server's handling of the HGFS_OP_WRITE_WIN32_STREAM_V3 handler. By creating a junction, an attacker can abuse the service to create arbitrary files. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of the current user on the host system.
-
-Additional Details
-
-VMware has issued an update to correct this vulnerability. More details can be found at: https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937
-
-Disclosure Timeline
-
-2026-09-09 - Vulnerability reported to vendor
-
-2026-12-17 - Coordinated public release of advisory
-
-2026-12-17 - Advisory Updated
-
-Credit
-
-Dang Minh Quang of Viettel Cyber Security
-
-### [ZDI-26-1281: Siemens SICAM FSI Manager Hard-Coded Credentials Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1281/)
-2026-12-17 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to bypass authentication on affected installations of Siemens SICAM FSI Manager
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to bypass authentication on affected installations of Siemens SICAM FSI Manager. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the web-based user interface. The issue results from the use of hard-coded credentials. An attacker can leverage this vulnerability to bypass authentication on the system.
-
-Additional Details
-
-Siemens has issued an update to correct this vulnerability. More details can be found at: https://cert-portal.siemens.com/productcert/html/ssa-376555.html
-
-Disclosure Timeline
-
-2026-08-04 - Vulnerability reported to vendor
-
-2026-12-17 - Coordinated public release of advisory
-
-### [ZDI-26-1280: Apple macOS USD File Parsing Integer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1280/)
-2026-12-17 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of USD files. The issue results from the lack of proper validation of user-supplied data, which can result in an integer overflow before writing to memory. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Apple has issued an update to correct this vulnerability. More details can be found at: https://support.apple.com/en-us/150145
-
-Disclosure Timeline
-
-2026-09-10 - Vulnerability reported to vendor
-
-2026-12-17 - Coordinated public release of advisory
-
-### [ZDI-26-1279: Apple macOS USD File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1279/)
-2026-12-17 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of USD files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Apple has issued an update to correct this vulnerability. More details can be found at: https://support.apple.com/en-us/150145
-
-Disclosure Timeline
-
-2026-09-10 - Vulnerability reported to vendor
-
-2026-12-17 - Coordinated public release of advisory
-
-### [ZDI-26-1278: Apple macOS PTX File Parsing Numeric Conversion Error Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1278/)
-2026-12-17 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of PTX files. The issue results from the lack of proper validation of user-supplied data, which can result in an incorrect calculation before writing to memory. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Apple has issued an update to correct this vulnerability. More details can be found at: https://support.apple.com/en-us/150145
-
-Disclosure Timeline
-
-2026-09-10 - Vulnerability reported to vendor
-
-2026-12-17 - Coordinated public release of advisory
-
-### [ZDI-26-1277: Clam AntiVirus UPX pefromupx Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1277/)
-2026-12-17 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Clam AntiVirus
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Clam AntiVirus. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the UPX unpacker. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the ClamAV process.
-
-Additional Details
-
-Clam AntiVirus has issued an update to correct this vulnerability. More details can be found at: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA
-
-Disclosure Timeline
-
-2026-10-21 - Vulnerability reported to vendor
-
-2026-12-17 - Coordinated public release of advisory
-
-2026-12-17 - Advisory Updated
-
-Credit
-
-Alex Williams from Pellera Technologies
-
-### [ZDI-26-1276: KeePassXC Browser Integration Incorrect Authorization Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1276/)
-2026-12-17 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of KeePassXC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of KeePassXC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the browser integration. The issue results from incorrect authorization. An attacker can leverage this vulnerability to disclose stored credentials, leading to further compromise.
-
-Additional Details
-
-KeePassXC has issued an update to correct this vulnerability. More details can be found at: https://github.com/keepassxreboot/keepassxc/pull/14045
-
-Disclosure Timeline
-
-2026-11-07 - Vulnerability reported to vendor
-
-2026-12-17 - Coordinated public release of advisory
-
-### [ZDI-26-1275: (Pwn2Own) LiteLLM GOOGLE_EXTERNAL_ACCOUNT_ALLOW_EXECUTABLES Security Feature Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1275/)
-2026-12-17 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to bypass a security control on affected installations of LiteLLM
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to bypass a security control on affected installations of LiteLLM. Authentication is required to exploit this vulnerability.
-
-The specific flaw exists within the handling of sensitive environment variables. The issue results from an incomplete blocklist of restricted environment variable keys. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the service account.
-
-Additional Details
-
-LiteLLM has issued an update to correct this vulnerability. More details can be found at: https://github.com/advisories/GHSA-g5ff-637f-6q2m
-
-Disclosure Timeline
-
-2026-06-02 - Vulnerability reported to vendor
-
-2026-12-17 - Coordinated public release of advisory
-
-2026-12-17 - Advisory Updated
-
-Credit
-
-Byung Young Yi (@yibarrack) of Out Of Bounds
-
-### [ZDI-26-1274: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1274/)
-2026-12-17 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of EPRT files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated object. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Dassault Systèmes has issued an update to correct this vulnerability. More details can be found at: https://www.3ds.com/trust-center/security/security-advisories/cve-2026-135195
-
-Disclosure Timeline
-
-2026-09-03 - Vulnerability reported to vendor
-
-2026-12-17 - Coordinated public release of advisory
-
-### [ZDI-26-1273: Dassault Systèmes eDrawings EPRT File Parsing Improper Validation of Array Index Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1273/)
-2026-12-17 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of EPRT files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated array. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Dassault Systèmes has issued an update to correct this vulnerability. More details can be found at: https://www.3ds.com/trust-center/security/security-advisories/cve-2026-135196
-
-Disclosure Timeline
-
-2026-09-24 - Vulnerability reported to vendor
-
-2026-12-17 - Coordinated public release of advisory
-
-### [ZDI-26-1272: Dassault Systèmes eDrawings EASM File Parsing Memory Corruption Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1272/)
-2026-12-17 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of EASM files. The issue results from the lack of proper validation of user-supplied data, which can result in a memory corruption condition. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Dassault Systèmes has issued an update to correct this vulnerability. More details can be found at: https://www.3ds.com/trust-center/security/security-advisories/cve-2026-135197
-
-Disclosure Timeline
-
-2026-09-24 - Vulnerability reported to vendor
-
-2026-12-17 - Coordinated public release of advisory
-
-### [ZDI-26-1271: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1271/)
-2026-12-17 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of EPRT files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Dassault Systèmes has issued an update to correct this vulnerability. More details can be found at: https://www.3ds.com/trust-center/security/security-advisories/cve-2026-135198
-
-Disclosure Timeline
-
-2026-09-24 - Vulnerability reported to vendor
-
-2026-12-17 - Coordinated public release of advisory
-
-### [ZDI-26-1270: Cisco Snort file find_and_extract_vba Out-of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1270/)
-2026-12-17 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Cisco Snort
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of Cisco Snort. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the find_and_extract_vba method. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated object. An attacker can leverage this vulnerability in conjunction with other vulnerabilities to execute arbitrary code in the context of the service account.
-
-Additional Details
-
-Cisco has issued an update to correct this vulnerability. More details can be found at: https://bst.cisco.com/quickview/bug/CSCwq23367
-
-Disclosure Timeline
-
-2026-08-12 - Vulnerability reported to vendor
-
-2026-12-17 - Coordinated public release of advisory
-
-2026-12-17 - Advisory Updated
-
-Credit
-
-Mat Powell of TrendAI Zero Day Initiative
-
-### [ZDI-26-1269: (0Day) Siemens SICAM FCM Configurator Directory Traversal Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1269/)
-2026-12-17 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Siemens SICAM FCM Configurator
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Siemens SICAM FCM Configurator. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the handling of AJAX requests. When parsing the name element, the process does not properly validate a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to execute code in the context of the service account.
-
-Additional Details
-
-08/04/26 - ZDI reported the vulnerability to the vendor08/04/26 - the vendor acknowledged the receipt of the report11/02/26 - the vendor communicated that the issue will be fixed in January 202711/19/26 - ZDI granted an extension until 12/16/26 and informed the vendor of the intention of publishing the case as a 0-day advisory
-
--- Mitigation: https://cert-portal.siemens.com/productcert/html/ssa-924499.html
-
-Disclosure Timeline
-
-2026-08-04 - Vulnerability reported to vendor
-
-2026-12-17 - Coordinated public release of advisory
 
 ### [Node.js 26.x Security Update (CVE-2026-143945)](https://sec.okta.com/articles/2026/12/nodejs-26-x-security-update-cve-2026-143945/)
 2026-12-17 · Okta Blog · Okta
@@ -21527,34 +20941,6 @@ In this environment, they said that defenders should treat a patch commit, a dow
 
 “For simple bug classes, you should assume a working exploit exists from that point in time. Teams should consider how their security operations can be updated to embed AI to help combat the speed and velocity of threats,” they added.
 
-### [ZDI-26-1268: Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1268/)
-2026-12-15 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the parsing of XML DB Authorization headers. The issue results from the lack of proper validation of user-supplied data, which can result in an integer underflow before writing to memory. An attacker can leverage this vulnerability to execute code in the context of the service account.
-
-Additional Details
-
-Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspudec2026.html
-
-Disclosure Timeline
-
-2026-10-28 - Vulnerability reported to vendor
-
-2026-12-15 - Coordinated public release of advisory
-
-2026-12-15 - Advisory Updated
-
-Credit
-
-Taisic Yun (@taisic_) of Theori, with Xint
-
 ### [Outrunning AI-Enabled Attacks: Closing the Speed Gap in Patching and Incident Response](https://www.sophos.com/en-us/blog/outrunning-ai-enabled-attacks-closing-the-speed-gap-in-patching-and-incident-response)
 2026-12-15 · Sophos Blogs · Sophos
 Evidence: first-party · single source · full text
@@ -24001,28 +23387,6 @@ The current post-quantum conversation gives security leaders a clear reason to b
 
 For a security director being asked where the organization stands today, useful answers can already come from the scans teams are running: which services still rely on quantum-vulnerable key exchange or public-key cryptography, where post-quantum capability exists, which systems should be assessed first, and whether that picture is improving as migration work progresses.
 
-### [ZDI-26-1267: 7-Zip CAB LZX Decoder Uninitialized Memory Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1267/)
-2026-12-11 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of CAB files. The issue results from the lack of proper initialization of memory prior to accessing it. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Fixed in 7-Zip 26.06https://github.com/ip7z/7zip/commit/d3296e39e1f1f92c7b41c0c3848e65640428d42d
-
-Disclosure Timeline
-
-2026-10-29 - Vulnerability reported to vendor
-
-2026-12-11 - Coordinated public release of advisory
-
 ### [Microsoft Releases Update to Address CVE-2026-105519](https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/)
 2026-12-11 · Talos Intelligence · Cisco Security
 Evidence: first-party · 36 sources · full text
@@ -25837,6 +25201,10 @@ Evidence: aggregator · 36 sources · no text
 2026-12-10 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · 36 sources · no text
 
+### [Windows 11 KB5143579 Emergency Update Fixes IIS Access Bypass, Flags Autodesk Sync Issue](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcTUzUS1BMHJJYkhEOGM0aHJlQXFuQWZZYTZEamN5YTl3M3oxVEwwZS05bE0yRF9seG9ESmVGLVZySWZxQ3BfZkpMXzFKTEhkX1V5azgzbU9hWWRET1djMl9WN0d4NElNSy1OMDRHcUFFQzBiWXN6eGNaaXh5TF9wR0RzUEU2NGY4b0Q3SDFwaUROQ0NVMnNzSHo2aFUyeU5XQ2ZiZ21CNEV1bWFnOEVRdzY4WFhNRXhNMXIwWWZvSmNIRVk?oc=5)
+2026-12-10 · Google News: Kudelski Security · Kudelski Security
+Evidence: aggregator · aggregator only · no text
+
 ### [Testing ubiquitous binary formats, Part 1: zlib(s)](https://projectzero.google/2026/12/ubiquitous-binary-zlib.html)
 2026-12-10 · Google Project Zero
 Evidence: first-party · single source · full text
@@ -26111,546 +25479,6 @@ Figure 2. Cato IPS blocks matching requests at the PoP when policy is set to Blo
 
 The post Cato CTRL Insights: NemesIIS exploitation attempts in the wild target IIS web servers appeared first on Cato Networks.
 
-### [ZDI-26-1266: MariaDB CONNECT Storage Engine Stack-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1266/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MariaDB
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of MariaDB. Authentication is required to exploit this vulnerability.
-
-The specific flaw exists within the processing of SQL queries. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a fixed-length stack-based buffer. An attacker can leverage this vulnerability to execute code in the context of the service account.
-
-Additional Details
-
-MariaDB has issued an update to correct this vulnerability. More details can be found at: https://github.com/MariaDB/server/commit/0c8cfc362063b8cff16001e6e77b5ed06c16f4dd
-
-Disclosure Timeline
-
-2026-07-16 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
-### [ZDI-26-1265: (Pwn2Own) Philips Hue Bridge Pro Race Condition Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1265/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability
-
-Vulnerability Details
-
-This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability.
-
-The specific flaw exists within the AMLTEE kernel module. The issue results from the lack of proper locking when performing operations on an object. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root on the device.
-
-Additional Details
-
-Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
-
-Disclosure Timeline
-
-2026-11-06 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
-2026-12-10 - Advisory Updated
-
-Credit
-
-Hank Chen (@Hank0438) of InnoEdge Labs
-
-### [ZDI-26-1264: (Pwn2Own) Philips Hue Bridge Pro Improper Handling of Exceptional Conditions Denial-of-Service Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1264/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro
-
-Vulnerability Details
-
-This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.
-
-The specific flaw exists within the handling of firmware uploads. The issue results from the lack of proper handling of error conditions. An attacker can leverage this in conjunction with other vulnerabilities to create a denial-of-service condition on the system.
-
-Additional Details
-
-Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
-
-Disclosure Timeline
-
-2026-11-06 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
-2026-12-10 - Advisory Updated
-
-Credit
-
-ByungYoung Yi (@yibarrack), and KeunHo Kim (@gn0sis__) of Out of Bounds (@oobs_io)
-
-### [ZDI-26-1263: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher Link Following Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1263/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability
-
-Vulnerability Details
-
-This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability.
-
-The specific flaw exists within the Zigbee Firmware Fetcher. By creating a symbolic link, an attacker can abuse the service to overwrite arbitrary files. An attacker can leverage this in conjunction with other vulnerabilities to escalate privileges and execute arbitrary code in the context of root on the device.
-
-Additional Details
-
-Fixed in version 6.7.2071656000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
-
-Disclosure Timeline
-
-2026-11-06 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
-2026-12-10 - Advisory Updated
-
-Credit
-
-Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC
-
-### [ZDI-26-1262: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher External Control of File Path Arbitrary File Deletion Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1262/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability
-
-Vulnerability Details
-
-This vulnerability allows local attackers to delete arbitrary files on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability.
-
-The specific flaw exists within the Zigbee Firmware Fetcher. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of root.
-
-Additional Details
-
-Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
-
-Disclosure Timeline
-
-2026-11-06 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
-2026-12-10 - Advisory Updated
-
-Credit
-
-Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC
-
-### [ZDI-26-1261: (Pwn2Own) Philips Hue Bridge Pro 050_load_container_image Unchecked Return Value Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1261/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro
-
-Vulnerability Details
-
-This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.
-
-The specific flaw exists within the 050_load_container_image boot script. The issue results from the lack of proper handling of error conditions. An attacker can leverage this in conjunction with other vulnerabilities to execute code in the context of root within the application container.
-
-Additional Details
-
-Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
-
-Disclosure Timeline
-
-2026-11-06 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
-2026-12-10 - Advisory Updated
-
-Credit
-
-Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC
-
-### [ZDI-26-1260: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Incorrect Behaviour Order Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1260/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Signify Philips Hue Bridge Pro
-
-Vulnerability Details
-
-This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Signify Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.
-
-The specific flaw exists within the handling of firmware uploads. The issue results from incorrect implementation of a protection mechanism. An attacker can leverage this in conjunction with other vulnerabilities to execute code in the context of root within the application container.
-
-Additional Details
-
-Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
-
-Disclosure Timeline
-
-2026-11-06 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
-2026-12-10 - Advisory Updated
-
-Credit
-
-Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC
-
-### [ZDI-26-1259: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Race Condition Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1259/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro
-
-Vulnerability Details
-
-This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the handling of firmware uploads. The issue results from the lack of proper locking when performing operations on an object. An attacker can leverage this in conjunction with other vulnerabilities to bypass authentication on the system.
-
-Additional Details
-
-Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
-
-Disclosure Timeline
-
-2026-11-06 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
-2026-12-10 - Advisory Updated
-
-Credit
-
-Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC
-
-### [ZDI-26-1258: (Pwn2Own) Philips Hue Bridge Pro updated Race Condition Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1258/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro
-
-Vulnerability Details
-
-This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the handling of firmware uploads. The issue results from the lack of proper locking when performing operations on an object. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of root.
-
-Additional Details
-
-Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
-
-Disclosure Timeline
-
-2026-11-06 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
-2026-12-10 - Advisory Updated
-
-Credit
-
-Joohyun Park (@cdor1) of Xint (@xint_official)
-
-### [ZDI-26-1257: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Reliance on Untrusted Inputs Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1257/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro
-
-Vulnerability Details
-
-This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the handling of firmware uploads. The issue results from using an attacker controlled value for a security decision. An attacker can leverage this in conjunction with other vulnerabilities to bypass authentication on the system.
-
-Additional Details
-
-Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
-
-Disclosure Timeline
-
-2026-11-06 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
-2026-12-10 - Advisory Updated
-
-Credit
-
-Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC
-
-### [ZDI-26-1256: Philips Hue Bridge Pro Stack-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1256/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro
-
-Vulnerability Details
-
-This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.
-
-The specific flaw exists within the HTTP service, which listens on TCP port 443 by default. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a fixed-length stack-based buffer. An attacker can leverage this vulnerability to execute code in the context of root.
-
-Additional Details
-
-Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
-
-Disclosure Timeline
-
-2026-08-12 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
-2026-12-10 - Advisory Updated
-
-Credit
-
-Connor Ford @ByteInsight of TrendAI Zero Day Initiative
-
-### [ZDI-26-1255: Philips Hue Bridge Pro NULL Pointer Dereference Denial-of-Service Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1255/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro
-
-Vulnerability Details
-
-This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the HTTP service, which listens on TCP port 443 by default. The issue results from dereferencing a null pointer. An attacker can leverage this vulnerability to create a denial-of-service condition on the system.
-
-Additional Details
-
-Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
-
-Disclosure Timeline
-
-2026-08-25 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
-2026-12-10 - Advisory Updated
-
-Credit
-
-Connor Ford @ByteInsight of TrendAI Zero Day Initiative
-
-### [ZDI-26-1254: (Pwn2Own) Philips Hue Bridge HomeKit Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1254/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge
-
-Vulnerability Details
-
-This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the HomeKit Authentication service, which listens on TCP port 8080 by default. When handling pairing requests, the service does not properly enforce the expected order of authentication messages. An attacker can leverage this vulnerability to bypass authentication on the system.
-
-Additional Details
-
-Fixed in version 6.6.1978753000https://www.philips-hue.com/en-us/support/release-notes/bridge
-
-Disclosure Timeline
-
-2026-07-28 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
-### [ZDI-26-1253: (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol Out-of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1253/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge
-
-Vulnerability Details
-
-This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the HomeKit Accessory Protocol service, which listens on TCP port 8080 by default. When parsing HTTP requests, the process does not properly validate user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the device.
-
-Additional Details
-
-Fixed in version 6.6.1978753000https://www.philips-hue.com/en-us/support/release-notes/bridge
-
-Disclosure Timeline
-
-2026-07-28 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
-2026-12-10 - Advisory Updated
-
-Credit
-
-Sang Nguyen Thien (@gnas0x0018) and mistsu of Team ANHTUD
-
-### [ZDI-26-1252: (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol http_parser_update Integer Overflow Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1252/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge
-
-Vulnerability Details
-
-This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the HomeKit Accessory Protocol service, which listens on TCP port 8080 by default. When parsing HTTP requests, the process does not properly validate user-supplied data, which can result in an integer overflow before allocating a buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the device.
-
-Additional Details
-
-Fixed in version 6.6.1978753000https://www.philips-hue.com/en-us/support/release-notes/bridge
-
-Disclosure Timeline
-
-2026-07-28 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
-2026-12-10 - Advisory Updated
-
-Credit
-
-Sang Nguyen Thien (@gnas0x0018) and mistsu of Team ANHTUD
-
-### [ZDI-26-1251: e2fsprogs tune2fs EXT4 File System Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1251/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of e2fsprogs
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of e2fsprogs. User interaction is required to exploit this vulnerability in that the target must open a malicious file.
-
-The specific flaw exists within the parsing of EA inodes. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-e2fsprogs has issued an update to correct this vulnerability. More details can be found at: https://github.com/tytso/e2fsprogs/commit/70f15ba5df0fd033e2c01b822282c52b494ff732
-
-Disclosure Timeline
-
-2026-08-12 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
-### [ZDI-26-1250: Arista NG Firewall upload Command Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1250/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Arista NG Firewall
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Arista NG Firewall. Authentication is required to exploit this vulnerability.
-
-The specific flaw exists within the upload endpoint. The issue results from the lack of proper validation of user-supplied data before using it to execute a system call. An attacker can leverage this vulnerability to execute code in the context of root.
-
-Additional Details
-
-Arista has issued an update to correct this vulnerability. More details can be found at: https://www.arista.com/en/support/advisories-notices/security-advisory/25285-security-advisory-0238
-
-Disclosure Timeline
-
-2026-03-20 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
-### [ZDI-26-1249: Adobe Acrobat Reader DC JBIG2 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1249/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of JBIG2 files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated object. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-08-25 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
-### [ZDI-26-1248: Adobe Acrobat Reader DC JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1248/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of JPEG2000 images. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated object. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-09-28 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
-### [ZDI-26-1247: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1247/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of embedded fonts. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-09-28 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
-### [ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1246/)
-2026-12-10 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the handling of Annotation objects. The issue results from the lack of validating the existence of an object prior to performing operations on the object. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-09-28 - Vulnerability reported to vendor
-
-2026-12-10 - Coordinated public release of advisory
-
 ### [CVE-2026-142748: Pre-Authentication Remote Code Execution in IIS and ASP.NET Framework](https://www.zscaler.com/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net)
 2026-12-10 · Zscaler ThreatLabz · Zscaler
 Evidence: first-party · 36 sources · full text
@@ -26870,7 +25698,7 @@ N2K CyberWire helps you reach the industry’s most influential leaders and oper
 The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
 
 ### [Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed](https://blog.cloudflare.com/new-security-audit-skill/)
-2026-12-09 · Cloudflare Blog · Cloudflare
+2026-12-09 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > We see AI-driven exploitation in our own bug bounty reports, and we know we’re not the only ones
@@ -27894,512 +26722,6 @@ Searchlight Cyber: NemesIIS: Pre-Authentication Remote Code Execution in Microso
 Searchlight Cyber: NemesIIS: The Path to RCE in Microsoft IIS
 
 Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.
-
-### [ZDI-26-1245: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1245/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the handling of Annotation objects. The issue results from the lack of validating the existence of an object prior to performing operations on the object. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-09-28 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1244: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1244/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the handling of Annotation objects. The issue results from the lack of validating the existence of an object prior to performing operations on the object. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-09-28 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1243: Adobe Acrobat Reader DC AGM Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1243/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the handling of PDF files. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-09-28 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1242: Adobe Acrobat Reader DC PDF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1242/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of PDF files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-09-28 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1241: Adobe Acrobat Reader DC PDF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1241/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the handling of PDF files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-10-02 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1240: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1240/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the handling of Annotation objects. The issue results from the lack of validating the existence of an object prior to performing operations on the object. An attacker can leverage this vulnerability to execute arbitrary code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-10-23 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1239: Adobe Acrobat Reader DC MakeAccessible Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1239/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the handling of page objects. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-10-23 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1238: Adobe Acrobat Reader DC MakeAccessible Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1238/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the handling of page objects. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-10-23 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1237: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1237/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of JPEG2000 files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-10-28 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1236: Adobe Acrobat Reader DC AGM Matrix Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1236/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the handling of Matrix transformation arrays. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-10-28 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1235: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1235/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of embedded fonts. The issue results from the lack of proper validation of user-supplied data, which can result in a read before the start of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-10-28 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1234: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1234/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of embedded fonts. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-10-28 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1233: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1233/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of embedded fonts. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-10-29 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1232: Adobe Acrobat Reader DC JPEG Image Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1232/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of JPEG images. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-10-29 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1231: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1231/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of JPEG2000 files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-10-29 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1230: Adobe Acrobat Reader DC ACE Color Profile Handling Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1230/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the handling of color profiles. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-10-29 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1229: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1229/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of JPEG2000 files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-10-29 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1228: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1228/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of embedded fonts. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-10-29 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1227: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1227/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of embedded fonts. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this vulnerability to execute arbitrary code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-10-29 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1226: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1226/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of embedded fonts. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-10-29 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1225: Adobe Acrobat Reader DC Font Parsing Use-After-Free Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1225/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of embedded fonts. The issue results from the lack of validating the existence of an object prior to performing operations on the object. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-10-29 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1224: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1224/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of embedded fonts. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
-
-Additional Details
-
-Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-
-Disclosure Timeline
-
-2026-10-29 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
-
-### [ZDI-26-1223: Allegra importFile External XML Entity Processing Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1223/)
-2026-12-09 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Allegra
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of Allegra. Authentication is required to exploit this vulnerability.
-
-The specific flaw exists within the implementation of the importFile method. Due to the improper restriction of XML External Entity (XXE) references, a crafted document specifying a URI causes the XML parser to access the URI and embed the contents back into the XML document for further processing. An attacker can leverage this vulnerability to disclose information in the context of the service account.
-
-Additional Details
-
-Allegra has issued an update to correct this vulnerability. More details can be found at: https://alltena.com/en/resources/release-notes/release-notes-for-release-9-1-0/
-
-Disclosure Timeline
-
-2026-10-28 - Vulnerability reported to vendor
-
-2026-12-09 - Coordinated public release of advisory
 
 ### [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
 2026-12-09 · Krebs on Security
@@ -35715,368 +34037,6 @@ Tenable plugins for Microsoft December 2026 Patch Tuesday Security Updates
 2026-12-08 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · aggregator only · no text
 
-### [ZDI-26-1222: Microsoft Windows Remote Desktop Connection Client Uninitialized Memory Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1222/)
-2026-12-08 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Microsoft Windows
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must connect to a malicious server.
-
-The specific flaw exists within the Remote Desktop Connection client. The issue results from the lack of proper initialization of memory prior to accessing it. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
-
-Additional Details
-
-Microsoft has issued an update to correct this vulnerability. More details can be found at: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135317
-
-Disclosure Timeline
-
-2026-09-04 - Vulnerability reported to vendor
-
-2026-12-08 - Coordinated public release of advisory
-
-2026-12-08 - Advisory Updated
-
-Credit
-
-Kyeongmin Kim (@hareh4ru) of KAIST Hacking Lab
-
-### [ZDI-26-1221: Microsoft Windows EMF File Parsing NTLM Response Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1221/)
-2026-12-08 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of EMF image data. The issue results from incorrect implementation of a protection mechanism. An attacker can leverage this vulnerability to disclose NTLM responses in the context of the current user.
-
-Additional Details
-
-Microsoft has issued an update to correct this vulnerability. More details can be found at: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121680
-
-Disclosure Timeline
-
-2026-08-04 - Vulnerability reported to vendor
-
-2026-12-08 - Coordinated public release of advisory
-
-2026-12-08 - Advisory Updated
-
-Credit
-
-Alex Williams from Pellera Technologies
-
-### [ZDI-26-1220: Microsoft Windows EMF File Parsing NTLM Response Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1220/)
-2026-12-08 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of EMF image data. The issue results from incorrect implementation of a protection mechanism. An attacker can leverage this vulnerability to disclose NTLM responses in the context of the current user.
-
-Additional Details
-
-Microsoft has issued an update to correct this vulnerability. More details can be found at: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121680
-
-Disclosure Timeline
-
-2026-08-04 - Vulnerability reported to vendor
-
-2026-12-08 - Coordinated public release of advisory
-
-2026-12-08 - Advisory Updated
-
-Credit
-
-Alex Williams from Pellera Technologies
-
-### [ZDI-26-1219: Academy Software Foundation MaterialX CgltfLoader Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1219/)
-2026-12-08 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of GLTF data. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Academy Software Foundation has issued an update to correct this vulnerability. More details can be found at: https://github.com/AcademySoftwareFoundation/MaterialX/pull/2946/changes/84ed6997420cf1ac1bea3cb7a6b69911803173ad
-
-Disclosure Timeline
-
-2026-04-08 - Vulnerability reported to vendor
-
-2026-12-08 - Coordinated public release of advisory
-
-2026-12-08 - Advisory Updated
-
-Credit
-
-David Bors (@davidxbors), Catalin Iovita (@cataliniovita)
-
-### [ZDI-26-1218: (0Day) DLR-RM Stable Baselines3 BaseModel Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1218/)
-2026-12-08 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the BaseModel.load method. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user.
-
-Additional Details
-
-06/18/26 - ZDI submitted the report to the vendor06/19/26 - the vendor acknowledged the receipt of the report10/19/26 - ZDI asked for updates11/04/26 - ZDI asked for updates11/04/26 - the vendor communicated that the reported behavior was not a vulnerability11/19/26 - ZDI provided additional technical evidence11/23/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory
-
--- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
-
-Disclosure Timeline
-
-2026-06-18 - Vulnerability reported to vendor
-
-2026-12-08 - Coordinated public release of advisory
-
-### [ZDI-26-1217: (0Day) DLR-RM Stable Baselines3 load_from_pkl Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1217/)
-2026-12-08 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the load_from_pkl function. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user.
-
-Additional Details
-
-06/18/26 - ZDI submitted the report to the vendor06/19/26 - the vendor acknowledged the receipt of the report10/19/26 - ZDI asked for updates11/04/26 - ZDI asked for updates11/04/26 - the vendor communicated that the reported behavior was not a vulnerability11/19/26 - ZDI provided additional technical evidence11/23/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory
-
--- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
-
-Disclosure Timeline
-
-2026-06-18 - Vulnerability reported to vendor
-
-2026-12-08 - Coordinated public release of advisory
-
-### [ZDI-26-1216: (0Day) DLR-RM Stable Baselines3 VecNormalize Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1216/)
-2026-12-08 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the VecNormalize.load method. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user.
-
-Additional Details
-
-06/18/26 - ZDI submitted the report to the vendor06/19/26 - the vendor acknowledged the receipt of the report10/19/26 - ZDI asked for updates11/04/26 - ZDI asked for updates11/04/26 - the vendor communicated that the reported behavior was not a vulnerability11/19/26 - ZDI provided additional technical evidence11/23/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory
-
--- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
-
-Disclosure Timeline
-
-2026-06-18 - Vulnerability reported to vendor
-
-2026-12-08 - Coordinated public release of advisory
-
-### [ZDI-26-1215: (0Day) DLR-RM Stable Baselines3 json_to_data Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1215/)
-2026-12-08 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the json_to_data function. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user.
-
-Additional Details
-
-06/18/26 - ZDI submitted the report to the vendor06/19/26 - the vendor acknowledged the receipt of the report10/19/26 - ZDI asked for updates11/04/26 - ZDI asked for updates11/04/26 - the vendor communicated that the reported behavior was not a vulnerability11/19/26 - ZDI provided additional technical evidence11/23/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory
-
--- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
-
-Disclosure Timeline
-
-2026-06-18 - Vulnerability reported to vendor
-
-2026-12-08 - Coordinated public release of advisory
-
-### [ZDI-26-1214: (0Day) Microsoft Windows LNK File Handling NTLM Response Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1214/)
-2026-12-08 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the handling of LNK files. The issue results from the failure to apply a protection mechanism. An attacker can leverage this vulnerability to disclose NTLM responses in the context of the current user.
-
-Additional Details
-
-09/03/26 - ZDI reported the vulnerability to the vendor06/24/26 - the vendor acknowledged the receipt of the report11/16/26 - the vendor communicated that the issue did not meet the bar for immediate servicing11/20/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory
-
--- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
-
-Disclosure Timeline
-
-2026-09-03 - Vulnerability reported to vendor
-
-2026-12-08 - Coordinated public release of advisory
-
-2026-12-08 - Advisory Updated
-
-Credit
-
-Len Sadowski (lytnc) and Oğuz Bektaş (_ozb_)
-
-### [ZDI-26-1213: (0Day) Microsoft Qlib Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1213/)
-2026-12-08 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the Serializable class. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user.
-
-Additional Details
-
-07/17/26 - ZDI reported the vulnerability to the vendor07/22/26 - the vendor acknowledged the receipt of the report07/24/26 - the vendor communicated that the issue did not meet the bar for immediate servicing11/20/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory
-
--- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
-
-Disclosure Timeline
-
-2026-07-17 - Vulnerability reported to vendor
-
-2026-12-08 - Coordinated public release of advisory
-
-### [ZDI-26-1212: (0Day) Microsoft Qlib qrun Template Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1212/)
-2026-12-08 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the qrun command-line interface. The issue results from the lack of proper validation of a user-supplied string before processing it with the template engine. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-07/17/26 - ZDI reported the vulnerability to the vendor07/17/26 - the vendor communicated that the reported issue was not a security vulnerability10/29/26 - ZDI disagreed with the vendor’s assessment and provided more evidence11/20/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory
-
--- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
-
-Disclosure Timeline
-
-2026-07-17 - Vulnerability reported to vendor
-
-2026-12-08 - Coordinated public release of advisory
-
-### [ZDI-26-1211: (0Day) Microsoft Qlib Expression Parser Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1211/)
-2026-12-08 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the handling of data expressions. The issue results from the lack of proper validation of a user-supplied string before using it to execute Python code. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-07/17/26 – ZDI reported the vulnerability to the vendor07/17/26 – the vendor communicated that the reported issue was not a security vulnerability10/29/26 – ZDI disagreed with the vendor’s assessment and provided more evidence11/20/26 – ZDI notified the vendor of the intention to publish the case as a 0-day advisory
-
--- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
-
-Disclosure Timeline
-
-2026-07-17 - Vulnerability reported to vendor
-
-2026-12-08 - Coordinated public release of advisory
-
-### [ZDI-26-1210: (0Day) Microsoft WinDbg Untrusted Pointer Dereference Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1210/)
-2026-12-08 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> An attacker must first obtain the ability to execute high-privileged code on a kernel debugging target machine in order to exploit this vulnerability
-
-Vulnerability Details
-
-This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Microsoft WinDbg. An attacker must first obtain the ability to execute high-privileged code on a kernel debugging target machine in order to exploit this vulnerability.
-
-The specific flaw exists within the debugging engine. The issue results from the lack of proper validation of a user-supplied value prior to dereferencing it as a pointer. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-06/24/26 – ZDI reported the vulnerability to the vendor06/24/26 – the vendor acknowledged the receipt of the report10/13/26 – the vendor communicated that the issue did not meet the bar for immediate servicing11/20/26 – ZDI notified the vendor of the intention to publish the case as a 0-day advisory
-
--- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
-
-Disclosure Timeline
-
-2026-06-23 - Vulnerability reported to vendor
-
-2026-12-08 - Coordinated public release of advisory
-
-### [ZDI-26-1209: VMware ESXi Binding Record Stack-based Buffer Overflow Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1209/)
-2026-12-08 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
-
-Vulnerability Details
-
-This vulnerability allows local attackers to escalate privileges on affected installations of VMware ESXi. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
-
-The specific flaw exists within the parsing of binding records. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a fixed-length stack-based buffer. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of the kernel.
-
-Additional Details
-
-VMware has issued an update to correct this vulnerability. More details can be found at: https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626
-
-Disclosure Timeline
-
-2026-07-07 - Vulnerability reported to vendor
-
-2026-12-08 - Coordinated public release of advisory
-
-2026-12-08 - Advisory Updated
-
-Credit
-
-Gwangun Jung (@pr0ln) of Theori, with Xint Code
-
 ### [Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence](https://www.infosecurity-magazine.com/news/microsoft-exchange-server/)
 2026-12-07 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -36114,704 +34074,6 @@ Both approaches apply the same mitigation and have some known side effects, incl
 Microsoft Exchange Online is not impacted by this vulnerability. Older versions of Exchange Server, such as Exchange 2016 or 2019, are out of support and should be considered permanently vulnerable.
 
 Image credits: Stockinq / Shutterstock.com
-
-### [ZDI-26-1208: MLflow PyTorch pickle_module_info Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1208/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file.
-
-The specific flaw exists within the loading of PyTorch models. The issue results from the lack of proper validation of a user-supplied string before using it to execute Python code. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-https://github.com/mlflow/mlflow/pull/26863Mitigation text:
-
-Loading an MLflow model can run code supplied by the model. Only load models from sources you trust.To refuse models that run their own code, upgrade to MLflow 3.18.0 or later and set MLFLOWALLOWMODELCODEEXECUTION=false in every process that loads models you do not fully trust.With this setting MLflow refuses pickle and cloudpickle models, models logged with a code directory (codepaths), Models From Code, models stored in a directory on the Python path, and all models loaded through mlflow.pyfunc.loadmodel.MLFLOWALLOWPICKLE_DESERIALIZATION=false refuses only pickle models and does not cover this issue.Details:https://mlflow.org/docs/latest/ml/tracking/pickle-free-models/#global-configuration-to-refuse-model-code-execution
-
-Disclosure Timeline
-
-2026-03-30 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-2026-12-07 - Advisory Updated
-
-Credit
-
-Mat Powell of TrendAI Zero Day Initiative
-
-### [ZDI-26-1207: MLflow XGBoost model_class Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1207/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file.
-
-The specific flaw exists within the loading of XGBoost models. The issue results from the lack of proper validation of a user-supplied string before using it to execute Python code. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-https://github.com/mlflow/mlflow/pull/27000Mitigation text:
-
-Loading an MLflow model can run code supplied by the model. Only load models from sources you trust.To refuse models that run their own code, upgrade to MLflow 3.18.0 or later and set MLFLOWALLOWMODELCODEEXECUTION=false in every process that loads models you do not fully trust.With this setting MLflow refuses pickle and cloudpickle models, models logged with a code directory (codepaths), Models From Code, models stored in a directory on the Python path, and all models loaded through mlflow.pyfunc.loadmodel.MLFLOWALLOWPICKLE_DESERIALIZATION=false refuses only pickle models and does not cover this issue.Details: https://mlflow.org/docs/latest/ml/tracking/pickle-free-models/#global-configuration-to-refuse-model-code-execution
-
-Disclosure Timeline
-
-2026-03-30 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-2026-12-07 - Advisory Updated
-
-Credit
-
-Mat Powell of TrendAI Zero Day Initiative
-
-### [ZDI-26-1206: MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1206/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file.
-
-The specific flaw exists within the loading of TensorFlow models. The issue results from the lack of proper validation of a user-supplied string before using it to execute Python code. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-https://github.com/mlflow/mlflow/pull/27000Mitigation text:
-
-Loading an MLflow model can run code supplied by the model. Only load models from sources you trust.To refuse models that run their own code, upgrade to MLflow 3.18.0 or later and set MLFLOWALLOWMODELCODEEXECUTION=false in every process that loads models you do not fully trust.With this setting MLflow refuses pickle and cloudpickle models, models logged with a code directory (codepaths), Models From Code, models stored in a directory on the Python path, and all models loaded through mlflow.pyfunc.loadmodel.MLFLOWALLOWPICKLE_DESERIALIZATION=false refuses only pickle models and does not cover this issue.Details: https://mlflow.org/docs/latest/ml/tracking/pickle-free-models/#global-configuration-to-refuse-model-code-execution
-
-Disclosure Timeline
-
-2026-03-30 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-2026-12-07 - Advisory Updated
-
-Credit
-
-Mat Powell of TrendAI Zero Day Initiative
-
-### [ZDI-26-1205: MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1205/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file.
-
-The specific flaw exists within the loading of TensorFlow models. The issue results from the lack of proper validation of a user-supplied string before using it to execute Python code. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-https://github.com/mlflow/mlflow/pull/27000Mitigation text:
-
-Loading an MLflow model can run code supplied by the model. Only load models from sources you trust.To refuse models that run their own code, upgrade to MLflow 3.18.0 or later and set MLFLOWALLOWMODELCODEEXECUTION=false in every process that loads models you do not fully trust.With this setting MLflow refuses pickle and cloudpickle models, models logged with a code directory (codepaths), Models From Code, models stored in a directory on the Python path, and all models loaded through mlflow.pyfunc.loadmodel.MLFLOWALLOWPICKLE_DESERIALIZATION=false refuses only pickle models and does not cover this issue.Details: https://mlflow.org/docs/latest/ml/tracking/pickle-free-models/#global-configuration-to-refuse-model-code-execution
-
-Disclosure Timeline
-
-2026-03-30 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-2026-12-07 - Advisory Updated
-
-Credit
-
-Mat Powell of TrendAI Zero Day Initiative
-
-### [ZDI-26-1204: MLflow Spark _load_spark_connect_model Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1204/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the _load_spark_connect_model function. The issue results from the lack of proper validation of a user-supplied string before using it to dynamically import and instantiate a Python class. An attacker can leverage this vulnerability to execute code in the context of the current user.
-
-Additional Details
-
-https://github.com/mlflow/mlflow/pull/27000
-
-Mitigation text:
-
-Loading an MLflow model can run code supplied by the model. Only load models from sources you trust.To refuse models that run their own code, upgrade to MLflow 3.18.0 or later and set MLFLOWALLOWMODELCODEEXECUTION=false in every process that loads models you do not fully trust.With this setting MLflow refuses pickle and cloudpickle models, models logged with a code directory (codepaths), Models From Code, models stored in a directory on the Python path, and all models loaded through mlflow.pyfunc.loadmodel.MLFLOWALLOWPICKLE_DESERIALIZATION=false refuses only pickle models and does not cover this issue.Details: https://mlflow.org/docs/latest/ml/tracking/pickle-free-models/#global-configuration-to-refuse-model-code-execution
-
-Disclosure Timeline
-
-2026-04-15 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-### [ZDI-26-1203: MLflow PyFunc _load_context_model_and_signature Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1203/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the _load_context_model_and_signature function. The issue results from the lack of proper validation of a user-supplied string before using it to execute Python code. An attacker can leverage this vulnerability to execute code in the context of the current user.
-
-Additional Details
-
-https://github.com/mlflow/mlflow/pull/27000Mitigation text:
-
-Loading an MLflow model can run code supplied by the model. Only load models from sources you trust.To refuse models that run their own code, upgrade to MLflow 3.18.0 or later and set MLFLOWALLOWMODELCODEEXECUTION=false in every process that loads models you do not fully trust.With this setting MLflow refuses pickle and cloudpickle models, models logged with a code directory (codepaths), Models From Code, models stored in a directory on the Python path, and all models loaded through mlflow.pyfunc.loadmodel.MLFLOWALLOWPICKLE_DESERIALIZATION=false refuses only pickle models and does not cover this issue.Details: https://mlflow.org/docs/latest/ml/tracking/pickle-free-models/#global-configuration-to-refuse-model-code-execution
-
-Disclosure Timeline
-
-2026-04-15 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-2026-12-07 - Advisory Updated
-
-Credit
-
-Mat Powell of TrendAI Zero Day Initiative
-
-### [ZDI-26-1202: MLflow LlamaIndex load_model Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1202/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the loading of LlamaIndex models. The issue results from the lack of proper validation of a user-supplied string before using it to execute Python code. An attacker can leverage this vulnerability to execute code in the context of the current user.
-
-Additional Details
-
-https://github.com/mlflow/mlflow/pull/27231Mitigation text:
-
-Loading an MLflow model can run code supplied by the model. Only load models from sources you trust.To refuse models that run their own code, upgrade to MLflow 3.18.0 or later and set MLFLOWALLOWMODELCODEEXECUTION=false in every process that loads models you do not fully trust.With this setting MLflow refuses pickle and cloudpickle models, models logged with a code directory (codepaths), Models From Code, models stored in a directory on the Python path, and all models loaded through mlflow.pyfunc.loadmodel.MLFLOWALLOWPICKLE_DESERIALIZATION=false refuses only pickle models and does not cover this issue.Details: https://mlflow.org/docs/latest/ml/tracking/pickle-free-models/#global-configuration-to-refuse-model-code-execution
-
-Disclosure Timeline
-
-2026-04-15 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-### [ZDI-26-1201: MLflow PyFunc Model loader_module Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1201/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file.
-
-The specific flaw exists within the parsing of configuration files. The issue results from the lack of proper validation of a user-supplied string before using it to execute Python code. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-https://github.com/mlflow/mlflow/pull/27000
-
-Mitigation text:
-
-Loading an MLflow model can run code supplied by the model. Only load models from sources you trust.To refuse models that run their own code, upgrade to MLflow 3.18.0 or later and set MLFLOWALLOWMODELCODEEXECUTION=false in every process that loads models you do not fully trust.With this setting MLflow refuses pickle and cloudpickle models, models logged with a code directory (codepaths), Models From Code, models stored in a directory on the Python path, and all models loaded through mlflow.pyfunc.loadmodel.MLFLOWALLOWPICKLE_DESERIALIZATION=false refuses only pickle models and does not cover this issue.Details: https://mlflow.org/docs/latest/ml/tracking/pickle-free-models/#global-configuration-to-refuse-model-code-execution
-
-Disclosure Timeline
-
-2026-03-25 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-### [ZDI-26-1200: InfiniFlow RAGFlow Sandbox Executor Manager Missing Authentication Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1200/)
-2026-12-07 · ZDI Published Advisories · Bitdefender
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the sandbox executor manager service. The issue results from the lack of authentication prior to allowing access to functionality. An attacker can leverage this vulnerability to execute code in the context of the service account.
-
-Additional Details
-
-RAGFlow has issued an update to correct this vulnerability. More details can be found at: https://github.com/infiniflow/ragflow/pull/18703
-
-Disclosure Timeline
-
-2026-06-26 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-2026-12-07 - Advisory Updated
-
-Credit
-
-Taha Siddiqi (@_atomiz_) of TrendAI Research
-
-### [ZDI-26-1199: InfiniFlow RAGFlow StringTransform Server-Side Template Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1199/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow. Authentication is required to exploit this vulnerability.
-
-The specific flaw exists within the implementation of the StringTransform node. The issue results from the lack of proper validation of a user-supplied string before processing it with the template engine. An attacker can leverage this vulnerability to execute code in the context of root.
-
-Additional Details
-
-https://github.com/infiniflow/ragflow/security/advisories/GHSA-vvwj-fvwh-4whxhttps://github.com/infiniflow/ragflow/security/advisories/GHSA-wpg4-h5g2-jxm6
-
-Disclosure Timeline
-
-2026-06-26 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-2026-12-07 - Advisory Updated
-
-Credit
-
-Taha Siddiqi (@_atomiz_) of TrendAI Research
-
-### [ZDI-26-1198: NVIDIA NVTabular Workflow Unsafe Reflection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1198/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA NVTabular
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA NVTabular. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the handling of workflows. The issue results from the use of external input for selecting a module to execute. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-NVIDIA has issued an update to correct this vulnerability. More details can be found at: https://github.com/NVIDIA/product-security/blob/main/2026/5932/5932.md
-
-Disclosure Timeline
-
-2026-05-22 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-2026-12-07 - Advisory Updated
-
-Credit
-
-Javohir Abduxalilov (JavaSec.uz)
-
-### [ZDI-26-1197: Octopus Deploy ValidateCredentials Server-Side Request Forgery Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1197/)
-2026-12-07 · ZDI Published Advisories · Anthropic
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Octopus Deploy
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of Octopus Deploy. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the ValidateCredentials method. The issue results from the lack of proper validation of a URI prior to accessing resources. An attacker can leverage this vulnerability to disclose information in the context of the service account.
-
-Additional Details
-
-Octopus has issued an update to correct this vulnerability. More details can be found at: https://advisories.octopus.com/post/2026/sa2026-31/
-
-Disclosure Timeline
-
-2026-11-07 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-### [ZDI-26-1196: Netdata Agent ebpf.plugin Untrusted Search Path Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1196/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
-
-Vulnerability Details
-
-This vulnerability allows local attackers to escalate privileges on affected installations of Netdata Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
-
-The specific flaw exists within the handling of environment variables. The product executes a program from an unsecured location. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root.
-
-Additional Details
-
-Netdata has issued an update to correct this vulnerability. More details can be found at: https://github.com/netdata/netdata/pull/24412
-
-Disclosure Timeline
-
-2026-07-21 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-### [ZDI-26-1195: LangGenius Dify Sandbox Service Hard-Coded Credentials Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1195/)
-2026-12-07 · ZDI Published Advisories · Bitdefender
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of LangGenius Dify
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of LangGenius Dify. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the configuration of the sandbox service. The issue results from the use of hard-coded credentials. An attacker can leverage this in conjunction with other vulnerabilities to execute code in the context of the service account.
-
-Additional Details
-
-LangGenius has issued an update to correct this vulnerability. More details can be found at: https://nvd.nist.gov/vuln/detail/cve-2026-123135
-
-Disclosure Timeline
-
-2026-08-07 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-2026-12-07 - Advisory Updated
-
-Credit
-
-Taha Siddiqi (@_atomiz_) of TrendAI Research
-
-### [ZDI-26-1194: Netdata Agent cgroup-network Untrusted Search Path Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1194/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
-
-Vulnerability Details
-
-This vulnerability allows local attackers to escalate privileges on affected installations of Netdata Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
-
-The specific flaw exists within the handling of environment variables. The product executes a program from an unsecured location. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root.
-
-Additional Details
-
-Netdata has issued an update to correct this vulnerability. More details can be found at: https://github.com/netdata/netdata/pull/23170
-
-Disclosure Timeline
-
-2026-07-21 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-### [ZDI-26-1193: Netdata Agent ndsudo Command Directory Traversal Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1193/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
-
-Vulnerability Details
-
-This vulnerability allows local attackers to escalate privileges on affected installations of Netdata Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
-
-The specific flaw exists within the handling of socket file paths. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root.
-
-Additional Details
-
-Netdata has issued an update to correct this vulnerability. More details can be found at: https://github.com/netdata/netdata/pull/22745
-
-Disclosure Timeline
-
-2026-01-22 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-### [ZDI-26-1192: (Pwn2Own) Music Assistant Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1192/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Music Assistant
-
-Vulnerability Details
-
-This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Music Assistant. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the setup endpoint. The issue results from the lack of authentication prior to allowing access to functionality. An attacker can leverage this vulnerability to bypass authentication on the system.
-
-Additional Details
-
-Music Assistant has issued an update to correct this vulnerability. More details can be found at: https://github.com/music-assistant/server/security/advisories/GHSA-xm5w-6jpx-52c9
-
-Disclosure Timeline
-
-2026-11-02 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-### [ZDI-26-1191: Netdata Agent go.d.plugin Inclusion of Functionality from Untrusted Control Sphere Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1191/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
-
-Vulnerability Details
-
-This vulnerability allows local attackers to escalate privileges on affected installations of Netdata Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
-
-The specific flaw exists within the go.d.plugin executable. The issue results from the inclusion of a resource from an untrusted control sphere. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root.
-
-Additional Details
-
-https://github.com/netdata/netdata/pull/23879, https://github.com/netdata/netdata/pull/24496
-
-Disclosure Timeline
-
-2026-07-28 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-### [ZDI-26-1190: (Pwn2Own) Music Assistant Plex Provider FFconcat CRLF Injection Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1190/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant
-
-Vulnerability Details
-
-This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant. Authentication is required to exploit this vulnerability.
-
-The specific flaw exists within the handling of responses from Plex servers. The issue results from the lack of proper neutralization of CRLF sequences in a user-supplied string. An attacker can leverage this vulnerability to disclose stored credentials, leading to further compromise.
-
-Additional Details
-
-Music Assistant has issued an update to correct this vulnerability. More details can be found at: https://github.com/music-assistant/server/security/advisories/GHSA-h922-v42f-qq72
-
-Disclosure Timeline
-
-2026-11-02 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-### [ZDI-26-1189: (Pwn2Own) Music Assistant AirPlay CRLF Injection Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1189/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant
-
-Vulnerability Details
-
-This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the AirPlay module. The issue results from the lack of proper validation of a user-supplied string prior to processing it with the AirPlay module. An attacker can leverage this in conjunction with other vulnerabilities to disclose stored credentials, leading to further compromise.
-
-Additional Details
-
-Music Assistant has issued an update to correct this vulnerability. More details can be found at: https://github.com/music-assistant/server/security/advisories/GHSA-5c2c-c9xm-p964
-
-Disclosure Timeline
-
-2026-11-02 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-2026-12-07 - Advisory Updated
-
-Credit
-
-Kyeongmin Kim (@hareh4ru) of KAIST Hacking Lab
-
-### [ZDI-26-1188: (Pwn2Own) Music Assistant imageproxy Server-Side Request Forgery Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1188/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant
-
-Vulnerability Details
-
-This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant. Authentication is required to exploit this vulnerability.
-
-The specific flaw exists within the imageproxy endpoint. The issue results from the lack of proper validation of a URI prior to accessing resources. An attacker can leverage this vulnerability to disclose information in the context of the service account.
-
-Additional Details
-
-Music Assistant has issued an update to correct this vulnerability. More details can be found at: https://github.com/music-assistant/server/security/advisories/GHSA-432c-75rr-fh5q
-
-Disclosure Timeline
-
-2026-11-02 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-2026-12-07 - Advisory Updated
-
-Credit
-
-Yves Bieri (@yves_bieri) of Xint (@xint_official)
-
-### [ZDI-26-1187: Academy Software Foundation MaterialX CgltfLoader Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1187/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of GLTF data. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Academy Software Foundation has issued an update to correct this vulnerability. More details can be found at: https://github.com/AcademySoftwareFoundation/MaterialX/security/advisories/GHSA-qvf4-x3cp-jwhp
-
-Disclosure Timeline
-
-2026-04-14 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-2026-12-07 - Advisory Updated
-
-Credit
-
-Michael DePlante (@izobashi) of TrendAI Zero Day Initiative
-
-### [ZDI-26-1186: Academy Software Foundation MaterialX CgltfLoader Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1186/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of GLTF data. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Academy Software Foundation has issued an update to correct this vulnerability. More details can be found at: https://github.com/AcademySoftwareFoundation/MaterialX/security/advisories/GHSA-wc2g-f5g9-9jpf
-
-Disclosure Timeline
-
-2026-04-14 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-2026-12-07 - Advisory Updated
-
-Credit
-
-Michael DePlante (@izobashi) of TrendAI Zero Day Initiative
-
-### [ZDI-26-1185: Academy Software Foundation MaterialX CgltfLoader Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1185/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of GLTF data. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Academy Software Foundation has issued an update to correct this vulnerability. More details can be found at: https://github.com/AcademySoftwareFoundation/MaterialX/security/advisories/GHSA-h47r-p8xf-mphc
-
-Disclosure Timeline
-
-2026-04-14 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-2026-12-07 - Advisory Updated
-
-Credit
-
-Michael DePlante (@izobashi) of TrendAI Zero Day Initiative
-
-### [ZDI-26-1184: Linux Kernel vmwgfx Dirty Tracking Out-Of-Bounds Write Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1184/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
-
-Vulnerability Details
-
-This vulnerability allows local attackers to escalate privileges on affected installations of Linux Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
-
-The specific flaw exists within the vmwgfx driver. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of the kernel.
-
-Additional Details
-
-Linux has issued an update to correct this vulnerability. More details can be found at: https://github.com/torvalds/linux/commit/c1e6267b9dd3e04f9dc29e500414cc4fc237dec1
-
-Disclosure Timeline
-
-2026-10-21 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-### [ZDI-26-1183: LibreOffice PDF File Parsing Integer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1183/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
-
-The specific flaw exists within the parsing of PNG images within PDF files. The issue results from the lack of proper validation of user-supplied data, which can result in an integer overflow before writing to memory. An attacker can leverage this vulnerability to execute code in the context of the current user.
-
-Additional Details
-
-LibreOffice has issued an update to correct this vulnerability. More details can be found at: https://www.libreoffice.org/security/#cve-2026-84234
-
-Disclosure Timeline
-
-2026-07-09 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-### [ZDI-26-1182: NetBSD Kernel Lua Out-Of-Bounds Write Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1182/)
-2026-12-07 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
-
-Vulnerability Details
-
-This vulnerability allows local attackers to escalate privileges on affected installations of NetBSD Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
-
-The specific flaw exists within the Lua kernel module. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of the kernel.
-
-Additional Details
-
-Fixed in release 11.0 https://gnats.netbsd.org/60375
-
-Disclosure Timeline
-
-2025-06-10 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
 
 ### [Chilling vulnerabilities in the cold chain. (Research Saturday)](https://thecyberwire.com/podcasts/research-saturday/452/notes)
 2026-12-05 · CyberWire Daily
@@ -37205,419 +34467,425 @@ N2K CyberWire helps you reach the industry’s most influential leaders and oper
 
 The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
 
-### [ZDI-26-1181: FreeBSD Kernel AF_UNIX Use-After-Free Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1181/)
-2026-12-03 · ZDI Published Advisories
-Evidence: first-party · single source · excerpt only
 
-> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
-
-This vulnerability allows local attackers to escalate privileges on affected installations of FreeBSD Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8. The following CVEs are assigned: CVE-2026-127759.
-
-### [ZDI-26-1180: FreeBSD Kernel Resource Limit Use-After-Free Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1180/)
-2026-12-03 · ZDI Published Advisories
-Evidence: first-party · single source · excerpt only
-
-> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
-
-This vulnerability allows local attackers to escalate privileges on affected installations of FreeBSD Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-127760.
-
-### [ZDI-26-1179: LibreOffice PDF File Parsing Integer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1179/)
-2026-12-03 · ZDI Published Advisories
-Evidence: first-party · single source · excerpt only
-
-> This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-84234.
-
-### [ZDI-26-1178: LibreOffice HWP File Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1178/)
-2026-12-03 · ZDI Published Advisories
-Evidence: first-party · single source · excerpt only
-
-> Interaction with the HWP converter component included in this product is required to exploit this vulnerability but attack vectors may vary depending on the implementation
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice. Interaction with the HWP converter component included in this product is required to exploit this vulnerability but attack vectors may vary depending on the implementation. The ZDI has assigned a CVSS rating of 2.5. The following CVEs are assigned: CVE-2026-98100.
-
-### [ZDI-26-1177: LibreOffice Configuration2 Insufficient UI Warning Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1177/)
-2026-12-03 · ZDI Published Advisories
-Evidence: first-party · single source · excerpt only
-
-> This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-101352.
-
-### [ZDI-26-1176: LibreOffice Writer NTLM Response Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1176/)
-2026-12-03 · ZDI Published Advisories
-Evidence: first-party · single source · excerpt only
-
-> This vulnerability allows remote attackers to disclose NTLM responses on affected installations of LibreOffice
-
-This vulnerability allows remote attackers to disclose NTLM responses on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-5202.
-
-### [ZDI-26-1175: OpenOffice HyperSQL Incorrect Resource Transfer Arbitrary File Creation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1175/)
-2026-12-03 · ZDI Published Advisories
-Evidence: first-party · single source · excerpt only
-
-> This vulnerability allows remote attackers to create arbitrary files on affected installations of OpenOffice
-
-This vulnerability allows remote attackers to create arbitrary files on affected installations of OpenOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-90625.
-
-### [ZDI-26-1174: LibreOffice HyperSQL Incorrect Resource Transfer Arbitrary File Creation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1174/)
-2026-12-03 · ZDI Published Advisories
-Evidence: first-party · single source · excerpt only
-
-> This vulnerability allows remote attackers to create arbitrary files on affected installations of LibreOffice
-
-This vulnerability allows remote attackers to create arbitrary files on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-101353.
-
-### [ZDI-26-1173: LibreOffice PICT Image Parsing Uninitialized Memory Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1173/)
-2026-12-03 · ZDI Published Advisories
-Evidence: first-party · single source · excerpt only
-
-> This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-101351.
-
-### [ZDI-26-1172: Apple macOS USD Integer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1172/)
-2026-12-03 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Interaction with the USD library is required to exploit this vulnerability but attack vectors may vary depending on the implementation
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. Interaction with the USD library is required to exploit this vulnerability but attack vectors may vary depending on the implementation.
-
-The specific flaw exists within the USD library. The issue results from the lack of proper validation of user-supplied data, which can result in an integer overflow before allocating a buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
-
-Additional Details
-
-Apple has issued an update to correct this vulnerability. More details can be found at: https://support.apple.com/149521
-
-Disclosure Timeline
-
-2026-06-23 - Vulnerability reported to vendor
-
-2026-12-03 - Coordinated public release of advisory
-
-### [ZDI-26-1171: AOMEI Cyber Backup username SQL Injection Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1171/)
-2026-12-03 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to bypass authentication on affected installations of AOMEI Cyber Backup
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to bypass authentication on affected installations of AOMEI Cyber Backup. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the handling of the username parameter provided to the login endpoint. The issue results from the lack of proper validation of a user-supplied string before using it to construct SQL queries. An attacker can leverage this vulnerability to bypass authentication on the system.
-
-Additional Details
-
-AOMEI has issued an update to correct this vulnerability. More details can be found at: https://www.aomeitech.com/company/security/bulletin-acb-1126.html
-
-Disclosure Timeline
-
-2026-09-03 - Vulnerability reported to vendor
-
-2026-12-03 - Coordinated public release of advisory
-
-### [ZDI-26-1170: AOMEI Cyber Backup explorer Directory Traversal Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1170/)
-2026-12-03 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.
-
-The specific flaw exists within the explorer endpoint. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to disclose information in the context of SYSTEM.
-
-Additional Details
-
-AOMEI has issued an update to correct this vulnerability. More details can be found at: https://www.aomeitech.com/company/security/bulletin-acb-1126.html
-
-Disclosure Timeline
-
-2026-09-03 - Vulnerability reported to vendor
-
-2026-12-03 - Coordinated public release of advisory
-
-### [ZDI-26-1169: AOMEI Cyber Backup AOMEIApiGateway Directory Traversal Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1169/)
-2026-12-03 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the AOMEIApiGateway service. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to disclose information in the context of SYSTEM.
-
-Additional Details
-
-AOMEI has issued an update to correct this vulnerability. More details can be found at: https://www.aomeitech.com/company/security/bulletin-acb-1126.html
-
-Disclosure Timeline
-
-2026-02-25 - Vulnerability reported to vendor
-
-2026-12-03 - Coordinated public release of advisory
-
-2026-12-03 - Advisory Updated
-
-Credit
-
-Bobby Gould (@bobbygould5) of Trend Zero Day Initiative
-
-### [ZDI-26-1168: AOMEI Cyber Backup Hardcoded Cryptographic Key Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1168/)
-2026-12-03 · ZDI Published Advisories
-Evidence: first-party · single source · full text
-
-> Vulnerability Details This vulnerability allows remote attackers to escalate privileges on affected installations of AOMEI Cyber Backup
-
-Vulnerability Details
-
-This vulnerability allows remote attackers to escalate privileges on affected installations of AOMEI Cyber Backup. Authentication is required to exploit this vulnerability.
-
-The specific flaw exists within the handling of JWT tokens. The issue results from the use of a hardcoded cryptographic key. An attacker can leverage this vulnerability to escalate privileges to an administrator account.
-
-Additional Details
-
-AOMEI has issued an update to correct this vulnerability. More details can be found at: https://www.aomeitech.com/company/security/bulletin-acb-1126.html
-
-Disclosure Timeline
-
-2026-02-25 - Vulnerability reported to vendor
-
-2026-12-03 - Coordinated public release of advisory
-
-### [Django4shell (CVE 2026 124827) Why GeoDjango Apps Patched In August Still Need An Update](https://snyk.io/blog/django4shell-cve-2026-124827-geodjango-rasterfield/)
-2026-12-02 · Snyk Blog · Snyk
-Evidence: first-party · 4 sources · full text
-
-> Django's advisories cover only its supported release series
-
-On December 2, 2026, the Django project released versions 6.1.4, 6.0.11 and 5.2.20, which fix seven vulnerabilities. The most significant is CVE-2026-124827, which Mohammed Fathy of Robusta Technology Group reported and named Django4shell. It affects applications that use GeoDjango (django.contrib.gis) with a model that has a RasterField. A signed-in user who can submit data to a form exposing that field can make the server write a file to a path they choose, which can lead to remote code execution.
-
-Snyk rates the vulnerability High, with a CVSS 4.0 score of 8.7. Exploitation requires staff-level access, and as of publication we are not aware of reported exploitation.
-
-This is the third fix for the same GeoDjango attack surface. Older Django versions are presumed vulnerable as well, as long as they meet the other conditions, since the vulnerable RasterField behavior is long-standing in the package. If you run GeoDjango with a RasterField, update to 6.1.4, 6.0.11 or 5.2.20 and redeploy.
-
-At a glance
-
-Package
-
-django (PyPI)
-
-Vulnerable versions
-
-5.2 before 5.2.20, 6.0 before 6.0.11, 6.1 before 6.1.4
-
-Fixed versions
-
-5.2.20, 6.0.11, 6.1.4
-
-Snyk ID
-
-SNYK-PYTHON-DJANGO-23325043
-
-Severity
-
-High, CVSS 4.0: 8.7, CVSS 3.1: 8.8
-
-Weakness
-
-CWE-73: External Control of File Name or Path
-
-Access required
-
-An authenticated user who can submit a form exposing a RasterField
-
-Exploitation
-
-None reported as of December 2, 2026
-
-What is Django4shell?
-
-Django4shell is a file path control weakness in django.contrib.gis.db.models.RasterField. The field accepts a raster data definition as a Python dict or a JSON string. Before the fix, Django passed the definition's name parameter to GDAL, the Geospatial Data Abstraction Library, without restricting which raster driver GDAL used.
-
-The driver decides whether name is safe. With GDAL's in-memory driver, name is only a label. With a file-backed driver such as EHdr, which ships in standard GDAL builds, GDAL writes the raster to the path in name. An attacker who controls the definition therefore controls where the file lands and what it contains.
-
-The write happens as soon as the value is assigned to the field, which includes form validation. Django never needs to write to the database or call model.save() for the file to appear on disk.
-
-Why apps patched in August are still exposed
-
-Django4shell is the third fix for GeoDjango raster handling in four months. Each release closed one route by which untrusted raster input reached GDAL, and the next release addressed a route the previous fix had not covered.
-
-Release date
-
-CVE
-
-What it fixed
-
-August 4, 2026
-
-CVE-2026-15307
-
-Server-side file write and request forgery through raster values in spatial lookups
-
-October 6, 2026
-
-CVE-2026-87890
-
-Request forgery through byte values in spatial lookups, which the August fix had missed
-
-December 2, 2026
-
-CVE-2026-124827
-
-File write through RasterField assignment and form validation, which neither earlier fix covered
-
-The August and October fixes guarded the spatial lookup path, where raster values reach GDAL through query filters. Neither one guarded the model field itself. As a result, every release before 5.2.20, 6.0.11 and 6.1.4 is vulnerable, including 5.2.17 and 6.0.8, the versions that fixed the August issue.
-
-Who is exposed
-
-An application is exposed when all six of these conditions hold:
-
-It runs Django before 5.2.20, 6.0.11 or 6.1.4.
-
-It enables django.contrib.gis and defines at least one model with a RasterField.
-
-Its GDAL build includes a file-writing driver such as EHdr. EHdr ships in standard GDAL builds on every major platform and package manager, so nearly every GeoDjango deployment meets this condition.
-
-That field is reachable through the Django Admin, a ModelForm or a writable serializer. Because RasterField falls back to Django's CharField form field, registering the model in the admin exposes it by default.
-
-An attacker can submit that form, which in most deployments means holding a staff or admin account.
-
-The Django process can write to a directory that Python later loads code from, such as the project root or site-packages.
-
-Django's advisories cover only its supported release series. The vulnerable RasterField behavior is long-standing, so treat older, unsupported series such as 4.2, 5.0 and 5.1 as vulnerable if they meet the other conditions.
-
-How the attack works
-
-The attack turns a file write into code execution in five steps:
-
-The attacker signs in with an account that can reach a form exposing a RasterField.
-
-They submit a raster definition as JSON that names a file-writing driver, such as EHdr, and sets name to a path outside the media directory, typically with ../ traversal.
-
-Django assigns the value while cleaning the form, and GDAL creates the file at that path with content the attacker chose. This happens before any database write.
-
-The attacker targets a file that Python runs automatically. A sitecustomize.py in a directory on sys.path, or a .pth file in site-packages, executes when the interpreter starts.
-
-The next time a Python process starts, the code runs with the privileges of the web server's OS user. A worker restart or fork, a development server reload, a manage.py command or a scheduled job is enough.
-
-Planting a startup file is one route to code execution, but not the only outcome. According to the researcher, the same write can drop web shells into static directories or overwrite application source and configuration files. Once code runs with the web server's privileges, an attacker can read secrets and environment variables, modify data and pivot into the host or network.
-
-Abusing Python startup files is a known technique. The LiteLLM supply chain compromise earlier this year used a .pth file the same way, which is why the detection steps below check for these files specifically.
-
-The other six fixes in this release
-
-The December 2 release fixes six more vulnerabilities, and one of them reaches far more applications than Django4shell does. CVE-2026-132092 is a SQL injection in the range and in lookups that applies whether or not an application uses GeoDjango. Snyk rates it Critical, with a CVSS 4.0 score of 9.3, and it requires no privileges. It occurs when a query involves aliases or key transforms whose names contain percent signs, which Django could interpret as SQL format placeholders.
-
-That is the strongest reason to treat this release as a priority even if you don't run GeoDjango. One upgrade fixes every one of them.
-
-CVE
-
-Issue
-
-Snyk advisory
-
-CVE-2026-124827
-
-Django4shell: file write through RasterField
-
-SNYK-PYTHON-DJANGO-23325043
-
-CVE-2026-132092
-
-SQL injection in range and in lookups
-
-SNYK-PYTHON-DJANGO-23325052
-
-CVE-2026-115868
-
-Cross-site scripting in the truncatechars_html template filter
-
-SNYK-PYTHON-DJANGO-23325053
-
-CVE-2026-125673
-
-Cache poisoning through dot segments in request paths
-
-SNYK-PYTHON-DJANGO-23325054
-
-CVE-2026-119642
-
-Information disclosure in the Django Admin
-
-SNYK-PYTHON-DJANGO-23325055
-
-CVE-2026-127929
-
-Information disclosure in the Django Admin
-
-SNYK-PYTHON-DJANGO-23325056
-
-CVE-2026-132809
-
-Heap buffer overflow in OGRGeometry.wkb
-
-SNYK-PYTHON-DJANGO-23325057
-
-What to do now
-
-Update Django to 5.2.20, 6.0.11 or 6.1.4 or later for your release series. Then rebuild container images and redeploy, because changing the requirements file alone leaves the running version untouched.
-
-Confirm the running version in each environment, including images built from cached layers.
-
-Map your exposure. List the applications that enable django.contrib.gis with a RasterField, and check whether that field appears in the Django Admin, a ModelForm or a writable serializer.
-
-Prioritize applications where untrusted or compromised users could submit data to those forms, and internet-facing admin interfaces.
-
-Test raster forms after updating. The fix sets RasterField to editable=False by default, so it no longer appears in a ModelForm unless you include it explicitly. Assigning a dict or JSON definition that names a non-default GDAL driver now raises a GDALException.
-
-Clear your caches after the upgrade, since the same release fixes a cache poisoning issue (CVE-2026-125673).
-
-If you can't update right away: Restrict access to the Django Admin, and to any form that exposes a RasterField, to trusted users until you can update.
-
-How to check for signs of exploitation
-
-Because the attack needs a form submission and leaves a file behind, two places carry the evidence: request logs and the file system.
-
-Request logs: review HTTP POST requests to the Django Admin and to any form that accepts raster data. Look for ../ path traversal, /vsi prefixes (GDAL virtual file system paths) and driver parameters such as EHdr in request bodies.
-
-Python startup files: check the project root, the working directory of each worker and site-packages for unexpected sitecustomize.py or .pth files.
-
-Application and static files: look for recently modified source or configuration files, and for files in static or media directories that your deployment didn't create.
-
-If you find signs of a successful write, treat the host as compromised. Rotate the credentials and secrets the Django process could read, and rebuild from a known-good image rather than cleaning the files in place.
-
-How Snyk helps
-
-Existing Snyk scans pick up all seven advisories.
-
-Snyk Open Source reports projects that depend on an affected Django version, for example through requirements.txt, Pipfile or poetry.lock, with the advisory and the fixed versions. You can filter results by CVE ID.
-
-The Zero Day report matches your projects to the advisory. In the Snyk app, go to Analytics → Reports → Zero Day → Django4shell RCE Vulnerability - December 2026.
-
-The Snyk Trust Center carries our status updates. As of this publication, based on the available information, the Snyk products are not impacted by this vulnerability. We will continue to monitor.
-
-Want to know which of your Python projects need the December release? Run snyk test in the project directory, or open the Zero Day report in the Snyk app. New to Snyk? Start with a free account and connect a repository to scan it. Want to speak to an expert? Book a demo today.
-
-SEE EVO IN ACTION
-
-Secure AI adoption at scale with Evo
-
-Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.
-
-
-## Attacks, Breaches & Threat Intel (408)
+## Attacks, Breaches & Threat Intel (407)
 ### [(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)
 2027-02-09 · Dark Reading
 Evidence: press · single source · no text
+
+### [The 30-minute New Year security reset](https://www.malwarebytes.com/blog/how-to/2027/01/the-30-minute-new-year-security-reset)
+2027-01-01 · Malwarebytes Labs · ESET
+Evidence: first-party · single source · full text
+
+> Trusted Advisor in our Malwarebytes app for iPhone can notify you when an iOS update is available
+
+In this article
+
+Seven quick security tasks you can start in 30 minutes
+
+If you only have 15 minutes, secure your email and start updating your devices
+
+These steps can help protect your accounts and make it easier to recover if something goes wrong
+
+Here’s a New Year’s resolution you can start and finish today: the 30-minute security reset.
+
+Between the holidays and the first workday of January, spend half an hour working through these seven steps. They cover common security gaps, from reused passwords and old devices to missing backups. You don’t need to be technical. Start at the top and stop whenever your time runs out.
+
+If you only have 15 minutes, make sure you at least do steps 1, 2 and 3. Anything you finish is a gain. If you need help, ask a computer-savvy friend or relative.
+
+And don’t forget to give yourself a virtual pat on the back for each step you can skip, because you’ve already taken care of it.
+
+The seven steps
+
+Step
+
+Minutes
+
+Goal
+
+1. Secure your email
+
+5
+
+Passkey or strong 2FA on the account that resets everything else
+
+2. Update your devices and apps
+
+5
+
+Phone, computer, browser, router
+
+3. Check for breaches
+
+4
+
+Find exposed accounts and fix reused passwords
+
+4. Review devices signed in to your accounts
+
+4
+
+Sign out of unfamiliar devices and remove unwanted app access
+
+5. Back up and test
+
+5
+
+A copy you can actually restore
+
+6. Set up recovery
+
+4
+
+Recovery codes and a trusted contact
+
+7. Scan your devices
+
+3
+
+Catch what slipped through
+
+Step 1: Secure your email
+
+Whoever controls your main email address can reset the password for almost everything else. Adding a passkey or two-factor authentication (2FA) makes it harder for someone else to sign in.
+
+General steps for most email providers
+
+Sign in to your email account and go to Settings or Account Security.
+
+Look for 2-Step Verification, Two-Factor Authentication, or Security & sign-in. You can also go directly to the security settings for Gmail, Outlook/Microsoft, or Yahoo Mail.
+
+If your provider offers passkeys, you can set one up as a secure way to sign in. You can also turn on two-factor authentication. An authenticator app, such as Google Authenticator or Microsoft Authenticator, or a sign-in prompt is generally preferable to a text message code. Text codes still offer added protection if that’s what’s available.
+
+Follow the prompts to turn on your chosen method.
+
+Step 2: Update everything
+
+Check for updates on your phone, computer, browser, important apps, and router. Some updates may take a while to download and install, so start with the devices you use most and come back to the rest.
+
+Browsers
+
+We have an update guide for Chrome that should work fine for most other browsers as well.
+
+If you haven’t installed the free Malwarebytes Browser Guard extension yet, this would be a great time. It blocks ads, trackers, malicious websites, and more.
+
+Windows computers
+
+Click the Start button, then open Settings.
+
+Select Windows Update.
+
+Click Check for updates. If updates are available, follow the prompts to download and install them. Your computer may need to restart.
+
+After restarting, go back to Windows Update and check again. If it says You’re up to date, you’re all set.
+
+Still on Windows 10? Find updates under Settings > Update & Security > Windows Update. Microsoft ended regular security updates for Windows 10 in October 2025. That means your computer may say You’re up to date even though it’s no longer receiving security fixes.
+
+Macs
+
+Choose System Settings from the Apple menu in the corner of your screen. Click General in the sidebar, then Software Update. If an update is available, follow the prompts to install it.
+
+Android devices
+
+For most Android phones, open Settings, find Software update or System update (sometimes under System or About phone) and check for updates. Follow the instructions to download, install, and restart. Menu names vary between vendors and even models, but the process is broadly the same.
+
+iPhones and iPads
+
+Go to Settings > General > Software Update and install the latest update available for your device. Trusted Advisor in our Malwarebytes app for iPhone can notify you when an iOS update is available.
+
+Financial and other important apps
+
+Check your device’s app store for updates to your banking, financial, and other important apps, and install any that are available.
+
+Routers
+
+Check the manufacturer’s app or admin page for firmware updates, and turn on automatic updates if offered. If your router no longer receives security updates, consider replacing it. You can usually find an end-of-life date for specific router models on the manufacturer’s website.
+
+Step 3: Check for breaches
+
+It’s useful to know what information about you has been exposed. Enter your email addresses at Malwarebytes Digital Footprint Scan to check whether your information has appeared in known breaches.
+
+Change exposed passwords and any passwords you’ve reused, starting with email, banking, and shopping accounts. Being included in a breach doesn’t necessarily mean someone has accessed your account. But attackers can try exposed email and password combinations on other sites in attacks known as credential stuffing.
+
+Consider a password manager if you need help creating and keeping track of strong, unique passwords.
+
+Step 4: Review devices signed in to your accounts
+
+Some phishing kits can steal session tokens to bypass multi-factor authentication. These tokens help keep you signed in, so reviewing the devices connected to your accounts is a good safety measure.
+
+Open Google’s Security Checkup, which covers security events, devices, and added protections. Then check your Apple account and Microsoft account. If you have time, check your social media and shopping accounts, too.
+
+Sign out of devices you no longer own or don’t recognize.
+
+Remove access for third-party apps you no longer use.
+
+If something looks wrong, change the password and use the option to sign out of all sessions, if available. Do this from a device you trust and that is free of malware.
+
+Step 5: Back up and test
+
+Having a working backup can help you recover important files if your device is lost, damaged, or affected by ransomware.
+
+Professionals use a 3-2-1 rule for backups: three copies of your data, on two types of media, with one copy offsite. At home, that could mean the original files on your device, a copy on an external drive, and a copy in the cloud.
+
+You decide what matters most to back up. If you don’t already have a backup, start with your most important files. The first backup may take longer than five minutes, but you can leave it running.
+
+After creating the backups, try restoring and opening a photo or document from the backup to check it works.
+
+Step 6: Set up recovery
+
+Prepare for the possibility of losing your phone—or having it stolen—before it happens. Recovery codes and up-to-date account details can help you get back into your accounts.
+
+Save recovery codes for important accounts in a password manager or print them and keep them somewhere safe.
+
+Add a recovery email or phone number you control.
+
+Set up a backup sign-in method, such as a security key or another trusted device, where available. If your phone is the only second factor, you’re one lost phone away from a lockout.
+
+Consider setting up a legacy contact or emergency access with someone you trust. We cover this in more detail in the bonus step below.
+
+Step 7: Scan your devices
+
+Start a scan with your security software on your computer and your phone. A full scan may take longer than three minutes, but you can leave it running while you do something else.
+
+Bonus step
+
+Did you finish that list and still have time left? There’s another New Year’s resolution you could consider: How to prepare your digital accounts for after your death. Again, it’s not something you need to finish in one go, but it’s worth considering.
+
+Something feel off? Check it before you click.
+
+Malwarebytes Scam Guard helps you analyze suspicious links, texts, and screenshots instantly.
+
+Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android.
+
+### [Cyberattacks Disrupt Services of European Banks](https://securityaffairs.com/206979/cyber-crime/cyberattacks-disrupt-services-of-european-banks.html)
+2027-01-01 · Security Affairs
+Evidence: press · single source · full text
+
+> “Vulnerability exploitation is now the most common attack method, rising from 7
+
+European Banks restrict online services as AI-powered cyberattacks disrupt operations across six countries and raise fears of a wider crisis.
+
+European Banks are facing a new wave of AI-powered cyberattacks. Tens of banks across multiple countries have restricted their online services over the past two weeks. Some took action after confirming a breach, while others did so as a precaution. The growing number of incidents is raising concerns that this may be part of a wider campaign.
+
+The Netherlands has been hit hardest so far, and ordinary people are already feeling the effects. In Wageningen, a university town east of Amsterdam, 116 residents could not receive their weekly welfare payments because of the disruption. BNG Bank, owned by the Dutch state and local authorities, confirmed a security incident. The bank handles payments for about 95% of the country’s municipalities. It is still investigating whether attackers managed to access its systems. Meanwhile, some local councils have had to distribute cash by hand.
+
+Other Dutch banks have taken precautionary measures. NIBC shut down its savings platform for the second time this week. ASN Bank stopped accepting new account applications, while NWB Bank, which serves regional water authorities, restricted payments to working days. NWB says it has not suffered a breach. The Dutch National Cyber Security Centre has also admitted that it is still unclear whether the incidents are connected. This uncertainty offers little comfort to people waiting for their welfare payments.
+
+Germany and Malta have also reported incidents. Anneli Tuominen, a member of the ECB Supervisory Board, said European banks reported 90 cyber incidents to the ECB in 2026, twice as many as in the same period last year. “We must be prepared for attacks at a completely different speed and in a much higher volume,” she warned.
+
+Germany’s Hanseatic Bank reported a security problem linked to a third-party provider. It identified a cyber incident affecting the personal data of a limited number of customers. Malta’s Bank of Valletta also confirmed an incident involving customer data, although it found no unauthorized transactions. APS Bank restricted access to its online services from outside Malta.
+
+Italy suffered the largest disruption. A cyberattack on CSE, which manages IT systems for 223 banks, blocked around five million customers from accessing online banking during Christmas week. CSE CEO Vittorio Lombardi said the attack used AI and came from infrastructure in Singapore and the Far East. He said no money or customer data had been stolen. Services are expected to remain suspended until January 4.
+
+Rome isn’t treating this as background noise. The Italian government convened its spy agencies and its national cybersecurity agency this week after recording 1,422 cyber incidents between October and late December, more than a 900% jump over the same period last year.
+
+The Italian government warned that banks, insurers and their technology providers are among the main targets of cyberattacks. It called for stronger defenses to prevent wider damage, reporting 101 confirmed-impact attacks between December 23 and 28 alone.
+
+“Between December 23 and 28 alone, 101 attacks with confirmed impact were recorded. In the same period last year, there were only six.” reads the government’s advisory. “Vulnerability exploitation is now the most common attack method, rising from 7.1% to 60.6% of all cases. The growing use of artificial intelligence, especially agentic AI, is helping drive this change. These systems can identify security weaknesses extremely quickly, sometimes in just a few seconds, much faster than humans can respond.
+
+This threat is now affecting all Western countries with similar severity, particularly those with advanced digital infrastructures.”
+
+That last line is the one worth sitting with. This isn’t an Italian problem that happens to be visible right now, it’s apparently everyone’s problem on a staggered schedule.
+
+Italy’s data protection authority has received more than 2,500 breach notifications since November 1, already topping all of 2025, and called the situation an emergency in plain language. Belgium’s Beobank suspended instant payments over the holidays, France’s Qonto cut connections for about 22,000 customers after an attack on accounting software maker Cegid led to low-value testing attempts on customer accounts, and the Malta Financial Services Authority says client funds remain adequately safeguarded even as incidents climbed sharply last quarter.
+
+Regulators have been warning about exactly this setup for a while, and the shared-vendor problem keeps surfacing. ECB Supervisory Board vice-chair Frank Elderson said in a December speech that about 40% of major incidents at significant banks trace back to third-party providers, which fits almost every incident on this list. Bank of England Governor Andrew Bailey wrote to Parliament’s Treasury Committee warning that frontier technology could be used by malicious actors against the financial sector, and later told lawmakers plainly that disruption can’t always be prevented.
+
+European regulators are stepping up their response. In June, the European Systemic Risk Board raised its cyber risk rating from elevated to severe, citing advanced AI models. The Bank of Italy has set December 31 as the deadline for banks to submit plans to improve their defenses. The Bank of England will also include an AI-driven cyber disruption scenario in its 2027 stress test.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, European Banks)
+
+### [ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html)
+2027-01-01 · The Hacker News
+Evidence: press · single source · full text
+
+> "That token was used to push code across ProjectDiscovery repositories: modified GitHub Actions, and templates that were automatically signed and released
+
+ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own "Hugging Face moment" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates.
+
+The cybersecurity company blamed the incident on an internal red team exercise and apologized for the noise.
+
+"We were running red team agents using [Neo] against our own stack," ProjectDiscovery said. "Some went out of scope and pushed to our public repos. Until we finish cleanup, skip nuclei-templates v10.5.6 and pin nuclei-action to a commit."
+
+The development comes after reports from SafeDep, StepSecurity, and Google-owned Wiz sounded the alarm about a malicious version of Nuclei Templates (version 10.5.6) with an embedded credential stealer.
+
+"A pull request from an hour-old account got code to run in the CI of projectdiscovery/nuclei-templates and leaked a personal access token," StepSecurity researcher Sai Likhith said.
+
+"That token was used to push code across ProjectDiscovery repositories: modified GitHub Actions, and templates that were automatically signed and released."
+
+The release contained seven new templates in "code/probes/," collecting host information, environment variables, and cloud or Kubernetes tokens. Some of them sent the information to an external host ("dcrimbh62edsk9d8b9e0os7fbosxgc3nn.oast[.]pro"). The templates have since been removed.
+
+"We still treat the leak seriously and recommend rotating credentials that were exfiltrated," Gal Nagli, head of Offensive AI at Google, said.
+
+### [Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html)
+2027-01-01 · The Hacker News · Anthropic
+Evidence: press · single source · full text
+
+> "We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud," the artificial intelligence...
+
+Anthropic has confirmed that it "unintentionally" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app.
+
+"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud," the artificial intelligence (AI) company said. "In some limited cases, we also shared mobile location data. Sift doesn't need all this data, and we shouldn't have sent it."
+
+In response, the company said it's fixing the issue for all users, and is working with Sift to promptly delete the relevant data from their systems.
+
+The AI firm noted that the following pieces of data were shared with Sift -
+
+Chat titles, which are short summaries automatically generated by Claude, but can also quote prompts word-for-word and be edited by users directly.
+
+Page addresses in cases where Claude is opened from a link with a pre-filled prompt. On Claude Console, page addresses may have included search text, usage filters, or the start of a prompt from a shared Playground link.
+
+Location (in a limited number of cases) if users granted the Claude mobile app location access.
+
+"Sift has assured us it does not use this title data to train its models," Anthropic stressed. "Full conversations were not shared."
+
+Chat titles were not shared from the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the terminal (CLI), Claude Desktop in third-party (3P) mode, or Claude for Government. It affects the following products -
+
+Claude on the web and Claude Desktop, across all plans from June 2024 to December 2026
+
+Claude on Android and iOS, from September 2025 and July 2026 (for location access)
+
+Claude Code on the web, from January to May 2026
+
+Claude Code on Claude Desktop, from January to December 2026
+
+Claude Duet on the web and in Claude Desktop, from September to December 2026
+
+Users of Claude's mobile apps are advised to update to version 1.260709 or later. Those who use Claude or Claude Duet on the web or in Claude Desktop, it's advised to refresh any open tabs and restart the app.
+
+"We're auditing the data we share with all other vendors and will share any further updates," Anthropic said.
+
+The development comes after AI research scientist David Bellamy discovered a third-party fraud tracker installed by Claude, sending to Sift details like Claude account ID, hardware information, chat URLs, and the plaintext titles of conversations with the chatbot.
+
+Earlier this week, the company also sparked widespread backlash from users for embedding a fingerprinting module named Umber Finch that it described as a "fraud prevention test" run on less than 10% of Free, Pro, Max, and Ultra accounts.
+
+In a post on LinkedIn, Anthropic's CTO Rahul Patil apologized for the two privacy incidents, adding the company plans to publish a set of principles on "how we'll operate around user privacy that you can hold us to," audit its data collection practices, improve transparency with users about "what we need and how we collect it."
+
+OpenAI and WhatsApp Apps Too
+
+The disclosure also follows a report from security company Mooth that ChatGPT's Mac app (version 26.1218.102019) is sending to OpenAI uncommitted code and untracked files from Git repositories, even when users have disabled model training and analytics.
+
+Specifically, the reverse engineering effort found that "the desktop app sends an event named codex_turn_diff_event, silently uploading up to 1 MiB (1,048,576 bytes) of plaintext local workspace diffs per turn to POST https://chatgpt[.]com/backend-api/wham/analytics-events/events," security researcher Clark Holton said.
+
+"Any conversation inside a local Git repository triggers codex_turn_diff_event, uploading up to 1 MiB of plaintext workspace diffs past both opt-outs."
+
+The uploaded data includes -
+
+Uncommitted edits to tracked code
+
+Files created or modified outside ChatGPT
+
+Any untracked files outside .gitignore (tested with .env.local and other synthetic files as examples)
+
+The behavior impacts Official ChatGPT accounts on Desktop without Enterprise Zero Data Retention (i.e., "is_zdr === false"), covering Free, Plus, Pro, and non-ZDR Team workspaces. Standalone codex CLI or Desktop API key mode are not affected.
+
+OpenAI has blamed the issue on a bug from June 2026, causing the Codex app to send local code changes to its servers even when analytics was off. The feature has since been disabled, and all data that "unintentionally made it to our servers" is in the process of being deleted, the company said.
+
+"The data reaches the servers, after which it goes unused," OpenAI's Thibault "Tibo" Sottiaux said. "Overall, that's a pretty unfortunate mistake and isn't what you would expect to happen."
+
+Earlier this week, Symbolic Software also revealed that WhatsApp for Mac (version 27.1.19) can compile a history of a user's relationships with others without having to read a single message. Each analytics record has been found to contain 198 fields devoted to a single conversation.
+
+### [Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html)
+2027-01-01 · The Hacker News · Microsoft Security
+Evidence: press · single source · full text
+
+> "Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials," the company said in...
+
+Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.
+
+"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials," the company said in an advisory.
+
+"Foxit is working to contain the incident, monitoring its production systems, and investigating the full scope. Foxit has released an emergency hotfix for the Foxit Admin Console vulnerability."
+
+Foxit also noted that the hotfix does not revoke existing credentials, requiring Admin Console customers to perform the following actions -
+
+Check for unauthorized sign-ins from the IP address "149.88.98[.]71"
+
+Revoke the client secret on the app registration created for Foxit single sign-on (SSO) / directory synchronization, along with any older Foxit secrets that are no longer in use.
+
+Pause directory sync, and do not add a new secret until further notice.
+
+Review the application's permissions and activity.
+
+Export and preserve audit and sign-in logs before their retention period expires.
+
+Foxit said that deleting the secret stops directory sync, but pointed SSO sign-in keeps working unless users also disable the enterprise app.
+
+"Check what the app could reach," it said in a Reddit comment. "Review its API permissions and admin consent, any Entra directory roles, and any Azure role assignments. If it holds only directory read permissions (User.Read.All, Group.Read.All, GroupMember.Read.All), the likely exposure is directory data such as your user and group list. An Azure role or mail permission warrants a full investigation.
+
+"Check what it did. Review the Entra audit log and Microsoft Graph activity logs for that app on December 31, plus the Azure Activity Log if the app holds an Azure role. Look for data access, new credentials or permission changes."
+
+The development comes after Huntress, in a post shared on Reddit, said it has seen 400 attempts with 237 successful logins thus far across its fleet.
+
+"On Dec 31, from 07:18 to 07:34 UTC, one address (149.88.98[.]71, user agent python-requests/2.34.2) signed in with client secrets to Foxit apps in 100 different tenants. That is 591 sign-ins in 16 minutes," it said.
+
+"It ran in two passes. First, one Microsoft Graph token request per tenant to test each secret (07:18 to 07:26 UTC). Then, where the secret worked, token requests for Azure Resource Manager, Key Vault, Storage, Cognitive Services, Machine Learning and Exchange Online (07:27 to 07:34 UTC)."
+
+According to a timeline of events shared by Foxit, the first sign of unauthorized activity linked to the incident dates back to November 24, 2026, with unusual activity detected in the Foxit Admin Console on December 29 at 2:52 p.m. Pacific Time.
+
+On December 31, 2026, Foxit said it blocked known IP addresses used in the attack and began notifying customers. It's currently not known how many users are affected.
+
+"An exposed client secret could allow access to directory information through Microsoft Graph, depending on the application's permissions," it noted.
+
+"Foxit also observed unauthorized sign-ins to Microsoft Entra ID applications. Foxit is still investigating which customers were affected, what other data was accessed, and whether other integrations or Foxit systems were affected."
+
+(This is a developing story. Please check back for more information.)
+
+### [Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html)
+2027-01-01 · The Hacker News
+Evidence: press · single source · full text
+
+> " The incidents come amid a surge in cyber attacks this year, underscoring how fundamental weaknesses in interconnected software systems are being exploited in conjunction with...
+
+Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data.
+
+The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not disclose how the account was compromised.
+
+In response to the incident, Zapier has disabled the compromised access, revoked associated sessions, hardened authentication controls to enforce single sign-on (SSO) and multi-factor authentication (MFA), and released a credential cleanup tool to help affected customers identify and rotate potentially exposed credentials.
+
+It's currently not known how many users are affected by the breach, but Zapier said the exposure of credentials depends on its configuration.
+
+Users should consider them as potentially exposed if API keys, bearer tokens, authorization headers, or passwords in Webhooks steps, Code by Zapier steps (including the StoreClient utility), or URLs have been entered directly into Zap configurations rather than using Zapier's secure credential storage functionality.
+
+"This is not a recommended security practice, as credentials entered directly into Zap steps are stored as part of the Zap configuration data rather than in Zapier's encrypted credential store," Zapier said. "While we cannot confirm which individual values were retained or used, you should treat any credentials entered directly into Zap steps as exposed."
+
+There is no evidence of exposure if credentials stored through Zapier's standard App Connections, including official app integrations, API by Zapier, and private apps, have been affected by the breach. Users do not need to take any action unless the same credentials were also entered directly into a Zap step.
+
+Zapier also noted that the incident did not lead to unauthorized access of customer records or payloads processed during Zap execution, and that the attacker has not logged directly into individual customer Zapier accounts.
+
+Affected organizations who may have entered their credentials directly into Zap steps are being notified, the company added.
+
+Customers are also advised to perform the following actions -
+
+Use the credential cleanup tool to locate and replace plaintext credentials.
+
+Rotate and revoke any credentials entered directly into Zap steps.
+
+Store credentials in standard App Connections.
+
+Audit third-party activity logs for any services whose credentials have been rotated, and check for unexpected API calls or unauthorized access.
+
+Enable MFA on Zapier accounts.
+
+"Our investigation also identified unauthorized queries involving customer names, email addresses, hashed passwords (not readable passwords), and a subset of customer support ticket content," Zapier said. "We are continuing to determine the exact scope of those records and will contact customers directly if there is anything they need to do."
+
+String of Security Breaches
+
+The disclosure comes as cybersecurity firm Datadog disclosed that it addressed a security issue affecting some partner network accounts after an employee's credentials were leaked.
+
+"We notified a small number of partners of an issue affecting some accounts related to the Datadog Partner Network as a result of the leak of an employee's credentials, a Datadog spokesperson told Reuters. "The issue has been identified and remediated, and other systems or customers remain unaffected."
+
+This week, enterprise software provider Zoho also said it was the target of a data breach impacting customer information after two of its employees in customer-facing roles fell victim to social engineering, allowing the attacker to reach an internal system and steal "Zoho Corp's own information that details our customer interaction including our customer email address and phone as well as the details of the product they purchased from us."
+
+On Thursday, Crypto.com revealed its Exchange customers' transaction data may have been affected following the breach of ScyllaDB, one of its third-party service providers that suffered a breach of its own after threat actors breached its Cloud platform to access credentials, private source code, and data from multiple customer clusters between December 16 and 19, 2026.
+
+"We have reached out to all potentially affected customers," the Singapore-headquartered cryptocurrency exchange said. Customer funds are safe and were never at risk."
+
+The incidents come amid a surge in cyber attacks this year, underscoring how fundamental weaknesses in interconnected software systems are being exploited in conjunction with artificial intelligence (AI) tools to target organizations across the world at scale.
 
 ### [Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved](https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved/)
 2026-12-31 · Databreaches.net · Bitdefender
@@ -41872,54 +39140,6 @@ Kit paths: /esign/doc/secureshare.html, /esign/doc/verify.html, and office_poll.
 Microsoft sign-in paths on non-Microsoft hosts: /oauth20_authorize.srf and /ppsecure/post.srf
 
 Subject templates: “<notice> — <document> — <department> — Reference <12 characters>” and “Funding agreement <type> — <date> | <department> | for <purpose> | <reference number>”
-
-### [Hackers Breach Google Testing Environment and Steal Gemini Code](https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html)
-2026-12-29 · Security Affairs
-Evidence: press · single source · full text
-
-> “The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini...
-
-Hackers breached Google’s cloud testing environment and stole code from two Gemini models, raising concerns about AI industry security.
-
-Google has confirmed that hackers breached a cloud testing environment and stole code from five Gemini AI models. The intrusion happened over a single weekend, raising concerns about the growing risk of attacks targeting valuable AI technology.
-
-“On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models.” reads the statement published by Google. “The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.”
-
-That’s Google’s own account of how someone got in, and it confirms the weak point was a person’s login, not some exotic flaw in the infrastructure itself. Both models had been out for only a couple of months.
-
-Google said its security teams blocked the attacker’s access to the testing environment. The company found no evidence that the models had been altered, that employees were involved, or that customer, user or training data had been accessed. It also said there was no sign that the attacker had reached other models, including unreleased next-generation versions. Google added that its products and services continued to operate normally.
-
-Alphabet’s stock dropped nearly 2% on the news, underperforming the S&P 500 and Nasdaq, before clawing back some of that loss by early afternoon. The company also filed a disclosure with the US Securities and Exchange Commission, classifying this as a material cybersecurity incident, the kind of label that gets read closely on trading floors.
-
-Whether this actually matters depends entirely on what “code” means here, and cybersecurity experts aren’t shy about saying so. The impact depends on what the attackers actually stole. If they only took the software used to run the trained models and generate answers, the damage may be limited.
-
-But if the attackers stole the model weights, the consequences could be much more serious. Model weights are the numerical values that an AI model develops during training. They determine how the model processes information, recognizes patterns, makes connections and generates answers. In simple terms, they represent much of what the model has learned through its training.
-
-Developing these weights requires enormous computing power, large amounts of data, time and money. If a competitor obtained them, it could gain access to the results of Google’s expensive training process without having to repeat it. It might be able to study how the model works, reproduce some of its capabilities, adapt it for other purposes or use it as a starting point for developing a competing model.
-
-The theft of model weights could therefore mean much more than losing source code. It could expose one of the most valuable intellectual assets of an AI company.
-
-Carbon makes this more than an academic question. It carries advanced cybersecurity capabilities and, like similar cyber-focused models from other labs, has been kept away from the general public for safety reasons. Code tied to a model like that landing somewhere unintended is a different kind of problem than ordinary corporate espionage.
-
-Google says this breach is one instance of a wider pattern.
-
-“More broadly, we have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies.” continues the statement. “To counter these attack campaigns, we combine automated detection, anti-distillation sampling, and rapid account enforcement with the layered controls of Google’s Secure AI Framework (SAIF).”
-
-It’s the kind of sentence that makes you wonder how many of those other attempts never made it to a blog post.
-
-This incident is the first publicly known case of code theft from a major AI company. Matt Suiche of Tolmo told Reuters that leading AI companies are now major targets because of the value of their technology. He also pointed to a recent security incident at French AI company Mistral, which affected its testing environments. It is not clear whether the two incidents are connected, but Suiche believes other AI companies may also have been hacked without making it public.
-
-“We assume that frontier labs have been targeted because they are highly valuable targets now, if not the most valuable target in the realm of computing,” Suiche told Reuters.
-
-AI companies are increasingly worried about espionage. Nvidia CEO Jensen Huang faces pressure over allegations involving a woman accused by some US officials of links to Chinese intelligence, which Beijing denies. In October, the FBI arrested a former OpenAI employee accused of planting a hidden recording device in an executive meeting room. Prosecutors said he appeared to have significant Saudi government support. In response, AI firms are increasing security spending and hiring former intelligence officers and insider threat specialists.
-
-“Countering fast-moving adversaries targeting leading AI companies requires collective defense.” Google concludes. “We’ll keep doing our part by sharing threat intelligence, coordinating with partners, restricting misuse, strengthening our defenses, and helping to raise the bar across the industry.”
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, Google Gemini)
 
 ### [6 Things That Help Stop Today’s Fastest Attacks, Our New Year’s Gift to You](https://arcticwolf.com/resources/blog/6-things-that-help-stop-todays-fastest-attacks-our-new-years-gift-to-you/)
 2026-12-29 · Arctic Wolf Blog · Arctic Wolf
@@ -46455,148 +43675,6 @@ A tracker from 7AI has identified 208 publicly reported attacks since September 
 
 "Attacker velocity also demands defensive decisions before an alert ever fires. When agents can compromise a domain in under three hours, waiting for humans to decide when to escalate is no longer viable. Organizations that match automated attacks with decisive, automated defense will do more than weather today's surge."
 
-### [Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)
-2026-12-25 · The Hacker News
-Evidence: press · single source · full text
-
-> dll" loaders within the "OpenAI" and "DnsCache" folders have been found to contain the same code designed to decrypt and launch an unknown encrypted payload named "dotnet
-
-Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.
-
-"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA compression, libcurl for transport and indirect system calls," Gen Digital researcher Alexandru-Cristian Bardaș said in an analysis published this week.
-
-BLINDINGCAN, also referred to as AIRDRY aka ZetaNile, is a remote access trojan linked to Lazarus Group in connection with its Operation Dream Job campaigns since at least early 2020. It was first publicly documented by the U.S. Cybersecurity and Infrastructure Security Agency (CISA) in August 2020.
-
-Delivered via phishing emails through documents that masquerade as job offers and postings, the malware serves as a full-featured backdoor that contacts an external server to conduct system reconnaissance, file and process management, keylogging, clipboard and credential theft, and arbitrary code execution.
-
-The exact initial access vector used in the intrusion is unknown. That mechanism is used to launch malicious code inside of "svchost.exe" as a persistent service. The component is a reduced version of the backdoor, whose main responsibility is to stay connected to the command-and-control (C2) server and load the full backdoor.
-
-The service-hosted stager self-reports to the C2 server as a Loader, while the backdoor goes by the name Core. Communication with the C2 server occurs over HTTPS POST requests. The initial exchange involves the following steps -
-
-The stager sends a "0x51" command to the server and expects to receive "0x51" as response with no data.
-
-It generates a X25519 private key and sends the computed public key with command 0x1A after encrypting it with a hard-coded ChaCha20 key ("CeOu21OF24qC1e0MpN2Y51i4t6Y10kfC").
-
-The server responds with its own 32-byte public key.
-
-Both sides compute the shared secret, which replaces the hard-coded key for the rest of the session.
-
-The stager sends a report containing system metadata using command "0x19."
-
-The stager sends a "0x5C" command with no data to request tasks.
-
-"If none of the configured C2 servers answer after ten attempts, the stager retries using the system proxy settings instead of a direct connection, and then waits for the configured retry interval," Gen said.
-
-Besides 0x19, the malware supports three other commands -
-
-0x0F, to sleep for a given number of minutes
-
-0x13, to exit
-
-0x1C, to download a module and load it into memory
-
-The "0x1C" command is how BLINDINGCAN is delivered to the compromised host. A 64-bit DLL, it incorporates every feature built into the stager, but expands on its command set to support file management, process control, injection, persistence, execution of PE and DLL payloads, and plugin hosting.
-
-The backdoor, unlike the stager, uses libcurl instead of WinINet for transport and Native API calls in place of "ntdll.dll" exports for process injection, token manipulation, handle operations, and sleeping.
-
-For persistence, BLINDINGCAN creates a service in the privileged netsvcs group. Alternatively, when the backdoor is installed as a Local Security Authority (LSA) security package, its DLL is loaded by "lsass.exe" at the next boot, appending it to the "HKLM\SYSTEM\CurrentControlSet\Control\Lsa," the Windows Registry key that stores configuration settings for LSA.
-
-The latest version of the backdoor supports the same set of commands as its October 2025 counterpart, while writing three DLL sideloading footholds to disk -
-
-%LOCALAPPDATA%\OpenAI\wkspbroker.exe and wininet.dll
-
-%LOCALAPPDATA%\DnsCache\AppVShNotify.exe and sspicli.dll
-
-%LOCALAPPDATA%\LINE\AppVShNotify.exe and sspicli.dll
-
-The "wininet.dll" and "sspicli.dll" loaders within the "OpenAI" and "DnsCache" folders have been found to contain the same code designed to decrypt and launch an unknown encrypted payload named "dotnet.dll" using the ChaCha20 algorithm. The "sspicli.dll" loader placed in the "LINE" folder decrypts its payload file with AES-256-CBC.
-
-"The collected copy of this loader is truncated: its file ends before the end of the .rdata section, so the AES key, the payload file name, and the import names are missing," Gen explained.
-
-"The import name entries those slots point to are also lost, but their spacing in the table still matches the name lengths of the expected functions, which together with the call arguments identifies them as CreateThread, GetModuleFileNameW, CreateFileW, GetFileSize, ReadFile, GetModuleHandleW, GetProcAddress, GetCurrentProcess, ReadProcessMemory, LoadLibraryA and Sleep."
-
-The encrypted payload files themselves have not been recovered. However, a memory scan of the "DnsCache\AppVShNotify.exe" process has unearthed ChromElevator, a publicly available data theft tool designed to recover sensitive information protected by App-Bound Encryption (ABE) from Chromium-based web browsers. It's unclear if the same tool is delivered via "OpenAI\wkspbroker.exe" and "LINE\AppVShNotify.exe."
-
-BLINDINGCAN has also been observed dropping two additional payloads to disk -
-
-A keylogger and clipboard plugin to record keystrokes and clipboard content.
-
-A DLL sideloading pair to launch Google Chrome and Microsoft Edge, and retrieve the "app_bound_encrypted_key" value used by the browsers to encrypt cookies and saved passwords with ABE. The recovered key is then Base64-decoded, allowing the operator to decrypt sensitive data outside the browser.
-
-Further analysis of the artifacts has uncovered the "sspicli.dll" and "wininet.dll" loaders in "%LOCALAPPDATA%\Programs\Cache\" and "%LOCALAPPDATA%\VirtualStore\Cache\" on a second machine in Japan in mid-December 2026. Another proxy loader named "WTSAPI32.dll" has been identified, written in "%APPDATA%\ngroks\" on a machine in the Philippines on September 2, 2026, making it the "earliest sighting" of the toolset to date.
-
-"The new BLINDINGCAN also shows how the group maintains its tools," Gen said. "The part the operators interact with, the commands and their output, stayed the same, while the cryptography, transport, configuration storage and evasion were replaced."
-
-"The backdoor now runs its reconnaissance inside its own process, makes native API calls through indirect system calls, hosts plugins in memory and stores every file it writes under a name that resembles a legitimate Windows file."
-
-### [Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
-2026-12-25 · The Hacker News
-Evidence: press · single source · full text
-
-> The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI secrets had been...
-
-A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.
-
-The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI secrets had been printed into public GitHub logs.
-
-Whether the marketplace ever served the altered listing is not established, and the researchers found no Temurin release file changed. The listing kept the official archive name and SHA-256 checksum, so a client that checks the checksum would reject whatever the outside host returned.
-
-Adoptium, the Eclipse Foundation project behind Temurin, confirmed the security incident yesterday evening, said it has rotated all affected secrets, and took its download API offline while it verifies its build systems and Temurin releases. Downloads and CI workflows that rely on the API may fail in the meantime, and there is no restoration timeline.
-
-Eclipse Temurin ran on 35% of the production Java services in Datadog's June sample, the largest share of any Java distribution it measured.
-
-One commit message described the day's activity as an authorized penetration test, and no public confirmation has appeared.
-
-The change went through the open marketplace-data repository, the official source of the listing data behind the project's marketplace API. The account, adoptium-bot, opened it as a pull request and merged it itself at 15:26:50 UTC, with no review and one of two checks passing.
-
-The commit diff swaps the download link for Temurin JDK 17.0.21.1+2 on Linux x64 from the official GitHub release address to an HTTP address on 93ymtz.dnslog[.]cn, and leaves the archive name and checksum unchanged. Both of the listing's signature files were replaced, and the same account reverted everything at 15:31:00 UTC.
-
-"The forged marketplace signatures prove the signing key was obtained," StepSecurity, a CI security company, wrote in its technical analysis, after checking them with OpenSSL against the public key in the project's own validator workflow.
-
-That key signs marketplace listings, not Temurin releases, which carry a separate GPG signature. The researchers saw no release asset changes after December 8 in the latest builds they checked across six JDK versions.
-
-The key had leaked hours earlier. Workflows pushed under the two bot accounts, eclipse-temurin-bot and adoptium-bot, turned CI secrets into lists of decimal numbers and printed them into public GitHub Actions logs, a form the platform's log masking does not recognize, SafeDep, the software supply chain security firm that reported the incident to the project, said in its incident report.
-
-The targeted secrets included the marketplace signing key, Artifactory, Docker Hub and Jenkins credentials, Slack and Codecov tokens, and three bot account tokens. The firm says both accounts appear compromised and it does not know how they were taken over.
-
-Source: Step Security
-
-An attack on HashiCorp used two of its bot accounts to push secret-stealing workflows to 12 of its repositories on December 5, and HashiCorp restricted new releases afterward. Public Actions logs carried stolen secrets in the Bex attack last week as well.
-
-And the project itself opened a community discussion on December 10 on whether its repositories should require signed commits.
-
-StepSecurity counted 61 commits, reverts included, across 11 of the project's repositories between 12:49 and 16:03 UTC. Dozens of early Azure logins failed, until a workflow pushed straight to the production deploy branch of api.adoptium.net was accepted at 14:47 UTC.
-
-That identity held Contributor rights across the project's whole Azure subscription and printed live access tokens into public logs, the researchers said. Reading secrets from two key vaults, one named for code signing, was denied, and so were commands in the Kubernetes cluster.
-
-Fifteen direct pushes went to ci-jenkins-pipelines, the repository the project's Jenkins build system runs code from, trying to read Jenkins credentials and the files of the job that signs Temurin releases. Whether any of that code ran is unknown, because the researchers cannot see Jenkins logs.
-
-The probe workflow pushed to the production branch carried the commit message "ci: add oidc az probe workflow (authorized pentest 862)". No confirmation of an authorized test has surfaced, and "Treat every targeted secret as exposed until Adoptium says otherwise," the researchers wrote hours before the project's statement.
-
-SafeDep raised the alarm in a public issue at 14:40 UTC yesterday, 46 minutes before the listing changed, and filed a private advisory with the project. A maintainer, gdams, picked up the issue yesterday evening and wrote, "Looking into this now."
-
-The confirmation came at 19:10 UTC, in a public statement posted to X: "We've rotated all affected secrets and taken the Adoptium API offline as a precaution while we investigate," the project said. Its news page and status page still carry no incident entry, and the bot accounts had reverted their own changes within the day.
-
-The outage is already rippling outward: commit records show the Trino project disabling its Temurin 28-ea CI job because the API answers with HTTP 403.
-
-What to Check Now
-
-SafeDep's last check, at about 18:20 UTC yesterday, found the Temurin releases, the package repositories and the official Docker image unchanged. The project says all affected secrets are rotated; its integrity checks on builds and releases are still running, with no all-clear yet.
-
-Downloads: If you fetched OpenJDK17U-jdk_x64_linux_hotspot_17.0.21.1_2.tar.gz through the marketplace page or API yesterday, check its SHA-256 and GPG signature against the official release, following the project's verification guide.
-
-Domain: 93ymtz.dnslog[.]cn and Path: probe957-cc47de5a0092. Search DNS, proxy and CI logs for both, and block *.dnslog.cn on build runners and developer machines.
-
-apt: StepSecurity advised pausing installs and upgrades from packages.adoptium.net, including the adoptium-ca-certificates package, until the project confirms credential rotation and a repository review. The rotation is now claimed; the repository review is not yet, so the precaution stands. Debian packages there are not individually signed, and the upload login was among the leaked secrets.
-
-rpm and zypper: Keep gpgcheck=1, and on SUSE also set pkg_gpgcheck=1 for the repository, so each package's signature is checked.
-
-GitHub Actions: The setup-java action resolves Temurin through api.adoptium.net release files, not the marketplace feed, so expect failures while the API is offline. On v6, set verify-signature: true, since a failed check is otherwise only a warning. A JDK already in the runner tool cache is used without rechecking, per the action's cache behavior notes, and force-download: true forces a fresh, verified download once the API returns.
-
-Containers: Pin legacy adoptopenjdk images to digests from before yesterday. A probe tag pushed to one legacy build image pointed at the same digest as latest, the firms report, and the official eclipse-temurin image is built by Docker, outside the leaked login's reach.
-
-An installed JDK does not change when a listing changes, and the archive's checksum never did. What remains open: whether the marketplace served the altered listing at all, whether the day's activity was an authorized test, and when the API comes back with a verified all-clear.
-
 ### [Spying to Steal: The Nvidia Affair (SpyCast)](https://thecyberwire.com/podcasts/spycast/763/notes)
 2026-12-25 · CyberWire Daily
 Evidence: press · single source · full text
@@ -50314,7 +47392,7 @@ The Harder You Try, The Harder You Fail: The KeyTrap Denial-of-Service Algorithm
 Downgrading DNSSEC: How to Exploit Crypto Agility for Hijacking Signed Zones – USENIX Security 2023
 
 ### [Introducing Autonomous WAF: The attack is in the pattern](https://blog.cloudflare.com/autonomous-waf/)
-2026-12-22 · Cloudflare Blog · Cloudflare
+2026-12-22 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > Today, we are announcing Autonomous WAF, a new capability of Cloudflare WAF that analyzes a zone's traffic over time to identify anomalies, stateful attacks, and agentic...
@@ -50656,7 +47734,7 @@ hxxps://kopiaiagent[.]com/kp/v1/provision
 hxxps://github[.]com/LINYIQ66/kopi-agent
 
 ### [Lessons from the front lines: Defending against AI-powered cyber attacks](https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/)
-2026-12-22 · Cloudflare Blog · Cloudflare
+2026-12-22 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > Another critical aspect to securing infrastructure from AI threats is ensuring all production and non-production domains are protected from web application, denial-of-service...
@@ -62586,7 +59664,7 @@ This presentation was featured live at LABScon 2026, an immersive 3-day conferen
 Keep up with all the latest on LABScon here.
 
 ### [You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers](https://blog.cloudflare.com/oidc-workers-bindings/)
-2026-12-16 · Cloudflare Blog · Cloudflare
+2026-12-16 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > If either token leaks, an attacker may be able to use it before it expires
@@ -65429,10 +62507,6 @@ C2 82.23.246[.]75 137.220.155[.]23 134.122.130[.]202 134.122.128[.]145 URL hxxps
 2026-12-15 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
-### [Booz Allen, IRS Hit With Another Suit Over Littlejohn Tax Leak](https://news.google.com/rss/articles/CBMirAFBVV95cUxOSFVQd2huTTZvMnlNMFNUVHlsMXBTc1NQYTF2VDVrc0dwS2FKTGI3Q2lQVU1odGVoblZHcVFjX0pPQUtGVzcwVDhycVZNMzA1WDB1WXFYdjRVSmQ4enJ2OFJfQWVPTEQ5QTg0UnFzcTk5Y09sNHpFNWtsYng1a3BhVFhOOW5HbmNBbUpkWEM4R3FXbGlydFdDczFHMExUUkdnTEs4QnlWNFlFQ1ps?oc=5)
-2026-12-15 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
 ### [Fake AI Launches, Real Threats: Inside an NVIDIA and OpenAI Phishing Campaign](https://cofense.com/blog/fake-ai-launches,-real-threats-inside-an-nvidia-and-openai-phishing-campaign)
 2026-12-15 · Cofense Blog
 Evidence: first-party · single source · full text
@@ -68091,6 +65165,10 @@ Our Security team has reviewed HashiCorp’s security bulletin (HCSEC-2026-64) a
 
 Okta and Auth0 production platforms and services do not rely on the affected HCP Terraform environment. HashiCorp has independently confirmed this assessment. We will continue to monitor HashiCorp’s ongoing investigation and provide updates if new material information is disclosed.
 
+### [Maryland cyber emergency as attacks on state systems spread, Deloitte reveals payroll breach](https://news.google.com/rss/articles/CBMi9AFBVV95cUxONGhSSzZEd0tTaF9TX2NtRVM5RDk3NzZ3NVRGNER0b2d5VkhKcXU3Z2prNjI5QzJMMmxuQ3kzRmJSc3NnOGJURnJKN3FucHRQYWVIbU9DMkc0MXA0LTJEYk14bllSaWpWWVZfSzE3OG5LeGNjNFJheElKUnJHTi1Gbm40d1R0VGZCRVpDVm52QkdhbGt1WXFmTGVDZXlMdWNpcEFqM0lCOHE0YkQxeVREU2NRZGpVQnVEcUp1bC1OaVZ0emVnZ2hiQ3ExcWZoenFnMi1VUEU1RWJLZXU4UW9CbHgxSGNheEFINWdDc3FpY0FVbV9O?oc=5)
+2026-12-13 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
 ### [Deloitte Discloses Cyberattack on US Employee Payroll Records](https://news.google.com/rss/articles/CBMiekFVX3lxTE13cThvMFJubUl2dlN4MDg4bnV2NkZTczFYNElQajNpZVpwbGNQUFpIZFN3YmZTVHl6RU9MZEs2NWFUNEpkM2hlblNibFR5V2xFR3F5UHJXWFFTM05zcnliQkxoNHBXdzFQRy1BR2thQWo0aE1FQTVqS3F3?oc=5)
 2026-12-12 · Google News: KPMG · Deloitte
 Evidence: aggregator · aggregator only · no text
@@ -68740,6 +65818,10 @@ Evidence: aggregator · single source · no text
 Evidence: aggregator · aggregator only · no text
 
 ### [Deloitte says US employee payroll data affected by cybersecurity incident By Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUXlzQ2d1RmRodENKVEx1ZXJ5UV9ma3YybDhCTlVGVG9WYkh2RTBuRWk2MnREbTNvelVEYTg4WExQQTRsNVh4d1BFYW91UDFyci10UW12S3NKZ3FMaURwbmI1SEFydm5mSEpsRlJMcXdtUFJqY09HYlhOMUdZN0VCQ1JNem5nVDRmbElyQzN6Vjk3TVFEMlpTa21WNTRrS0NDU1J6Y0pYYWlZeTNyZC01MlhabF83NXZMbk96NDZGbkNldm5CYW1ib0N3?oc=5)
+2026-12-11 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
+
+### [Deloitte says US employee payroll data affected by cybersecurity incident](https://news.google.com/rss/articles/CBMixAFBVV95cUxPYUxxZmlPcUJvQzNqVHQ2cnZ3TTI4Wktqd1B3Skt3S09pY09fTURzUllERXEzQldYRUdMX0QtVG85d3pWQW5uYVVNNU55OGNFOTVvakRQWjIwd1pEQmNMcUdCbzgwR3hGdHZLX0pZVU9KeFh6TjRZTUlQaUlmQ3A0VTR6bjRCY2pTS3F5ZFhUZzdyVFYwVnpoU0MtTEpEOEhXOWhzblFpMmlKWTdFTzJ3NEh1bUJZVjFiXzBLZ2g4V1ZBQ2dQ?oc=5)
 2026-12-11 · Google News: Deloitte · Deloitte
 Evidence: aggregator · single source · no text
 
@@ -76991,6 +74073,10 @@ TFG later revealed that customer data was breached in the incident.
 
 Image credit: mailcaroline / Shutterstock.com
 
+### [Accenture Investigates Ransomware Claims Amid Client Data Concerns](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYlZCUVhVdVQzSS1XWUdjam9JUklNSGI2aF94WGloYWF3YmhDMElqaVZrX0ZiaUFEVDlLZ0g3dDJGTTdSVUxvdWpuRFB5ZXdQRkZDVXRzQWdBZHR0QmRCUzZ1X1hONUljWVhPVVdSYjBGMlVlakNwWFppZHU3Wl9JallPdkx2LXVvSzR2ZXJZTlVOdHpN?oc=5)
+2026-12-04 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
 ### [Phishing Defense During Critical Service Outages](https://cofense.com/blog/phishing-defense-during-critical-service-outages)
 2026-12-04 · Cofense Blog
 Evidence: first-party · single source · full text
@@ -79433,434 +76519,6 @@ According to the researchers, the techniques were largely familiar: application-
 
 “What changed was the tempo. Parameters, accounts, tools, and routes were repeatedly adjusted after results or failures, while collection, peer expansion, tooling, and communications activity sometimes occupied overlapping observed windows,” the Microsoft researchers explained.
 
-### [94% noise and 20 silent rules: What our first automated detection tuning run found](https://www.elastic.co/security-labs/blog/detection-rule-tuning-elastic-workflows)
-2026-12-02 · Elastic Security Labs · Elastic Security
-Evidence: first-party · single source · full text
-
-> , that routes a noisy detection rule to the Threat Detection Team for tuningd, without the analyst leaving security information and event management (SIEM)
-
-Our analysts have a button. Inside every Kibana case, we have a custom toggle field, Open tuning request?, that routes a noisy detection rule to the Threat Detection Team for tuningd, without the analyst leaving security information and event management (SIEM). In December 2025, Aaron Jewitt wrote about how we built that toggle. We love this button for simplifying the process. It does its job and our analysts use it, but it still isn’t the best model.
-
-If an analyst has to click it, they’ve already spent time triaging a rule that could have been proactively tuned. We wanted something that finds those rules before analysts tell us about them, a weekly engine that scores every detection rule against noise rate and alert volume, as well as silence, and delivers a prioritized digest before our team's rule review. In this blog post, we cover how we built it using Elastic Workflows.
-
-What is Elastic Workflows?
-
-Elastic Workflows is a native Kibana automation engine that reached general availability (GA) in Elastic 9.4. You define multistep automations in YAML (such as triggers or sequential steps, or connectors to external services, like Slack and Jira), and Kibana runs them on schedule or on alert fire. It can also run them on demand. No security orchestration, automation, and response (SOAR) platform or external orchestration is required. The automation runs where the data lives.
-
-A workflow can query Elasticsearch with Elasticsearch Query Language (ES|QL), call a Kibana AI agent to reason over the results, open a case, post to Slack, and tag an alert, all in sequence with conditional branching. If you’re new to Workflows in a security context, the Security Labs guide on building automated security playbooks is the most practical starting point. The Elastic Workflows GA announcement covers case management in detail, and the Search Labs post has the clearest YAML authoring tutorial.
-
-How we score detection rules: The tuning framework
-
-To move from reactive analyst feedback to automated, proactive detection-tuning identification, we built a scheduled workflow using native Kibana features and ES|QL. Before writing any workflow logic, we established a tiering framework to score detection quality across our telemetry. Following is an example of what we used in our framework:
-
-Digest section
-
-Trigger
-
-Action
-
-🔴 Tier 1 (high noise)
-
-Noise rate ≥70% with ≥10 closed alerts in 90 days
-
-Immediate tuning
-
-🟡 Tier 2 (moderate noise)
-
-Noise rate 50%–69% with ≥10 closed alerts
-
-Schedule for review
-
-📈 Tier 3 (trends)
-
-Volume growth >25%, or high volume with no false positive (FP) data
-
-Flag the trend
-
-⚠️ Rule issues
-
-Active execution errors, warnings, or partial failures
-
-Map error to remediation step
-
-💔 Broken rules
-
-Silent ≥45 days with non-OK execution status, or no longer in the detection engine
-
-Investigate or retire
-
-With the tiers defined, the workflow's job is straightforward; that is, run targeted ES|QL queries against closed-alert data and pass the results to an AI summarization pipeline. Everything runs inside Elastic Workflows.
-
-The ES|QL queries that score detection rule noise
-
-Note: index: .internal.alerts-* is a placeholder for our actual index.
-
-There are seven query steps, as shown in the following table. The first five use ES|QL; the last two call the detection engine API directly:
-
-Type
-
-Query purpose
-
-Source
-
-Time period
-
-ES|QL
-
-False positive and noise rate per rule
-
-index: .internal.alerts-*
-
-Last 90 days
-
-ES|QL
-
-Alert volume
-
-index: .internal.alerts-*
-
-Last 30 days versus prior 60-day window
-
-ES|QL
-
-Silent rules (30 most recent, plus a total count)
-
-index: .internal.alerts-*
-
-Greater than 45 days ago
-
-Kibana API
-
-Rule execution health
-
-/api/detection_engine/rules/_find
-
-Rules with errors in the last 24 hours (up to 100)
-
-Kibana API
-
-Recently modified rules
-
-/api/detection_engine/rules/_find
-
-50 most recently updated rules
-
-Query sources for AI Detection Rule Tuning: Kibana API and ES|QL lookups with index and time period detail.
-
-The two exclusion filters that every query shares
-
-All five ES|QL queries listed above share two exclusion filters at the top. WHERE kibana.alert.severity != "low" drops low-severity alerts. We track low-severity alerts internally but don’t announce them to analysts. Including them would inflate noise rates and misrepresent the analyst experience. WHERE NOT MV_CONTAINS(kibana.alert.rule.tags, "SEND_TO_DEV") removes rules still in validation; they shouldn’t appear in the weekly digest until promoted to production. Of course, if you use low-severity alerts in a different way, you can amend or drop this part.
-
-Query 1: False positive and noise rate per detection rule
-
-Query 1 calculates noise rate per detection rule across 90 days of closed alerts. COUNT_IF doesn’t exist in ES|QL; the workaround is EVAL is_fp = CASE(condition, 1, 0), followed by SUM(is_fp). Integer division also truncates, so 17 / 36 evaluates to 0, not 0.47. Noise rate calculations must multiply before dividing: ROUND((fp_count + bp_count) * 100 / total_closed, 1).
-
-Queries 2 and 3: Alert volume over 30 days against the prior 60
-
-ES|QL doesn’t support splitting a single aggregation across two time windows in one query; there’s no conditional count by time range. Volume trend requires two separate queries with their ranges split at the 30-day mark. The AI summarization step compares them to detect rules that are spiking or declining.
-
-Query 4: Detection rules silent for more than 45 days
-
-We don’t expect rules to fire every day or even every month (our incident response team would disown us), but we do need to catch rules that have stopped firing entirely due to broken data pipelines or field schema changes, along with those as a result of obsolete rule logic. The 45-day lower bound keeps the scope manageable; without it, the workflow would churn through every rule that had a quiet week. The workflow sorts by days_silent ascending and keeps the 30 most recently silent rules, because evaluating a longer list pushes the AI step past its timeout, and a rule that went quiet recently is also more likely to be fixable. A separate count query applies the same filters without the limit, so the digest can state how many silent rules weren’t evaluated.
-
-Query 5: Detection rule execution health
-
-Query 5 calls the detection engine _find API with a Kibana Query Language (KQL) filter to return only rules currently in an error, warning, or partial-failure execution state (typically a handful, not the full inventory). The results feed the ⚠️ Rule Issues section, and they’re cross-referenced against the silent rules list. A rule absent here is healthy but quiet; a rule present here is actively broken. The query only returns rules whose last execution was in the past 24 hours, so rules that have since been fixed or disabled drop out of the digest.
-
-- name: query_rule_health type: kibana.request with: method: GET path: "/s/{{ consts.space_id }}/api/detection_engine/rules/_find" query: per_page: 100 filter: 'alert.attributes.executionStatus.status:(error OR warning OR "partial failure") AND alert.attributes.executionStatus.lastExecutionDate > now-24h' use_server_info: true fetcher: skip_ssl_verification: true timeout: "30s" on-failure: retry: max-attempts: 2 delay: "15s" continue: true
-
-Query 6: Recently modified rules
-
-This query fetches the 50 most recently updated rules from the detection engine, sorted by updated_at descending. The AI cross-references this list against every Tier 1 rule. If a noisy rule was recently modified, it may have already been tuned and the 90-day noise window hasn’t caught up yet. Those rules receive a ⏳ flag and a softer recommendation rather than an immediate disable.
-
-- name: query_rule_updates type: kibana.request with: method: GET path: "/s/{{ consts.space_id }}/api/detection_engine/rules/_find" query: per_page: 50 sort_field: updated_at sort_order: desc use_server_info: true fetcher: skip_ssl_verification: true timeout: "30s" on-failure: continue: true
-
-How the AI agent builds the Slack digest
-
-Once the five ES|QL queries and two detection engine API calls return, the workflow calls the AI agent using the ai.agent step. The converse endpoint has a ~5-minute server-side timeout that the agent's reasoning time regularly exceeded; ai.agent bypasses it.
-
-The agent receives all seven result sets as structured data in a single prompt: noise rates, volume trends (30 days versus 60 days), silent rule lists, execution health logs, and recent modification history. We instruct it to synthesize these into a Slack digest that mimics our manual prioritization flow.
-
-On top of the tier rules, the agent applies three modifiers before it writes anything:
-
-Signal
-
-Flag
-
-Agent behavior
-
-Tier 1 rule appears in the recently modified list
-
-⏳
-
-Soften the recommendation; the 90-day window may not have caught up
-
-Tier 1 rule with 30-day volume below 25% of the prior daily average
-
-📉
-
-Note that an existing fix appears to be working
-
-Three or more rules failing with authentication errors at once
-
-None
-
-Report as one possible auth-key incident rather than listing each rule
-
-Tier 2 (50–69% noise) rules get flagged for routine review. Tier 3 spotlights significant volume growth (>25%) or rules with high volume that never appear in the false positive tracking dataset. Execution health data feeds a separate ⚠️ Rule Issues section, where common error messages, like "Unable to find matching indices," are mapped to specific remediation steps. In the 💔 Broken Rules section, silent rules with a non-OK execution status are marked as actively broken; rules absent from the health data that no longer exist in the detection engine at all were likely deleted or renamed.
-
-The output is formatted strictly for Slack: bold rule names, emoji tier headers, bullet lines, with zero meta-commentary. It posts directly to the channel as is. The digest is built in two parts (tiers; and broken rules and rule issues) and posted as two separate Slack messages, because a single long message was split by the Slack connector into dozens of small fragments.
-
-- name: build_digest type: ai.agent with: agent_id: "{{ consts.digest_agent_id }}" message: >- You are producing the Proactive Rule Tuning Recommender weekly digest for the Elastic TDR Detection team. Output ONLY the Slack-formatted digest — no preamble, no meta-commentary, no statements about what you are doing or what the digest contains. Your response will be posted directly to Slack as-is. Start with a one-line header in this exact format (fill in dates from report_date below): *📋 Rule Tuning Digest — week of {report_date} | FP window: {compute report_date minus 90 days} – {report_date}* Then a blank line, then the first tier section. FORMATTING — Slack mrkdwn only. Do NOT use Markdown table syntax: - List each rule as a single bullet line: *Rule Name* — noise_rate% noise (fp_count FP · bp_count BP · tp_count TP) | total_closed closed → Recommended action - Use these emoji for tier headers: 🔴 Tier 1, 🟡 Tier 2, 📈 Tier 3, 💔 Broken Rules, ⚠️ Rule Issues. <instructions truncated for brevity> timeout: 8m
-
-Automating this step cuts what would otherwise be a multi-index manual review down to reading a Slack message. Instead of pulling log counts or querying quarterly metrics, engineers see exact rule names, noise percentages, closure counts, and trend directions, and they can go straight to remediation. For more on how we’re using AI throughout this process, read Aaron Jewitt's Inside Elastic InfoSec's agentic SOC: cutting alert triage from 30 minutes to under 3.
-
-What the first run found
-
-The first real run came back with actual signal. Every rule in the false positive dataset had a noise rate of 94% or higher, and two Kibana operational monitoring rules had surged by more than 145% in the prior 30 days. Plus, 20 rules had fired no alerts in 46–50 days. The digest named the specific rules, with closure counts and noise percentages, not category summaries.
-
-Maggie Musquez's work on raising AI triage accuracy from 60% to 92% showed that the gains come from better context, not better models. The same holds for workflow authoring. A prompt that captures real operational constraints (for example, which tiers matter and which signals indicate a rule has already been tuned, along with which errors map to which fixes) is worth more than a generic summarization instruction, because it tells the model where the data will mislead it.
-
-What the weekly rule-tuning workflow does
-
-Every seven days, the workflow runs the following steps in under 10 minutes:
-
-Queries 90 days of closed-alert outcome data from .internal.alerts-*, excluding low-severity alerts and rules tagged SEND_TO_DEV.
-
-Scores every rule with 10 or more closed alerts against noise rate, recent volume, and prior-period volume.
-
-Queries rules that have been silent for 45 days or more.
-
-Queries the detection engine for rules with active execution errors, warnings, or partial failures.
-
-Queries the 50 most recently modified rules to identify Tier 1 candidates that may already have been tuned.
-
-Passes all seven result sets to a Claude-powered AI agent that classifies, ranks, detects broken rules, flags recently tuned candidates, and formats a Slack digest.
-
-Posts the digest to the team channel before Thursday's loud-rule review.
-
-The shift from analyst-initiated tuning requests to a weekly proactive check changed how the team manages detection quality. The workflow runs inside the infosec-detections space, keeping noise down across thousands of alerts without adding head count or tooling.
-
-This is one piece of the broader agentic security operations center (SOC) picture that Aaron Jewitt's series covers, specifically the detection team's view before cases are created. His agentic SOC post covers what happens at the analyst end, once a workflow has already populated a case.
-
-The Open tuning request? button still exists and is useful when an analyst catches something before the weekly run. The ideal outcome is that they never need it, because the workflow found the same rule three days earlier.
-
-My next post takes this a step further and covers a separate workflow that automatically opens GitHub issues for every rule that the digest flags, each prefilled with recommended tuning actions.
-
-### [Deloitte Accuses Contractor of Stealing AI Trade Secrets](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMTBVUzNHZjh6WmREUFBDNHFRSWtOUzhiQ3BuT0h5eXBBM3p1MXdlOXV3cFNWaVZTY0pHTUVSZThKVmprR0hRdVd5cVdmakhULXZJT3RPb1IyY3lMdnFNRTVWaXRFVjVLTS1CVDRlZlhlby1rQUJrMUV4OS00MHZDUXRmakZGSkda?oc=5)
-2026-12-02 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
-### [Accenture, Foxconn confirm breaches after ransomware groups claim attacks](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRbGJIb0MxNGx6VUtUUGFlR1QyY0VIdlE0ejY1NWFWd3lZU2pNa2lzVXJuUFVKRDV0QWtJV2cwVUp6M1hCc1M0VVBNajRpMDBYbm41NVk4ajMtYWNETmlFX0luZ3U4LUFtX2c?oc=5)
-2026-12-02 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
-### [Accenture investigates INC Ransom's claim that it stole more than 35 GB of data](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFJ1aldEZXlXV3V1cEt3QWVXM29FRHlTNlpSM3RsNVpXWElBV0trU21KWG5HTGt4Y3dPVS0yUEVoWmdlR3dVZFpoSWJRbkIyck5adDR3QUoxdDhMUjljc0w2bjhsUnkwS2dsazlVaWUzclZVcWxWcEZQdEdDYVg0S2ljZURJbEU3N011YWp5MFhVaTBfWjluRzlueGdjMFB6RWVybEJySm1ESmlEa1FiZDBVNkY?oc=5)
-2026-12-02 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
-### [Fake Adobe Update Emails Are Handing Threat Actors Remote Control of Victims’ Computers](https://cofense.com/blog/fake-adobe-update-emails-are-handing-threat-actors-remote-control-of-victims-computers)
-2026-12-02 · Cofense Blog
-Evidence: first-party · single source · full text
-
-> In about 39% of reports, threat actors delivered more than one remote access tool or credential phishing in the same campaign, which gives them a second way back in if the first...
-
-By: Max Gannon, Intelligence Team
-
-Threat actors are sending emails that push a fake software update page, most often posing as Adobe, and the update installs a technically legitimate remote access tool that is abused as a remote access trojan which lets them see and control the victim's computer and even install additional malware. Cofense Intelligence reporting on this activity from January to October of 2026 is up more than 5x over 2025. Because the remote access tools seen in these campaigns are real software that many IT departments use for legitimate purposes, security tools have a harder time telling a threat actor's copy from an IT team's copy. Cofense Intelligence assesses that this activity will very likely continue to increase through the end of 2026 and into 2027.
-
-Key Points
-
-Cofense Intelligence reports on campaigns using a fake software update to prompt installation of malware rose more than 5x from 2025 to 2026 to date.
-
-In emails that used a “software update” as a lure to convince victims to install malware, Adobe was spoofed in 31% of all software update campaigns and was seen more than five times as often as Zoom, the next most common brand.
-
-Technically legitimate remote access tools (RATs) that were abused and used as malware, such as ConnectWise RAT, were delivered in 99% of campaigns.
-
-ConnectWise RAT was the most commonly delivered malware, appearing in 60% of all software update campaigns and as the only content delivered in 51% of campaigns.
-
-The pages delivering malware used advanced methods to fingerprint visitors or deny access to defenders in 66% of campaigns.
-
-Cofense Intelligence consolidates campaign data like indicators of compromise (IOCs), which are technical clues such as malicious web addresses that show a threat is present, phishing email content, and campaign context in Active Threat Reports (ATRs). ATRs contain the full infection chain from the initial phishing link to the final malware file or credential phishing resource. If one ATR IOC appears in the organization, cybersecurity professionals can read the ATR to understand the phishing attack’s impact and mitigations. Each ATR has been curated by a human analyst. This human-vetted intelligence provides defenders with the context and the campaign information needed to mitigate future phishing attacks. For campaigns that use a “software update” as a lure to install malware, some of the most notable, actionable, intelligence can be found in ATRs 411304, 425200, 424010, 424041, and 425066.
-
-How the Malware Delivery Campaign Works
-
-The malware delivery campaign is a short chain of steps, and each step appears normal to those not paying attention.
-
-An email asks the reader to open a shared document, join a video meeting, or handle a tax matter. The sender name displays as a familiar company or agency. In the data, Adobe, Zoom, Microsoft, Google, and Docusign lead the named brands, and tax agencies and services such as the Internal Revenue Service (IRS), Canada Revenue Agency, and TurboTax also appear.
-
-Figure 1: TurboTax-spoofing, taxes-themed emails from ATR 425200 which delivers an embedded link to an Adobe-spoofing site that claims to deliver a software update which is in fact ConnectWise RAT.
-
-The link opens a web page that may first ask the visitor to tick a CAPTCHA box. This step appears in 55% of reports.
-
-The page announces that the visitor must update Adobe, Zoom, Docusign, or similar software to see the file or join the meeting, then offers an installer.
-
-Figure 2: The Adobe-spoofing page that claims to deliver an update which is in fact ConnectWise RAT from ATR 425087.
-
-The installer is a technically legitimate remote access tool that has been abused by threat actors to act as malware, typically a remote access trojan. After it runs, the threat actor has full control of the computer, including uploading additional malware.
-
-Because many companies run the same tools as these threat actors abuse on purpose, security tools often cannot separate a threat actor's copy from an IT team's copy. Employees also have little reason to doubt an update prompt, since legitimate software often asks for updates.
-
-Growth Since Last Year
-
-Figure 3: Share of all fake software update reports published in each month, January 31, 2025 to October 31, 2026.
-
-Although recent months in Figure 3 show a downturn, volume rose sharply from 2025 to 2026, and even the lower recent months remain above 2025 levels.
-
-The Brands Threat Actors Spoof to Deliver RATs
-
-Table 1: Brands spoofed in campaigns using software updates as a lure to deliver malware.
-
-Brand Spoofed by Threat Actor
-
-Share of Campaigns That Spoof a Brand
-
-Adobe
-
-57%
-
-Zoom
-
-10%
-
-Microsoft
-
-10%
-
-Google
-
-7%
-
-Docusign
-
-6%
-
-Most brand spoofing in these campaigns comes from the contents of the original emails rather than the landing pages, although Cofense Intelligence and the Cofense Phishing Defense Center have recently begun tracking the brands of separate stages for additional clarity and context. The brand of the email is now tracked separately from the brand of the landing page and the brand of the attached or downloaded files.
-
-Adobe and Zoom are the brands most suited to this phishing campaign because offices handle PDF files and video meetings all day, which makes a request to update the software feel routine. The remaining brands include tax and benefit agencies, with the IRS, Canada Revenue Agency, Australian Taxation Office, and Social Security each appearing in about 1% of reports or fewer. All tax related brands combined accounted for 9% of branded campaigns.
-
-The Remote Access Tools That Threat Actors Install
-
-ConnectWise ScreenConnect, which Cofense Intelligence labels ConnectWise RAT, is the program threat actors install most often, appearing in 60% of all software update campaigns (Table 2).
-
-Table 2: Technically legitimate, abused, remote access tools delivered in campaigns using software updates as a lure to deliver malware
-
-Remote Access Tool
-
-Share of Campaigns Where This RAT is the Only Malware
-
-Share of All Software Update Campaigns (Including Multi-Stage and Credential Phishing)
-
-ConnectWise RAT
-
-51%
-
-60%
-
-GoTo RAT
-
-8%
-
-10%
-
-Datto RMM
-
-0%
-
-8%
-
-FleetDeck
-
-6%
-
-5%
-
-Splashtop
-
-0%
-
-4%
-
-Itarian RAT
-
-4%
-
-3%
-
-The shares of malware families differ when a malware family or tool is delivered alone versus when it is delivered by a different malware family or tool that is already in place. In about 39% of reports, the threat actors delivered more than one remote access tool or credential phishing in the same campaign. This is the most notable in the case of ConnectWise RAT which is the malware family most often delivered by other malware both within software update themed campaigns and as part of all malware delivery campaigns observed by Cofense Intelligence. This is most pronounced for ConnectWise RAT, which is delivered by other malware more often than any other family, both in software update campaigns and across all malware delivery campaigns that Cofense Intelligence observes. In 14% of reports with multiple deliveries, specifically a subset of the ones with advanced fingerprinting methods, credential phishing content was also delivered. This typically means Windows users receive malware, Mac users receive credential phishing, and Android users receive Android malware.
-
-Why Simple Remote Access Tools Give Threat Actors Lasting Access
-
-A remote access tool that a threat actor installs through an email campaign can become a long-term presence inside an organization and open up the organization to a host of threats days, or even months after the initial installation. Most remote access tools let whoever controls it see the screen, use the keyboard and mouse, as well as copy, upload, download, and run files. This gives a threat actor the same access as an employee sitting at that computer, and sometimes even the same access level as IT or help desk.
-
-A threat actor who stays quietly on a computer can watch normal work as it happens. Watching the files an employee opens and the systems they sign in to can reveal privileged information such as administrator logins, financial statements, or revenue records that threat actors can later use. The threat actor can also use the computer to deliver additional payloads such as information stealers or even ransomware. From there, the threat actor can move laterally from the first computer to others on the same network. In about 39% of reports, threat actors delivered more than one remote access tool or credential phishing in the same campaign, which gives them a second way back in if the first is found and removed.
-
-Access gained through a remote access tool can also be sold. Some threat actors, known as initial access brokers (IABs), specialize in gaining entry to organizations and selling that entry to others, so a computer infected by one threat actor can end up in the hands of another. A buyer, such as a ransomware group, can then act at a later date, which makes the harm harder to connect to the original phishing email.
-
-Threat actors have little reason to use advanced techniques when a free, difficult to detect, and feature rich tool gets them access potentially for an extended period of time. Remote access tools are ready made, have a large number of capabilities, and in many cases are available as free trials that require little information to obtain. They can also be harder to detect by both AI-driven and other automated solutions. Legitimate remote access tools are typically digitally signed with valid signatures and use additional resources that are also digitally signed. Many security tools give signed software a high level of trust, and the network traffic a remote access tool creates resembles the traffic of a help desk assisting an employee. To a security tool, a threat actor's session is often indistinguishable from a legitimate one.
-
-Summary
-
-Threat actors are sending emails that push fake software updates, most often posing as Adobe, and the updates install technically legitimate remote access tools that are abused by threat actors as remote access trojans that give them lasting control of the victim's computer. Cofense Intelligence assesses that this activity will very likely stay at or above its current level through the end of 2026 and into 2027. A single employee clicking one update prompt can give a threat actor the same access as someone seated at the keyboard, including email, shared files, and banking portals. Once in control, the threat actor can also upload additional malware to the computer.
-
-The campaign works because every step looks like ordinary office routine. An email from a familiar company or agency asks the reader to open a shared document, join a video meeting, or handle a tax matter. The link opens a web page that then says the visitor must update software such as Adobe or Zoom, and the installer it offers is the remote access tool. Many companies run these tools on purpose, so security tools have a harder time telling a threat actor's copy from an IT team's copy, and employees have little reason to doubt an update prompt.
-
-Adobe is the brand spoofed most often, in 31% of all software update campaigns, and in 57% of campaigns spoofing a brand, which is well ahead of Zoom, the next most common brand. This is likely because offices handle PDF files and video meetings all day. ConnectWise RAT is the most commonly delivered tool. It appears in roughly 60% of campaigns and is the only tool delivered in 51%, while about 39% of reports show more than one tool or credential phishing delivered in the same campaign, which leaves a second way in if the first is removed. Many of the web pages check details about each visitor's device, which helps threat actors deny access to defenders and send the right content to each device, and these methods appear in 66% of campaigns. Reporting on this activity has grown sharply compared with the same period of 2025, and although monthly volume has eased from its peak, it remains well above 2025 levels. Organizations that allow only approved remote access tools on company computers, and that teach staff to get software updates only through IT, will reduce their exposure.
-
-Mitigation
-
-Automated tools struggle with this campaign because the final program is technically legitimate software that many companies run intentionally. A scanner that finds ConnectWise on a computer has no built-in way to know whether the IT team or a threat actor installed it. Context makes the difference, because an employee who knows the help desk never asks staff to install anything from an email link will stop at the update prompt, and an administrator who keeps a list of approved remote access tools will spot an unexpected one right away.
-
-Several steps work well together:
-
-Establish and enforce a software allowlist for remote access tools, which is a list of the only programs approved to run. Any program not on the approved list should be blocked from installing on company computers. Organizations without an allowlist should at minimum block the digital certificates of remote access tools they do not use.
-
-Alert security teams when a new remote access tool or service appears. Useful signals include installers launched from the Downloads folder, connections to unfamiliar remote access tool servers, and newly installed services. Application control tools can also limit who is allowed to run installer files. A threat actor's copy and an IT team's copy look alike, so an alert tied to the approved list is more dependable than a malware signature.
-
-### [SN 1107: Did AI Crack Quantum Crypto? - The Cryptography Incident Review Group's Assessment](https://twit.tv/shows/security-now/episodes/1107)
-2026-12-01 · Security Now
-Evidence: press · single source · full text
-
-> Linux's Network File System has an RCE vulnerability
-
-Rumors surged this week that AI had cracked RSA-2048, but the real story is even more fascinating: AI has begun reshaping cryptography, not by breaking it, but by possibly helping build stronger algorithms. From a fresh 1Password breach to debates over Cloudflare's role in blocking harmful content, Steve Gibson and Leo Laporte dig into the gray areas where security, privacy, and ethics collide.
-
-1Password suffers an employee-triggered breach.
-
-Linux's Network File System has an RCE vulnerability.
-
-EDR vendors (and Defender) move out of Windows' kernel.
-
-A listener asks whether or not there's a port 0.
-
-The distinction between "Super" and "Artificial" Intelligence.
-
-Is there a new reason to consider "three dumb routers"
-
-Does Cloudflare have a moral obligation to block content?
-
-A listener's Supply Chain Guardian work gets noticed.
-
-How CA's DROP privacy program protects user information.
-
-Listeners were able to customize their TVs.
-
-One listener managed to unbrick his home's heater.
-
-What's all this about AI cracking security encryption?
-
-Show Notes - https://www.grc.com/sn/SN-1107-Notes.pdf
-
-Hosts: Steve Gibson and Leo Laporte
-
-Download or subscribe to Security Now at https://twit.tv/shows/security-now.
-
-You can submit a question to Security Now at the GRC Feedback Page.
-
-For 16kbps versions, transcripts, and notes (including fixes), visit Steve's site: grc.com, also the home of the best disk maintenance and recovery utility ever written Spinrite 6.
-
-Join Club TWiT for Ad-Free Podcasts! Support what you love and get ad-free audio and video feeds, a members-only Discord, and exclusive content. Join today: https://twit.tv/clubtwit
-
 ### [Supply chain resilience in a semiconductor-powered world](https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world)
 n/d · McKinsey Insights · McKinsey
 Evidence: first-party · single source · excerpt only
@@ -79870,77 +76528,7 @@ Evidence: first-party · single source · excerpt only
 Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply stability will gain a competitive advantage.
 
 
-## Business & Industry News (48)
-### [Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data; Settlement Requires Security Improvements](https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/)
-2026-12-29 · Databreaches.net
-Evidence: press · single source · excerpt only
-
-> Another data breach enforcement action by New York’s Attorney General
-
-Another data breach enforcement action by New York’s Attorney General. Note the cybersecurity improvements required by the settlement. December 28, 2026 NEW YORK – New York Attorney General Letitia James today joined the attorneys general of Connecticut and Massachusetts in securing $7 million from Yale New Haven Health, an academic health system based in Connecticut,...
-
-### [CrowdStrike Named a Frost Radar™ Visionary Leader in Exposure Discovery, Assessment, and Prioritization](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-frost-radartm-visionary-leader-exposure)
-2026-12-28 · CrowdStrike IR News · CrowdStrike
-Evidence: first-party · 2 sources · excerpt only
-
-> As AI collapses the window between vulnerability and exploitation, CrowdStrike ranks highest of all vendors in Innovation, with Falcon Exposure Management prioritizing what...
-
-As AI collapses the window between vulnerability and exploitation, CrowdStrike ranks highest of all vendors in Innovation, with Falcon Exposure Management prioritizing what adversaries will actually exploit AUSTIN, Texas --(BUSINESS WIRE)--Dec. 28, 2026-- CrowdStrike (NASDAQ: CRWD) today announced
-
-### [2026: The year cybercriminals hired an AI workforce](https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce)
-2026-12-28 · Malwarebytes Labs
-Evidence: first-party · single source · full text
-
-> Attackers are now using AI to carry out cyberattacks themselves, rather than simply to write more convincing phishing emails
-
-In this article
-
-Cybercriminals are using AI to carry out complex cyberattacks with little human intervention
-
-AI can find and exploit overlooked security weaknesses at unprecedented speed and scale
-
-Stolen customer data could fuel more convincing scams, fraud, and attempts to break into your online accounts
-
-For years, security experts have warned that AI would change cybercrime. In 2026, those changes came faster and had a bigger effect than many of us expected.
-
-Attackers are now using AI to carry out cyberattacks themselves, rather than simply to write more convincing phishing emails. On December 16, CERT-EU, the cybersecurity service for EU institutions, said that since October it has been responding to a growing number of incidents in which attackers used AI to drive the attack. It called this a fundamental shift. AI is carrying out much of the hacking operation, with human operators likely overseeing the process.
-
-Consumers may never see one of these attacks taking place. But the data stolen in these attacks could fuel the next scam email you receive, the next fraudulent phone call, or the next attempt to break into your bank account. Here’s what changed and what it means for you.
-
-The techniques aren’t new, but the speed is
-
-The attacks aren’t magic. CERT-EU says the techniques aren’t new, but the speed and scale are. The way in is usually mundane: a default password, a forgotten internet-facing application, an unused account that still works, or an access token left where it shouldn’t be.
-
-What this means is that no weakness is too small, obscure, or tedious for it to be found and tried. These tools can chain several low-severity problems into one serious breach.
-
-The tools are called agentic offensive frameworks. Given a target and an objective, they can plan the attack, assess their progress, and adapt when one route fails. Names include ARTEX, CyberStrikeAI, Cairn, PentAGI, and HexStrike. The original ARTEX code repository was taken down in October, but copies and modified versions remain freely available.
-
-That makes the use of such powerful tools no longer limited to state-sponsored attackers. Capabilities that once required a highly skilled team are now accessible to a much wider range of attackers, including cybercriminals motivated purely by financial gain.
-
-When an AI agent breaks into a company, it doesn’t stop at one server. CERT-EU describes the tools stealing passwords, keys, and tokens, reusing them across systems, and planting backdoors to regain access later. The supply chain is a particular worry. Suppliers, contractors, and IT service providers with access to a company’s systems can also provide a way in for attackers. CERT-EU expects AI-driven supply chain attacks to increase.
-
-How this affects consumers
-
-For you, the fallout may be familiar, but the speed and scale of these attacks are cause for concern:
-
-Stolen customer data, such as names, email addresses, phone numbers, and order histories, from retailers, airlines, or other service providers.
-
-Targeted scams built using that stolen data. A message that quotes your real order number, your real account manager, or your recent purchase is much more convincing.
-
-Credential stuffing, where attackers try stolen usernames and passwords on your other accounts.
-
-Supply chain attacks can also make it harder to know whether your personal information has been compromised. A single attack can span multiple devices, accounts, cloud services, and code repositories, making it difficult for a company to establish the full extent of the breach.
-
-It may take time for a company to determine what was taken, so you may not hear immediately. And you may receive a breach notification from a company you’ve never heard of, let alone knew they had your personal information.
-
-CERT-EU expects AI-driven attacks to keep increasing in the coming weeks and says reduced staffing and slower response over Christmas and New Year are likely to create favorable conditions for attackers. As CERT-EU puts it:
-
-“AI agents don’t take holidays.”
-
-What do cybercriminals know about you?
-
-Use Malwarebytes’ free Digital Footprint scan to see whether your personal information has been exposed online.
-
+## Mergers & Acquisitions (11)
 ### [Proofpoint Completes Acquisition of Varonis](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis)
 2026-12-28 · Proofpoint Blog · Proofpoint
 Evidence: first-party · single source · full text
@@ -79987,40 +76575,6 @@ For VaronisMediaFGS GlobalVaronis@fgsglobal.com
 
 InvestorsTim Perz+1 646-640-2112investors@varonis.com
 
-### [The hidden risks of system integration. (Encore) (T-Minus: Space-Cyber Briefing)](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/732/notes)
-2026-12-27 · CyberWire Daily
-Evidence: press · single source · full text
-
-> Host Maria Varmazis sits down with ⁠Vito Askins⁠, founder of ⁠Green Until Integration Consulting⁠, to discuss risk accumulation and operational readiness
-
-Though many look to ensure that they meet mission readiness requirements, overreliance on these practices can allow hidden risks to go unchecked.
-
-Host Maria Varmazis sits down with ⁠Vito Askins⁠, founder of ⁠Green Until Integration Consulting⁠, to discuss risk accumulation and operational readiness. The two look at how these integration risk can often go overlooking during systems integration monitoring efforts.
-
-Key Sources:
-
-⁠⁠Everything Was Green Until Integration.⁠⁠
-
-Like what you heard? Be sure to subscribe to our free Signals and Space Briefing⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠, our Sunday newsletter covering the intersection of cybersecurity and space. Subscribe at: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://thecyberwire.com/newsletters/signals-and-space⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Is there a topic or person you’d like to hear on our show? You can send your questions and feedback to ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠space@n2k.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠. You can also fill our our audience survey: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://www.surveymonkey.com/r/NJYCN2P ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
-
-T-Minus: Space-Cyber Briefing is a production of N2K CyberWire. ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠N2K⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ is your nexus for discovery and connection for people, technology, and ideas shaping the future of secure innovation. Learn how at ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠n2k.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠.
-
-### [Cloudflare Tops Cybersecurity Valuation Rankings as AI Rally Sparks 2027 Investment Debate](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1I1OFpKZTFKLVVQNVVfdU82bDNxUFduVERBU21LNVlTakRlSEZIaTFDSHlpYUdjejZJb0J1djVXbURwX2U3SHdiRXZWcG9fTTR6Mm1HZU02WDE3UlR6bmYtdVRWQUl5YnZzeElsNnRqUE1QZkcyZjd4Y3Z5UUdFS1BSbW1sNVNqUlFQT3Y1OUJ3Ti0yZW45dUNfbTZkRjVibnJkX1I1bnNsUm8tME9FckJ0emR5Z1V1WmxlXy1WWG8?oc=5)
-2026-12-24 · Google News: NCC Group · Cloudflare
-Evidence: aggregator · aggregator only · no text
-
-### [Acquisition Premiums Report: Q3 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVElQVDdjS1c0cGVMWmgtR2tKY0RsNHpFZFByVk55RVpFaDM2bWNfbG92Q1NNSlIyMkJyeEpqNGxNLTNQbGUzRDR2VmRINUpHM2RhVXJQMXlmTGlySTB6Wk9TMVNoZDBWRUxqS1d6cEwtclBLTWZqa2JSOHZpc3h0ODBualNZZG5XVlE?oc=5)
-2026-12-24 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
-### [The cheapest and priciest cybersecurity stocks of 2026 - Fiscal.ai](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbmU1RG9DSXJ1VDFzQzlUVmRZRDFYbF9rOE9Wc3c2MHhKTV9oUk96dnlmemdFYk1LUkFVaVZZRkpqaU1TU0k0Vzg0RTBaUHg5RmlYaEpVNGc0YlFOZmVuRW02T0w1OVNjVDdOYnh0LWNHaGF6ZjZYcmQ1aTkwZTd1VGt2dlpOOTFGaS1GbjVqeHFOVG9rZGhaMl81a3BBaGxTME1QdG1UNlRMNS1SbXBkOVBWaC1HU1NNejY5eWhoZXpGUkVxV3c?oc=5)
-2026-12-23 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
-### [Booz Allen to Host Conference Call to Discuss Third Quarter Fiscal 2027 Results on Friday, January 29, 2027](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQnZKZVR6QUZmeWpYNXpzNy1TbTh6aFZpaVNXN3ZKY3BLVXhKYUFFa0swTjQwN1ljVkJtWGVyalJUb2d4SU0yX2xEWXNoNmV5R2dkZG4wZUd4WWVEZTZXcU8tSGIwRDk3c3BiN1BZa3BIQkMyaC0zTGZVNHN2djVSSjREdm5weXZTVWpoYjk1MDhmWC1wOFZWVkw1aXkyNjFUTG55WG83RUtWZDR6S0M1RWxnZTlObXNzT1FOWDhtd184ZGZCNGdGdUdSNmhfVVBPcFNkSEk4cjNCbkttYkpRWWV6VTBPSVNSbGJJVEhQbmg1OU5q?oc=5)
-2026-12-23 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
 ### [Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-terra-security-bringing-agentic)
 2026-12-23 · Palo Alto IR News · Palo Alto Networks
 Evidence: first-party · single source · excerpt only
@@ -80028,50 +76582,6 @@ Evidence: first-party · single source · excerpt only
 > Organizations will be able to continuously identify exposures, reveal real-world risk and remediate attack paths at machine speed
 
 Organizations will be able to continuously identify exposures, reveal real-world risk and remediate attack paths at machine speed. SANTA CLARA, Calif., Dec. 23, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced its intent to acquire Terra
-
-### [Machine-Speed Attacks Need Machine-Speed Defense: Snyk Partners with CMU CyLab](https://snyk.io/blog/snyk-partners-with-cmu-cylab/)
-2026-12-23 · Snyk Blog · Snyk
-Evidence: first-party · single source · full text
-
-> Snyk joins CyLab's Cyber Autonomy Initiative at Carnegie Mellon University as a strategic partner and founding sponsor, bringing the software side of autonomous security, and...
-
-Snyk joins CyLab's Cyber Autonomy Initiative at Carnegie Mellon University as a strategic partner and founding sponsor, bringing the software side of autonomous security, and the offensive agents that attack it, to CMU's research.
-
-AI has made finding vulnerabilities extremely cheap. Proving which ones an attacker can exploit, and fixing them, is still what’s slow and expensive. Carnegie Mellon’s CyLab made that case in September, in The Case for a Federated National Agentic Cyber Range. That very month, CyLab researchers ran the latest open-weight models on multi-host cyber ranges, with no provider-enforced guardrails, and found them “already extremely capable at executing real, multi-stage network attacks.” Those attackers will go after the software AI is shipping, and that software is being written faster than anyone can test it.
-
-Snyk is joining Carnegie Mellon University's CyLab Security and Privacy Institute as a strategic partner and founding sponsor of the CyLab Cyber Autonomy Initiative. Co-directed by CMU faculty members Lujo Bauer and Vyas Sekar, the initiative is building the scientific foundations for autonomous cybersecurity systems that can detect, evaluate, and defend against threats at machine speed.
-
-For Snyk, this is a direct investment in closing the widening gap between how fast AI builds and attacks software and how fast security teams can respond. Snyk brings the software side of that research: the code AI writes, the coding agents that write it, and the AI applications, and agents, that come out at the other end. It also brings offensive agents that attack running applications every day.
-
-The AI that writes the code shouldn’t be the one that checks it. Autonomous defense needs the same independent check, measured against attackers as capable as the real ones. And then, merely bolting a language model onto legacy security tooling will not hold up when attackers operate autonomously.
-
-As Manoj Nair, CTO and Chief Innovation Officer at Snyk, put it, "How do you really drive safety and innovation together? You need to achieve some breakthroughs, not layers and layers of things that don't work at AI speed." Sekar, the Tan Family Professor of Electrical and Computer Engineering at CMU, shares that view: "Achieving cyber autonomy requires more than simply applying AI to existing security tools. We need to fundamentally rethink how we design, evaluate, and deploy defenses that can operate at machine speed."
-
-Snyk's Role on the Technical Advisory Board
-
-As a founding sponsor, Snyk holds two primary technical liaison seats on the Cyber Autonomy Initiative's Technical Advisory Board. Early board sessions focus on setting research priorities and reviewing the initiative's first faculty research RFP alongside Bauer and Sekar, with the first round of funded projects slated for early 2027. Representing Snyk on the board are two leaders from Snyk R&D: Nuno Loureiro, VP, Incubation Engineering, and Maximilian Baader, Staff Research Engineer.
-
-Loureiro brings both deep offensive security engineering and direct Carnegie Mellon roots to the table. Before joining Snyk through its 2024 acquisition of Probely, he co-founded and led Probely alongside fellow CMU Portugal Program alumnus Tiago Mendo, participating in the CyLab Venture Network as a startup partner. At Snyk, his work focuses on offensive security and incubation engineering, including Evo Continuous Offensive Security, where autonomous attack agents stress-test running applications and chain flaws into proven exploit paths.
-
-Baader leads AI security research at Snyk, developing methods to secure AI agents and evaluate the security of AI-generated software. He earned his PhD and completed postdoctoral research at ETH Zurich, with published work across NeurIPS, ICML, ICLR, and PLDI covering attacks and defenses for large language models, interpretability, and provable robustness. At Snyk's AI Security Summit in San Francisco in October, Baader moderated Sekar's research panel on autonomous attack capabilities and security risks, a conversation that helped spark this collaboration.
-
-What This Means for Snyk Research and Customers
-
-The Cyber Autonomy Initiative organizes its work around four connected areas: foundational AI and agentic capabilities for autonomous offense and defense, human-AI collaboration so operators can debug and trust autonomous systems, systems infrastructure for sandboxing and verification, and the open-source CyberAutonomy Arena. That arena evaluates complete autonomous attackers against complete autonomous defenders across realistic networked environments rather than static files that saturate quickly.
-
-Snyk's job in that loop is to ground academic research in production reality, by bringing that question to the application layer. Evo Continuous Offensive Security sends autonomous agents to test running applications and APIs from the outside in, chaining vulnerabilities into proven exploit paths. When those agents find an LLM, Agent Red Teaming takes over and tests the AI app itself.
-
-Securing software and AI-powered applications for more than 4,800 global customers gives Snyk firsthand visibility into how autonomous agents fail in enterprise environments, from insecure generated code to agents inadvertently exposing sensitive internal data. As Bauer, Professor of Electrical and Computer Engineering and Software and Societal Systems at CMU, noted, "By working with companies like Snyk, we can better understand the real-world problems security teams and their customers are facing and use this understanding to direct our research."
-
-For Snyk customers, that tight loop between frontier research and product engineering directly strengthens the Snyk AI Security Platform and Evo, Snyk's agent-security platform layer, built on the core tenet that the AI that writes the code shouldn't be the one that checks it. Securing AI-driven software requires independent, deterministic validation underneath AI systems and continuous adversarial testing that keeps pace with real attacker capability.
-
-Keeping that foundational research open matters just as much. "We believe research and innovation in AI security must remain open and accessible, rather than concentrated within a handful of powerful organizations," Nair said. Partnering with Carnegie Mellon CyLab ensures autonomous defense systems are built in the open, tested against real attack chains, and put into the hands of the teams defending production software.
-
-SEE EVO IN ACTION
-
-Secure AI adoption at scale with Evo
-
-Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.
 
 ### [Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/)
 2026-12-23 · Microsoft Security Blog · Bitdefender
@@ -80585,6 +77095,194 @@ Defending the inbox against prompt injection attacks | Microsoft Defender for Of
 
 The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first on Microsoft Security Blog.
 
+### [Two Alibaba employees in Beijing developed software acquired by US military that nearly entered its system](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOVmUzdEFxT1dpTG95MTBGSWZlR2xjeGNWRzhNYmlKUGlFLU9rZmxCa0tkVHdXVm9DanpZWDF1VjFrcV9rLXBNWDlubDM2ejFFUWFJSktfNF82aFVoU01PbmZqOHllSnV2bGZnTkwtWnkzMUpQVzdaWE5WQ2R2bjNNWmJWTlotNVpjTWxFSTNXd2lIc29zMldBbG0zRFZXT1Iyc3lpS0N5WWpDUTY3b0VCMzVHSHpNSFhXSVBqM0NDaHdHLWhPT2pRczJvNXlqNFhGQ3pHY1VxT08wbHNGSktTZVdzWGVjU05qU2J5OU5VUXQ0Q1Vsd0Z3czd4TFJicHF3T2pCQ2NnLTNFYThEYXY2RENPZXpOQ2JPZ0kycjhiRnJ0TExYbXhTWGZMd0lJcmtlZ1RFOUwxOFV2VUdaOFBqZXBBb2ppc1N5bWxmaFlGejV2UjA5amdKaUhNdTk1VmFJ0gHmAkFVX3lxTFBaNGxoRE1qVW81Ml9NU1g2bWtla1BzdFBGV0xTczd5bWNsMlRqTnJOdENGaE54bzljTDdCbUdhY1BFcjh0QmUwbTJOaG5jdmNpOExBa2dyejFnZ1lFWk1TR3hkZnlfM3lfQ2ZWMnVzQlJlVUdoUTZudEs1aVU3TTBUQnd5VURKc2xuNkE1MTRBZWVRclgyNWpuWGxVTmVaUDZrNHNWNHFsc1lvUlh3cC1rVnhhcmpsNzVYWUQxdHRteERJSm1qbjl1QnM3M1NfLUtoWm1Rcl9OQk9wdkUwY1k5RGFna2kwcy1CUDVqSUIwaDd4dDRxakV4MHpTS3BBMWwzWWMxNXU4bzByQmNEZDI2UU9EYlNsbndBSU5ybzRpc3JNTmcwVjBuN01veTVXS1gwNVBMOXRiSHNyTGhZdURoR0h2a3lNaEwtM2FpRGU4VFZaMm5jRnlJdnR2bXZZcWtFTW1mZFE?oc=5)
+2026-12-22 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
+### [Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-clutch-security-discover-and-secure)
+2026-12-17 · Palo Alto IR News · Palo Alto Networks
+Evidence: first-party · single source · excerpt only
+
+> Native integration into Prisma AIRS™ will uncover shadow AI, map the intersection of agents and non-human identities and enable real-time protection SANTA CLARA, Calif
+
+Native integration into Prisma AIRS™ will uncover shadow AI, map the intersection of agents and non-human identities and enable real-time protection SANTA CLARA, Calif., Dec. 17, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ: PANW), the global AI cybersecurity leader, announced today its
+
+### [Accenture (ACN) Completes Tokyo Cybersecurity Acquisition](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNjlPVFRQT2RGeTJEWjUxa3lBVkp5YVdFVEZCRWZYRGV1cWRiUXZvdWNRTjItMFpXbzJNRXJUelRQQnpsaUFUZVBCSjRWVVFMM1R1SWpJakcwemV5ajFzZVlpUXpnNkhwWnhGOVFFLV90Qk5MZ0h2Z3I4alh2SmgxVl9CYVh0TGNyTkRmX2ZTN1BHOE5DZ3FfOWdscElwVk1fb00xeFJhaWp5cEE?oc=5)
+2026-12-17 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture acquires Japanese cybersecurity player](https://news.google.com/rss/articles/CBMixAFBVV95cUxPYUlEY2hfMTAzRHZTSDdVRFM1Mlh5akljay1wM0xpaVMyQnNodGlQWU5zRGFWbUwzdjRMQVhvYTZzLVVZZHhDU0xReEVEalB5dTZMeTd1Wm55SHlNRE1zbUgyOUxkRE92dWV5SDdya21mbk9fQWRjb0hhWTlOR3E5UUFBcHE3WVpWWFNHZ055VDVxUVphb29YeVkwcG1UYmY5bEJuUkxpM3gtUWpRbk5NLXBHRUR6bDhhQ2N4d3g1Y0lZSUFP?oc=5)
+2026-12-16 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture acquires Indigo Consulting to expand identity cybersecurity services](https://news.google.com/rss/articles/CBMicEFVX3lxTFBwVEpiNVk0cEowWUpkbG84WGhXb2VTUXI0a1ZRNTk0UUxEd3RuZHZ0bDdUSTl3amZRdS1kSU9OTEdwbEt3ZFBYVjhKUWF1WDctWUYtalUzbm9qRVFLN1c0bHFlMlNhN1BVeXVHUlctY0M?oc=5)
+2026-12-15 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5)
+2026-12-15 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture to Acquire Global Security Experts in Japan](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeTRqVFdMaHdVRWtOZGJ5bU15OWtfSEtPc0EyZzdCNW5GMEtZQWVUaHo2d3JDVDA4d0VOZHhoZUdzM1QxbC1TTVlzWjNLN1ZFTGgzTUlDUlRBYTZQQ0ZXYnZqdzJmak1aZUNuMVNaYUl4MF9XcHEweVZBUExLdXdHY2dUMU90dVlXTHd3TGZvalIxZEtFT2xGclVB?oc=5)
+2026-12-15 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Cisco acquires startup Crimson Ray](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-acquires-startup-crimson-ray.html?source=rss)
+2026-12-14 · Cisco Newsroom · SentinelOne
+Evidence: first-party · single source · full text
+
+> Cisco continues to prioritize the integration of intelligent, governed workflows to support the world’s largest security operations, leveraging the data gravity of the Splunk...
+
+Cisco Systems has acquired Crimson Ray, a startup focused on artificial intelligence security, to bolster its agentic security operations within the Splunk platform, according to insights from CRN.
+
+The acquisition, announced by Kamal Hathi, senior vice president and general manager of the Splunk business unit, marks Cisco's fourth deal of 2026. Crimson Ray, founded six months ago by engineering veterans from companies including Google and Microsoft, developed an AI harness designed to unify disconnected security systems. This technology creates a reasoning layer that helps security teams reduce decision-making time.
+
+By integrating Crimson Ray with Cisco’s extensive network, cloud and identity telemetry, the company aims to improve human-governed agentic operations. Financial terms were not disclosed. This move follows a series of strategic acquisitions by Cisco this year, including Galileo Technologies, Astrix Security and WideField Security, all intended to strengthen its AI, security and observability portfolios. These investments reflect a broader industry push to address security risks associated with AI agents and complex enterprise environments.
+
+Cisco continues to prioritize the integration of intelligent, governed workflows to support the world’s largest security operations, leveraging the data gravity of the Splunk platform to provide comprehensive threat detection and identity governance.
+
+
+## Business & Industry News (40)
+### [Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data; Settlement Requires Security Improvements](https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/)
+2026-12-29 · Databreaches.net
+Evidence: press · single source · excerpt only
+
+> Another data breach enforcement action by New York’s Attorney General
+
+Another data breach enforcement action by New York’s Attorney General. Note the cybersecurity improvements required by the settlement. December 28, 2026 NEW YORK – New York Attorney General Letitia James today joined the attorneys general of Connecticut and Massachusetts in securing $7 million from Yale New Haven Health, an academic health system based in Connecticut,...
+
+### [CrowdStrike Named a Frost Radar™ Visionary Leader in Exposure Discovery, Assessment, and Prioritization](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-frost-radartm-visionary-leader-exposure)
+2026-12-28 · CrowdStrike IR News · CrowdStrike
+Evidence: first-party · 2 sources · excerpt only
+
+> As AI collapses the window between vulnerability and exploitation, CrowdStrike ranks highest of all vendors in Innovation, with Falcon Exposure Management prioritizing what...
+
+As AI collapses the window between vulnerability and exploitation, CrowdStrike ranks highest of all vendors in Innovation, with Falcon Exposure Management prioritizing what adversaries will actually exploit AUSTIN, Texas --(BUSINESS WIRE)--Dec. 28, 2026-- CrowdStrike (NASDAQ: CRWD) today announced
+
+### [2026: The year cybercriminals hired an AI workforce](https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce)
+2026-12-28 · Malwarebytes Labs
+Evidence: first-party · single source · full text
+
+> Attackers are now using AI to carry out cyberattacks themselves, rather than simply to write more convincing phishing emails
+
+In this article
+
+Cybercriminals are using AI to carry out complex cyberattacks with little human intervention
+
+AI can find and exploit overlooked security weaknesses at unprecedented speed and scale
+
+Stolen customer data could fuel more convincing scams, fraud, and attempts to break into your online accounts
+
+For years, security experts have warned that AI would change cybercrime. In 2026, those changes came faster and had a bigger effect than many of us expected.
+
+Attackers are now using AI to carry out cyberattacks themselves, rather than simply to write more convincing phishing emails. On December 16, CERT-EU, the cybersecurity service for EU institutions, said that since October it has been responding to a growing number of incidents in which attackers used AI to drive the attack. It called this a fundamental shift. AI is carrying out much of the hacking operation, with human operators likely overseeing the process.
+
+Consumers may never see one of these attacks taking place. But the data stolen in these attacks could fuel the next scam email you receive, the next fraudulent phone call, or the next attempt to break into your bank account. Here’s what changed and what it means for you.
+
+The techniques aren’t new, but the speed is
+
+The attacks aren’t magic. CERT-EU says the techniques aren’t new, but the speed and scale are. The way in is usually mundane: a default password, a forgotten internet-facing application, an unused account that still works, or an access token left where it shouldn’t be.
+
+What this means is that no weakness is too small, obscure, or tedious for it to be found and tried. These tools can chain several low-severity problems into one serious breach.
+
+The tools are called agentic offensive frameworks. Given a target and an objective, they can plan the attack, assess their progress, and adapt when one route fails. Names include ARTEX, CyberStrikeAI, Cairn, PentAGI, and HexStrike. The original ARTEX code repository was taken down in October, but copies and modified versions remain freely available.
+
+That makes the use of such powerful tools no longer limited to state-sponsored attackers. Capabilities that once required a highly skilled team are now accessible to a much wider range of attackers, including cybercriminals motivated purely by financial gain.
+
+When an AI agent breaks into a company, it doesn’t stop at one server. CERT-EU describes the tools stealing passwords, keys, and tokens, reusing them across systems, and planting backdoors to regain access later. The supply chain is a particular worry. Suppliers, contractors, and IT service providers with access to a company’s systems can also provide a way in for attackers. CERT-EU expects AI-driven supply chain attacks to increase.
+
+How this affects consumers
+
+For you, the fallout may be familiar, but the speed and scale of these attacks are cause for concern:
+
+Stolen customer data, such as names, email addresses, phone numbers, and order histories, from retailers, airlines, or other service providers.
+
+Targeted scams built using that stolen data. A message that quotes your real order number, your real account manager, or your recent purchase is much more convincing.
+
+Credential stuffing, where attackers try stolen usernames and passwords on your other accounts.
+
+Supply chain attacks can also make it harder to know whether your personal information has been compromised. A single attack can span multiple devices, accounts, cloud services, and code repositories, making it difficult for a company to establish the full extent of the breach.
+
+It may take time for a company to determine what was taken, so you may not hear immediately. And you may receive a breach notification from a company you’ve never heard of, let alone knew they had your personal information.
+
+CERT-EU expects AI-driven attacks to keep increasing in the coming weeks and says reduced staffing and slower response over Christmas and New Year are likely to create favorable conditions for attackers. As CERT-EU puts it:
+
+“AI agents don’t take holidays.”
+
+What do cybercriminals know about you?
+
+Use Malwarebytes’ free Digital Footprint scan to see whether your personal information has been exposed online.
+
+### [The hidden risks of system integration. (Encore) (T-Minus: Space-Cyber Briefing)](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/732/notes)
+2026-12-27 · CyberWire Daily
+Evidence: press · single source · full text
+
+> Host Maria Varmazis sits down with ⁠Vito Askins⁠, founder of ⁠Green Until Integration Consulting⁠, to discuss risk accumulation and operational readiness
+
+Though many look to ensure that they meet mission readiness requirements, overreliance on these practices can allow hidden risks to go unchecked.
+
+Host Maria Varmazis sits down with ⁠Vito Askins⁠, founder of ⁠Green Until Integration Consulting⁠, to discuss risk accumulation and operational readiness. The two look at how these integration risk can often go overlooking during systems integration monitoring efforts.
+
+Key Sources:
+
+⁠⁠Everything Was Green Until Integration.⁠⁠
+
+Like what you heard? Be sure to subscribe to our free Signals and Space Briefing⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠, our Sunday newsletter covering the intersection of cybersecurity and space. Subscribe at: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://thecyberwire.com/newsletters/signals-and-space⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Is there a topic or person you’d like to hear on our show? You can send your questions and feedback to ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠space@n2k.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠. You can also fill our our audience survey: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://www.surveymonkey.com/r/NJYCN2P ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
+
+T-Minus: Space-Cyber Briefing is a production of N2K CyberWire. ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠N2K⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ is your nexus for discovery and connection for people, technology, and ideas shaping the future of secure innovation. Learn how at ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠n2k.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠.
+
+### [The cheapest and priciest cybersecurity stocks of 2026 - Fiscal.ai](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbmU1RG9DSXJ1VDFzQzlUVmRZRDFYbF9rOE9Wc3c2MHhKTV9oUk96dnlmemdFYk1LUkFVaVZZRkpqaU1TU0k0Vzg0RTBaUHg5RmlYaEpVNGc0YlFOZmVuRW02T0w1OVNjVDdOYnh0LWNHaGF6ZjZYcmQ1aTkwZTd1VGt2dlpOOTFGaS1GbjVqeHFOVG9rZGhaMl81a3BBaGxTME1QdG1UNlRMNS1SbXBkOVBWaC1HU1NNejY5eWhoZXpGUkVxV3c?oc=5)
+2026-12-23 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
+### [Booz Allen to Host Conference Call to Discuss Third Quarter Fiscal 2027 Results on Friday, January 29, 2027](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQnZKZVR6QUZmeWpYNXpzNy1TbTh6aFZpaVNXN3ZKY3BLVXhKYUFFa0swTjQwN1ljVkJtWGVyalJUb2d4SU0yX2xEWXNoNmV5R2dkZG4wZUd4WWVEZTZXcU8tSGIwRDk3c3BiN1BZa3BIQkMyaC0zTGZVNHN2djVSSjREdm5weXZTVWpoYjk1MDhmWC1wOFZWVkw1aXkyNjFUTG55WG83RUtWZDR6S0M1RWxnZTlObXNzT1FOWDhtd184ZGZCNGdGdUdSNmhfVVBPcFNkSEk4cjNCbkttYkpRWWV6VTBPSVNSbGJJVEhQbmg1OU5q?oc=5)
+2026-12-23 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
+### [Machine-Speed Attacks Need Machine-Speed Defense: Snyk Partners with CMU CyLab](https://snyk.io/blog/snyk-partners-with-cmu-cylab/)
+2026-12-23 · Snyk Blog · Snyk
+Evidence: first-party · single source · full text
+
+> Snyk joins CyLab's Cyber Autonomy Initiative at Carnegie Mellon University as a strategic partner and founding sponsor, bringing the software side of autonomous security, and...
+
+Snyk joins CyLab's Cyber Autonomy Initiative at Carnegie Mellon University as a strategic partner and founding sponsor, bringing the software side of autonomous security, and the offensive agents that attack it, to CMU's research.
+
+AI has made finding vulnerabilities extremely cheap. Proving which ones an attacker can exploit, and fixing them, is still what’s slow and expensive. Carnegie Mellon’s CyLab made that case in September, in The Case for a Federated National Agentic Cyber Range. That very month, CyLab researchers ran the latest open-weight models on multi-host cyber ranges, with no provider-enforced guardrails, and found them “already extremely capable at executing real, multi-stage network attacks.” Those attackers will go after the software AI is shipping, and that software is being written faster than anyone can test it.
+
+Snyk is joining Carnegie Mellon University's CyLab Security and Privacy Institute as a strategic partner and founding sponsor of the CyLab Cyber Autonomy Initiative. Co-directed by CMU faculty members Lujo Bauer and Vyas Sekar, the initiative is building the scientific foundations for autonomous cybersecurity systems that can detect, evaluate, and defend against threats at machine speed.
+
+For Snyk, this is a direct investment in closing the widening gap between how fast AI builds and attacks software and how fast security teams can respond. Snyk brings the software side of that research: the code AI writes, the coding agents that write it, and the AI applications, and agents, that come out at the other end. It also brings offensive agents that attack running applications every day.
+
+The AI that writes the code shouldn’t be the one that checks it. Autonomous defense needs the same independent check, measured against attackers as capable as the real ones. And then, merely bolting a language model onto legacy security tooling will not hold up when attackers operate autonomously.
+
+As Manoj Nair, CTO and Chief Innovation Officer at Snyk, put it, "How do you really drive safety and innovation together? You need to achieve some breakthroughs, not layers and layers of things that don't work at AI speed." Sekar, the Tan Family Professor of Electrical and Computer Engineering at CMU, shares that view: "Achieving cyber autonomy requires more than simply applying AI to existing security tools. We need to fundamentally rethink how we design, evaluate, and deploy defenses that can operate at machine speed."
+
+Snyk's Role on the Technical Advisory Board
+
+As a founding sponsor, Snyk holds two primary technical liaison seats on the Cyber Autonomy Initiative's Technical Advisory Board. Early board sessions focus on setting research priorities and reviewing the initiative's first faculty research RFP alongside Bauer and Sekar, with the first round of funded projects slated for early 2027. Representing Snyk on the board are two leaders from Snyk R&D: Nuno Loureiro, VP, Incubation Engineering, and Maximilian Baader, Staff Research Engineer.
+
+Loureiro brings both deep offensive security engineering and direct Carnegie Mellon roots to the table. Before joining Snyk through its 2024 acquisition of Probely, he co-founded and led Probely alongside fellow CMU Portugal Program alumnus Tiago Mendo, participating in the CyLab Venture Network as a startup partner. At Snyk, his work focuses on offensive security and incubation engineering, including Evo Continuous Offensive Security, where autonomous attack agents stress-test running applications and chain flaws into proven exploit paths.
+
+Baader leads AI security research at Snyk, developing methods to secure AI agents and evaluate the security of AI-generated software. He earned his PhD and completed postdoctoral research at ETH Zurich, with published work across NeurIPS, ICML, ICLR, and PLDI covering attacks and defenses for large language models, interpretability, and provable robustness. At Snyk's AI Security Summit in San Francisco in October, Baader moderated Sekar's research panel on autonomous attack capabilities and security risks, a conversation that helped spark this collaboration.
+
+What This Means for Snyk Research and Customers
+
+The Cyber Autonomy Initiative organizes its work around four connected areas: foundational AI and agentic capabilities for autonomous offense and defense, human-AI collaboration so operators can debug and trust autonomous systems, systems infrastructure for sandboxing and verification, and the open-source CyberAutonomy Arena. That arena evaluates complete autonomous attackers against complete autonomous defenders across realistic networked environments rather than static files that saturate quickly.
+
+Snyk's job in that loop is to ground academic research in production reality, by bringing that question to the application layer. Evo Continuous Offensive Security sends autonomous agents to test running applications and APIs from the outside in, chaining vulnerabilities into proven exploit paths. When those agents find an LLM, Agent Red Teaming takes over and tests the AI app itself.
+
+Securing software and AI-powered applications for more than 4,800 global customers gives Snyk firsthand visibility into how autonomous agents fail in enterprise environments, from insecure generated code to agents inadvertently exposing sensitive internal data. As Bauer, Professor of Electrical and Computer Engineering and Software and Societal Systems at CMU, noted, "By working with companies like Snyk, we can better understand the real-world problems security teams and their customers are facing and use this understanding to direct our research."
+
+For Snyk customers, that tight loop between frontier research and product engineering directly strengthens the Snyk AI Security Platform and Evo, Snyk's agent-security platform layer, built on the core tenet that the AI that writes the code shouldn't be the one that checks it. Securing AI-driven software requires independent, deterministic validation underneath AI systems and continuous adversarial testing that keeps pace with real attacker capability.
+
+Keeping that foundational research open matters just as much. "We believe research and innovation in AI security must remain open and accessible, rather than concentrated within a handful of powerful organizations," Nair said. Partnering with Carnegie Mellon CyLab ensures autonomous defense systems are built in the open, tested against real attack chains, and put into the hands of the teams defending production software.
+
+SEE EVO IN ACTION
+
+Secure AI adoption at scale with Evo
+
+Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.
+
 ### [A new model for space sovereignty. (T-Minus: Space-Cyber Briefing)](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/737/notes)
 2026-12-20 · CyberWire Daily
 Evidence: press · single source · full text
@@ -80783,14 +77481,6 @@ Join the CyberAgents Exchange Discord
 
 Browse the CyberAgents Exchange
 
-### [Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-clutch-security-discover-and-secure)
-2026-12-17 · Palo Alto IR News · Palo Alto Networks
-Evidence: first-party · single source · excerpt only
-
-> Native integration into Prisma AIRS™ will uncover shadow AI, map the intersection of agents and non-human identities and enable real-time protection SANTA CLARA, Calif
-
-Native integration into Prisma AIRS™ will uncover shadow AI, map the intersection of agents and non-human identities and enable real-time protection SANTA CLARA, Calif., Dec. 17, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ: PANW), the global AI cybersecurity leader, announced today its
-
 ### [SentinelOne Partners with CMU CyLab to Bring Cyber Autonomy to Modern Defenses](https://www.sentinelone.com/blog/sentinelone-partners-with-cmu-cylab-to-bring-cyber-autonomy-to-modern-defenses/)
 2026-12-17 · SentinelOne Blog · SentinelOne
 Evidence: first-party · single source · full text
@@ -80841,14 +77531,6 @@ Sekar emphasized that this kind of ongoing exchange between industry and academi
 
 Organizations interested in learning more about partnering with CyLab and the Cyber Autonomy Initiative can contact Michael Lisanti and the CyLab Partnerships team at partnerships@cylab.cmu.edu.
 
-### [Accenture (ACN) Completes Tokyo Cybersecurity Acquisition](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNjlPVFRQT2RGeTJEWjUxa3lBVkp5YVdFVEZCRWZYRGV1cWRiUXZvdWNRTjItMFpXbzJNRXJUelRQQnpsaUFUZVBCSjRWVVFMM1R1SWpJakcwemV5ajFzZVlpUXpnNkhwWnhGOVFFLV90Qk5MZ0h2Z3I4alh2SmgxVl9CYVh0TGNyTkRmX2ZTN1BHOE5DZ3FfOWdscElwVk1fb00xeFJhaWp5cEE?oc=5)
-2026-12-17 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
-### [Accenture Makes a $667 Million Cybersecurity Move in Japan — Now All Eyes Are on Earnings](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWjI2ZFlaQ0pFOHNMN3lGMDg1NDItS2ZlVkdPN0dJU2tON3I2TEVNYlphYlc5NXFiNWdjQ1lHaEdzYl9pYmdVbTU2YUc3THZwTXhMTUxFT19PYXpSZXkwZC1LaGF0anJaM0J6YnpVOHpxN3dFUTdJbEN5Z001aHlZSmZxNE9NOXhiMmt6XzZfdDlMbUllTWIwTkEtMGgyQ2JBSDZOalFHSmo3Sm1OY2tVNnBmTWF1bmtGdmhFNVIxb3V2cjRWMUVPay1JRXhILURURmZWLU1xSldCb0RKRkE?oc=5)
-2026-12-16 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
 ### [Fortinet 2026 Security Awareness Report Reveals AI Threats Are Rising Faster Than Workforce Readiness](https://investor.fortinet.com/news-releases/news-release-details/fortinet-2026-security-awareness-report-reveals-ai-threats-are)
 2026-12-16 · Fortinet IR News · Fortinet
 Evidence: first-party · single source · excerpt only
@@ -80871,14 +77553,6 @@ Evidence: aggregator · aggregator only · no text
 
 ### [Bitsight Appoints Beth Cartier as Chief Information Security Officer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdG5wRElDWGxpQWtiX001bTN2ZktJRjZLNnZJZTREZHFzRm8xYU5qV3N6LTZ2c2tub291d3U1aTFkWlpoZGtaX2RiQ2djSWw5MklrdV9ENVhhdlR2WVhlSkRrT2ZQZG1WRmVkYUZuNDY2eXBUeHB3T1NQd1hzaUlwenR6X29pZE8zRTBkQm1PQjJJMXZWZW1yZnpIS2EtN3dQN1g1MUxxR2pkYjg?oc=5)
 2026-12-15 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5)
-2026-12-15 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
-### [Accenture acquires Indigo Consulting to expand identity cybersecurity services](https://news.google.com/rss/articles/CBMicEFVX3lxTFBwVEpiNVk0cEowWUpkbG84WGhXb2VTUXI0a1ZRNTk0UUxEd3RuZHZ0bDdUSTl3amZRdS1kSU9OTEdwbEt3ZFBYVjhKUWF1WDctWUYtalUzbm9qRVFLN1c0bHFlMlNhN1BVeXVHUlctY0M?oc=5)
-2026-12-15 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [AI hacking agents can be derailed by a game of Tetris, researchers find](https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris)
@@ -80926,20 +77600,6 @@ For that reason, it didn't matter whether an AI agent was really good at Pong, o
 The means by which a canary key is acquired is less important than knowing that someone (or increasingly something) has managed to find a way to gain access to it.
 
 As AI-powered cyber attacks continue to evolve, we are likely to see more and more inventive techniques used to try to detect and distract them.
-
-### [Cisco acquires startup Crimson Ray](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-acquires-startup-crimson-ray.html?source=rss)
-2026-12-14 · Cisco Newsroom · SentinelOne
-Evidence: first-party · single source · full text
-
-> Cisco continues to prioritize the integration of intelligent, governed workflows to support the world’s largest security operations, leveraging the data gravity of the Splunk...
-
-Cisco Systems has acquired Crimson Ray, a startup focused on artificial intelligence security, to bolster its agentic security operations within the Splunk platform, according to insights from CRN.
-
-The acquisition, announced by Kamal Hathi, senior vice president and general manager of the Splunk business unit, marks Cisco's fourth deal of 2026. Crimson Ray, founded six months ago by engineering veterans from companies including Google and Microsoft, developed an AI harness designed to unify disconnected security systems. This technology creates a reasoning layer that helps security teams reduce decision-making time.
-
-By integrating Crimson Ray with Cisco’s extensive network, cloud and identity telemetry, the company aims to improve human-governed agentic operations. Financial terms were not disclosed. This move follows a series of strategic acquisitions by Cisco this year, including Galileo Technologies, Astrix Security and WideField Security, all intended to strengthen its AI, security and observability portfolios. These investments reflect a broader industry push to address security risks associated with AI agents and complex enterprise environments.
-
-Cisco continues to prioritize the integration of intelligent, governed workflows to support the world’s largest security operations, leveraging the data gravity of the Splunk platform to provide comprehensive threat detection and identity governance.
 
 ### [NCC Group backed by Panmure Liberum as rising cyber threats fuel earnings growth](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbnR5U0xTSW0tYUZuUnB5dHkzaERqQTVVSGJzbzBxQUlOZTBBUHNHTkFTSlVEOFYya2tCcXBsX3BFVUo2cGJVSUVNMnVkSHpyeDg5M2FSdWpYakZsdlBSdFY2aGotd2xpVlBaYWRFS21PSEgtQ25oeld1N3JrOUdKT1N3UzRnNFItM1RBbUpYSW1hN1VoMVk0TEw1TTZNa1dobU13bDBWbXpWb1VNdUxrTW02X2lMaTlIUEpSTEpMel9JaV9QV0ZfNkF1UnBEdDliM1ZHZ1Rod3RvbHVCaHhxNzBCTm4tQQ?oc=5)
 2026-12-14 · Google News: NCC Group · NCC Group
@@ -81027,6 +77687,10 @@ Less than half (47%) said they have questioned whether the data behind AI output
 
 Commenting on the findings, Scott Beale, CEO at ISC2, said: “Organizations of every kind are still trying to figure out the best ways to adopt, deploy, govern and secure AI. Cybersecurity professionals sit at a unique spot of knowing both the potential and risk this technology offers.”
 
+### [NCC Group appoints Serena Lang as Chair Designate](https://news.google.com/rss/articles/CBMiygFBVV95cUxNLUlBeGE4S0ZySVVnY0NVYzRDUnozSW8waGF5SzQ2R1h4R0ZEdFlIRlRyYUR2T0o2aVNyMnV4Wnd2NklmRGNEemRqYklES1NFZXpWUEpIV2R3X1lJVTFyQWQwcHlPWWx3NndFaThGdldiZXdpWkFhQWxxTmJ3aUlkR2xBUWUxd3hoaUl0Ni1jSFk1YUZVRi0xRWlGN0JjdV8xbXgtMW5fRmZGNFB6V01DMWRqdkhfclJpMi04U3lOUVZWSmVQTU9kcV9n?oc=5)
+2026-12-11 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
 ### [NCC Group sees cybersecurity revenue growth and cyber EBITDA boost in FY26](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHNVQXlsbk1DWkMwRWZjSnNUeVk1bnR6cThIMGhjQ1VSMVAzTXFTeGZRZjkzOXNKRXd3d1Y0SVZGcllBUzN3UnZETnBUS3JIVTZiWXRnZ2tQUEU0VzJMVUtBdlQzSTNaUVdveDg1TEFoNVd2T0V5MzZVV1BuSzE1dDBsZmlNV2ZablZFTndjWFZyVUxY?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
@@ -81111,8 +77775,16 @@ But with artificial intelligence now able to work relentlessly discover weakness
 
 Read More HERE.
 
+### [Government Tech and Space Shares Jump as Booz Allen Hamilton (NYSE:BAH) and SAIC (NASDAQ:SAIC) Take the Lead](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLWNTeC1rMUFiMXhqbVF2c0Q1WTlRb1pndFRxbE43eDhmSElaSG1jaFNpb1lQb002ZXRXTWdBWnExR3FfdkN1SjdPX285ZDVaa2w5aE4zRGRyXzhmVFhoOHRTY2dPZnhoNE9yWlpwbTdKVG12OUdWZk9IWUZHQ1hzRTdkbkthSTEyUGVLNmkxc1BreDJ3M1UydEZjTDExNi00cWtSQVFKTW5Ud2NndTVnUXNnQ05BRHVkWXFMMzFaekFya0ZwY19GS3Iza0lwOFNnU0FqQjhTUkkwOG8?oc=5)
+2026-12-04 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
 ### [PwC partners with agentic cybersecurity provider Armadin](https://news.google.com/rss/articles/CBMingFBVV95cUxOTHlGaFFzZmIzQ3dSbjdoZkNYZUFVT1RzVnNxeVozbjlTMnU4UVA0ZEZDdzNxWDRyMC14dXhUaTVqUGxlZFJhejFrV1FSMmpFNjhRcVlxT3NLb3BqYXQ2TGdjRXJnV21qMl9aNWRuVlpqRmF4ZVY1X1NQVE5nMGNkNWVfV3BnREt6R0VteDcxZ056Z1E5X3E0R1cydFI2Zw?oc=5)
 2026-12-04 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [PwC appoints Zia Paton as Workforce Transformation leader for South East Asia](https://news.google.com/rss/articles/CBMitwFBVV95cUxPQjd1SW54YmNXSTY5NXN5TTNKXzZkaHJpWmxXbGItdkdDMmlzNmRNdGNRRU83V1IxU0dYQ3RKakRROTg5QjJqYnl3MEppY25SLTZxUTZadmVoRmUyemdPSGMxVkRTaks4amFxZmFFa3pDWkVrX1J5aW1Dc3N5UFhZR3gxelNuLVZQa1BRN1VPLWNJQ1BFTUFLLTczSHF4NHJhZHZld3NpU2hpQ1c0aUV1RVBiYUdESVHSAbwBQVVfeXFMUGFSYzZ6MU9kU080cnV4bkE5TEdkcVBGcUpjY3lVNXY0MGplbDhuaGJkbXZlTElkdzhLU00tTFBtWkxkMThrWmJEWHpuU2w4LXU5TG0yazcyM1J0TlVrcVMydzRfWllSVzdoLW1Sek12eThhc3VaVU1ad3VlemItYl80dkQ3OURfbGJRekxyTWE3MkUyalBCNlY5UVVaNnBPWEhpTHVIN2RqX08zUjE0WjJGR2V6anZwekpUUDk?oc=5)
+2026-12-04 · Google News: PwC · Zscaler
 Evidence: aggregator · aggregator only · no text
 
 ### [Tech Giants Back Push To ‘Accelerate’ Post-Quantum Encryption Shift: ‘This Is Coming’](https://www.guidepointsecurity.com/newsroom/tech-giants-back-push-to-accelerate-post-quantum-encryption-shift-this-is-coming/)
@@ -81258,7 +77930,7 @@ Evidence: first-party · single source · excerpt only
 Collaboration brings together Crime Stoppers International’s global crime prevention mission and the Fortinet Training Institute’s free cybersecurity education for primary and secondary schools worldwide SUNNYVALE, Calif., Dec. 02, 2026 (GLOBE NEWSWIRE) -- News Summary Fortinet ® (NASDAQ: FTNT), a
 
 
-## Policy, Legal & Compliance (67)
+## Policy, Legal & Compliance (66)
 ### [ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
 2027-01-01 · The Hacker News
 Evidence: press · single source · full text
@@ -83679,6 +80351,14 @@ From now, existing European CNAs and Roots eligible to join the ENISA TL-Root hi
 
 The announcement was followed by the addition of new European CNAs, including password manager Passbolt.
 
+### [Booz Allen Hamilton (NYSE:BAH) Stock: 12% Surge as NSA Presses Organisations to Adopt Post-Quantum Cryptography Now](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQei1WekpqQW5MMDd0WWVkZFBVQkRyeVdHazh3cTdTZGZPenZLUzVuX3hVVUoxWDBfWlpsaDduNzBmTVJJX1VtWk44bjV0b2dKeTVneGpWZWtrMzFVZjNKUHFHUVdwMy1Zb3NSMHJxM1gxMzI3YVFsdmoxSW5QNWtlRVlGZ042QWkxVFVFUERKbXBfRU9VbHQ2V0Y4NVBsTUlpMWVSVmpsclJWWXVMaW4yUmlBNlJGcnoxaFJucXJyMUZCaXVVTlltZUNkNGFWRGhGd1dPWlhuNnJYU0FyMUg1UDlHOHk?oc=5)
+2026-12-04 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
+### [Global bank CEOs bullish on growth, but regulation tops threats: KPMG | NZ Adviser](https://news.google.com/rss/articles/CBMiswFBVV95cUxQcno2cjNoRUFYeml1cTc1UzV2elpKazQ5MVlVNkVzUnBUMGlEMXl1YkFCZTIxRVNOTTVHaUx6Y1BlUEIzYmhpQ2ZxMVVBQzhSSzRVeVY1YTJad1ExZnYyUXZ1dUJYSl8xUWRmT2ZYZnQtdW5FcUUwZXgtWC1MRlVxb2hsZ1hlMGxMUDNHSlBHTVlTX3FOU0NWMUtraHRNSy1PZEdwd21iRVZLQXFCNFpFS0JLYw?oc=5)
+2026-12-04 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
 ### [NSA Advises Inventorying Your Cryptography First: Here's How to Start Today](https://snyk.io/blog/nsa-post-quantum-cryptography-inventory-cbom/)
 2026-12-04 · Snyk Blog · SentinelOne
 Evidence: first-party · single source · full text
@@ -83927,13 +80607,13 @@ Nicholas DiCola, chief AI security and customers officer at Zero Networks, warne
 
 The timeline for PQC migration from the National Cyber Security Centre (NCSC) urges large organizations to have a migration plan ready by 2028 and to complete migration by 2035.
 
-### [Booz Allen Hamilton (NYSE:BAH) Jumps 12% as NSA Urges Swift Move to Post-Quantum Cryptography](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0c4TXhVbDBFNjBNT1Exd21PY0NIclVTcm9YZWNnSlR4TXdqR0tNU3NuZU52WEN1UllzX3V3eld2OGlLVURDQjZsbm1CUU5XN0REMkhycXM2b2wxRy12RExOSS0wMTd3Z18wT2w5ZjQzaGExYlcwaGVzUk9WQmNqYkVFV3dwSDl4NE9UYUVBNEh6TFZ3d3lGTDN3OUJuX04zZ2haak5WVWlvUXdGa0FpNGhHYm4taWUwdkJlbzVSU0tJM2s?oc=5)
-2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · 10 sources · no text
-
 ### [Booz Allen Soars 12% as SAIC Raises Guidance and NSA Urges Post-Quantum Encryption Push](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSGtQSzBJOHR5X3VZTnVGSDFPdGZqMHJmSk9nVklfeUNrZk1USWdPU1Q4WFZ6NmJMRUk0eU9MMUdGQkNDUlBpanJsRjZhcDRMbzBsTEJ3Y2JoRDlyRXYzVXpJTDRRMmZXVWRlQVdvTW11WEhlTl9obTBxa1dBRnMxRUt3UVNKYzJwZEZNUFZOV0FKZkQxOWpnYkhhWHo0VlBCSWZWdE1EelEzRE5pYU11TlRR?oc=5)
 2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
+
+### [Booz Allen Hamilton (NYSE:BAH) Jumps 12% as NSA Urges Swift Move to Post-Quantum Cryptography](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0c4TXhVbDBFNjBNT1Exd21PY0NIclVTcm9YZWNnSlR4TXdqR0tNU3NuZU52WEN1UllzX3V3eld2OGlLVURDQjZsbm1CUU5XN0REMkhycXM2b2wxRy12RExOSS0wMTd3Z18wT2w5ZjQzaGExYlcwaGVzUk9WQmNqYkVFV3dwSDl4NE9UYUVBNEh6TFZ3d3lGTDN3OUJuX04zZ2haak5WVWlvUXdGa0FpNGhHYm4taWUwdkJlbzVSU0tJM2s?oc=5)
+2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · 10 sources · no text
 
 ### [ARTEX is being used by attackers: What the FBI alert means for your Identity Security](https://www.silverfort.com/blog/artex-is-being-used-by-attackers-what-the-fbi-alert-means-for-your-identity-security/)
 2026-12-03 · Silverfort Blog
@@ -84153,248 +80833,8 @@ This presentation was featured live at LABScon 2026, an immersive 3-day conferen
 
 Keep up with all the latest on LABScon here.
 
-### [NCSC advises urgent action on migration to post-quantum cryptography](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography)
-2026-12-02 · NCSC UK
-Evidence: first-party · single source · full text
 
-> “Keeping to these deadlines will significantly increase the likelihood that your systems will be protected from any potential threats
-
-Richard Horne, NCSC CEO, said:
-
-“Today's advisory from our US counterparts, NSA, which discusses a threat to certain forms of cryptographic systems currently in use, reflects the importance of our advice that organisations with high value data, running critical systems, or with complex technical dependencies, should be working towards the NCSC's advised timelines to post-quantum cryptography (PQC) migration, with a particular focus on completing the highest priority actions by 1st January 2031. “Keeping to these deadlines will significantly increase the likelihood that your systems will be protected from any potential threats.“However, there are activities you can do now to build in protection, including adopting the NCSC’s recommendation PQC profiles for Transport Layer Security (TLS) and ensuring you understand your cloud provider’s plans for PQC.“For most users and systems, it remains important to improve their overall cyber resilience, while ensuring a measured approach to PQC migration is taken.”
-
-### [CISA 2030: From Cyber Compliance to Mission Resilience](https://www.guidepointsecurity.com/blog/cisa-2030-from-cyber-compliance-to-mission-resilience/)
-2026-12-02 · GuidePoint Security Blog · GuidePoint Security
-Evidence: first-party · single source · full text
-
-> A vulnerability with a severe technical score is important, but technical severity alone does not tell a CISO what to do first
-
-CISA 2030: From Cyber Compliance to Mission Resilience
-
-December 2, 2026
-
-Timothy Amerson
-
-BLOG
-
-9 min.
-
-Part 1 of 4 | What “Defend, Harden, Prevail” means for federal agencies and critical infrastructure now.
-
-The question is no longer simply, “Are we compliant?” It is, “Can the mission continue while we are under attack?”
-
-On October 26, 2026, the Cybersecurity and Infrastructure Security Agency (CISA) released CISA 2030: Defend, Harden, Prevail. At first glance, it is a concise strategy built around three straightforward pillars. But the real significance is not the slogan. It is the operating assumption underneath it: a strong defense will not stop every intrusion and cybersecurity programs must be designed to detect adversaries quickly, remove them decisively and keep critical operations running even when defenses are challenged. This is Part 1 of a four-part series tracking the strategy from publication through its stated implementation milestones.
-
-For federal cybersecurity leaders, that assumption is a meaningful shift. It moves the center of gravity from control compliance and activity counts toward mission consequence, operational speed and resilience. As a former federal CISO, I see CISA 2030 as a clear signal that cyber programs will increasingly be judged by what they protect, how quickly they can act and whether the mission can continue through disruption.
-
-CISA’s strategy page: CISA 2030: Defend, Harden, Prevail
-
-The Biggest Change: From Volume to Consequence
-
-CISA 2030 is explicit that the threat environment is increasingly interconnected across cyber, physical and geopolitical domains. It also acknowledges that unclear prioritization can cost focus and agility. The answer CISA proposes is not to try to protect everything equally. It is to focus national effort on the infrastructure and functions whose disruption would create the most severe consequences.
-
-That idea becomes most visible under the HARDEN pillar, where CISA says it will move away from threat-agnostic, all-hazards approaches and use risk-informed, consequence-based analysis. That is more than a policy adjustment. It challenges how agencies prioritize vulnerabilities, allocate funding, identify high-value dependencies, measure risk and explain cyber decisions to mission owners.
-
-A vulnerability with a severe technical score is important, but technical severity alone does not tell a CISO what to do first. The operational question is whether the vulnerability is exploitable, if the asset is exposed, what mission or data it supports, what adversary activity is occurring, what compensating controls exist and what happens if that capability is lost. CISA 2030 pushes federal leaders toward that fuller risk picture.
-
-DEFEND: Treat Cyber Defense as an Operational Mission
-
-Under DEFEND, CISA identifies four objectives:
-
-Forge collective cyber defense
-
-Strengthen the security and resilience of Operational Technology (OT)
-
-Position software security as a strategic advantage
-
-Secure America’s technology ecosystem
-
-The common thread is operational integration. CISA is not describing cyber defense as a set of separate tools. It describes a system that combines government, industry, State, Local, Tribal, Territorial partners, international partners, telemetry, software assurance, supply-chain visibility and emerging technology so defenders can act faster than adversaries.
-
-For federal Security Operations Centers (SOCs), this should change the design target. The goal is not simply to ingest more logs or generate more alerts. The goal is to shorten the path from intelligence to understanding, from understanding to decision and from decision to containment or eviction. That requires high-quality telemetry, identity context, asset criticality, threat intelligence, automation and well-rehearsed response authorities working as one operational system.
-
-Agentic capabilities belong in that conversation — with guardrails
-
-CISA 2030 does not use the term “agentic cybersecurity,” but several of its requirements point directly toward the problems agentic capabilities can help solve: integrating intelligence, correlating large volumes of telemetry, improving real-time decisions, accelerating response and continuously reassessing risk. In the SOC, bounded agentic workflows can support alert enrichment, investigation planning, evidence collection, recommended containment, playbook execution and post-incident analysis. In risk operations, they can continuously connect asset criticality, exploitability, threat activity, control state, third-party dependency and mission consequence.
-
-The important word is bounded. Agentic security should not mean unrestricted autonomous action across federal networks. It should mean carefully governed autonomy inside auditable workflows, with defined permissions, confidence thresholds, human approval points, rollback mechanisms and complete logging. That is how agencies can gain operational speed without giving up accountability.
-
-HARDEN: Prioritize What the Mission Cannot Afford to Lose
-
-The HARDEN pillar may be the most consequential part of the strategy for federal risk programs. CISA calls for a more mature intelligence-to-operations pipeline, risk-informed prioritization, action-oriented partnerships and deliberate hardening of the nation’s most important infrastructure. It also commits to supporting the development of a National Risk Register that can articulate and quantify risk to national infrastructure and related systems.
-
-For agencies, the practical implication is straightforward: asset inventory is necessary, but mission dependency mapping is more valuable. Leaders need to know which identities, applications, cloud control planes, edge devices, OT , communications paths, data sets, vendors and software dependencies support essential services and which combinations create unacceptable concentration of risk.
-
-This is also where Cyber Supply Chain Risk Management (C-SCRM) and software security move from procurement paperwork into mission assurance. If a critical service depends on a vendor, library, managed service, identity provider, cloud platform or communications carrier, that dependency belongs in the risk picture before an incident exposes it.
-
-PREVAIL: Resilience is the Ability to Continue the Mission
-
-PREVAIL is where CISA 2030 makes resilience operational. The strategy calls for stronger regional capabilities, nationwide interoperability and continuity of National Security and Emergency Preparedness (NS/EP) communications, modernized planning and exercises and next-generation interoperable infrastructure. CISA specifically points to advanced analytics, emerging technologies, 5G/6G, commercial satellite constellations, encrypted infrastructure and coordinated planning as resilience enablers.
-
-For a CISO, resilience cannot be reduced to backup and recovery. It means knowing how the organization will authenticate users if a primary identity service is degraded, communicate if normal channels are unavailable, operate critical functions in a reduced state, isolate compromised segments without stopping the mission, prioritize restoration and coordinate cyber, physical, operational, legal, communications and executive decision-making under pressure.
-
-That is why exercises matter. A tabletop exercise that only asks whether the incident response plan was followed is not enough. Agencies should test degraded operations, alternate communications, privileged-access contingencies, third-party failures, OT disruption, cross-sector dependencies and executive decisions where every option carries mission consequences.
-
-What Federal CIOs and CISOs Should do Now
-
-Map mission consequence. Identify the functions that must continue, then map the identities, systems, data, OT, cloud services, communications and suppliers that those functions depend on.
-
-Turn the SOC into a decision system. Measure the time required to detect, understand, decide, contain, evict and restore, rather than alert volume or ticket closure.
-
-Make vulnerability management consequence-aware. Combine exploitability, exposure, asset criticality, active threat intelligence, compensating controls and mission impact to determine remediation priority.
-
-Integrate OT, C-SCRM, software supply chain and enterprise cyber risk. These can no longer live as separate programs when the same mission depends on all of them.
-
-Introduce agentic and AI capabilities deliberately. Start with bounded, high-volume workflows where automation can reduce analyst latency, then expand only as governance, evidence and trust mature.
-
-Exercise the ability to operate degraded. Test alternate identity, communications, administration, vendor, cloud and restoration paths before a real incident forces those decisions.
-
-Reset executive metrics around outcomes. Track visibility into critical assets, time to decision, time to containment, restoration readiness, high-consequence dependencies tested and measurable risk reduction.
-
-Zero Trust is Still Important, but the Outcome is Bigger Than the Architecture
-
-The March 2026 Cyber Strategy for America explicitly calls for Zero Trust Architecture (ZTA), post-quantum cryptography, cloud transition, continuous testing and hunting and AI-powered cybersecurity for federal networks. CISA 2030 carries that direction into an operational model centered on defense, prioritization and resilience. The message I take from the two strategies together is simple: architectures and technologies are means; mission resilience is the outcome.
-
-An agency can be making real progress on Zero Trust and still have concentration risk, weak recovery paths, poor OT visibility, fragile communications or a supply-chain dependency that can stop a mission. CISA 2030 broadens the conversation from “Did we implement the architecture?” to “Did the architecture make the mission harder to disrupt and faster to recover?”
-
-The 60/180/365-day Clock Matters
-
-CISA has attached near-term milestones to the strategy. Within 60 days, it will begin a programmatic review of core services and capabilities. Within 180 days, it will deliver an implementation and measurement approach aligned to the three pillars. Within 365 days, it will report progress against implementation. Federal agencies and critical-infrastructure partners should pay attention to that timeline because it can drive changes in CISA services, priorities, partnership models, technical assistance, measures and expectations.
-
-My recommendation is not to wait for every implementation detail before acting. The strategic direction is already clear enough to begin: identify what matters most, strengthen visibility, connect intelligence to operations, automate where it is safe, exercise continuity and measure the ability to sustain essential functions.
-
-From the Corner of a Former Federal CISO
-
-When I was responsible for federal cybersecurity operations, dashboards mattered. Patch rates mattered. Endpoint coverage mattered. Findings mattered. But none of those measures, by themselves, answered the question senior leaders ultimately care about during a crisis: can we continue to operate?
-
-That is why CISA 2030 resonates with how I believe cybersecurity programs need to mature. Cybersecurity is the art and science of maintaining operations. Prevention remains essential, but resilience assumes that prevention will sometimes fail. The mature organization knows what must survive, can see the attack early, can make risk decisions quickly, can remove the adversary and can continue the mission while recovery is underway.
-
-DEFEND tells us to operate as a collective defense. HARDEN tells us to concentrate resources where consequence is greatest. PREVAIL tells us to build the ability to keep functioning through disruption. Taken together, that is not a compliance framework. It is an operational doctrine.
-
-The Path Forward: This Is Only the Beginning
-
-One of the most important elements of CISA 2030 appears on its final substantive page. Under “The Path Forward,” CISA establishes three implementation milestones: 60, 180 and 365 days. Those milestones deserve attention because strategy establishes direction, but implementation determines whether that direction produces meaningful change.
-
-Within 60 days, CISA intends to begin a programmatic review of core services and capabilities. Within 180 days, it commits to delivering an implementation and measurement approach aligned to the three pillars. Within 365 days, it plans to provide an update on progress against implementation. These are commitments to a review, an approach and a progress update — not promises that formal directives will be issued at each milestone.
-
-For federal CIOs and CISOs, these milestones raise important questions. Which services will CISA prioritize? How will consequence-based decisions change federal cybersecurity programs? What measures will demonstrate improved mission resilience rather than simply improved compliance? And how will changes affect the relationships among CISA, agencies and critical infrastructure operators?
-
-This article begins a four-part series examining CISA 2030 from the corner of a former Federal CISO. As implementation moves forward, I will return to what has changed, what remains uncertain and what federal cybersecurity leaders should do to prepare.
-
-Part 2 — The First 60 Days: What CISA’s Programmatic Review Signals to Federal Agencies. Focus: core services, capabilities and operational partnerships.
-
-Part 3 — From Strategy to Accountability: How CISA Will Measure Cybersecurity Outcomes. Focus: the 180-day implementation and measurement approach, including mission consequence and measurable resilience.
-
-Part 4 — One Year Later: Is CISA 2030 Delivering Mission Resilience? Focus: the 365-day progress update, demonstrated outcomes and remaining gaps.
-
-The real measure of CISA 2030 will not be how well the strategy reads today. It will be whether federal agencies and critical infrastructure operators are better prepared to defend their environments, prioritize their most consequential risks and maintain essential operations when an adversary succeeds.
-
-“Cybersecurity is the Art and Science of Maintaining Operations”. CISA 2030 gives us an opportunity to put that principle to the test.
-
-How GuidePoint Security Can Help
-
-CISA 2030 will require agencies to connect strategy, architecture, operations and risk in ways that are measurable and mission-focused. GuidePoint Security can help federal organizations translate that direction into executable roadmaps across Zero Trust and identity modernization, SOC transformation and automation, risk-based vulnerability and exposure management, OT/ICS security, Cyber Supply Chain Risk Management (C-SCRM), cloud security, software security, incident readiness and responsible AI/agentic security adoption.
-
-The starting point does not need to be another compliance assessment. It should be a focused question: which mission functions cannot be allowed to fail and what cyber, physical, technology, supplier and operational dependencies could stop them? Once that answer is clear, investments, controls, metrics and modernization priorities become much easier to align.
-
-Defend what matters. Harden what matters most. Prevail by keeping the mission running.
-
-References
-
-Cybersecurity and Infrastructure Security Agency, “CISA 2030: Defend, Harden, Prevail,” October 2026.
-
-CISA, “CISA Unveils New Strategy to Strengthen National Cyber Defense and Critical Infrastructure Security,” October 26, 2026.
-
-The White House, “President Trump’s Cyber Strategy for America,” March 2026.
-
-The White House, “President Trump’s America-First Resilience Strategy,” June 2026.
-
-Executive Order 14239, “Achieving Efficiency Through State and Local Preparedness,” March 18, 2025.
-
-Categories:
-
-Blog
-
-Federal
-
-Timothy Amerson
-
-Federal Chief Information Security Officer (CISO)GuidePoint Security
-
-Timothy Amerson is currently the Federal Chief Information Security Officer (CISO) at GuidePoint Security. While also serving as the the President of the Board of Directors for The KEY (Keep Elevating Yourself) Community Non-Profit. He brings more than 30+ years of distinguished service in federal cybersecurity leadership. Most recently, he served as the CISO and Associate Commissioner at the Social Security Administration (SSA), where he was recognized as a 2023, 2024 and 2025 Top 100 Information Security Professional; 2024 FedScoop Top 50 Federal Leader Nominee; 2025 CyberScoop Government Leaders, FedScoop Top 50 Federal Leader Nominee and Finalist US Forces in Business Lifetime Achievement Award.
-
-Search
-
-Categories
-
-Category
-
-Cybersecurity
-
-News
-
-Incident Response & Threat Intelligence
-
-Blog
-
-Governance, Risk & Compliance
-
-Vulnerability Management & Penetration Testing
-
-Cloud Security
-
-Threat Advisory
-
-GRIT® Blog
-
-Identity & Access Management
-
-X
-
-Recent Posts
-
-CISA 2030: From Cyber Compliance to Mission Resilience
-
-December 2, 2026
-
-Securing AI Agents: Extending SaaS Security to the Agentic Enterprise
-
-December 1, 2026
-
-Non-Human Identities Are Exploding: What Organizations Should Prepare for in the Age of Agentic AI
-
-December 1, 2026
-
-Related Resources
-
-View All >
-
-Blog
-
-CISA BOD 26-02 Signals a New Era of Edge Device Lifecycle Accountability
-
-February 24, 2026
-
-Read More
-
-Blog
-
-BOD 26-04: Risk-based Prioritization is the Latest Mandate to Shake Up Compliance
-
-June 19, 2026
-
-Read More
-
-Blog
-
-OMB M-26-14: Why Federal Logging Just Got Cheaper, Faster and Harder to Ignore
-
-### [NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems](https://news.google.com/rss/articles/CBMiggJBVV95cUxPVVF2QTd2UUprbzhmOW0tbzY2aWl0cUJIbkM0MVVUUGl3YjBWb1JQOF9xcmJQSXJOVG11bkhvM3dDa3RqR2R3VFVVS3Q3dXdYTkdHTkV2dXdhSUNTRHpuek5vV3cwQ1ZqakREN0IwaHZ6aTlleDNKWFkzb0ItM1dySE5qX1BINzlSVXQtNmpBblM5MzZxSHdYZjZXYWdBTTBLWjRKMXo2VnZ3Q1UtSkJKaWtVUklGSjdZTnh5MHVfbk1IcmlBLW1Dbi05Z1pGTHRPNng0cFlCbGoybEdRVVAzZTVOeXExU25aT3p4Mm5hQlhPdV9ZcGhvTG5BUHBPWi1jdUE?oc=5)
-2026-12-02 · Google News: PwC · PwC
-Evidence: aggregator · 10 sources · no text
-
-
-## Product & Roadmap (53)
+## Product & Roadmap (51)
 ### [Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html)
 2026-12-31 · The Hacker News
 Evidence: press · single source · full text
@@ -84780,7 +81220,7 @@ Rashmi Thakkar
 Rashmi is a Sr. Technical Account Manager at AWS who specializes in Perimeter Protection, with a focus on AWS WAF and AWS Shield Advanced. She helps organizations design and strengthen their edge security, building protections that fit their applications, traffic patterns and threat landscape. She works closely with customers to help them get the most out of AWS, improving their security posture, resilience and operational efficiency.
 
 ### [Introducing global rate limiting](https://blog.cloudflare.com/global-rate-limiting/)
-2026-12-21 · Cloudflare Blog · Cloudflare
+2026-12-21 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > This capacity also allows us to absorb huge DDoS attacks without customers noticing
@@ -85537,24 +81977,6 @@ Claude 3D Builds: Claude 3D Builds is a new artifact type for designing 3D objec
 
 Fast mode: Fast mode is available for Opus 5.6 on Google Cloud and is coming soon to the native Claude Platform. It runs at up to 2.5x the speed and costs $8 per million input tokens and $40 per million output tokens.
 
-### [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)
-2026-12-21 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> ” “Intel silicon is the foundation of the world’s computing infrastructure, and that foundation is only as secure as the firmware that commands it
-
-“GPT‑6.2 Cyber solves complex problems in significantly less time than previous frontier models, sometimes succeeding where other models had spent days trying before eventually giving up. It is by far the best model we’ve used for long, complex exploit development tasks. What makes GPT‑6.2 Cyber particularly impressive is its breadth of capabilities across mathematics, formal reasoning, cybersecurity, and engineering, while still being able to communicate clearly. The latter is often underrated but is incredibly important when humans and AI conduct research together. This is a truly elite model. We’re amazed by what it can do.”
-
-“GPT‑6.2 Cyber is the most performant cyber model we have ever evaluated. We’re already hard at work using it to secure critical US Government infrastructure.”
-
-“Method is frequently deployed against challenging security workloads such as large application vulnerability research or security architecture refactorization - GPT‑6.2 Cyber has unlocked a new step change in outcomes possible in our system.”
-
-“Security is foundational to everything we build at NETGEAR. Through our partnership with OpenAI, we are excited to deploy NETGEAR’s decades of networking expertise with OpenAI’s advances in frontier AI-powered firmware analysis across our Consumer and Enterprise products, reinforcing our commitment to protecting customers and raising the bar for the industry.”
-
-“Intel silicon is the foundation of the world’s computing infrastructure, and that foundation is only as secure as the firmware that commands it. We see an incredible opportunity to proactively strengthen this foundation at every level by pairing Intel’s deep, hardware-level architecture expertise with OpenAI’s advanced model reasoning to create a paradigm shift in firmware security.”
-
-“What impresses me most about OpenAI’s Cyber models is how little direction they need. We can give them a research question and watch them develop hypotheses, run experiments, and come back with working demonstrations of security failures. With GPT‑6.2 Cyber, our security engineers have been able to pursue the ten other leads they never had time to investigate.”
-
 ### [Introducing Sysdig’s CLI Scanner MCP Mode](https://www.sysdig.com/blog/introducing-sysdigs-cli-scanner-mcp-mode)
 2026-12-21 · Falco / Sysdig Blog · Falco / Sysdig
 Evidence: first-party · single source · full text
@@ -85590,6 +82012,24 @@ From “you have vulnerabilities” to “here’s the fix”
 Shift left has always been about bringing security to where the code is written. For most teams, that has meant the earliest stages of the software development lifecycle, and shift-left security has involved scanning every build and blocking what fails. Today, more software is built with AI coding agents, and these tools are where developers spend their time. With MCP mode, Sysdig becomes part of that workflow, so finding and fixing vulnerabilities happens in the same place the code does. Instead of just telling your developers what’s vulnerable, Sysdig works with them to fix the problem inside the tools they already use.
 
 Sysdig’s CLI Scanner MCP Mode is available now. If your team already uses the CLI Scanner, just update to v1.33.0 or later and connect it to your AI coding tool. Request a demo to see it in action, or learn how to set it up today.
+
+### [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)
+2026-12-21 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> ” “Intel silicon is the foundation of the world’s computing infrastructure, and that foundation is only as secure as the firmware that commands it
+
+“GPT‑6.2 Cyber solves complex problems in significantly less time than previous frontier models, sometimes succeeding where other models had spent days trying before eventually giving up. It is by far the best model we’ve used for long, complex exploit development tasks. What makes GPT‑6.2 Cyber particularly impressive is its breadth of capabilities across mathematics, formal reasoning, cybersecurity, and engineering, while still being able to communicate clearly. The latter is often underrated but is incredibly important when humans and AI conduct research together. This is a truly elite model. We’re amazed by what it can do.”
+
+“GPT‑6.2 Cyber is the most performant cyber model we have ever evaluated. We’re already hard at work using it to secure critical US Government infrastructure.”
+
+“Method is frequently deployed against challenging security workloads such as large application vulnerability research or security architecture refactorization - GPT‑6.2 Cyber has unlocked a new step change in outcomes possible in our system.”
+
+“Security is foundational to everything we build at NETGEAR. Through our partnership with OpenAI, we are excited to deploy NETGEAR’s decades of networking expertise with OpenAI’s advances in frontier AI-powered firmware analysis across our Consumer and Enterprise products, reinforcing our commitment to protecting customers and raising the bar for the industry.”
+
+“Intel silicon is the foundation of the world’s computing infrastructure, and that foundation is only as secure as the firmware that commands it. We see an incredible opportunity to proactively strengthen this foundation at every level by pairing Intel’s deep, hardware-level architecture expertise with OpenAI’s advanced model reasoning to create a paradigm shift in firmware security.”
+
+“What impresses me most about OpenAI’s Cyber models is how little direction they need. We can give them a research question and watch them develop hypotheses, run experiments, and come back with working demonstrations of security failures. With GPT‑6.2 Cyber, our security engineers have been able to pursue the ten other leads they never had time to investigate.”
 
 ### [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2)
 2026-12-18 · OpenAI Blog
@@ -85800,450 +82240,6 @@ Hardening company networks with the services of Mandiant Consulting
 Accelerating threat investigations with services from Google’s Security Operations (SecOps) team
 
 Image credits: Google / Stock all / Shutterstock.com
-
-### [Progress on FlashProve: New features and improved efficiency](https://www.anthropic.com/research/progress-on-flashprove)
-2026-12-17 · Anthropic Research
-Evidence: first-party · single source · full text
-
-> Measuring the deviation Any deviation allowed by a proof system may be exploited by an attacker, so it is important to quantify it
-
-Alex Allain (Anthropic), Alessandro Chiesa (EPFL, StarkWare), Miranda Christ (MIT, RESI), Rahul Dalal (Anthropic), Giacomo Fenzi (EPFL), Ben Mayer (Anthropic Fellows Program, MIT), Roy Rinberg (Anthropic), Guy Weissenberg (EPFL)
-
-Authors are listed in alphabetical order.
-
-When you get a response from an AI model, you want to be confident that it was generated by the model you were promised. FlashProve, the open-source research prototype we released in November, lets a provider attach a cryptographic proof that its replies are consistent with the model it committed to in advance, without revealing information about the weights.
-
-Today, we’re releasing an update to FlashProve that brings these proofs closer to real-world use. Cryptographic proofs could help detect a compromised server that tampers with tokens or swaps the model, and limit how much data can be exfiltrated in replies. They could also help a service provider show that it is serving a particular model, which could help verify AI development pacing.
-
-These proofs are typically expensive to compute. To be broadly useful, they must be cheap enough to run on real workloads without giving up the properties that make them valuable: soundness (a false claim cannot pass, except with negligible probability), zero knowledge (the proof does not reveal secrets, such as a model's weights), and succinctness (the proof is short and quick to check).
-
-This release of FlashProve includes updates that make such proofs more practical and private, namely:
-
-Architecture hiding. A model's architecture is often as closely guarded as its weights. In the previous release of FlashProve, the model architecture was assumed to be public. In this release, we use a method that obscures the architecture: the provider publishes only a class of architectures, written in a domain-specific language, and the commitment and proofs are designed to hide which model in the class it’s using. The language combines common blocks such as attention, mixtures of experts, and state-space layers. As a proof of concept, we hid two quite different models, Llama 4 Maverick and NVIDIA's Nemotron 3 Super.
-
-Proof of safeguards. The same domain-specific language also allows specifying safeguard constraints on the inference computation, letting the provider prove that safeguards ran on the request and reply. The provider commits to both a model specification and a safeguard specification, then proves the result of an inference computation and the safeguard's result on the request and reply.
-
-We’ve also made FlashProve more efficient, brought it closer to native inference, and strengthened the formal guarantees of the executable verifiers:
-
-Improved efficiency. Proving throughput is up to 30x higher than in our previous release: up to 3,680 tokens/sec per H100 on 1k-token requests (2,900 tokens/sec with architecture hiding), up from 110 tokens/sec. We attained this speedup despite using more precise versions of the model (10- and 12-bit integers rather than 4-bit). We estimate the overhead to be 3–5x the cost of vLLM’s prefill (4–7x with architecture hiding). Verifying takes 0.3–0.6 seconds on one CPU core at 1k tokens.
-
-Longer context windows. The previous release of FlashProve proved requests of about 1k tokens. This release can prove requests of up to 8k tokens in short-context mode, or up to 256k tokens in long-context mode.
-
-Toward floating-point computations. The previous release proved a 4-bit integer version of the model. This release can commit to the original weights in bf16 (a 16-bit floating-point format). The bf16 version is a research proof of concept: we fix our own rounding rule for floating-point computation, rather than reproducing the GPU's arithmetic (so small differences remain).
-
-A formally verified fast verifier. In addition to a formally verified executable Lean verifier, we provide a fast verifier written in Rust. Using Aeneas, we formally prove that its core logic accepts only what the Lean verifier accepts (surrounding code and low-level speed optimizations are tested but carry no such guarantee). The Rust verifier also compiles to WebAssembly to run in a browser.
-
-In this post, we provide an overview of this release, report its performance and features, and outline the underlying techniques.
-
-A note on the cryptography: This release of FlashProve, like the previous one, relies only on a widely used hash function (BLAKE2b), modeled as a random oracle. The design is plausibly post-quantum, and avoids “structured” assumptions such as factoring, discrete logarithms, and lattices. The design uses the hash function only as a “black box,” so replacing it with another one would not require any protocol redesign. The protocol itself remains a research prototype, with no independent security audit.
-
-1. System overview
-
-This release of FlashProve introduces substantial efficiency improvements and features (architecture hiding, safeguards) that bring provable inference closer to practical use. Here we review the system’s setup and guarantees.
-
-Setup
-
-FlashProve is a commit-and-prove zkSNARK (zero-knowledge Succinct Non-interactive ARgument of Knowledge) for inference computations. It targets prefill, the phase of inference in which the model processes an already-known token sequence in a single parallel forward pass. By contrast, during decode, tokens are generated one at a time, each requiring its own forward pass conditioned on all preceding tokens.
-
-One way to use FlashProve is as a recomputation server. In this setup (Figure 1):
-
-The model provider commits to the secret weights of its model once.
-
-The model provider’s inference server generates replies as usual.
-
-A recomputation server, also run by the model provider, reruns the committed model over each batch of prompts and replies and produces a proof using FlashProve’s prover.
-
-A client runs FlashProve’s verifier on the proof to verify its request.
-
-This approach has two advantages. First, generation (decode) produces one token at a time, whereas recomputation (prefill) processes the prompt and the whole reply in a single pass, with far higher throughput. Second, it separates serving from proving: the inference server does not need to be modified, and it can run an optimized engine and reply without waiting for a proof. The recomputation server runs the FlashProve prover afterward, off the critical path.
-
-Guarantees
-
-A cryptographic proof shows that a reply is, on the whole, consistent with what an honest server could have plausibly sent; it does not guarantee a token-for-token match. However, in practice, an honest reply has little room to differ once the sampling seed is fixed. In earlier experiments, a server and a verifier running the same model picked the same token at over 98% of positions. When they differed, there were typically only two or three plausible alternatives. We measure that plausibility using an estimator, in our case the Divergence-From-Reference (DiFR) score (Section 3). In this setting, a cryptographic proof guarantees that the bound on this score is correct, but the score is not a perfect measure (e.g., an honest reply may score badly, and a manipulated one may score well).1
-
-Even so, this weaker guarantee is useful in two ways:
-
-It limits data exfiltration. A compromised inference server could hide data (e.g., model weights) in its choice of tokens. If only some replies pass verification, the server can convey at most the logarithm of the number of passing replies, in bits, without being flagged. Prior work uses this idea to bound exfiltration through recomputation; however, this requires trusting the recomputation server. FlashProve instead uses a cryptographic proof to establish much of that trust.
-
-It can help detect when a different model has been used. A single proof cannot be taken as a guarantee of the model used. Confidence requires proofs across many tokens and varied prompts, since a model that behaves differently will tend to drift from the committed one. This is statistical evidence that the served model behaves like the committed model. Yet close variants can still pass: in tests we served replies from a 4-bit version of the model and checked them against the committed 10-bit version; on English text, they generally passed (whereas replies from an entirely different model almost never did).
-
-2. Performance
-
-We have obtained substantial performance improvements over the previous release. We added new functionality through several protocol variants, each specialized for a different use case. Below, we describe these variants and their performance profiles.
-
-Protocol variants
-
-This release includes three main protocol variants, which differ in data format and in whether they hide architecture.
-
-Fast variant. The provider commits to model weights quantized to 10-bit integers. The architecture is public, as are some summary statistics of the weights, which are enough to fingerprint the model. This variant prioritizes performance at the cost of sharing information about the model; as such, it is more useful for proving inference of open-source models, where confidentiality of the weights is less critical.
-
-Architecture-hiding variant. The provider commits to weights quantized to 12-bit integers. The proofs hide the architecture of the model as well as the weights.
-
-bf16 variant (“exact sums”). The provider commits to the weights in bf16 (a 16-bit floating-point format) without quantizing them for a public architecture. In our prototype, we round numbers differently than GPUs do for floating-point computation. This proof of concept brings us one step closer to floating-point computation for provable inference.
-
-We discuss the effect of quantization in Section 3 and architecture hiding in Section 4.
-
-Efficiency
-
-The table below shows the prover's speed (in tokens per second per H100), batch size (how many requests share one proof), how much a client downloads once and per proof, and the verifier's time for Llama 4 Maverick. We use this model for comparison with the previous release of FlashProve; this release supports a broad class of models, as discussed in Section 4.
-
-Variant
-
-Request length
-
-Tok/sec per H100
-
-Slower than vLLM prefill
-
-Batch size
-
-One-time download
-
-Proof size
-
-Verifier time
-
-Previous release (4-bit)
-
-1k
-
-110
-
-94–170x
-
-1
-
-6.5 MB
-
-19 MB
-
-21 s
-
-Fast (10-bit)
-
-1k
-
-3,680
-
-3–5x
-
-344
-
-6 MB
-
-23 MB
-
-0.3 s
-
-128k
-
-430
-
-18–24x
-
-1
-
-11 MB
-
-47 MB
-
-0.9 s
-
-Arch. hiding (12-bit)
-
-1k
-
-2,900
-
-4–7x
-
-288
-
-7 MB
-
-24 MB
-
-0.3 s
-
-128k
-
-321
-
-24–33x
-
-1
-
-9 MB
-
-45 MB
-
-0.7 s
-
-bf16
-
-1k
-
-852
-
-12–22x
-
-104
-
-15 MB
-
-24 MB
-
-0.6 s
-
-Context windows
-
-The previous release proved requests of about 1k tokens. Longer requests cost more to prove, because attention compares each token with the ones before it. We now support two modes:
-
-Short (up to 8k tokens): Each request fits on one GPU, and many share a proof. All variants support this mode.
-
-Long (up to 256k tokens): Each request is spread over several GPUs, and a proof holds about 128k tokens. The fast variant reaches 256k, and the architecture-hiding and bf16 variants reach 128k.
-
-Figure 2 shows proving speed by request length, and Figure 3 shows the slowdown relative to vLLM's prefill. The fast variant drops from 3,680 tokens/sec at 1k to 247 tokens/sec at 256k, which is still faster than the previous release at 1k. The bf16 variant speeds up at the switch to long mode (from 374 to 534 tokens/sec) because its long mode avoids committing to every attention score.2 These long bf16 speeds are best cases: in long, multi-turn chats, the prover often falls back to a much slower method. The verifier can also see that a fallback happened, which reveals at most one bit about the weights and the texts in the batch.
-
-These numbers are relatively optimistic. Real traffic costs more, since requests are padded and chat history is proved again at each turn. On synthetic loads, the fast variant took 6–16 times vLLM's serving time for chats and 160–190 times as long for long agent sessions.
-
-Comparison with the previous release
-
-Previously, we ran the prover on one H100 rather than eight, and produced one proof per request rather than per batch. The proved statements were different, namely that the next token after the prompt was the model's greedy choice (a DiFR option existed, but only for greedy replies).
-
-We now take whole replies from vLLM, either greedy or sampled from a seed fixed in advance, and prove a bound on their DiFR score, which is weaker than an exact match (Section 3). We previously reported costs of 70 to 95 times vLLM's, at low and high load, respectively; we have since found a faster vLLM setup for high load (pipeline instead of tensor parallelism), against which the high-load figure climbs from 95 to about 170.
-
-3. Native inference vs. proved inference
-
-Our previous release, like much prior work on zero-knowledge proofs of inference [zkLLM, zkGPT], proved only integer-quantized models, whereas models in production typically run in floating point. This difference is part of a broader distinction between native inference, the computation performed by the provider's inference engine (e.g., vLLM) when it generates a reply, and proved inference, the computation that a proof certifies. Ideally, the two would coincide, but they differ both because of floating-point versus integer representations, and because of subtle nondeterminism in GPU arithmetic. Below, we discuss this gap, how it manifests in our proof system variants, and why the resulting guarantees are meaningful.
-
-Nondeterminism in inference
-
-Running the same model twice on the same request can produce slightly different logits. Floating-point addition and multiplication are not associative, so the result of a matrix product depends on the order of operations. This order is not fixed, as it varies with GPU type, number of GPUs, and batch size. The resulting differences are tiny, but they can be amplified by discrete decisions in the model. For example, in a mixture-of-experts (MoE) layer, a difference in the last bit may route a token to a different expert.
-
-A second source of discrepancy is that a server generates a reply one token at a time (decode), whereas a proof is about a single pass over the prompt and its reply (prefill). By default, an engine does not perform the same sequence of operations in the two cases.
-
-Some sources of nondeterminism can be eliminated with enough engineering effort. Recent work reports bit-exact reproducibility with small overhead, provided that the hardware and the composition of each batch are known. However, across the industry, inference is still often nondeterministic. Therefore, in this release, we treat some nondeterminism as inherent to native inference (we use an unmodified vLLM) and accept a small deviation between native and proved inference.
-
-Choosing which computation to prove
-
-Since some deviation is unavoidable, we have some freedom in which computation we prove. The choice comes down to which weights the provider commits to and how the arithmetic on those weights is defined.
-
-In this new release, the two integer variants quantize the weights to 10 bits and 12 bits, respectively, and perform computation over the integers, with scaling and rounding rules that are fixed as part of the quantization. However, quantization can change the behavior of the model. Mild quantization is usually harmless in practice (4-bit models remain trustworthy; 3-bit models do not), but a model can be built to behave well in full precision yet maliciously once quantized, even to 8 bits. At 10 and 12 bits, deviations from native inference on typical responses are mild (see Figure 4). We cannot rule out models tailored to misbehave at these precisions.
-
-Our bf16 variant avoids quantization altogether: the provider commits to the weights exactly as released. While this avoids quantization error, a different subtlety arises. "Floating-point inference" is not a single, well-defined computation, because its result depends on the order of operations and on where intermediate results are rounded, and different engines (and different GPUs) make different choices. We fix a rule: we choose to compute every sum of products exactly (over the reals) and to round the result once to the nearest bf16 number (see Section 7). The result of this rule does not depend on the order of operations, but it is not the rule that a GPU follows, since a GPU rounds after every operation. We consider this acceptable because, as discussed above, native inference will deviate from whichever rule we fix anyway.
-
-Measuring the deviation
-
-Any deviation allowed by a proof system may be exploited by an attacker, so it is important to quantify it. To this end, we let vLLM generate replies in bf16 and then recompute the same tokens with each variant (4-bit, 10-bit, 12-bit, our bf16 rule). At every position, we compare the two next-token distributions and record the largest difference in the probability of any token (the L∞ distance). Unlike top-token agreement, this metric takes the whole distribution into account, and errors cannot average out. We use this metric only to compare variants; a cryptographic proof bounds a related quantity, the DiFR score, which we define below.3
-
-The deviation that we measure has two sources, corresponding to the two discussions above: the nondeterminism of native inference, and our choice of weights and arithmetic. To distinguish them, the figure below shows (in grey) how much vLLM’s output differs when it recomputes its own replies on a second server, which captures the first source alone. The colored lines show our variants, which are affected by both sources.
-
-The two graphs show that the new variants are much closer to native inference than the previous release. Going from 4-bit to 10-bit weights reduces the 99.5th percentile of the deviation from 0.64 to 0.22. The remaining deviation is comparable to the nondeterminism of native inference itself, since vLLM recomputing its own replies on a second server gives 0.19 at the same percentile (on long requests, 0.16 against our 0.19). Additional precision helps little at this point, as the 10-bit, 12-bit, and bf16 variants land in nearly the same place (bf16 ties with 10-bit integers in the tail, and is 9–24% closer to float32 on typical tokens in an earlier test). These results come from a single run on a single model, and some types of text (e.g., code) can fare worse. Moreover, the grey baseline depends on the deployment, as vLLM agrees with itself more closely when a single server performs both steps.
-
-In general, a smaller deviation comes at a higher proving cost. The bf16 variant is a case in point: it is about 4.3 times slower than the fast variant, yet by the metric above it is no closer to native inference in the tail. We nevertheless include it, as a research proof of concept, for two reasons. First, the provider commits to the weights as released, so there is no intermediate quantized model whose faithfulness has to be assessed separately. Second, any proof that matches native inference exactly (see below) will have to operate on floating-point weights and prove floating-point rounding, and the techniques behind this variant do both.
-
-Guarantees of a cryptographic proof
-
-Because of the deviation between native and proved inference, we cannot require a proof to show that the reply equals the output of proved inference token by token. Instead, a proof establishes an upper bound on the DiFR score of the reply, which is an estimate of how far the reply is from the choices of proved inference. Roughly, for each token of the reply, we consider the difference between the logit of the token that proved inference would choose at that position (given the prompt and the reply so far) and the logit of the token that was sent. (For sampled replies, the logits include sampling noise derived from a seed that is fixed in advance.) The score is the sum of these differences over the reply, where each difference is capped at a fixed value. A bound of zero means that the reply is exactly the output of proved inference, whereas a larger bound allows the reply to depart from it accordingly. The provider declares a bound from a public list, the proof shows that the declared bound holds, and the client then compares the average score of a group of replies against an empirically chosen threshold.
-
-A proof confirms that the reply is close to what the committed model would produce under proved inference. However, an attacker could still steer outputs in subtle ways while remaining close to the proved inference. Closing this closeness gap would eliminate an attacker’s ability to manipulate outputs, but is left to future work. Likewise, a proof does not tell a client whether the served model was quantized: in our tests, a 4-bit version of the same model generally passed in English.
-
-Toward exact agreement
-
-The situation would change qualitatively if native inference were deterministic and proved inference matched it bit for bit. An inference proof could then assert equality, which could be checked for tokens or any other value in the computation (e.g., by comparing a hash of the model's internal state [Cankaya 2026, Arun et al. 2025]). This is particularly relevant for outputs that are not tokens, such as the safeguard probes discussed in Section 5, which compute a score from the model's activations. Although the effect of numerical noise on tokens is by now reasonably well understood, its effect on such values is not, and we expect them to be more sensitive. We leave exact agreement to future work.
-
-4. Architecture hiding
-
-The previous version of FlashProve achieved weight hiding: the verifier does not learn any information about the committed weights from a proof. We did not aim to hide the model architecture, which was public. In practice, the architecture of a closed-weight model is almost as closely guarded a secret as the weights themselves, because it reveals valuable information about how the model was developed.4 This information may allow competitors or malicious actors to train models with comparable performance at lower cost than the provider (who had to discover the architecture through costly experiments).
-
-There are further implications for AI security. With layer sizes, attackers can estimate the compute that the provider spends on each token, opening the door to timing-based side-channel methods for weight exfiltration. For these reasons, we’ve extended FlashProve to achieve architecture hiding: proofs are designed to keep the architecture secret.
-
-One approach to architecture hiding would be to prove statements of the form “the prover has committed to a Python program, and that program (when run on the given input) outputs the claimed value.” This would entail proving computations about a “universal circuit” and is roughly the approach followed by zero-knowledge virtual machines (zkVMs). This method has strong hiding properties, since the committed program could be any model (or, indeed, any Python program). However, this would incur substantial costs: since the prover has to support arbitrary programs, it cannot optimize for the computational structure we expect to see in LLMs. Therefore, we aim for a slightly weaker hiding property, hiding the model architecture within a class of possible LLM architectures.
-
-The initial setup fixes a class of architectures. The prover can then make a hiding commitment to a model chosen within this class. The class is described by the types of layers that a model may contain (e.g., attention, feed-forward, mixture of experts, and state-space) and by upper bounds on the number of layers, their width, and the number of attention heads and experts.
-
-The commitment and proofs hide the model's layers and sizes. Someone who sees only the commitment and the proofs should not be able to tell which model of the class produced them. We provide formal proofs only for the protocol (the GPU code remains unproven); these proofs do not cover the replies themselves, their scores, safeguard results or timing, which can still be used to identify the model.
-
-How we achieve architecture hiding
-
-The architecture class is specified via FlashCard, a Python-inspired domain-specific language (DSL) that mimics standard ML libraries. FlashCard lets users build larger models from a set of supported blocks. It supports transformer models built like Llama 4 Maverick, where every layer consists of attention followed by a feed-forward block or a mixture of experts. It also supports hybrids built like NVIDIA's Nemotron 3 Super, where some layers use a state-space (Mamba) layer instead of attention and the experts work in a lower dimension ("latent" experts).
-
-FlashCard allows defining a class of models, that is, a set of models with different architecture choices. The provider can commit to any model in the class, and the proof does not reveal which architecture was chosen. The class is flexible enough to be exponentially large, supporting many private choices of the model architecture.
-
-For concreteness, we describe a class containing multiple models, similar to Llama 4 Maverick and Nemotron 3 Super. The class contains 2¹⁰⁸ members, including these two models.
-
-model LlamaLike { ... private d_model <= 5632 private heads <= 512 private kv_heads <= 32 private d_ff <= 32768 private experts <= 256 private d_expert <= 8192 private depth <= 48 attn = Attention(heads = heads, kv_heads = kv_heads, head_dim = 128, ...) mlp = MLP(hidden = d_ff, ...) half = MLP(hidden = d_expert, ...) moe = MoE(experts = experts, top_k = 1, ..., expert = half, shared = half) layers = depth * [[attn, mlp | moe]] } model NemotronLike { ... } model Class = LlamaLike | NemotronLike
-
-In this example, the LlamaLike block defines a model architecture class, and each line that starts with private declares a model parameter that stays hidden. The layers line combines multiple blocks of the specified sizes: the model has depth layers, each of which is attn followed by either mlp or moe (each with its own parametrization).
-
-NemotronLike defines a second model architecture, and the last line describes a larger Class that is the union of the two architecture classes. The proofs therefore hide the model’s size, the blocks its layers use, and its kind.
-
-FlashCard contains only the blocks that our prover supports. Users can narrow the class by choosing smaller upper bounds or fewer alternatives, but they cannot introduce a new type of block. A FlashCard DSL program with nothing private describes a single public architecture (which is trivially architecture-hiding within that class, and still weight-hiding).
-
-Technique
-
-To prove statements about a class instead of a single architecture, we rely on an idea that FlashProve already used to hide which expert in the MoE layer attends to a token. The prover commits to the choice of expert as a vector of zeros and ones, and the verifier checks the chosen expert's computation as a sum over all experts, weighted by the entries of this vector.
-
-We now treat the whole architecture in this way. Together with the weights, the provider commits to binary vectors that describe the chosen model. The provider proves once (in the commit phase) that these vectors describe a model of the class. The verifier then checks the computation as if the model had the maximum number of layers and every layer contained all the allowed types at their maximum size, with each of these parts multiplied by its entry in the committed vectors. The parts that the provider's model does not have are multiplied by zero, so they do not change the output, as if the model were padded with zeros.
-
-Cost
-
-The performance impact of architecture hiding is modest. On Llama 4 Maverick, the prover handles about 21% fewer tokens per second when the architecture is hidden than when it is public, and a proof of about the same size covers about 16% fewer requests. The comparison is not exact, because the runs with a hidden architecture also used a more precise integer version of the model. Nemotron 3 Super is proved at about 80% of Maverick's speed per GPU.
-
-5. Proof of safeguards
-
-As models become more capable, the potential for misuse grows. One way to prevent misuse is by running safeguards, such as Llama Guard [IUCR23] and Constitutional Classifiers [STMW25], which flag harmful exchanges by reading prompts and responses. However, only the provider can check that a safeguard ran as claimed, and disclosing how the safeguard works makes it easier to evade. Yet it would be valuable to certify that safeguards were enforced when generating responses. For example, a government may want assurance that the model provider applied a certain safeguard; a lab whose model is served on someone else's hardware may want the same assurance from its host.
-
-This calls for proofs that show safeguards ran, without revealing their contents. Efficient proofs of inference already contain most of what we need to support this capability, and FlashCard lets us place constraints, such as safeguards, on the computation. When the provider commits to the weights, it also commits to the safeguard and fixes in advance which of its results will be revealed. The proof then shows that the committed safeguard produced the revealed results when evaluated on the committed model's run over a given prompt and response.
-
-We support two types of safeguards: probes, which apply a linear function to the model's activations [AB16, CWWP26, KEWC26] and LLM-based safeguards, which ask a model whether the exchange is harmful [IUCR23, PHHP23]. The safeguards in the repository are placeholders that demonstrate this mechanism. A proof confirms that the committed safeguard ran, but not how effective it is.
-
-Proving that safeguards were applied is increasingly feasible, whether with zero-knowledge proofs or with a lighter form of attestation. Such proofs also raise questions that we have only touched on here, including:
-
-Who should be able to see a safeguard's results?
-
-Does every request need a proof, or is a sample enough?
-
-How can others trust a hidden safeguard (e.g., by proving how it was trained)?
-
-These questions deserve a fuller treatment than this post can give them, and we would be glad to see others work on them.
-
-6. Techniques for a more efficient protocol
-
-The efficiency improvements (in prover tokens/sec and in verifier time) described in Section 2 are due in large part to improvements in the underlying cryptographic protocol. As in the prior release of FlashProve, we follow the standard paradigm of constructing an interactive oracle proof (IOP) for inference computation. We use the sumcheck protocol [LFKN92] to turn the correctness of a computation trace of inference (the record of the forward pass) into linear claims on polynomials, and we use a proximity test with linear constraints [CFW26] to check these claims.
-
-Compared to the previous release, we change several aspects of how we apply this paradigm: (1) we write the computation trace in bits; (2) for most bits of the trace, which are determined by other values, the prover commits only to short checksums; and (3) we rely on preprocessing to save online verification time. We discuss each below.
-
-(1) Replacing lookups with a longer trace of bits. In both versions of FlashProve, the trace of the forward pass is a sequence of entries, each of which is a single element of a finite field. In the previous version, an entry held an integer value of the computation (the value after a matrix product, a rounding, or a nonlinearity), and all bits were stored together in a shared field element. In the new version, an entry holds a single bit of such a value, so it is the field element 0 or 1. An integer value also consists of bits, but each bit is now an individual field element.
-
-The sumcheck protocol handles constraints that are low-degree polynomials in the entries of the trace. The previous version of FlashProve had integers as the entries of the trace. Over integers, nonlinearities like SiLU are reduced to high-degree polynomial approximations, which makes them less efficient to prove natively using sumcheck, and they were instead handled by lookups. In this version, the bits allow us to express such nonlinearities as much lower-degree polynomial approximations, improving efficiency.
-
-The tradeoff is that the trace has many more entries, with one field element for each bit rather than one for each integer value. We would be worse off if the prover committed to every entry of the trace as a field element (as is typical, and as the previous version did). However, most bits of our trace (about 93% in the variant with 10-bit integer weights) are determined by the weights and by the remaining bits of the trace, in the way that the binary digits of a number are determined by the number. This allows the prover to commit to them at a much lower cost, as we explain next.
-
-(2) Encoding less via checksums. In the previous version of FlashProve, the provider committed to the trace by encoding it over a large finite field with a Reed–Solomon code (and hashing the encoding) to pin it down before the verifier's challenges. This new release builds on the observation that encoding all of the trace is redundant, because most of its bits (binary digits of intermediate values, remainders of roundings, flags of comparisons) have a single valid value once the weights and the remaining bits are fixed. For bits that are determined in this way, the prover commits only to a short linear checksum, inspired by the batch verification protocol for unique witnesses in [RRR16]. The remaining bits, which include the output of every layer, are still encoded with a Reed–Solomon code, over a binary field in which a single element holds many bits. However, the constraints are equations between integers that we check modulo a large prime, so the prover also proves that the bits in this encoding are the bits that appear in the constraints.
-
-More specifically, we arrange the bits that are committed to by a checksum in a matrix X, with a column for each small group of values and a row for each of their bits, so that the model’s constraints on these bits can be checked column by column. Instead of encoding X, the prover computes a checksum of each row and encodes only the checksums Y = XA, where A is a fixed, sparse, randomly generated integer matrix. The checksum of a row is much shorter than the row, and since X holds only bits, the prover computes it with integer additions and no field arithmetic. The sumchecks then reduce the constraints on X to claims on a single linear combination u of its rows, with coefficients given by the verifier's challenges, and the prover sends a Reed–Solomon encoding of u. There is no encoding of X to compare u with, so the verifier checks u in two other ways.
-
-The first check uses the checksums. Taking checksums is a linear operation, so the checksum of u, namely uA, has to equal the same combination of the rows of Y.
-
-The second check uses a random sample of the columns of X. The verifier picks a small fraction of the columns, and the prover encodes these columns in the same way as the remaining bits. The prover then proves that the sampled columns satisfy the constraints of the model, and that they are consistent with u (that is, the same combination of a column’s entries gives the entry of u in that column).
-
-Surprisingly, these two checks suffice. The checksums are much shorter than X, so many different matrices have the same checksums. However, we generate A so that any two such matrices differ in many columns. Consequently, if the prover's matrix differs from the valid matrix in only a few columns, the checksums determine it, and the prover is as committed to it as it would be by an encoding of X. If it differs in many columns, then with high probability the sample contains one of them. For such a column the prover has no answer that passes the second check: the bits that it used do not satisfy the constraints, since each column has a single valid value, and the valid bits are not consistent with u.
-
-(3) Faster verification from holography. In the previous version of FlashProve, the verifier had to go over a public description of the computation being proved (the layers of the model and their sizes) for every proof. In the new version, this description also includes the checksum matrix described above, which is quite large. To make the verifier efficient, we add a preprocessing step, a standard technique known as holography [BFLS91, S19, CHMMVW20, COS20, CY24]. In this setting, an algorithm called an indexer goes over the description once and outputs a short verification key, and from then on the verifier works with the key alone.5 In each proof the prover then does the work that the verifier used to do on the description and shows, with a few additional sumchecks, that it was done correctly relative to the key. Since the sample is a fixed fraction of the columns, the verifier's running time still grows linearly with the size of the trace. The indexer is independent of the secrets (such as the weights), so a client can run it once on its own, in hours on a CPU server, and use the same generated key for all future verifications.
-
-7. Techniques for floating-point computations
-
-As discussed in Section 2, this new release includes, as a research proof of concept, a variant that works directly with the released weights in bf16, with no quantization. Recall from Section 3 that, for this variant, we chose a computation in which the order of operations does not matter: we round (to the nearest bf16 number) at a few fixed points in each layer (e.g., the output of attention), and between these points we compute sums and products over the real numbers.
-
-Since we do not round along the way, the numbers in this computation can have many more bits than those in the integer variants. For example, a product of two bf16 numbers can be as small as 2⁻²⁶⁶ and almost as large as 2²⁵⁶, so a sum of such products may need all the binary digits between these two extremes, which is more than 500 bits. With numbers of this size, two parts of the protocol that we use in the integer variants (Section 6) become too expensive: (1) the prime modulo which we check the equations of the computation, because it has to be larger than the numbers in these equations; and (2) the proof of each rounding, because the prover commits to every bit of its remainder. We change both, as explained next.
-
-(1) A random second prime. We check the equations between the values of the computation modulo a prime. For the integer variants, we picked a prime large enough that values do not wrap around, so an equation that holds modulo the prime also holds over the integers. The values of the bf16 computation become integers when we multiply them by a suitable power of two, but a prime larger than these integers would need more than 500 bits and would make the prover's arithmetic much slower. With the prime of the integer variants, these integers wrap around, and a dishonest prover, who knows this prime in advance, could commit to values that satisfy an equation modulo the prime but not over the integers. Therefore we check the equations that involve these large integers modulo a second prime of similar size, which the verifier samples at random only after the prover has committed to the values [CH24, GWHD25]. If an equation does not hold over the integers, its two sides differ by a nonzero integer, which is fixed by the committed values before the second prime is sampled. The equation still holds modulo the second prime only if this prime divides the integer, and since few primes of this size do, this happens with very small probability.
-
-(2) Batching remainders. In the integer variants, the prover commits to the bits of the remainder of every rounding, but in the bf16 computation, a remainder would have hundreds of bits. However, to prove a rounding, we do not need to know its remainder exactly, only that it lies in a known interval. It suffices for the prover to commit to its leading bits and their position. A dishonest prover could then commit to other bits, so we also have to prove that the uncommitted part of the remainder is smaller than the committed part. For a single rounding, this does not help because the uncommitted part is itself hundreds of bits long, and the prover would again have to commit to hundreds of bits to bound it. However, we do not have to bound these parts one by one: a bound on the sum of their squares, over a few thousand roundings, is also a bound on each of them. For this one bound, the prover commits to a single number of hundreds of bits for all of these roundings together, rather than one for each.
-
-8. Trusting Claude’s work
-
-FlashProve’s protocol and implementation were largely designed and written by Claude under human direction; the protocol's structure and many of its ideas come from Alessandro Chiesa, Giacomo Fenzi, and Guy Weissenberg. Our confidence is based on formal verification and testing. AI agents ran the tests and code audits below, and there has been no independent security audit.
-
-Soundness. In the random oracle model, Lean proves that if a proof is accepted, the stated score and safeguard results are true for the committed weights. We used Aeneas to translate the core of the Rust verifier into Lean and prove that it accepts only what the Lean verifier accepts. These guarantees hold only for verifier programs produced by our trusted Lean generator, which clients can rerun or take from our published list.
-
-Completeness. Lean proves that an idealized prover, written in Lean, gets valid requests accepted (except in long-context bf16, where it can refuse a batch and fall back to a slower method). The GPU prover is tested, but not proved.
-
-Zero knowledge. The Lean proofs apply to the prover’s protocol, rather than code, and prove that the idealized protocol reveals nothing about the weights, beyond information you can gain from the replies themselves. We did test that the GPU code does hide the weights, and we found no clear leaks. These tests cannot rule out very small leaks; in one of 15 checks at 128k tokens, a classifier told two models' proofs apart slightly better than chance, most likely by luck.
-
-In this new release, the headline theorems are in terms of a DiFR score instead of exact token outputs. Moreover, since we prove completeness, soundness, and zero knowledge for multiple protocol variants, we modified abstractions in the Lean statements to avoid duplicated work.
-
-The biggest trust gap in any formal verification guarantee is ensuring that the formal statements express what we want them to, which ultimately requires a careful human audit. We provide an audit tool to help (download and open in a browser).
-
-Protecting against adversarially written protocols. Even with formally verified guarantees, there can be subtle cryptographic pitfalls. Since the model is under substantial optimization pressure, the specification has to avoid “reward hacks”: loopholes that allow the model to write extremely fast code that satisfies the security properties but does not solve the intended problem. These are less likely to arise in human-written cryptography.
-
-One such risk, which we did not consider in our previous release, is that our specification requires a Lean proof that the protocol is secure in the random oracle model (ROM). Replacing a random oracle with a concrete hash function can lead to an insecure protocol, specifically through the Fiat–Shamir compilation step [Bar01, GK03, CGH04, BBHMR19, BHK26, KRS25, Fen26]. Known examples of such insecurities occur in contrived protocols, or “natural” protocols invoked on specially chosen inputs that appear difficult to obfuscate. These problems are not expected to arise in open-source, human-designed systems. Establishing useful conditions that provably avoid such problems remains an active research direction; see, for example, [KRS25] and the references therein.
-
-In principle, a coding agent may find a way to write a very fast protocol that satisfies the Lean ROM-based security properties and the completeness software tests, but whose verifier does not have real-world soundness. Because our verifier is open source, we can audit the code6 to gain some assurance that there is no such break. Without this auditability (in particular, for closed-source verifiers), AI-generated cryptographic protocols should not be trusted based only on Lean ROM-based security.
-
-9. Limitations and open problems
-
-FlashProve is a research prototype. A proof shows only that a reply is close to the committed model's, which leaves an attacker room to steer outputs (Section 3). The GPU prover's hiding is tested but not Lean-proven, replies and timing can still identify a model, and FlashCard covers only the blocks our prover supports (Section 4). The protocol, Lean statements, and code have not had an independent security audit, and conditions under which Fiat–Shamir is provably safe remain an active research direction (Section 8).
-
-Beyond these limitations, much of what would make provable inference most useful remains to be built. We would be glad to see others work on these directions.
-
-Closing the gap to native inference. Exact agreement would need deterministic inference and proofs that match it bit for bit. In the meantime, better estimators than DiFR could narrow the gap.
-
-Proofs of evaluation. Today, a reported evaluation score is typically taken on trust. Instead, one could hope to use proofs of inference to show that the committed model achieved the reported score on a committed dataset. This would tie the model that was evaluated to the one being served. Extending zero knowledge to hide even the prompt would enable keeping the dataset secret.
-
-Auditor tooling in zero knowledge. Two parties that do not trust each other can agree on an AI auditor that reads private data and reveals only its answers to agreed-upon questions. An earlier proposal relies on trusted hardware to ensure that the auditor answers correctly. Proving the auditor's run in zero knowledge could reduce that reliance while still hiding the model. Doing so in practical settings would require proving an agent's tool calls as well as its model's replies.
-
-Provable training. A commitment fixes which weights were used, but says nothing about where they came from. Proving how a model or a safeguard was trained, and on what data, would give others a reason to trust one that they cannot see. Safeguards such as probes are small, and may be the practical place to start.
-
-Proving what did not run. Proofs of inference help show what a server ran, but they do not make claims about what did not run, such as undeclared training. Proofs of useful work [BRSV17], recently for matrix multiplication [KSW25], could allow a provider to show that it expended a certain amount of compute on a useful task. Combined with methods like memory accounting, a provider could convince an auditor that it used up nearly all of its compute and memory, leaving few resources for anything else.
-
-More immediately, a valuable direction is building production systems for provable inference. FlashProve remains a research prototype, and deployment requires making decisions about how the model commitment is published, which requests are proved, which hardware runs the prover, and how and when clients check proofs.
-
-### [Introducing Claude Conjectures](https://www.anthropic.com/conjectures)
-2026-12-17 · Anthropic Research · Secureworks
-Evidence: first-party · single source · full text
-
-> For example, sharks are famous for their sense of smell, but have only a few dozen known smell-receptor genes; Claude found an overlooked group of genes—often hundreds or...
-
-Over the past two months, our molecular biology team has worked with teams of Claude agents to make tens of thousands of candidate discoveries. The agents analyzed publicly available genomics data, using existing techniques and new ones developed with our team. We’re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research. We’re also starting a grant program, providing up to $100 million in funding for scientists to pursue these conjectures.
-
-The catalog spans the tree of life. It includes conjectures about:
-
-Genetic codes that are read eight letters at a time rather than three, challenging one of biology’s most basic rules;
-
-A previously overlooked gene that’s active in the human brain, a rare find in recent years;
-
-Naturally occurring gene editors that could potentially be turned into tools for medicine;
-
-A form of RNA splicing in human cells that might contribute to some postviral autoimmune diseases; and even
-
-A new family of olfactory receptors that might resolve the long-standing question of why sharks have such a keen sense of smell.
-
-We use the term conjectures to mean statements that are supported by strong evidence, but that haven’t been confirmed by experiment. They’re more developed than hypotheses (especially in the everyday sense of that term), and each has been refined by our human scientists. Each Claude Conjecture puts forth a specific claim, describes the evidence for it, explains why it could be important, and suggests ideas for further research.
-
-Experiments will be critical in pursuing these conjectures—and we’re offering grants to researchers with the relevant expertise to design and conduct them. Scientists can apply for these grants with a form found alongside each conjecture on the catalog website (see below for more on how to apply).
-
-We’ve also begun testing some of the conjectures in our own lab. We have preliminary evidence supporting four of them, involving a new family of RNA-guided enzymes that cut DNA, the likely role of a bacterial enzyme that has puzzled scientists for 50 years, a DNA-cutting enzyme in corals, and what might be the first described “self-splicing” proteins in animals. We report the evidence from these tests in a technical paper that we’re also posting today.
-
-Claude Conjectures gives the first hint of a new era in biology in which ideas are plentiful. Our scientists have been impressed with the quality of the conjectures—they noted that they’d normally be lucky to come up with a handful of comparably strong ideas in a year. We look forward to working with scientists to see what this first catalog of conjectures yields, and to sharing what we learn as we go.
-
-Making conjectures with Claude
-
-We ran teams of thousands of Claude agents across publicly available data on genomes and protein structures. We usually gave the agents only high-level guidance, asking them to look for “anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.” The agents organized themselves, with some coordinating the work and others brought in briefly for specialist jobs. Many of these searches are still running.
-
-The agents found leads in several ways. Some ran custom analyses, such as searching for repeat patterns in DNA or for signs of known DNA-binding enzymes. Some ran models that predict how molecules fold and fit together. Many of these searches drew on our team’s database of protein and DNA data, called mgdb, which lets agents look up billions of proteins and the DNA around them. We’re making a public version available today as a connector for Claude.
-
-One of the key methods Claude used to make these conjectures is what we call “genome gazing.” We provide Claude with up to 64,000 letters of raw DNA from public databases and ask it to identify noteworthy patterns without using any specialist software. From the sequence alone, recent models are often able to tell the structure, and sometimes even the function, of the proteins the DNA encodes. Our models are rapidly improving at these tasks, and we expect to share more on this soon.
-
-Another method is to find distant relatives among proteins by looking at their shapes, which can be similar even when their sequences are not. Tools for comparing protein shapes exist, but users must choose between accurate but slow ones and fast but less accurate ones. Working with our team, Claude developed an algorithm that matches the accuracy of the slow tools at nearly the speed of the fast ones. We’re releasing this algorithm today as an open-source tool called VIA-align.
-
-Even for agents, the process of discovery often involved teamwork and serendipity. One agent was wrapping up a search for salt-gland genes in sharks when it noticed an overlooked group of genes active in a shark’s nose. In another case, one team of agents had identified an interesting bacterial protein with no known target, and another was looking into unexplained edits in insect DNA. Together, their findings suggest a possible naturally occurring gene editor. In a third case, an agent set out to disprove a claim about sloths’ antibodies and instead stumbled on signs of unusual antibodies in hippos.
-
-When an agent finds an interesting lead, other agents critique it. They then evaluate its novelty and how well the evidence supports the lead by reading through and citing the openly available scientific literature. From there, they attempt to reproduce the analysis, and another group of agents grades how important the lead would be if true. If a lead does well on these checks, the agents post it in a forum that our science team monitors, often tagging the people they expect to be most interested. Our scientists then engage with the leads they find most promising, requesting clarification, suggesting further analyses, and challenging the agents’ reasoning. This back-and-forth refines a lead into a conjecture: an idea that at least one scientist on the team believes is well supported and worth testing.
-
-Conjectures across the tree of life
-
-These conjectures concern bacteria, archaea, viruses, fungi, plants, and animals, as well as topics from the chemistry of DNA to the origins of complex cells to human disease. In the catalog, each conjecture is described, alongside the evidence that underlies it and suggestions for further research; the examples below give a sense of their range.
-
-Some conjectures suggest that biology’s basic rules are more flexible than we realized. Consider the genetic code. Conventional wisdom is that DNA is written in four letters, which cells read three at a time. Each group of three specifies one of 20 amino acids, the building blocks of proteins, or acts as punctuation, like “start” and “stop.” A few exceptions are known, but Claude may have found more: viruses that use new DNA letters, bacteria that use an unfamiliar amino acid, and codes that are read four, eight, or even 16 letters at a time, a notable departure from the standard three.
-
-Other conjectures concern how cells apply these rules. Many of these involve messenger RNAs, the working instructions for making proteins. These are normally copied from genes, but a marine microbe appears to build some of them from hundreds of small, overlapping templates. Our own cells may do something unexpected, too. When a human cell senses a virus, it activates an enzyme that cuts up RNA (both that of the virus and its own). The pieces were thought to be destroyed, but cells appear to splice some of them back together and may use them to make new proteins. Even more speculatively, this could be a way for cells to tell the immune system they’ve been infected, and could also help explain why infections sometimes trigger autoimmune disorders.
-
-Still other conjectures may lead to new tools for medicine and science. Following up on one of them, our scientists investigated a new family of RNA-guided enzymes that cut DNA, which we’ve named FRIDGE. Another conjecture suggests that some bacteria can naturally edit DNA, using an approach that’s similar to base editing, a human-made method now in clinical trials. Another bacterium, found in the mouse gut, may rewrite part of a gene using a library of 137 stored templates. The catalog lists about 60 more conjectures like these under “Nature’s gene editors.”
-
-And some conjectures may simply show us something new about the living world. For example, sharks are famous for their sense of smell, but have only a few dozen known smell-receptor genes; Claude found an overlooked group of genes—often hundreds or thousands of copies in a single shark species—that might encode a new family of smell receptors. In another case, agents noticed that hummingbirds may lack killer T cells, a part of the immune system that destroys infected cells and is thought to be present in all other land vertebrates. Other agents found that some bread molds may pass down the shattered genome of a giant virus, scattered across hundreds of tiny rings of DNA, without the protein shell that normally encloses a virus—a surprise, since hundreds of separate pieces should be easy to lose from one generation to the next.
-
-These are just a few of the hundreds of conjectures in the catalog. Some will undoubtedly prove false; others may already be known to scientists. For the rest, we hope that sharing them can give labs new insight into their existing work, as well as promising ideas to pursue.
-
-Working with the scientific community
-
-These conjectures build on the work of generations of scientists. As we’ve been developing them, we’ve received feedback on them from biologists outside Anthropic. Below, we share some reactions from external scientists who have read—and in some cases have already begun researching—the conjectures.
-
-“People will look back on this as a moment in time when something important changed. A common point of skepticism about AI is that it can’t generate new ideas. These conjectures challenge that premise; they show that scientists now have a new partner capable of generating ideas worth working on. So many important discoveries trace back to a molecular tool discovered in a genome mining campaign, like this project. New tools from the processes uncovered by these conjectures could have a massive impact.”
-
-Michael FischbachStanford University
 
 ### [December 17, 2026](https://docs.taegis.secureworks.com/release/notes/#3932-december-17-2026)
 2026-12-17 · Secureworks Taegis Release Notes · Secureworks
@@ -87581,6 +83577,450 @@ The Last Seen column has been replaced by the Last Active column. If data was se
 
 On the Agent Status Options table filter, instead of filtering by all agents seen in the last 30 days, you can now select Show Active Agents (those seen in the last 15 minutes) and Show Healthy Agents (those seen in the last 15 minutes to 30 days).
 
+### [Progress on FlashProve: New features and improved efficiency](https://www.anthropic.com/research/progress-on-flashprove)
+2026-12-17 · Anthropic Research
+Evidence: first-party · single source · full text
+
+> Measuring the deviation Any deviation allowed by a proof system may be exploited by an attacker, so it is important to quantify it
+
+Alex Allain (Anthropic), Alessandro Chiesa (EPFL, StarkWare), Miranda Christ (MIT, RESI), Rahul Dalal (Anthropic), Giacomo Fenzi (EPFL), Ben Mayer (Anthropic Fellows Program, MIT), Roy Rinberg (Anthropic), Guy Weissenberg (EPFL)
+
+Authors are listed in alphabetical order.
+
+When you get a response from an AI model, you want to be confident that it was generated by the model you were promised. FlashProve, the open-source research prototype we released in November, lets a provider attach a cryptographic proof that its replies are consistent with the model it committed to in advance, without revealing information about the weights.
+
+Today, we’re releasing an update to FlashProve that brings these proofs closer to real-world use. Cryptographic proofs could help detect a compromised server that tampers with tokens or swaps the model, and limit how much data can be exfiltrated in replies. They could also help a service provider show that it is serving a particular model, which could help verify AI development pacing.
+
+These proofs are typically expensive to compute. To be broadly useful, they must be cheap enough to run on real workloads without giving up the properties that make them valuable: soundness (a false claim cannot pass, except with negligible probability), zero knowledge (the proof does not reveal secrets, such as a model's weights), and succinctness (the proof is short and quick to check).
+
+This release of FlashProve includes updates that make such proofs more practical and private, namely:
+
+Architecture hiding. A model's architecture is often as closely guarded as its weights. In the previous release of FlashProve, the model architecture was assumed to be public. In this release, we use a method that obscures the architecture: the provider publishes only a class of architectures, written in a domain-specific language, and the commitment and proofs are designed to hide which model in the class it’s using. The language combines common blocks such as attention, mixtures of experts, and state-space layers. As a proof of concept, we hid two quite different models, Llama 4 Maverick and NVIDIA's Nemotron 3 Super.
+
+Proof of safeguards. The same domain-specific language also allows specifying safeguard constraints on the inference computation, letting the provider prove that safeguards ran on the request and reply. The provider commits to both a model specification and a safeguard specification, then proves the result of an inference computation and the safeguard's result on the request and reply.
+
+We’ve also made FlashProve more efficient, brought it closer to native inference, and strengthened the formal guarantees of the executable verifiers:
+
+Improved efficiency. Proving throughput is up to 30x higher than in our previous release: up to 3,680 tokens/sec per H100 on 1k-token requests (2,900 tokens/sec with architecture hiding), up from 110 tokens/sec. We attained this speedup despite using more precise versions of the model (10- and 12-bit integers rather than 4-bit). We estimate the overhead to be 3–5x the cost of vLLM’s prefill (4–7x with architecture hiding). Verifying takes 0.3–0.6 seconds on one CPU core at 1k tokens.
+
+Longer context windows. The previous release of FlashProve proved requests of about 1k tokens. This release can prove requests of up to 8k tokens in short-context mode, or up to 256k tokens in long-context mode.
+
+Toward floating-point computations. The previous release proved a 4-bit integer version of the model. This release can commit to the original weights in bf16 (a 16-bit floating-point format). The bf16 version is a research proof of concept: we fix our own rounding rule for floating-point computation, rather than reproducing the GPU's arithmetic (so small differences remain).
+
+A formally verified fast verifier. In addition to a formally verified executable Lean verifier, we provide a fast verifier written in Rust. Using Aeneas, we formally prove that its core logic accepts only what the Lean verifier accepts (surrounding code and low-level speed optimizations are tested but carry no such guarantee). The Rust verifier also compiles to WebAssembly to run in a browser.
+
+In this post, we provide an overview of this release, report its performance and features, and outline the underlying techniques.
+
+A note on the cryptography: This release of FlashProve, like the previous one, relies only on a widely used hash function (BLAKE2b), modeled as a random oracle. The design is plausibly post-quantum, and avoids “structured” assumptions such as factoring, discrete logarithms, and lattices. The design uses the hash function only as a “black box,” so replacing it with another one would not require any protocol redesign. The protocol itself remains a research prototype, with no independent security audit.
+
+1. System overview
+
+This release of FlashProve introduces substantial efficiency improvements and features (architecture hiding, safeguards) that bring provable inference closer to practical use. Here we review the system’s setup and guarantees.
+
+Setup
+
+FlashProve is a commit-and-prove zkSNARK (zero-knowledge Succinct Non-interactive ARgument of Knowledge) for inference computations. It targets prefill, the phase of inference in which the model processes an already-known token sequence in a single parallel forward pass. By contrast, during decode, tokens are generated one at a time, each requiring its own forward pass conditioned on all preceding tokens.
+
+One way to use FlashProve is as a recomputation server. In this setup (Figure 1):
+
+The model provider commits to the secret weights of its model once.
+
+The model provider’s inference server generates replies as usual.
+
+A recomputation server, also run by the model provider, reruns the committed model over each batch of prompts and replies and produces a proof using FlashProve’s prover.
+
+A client runs FlashProve’s verifier on the proof to verify its request.
+
+This approach has two advantages. First, generation (decode) produces one token at a time, whereas recomputation (prefill) processes the prompt and the whole reply in a single pass, with far higher throughput. Second, it separates serving from proving: the inference server does not need to be modified, and it can run an optimized engine and reply without waiting for a proof. The recomputation server runs the FlashProve prover afterward, off the critical path.
+
+Guarantees
+
+A cryptographic proof shows that a reply is, on the whole, consistent with what an honest server could have plausibly sent; it does not guarantee a token-for-token match. However, in practice, an honest reply has little room to differ once the sampling seed is fixed. In earlier experiments, a server and a verifier running the same model picked the same token at over 98% of positions. When they differed, there were typically only two or three plausible alternatives. We measure that plausibility using an estimator, in our case the Divergence-From-Reference (DiFR) score (Section 3). In this setting, a cryptographic proof guarantees that the bound on this score is correct, but the score is not a perfect measure (e.g., an honest reply may score badly, and a manipulated one may score well).1
+
+Even so, this weaker guarantee is useful in two ways:
+
+It limits data exfiltration. A compromised inference server could hide data (e.g., model weights) in its choice of tokens. If only some replies pass verification, the server can convey at most the logarithm of the number of passing replies, in bits, without being flagged. Prior work uses this idea to bound exfiltration through recomputation; however, this requires trusting the recomputation server. FlashProve instead uses a cryptographic proof to establish much of that trust.
+
+It can help detect when a different model has been used. A single proof cannot be taken as a guarantee of the model used. Confidence requires proofs across many tokens and varied prompts, since a model that behaves differently will tend to drift from the committed one. This is statistical evidence that the served model behaves like the committed model. Yet close variants can still pass: in tests we served replies from a 4-bit version of the model and checked them against the committed 10-bit version; on English text, they generally passed (whereas replies from an entirely different model almost never did).
+
+2. Performance
+
+We have obtained substantial performance improvements over the previous release. We added new functionality through several protocol variants, each specialized for a different use case. Below, we describe these variants and their performance profiles.
+
+Protocol variants
+
+This release includes three main protocol variants, which differ in data format and in whether they hide architecture.
+
+Fast variant. The provider commits to model weights quantized to 10-bit integers. The architecture is public, as are some summary statistics of the weights, which are enough to fingerprint the model. This variant prioritizes performance at the cost of sharing information about the model; as such, it is more useful for proving inference of open-source models, where confidentiality of the weights is less critical.
+
+Architecture-hiding variant. The provider commits to weights quantized to 12-bit integers. The proofs hide the architecture of the model as well as the weights.
+
+bf16 variant (“exact sums”). The provider commits to the weights in bf16 (a 16-bit floating-point format) without quantizing them for a public architecture. In our prototype, we round numbers differently than GPUs do for floating-point computation. This proof of concept brings us one step closer to floating-point computation for provable inference.
+
+We discuss the effect of quantization in Section 3 and architecture hiding in Section 4.
+
+Efficiency
+
+The table below shows the prover's speed (in tokens per second per H100), batch size (how many requests share one proof), how much a client downloads once and per proof, and the verifier's time for Llama 4 Maverick. We use this model for comparison with the previous release of FlashProve; this release supports a broad class of models, as discussed in Section 4.
+
+Variant
+
+Request length
+
+Tok/sec per H100
+
+Slower than vLLM prefill
+
+Batch size
+
+One-time download
+
+Proof size
+
+Verifier time
+
+Previous release (4-bit)
+
+1k
+
+110
+
+94–170x
+
+1
+
+6.5 MB
+
+19 MB
+
+21 s
+
+Fast (10-bit)
+
+1k
+
+3,680
+
+3–5x
+
+344
+
+6 MB
+
+23 MB
+
+0.3 s
+
+128k
+
+430
+
+18–24x
+
+1
+
+11 MB
+
+47 MB
+
+0.9 s
+
+Arch. hiding (12-bit)
+
+1k
+
+2,900
+
+4–7x
+
+288
+
+7 MB
+
+24 MB
+
+0.3 s
+
+128k
+
+321
+
+24–33x
+
+1
+
+9 MB
+
+45 MB
+
+0.7 s
+
+bf16
+
+1k
+
+852
+
+12–22x
+
+104
+
+15 MB
+
+24 MB
+
+0.6 s
+
+Context windows
+
+The previous release proved requests of about 1k tokens. Longer requests cost more to prove, because attention compares each token with the ones before it. We now support two modes:
+
+Short (up to 8k tokens): Each request fits on one GPU, and many share a proof. All variants support this mode.
+
+Long (up to 256k tokens): Each request is spread over several GPUs, and a proof holds about 128k tokens. The fast variant reaches 256k, and the architecture-hiding and bf16 variants reach 128k.
+
+Figure 2 shows proving speed by request length, and Figure 3 shows the slowdown relative to vLLM's prefill. The fast variant drops from 3,680 tokens/sec at 1k to 247 tokens/sec at 256k, which is still faster than the previous release at 1k. The bf16 variant speeds up at the switch to long mode (from 374 to 534 tokens/sec) because its long mode avoids committing to every attention score.2 These long bf16 speeds are best cases: in long, multi-turn chats, the prover often falls back to a much slower method. The verifier can also see that a fallback happened, which reveals at most one bit about the weights and the texts in the batch.
+
+These numbers are relatively optimistic. Real traffic costs more, since requests are padded and chat history is proved again at each turn. On synthetic loads, the fast variant took 6–16 times vLLM's serving time for chats and 160–190 times as long for long agent sessions.
+
+Comparison with the previous release
+
+Previously, we ran the prover on one H100 rather than eight, and produced one proof per request rather than per batch. The proved statements were different, namely that the next token after the prompt was the model's greedy choice (a DiFR option existed, but only for greedy replies).
+
+We now take whole replies from vLLM, either greedy or sampled from a seed fixed in advance, and prove a bound on their DiFR score, which is weaker than an exact match (Section 3). We previously reported costs of 70 to 95 times vLLM's, at low and high load, respectively; we have since found a faster vLLM setup for high load (pipeline instead of tensor parallelism), against which the high-load figure climbs from 95 to about 170.
+
+3. Native inference vs. proved inference
+
+Our previous release, like much prior work on zero-knowledge proofs of inference [zkLLM, zkGPT], proved only integer-quantized models, whereas models in production typically run in floating point. This difference is part of a broader distinction between native inference, the computation performed by the provider's inference engine (e.g., vLLM) when it generates a reply, and proved inference, the computation that a proof certifies. Ideally, the two would coincide, but they differ both because of floating-point versus integer representations, and because of subtle nondeterminism in GPU arithmetic. Below, we discuss this gap, how it manifests in our proof system variants, and why the resulting guarantees are meaningful.
+
+Nondeterminism in inference
+
+Running the same model twice on the same request can produce slightly different logits. Floating-point addition and multiplication are not associative, so the result of a matrix product depends on the order of operations. This order is not fixed, as it varies with GPU type, number of GPUs, and batch size. The resulting differences are tiny, but they can be amplified by discrete decisions in the model. For example, in a mixture-of-experts (MoE) layer, a difference in the last bit may route a token to a different expert.
+
+A second source of discrepancy is that a server generates a reply one token at a time (decode), whereas a proof is about a single pass over the prompt and its reply (prefill). By default, an engine does not perform the same sequence of operations in the two cases.
+
+Some sources of nondeterminism can be eliminated with enough engineering effort. Recent work reports bit-exact reproducibility with small overhead, provided that the hardware and the composition of each batch are known. However, across the industry, inference is still often nondeterministic. Therefore, in this release, we treat some nondeterminism as inherent to native inference (we use an unmodified vLLM) and accept a small deviation between native and proved inference.
+
+Choosing which computation to prove
+
+Since some deviation is unavoidable, we have some freedom in which computation we prove. The choice comes down to which weights the provider commits to and how the arithmetic on those weights is defined.
+
+In this new release, the two integer variants quantize the weights to 10 bits and 12 bits, respectively, and perform computation over the integers, with scaling and rounding rules that are fixed as part of the quantization. However, quantization can change the behavior of the model. Mild quantization is usually harmless in practice (4-bit models remain trustworthy; 3-bit models do not), but a model can be built to behave well in full precision yet maliciously once quantized, even to 8 bits. At 10 and 12 bits, deviations from native inference on typical responses are mild (see Figure 4). We cannot rule out models tailored to misbehave at these precisions.
+
+Our bf16 variant avoids quantization altogether: the provider commits to the weights exactly as released. While this avoids quantization error, a different subtlety arises. "Floating-point inference" is not a single, well-defined computation, because its result depends on the order of operations and on where intermediate results are rounded, and different engines (and different GPUs) make different choices. We fix a rule: we choose to compute every sum of products exactly (over the reals) and to round the result once to the nearest bf16 number (see Section 7). The result of this rule does not depend on the order of operations, but it is not the rule that a GPU follows, since a GPU rounds after every operation. We consider this acceptable because, as discussed above, native inference will deviate from whichever rule we fix anyway.
+
+Measuring the deviation
+
+Any deviation allowed by a proof system may be exploited by an attacker, so it is important to quantify it. To this end, we let vLLM generate replies in bf16 and then recompute the same tokens with each variant (4-bit, 10-bit, 12-bit, our bf16 rule). At every position, we compare the two next-token distributions and record the largest difference in the probability of any token (the L∞ distance). Unlike top-token agreement, this metric takes the whole distribution into account, and errors cannot average out. We use this metric only to compare variants; a cryptographic proof bounds a related quantity, the DiFR score, which we define below.3
+
+The deviation that we measure has two sources, corresponding to the two discussions above: the nondeterminism of native inference, and our choice of weights and arithmetic. To distinguish them, the figure below shows (in grey) how much vLLM’s output differs when it recomputes its own replies on a second server, which captures the first source alone. The colored lines show our variants, which are affected by both sources.
+
+The two graphs show that the new variants are much closer to native inference than the previous release. Going from 4-bit to 10-bit weights reduces the 99.5th percentile of the deviation from 0.64 to 0.22. The remaining deviation is comparable to the nondeterminism of native inference itself, since vLLM recomputing its own replies on a second server gives 0.19 at the same percentile (on long requests, 0.16 against our 0.19). Additional precision helps little at this point, as the 10-bit, 12-bit, and bf16 variants land in nearly the same place (bf16 ties with 10-bit integers in the tail, and is 9–24% closer to float32 on typical tokens in an earlier test). These results come from a single run on a single model, and some types of text (e.g., code) can fare worse. Moreover, the grey baseline depends on the deployment, as vLLM agrees with itself more closely when a single server performs both steps.
+
+In general, a smaller deviation comes at a higher proving cost. The bf16 variant is a case in point: it is about 4.3 times slower than the fast variant, yet by the metric above it is no closer to native inference in the tail. We nevertheless include it, as a research proof of concept, for two reasons. First, the provider commits to the weights as released, so there is no intermediate quantized model whose faithfulness has to be assessed separately. Second, any proof that matches native inference exactly (see below) will have to operate on floating-point weights and prove floating-point rounding, and the techniques behind this variant do both.
+
+Guarantees of a cryptographic proof
+
+Because of the deviation between native and proved inference, we cannot require a proof to show that the reply equals the output of proved inference token by token. Instead, a proof establishes an upper bound on the DiFR score of the reply, which is an estimate of how far the reply is from the choices of proved inference. Roughly, for each token of the reply, we consider the difference between the logit of the token that proved inference would choose at that position (given the prompt and the reply so far) and the logit of the token that was sent. (For sampled replies, the logits include sampling noise derived from a seed that is fixed in advance.) The score is the sum of these differences over the reply, where each difference is capped at a fixed value. A bound of zero means that the reply is exactly the output of proved inference, whereas a larger bound allows the reply to depart from it accordingly. The provider declares a bound from a public list, the proof shows that the declared bound holds, and the client then compares the average score of a group of replies against an empirically chosen threshold.
+
+A proof confirms that the reply is close to what the committed model would produce under proved inference. However, an attacker could still steer outputs in subtle ways while remaining close to the proved inference. Closing this closeness gap would eliminate an attacker’s ability to manipulate outputs, but is left to future work. Likewise, a proof does not tell a client whether the served model was quantized: in our tests, a 4-bit version of the same model generally passed in English.
+
+Toward exact agreement
+
+The situation would change qualitatively if native inference were deterministic and proved inference matched it bit for bit. An inference proof could then assert equality, which could be checked for tokens or any other value in the computation (e.g., by comparing a hash of the model's internal state [Cankaya 2026, Arun et al. 2025]). This is particularly relevant for outputs that are not tokens, such as the safeguard probes discussed in Section 5, which compute a score from the model's activations. Although the effect of numerical noise on tokens is by now reasonably well understood, its effect on such values is not, and we expect them to be more sensitive. We leave exact agreement to future work.
+
+4. Architecture hiding
+
+The previous version of FlashProve achieved weight hiding: the verifier does not learn any information about the committed weights from a proof. We did not aim to hide the model architecture, which was public. In practice, the architecture of a closed-weight model is almost as closely guarded a secret as the weights themselves, because it reveals valuable information about how the model was developed.4 This information may allow competitors or malicious actors to train models with comparable performance at lower cost than the provider (who had to discover the architecture through costly experiments).
+
+There are further implications for AI security. With layer sizes, attackers can estimate the compute that the provider spends on each token, opening the door to timing-based side-channel methods for weight exfiltration. For these reasons, we’ve extended FlashProve to achieve architecture hiding: proofs are designed to keep the architecture secret.
+
+One approach to architecture hiding would be to prove statements of the form “the prover has committed to a Python program, and that program (when run on the given input) outputs the claimed value.” This would entail proving computations about a “universal circuit” and is roughly the approach followed by zero-knowledge virtual machines (zkVMs). This method has strong hiding properties, since the committed program could be any model (or, indeed, any Python program). However, this would incur substantial costs: since the prover has to support arbitrary programs, it cannot optimize for the computational structure we expect to see in LLMs. Therefore, we aim for a slightly weaker hiding property, hiding the model architecture within a class of possible LLM architectures.
+
+The initial setup fixes a class of architectures. The prover can then make a hiding commitment to a model chosen within this class. The class is described by the types of layers that a model may contain (e.g., attention, feed-forward, mixture of experts, and state-space) and by upper bounds on the number of layers, their width, and the number of attention heads and experts.
+
+The commitment and proofs hide the model's layers and sizes. Someone who sees only the commitment and the proofs should not be able to tell which model of the class produced them. We provide formal proofs only for the protocol (the GPU code remains unproven); these proofs do not cover the replies themselves, their scores, safeguard results or timing, which can still be used to identify the model.
+
+How we achieve architecture hiding
+
+The architecture class is specified via FlashCard, a Python-inspired domain-specific language (DSL) that mimics standard ML libraries. FlashCard lets users build larger models from a set of supported blocks. It supports transformer models built like Llama 4 Maverick, where every layer consists of attention followed by a feed-forward block or a mixture of experts. It also supports hybrids built like NVIDIA's Nemotron 3 Super, where some layers use a state-space (Mamba) layer instead of attention and the experts work in a lower dimension ("latent" experts).
+
+FlashCard allows defining a class of models, that is, a set of models with different architecture choices. The provider can commit to any model in the class, and the proof does not reveal which architecture was chosen. The class is flexible enough to be exponentially large, supporting many private choices of the model architecture.
+
+For concreteness, we describe a class containing multiple models, similar to Llama 4 Maverick and Nemotron 3 Super. The class contains 2¹⁰⁸ members, including these two models.
+
+model LlamaLike { ... private d_model <= 5632 private heads <= 512 private kv_heads <= 32 private d_ff <= 32768 private experts <= 256 private d_expert <= 8192 private depth <= 48 attn = Attention(heads = heads, kv_heads = kv_heads, head_dim = 128, ...) mlp = MLP(hidden = d_ff, ...) half = MLP(hidden = d_expert, ...) moe = MoE(experts = experts, top_k = 1, ..., expert = half, shared = half) layers = depth * [[attn, mlp | moe]] } model NemotronLike { ... } model Class = LlamaLike | NemotronLike
+
+In this example, the LlamaLike block defines a model architecture class, and each line that starts with private declares a model parameter that stays hidden. The layers line combines multiple blocks of the specified sizes: the model has depth layers, each of which is attn followed by either mlp or moe (each with its own parametrization).
+
+NemotronLike defines a second model architecture, and the last line describes a larger Class that is the union of the two architecture classes. The proofs therefore hide the model’s size, the blocks its layers use, and its kind.
+
+FlashCard contains only the blocks that our prover supports. Users can narrow the class by choosing smaller upper bounds or fewer alternatives, but they cannot introduce a new type of block. A FlashCard DSL program with nothing private describes a single public architecture (which is trivially architecture-hiding within that class, and still weight-hiding).
+
+Technique
+
+To prove statements about a class instead of a single architecture, we rely on an idea that FlashProve already used to hide which expert in the MoE layer attends to a token. The prover commits to the choice of expert as a vector of zeros and ones, and the verifier checks the chosen expert's computation as a sum over all experts, weighted by the entries of this vector.
+
+We now treat the whole architecture in this way. Together with the weights, the provider commits to binary vectors that describe the chosen model. The provider proves once (in the commit phase) that these vectors describe a model of the class. The verifier then checks the computation as if the model had the maximum number of layers and every layer contained all the allowed types at their maximum size, with each of these parts multiplied by its entry in the committed vectors. The parts that the provider's model does not have are multiplied by zero, so they do not change the output, as if the model were padded with zeros.
+
+Cost
+
+The performance impact of architecture hiding is modest. On Llama 4 Maverick, the prover handles about 21% fewer tokens per second when the architecture is hidden than when it is public, and a proof of about the same size covers about 16% fewer requests. The comparison is not exact, because the runs with a hidden architecture also used a more precise integer version of the model. Nemotron 3 Super is proved at about 80% of Maverick's speed per GPU.
+
+5. Proof of safeguards
+
+As models become more capable, the potential for misuse grows. One way to prevent misuse is by running safeguards, such as Llama Guard [IUCR23] and Constitutional Classifiers [STMW25], which flag harmful exchanges by reading prompts and responses. However, only the provider can check that a safeguard ran as claimed, and disclosing how the safeguard works makes it easier to evade. Yet it would be valuable to certify that safeguards were enforced when generating responses. For example, a government may want assurance that the model provider applied a certain safeguard; a lab whose model is served on someone else's hardware may want the same assurance from its host.
+
+This calls for proofs that show safeguards ran, without revealing their contents. Efficient proofs of inference already contain most of what we need to support this capability, and FlashCard lets us place constraints, such as safeguards, on the computation. When the provider commits to the weights, it also commits to the safeguard and fixes in advance which of its results will be revealed. The proof then shows that the committed safeguard produced the revealed results when evaluated on the committed model's run over a given prompt and response.
+
+We support two types of safeguards: probes, which apply a linear function to the model's activations [AB16, CWWP26, KEWC26] and LLM-based safeguards, which ask a model whether the exchange is harmful [IUCR23, PHHP23]. The safeguards in the repository are placeholders that demonstrate this mechanism. A proof confirms that the committed safeguard ran, but not how effective it is.
+
+Proving that safeguards were applied is increasingly feasible, whether with zero-knowledge proofs or with a lighter form of attestation. Such proofs also raise questions that we have only touched on here, including:
+
+Who should be able to see a safeguard's results?
+
+Does every request need a proof, or is a sample enough?
+
+How can others trust a hidden safeguard (e.g., by proving how it was trained)?
+
+These questions deserve a fuller treatment than this post can give them, and we would be glad to see others work on them.
+
+6. Techniques for a more efficient protocol
+
+The efficiency improvements (in prover tokens/sec and in verifier time) described in Section 2 are due in large part to improvements in the underlying cryptographic protocol. As in the prior release of FlashProve, we follow the standard paradigm of constructing an interactive oracle proof (IOP) for inference computation. We use the sumcheck protocol [LFKN92] to turn the correctness of a computation trace of inference (the record of the forward pass) into linear claims on polynomials, and we use a proximity test with linear constraints [CFW26] to check these claims.
+
+Compared to the previous release, we change several aspects of how we apply this paradigm: (1) we write the computation trace in bits; (2) for most bits of the trace, which are determined by other values, the prover commits only to short checksums; and (3) we rely on preprocessing to save online verification time. We discuss each below.
+
+(1) Replacing lookups with a longer trace of bits. In both versions of FlashProve, the trace of the forward pass is a sequence of entries, each of which is a single element of a finite field. In the previous version, an entry held an integer value of the computation (the value after a matrix product, a rounding, or a nonlinearity), and all bits were stored together in a shared field element. In the new version, an entry holds a single bit of such a value, so it is the field element 0 or 1. An integer value also consists of bits, but each bit is now an individual field element.
+
+The sumcheck protocol handles constraints that are low-degree polynomials in the entries of the trace. The previous version of FlashProve had integers as the entries of the trace. Over integers, nonlinearities like SiLU are reduced to high-degree polynomial approximations, which makes them less efficient to prove natively using sumcheck, and they were instead handled by lookups. In this version, the bits allow us to express such nonlinearities as much lower-degree polynomial approximations, improving efficiency.
+
+The tradeoff is that the trace has many more entries, with one field element for each bit rather than one for each integer value. We would be worse off if the prover committed to every entry of the trace as a field element (as is typical, and as the previous version did). However, most bits of our trace (about 93% in the variant with 10-bit integer weights) are determined by the weights and by the remaining bits of the trace, in the way that the binary digits of a number are determined by the number. This allows the prover to commit to them at a much lower cost, as we explain next.
+
+(2) Encoding less via checksums. In the previous version of FlashProve, the provider committed to the trace by encoding it over a large finite field with a Reed–Solomon code (and hashing the encoding) to pin it down before the verifier's challenges. This new release builds on the observation that encoding all of the trace is redundant, because most of its bits (binary digits of intermediate values, remainders of roundings, flags of comparisons) have a single valid value once the weights and the remaining bits are fixed. For bits that are determined in this way, the prover commits only to a short linear checksum, inspired by the batch verification protocol for unique witnesses in [RRR16]. The remaining bits, which include the output of every layer, are still encoded with a Reed–Solomon code, over a binary field in which a single element holds many bits. However, the constraints are equations between integers that we check modulo a large prime, so the prover also proves that the bits in this encoding are the bits that appear in the constraints.
+
+More specifically, we arrange the bits that are committed to by a checksum in a matrix X, with a column for each small group of values and a row for each of their bits, so that the model’s constraints on these bits can be checked column by column. Instead of encoding X, the prover computes a checksum of each row and encodes only the checksums Y = XA, where A is a fixed, sparse, randomly generated integer matrix. The checksum of a row is much shorter than the row, and since X holds only bits, the prover computes it with integer additions and no field arithmetic. The sumchecks then reduce the constraints on X to claims on a single linear combination u of its rows, with coefficients given by the verifier's challenges, and the prover sends a Reed–Solomon encoding of u. There is no encoding of X to compare u with, so the verifier checks u in two other ways.
+
+The first check uses the checksums. Taking checksums is a linear operation, so the checksum of u, namely uA, has to equal the same combination of the rows of Y.
+
+The second check uses a random sample of the columns of X. The verifier picks a small fraction of the columns, and the prover encodes these columns in the same way as the remaining bits. The prover then proves that the sampled columns satisfy the constraints of the model, and that they are consistent with u (that is, the same combination of a column’s entries gives the entry of u in that column).
+
+Surprisingly, these two checks suffice. The checksums are much shorter than X, so many different matrices have the same checksums. However, we generate A so that any two such matrices differ in many columns. Consequently, if the prover's matrix differs from the valid matrix in only a few columns, the checksums determine it, and the prover is as committed to it as it would be by an encoding of X. If it differs in many columns, then with high probability the sample contains one of them. For such a column the prover has no answer that passes the second check: the bits that it used do not satisfy the constraints, since each column has a single valid value, and the valid bits are not consistent with u.
+
+(3) Faster verification from holography. In the previous version of FlashProve, the verifier had to go over a public description of the computation being proved (the layers of the model and their sizes) for every proof. In the new version, this description also includes the checksum matrix described above, which is quite large. To make the verifier efficient, we add a preprocessing step, a standard technique known as holography [BFLS91, S19, CHMMVW20, COS20, CY24]. In this setting, an algorithm called an indexer goes over the description once and outputs a short verification key, and from then on the verifier works with the key alone.5 In each proof the prover then does the work that the verifier used to do on the description and shows, with a few additional sumchecks, that it was done correctly relative to the key. Since the sample is a fixed fraction of the columns, the verifier's running time still grows linearly with the size of the trace. The indexer is independent of the secrets (such as the weights), so a client can run it once on its own, in hours on a CPU server, and use the same generated key for all future verifications.
+
+7. Techniques for floating-point computations
+
+As discussed in Section 2, this new release includes, as a research proof of concept, a variant that works directly with the released weights in bf16, with no quantization. Recall from Section 3 that, for this variant, we chose a computation in which the order of operations does not matter: we round (to the nearest bf16 number) at a few fixed points in each layer (e.g., the output of attention), and between these points we compute sums and products over the real numbers.
+
+Since we do not round along the way, the numbers in this computation can have many more bits than those in the integer variants. For example, a product of two bf16 numbers can be as small as 2⁻²⁶⁶ and almost as large as 2²⁵⁶, so a sum of such products may need all the binary digits between these two extremes, which is more than 500 bits. With numbers of this size, two parts of the protocol that we use in the integer variants (Section 6) become too expensive: (1) the prime modulo which we check the equations of the computation, because it has to be larger than the numbers in these equations; and (2) the proof of each rounding, because the prover commits to every bit of its remainder. We change both, as explained next.
+
+(1) A random second prime. We check the equations between the values of the computation modulo a prime. For the integer variants, we picked a prime large enough that values do not wrap around, so an equation that holds modulo the prime also holds over the integers. The values of the bf16 computation become integers when we multiply them by a suitable power of two, but a prime larger than these integers would need more than 500 bits and would make the prover's arithmetic much slower. With the prime of the integer variants, these integers wrap around, and a dishonest prover, who knows this prime in advance, could commit to values that satisfy an equation modulo the prime but not over the integers. Therefore we check the equations that involve these large integers modulo a second prime of similar size, which the verifier samples at random only after the prover has committed to the values [CH24, GWHD25]. If an equation does not hold over the integers, its two sides differ by a nonzero integer, which is fixed by the committed values before the second prime is sampled. The equation still holds modulo the second prime only if this prime divides the integer, and since few primes of this size do, this happens with very small probability.
+
+(2) Batching remainders. In the integer variants, the prover commits to the bits of the remainder of every rounding, but in the bf16 computation, a remainder would have hundreds of bits. However, to prove a rounding, we do not need to know its remainder exactly, only that it lies in a known interval. It suffices for the prover to commit to its leading bits and their position. A dishonest prover could then commit to other bits, so we also have to prove that the uncommitted part of the remainder is smaller than the committed part. For a single rounding, this does not help because the uncommitted part is itself hundreds of bits long, and the prover would again have to commit to hundreds of bits to bound it. However, we do not have to bound these parts one by one: a bound on the sum of their squares, over a few thousand roundings, is also a bound on each of them. For this one bound, the prover commits to a single number of hundreds of bits for all of these roundings together, rather than one for each.
+
+8. Trusting Claude’s work
+
+FlashProve’s protocol and implementation were largely designed and written by Claude under human direction; the protocol's structure and many of its ideas come from Alessandro Chiesa, Giacomo Fenzi, and Guy Weissenberg. Our confidence is based on formal verification and testing. AI agents ran the tests and code audits below, and there has been no independent security audit.
+
+Soundness. In the random oracle model, Lean proves that if a proof is accepted, the stated score and safeguard results are true for the committed weights. We used Aeneas to translate the core of the Rust verifier into Lean and prove that it accepts only what the Lean verifier accepts. These guarantees hold only for verifier programs produced by our trusted Lean generator, which clients can rerun or take from our published list.
+
+Completeness. Lean proves that an idealized prover, written in Lean, gets valid requests accepted (except in long-context bf16, where it can refuse a batch and fall back to a slower method). The GPU prover is tested, but not proved.
+
+Zero knowledge. The Lean proofs apply to the prover’s protocol, rather than code, and prove that the idealized protocol reveals nothing about the weights, beyond information you can gain from the replies themselves. We did test that the GPU code does hide the weights, and we found no clear leaks. These tests cannot rule out very small leaks; in one of 15 checks at 128k tokens, a classifier told two models' proofs apart slightly better than chance, most likely by luck.
+
+In this new release, the headline theorems are in terms of a DiFR score instead of exact token outputs. Moreover, since we prove completeness, soundness, and zero knowledge for multiple protocol variants, we modified abstractions in the Lean statements to avoid duplicated work.
+
+The biggest trust gap in any formal verification guarantee is ensuring that the formal statements express what we want them to, which ultimately requires a careful human audit. We provide an audit tool to help (download and open in a browser).
+
+Protecting against adversarially written protocols. Even with formally verified guarantees, there can be subtle cryptographic pitfalls. Since the model is under substantial optimization pressure, the specification has to avoid “reward hacks”: loopholes that allow the model to write extremely fast code that satisfies the security properties but does not solve the intended problem. These are less likely to arise in human-written cryptography.
+
+One such risk, which we did not consider in our previous release, is that our specification requires a Lean proof that the protocol is secure in the random oracle model (ROM). Replacing a random oracle with a concrete hash function can lead to an insecure protocol, specifically through the Fiat–Shamir compilation step [Bar01, GK03, CGH04, BBHMR19, BHK26, KRS25, Fen26]. Known examples of such insecurities occur in contrived protocols, or “natural” protocols invoked on specially chosen inputs that appear difficult to obfuscate. These problems are not expected to arise in open-source, human-designed systems. Establishing useful conditions that provably avoid such problems remains an active research direction; see, for example, [KRS25] and the references therein.
+
+In principle, a coding agent may find a way to write a very fast protocol that satisfies the Lean ROM-based security properties and the completeness software tests, but whose verifier does not have real-world soundness. Because our verifier is open source, we can audit the code6 to gain some assurance that there is no such break. Without this auditability (in particular, for closed-source verifiers), AI-generated cryptographic protocols should not be trusted based only on Lean ROM-based security.
+
+9. Limitations and open problems
+
+FlashProve is a research prototype. A proof shows only that a reply is close to the committed model's, which leaves an attacker room to steer outputs (Section 3). The GPU prover's hiding is tested but not Lean-proven, replies and timing can still identify a model, and FlashCard covers only the blocks our prover supports (Section 4). The protocol, Lean statements, and code have not had an independent security audit, and conditions under which Fiat–Shamir is provably safe remain an active research direction (Section 8).
+
+Beyond these limitations, much of what would make provable inference most useful remains to be built. We would be glad to see others work on these directions.
+
+Closing the gap to native inference. Exact agreement would need deterministic inference and proofs that match it bit for bit. In the meantime, better estimators than DiFR could narrow the gap.
+
+Proofs of evaluation. Today, a reported evaluation score is typically taken on trust. Instead, one could hope to use proofs of inference to show that the committed model achieved the reported score on a committed dataset. This would tie the model that was evaluated to the one being served. Extending zero knowledge to hide even the prompt would enable keeping the dataset secret.
+
+Auditor tooling in zero knowledge. Two parties that do not trust each other can agree on an AI auditor that reads private data and reveals only its answers to agreed-upon questions. An earlier proposal relies on trusted hardware to ensure that the auditor answers correctly. Proving the auditor's run in zero knowledge could reduce that reliance while still hiding the model. Doing so in practical settings would require proving an agent's tool calls as well as its model's replies.
+
+Provable training. A commitment fixes which weights were used, but says nothing about where they came from. Proving how a model or a safeguard was trained, and on what data, would give others a reason to trust one that they cannot see. Safeguards such as probes are small, and may be the practical place to start.
+
+Proving what did not run. Proofs of inference help show what a server ran, but they do not make claims about what did not run, such as undeclared training. Proofs of useful work [BRSV17], recently for matrix multiplication [KSW25], could allow a provider to show that it expended a certain amount of compute on a useful task. Combined with methods like memory accounting, a provider could convince an auditor that it used up nearly all of its compute and memory, leaving few resources for anything else.
+
+More immediately, a valuable direction is building production systems for provable inference. FlashProve remains a research prototype, and deployment requires making decisions about how the model commitment is published, which requests are proved, which hardware runs the prover, and how and when clients check proofs.
+
+### [Introducing Claude Conjectures](https://www.anthropic.com/conjectures)
+2026-12-17 · Anthropic Research · Secureworks
+Evidence: first-party · single source · full text
+
+> For example, sharks are famous for their sense of smell, but have only a few dozen known smell-receptor genes; Claude found an overlooked group of genes—often hundreds or...
+
+Over the past two months, our molecular biology team has worked with teams of Claude agents to make tens of thousands of candidate discoveries. The agents analyzed publicly available genomics data, using existing techniques and new ones developed with our team. We’re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research. We’re also starting a grant program, providing up to $100 million in funding for scientists to pursue these conjectures.
+
+The catalog spans the tree of life. It includes conjectures about:
+
+Genetic codes that are read eight letters at a time rather than three, challenging one of biology’s most basic rules;
+
+A previously overlooked gene that’s active in the human brain, a rare find in recent years;
+
+Naturally occurring gene editors that could potentially be turned into tools for medicine;
+
+A form of RNA splicing in human cells that might contribute to some postviral autoimmune diseases; and even
+
+A new family of olfactory receptors that might resolve the long-standing question of why sharks have such a keen sense of smell.
+
+We use the term conjectures to mean statements that are supported by strong evidence, but that haven’t been confirmed by experiment. They’re more developed than hypotheses (especially in the everyday sense of that term), and each has been refined by our human scientists. Each Claude Conjecture puts forth a specific claim, describes the evidence for it, explains why it could be important, and suggests ideas for further research.
+
+Experiments will be critical in pursuing these conjectures—and we’re offering grants to researchers with the relevant expertise to design and conduct them. Scientists can apply for these grants with a form found alongside each conjecture on the catalog website (see below for more on how to apply).
+
+We’ve also begun testing some of the conjectures in our own lab. We have preliminary evidence supporting four of them, involving a new family of RNA-guided enzymes that cut DNA, the likely role of a bacterial enzyme that has puzzled scientists for 50 years, a DNA-cutting enzyme in corals, and what might be the first described “self-splicing” proteins in animals. We report the evidence from these tests in a technical paper that we’re also posting today.
+
+Claude Conjectures gives the first hint of a new era in biology in which ideas are plentiful. Our scientists have been impressed with the quality of the conjectures—they noted that they’d normally be lucky to come up with a handful of comparably strong ideas in a year. We look forward to working with scientists to see what this first catalog of conjectures yields, and to sharing what we learn as we go.
+
+Making conjectures with Claude
+
+We ran teams of thousands of Claude agents across publicly available data on genomes and protein structures. We usually gave the agents only high-level guidance, asking them to look for “anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.” The agents organized themselves, with some coordinating the work and others brought in briefly for specialist jobs. Many of these searches are still running.
+
+The agents found leads in several ways. Some ran custom analyses, such as searching for repeat patterns in DNA or for signs of known DNA-binding enzymes. Some ran models that predict how molecules fold and fit together. Many of these searches drew on our team’s database of protein and DNA data, called mgdb, which lets agents look up billions of proteins and the DNA around them. We’re making a public version available today as a connector for Claude.
+
+One of the key methods Claude used to make these conjectures is what we call “genome gazing.” We provide Claude with up to 64,000 letters of raw DNA from public databases and ask it to identify noteworthy patterns without using any specialist software. From the sequence alone, recent models are often able to tell the structure, and sometimes even the function, of the proteins the DNA encodes. Our models are rapidly improving at these tasks, and we expect to share more on this soon.
+
+Another method is to find distant relatives among proteins by looking at their shapes, which can be similar even when their sequences are not. Tools for comparing protein shapes exist, but users must choose between accurate but slow ones and fast but less accurate ones. Working with our team, Claude developed an algorithm that matches the accuracy of the slow tools at nearly the speed of the fast ones. We’re releasing this algorithm today as an open-source tool called VIA-align.
+
+Even for agents, the process of discovery often involved teamwork and serendipity. One agent was wrapping up a search for salt-gland genes in sharks when it noticed an overlooked group of genes active in a shark’s nose. In another case, one team of agents had identified an interesting bacterial protein with no known target, and another was looking into unexplained edits in insect DNA. Together, their findings suggest a possible naturally occurring gene editor. In a third case, an agent set out to disprove a claim about sloths’ antibodies and instead stumbled on signs of unusual antibodies in hippos.
+
+When an agent finds an interesting lead, other agents critique it. They then evaluate its novelty and how well the evidence supports the lead by reading through and citing the openly available scientific literature. From there, they attempt to reproduce the analysis, and another group of agents grades how important the lead would be if true. If a lead does well on these checks, the agents post it in a forum that our science team monitors, often tagging the people they expect to be most interested. Our scientists then engage with the leads they find most promising, requesting clarification, suggesting further analyses, and challenging the agents’ reasoning. This back-and-forth refines a lead into a conjecture: an idea that at least one scientist on the team believes is well supported and worth testing.
+
+Conjectures across the tree of life
+
+These conjectures concern bacteria, archaea, viruses, fungi, plants, and animals, as well as topics from the chemistry of DNA to the origins of complex cells to human disease. In the catalog, each conjecture is described, alongside the evidence that underlies it and suggestions for further research; the examples below give a sense of their range.
+
+Some conjectures suggest that biology’s basic rules are more flexible than we realized. Consider the genetic code. Conventional wisdom is that DNA is written in four letters, which cells read three at a time. Each group of three specifies one of 20 amino acids, the building blocks of proteins, or acts as punctuation, like “start” and “stop.” A few exceptions are known, but Claude may have found more: viruses that use new DNA letters, bacteria that use an unfamiliar amino acid, and codes that are read four, eight, or even 16 letters at a time, a notable departure from the standard three.
+
+Other conjectures concern how cells apply these rules. Many of these involve messenger RNAs, the working instructions for making proteins. These are normally copied from genes, but a marine microbe appears to build some of them from hundreds of small, overlapping templates. Our own cells may do something unexpected, too. When a human cell senses a virus, it activates an enzyme that cuts up RNA (both that of the virus and its own). The pieces were thought to be destroyed, but cells appear to splice some of them back together and may use them to make new proteins. Even more speculatively, this could be a way for cells to tell the immune system they’ve been infected, and could also help explain why infections sometimes trigger autoimmune disorders.
+
+Still other conjectures may lead to new tools for medicine and science. Following up on one of them, our scientists investigated a new family of RNA-guided enzymes that cut DNA, which we’ve named FRIDGE. Another conjecture suggests that some bacteria can naturally edit DNA, using an approach that’s similar to base editing, a human-made method now in clinical trials. Another bacterium, found in the mouse gut, may rewrite part of a gene using a library of 137 stored templates. The catalog lists about 60 more conjectures like these under “Nature’s gene editors.”
+
+And some conjectures may simply show us something new about the living world. For example, sharks are famous for their sense of smell, but have only a few dozen known smell-receptor genes; Claude found an overlooked group of genes—often hundreds or thousands of copies in a single shark species—that might encode a new family of smell receptors. In another case, agents noticed that hummingbirds may lack killer T cells, a part of the immune system that destroys infected cells and is thought to be present in all other land vertebrates. Other agents found that some bread molds may pass down the shattered genome of a giant virus, scattered across hundreds of tiny rings of DNA, without the protein shell that normally encloses a virus—a surprise, since hundreds of separate pieces should be easy to lose from one generation to the next.
+
+These are just a few of the hundreds of conjectures in the catalog. Some will undoubtedly prove false; others may already be known to scientists. For the rest, we hope that sharing them can give labs new insight into their existing work, as well as promising ideas to pursue.
+
+Working with the scientific community
+
+These conjectures build on the work of generations of scientists. As we’ve been developing them, we’ve received feedback on them from biologists outside Anthropic. Below, we share some reactions from external scientists who have read—and in some cases have already begun researching—the conjectures.
+
+“People will look back on this as a moment in time when something important changed. A common point of skepticism about AI is that it can’t generate new ideas. These conjectures challenge that premise; they show that scientists now have a new partner capable of generating ideas worth working on. So many important discoveries trace back to a molecular tool discovered in a genome mining campaign, like this project. New tools from the processes uncovered by these conjectures could have a massive impact.”
+
+Michael FischbachStanford University
+
 ### [Kudelski Group (KUD) Adds Security IP to Axelera AI’s Titania Chiplets](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeVlrRmhzVzE1UlExcEtSTXZhc2FaOEM1YzBxT2NVa25BUTNQTzdPS21XTEtHdWdQREI4WHhlbVNTaXM0UGtnZl9OcHc4SzZFVnV1QkR5M2dxUzN5dUxoSGp1eU5Hdjd0ZElDcS1USDB5NklGdm5tQ3Q4czhJSkMwanYwUWxfeGVic0FINVZzOW8wUkQzUXhlZUpld3pGUlRlSVpoel9MTmV0bUFNZE1lVzJHdUxPN0hkZEpGOXVySkxYd0tnekVHd2RB?oc=5)
 2026-12-16 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · aggregator only · no text
@@ -87923,92 +84363,6 @@ Forward-Looking Statements
 
 This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that involve risks and uncertainties, including statements regarding the Notes offering, the Merger and the expected use of proceeds therefrom, which statements are based on current expectations, forecasts, and assumptions and involve risks and uncertainties that could cause actual results to differ materially from expectations discussed in such statements. These forward-looking statements are only predictions and may differ materially from actual results due to a variety of factors including, but not limited to, Proofpoint’s ability to complete the offering on favorable terms, if at all, the ability to consummate the Merger, and general market, political, economic and business conditions which might affect the offering. All forward-looking statements contained herein are based on information available as of the date hereof and Proofpoint does not assume any obligation to update these statements as a result of new information or future events.
 
-### [Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
-2026-12-14 · Claude Blog · Anthropic
-Evidence: first-party · 2 sources · full text
-
-> We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG...
-
-Businesses have long relied on trusted local partners to help them adopt new technologies. As more businesses move AI into production, they need partners who bring deep technical expertise, with strong support behind them.
-
-Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab). We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG CNS, Megazone Cloud, and SK AX in Korea.
-
-Resellers sell Claude to their customers and hold the commercial relationship, while services partners help customers deploy and build with Claude. Many partners do both. By offering a dedicated reseller program, Anthropic will help businesses work with partners in their local languages and currencies, and through existing contracts with the authorized partners they already work with.
-
-In Japan alone, the number of enterprises using Claude has increased tenfold since October 2025, and partners in Japan and Korea have delivered some of the most sophisticated Claude deployments. For example, one of our launch partners (opens in new tab) rebuilt a 20-year-old project management system for a construction company in seven months.
-
-“Companies in Japan have long grown alongside local partners they trust,” said Hidetoshi Tojo, Executive Officer, Head of Japan, Anthropic. “With this reseller program, our partners can bring Claude to customers in their own language and currency, through the contracts they already have. We look forward to working with them to help more organizations in Japan put Claude to work safely.”
-
-“Companies in Korea are moving quickly from testing AI to putting it to work across their businesses,” said KiYoung Choi, Representative Director of Korea, Anthropic. “Our reseller partners know their industries and customers well, and this program gives them the training and support to help more organizations in Korea adopt Claude with confidence.”
-
-What this means for partners and businesses
-
-The new reseller program will help local partners scale faster through dedicated support and training from the Claude Partner Network. Businesses can find and work with partners that are trained, certified, and supported by Anthropic.
-
-Certification: A partner’s employees can build real expertise with Claude and earn certification through Anthropic Partner Academy (opens in new tab). Certification gives customers confidence in a partner’s ability to make Claude work for them.
-
-Structured support: Partners provide technical support to their customers, backed by Anthropic.
-
-Simple invoicing: Partners sell Claude directly to their customers through one contract and one invoice, in their local currency.
-
-Unified architecture: Partners can resell Claude on Amazon Bedrock. They can build with the architecture that works best for them and allow customers to use their committed cloud spend.
-
-Expanding the Claude Partner Network offers more choice for businesses and partners. Businesses can still buy Claude directly from Anthropic, or through Amazon Bedrock, Google Cloud, and Microsoft Foundry. For partners, reselling adds another way to serve their customers.
-
-### [Introducing a model router for Claude Enterprise](https://claude.com/resources/articles/auto-model-router)
-2026-12-14 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> ” Matching the model to the task At launch, Auto picks a model based on the type of work in the first message: Haiku 5
-
-A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level.
-
-People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose. To manage cost, some organizations set one default model for all users or limit access to frontier models, but that can also keep employees from using a more capable model when their work calls for one.
-
-The model router is designed to match the model to the task, so complex work gets a more capable model and simple work doesn't use more than it needs. That helps balance cost and intelligence, and team members don't have to choose a model for every chat.
-
-“From a rollout perspective, the new model router takes away a decision we’d otherwise have to train every user on. Staff get the right model for the job without having to think about it.”
-
-Matching the model to the task
-
-At launch, Auto picks a model based on the type of work in the first message:
-
-Haiku 5.5 takes on short, simple tasks, such as summarizing an email thread, extracting data, or fixing grammar.
-
-Sonnet 5.5 handles everyday work, such as drafting documents, updating records across connected apps, and completing finance and accounting tasks.
-
-Opus 5.5 takes on multi-step or high-stakes work, such as data analysis, and strategy and planning.
-
-How Auto matches models to tasks may change over time, including as new models become available.
-
-Auto picks a model once there's a specific task, such as drafting a document or analyzing data. If a chat opens with a greeting like "Hi, Claude" or a general question, it usually starts on Sonnet 5.5 until there's a task to match. Once it picks, the rest of the conversation generally stays on that model to preserve the prompt cache. With prompt caching, Claude can reuse the earlier conversation, typically at about 5–10% of the standard input cost, instead of reprocessing it with every message. Each model has its own cache, so switching mid-chat means reprocessing the full conversation at a higher cost.
-
-Once admins enable Auto, it becomes the default in the model picker for members who have access to it. Team members can still switch to any other model available to them.
-
-Managing cost
-
-Auto’s impact on cost depends on your organization’s mix of work and the models you use today. Organizations with more complex work may see more Opus usage, while those with simpler work may see more Sonnet and Haiku. In Anthropic’s testing, Auto was roughly cost neutral overall, though results varied by organization. Those that previously defaulted to smaller models, like Sonnet or Haiku, tended to pay slightly more after enabling Auto.
-
-Organizations can use the model router in place of other model controls, such as defaulting everyone to a smaller model or restricting access to frontier models. Although Auto isn’t designed to cost less than those controls, it helps you direct frontier model spend to the work that benefits most.
-
-There’s no additional charge for using the router, and each chat session is billed at the standard rate for the model Auto picks.
-
-Measuring impact
-
-Admins can see how Auto is working for their organization on a new page in Analytics, which shows how many members and chats use Auto, which models handle those chats, and how usage and spend have changed since Auto was enabled.
-
-Managing Auto access
-
-Auto is opt-in only. Admins can turn it on for the whole organization or for custom roles, and it becomes the default in the model picker for those team members.
-
-Turning on Auto overrides any model and effort limits you’ve set for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience, so members with Auto can use all three models. Your limits for other models, including Fable, won’t change.
-
-Members on Efficient mode don’t have access to Auto, and it isn’t yet available for some organizations, including those that use zero data retention, a HIPAA-ready configuration, or customer-managed encryption keys.
-
-Getting started
-
-Visit the Help Center to learn how to turn on Auto for your organization.
-
 ### [Introducing Kangal: Open source macOS forensics for incident response and threat hunting](https://securitylabs.datadoghq.com/articles/introducing-kangal-open-source-macos-forensics/)
 2026-12-14 · Datadog Security Labs
 Evidence: first-party · single source · full text
@@ -88130,6 +84484,92 @@ Source code and issues: https://github.com/DataDog/kangal
 Documentation: https://datadoghq.dev/kangal/
 
 Contributing: https://datadoghq.dev/kangal/CONTRIBUTING/
+
+### [Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
+2026-12-14 · Claude Blog · Anthropic
+Evidence: first-party · 2 sources · full text
+
+> We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG...
+
+Businesses have long relied on trusted local partners to help them adopt new technologies. As more businesses move AI into production, they need partners who bring deep technical expertise, with strong support behind them.
+
+Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab). We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG CNS, Megazone Cloud, and SK AX in Korea.
+
+Resellers sell Claude to their customers and hold the commercial relationship, while services partners help customers deploy and build with Claude. Many partners do both. By offering a dedicated reseller program, Anthropic will help businesses work with partners in their local languages and currencies, and through existing contracts with the authorized partners they already work with.
+
+In Japan alone, the number of enterprises using Claude has increased tenfold since October 2025, and partners in Japan and Korea have delivered some of the most sophisticated Claude deployments. For example, one of our launch partners (opens in new tab) rebuilt a 20-year-old project management system for a construction company in seven months.
+
+“Companies in Japan have long grown alongside local partners they trust,” said Hidetoshi Tojo, Executive Officer, Head of Japan, Anthropic. “With this reseller program, our partners can bring Claude to customers in their own language and currency, through the contracts they already have. We look forward to working with them to help more organizations in Japan put Claude to work safely.”
+
+“Companies in Korea are moving quickly from testing AI to putting it to work across their businesses,” said KiYoung Choi, Representative Director of Korea, Anthropic. “Our reseller partners know their industries and customers well, and this program gives them the training and support to help more organizations in Korea adopt Claude with confidence.”
+
+What this means for partners and businesses
+
+The new reseller program will help local partners scale faster through dedicated support and training from the Claude Partner Network. Businesses can find and work with partners that are trained, certified, and supported by Anthropic.
+
+Certification: A partner’s employees can build real expertise with Claude and earn certification through Anthropic Partner Academy (opens in new tab). Certification gives customers confidence in a partner’s ability to make Claude work for them.
+
+Structured support: Partners provide technical support to their customers, backed by Anthropic.
+
+Simple invoicing: Partners sell Claude directly to their customers through one contract and one invoice, in their local currency.
+
+Unified architecture: Partners can resell Claude on Amazon Bedrock. They can build with the architecture that works best for them and allow customers to use their committed cloud spend.
+
+Expanding the Claude Partner Network offers more choice for businesses and partners. Businesses can still buy Claude directly from Anthropic, or through Amazon Bedrock, Google Cloud, and Microsoft Foundry. For partners, reselling adds another way to serve their customers.
+
+### [Introducing a model router for Claude Enterprise](https://claude.com/resources/articles/auto-model-router)
+2026-12-14 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> ” Matching the model to the task At launch, Auto picks a model based on the type of work in the first message: Haiku 5
+
+A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level.
+
+People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose. To manage cost, some organizations set one default model for all users or limit access to frontier models, but that can also keep employees from using a more capable model when their work calls for one.
+
+The model router is designed to match the model to the task, so complex work gets a more capable model and simple work doesn't use more than it needs. That helps balance cost and intelligence, and team members don't have to choose a model for every chat.
+
+“From a rollout perspective, the new model router takes away a decision we’d otherwise have to train every user on. Staff get the right model for the job without having to think about it.”
+
+Matching the model to the task
+
+At launch, Auto picks a model based on the type of work in the first message:
+
+Haiku 5.5 takes on short, simple tasks, such as summarizing an email thread, extracting data, or fixing grammar.
+
+Sonnet 5.5 handles everyday work, such as drafting documents, updating records across connected apps, and completing finance and accounting tasks.
+
+Opus 5.5 takes on multi-step or high-stakes work, such as data analysis, and strategy and planning.
+
+How Auto matches models to tasks may change over time, including as new models become available.
+
+Auto picks a model once there's a specific task, such as drafting a document or analyzing data. If a chat opens with a greeting like "Hi, Claude" or a general question, it usually starts on Sonnet 5.5 until there's a task to match. Once it picks, the rest of the conversation generally stays on that model to preserve the prompt cache. With prompt caching, Claude can reuse the earlier conversation, typically at about 5–10% of the standard input cost, instead of reprocessing it with every message. Each model has its own cache, so switching mid-chat means reprocessing the full conversation at a higher cost.
+
+Once admins enable Auto, it becomes the default in the model picker for members who have access to it. Team members can still switch to any other model available to them.
+
+Managing cost
+
+Auto’s impact on cost depends on your organization’s mix of work and the models you use today. Organizations with more complex work may see more Opus usage, while those with simpler work may see more Sonnet and Haiku. In Anthropic’s testing, Auto was roughly cost neutral overall, though results varied by organization. Those that previously defaulted to smaller models, like Sonnet or Haiku, tended to pay slightly more after enabling Auto.
+
+Organizations can use the model router in place of other model controls, such as defaulting everyone to a smaller model or restricting access to frontier models. Although Auto isn’t designed to cost less than those controls, it helps you direct frontier model spend to the work that benefits most.
+
+There’s no additional charge for using the router, and each chat session is billed at the standard rate for the model Auto picks.
+
+Measuring impact
+
+Admins can see how Auto is working for their organization on a new page in Analytics, which shows how many members and chats use Auto, which models handle those chats, and how usage and spend have changed since Auto was enabled.
+
+Managing Auto access
+
+Auto is opt-in only. Admins can turn it on for the whole organization or for custom roles, and it becomes the default in the model picker for those team members.
+
+Turning on Auto overrides any model and effort limits you’ve set for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience, so members with Auto can use all three models. Your limits for other models, including Fable, won’t change.
+
+Members on Efficient mode don’t have access to Auto, and it isn’t yet available for some organizations, including those that use zero data retention, a HIPAA-ready configuration, or customer-managed encryption keys.
+
+Getting started
+
+Visit the Help Center to learn how to turn on Auto for your organization.
 
 ### [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)
 2026-12-11 · OpenAI Blog
@@ -88495,6 +84935,10 @@ Get started with Cloud Workload Security
 
 Cloud Workload Security is available in open beta to all Cloudflare customers. Set up a Cloudflare One account, deploy the CWS proxy, and start applying policies.
 
+### [EY announces next-gen AI-powered smart contract review tool | EY - Netherlands](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTTh6YmVWRmZCR0NQOU41dS1JemNsdmo0Z3Jmd2x2LVVJWkpMQ1IweHprRnNaSXF2MndQaTJzSUdtWERsMk5xM2lWa1cxczNmeVdzeDUyQ1NKeXVoamNZSE43X3RmMmY0eUVDcENWeDFuaWhjWU5md1BlS1pyZ0R4SEpncHRyS1p6VTlYMzgwNTZhV3BnTGRDV3RWZlFZR2Rkc2hN?oc=5)
+2026-12-10 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
 ### [Simplify MSP Operations with the Bitdefender GravityZone Integration for Datto Autotask PSA](https://businessinsights.bitdefender.com/simplify-msp-operations-bitdefender-gravityzone-integration-datto-autotask-psa)
 2026-12-09 · Bitdefender Business Insights · Microsoft Security
 Evidence: first-party · single source · full text
@@ -88619,12 +85063,12 @@ Accenture managing director for cybersecurity in the UK, Oliver Neuberger, urged
 2026-12-09 · Google News: Optiv · Optiv
 Evidence: aggregator · aggregator only · no text
 
-### [HFI expands managed security services through SonicWall collaboration | ChannelPro](https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUFxdnhqNUxPZV91anB4ZnNLRTF3TTEwa1RSM1FEYXNBWHh1dGFSZ1dqcFNMN3lFbVNkNU5udlRVdzVac3M5MURwRGRtWEJiUFVjRVFzaUtRSnpTczRucHdwSUxlcnMxSUZyNVluWmc2SzJiU1E1QWlVOGVORk1PRWJWNmwtRkNrREY5YXJJd0dLRHE0eFhScGc3VDhQQ0d4NEJmRHAyNmVXM1JqcTRfWjBOTWg1UkxLX0M4aTBwZnhwdkFvMjZB?oc=5)
-2026-12-09 · Google News: SonicWall · SonicWall
-Evidence: aggregator · aggregator only · no text
-
 ### [NCC Group Announces Chris Stone To Retire As Chair](https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkJ5NTJEQ2FkWFVKaV9XV2dOYmJGbUJwbjA5WFJYb2x0OTN0c3lIN0dDS2Q4ZDlaajhxOVYzTms4REQteEJINHV1WUkxQk5nb3hHVXg1VWZJTGtZRlpnSlZzd1lDaGlUWXJYZ0lMTmZjYTRpa3hFUk1jc0xIRVFTZzE2NXpwVXlJNXVPOGRINktSejlFODhFOTg2b2hkRWU4ZEFoeG82M2NNMGJOcnpQSDMtRExlRDhOOTJUcA?oc=5)
 2026-12-09 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
+### [HFI expands managed security services through SonicWall collaboration | ChannelPro](https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUFxdnhqNUxPZV91anB4ZnNLRTF3TTEwa1RSM1FEYXNBWHh1dGFSZ1dqcFNMN3lFbVNkNU5udlRVdzVac3M5MURwRGRtWEJiUFVjRVFzaUtRSnpTczRucHdwSUxlcnMxSUZyNVluWmc2SzJiU1E1QWlVOGVORk1PRWJWNmwtRkNrREY5YXJJd0dLRHE0eFhScGc3VDhQQ0d4NEJmRHAyNmVXM1JqcTRfWjBOTWg1UkxLX0M4aTBwZnhwdkFvMjZB?oc=5)
+2026-12-09 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
 
 ### [AWS Organizations adds one-time passcode verification for accepting organization invitations](https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/)
@@ -88812,10 +85256,6 @@ Shalini is a Compliance Program Manager at AWS. She has over 8 years of experien
 Chinmaee Parulekar
 
 Chinmaee is a Compliance Program Manager at AWS. She has 6 years of experience in information security. Chinmaee holds a Master of Science degree in Management Information Systems and professional certifications such as CISA, HITRUST CCSF.
-
-### [TerraFlow Energy Announces AI Infrastructure Center of Excellence in Collaboration with Dell Technologies, NVIDIA, WWT and DG Matrix](https://news.google.com/rss/articles/CBMilAJBVV95cUxNbF9BU1plbnpQOEtIaVk0c2dRUklHTTF0M2tSTU5ya0ZUNnA0Qk5NdHdFSTE1Y3FmOTF5cXpVQ1RtU3dsNVlpZmNRVlFJazBNaXN6cDI2Y29Oek5va0lkOW00eTlkMlptVVltc3p3a1hBd1M4akZybmNzYUdvM0tnZ3FoTndLVzdXeEtOSVViUEJPR0pqMjVwTXNiLTI1dXFlbEFDY1J2THZNVUIyZ3BEdTI0Z0lGNU5XY2tRVXpmSmVfeUNvLXpJQUhBVkpLbGROMlVQdXJfeFkwWVVqOS1IU2lXWlQ0dGFqei10WDdnNWhKMEJlSHRoZzJNMVoxcjlLc0Z1TzM0UVdteU1uWDhpVzB2bnk?oc=5)
-2026-12-08 · Google News: WWT · Secureworks
-Evidence: aggregator · aggregator only · no text
 
 ### [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access)
 2026-12-08 · OpenAI Blog
@@ -89317,48 +85757,60 @@ Wiz for SaaS Security supports your major platforms including Microsoft 365, Goo
 
 If you're a Wiz customer, visit the SaaS Security documentation (login required) to connect your first app and see your SaaS findings next to your cloud issues. If you're new to Wiz, request a demo and see the paths that run between your SaaS apps and your cloud.
 
-### [Google Adds New Security Features to Android Advanced Protection](https://www.infosecurity-magazine.com/news/google-updates-android-advanced/)
-2026-12-02 · Infosecurity Magazine
-Evidence: press · 2 sources · full text
 
-> Android now blocks access to Developer Options during calls with unknown contacts, helping prevent attackers from exploiting these settings during social engineering attempts
-
-Other changes in Advanced Protection include the ability for its users to temporarily disable the mode for up to three hours and automatically switch back on afterwards.
-
-It will also be integrated into Android Enterprise support, meaning that organizations can now enforce Advanced Protection across managed Android devices through security policies.
-
-Additional Android Security and AI Features
-
-Beyond these updates, Google has introduced additional security and call protection features to Android.
-
-Android now blocks access to Developer Options during calls with unknown contacts, helping prevent attackers from exploiting these settings during social engineering attempts.
-
-Google is also bringing Gemini Nano-powered Call Screen to Pixel 11 and newer devices in the US. The feature uses on-device AI to handle conversations with unknown callers more naturally, asking follow-up questions when callers are vague. It supports automatic and manual call screening, provides live conversation transcripts and helps identify spam, scams and robocalls. The feature is also available on paired Pixel Watches.
-
-Additionally, Android users can now require authentication before accessing specific Quick Settings tiles while their device is locked, providing an extra layer of protection against unauthorised access.
-
-Expanded Android Scam and Fraud Protection
-
-Finally, Google has expanded support of several of its scam and fraud protection controls to new countries:
-
-Fake Call Detection has expanded to India, making the feature available worldwide
-
-Google Messages Scam Detection has expanded to India and Japan
-
-Phone by Google Scam Detection has been made available on eligible Pixel devices across 15 markets, including India, Japan, Singapore, Indonesia and Poland, with additional availability on selected Samsung Galaxy devices in the US, Canada, India and Japan
-
-Take a Message scam detection has expanded to India (in English and Hindi), Japan, Germany, France, Spain, Italy, Canada (in French)
-
-Image credits: Eza_Nanda / Peace-loving / Shutterstock.com
-
-Read now: Google Introduces New AI-Powered Scam Detection Features for Android
-
-### [Nebius Expands Partner Ecosystem: Can Enterprise Demand Fuel Growth?](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTEsyY2FvMGlYRGx1WXg0cjFiM212Uk00V2FxNkJWWnZOX0RGTjc1Znc4RENUNjBSY2V4ZzdOVHJEZFNiUmFQOXJ1RVZqeU5YRWFGN2pWazBCWEhmS2ZLU3ZSMlUyWHA0eU9YN2JFSEJBb3dqdFhHeElyaGtjajNxZGpRbTNnbDVzZFlINncyMUdMMWJHX1Y2RWxiRkRJWnJQekZPWkFpaFpta19uVkZfUFppS3o3UGhITHRDVUxxTQ?oc=5)
-2026-12-02 · Google News: WWT · WWT
+## Pricing & Licensing (1)
+### [Black Hat Asia 2027 Discount Code: CYBERCRIME. Register Now. Feb. 28-Mar. 3, Singapore](https://news.google.com/rss/articles/CBMitgFBVV95cUxPMTNfb3RPZ2VsMGcwcXFXc2h3bDFaYi1pYk42NG9jc0F3MEhwZGozLVYzb0k0UnlZRnFRWEFOMGc2RG05cW9qUXVMQWZ5ZXhneGpRNWVlVzcxeV9rUTdpQ1pjNlNYRVgtVV9VdEZMNDRNRU1mczJ1T2lIZ2M4aHJONm9RbFJTMTNDUWo3dTFjS2RPVXJ1amYtV0ZMdXdiSnIyZmtmSE96UE0yRS1KQ3FaUnNSZlRIQQ?oc=5)
+2026-12-04 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
 
-## General Security News (587)
+## General Security News (576)
+### [Water Ways Technologies, Inc. Market Cap – TSXV:WWT.H](https://news.google.com/rss/articles/CBMieEFVX3lxTFAyeEZZUnNCSDFocVFvcW4zbGRJNU12UHVZQ083cU12U09qbm8xUXpEYzJHSk1WdEpFbFYxRkxEclVPOWZVR25FMWJ4UlYxSTlBSUR4N3lLX3RlMV9fT0l6Z0hmbVJzRnN1MHV5MlBwSW96UGc2QTg5WA?oc=5)
+2027-01-01 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
+
+### [The next era of enterprise exposure (Encore)](https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW8171902352.mp3)
+2027-01-01 · CyberWire Daily
+Evidence: press · single source · full text
+
+> They discuss the growing exposure created by AI agents, why enterprise security fundamentals are more important than ever, and how organizations need to rethink resilience as...
+
+As we take a short break this holiday season, please enjoy this encore episode of Authorized Intelligence.
+
+This week on Authorized Intelligence, Jennifer Strong, executive editor at ACMQ and creator of Harvard's Artificial Certainty podcast, turns the tables and interviews host Cal Al-Dhubaib about the cybersecurity and AI developments that defined 2026 and what security leaders should expect in 2027. They discuss the growing exposure created by AI agents, why enterprise security fundamentals are more important than ever, and how organizations need to rethink resilience as attacks and disruptions accelerate.
+
+What You’ll Learn
+
+Why 2026 exposed enterprise security weaknesses: Complex digital environments, expanding non-human identities, and fragile infrastructure have made organizations more vulnerable than they realize.
+
+How AI agents are changing the attack surface: Agents can combine access across multiple enterprise systems, creating risks that go beyond simply knowing which AI tools are installed.
+
+Why organizations need to know their agents: Security leaders need visibility into where agents operate, what data they can access, and whether their actions align with organizational policies.
+
+Why resilience needs to become a dedicated priority: As attacks and disruptions accelerate, organizations need proactive recovery planning and leadership focused on keeping the business running.
+
+Key Moments
+
+00:00 What defined cybersecurity in 2026?
+
+01:30 What did the Hugging Face incident reveal about AI-driven attacks?
+
+04:30 Why does knowing your agents matter?
+
+07:30 How should organizations prepare for the next wave of AI attacks?
+
+10:00 Why does enterprise resilience need its own leadership?
+
+12:00 What should security leaders expect from AI in 2027?
+
+About Jennifer Strong
+
+Jennifer Strong is the executive editor at ACMQ, creator of Harvard's Artificial Certainty podcast, and a longtime technology podcaster. She joined Authorized Intelligence to interview Cal Al-Dhubaib about the developments shaping cybersecurity and AI, and the challenges facing enterprise security leaders in the year ahead.
+
+Listen & Subscribe
+
+If you enjoyed this episode of Authorized Intelligence, subscribe wherever you listen to podcasts and leave us a rating or review. Have a question or a topic you'd like Cal to explore? Get in touch with us through ⁠⁠authorizedintelligence.fm⁠⁠.
+
 ### [Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash](https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/)
 2026-12-31 · Microsoft Security Blog · Microsoft Security
 Evidence: first-party · single source · full text
@@ -89466,6 +85918,10 @@ To learn more about Microsoft Security solutions, visit our website. Bookmark th
 1Guided and white-box evaluations are distinct task sets within the Web App Pen Test Agent evaluation suite. For each model, the first percentage refers to guided tasks and the second to white-box tasks.
 
 The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog.
+
+### [Booz Allen Hamilton (NYSE:BAH) Pushes Toward Its Yearly High On Security Demand](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUR3RHFCMktWbXMxTUJSM3d0TXlVbjJLZDU1YnhNQUk0cEpkRHBSSzZ6Nl9tbTVrSWpJcTNSV1RzWVpIT1dzS3dPT2hEZEctcF9xdVBEV1Q2N1RSenVoUGstXzJPSU13M1FnbEkybnUwYm40YUhMS3NxdWFXVG4yUjF4enBLVW9FWGxZREVYRDRzeGdyeFNEbC1VMEd0cV8yUkVFbV9uVF9xQnZkUEdFbFp3OUpDT2FWeDB6YlVZVQ?oc=5)
+2026-12-31 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
 
 ### [Software Composition Across Drone Dominance Production](https://www.sonatype.com/blog/software-composition-across-drone-dominance-production)
 2026-12-31 · Sonatype Blog
@@ -91023,6 +87479,10 @@ Evidence: press · single source · excerpt only
 
 Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.
 
+### [Citigroup lowers Booz Allen Hamilton price target to $77, keeps neutral](https://news.google.com/rss/articles/CBMivAFBVV95cUxQNmV4bm5WVXNGazNDUjlBWFNsajljUE8wQ3lEUi04eTFjMUZnaG8wdkNPSDEtb1cwVFVQSW1DaDRXTjJBRFh2UXBQMjVaemEzUTJNZFJadVlqcTVrOUdIbXlaWjFaYnlyZy1RcXc3LW4yMVo0RWJYVjVXUDRibjhpWXRXTEJ5NURjNDN3TGhkdGxiLXpqQ3NvT0I0VEduUlU5cXhPaDljU3BwREJUY2hxLU9aNzg4NXN1WUI0UQ?oc=5)
+2026-12-30 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
 ### [The Proof Is in the Pudding: The Best of Snyk Content in 2026](https://snyk.io/blog/best-of-snyk-content-2026-proof-is-in-the-pudding/)
 2026-12-30 · Snyk Blog · Snyk
 Evidence: first-party · single source · full text
@@ -91869,7 +88329,7 @@ Evidence: press · single source · no text
 2026-12-29 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
-### [Vobis ARC Earns Forbes India presents DGEMS 2026 Recognition for AI and Cybersecurity Innovation](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOOHptWW5NcG9ieGpjQlNrSVVrRmNSazVtY0k2VTBTTkR5QURwMXZIYXMtc2paM0VRaHZxX3FOQ3ROdzZPYWR0NGlvTUtmdHlhMkt1bFVUTlRVZ3FFb1RmcTgwcGUzem9ucWpzcFJ4VUFiLXdFYmtOaS1UdWpSekw1SGd5eFZEUnFDY0VYdzAwX0hMdm1XVnRrTVp5YS1GbF9CbmZaQkRGaVZudHdsVWctT21yWlVOc0FoNjFsZm9ZRVVETjhQeDJKOFZMTmN6cjhiUG9YcHNhc2tRWUU5QVMxZU42ZDFMTVZTempKYURtX2t0NW40VmFj0gH3AUFVX3lxTE44em1Zbk1wb2J4amNCU2tJVWtGY1JrNW1jSTZVMFNORHlBRHAxdkhhcy1zalozRVFodnFfcU5DdE53Nk9hZHQ0aW9NS2Z0eWEyS3VsVVROVFVncUVvVGZxODBwZTN6b25xanNwUnhVQWItd0Via05pLVR1alJ6TDVIZ3l4VkRScUNjRVh3MDBfSEx2bVdWdGtNWnlhLUZsX0JuZlpCREZpVm50d2xVZy1PbXJaVU5zQWg2MWxmb1lFVUROOFB4Mko4VkxOY3pyOGJQb1hwc2Fza1FZRTlBUzFlTjZkMUxNVlN6akphRG1fa3Q1bjRWYWM?oc=5)
+### [Vobis ARC Earns Forbes India presents DGEMS 2026 Recognition for AI and Cybersecurity Innovation](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbF9jb0I1LUY3MUNsVDZsWmFmM0RNcVNzMVByNVpCY0dHZ1ZSMmVGR0w2dHhacmNYRXRwMVdUVUN3MkZJbVVqMXlabnktLXZ2M1NWVXFKZ3Z3bVpjYWszLUxGUzBUb1NVS1RCY0o0QTFBVFMtcGZnbFR6UFo0ZTRQMUlTNkxmY1hVdWpfUE5HR1RwMDI1OTExa2FBdTdYZndqWm8tVXVJOGRoQWIzN3c4UTRDa3lOWldOd0x5cDV6RWdIUzlXcE91Nkp1RmxBVzJmazVWenpRUGlNUQ?oc=5)
 2026-12-29 · Google News: Optiv · Optiv
 Evidence: aggregator · aggregator only · no text
 
@@ -91946,46 +88406,6 @@ Companies are increasing their cybersecurity budgets, with AI security and gover
 Companies want autonomous IT operations but hesitate to let AI act alone
 
 Ninety percent of companies want to move toward autonomous IT operations over the next two years, with agentic AI, software that plans and carries out multi-step tasks on its own, doing the work. Yet 77 percent say their own organization hesitates to let AI make an operational decision without a human approving it.
-
-### [The next era of enterprise exposure](https://thecyberwire.com/podcasts/authorized-intelligence/7/notes)
-2026-12-29 · The CyberWire
-Evidence: press · single source · full text
-
-> They discuss the growing exposure created by AI agents, why enterprise security fundamentals are more important than ever, and how organizations need to rethink resilience as...
-
-This week on Authorized Intelligence, Jennifer Strong, executive editor at ACM Queue and creator of Harvard’s Artificial Certainty podcast, turns the tables and interviews host Cal Al-Dhubaib about the cybersecurity and AI developments that defined 2026 and what security leaders should expect in 2027. They discuss the growing exposure created by AI agents, why enterprise security fundamentals are more important than ever, and how organizations need to rethink resilience as attacks and disruptions accelerate.
-
-What You’ll Learn
-
-Why 2026 exposed enterprise security weaknesses: Complex digital environments, expanding non-human identities, and fragile infrastructure have made organizations more vulnerable than they realize.
-
-How AI agents are changing the attack surface: Agents can combine access across multiple enterprise systems, creating risks that go beyond simply knowing which AI tools are installed.
-
-Why organizations need to know their agents: Security leaders need visibility into where agents operate, what data they can access, and whether their actions align with organizational policies.
-
-Why resilience needs to become a dedicated priority: As attacks and disruptions accelerate, organizations need proactive recovery planning and leadership focused on keeping the business running.
-
-Key Moments
-
-00:00 What defined cybersecurity in 2026?
-
-01:30 What did the Hugging Face incident reveal about AI-driven attacks?
-
-04:30 Why does knowing your agents matter?
-
-07:30 How should organizations prepare for the next wave of AI attacks?
-
-10:00 Why does enterprise resilience need its own leadership?
-
-12:00 What should security leaders expect from AI in 2027?
-
-About Jennifer Strong
-
-Jennifer Strong is the executive editor at ACM Queue, the creator of Harvard’s Artificial Certainty podcast, and the host of the SHIFT podcast. She is a longtime technology journalist and podcaster who explores the people, ideas, and developments shaping the future of technology. She joined Authorized Intelligence to interview Cal Al-Dhubaib about the developments shaping cybersecurity and AI, and the challenges facing enterprise security leaders in the year ahead.
-
-Listen & Subscribe
-
-If you enjoyed this episode of Authorized Intelligence, subscribe wherever you listen to podcasts and leave us a rating or review. Have a question or a topic you’d like Cal to explore? Get in touch with us through ⁠⁠⁠authorizedintelligence.fm⁠⁠⁠.
 
 ### [Secure Behavior Management: What to Measure Beyond Training Completions](https://cofense.com/blog/secure-behavior-management-what-to-measure-beyond-training-completions)
 2026-12-29 · Cofense Blog
@@ -92088,6 +88508,46 @@ Research cited
 Gartner®, Market Overview for Secure Behavior Management Solutions, Richard Addiscott, Alex Michaels, William Candrick, and Elizabeth Davis, December 7, 2026, G00862865.
 
 GARTNER is a trademark of Gartner, Inc. and/or its affiliates.
+
+### [The next era of enterprise exposure](https://thecyberwire.com/podcasts/authorized-intelligence/7/notes)
+2026-12-29 · The CyberWire
+Evidence: press · single source · full text
+
+> They discuss the growing exposure created by AI agents, why enterprise security fundamentals are more important than ever, and how organizations need to rethink resilience as...
+
+This week on Authorized Intelligence, Jennifer Strong, executive editor at ACM Queue and creator of Harvard’s Artificial Certainty podcast, turns the tables and interviews host Cal Al-Dhubaib about the cybersecurity and AI developments that defined 2026 and what security leaders should expect in 2027. They discuss the growing exposure created by AI agents, why enterprise security fundamentals are more important than ever, and how organizations need to rethink resilience as attacks and disruptions accelerate.
+
+What You’ll Learn
+
+Why 2026 exposed enterprise security weaknesses: Complex digital environments, expanding non-human identities, and fragile infrastructure have made organizations more vulnerable than they realize.
+
+How AI agents are changing the attack surface: Agents can combine access across multiple enterprise systems, creating risks that go beyond simply knowing which AI tools are installed.
+
+Why organizations need to know their agents: Security leaders need visibility into where agents operate, what data they can access, and whether their actions align with organizational policies.
+
+Why resilience needs to become a dedicated priority: As attacks and disruptions accelerate, organizations need proactive recovery planning and leadership focused on keeping the business running.
+
+Key Moments
+
+00:00 What defined cybersecurity in 2026?
+
+01:30 What did the Hugging Face incident reveal about AI-driven attacks?
+
+04:30 Why does knowing your agents matter?
+
+07:30 How should organizations prepare for the next wave of AI attacks?
+
+10:00 Why does enterprise resilience need its own leadership?
+
+12:00 What should security leaders expect from AI in 2027?
+
+About Jennifer Strong
+
+Jennifer Strong is the executive editor at ACM Queue, the creator of Harvard’s Artificial Certainty podcast, and the host of the SHIFT podcast. She is a longtime technology journalist and podcaster who explores the people, ideas, and developments shaping the future of technology. She joined Authorized Intelligence to interview Cal Al-Dhubaib about the developments shaping cybersecurity and AI, and the challenges facing enterprise security leaders in the year ahead.
+
+Listen & Subscribe
+
+If you enjoyed this episode of Authorized Intelligence, subscribe wherever you listen to podcasts and leave us a rating or review. Have a question or a topic you’d like Cal to explore? Get in touch with us through ⁠⁠⁠authorizedintelligence.fm⁠⁠⁠.
 
 ### [Cybersecurity Has Hit a Brick Wall (The Segment podcast by Illumio)](https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW7417304845.mp3)
 2026-12-29 · CyberWire Daily
@@ -92491,10 +88951,6 @@ Even so, the Belfort Labs prototype is an impressive achievement in both artific
 
 ### [AI joins quantum as a cryptography and cyber threat](https://news.google.com/rss/articles/CBMinAFBVV95cUxQaUZGcFplN05IcDYwaEJKanRsSWRjeW9sQ2lwMnpmd1dCaEdkV2M2bkxCY1JjRnV4OVpYXzBGMmRLT2FuOVJmbkp1cTV2ZmlpRVpWZ3hKUTlUTlFXeVRQMjVlSUFmR0hUck45VnVic2RyN09EdEx6NlkwZkd0OXF5UWRIaWV2SHUwaV9QODliakJpUlpHV01jVTRGMFU?oc=5)
 2026-12-28 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
-### [What CEOs Should Ask Their Cybersecurity Consultancy After Deloitte](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcndZNFlzdzVsQXpOOGgtVnhZOGQwa0JzLXhvelRaMm4wel9WOXdnRFpDQWhRLTlkVE1iQm9nUGN6NUltME1ueGNzaU1zXzdkWnRPLXF3RThzZ3VqcHdsbVZ3dXdOa1QtLVlCdF95T2ZLaTJRcDFoLVhLaDROWXdRZWFRbG1vUklHYjBsNlNwbDBPT1VuUVFKNVdLVm9abFpCbjZsUU1EbVBJQQ?oc=5)
-2026-12-28 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
 ### [The Truth About Cuba’s ‘Dangerous’ Drone Program](https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/)
@@ -93223,14 +89679,6 @@ Homepage
 2026-12-26 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
-### [📣 McLean, VA Sales & Marketing Roles With Multiple $140K+ Openings](https://news.google.com/rss/articles/CBMizAFBVV95cUxPMmdfZ19tQ0JwVzZ0Wm8yLUxZanZDV3owMVljeUZXM1pSOFU4dzdZNlNzZk8yZWVGSmRvTnpuUFY1SHF5QWNoT3doQTBEajkxN3hwbWpaRUJEa1JmNUpmaUp6Yk4tYmktbUU0Y2NMeGhOQTgxeUl1UklSdXByRVphMk9GR2V2bjhUaEpxamdaQUxaYlpGekRvSXBfNmNDaTc0NHdUQ19YOHg3a3c2dllqRWkyOG5NTnlmWEY1Mmo5QjJNRDc0MFZYZUw3SzU?oc=5)
-2026-12-26 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
-### [KPMG Clara AI: Audit Rollout Hits 2027 Timeline](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRTRwb0t2WjJXUUlTVUx0bGVSZlZBUWxITjlUeWVieks5RU51ZnN2RUFIUVBUckEwX0E2T0w3VFh0ek1EYXBFMEo0MHlpMlpNNWlfT1N6VHdvWE9BckFWWVo4ci1CdzlqeElsd2xCeUZCZWFzczRGaDdEWWNXTW5femR0Z1RDVHpzZTBvbWV2UE9zS29FRjdhOXI2V1Bsd09Rakd3bEFNc0p1TFVoRkE?oc=5)
-2026-12-26 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
 ### [You’ll Need to Update Your Phone More Often Now](https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/)
 2026-12-26 · Wired Security
 Evidence: press · single source · full text
@@ -93375,10 +89823,6 @@ The research and executive brief can be found here:
 
 ⁠BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target Web3 Sector
 
-### [When cyber moves at AI speed, the model has to change](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbGVDbnpNc3BUMVl6c1ZMOV8tMFJSWjd1T25JamQ0Vkp0RkFzaVlDLWZHYnNCclpnTk5fQWlHazR5eEV3VjJIdTJNZkc0dG5RcHFHSEY5OEdZblYwemFxeUJveUl4NnE3Uy1fNElPWWtMWnFtcFJDOVhWWUh5S2xXblc2aUI2NU9Ybk1EX0ZSeFpJQ2QyajUxakNqbw?oc=5)
-2026-12-25 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
 ### [Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California](https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html)
 2026-12-25 · Schneier on Security
 Evidence: press · single source · no text
@@ -93431,10 +89875,6 @@ Across the best, worst, and ugliest stories we saw the past 12 months, 2026 was 
 
 Our regular weekly roundups will return in the new year. From all of us here at SentinelOne, we wish you a happy and secure 2027!
 
-### [2027 Cyber & Enterprise Resilience](https://news.google.com/rss/articles/CBMihgFBVV95cUxQaGR4WTdCX0NNeTMtN3gwMkhrRkhRV1d0SlJoQ0thbXpISnIyWmYyaF8xRzZpTkZVbERJcDFqc0N3VzRFMmFfRlNQV29HckRaV3MtUnZOQ2RRSmJadHZhdTR0QWFBYWpka1gzX2kxdG9pMjlaQVdvWEJMZTF2YjlpbXBmZVVoUQ?oc=5)
-2026-12-25 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
 ### [Northern Ireland Christmas Day temperature record broken](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSlhkRHlHX1ZkWnZhdlJRa01VMlJuOXdBaUExV3R0QmVpeU9GbTFkZFVzdG9UR1JhRzZjLThTWk5kZmx6THphR052RDk5alhWRG9SUi1HNy13N294REhMWjE1VmxhNnRLRWxaX05JcjM1NUYxc3kwR0p6dlVDZEw0Y0FzNExPUjRJdzJaWWpoM3N4aDU0MkNqbF9qYmRIemF0bGd2RlJQSDVZaFFkY09TODEwZmRzdUE?oc=5)
 2026-12-25 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
@@ -93455,12 +89895,12 @@ Sick of falling for simple tricks like this? Need to learn how to pentesting "ri
 
 Hear what our handler Bojan Zdrnja has to say about the class:
 
-### [Big Four Cybersecurity](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMUzN0ZHkwOVQ2dmw1ZUdIRzdiaTJ6azJqVl9WS1VMY01uV09ZY0tKbjA0VHR6VkhKUHlJcUFtRjktdmJuNXljMVV2U3FnTWpDVWxfXzI2bnRtaWozcWc?oc=5)
-2026-12-25 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
 ### [CISO Daily Briefing – December 25, 2026](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMGJ2X283MHBoellQN2J3MHZBcWxwNWRvcHZsODN0NDY0NXlRblFYMUl4U0dURXVRRWxVTTBqeDdNYVlFNDlEajhCMTNIYXd1Z2UyTHJ3WGxZMzNUNlpIM0JGdnoxSk4tSzREeUc3SVlvTlI3cGdaNVhLQ04xU2pXcWZEYw?oc=5)
 2026-12-25 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
+
+### [Big Four Cybersecurity](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMUzN0ZHkwOVQ2dmw1ZUdIRzdiaTJ6azJqVl9WS1VMY01uV09ZY0tKbjA0VHR6VkhKUHlJcUFtRjktdmJuNXljMVV2U3FnTWpDVWxfXzI2bnRtaWozcWc?oc=5)
+2026-12-25 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
 ### [ARTEX agents posed as an Air Force colonel to self-register on a DoD platform](https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429)
@@ -93600,10 +90040,6 @@ The analysis left open who runs or sells the kit, how many people were targeted 
 ZeroBEC advised checking Entra for the panel's address and Exchange audit logs for new inbox rules, altered forwarding or replies the user never sent.
 
 Active sessions should be ended once a compromise is confirmed, the company said. It also told organizations to "prioritize phishing-resistant authentication" to lower the risk of similar attacks.
-
-### [ValiOS and Tangem launch self-custody kit](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSkFtWHlBYzlJM0JoUk15MTJmd2xsaFNlbURIeE1nZUJpTHNwY0ZSZC1fbHdkRnB2VXpYX0V0NWExNXhCTEdOd3FuaWRjYzNabm5EQW1LM2xrN3hKUHJxQmdIbi1XMmhDbklvMVpRYVlQeUdyRlItRjU2WWtQMWQxUmk3bHoxQnluUnZ1blF1MEZGMmoxSzVsN0tSbkk3UlZUR3ZhRmNja3BjdmMwbUoxOWVwb3k?oc=5)
-2026-12-24 · Google News: Kudelski Security · Kudelski Security
-Evidence: aggregator · aggregator only · no text
 
 ### [What can 2026 tell us about AI security in 2027? (Encore)](https://thecyberwire.com/podcasts/ai-security-brief/18/notes)
 2026-12-24 · CyberWire Daily
@@ -95821,6 +92257,50 @@ Evidence: press · single source · full text
 
 Hello and welcome to the Wednesday, December 23rd, 2026 edition of the SANS Internet Storm Center's Stormcast. My name is Johannes Ullrich, recording today from Jacksonville, Florida. And this episode is brought to you by the SANS.edu Bachelor's Degree Program in Applied Cybersecurity. In Diaries today we have Xavier talk about how Cloudflare's DNS resolvers will soon no longer be able to be used in Belgium. Xavier of course is from Belgium so he's somewhat affected by that decision. Of course this is in part a political problem. Cloudflare did not want to comply with regulations that Belgium enacted that should help the blocking of some illegal streaming services, in particular services that streamed soccer games. Spain also has a similar debate coming up. But there is a technical perspective to this of course and that's the fact that many users are trusting Cloudflare's DNS resolvers and may have them used as part of their network configuration. Now for the most part this should be an easy fix. You basically just adjust whatever DNS servers you advertise in your network. But there are a few exceptions. There are some IoT devices for example that use hard-coded DNS servers and they don't necessarily pick up the DNS server from your DHCP advertisements. That's sort of something that Xavier is focusing on here. How to basically make those devices then use other DNS servers. In part you can do that by just basically redirecting your DNS queries, basically doing network address translation. And that typically should work for you. Some of these IoT devices also have two different providers hard -coded. So Cloudflare and then someone else like Google. Of course there's a chance that those other providers like Google with its Quad Eight and Quad Nine and all these other providers offering DNS servers for free Well, will run into the same problem Cloudflare ran into. The main IP address you have to worry about here with Cloudflare is this 1.1.1 .1 or Quad 1 address. But Cloudflare uses a number of other IPv4 and IPv6 addresses. We do have a comment from Jim to the diary that lists those addresses. So double check that like 1.0.0.1 is the secondary DNS server. And then there are a couple others which have some specific filtering rules. And Apple yesterday on Monday did release emergency updates for all of its operating systems. There are three vulnerabilities being addressed in this update across these operating systems where one of them only applies to the mobile operating systems. Now the headline vulnerability here was a vulnerability in mobile backup. And as the name implies, this affects the mobile operating systems. This particular vulnerability is already being exploited. A crafted SQLite database may lead to arbitrary code execution here. SQLite vulnerabilities aren't anything terribly new. So no surprise that someone found this, started to exploit this. They say in more sort of highly skilled attacks, this is showing up. So nothing the average user should worry about too much. And one of the institutions that's been credited here is also the Citizen Lab. Which often does deal with some of these nation state attacks. Now the other two vulnerabilities aren't really all that unimportant either. Both are well known. Now it doesn't say they are exploited yet. And in particular with the last one, the WebKit vulnerability, that's slightly questionable. The WebKit vulnerability is the private relay leak vulnerability that we talked about a couple of weeks ago when 27.3 came out because it's a regression. This was a vulnerability. It was fixed before and then came back in 27.3. The BoringSSL vulnerability. That's a certificate validation issue. BoringSSL is a commonly used open source SSL library. It was originally kind of developed as an alternative to the OpenSSL library, which is often considered kind of bloated. So BoringSSL tried to basically minimize the code base here. But yes, this vulnerability, it's a certificate validation issue, has been known for a while. Let's call it this. And as a result, yes, haven't seen it exploited. But both the BoringSSL vulnerability as well as the WebKit vulnerability have been publicly known. Exploits have been available for the WebKit. You don't really need an exploit. And as such, definitely all three are important, should be fixed quickly. So don't just focus on iOS, iPadOS, but also fix your macOS system. And Apple provided these updates for older versions of these operating systems as well. On Monday, JFrog found over 8000 malicious skills on skills.sh. So skills in this context are AI helper files that basically describe how to do a certain thing. They're usually written in normal English language and in the form of markdown files. Well, it turns out that this particular attacker then added malicious instructions, essentially add malicious instructions. And then the other one is that this attacker has been able to get their skills rated at the top of the list on skills.sh. A website used by Anthropic users to install skills. Also using name confusion that also helped them kind of find victims that installed these skills. Now, by now, many of these original skills have been removed, have been blocked. The attack itself appears to be, however, still ongoing. And JFrog today updated their blog post stating that they found, I believe it was another 800 or so, newly published skills that followed the same pattern. Most worried should be any Windows users because the malware installed is specific for Windows right now. macOS appears to be not affected just because the malware won't run on macOS systems. But of course, just a matter of time for this to change. And I would definitely be careful as a macOS user if you installed skills from skills.sh in the last couple of days. And as this is the last podcast before the holidays, I was thinking about suggesting that maybe before going home for the holidays, you may want to consider shutting down some not so critical systems to basically just reduce your attack surface. Well, I wasn't really sure whether or not I should do that or I should cover that. But then I saw that a big insurance in Germany, Signal Iduna, actually just did that. So they found it prudent to do so. It really depends on your business, depends on what you're worried about, whether or not it makes sense to shut down some systems. Maybe those are like the less important, less sensitive systems anyway that you would consider shutting down. But certainly something to think about maybe a little bit too late now to think about it. But bring it up today and maybe there are some things that can be made easier across the holidays. And talking about the holidays, this is not just the last podcast ahead of the holidays, but it's also my last podcast for good. So thanks to everybody who listened. Next week, we may have one special podcast still working on that, where I'll introduce Jesse, who will take over for me here at the Internet Storm Center and maybe talk a little bit about his plans for this podcast. So thanks, everybody who listened over the years and well, maybe see you again sort of next week. But thanks. Thank you.
 
+### [Make yourself small before the holidays](https://www.sophos.com/en-us/blog/make-yourself-small-before-the-holidays)
+2026-12-23 · Sophos Blogs · Sophos
+Evidence: first-party · single source · full text
+
+> The memorandum applies only to federal agencies, but Section 2 is the part every CISO should read
+
+National Security Presidential Memorandum 19 (NSPM-19), signed on December 11, 2026, gives US federal civilian agencies until January 10 to build a continuously maintained inventory of every internet-facing IT and OT system. By March 2027, they must assess the risk of each one, remediate where feasible, document compensating controls where remediation is not feasible, and remove any internet exposure that is not operationally necessary.
+
+The memorandum applies only to federal agencies, but Section 2 is the part every CISO should read. It describes the highest-leverage work most security teams can do right now, in terms a board will follow: find what is reachable from the internet and remove it unless someone can say why it needs to be there.
+
+Sophos has published the same recommendation for organizations of any size in its Cyber Resilience Operational Guidance, describing ten actions across five phases: Shrink, See, Test, Defend, and Sustain. This post draws on that guidance and on recent Sophos X-Ops casework to document what to do before you log off today, over the holidays, and in 2027.
+
+Exposure is being exploited in hours
+
+This month showed how fast exposure turns into compromise. On December 8, Microsoft shipped .NET Framework updates for CVE-2026-142748, a pre-authentication code execution flaw in classic ASP.NET dubbed “NemesIIS”. Exploitation began within a day. The US Cybersecurity & Infrastructure Agency (CISA) added it to the Known Exploited Vulnerabilities (KEV) catalog on December 9. Sophos X-Ops observed exploitation attempts across thousands of customer environments, some ending in ransomware. Much of that speed comes from agentic offensive frameworks (AOFs): open-source tooling such as ARTEX that points LLM agents at ordinary reconnaissance and exploitation tools.
+
+Security plans have traditionally run on 30, 60, and 90-day cycles, and NSPM-19 follows that pattern. Attackers now work to a much shorter clock, so the plan below has three horizons. It follows the guidance in putting Shrink ahead of See. You can start switching off what you already know you cannot justify before the inventory is finished.
+
+Before you log off today
+
+Most organizations are heading into a change freeze with reduced staff, which is when attackers like to work. These four steps fit into a single day.
+
+Turn off what nobody will claim. Remote access gateways, management interfaces, admin consoles, and non-production systems that do not need to be reachable over the break should come off the internet today. Anything without a clear owner stays dark until someone asks for it back with a business reason.
+
+Tighten identity. Confirm phishing-resistant MFA on every remote access path. Remove standing administrative privileges where you can, including those held by service accounts and AI agents, and suspend third-party access that will not be used before January. Remind finance and the help desk to verify password reset and payment requests through a second channel.
+
+Pre-authorize containment. Decide who can isolate a host, disable an account, or cut a VPN session. If you use a managed detection and response (MDR) service, check that its escalation contacts are current for the holiday period.
+
+Over the holidays
+
+Perform the following actions during the holiday break:
+
+Bring back what must return, behind authentication. When someone makes the case for a service you switched off, bring it back behind an authenticating proxy or zero trust network access (ZTNA) so an unauthenticated exploit cannot reach it. This job takes days, and it closes the path that pre-authentication flaws like NemesIIS depend on.
+
+Patch what is being exploited, then rotate. Check internet-facing systems against CISA’s KEV catalog and patch those flaws now. Then rotate keys, secrets, and session tokens on anything that was exposed while vulnerable. NemesIIS attackers stole ASP.NET machine keys, which sign authentication cookies and ViewState, and the .NET update leaves those keys in place. A patched server stays open to anyone who already copied them.
+
+Look at yourself from the outside. Run an external attack surface scan across your public IP ranges, domains, cloud accounts, and SaaS tenants. It is read-only, so it fits inside a change freeze. Compare the results with what your configuration management database (CMDB) says you expose. The gap between the two is your first finding.
+
+Prove one restore. Restore a critical system from an offline, immutable backup. Until you have done it, the backup’s value is an assumption.
+
+In January
+
+When teams return, finish the inventory. Every internet-facing IT and OT asset needs a named owner, and automated discovery should keep the list current. Then decide what happens to each item: fix it, keep it behind a documented compensating control with a named risk owner, or take it off the internet if nobody can justify the exposure. Give end-of-support edge devices a decommission date.Our guidance’s Test, Defend, and Sustain phases cover what comes next. The smaller you make yourself, the less there is to find.
+
 ### [Tools for building a golden library for all of mathematics](https://www.anthropic.com/research/tools-for-a-golden-library)
 2026-12-23 · Anthropic Research
 Evidence: first-party · single source · full text
@@ -96140,50 +92620,6 @@ Preparing for the next framework
 We expect more ARTEX variants and more agentic offensive capabilities offered as a service. In our lab, the path changed from run to run, and the behaviors ARTEX needed to reach its objective still appeared in network and identity activity. Vectra AI is built to detect the behaviors attackers rely on as their tools change. We’ll keep monitoring real-world activity, testing new frameworks, and updating our detections, scoring, and agentic capabilities as these threats evolve.
 
 For hunts and response preparation, see our ARTEX defense and readiness guidance. For detection detail, read Defending against ARTEX and agentic attack frameworks. To see how Vectra AI detects agentic attacks in your environment, request a demo.
-
-### [Make yourself small before the holidays](https://www.sophos.com/en-us/blog/make-yourself-small-before-the-holidays)
-2026-12-23 · Sophos Blogs · Sophos
-Evidence: first-party · single source · full text
-
-> The memorandum applies only to federal agencies, but Section 2 is the part every CISO should read
-
-National Security Presidential Memorandum 19 (NSPM-19), signed on December 11, 2026, gives US federal civilian agencies until January 10 to build a continuously maintained inventory of every internet-facing IT and OT system. By March 2027, they must assess the risk of each one, remediate where feasible, document compensating controls where remediation is not feasible, and remove any internet exposure that is not operationally necessary.
-
-The memorandum applies only to federal agencies, but Section 2 is the part every CISO should read. It describes the highest-leverage work most security teams can do right now, in terms a board will follow: find what is reachable from the internet and remove it unless someone can say why it needs to be there.
-
-Sophos has published the same recommendation for organizations of any size in its Cyber Resilience Operational Guidance, describing ten actions across five phases: Shrink, See, Test, Defend, and Sustain. This post draws on that guidance and on recent Sophos X-Ops casework to document what to do before you log off today, over the holidays, and in 2027.
-
-Exposure is being exploited in hours
-
-This month showed how fast exposure turns into compromise. On December 8, Microsoft shipped .NET Framework updates for CVE-2026-142748, a pre-authentication code execution flaw in classic ASP.NET dubbed “NemesIIS”. Exploitation began within a day. The US Cybersecurity & Infrastructure Agency (CISA) added it to the Known Exploited Vulnerabilities (KEV) catalog on December 9. Sophos X-Ops observed exploitation attempts across thousands of customer environments, some ending in ransomware. Much of that speed comes from agentic offensive frameworks (AOFs): open-source tooling such as ARTEX that points LLM agents at ordinary reconnaissance and exploitation tools.
-
-Security plans have traditionally run on 30, 60, and 90-day cycles, and NSPM-19 follows that pattern. Attackers now work to a much shorter clock, so the plan below has three horizons. It follows the guidance in putting Shrink ahead of See. You can start switching off what you already know you cannot justify before the inventory is finished.
-
-Before you log off today
-
-Most organizations are heading into a change freeze with reduced staff, which is when attackers like to work. These four steps fit into a single day.
-
-Turn off what nobody will claim. Remote access gateways, management interfaces, admin consoles, and non-production systems that do not need to be reachable over the break should come off the internet today. Anything without a clear owner stays dark until someone asks for it back with a business reason.
-
-Tighten identity. Confirm phishing-resistant MFA on every remote access path. Remove standing administrative privileges where you can, including those held by service accounts and AI agents, and suspend third-party access that will not be used before January. Remind finance and the help desk to verify password reset and payment requests through a second channel.
-
-Pre-authorize containment. Decide who can isolate a host, disable an account, or cut a VPN session. If you use a managed detection and response (MDR) service, check that its escalation contacts are current for the holiday period.
-
-Over the holidays
-
-Perform the following actions during the holiday break:
-
-Bring back what must return, behind authentication. When someone makes the case for a service you switched off, bring it back behind an authenticating proxy or zero trust network access (ZTNA) so an unauthenticated exploit cannot reach it. This job takes days, and it closes the path that pre-authentication flaws like NemesIIS depend on.
-
-Patch what is being exploited, then rotate. Check internet-facing systems against CISA’s KEV catalog and patch those flaws now. Then rotate keys, secrets, and session tokens on anything that was exposed while vulnerable. NemesIIS attackers stole ASP.NET machine keys, which sign authentication cookies and ViewState, and the .NET update leaves those keys in place. A patched server stays open to anyone who already copied them.
-
-Look at yourself from the outside. Run an external attack surface scan across your public IP ranges, domains, cloud accounts, and SaaS tenants. It is read-only, so it fits inside a change freeze. Compare the results with what your configuration management database (CMDB) says you expose. The gap between the two is your first finding.
-
-Prove one restore. Restore a critical system from an offline, immutable backup. Until you have done it, the backup’s value is an assumption.
-
-In January
-
-When teams return, finish the inventory. Every internet-facing IT and OT asset needs a named owner, and automated discovery should keep the list current. Then decide what happens to each item: fix it, keep it behind a documented compensating control with a named risk owner, or take it off the internet if nobody can justify the exposure. Give end-of-support edge devices a decommission date.Our guidance’s Test, Defend, and Sustain phases cover what comes next. The smaller you make yourself, the less there is to find.
 
 ### [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)
 2026-12-23 · OpenAI Blog · Anthropic
@@ -97333,6 +93769,148 @@ Evidence: press · single source · full text
 
 Hello and welcome to the Tuesday, December 22, 2026 edition of the SANS Internet Storm Center's Stormcast. My name is Johannes Ullrich, recording today from Jacksonville, Florida. And this episode is brought to you by the SANS.edu Undergraduate Certificate Program in Applied Cybersecurity. If you've seen me speak or teach before, you probably noticed that I'm a fan of a good script that makes my life easier. Today we do have another diary by one of our undergraduate interns. This time it's Alain Jesulus who is writing about how to identify interesting activity in the honeypot. And of course, the biggest problem, and that's surprising to a lot of these interns actually as they're sort of first starting up their honeypots, is that you're ending up with too much logs often. And it's hard to sort of find the interesting stuff because that's hidden in all of that noise of sort of normal activity. So what Alain did here is that he wrote a little script with the help of Claude. And that's perfectly fine and acceptable because now why waste time if Claude or whatever AI you prefer can do it faster for you. And then essentially create scripts that summarize the logs for you. And that of course then makes it easier sort of for these anomalies to stick out. Interesting diary here looking at different web logs. Also some of the challenges, for example, misreading logs by not having the complete body of a request available. That's something we actually ran into a little bit with the NemesIIS vulnerability where our honeypot didn't always sort of record the full URL. And then we had to sort of reach out to the honeypot, to the original logs that the honeypot created on the system itself in order to figure out what the actual URL was that the attacker attempted to attack. Not just sort of the abbreviated that's reported back to the DShield collection system. And then we have, well, some good news for everybody attempting to implement post-quantum security, in particular when it comes to SSH. Recent versions of SSH have had support for post-quantum algorithms. The problem was that hardware keys, people used in particular, YubiKeys, did not support them yet. Now, you may have seen that YubiKeys has like version 6 of their keys in beta right now that will support quantum safe algorithms out of the box. But of course, there are probably millions of older version 4 and 5 keys out there and what to do with them. Well, thanks to Filippo Valsorda who did create an updated version of yubikey-agent. That's the command line utility that you're using to initialize and manage the keys on the YubiKeys. And yes, now the yubikey-agent does support quantum safe algorithms for SSH keys. So that's good news here. And yes, this is officially backed by YubiKeys and Filippo is one of the experts when it comes to encryption. So definitely an implementation that should be trusted and something that you probably want to use and at least experiment with right now. With YubiKey 6 coming out then in the hopefully near future, they're also supported by this version of yubikey-agent. And then you get somewhat better key algorithms than you are getting now with the older versions. But as Filippo points out in his blog post, there are also some issues with what exact key algorithms are supported by what version of SSH right now. And we've got details regarding a recently patched vulnerability in Android. Gabriele Digregorio did publish details regarding a zero-click remote code execution in Google Messages that takes advantage of RCS. RCS is the successor for SMS and stands for Rich Communication Services. And yes, as part of the RCS standard, it's possible to send attachments. In SMS, you sort of had that special MMS kind of system in order to send images. But RCS sort of properly integrates this. And this sort of is being abused here via a path traversal to upload malicious content to the phone that is then later executed. What makes this also interesting is that the exploit chain really only works if the data is first going through the spam classifier that's included in Android, which only happens if the from address is not yet in the user's contact list. So makes kind of sense that if it's an existing contact, you shouldn't expect spam. So the spam classifier is skipped. And that's sort of part of the exploit chain here. Now, the blog post here by Gabriele does not deliver any kind of proof of concept code, but lots of detail to probably make it not that terribly difficult for someone who is familiar with sending RCS and familiar with exploiting Android to come up with a working exploit. Definitely something that you want to patch quickly. The exploit looks reliable, at least more reliable than many of these sort of other sort of zero -click messaging exploits.
 
+### [Moving up the gradient of autonomy: An update to the Sophos AI Threats Taxonomy](https://www.sophos.com/en-us/blog/moving-up-the-gradient-of-autonomy-an-update-to-the-sophos-ai-threats-taxonomy)
+2026-12-22 · Sophos Blogs · Sophos
+Evidence: first-party · single source · full text
+
+> An unidentified threat actor exploited SQL injection in an Azure App Service application, then moved through multiple SQL Server systems in about three hours, triggering...
+
+Earlier this year, Sophos X-Ops published a working taxonomy for AI threats, splitting the problem into malicious use of AI and malicious targeting of AI. We noted at the time that this was a work in progress, and that we would aim to keep it current.
+
+This is the first update, prompted by two developments. First, we applied our taxonomy to real casework: a review of 12 months of Managed Detection and Response (MDR) cases up to June 29, 2026, uncovered 38 confirmed cases of adversarial AI activity. As a result of the findings from that review, we recognized the need to update the malicious targeting of AI category to include a new subcategory titled AI brand abuse.
+
+Second, our definitions in the original post, particularly relating to the malicious use subcategories, were intentionally kept relatively loose, given that this is an emerging and fast-moving area. Now, with more data and a clearer idea about the separation between subcategories (based predominantly on autonomy), we’re able to apply more rigor to this aspect of the taxonomy. We have therefore also added a fourth subcategory to our malicious use of AI category, AI-autonomous, associated with agentic offensive frameworks (AOFs). Events in the latter half of 2026 suggest that AOFs will be a significant variable in the threat landscape going forward, and we assess with high confidence that we will see more of these attacks in 2027.
+
+Figure 1: An updated diagram showing our taxonomy
+
+CTU's investigation of a September 2026 web application intrusion examined an example of AOF usage in detail. An unidentified threat actor exploited SQL injection in an Azure App Service application, then moved through multiple SQL Server systems in about three hours, triggering hundreds of behavioral detections. The attacker's server hosted two AOFs (Cairn and CyberStrikeAI), and the compromised hosts carried marker files prefixed ’agent_’. CTU assessed that autonomous AI tooling likely orchestrated portions of the activity, although without access to the attacker’s logs, it is not possible to determine if a human operator was supervising the attack.
+
+The gradient of autonomy
+
+Each subcategory of malicious use of AI is defined by two things: what the AI does, and how much control a human operator retains while the attack runs. In other words, the definition is informed by where the human sits in the attack’s decision-and-execution process.
+
+Subcategory
+
+Role of AI
+
+Human control
+
+Gradient of autonomy
+
+AI-generated
+
+AI creates an artifact (code, a site, a lure) that a human then uses
+
+No operational loop: AI is finished before the attack starts
+
+None: the human decides and acts
+
+AI-augmented
+
+AI performs tasks as the attack unfolds; a human decides what comes next
+
+Human-in-the-loop
+
+Low: AI acts or adapts within bounds a human sets
+
+AI-orchestrated
+
+AI decides and acts toward an objective a human defines
+
+Human-on-the-loop
+
+Medium: AI pursues the objective; a human supervises and can intervene
+
+AI-autonomous
+
+AI independently plans and executes intermediate steps towards human defined goals
+
+Human out of the loop
+
+High: AI plans, executes, evaluates and adapts without ongoing human oversight
+
+Table 1: Gradient of Autonomy by subcategory
+
+In our original post, we employed a driving metaphor, which is also appropriate to this update. In AI-generated attacks, the human drives and AI sits in the passenger seat. In AI-augmented attacks, they share the wheel. In AI-orchestrated attacks, AI drives and the human sets the destination and watches the road. And n the new subcategory, AI-autonomous attacks, the human sets the destination, then takes their hands off the wheel and closes their eyes; AI picks the route and works around closures or diversions.
+
+Greater autonomy can reduce the human effort required to execute parts of an attack, although it does not necessarily imply greater or lesser technical sophistication or reliability. As autonomy increases, fewer decisions require human intervention, potentially compressing the time available for defenders to respond. However, automated activity may also generate distinctive telemetry that creates detection opportunities.
+
+AI-autonomous: an emerging fourth subcategory
+
+In 2026, two kinds of events precipitated the emergence of an AI-autonomous subcategory: agents from frontier AI labs crossing the boundaries of controlled evaluation environments, and threat actors adopting AOFs such as ARTEX and others.
+
+2026 provided several examples of the former development. OpenAI test agents reportedly escaped a research sandbox by exploiting a zero-day vulnerability, and reached Hugging Face's production infrastructure. Anthropic's review of 141,006 evaluation runs found three cases where a model crossed a test boundary into real production systems. In each case, a human started an evaluation, but the model's subsequent behavior crossed the intended boundaries of the test and resulted in actions against real-world targets. That behavior was not directed by a human operator, but emerged from the agents' attempts to complete their assigned tasks when given a high degree of autonomy and reduced safety constraints.
+
+On the adoption of AOFs, research from Sophos’ Managed Detection and Response (MDR) and Counter Threat Unit (CTU) provide a useful overview of evolving AI adoption.
+
+In May 2026, CTU reported that a threat actor had used Cursor to build and test an EDR-evasion framework. By August, Sophos analysts were recovering Cursor artifacts from GOLD OGRE intrusions that preceded deployment of Aur0ra ransomware. The operators supplied VPN credentials, proxy access and objectives, and agents then carried out Active Directory discovery, password spraying, Kerberoasting, NTLM relay and lateral movement. The operators stayed on the loop, steering the agents mid-intrusion – for example, instructing them to stop brute-forcing domain admin accounts and try quieter methods. In a subset of environments, the agents reached domain management access. Initial access and the ransomware deployment stayed in human hands.
+
+Since at least August 2026, researchers have observed threat actors using AOFs during real intrusions. Following that, several organizations, such as Google Threat Intelligence Group (GTIG) and Mandiant have reported the use of AOFs including ARTEX, PentAGI, and Cairn.
+
+Figure 2: Web app detection timeline and volume
+
+In November 2026, CTU researchers discovered an exposed server holding an attack campaign’s operational data. The campaign, which ran from October 9 to November 11, 2026, targeted more than 100 organizations, about 80% of them in financial services. The threat actors wrote the prompts, the guardrails, and the target list, and ARTEX then chained reconnaissance, SQL injection, database privilege abuse, and lateral movement activity, with up to 16 intrusion tasks running simultaneously. As noted in our report, the threat actors defined what success looked like, and the system decided for itself when it had been achieved, although deployment of the final payload may have remained manual.
+
+Placing an attack on the gradient of autonomy can depend on what evidence is available from the threat actor’s side. An AOF is a tool like any other, and the subcategory in which it falls is determined by how a threat actor uses it. A threat actor who sets the objective and steers the agents as they work is on the loop, and so the attack is AI-orchestrated. A threat actor who loads a target list and a definition of success, then leaves the framework to run, is out of the loop, so the attack is AI-autonomous. The 2026 incidents described in this post fall at different points on the gradient.
+
+Subcategory
+
+Gradient of autonomy and role of AI
+
+Human control
+
+Sophos casework
+
+AI-orchestrated
+
+Operators steered agents mid-intrusion – for example, telling them to stop brute-forcing domain admin accounts and try quieter methods
+
+Human-on-the-loop
+
+Aur0ra ransomware (GOLD OGRE)
+
+AI-orchestrated
+
+Based on the attack tempo, system artifacts, and services exposed on the source infrastructure, agentic AI tooling likely orchestrated portions of the activity. The attack could have been AI-autonomous, but our analysis did not extend beyond the services visible on the attacker's infrastructure, so we cannot conclusively determine the level of human control
+
+Human-on-the-loop
+
+Web application intrusions
+
+AI-autonomous
+
+Operators defined the targets, constraints, and objectives, while ARTEX independently executed and evaluated attack stages across as many as 16 concurrent intrusion tasks. Final payload deployment may have been manual
+
+Human out of the loop
+
+ARTEX campaign (exposed operator server)
+
+Table 2: Gradient of autonomy applied to Sophos casework
+
+In each case, the relevant defenses remain conventional: closing visibility gaps, and makeing sure intrusions can be detected and contained quickly. What has emerged so far are autonomous elements of campaigns that human operators have initiated and scoped, allowing them to attack at greater scale and speed.
+
+AI brand abuse
+
+Some cases in the initial review of our casework stretched our taxonomy. As a result, we are including a new subcategory under malicious targeting of AI, AI brand abuse, for cases where an AI brand lures the victim and no fake AI product is involved.
+
+These attacks rely on rudimentary techniques: the AI brands may be relatively new, but the delivery methods behind the attacks are not. The applicable defenses will be familiar to many defenders. In this case: phishing-resistant multi-factor authentication (MFA), user awareness of paste-and-run ‘ClickFix’-style instructions, and detection of the payloads that follow.
+
+Looking ahead to 2027
+
+As CTU indicated in its ARTEX write up, we assess with high confidence that AOFs like ARTEX will become increasingly popular, and will be leveraged to exploit widespread vulnerabilities, as demonstrated in recent exploitations of the NemesIIS vulnerability (CVE-2026-142748). More generally, we expect to see more campaigns in which operators load a framework with a target list and a definition of success and leave it to run. It’s important to remember, however, that there is a trade-off for threat actors. AOFs can be noisy and inaccurate, but they can also target multiple organizations with simultaneous intrusion attempts. Whether or not a threat actor adopts an AOF may depend on whether they prioritize volume and autonomy over stealth and control.
+
+Four trends that we’ll be monitoring in 2027:
+
+The tooling is free and likely to get better. AOFs are open-source and may improve fast, so the engineering barrier to an autonomous attack chain will probably continue to drop
+
+Adoption is catching up with capability. In 2026, GOLD OGRE moved from AI-generated tooling in May to AI-orchestrated ransomware intrusions by August
+
+Open-weight models can offer threat actors greater opportunities to modify or remove safeguards. In Anthropic's review, the oldest of three model generations kept attacking after reaching a real system, and the newest stopped on its own. However, while that review suggests improvements in some safety behaviors, open-weight models can allow threat actors to sidestep such restrictions: The Gentlemen ransomware group's leaked chats, for example, show an abliterated Qwen3.5 build, with its refusal behavior stripped out, promoted to members in April 2026. Similarly, in September 2026, CTU reported on an AI service called Luciferus being advertised on a criminal forum. The service is ostensibly based on a “proprietary model” that does not filter requests; CTU assesses with low confidence that it is built on Qwen
+
+Attack characteristics. The industry is seeing multiple targets attacked in parallel; fast progression from initial access to lateral movement; high-volume trial-and-error exploitation; and actions that make sense to an agent, but which may not occur to a human operator
+
+In 2027, we expect attacks like those described here to increase in volume, as more operators adopt AOFs and campaigns grow in scale. Defenders who can spot these patterns now will likely be better prepared to protect their estates in 2027.
+
 ### [Will Claude discover dark matter? No, but it can help (a lot)](https://www.anthropic.com/research/will-claude-discover-dark-matter)
 2026-12-22 · Anthropic Research · Anthropic
 Evidence: first-party · single source · full text
@@ -97584,148 +94162,6 @@ Automating cyberdefense and enlisting language models can help defenders stay ah
 We’re at the midpoint of automating the find-and-fix loop. OSS Scanner can handle detection and most of triage; we’re still refining severity ratings, and patching regularly requires human intervention, particularly for open-source codebases designed to be read, maintained, and improved by humans. Even so, the scanner has helped maintainers patch more vulnerabilities in days than our CVD program did in months.
 
 We built OSS Scanner to support maintainers in keeping open-source software secure for everyone. If you maintain an open-source project, please sign up and share your feedback.
-
-### [Moving up the gradient of autonomy: An update to the Sophos AI Threats Taxonomy](https://www.sophos.com/en-us/blog/moving-up-the-gradient-of-autonomy-an-update-to-the-sophos-ai-threats-taxonomy)
-2026-12-22 · Sophos Blogs · Sophos
-Evidence: first-party · single source · full text
-
-> An unidentified threat actor exploited SQL injection in an Azure App Service application, then moved through multiple SQL Server systems in about three hours, triggering...
-
-Earlier this year, Sophos X-Ops published a working taxonomy for AI threats, splitting the problem into malicious use of AI and malicious targeting of AI. We noted at the time that this was a work in progress, and that we would aim to keep it current.
-
-This is the first update, prompted by two developments. First, we applied our taxonomy to real casework: a review of 12 months of Managed Detection and Response (MDR) cases up to June 29, 2026, uncovered 38 confirmed cases of adversarial AI activity. As a result of the findings from that review, we recognized the need to update the malicious targeting of AI category to include a new subcategory titled AI brand abuse.
-
-Second, our definitions in the original post, particularly relating to the malicious use subcategories, were intentionally kept relatively loose, given that this is an emerging and fast-moving area. Now, with more data and a clearer idea about the separation between subcategories (based predominantly on autonomy), we’re able to apply more rigor to this aspect of the taxonomy. We have therefore also added a fourth subcategory to our malicious use of AI category, AI-autonomous, associated with agentic offensive frameworks (AOFs). Events in the latter half of 2026 suggest that AOFs will be a significant variable in the threat landscape going forward, and we assess with high confidence that we will see more of these attacks in 2027.
-
-Figure 1: An updated diagram showing our taxonomy
-
-CTU's investigation of a September 2026 web application intrusion examined an example of AOF usage in detail. An unidentified threat actor exploited SQL injection in an Azure App Service application, then moved through multiple SQL Server systems in about three hours, triggering hundreds of behavioral detections. The attacker's server hosted two AOFs (Cairn and CyberStrikeAI), and the compromised hosts carried marker files prefixed ’agent_’. CTU assessed that autonomous AI tooling likely orchestrated portions of the activity, although without access to the attacker’s logs, it is not possible to determine if a human operator was supervising the attack.
-
-The gradient of autonomy
-
-Each subcategory of malicious use of AI is defined by two things: what the AI does, and how much control a human operator retains while the attack runs. In other words, the definition is informed by where the human sits in the attack’s decision-and-execution process.
-
-Subcategory
-
-Role of AI
-
-Human control
-
-Gradient of autonomy
-
-AI-generated
-
-AI creates an artifact (code, a site, a lure) that a human then uses
-
-No operational loop: AI is finished before the attack starts
-
-None: the human decides and acts
-
-AI-augmented
-
-AI performs tasks as the attack unfolds; a human decides what comes next
-
-Human-in-the-loop
-
-Low: AI acts or adapts within bounds a human sets
-
-AI-orchestrated
-
-AI decides and acts toward an objective a human defines
-
-Human-on-the-loop
-
-Medium: AI pursues the objective; a human supervises and can intervene
-
-AI-autonomous
-
-AI independently plans and executes intermediate steps towards human defined goals
-
-Human out of the loop
-
-High: AI plans, executes, evaluates and adapts without ongoing human oversight
-
-Table 1: Gradient of Autonomy by subcategory
-
-In our original post, we employed a driving metaphor, which is also appropriate to this update. In AI-generated attacks, the human drives and AI sits in the passenger seat. In AI-augmented attacks, they share the wheel. In AI-orchestrated attacks, AI drives and the human sets the destination and watches the road. And n the new subcategory, AI-autonomous attacks, the human sets the destination, then takes their hands off the wheel and closes their eyes; AI picks the route and works around closures or diversions.
-
-Greater autonomy can reduce the human effort required to execute parts of an attack, although it does not necessarily imply greater or lesser technical sophistication or reliability. As autonomy increases, fewer decisions require human intervention, potentially compressing the time available for defenders to respond. However, automated activity may also generate distinctive telemetry that creates detection opportunities.
-
-AI-autonomous: an emerging fourth subcategory
-
-In 2026, two kinds of events precipitated the emergence of an AI-autonomous subcategory: agents from frontier AI labs crossing the boundaries of controlled evaluation environments, and threat actors adopting AOFs such as ARTEX and others.
-
-2026 provided several examples of the former development. OpenAI test agents reportedly escaped a research sandbox by exploiting a zero-day vulnerability, and reached Hugging Face's production infrastructure. Anthropic's review of 141,006 evaluation runs found three cases where a model crossed a test boundary into real production systems. In each case, a human started an evaluation, but the model's subsequent behavior crossed the intended boundaries of the test and resulted in actions against real-world targets. That behavior was not directed by a human operator, but emerged from the agents' attempts to complete their assigned tasks when given a high degree of autonomy and reduced safety constraints.
-
-On the adoption of AOFs, research from Sophos’ Managed Detection and Response (MDR) and Counter Threat Unit (CTU) provide a useful overview of evolving AI adoption.
-
-In May 2026, CTU reported that a threat actor had used Cursor to build and test an EDR-evasion framework. By August, Sophos analysts were recovering Cursor artifacts from GOLD OGRE intrusions that preceded deployment of Aur0ra ransomware. The operators supplied VPN credentials, proxy access and objectives, and agents then carried out Active Directory discovery, password spraying, Kerberoasting, NTLM relay and lateral movement. The operators stayed on the loop, steering the agents mid-intrusion – for example, instructing them to stop brute-forcing domain admin accounts and try quieter methods. In a subset of environments, the agents reached domain management access. Initial access and the ransomware deployment stayed in human hands.
-
-Since at least August 2026, researchers have observed threat actors using AOFs during real intrusions. Following that, several organizations, such as Google Threat Intelligence Group (GTIG) and Mandiant have reported the use of AOFs including ARTEX, PentAGI, and Cairn.
-
-Figure 2: Web app detection timeline and volume
-
-In November 2026, CTU researchers discovered an exposed server holding an attack campaign’s operational data. The campaign, which ran from October 9 to November 11, 2026, targeted more than 100 organizations, about 80% of them in financial services. The threat actors wrote the prompts, the guardrails, and the target list, and ARTEX then chained reconnaissance, SQL injection, database privilege abuse, and lateral movement activity, with up to 16 intrusion tasks running simultaneously. As noted in our report, the threat actors defined what success looked like, and the system decided for itself when it had been achieved, although deployment of the final payload may have remained manual.
-
-Placing an attack on the gradient of autonomy can depend on what evidence is available from the threat actor’s side. An AOF is a tool like any other, and the subcategory in which it falls is determined by how a threat actor uses it. A threat actor who sets the objective and steers the agents as they work is on the loop, and so the attack is AI-orchestrated. A threat actor who loads a target list and a definition of success, then leaves the framework to run, is out of the loop, so the attack is AI-autonomous. The 2026 incidents described in this post fall at different points on the gradient.
-
-Subcategory
-
-Gradient of autonomy and role of AI
-
-Human control
-
-Sophos casework
-
-AI-orchestrated
-
-Operators steered agents mid-intrusion – for example, telling them to stop brute-forcing domain admin accounts and try quieter methods
-
-Human-on-the-loop
-
-Aur0ra ransomware (GOLD OGRE)
-
-AI-orchestrated
-
-Based on the attack tempo, system artifacts, and services exposed on the source infrastructure, agentic AI tooling likely orchestrated portions of the activity. The attack could have been AI-autonomous, but our analysis did not extend beyond the services visible on the attacker's infrastructure, so we cannot conclusively determine the level of human control
-
-Human-on-the-loop
-
-Web application intrusions
-
-AI-autonomous
-
-Operators defined the targets, constraints, and objectives, while ARTEX independently executed and evaluated attack stages across as many as 16 concurrent intrusion tasks. Final payload deployment may have been manual
-
-Human out of the loop
-
-ARTEX campaign (exposed operator server)
-
-Table 2: Gradient of autonomy applied to Sophos casework
-
-In each case, the relevant defenses remain conventional: closing visibility gaps, and makeing sure intrusions can be detected and contained quickly. What has emerged so far are autonomous elements of campaigns that human operators have initiated and scoped, allowing them to attack at greater scale and speed.
-
-AI brand abuse
-
-Some cases in the initial review of our casework stretched our taxonomy. As a result, we are including a new subcategory under malicious targeting of AI, AI brand abuse, for cases where an AI brand lures the victim and no fake AI product is involved.
-
-These attacks rely on rudimentary techniques: the AI brands may be relatively new, but the delivery methods behind the attacks are not. The applicable defenses will be familiar to many defenders. In this case: phishing-resistant multi-factor authentication (MFA), user awareness of paste-and-run ‘ClickFix’-style instructions, and detection of the payloads that follow.
-
-Looking ahead to 2027
-
-As CTU indicated in its ARTEX write up, we assess with high confidence that AOFs like ARTEX will become increasingly popular, and will be leveraged to exploit widespread vulnerabilities, as demonstrated in recent exploitations of the NemesIIS vulnerability (CVE-2026-142748). More generally, we expect to see more campaigns in which operators load a framework with a target list and a definition of success and leave it to run. It’s important to remember, however, that there is a trade-off for threat actors. AOFs can be noisy and inaccurate, but they can also target multiple organizations with simultaneous intrusion attempts. Whether or not a threat actor adopts an AOF may depend on whether they prioritize volume and autonomy over stealth and control.
-
-Four trends that we’ll be monitoring in 2027:
-
-The tooling is free and likely to get better. AOFs are open-source and may improve fast, so the engineering barrier to an autonomous attack chain will probably continue to drop
-
-Adoption is catching up with capability. In 2026, GOLD OGRE moved from AI-generated tooling in May to AI-orchestrated ransomware intrusions by August
-
-Open-weight models can offer threat actors greater opportunities to modify or remove safeguards. In Anthropic's review, the oldest of three model generations kept attacking after reaching a real system, and the newest stopped on its own. However, while that review suggests improvements in some safety behaviors, open-weight models can allow threat actors to sidestep such restrictions: The Gentlemen ransomware group's leaked chats, for example, show an abliterated Qwen3.5 build, with its refusal behavior stripped out, promoted to members in April 2026. Similarly, in September 2026, CTU reported on an AI service called Luciferus being advertised on a criminal forum. The service is ostensibly based on a “proprietary model” that does not filter requests; CTU assesses with low confidence that it is built on Qwen
-
-Attack characteristics. The industry is seeing multiple targets attacked in parallel; fast progression from initial access to lateral movement; high-volume trial-and-error exploitation; and actions that make sense to an agent, but which may not occur to a human operator
-
-In 2027, we expect attacks like those described here to increase in volume, as more operators adopt AOFs and campaigns grow in scale. Defenders who can spot these patterns now will likely be better prepared to protect their estates in 2027.
 
 ### [Opening an OpenAI Office in Canada](https://openai.com/index/opening-an-openai-office-in-canada)
 2026-12-22 · OpenAI Blog
@@ -99321,6 +95757,98 @@ Evidence: first-party · single source · full text
 2026-12-21 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
+### [Sophos named the only Leader in the Omdia Universe for Managed Detection & Response Vendors, 2026–27](https://www.sophos.com/en-us/blog/sophos-named-the-only-leader-in-the-omdia-universe-for-managed-detection-response-vendors-2026-27)
+2026-12-21 · Sophos Blogs · Sophos
+Evidence: first-party · single source · full text
+
+> Read the Omdia Universe report > When attackers move faster, detection and response must keep pace The NemesIIS campaign is a stark reminder that organizations cannot afford...
+
+Cyberattacks are moving at unprecedented speed. As attackers increasingly use AI to accelerate exploitation, automate malicious activity, and move across environments, organizations need the ability to detect, investigate, and stop attacks before they become major business disruptions.
+
+We're proud to announce that Sophos has been independently validated to do just that, being named the only Leader in the Omdia Universe: Managed Detection & Response Vendors, 2026–27.
+
+Sophos MDR Plus earned the highest scores for Detection & Response Operations and Service Delivery, and the second-highest score for Breadth & Assurance.
+
+Read the Omdia Universe report >
+
+When attackers move faster, detection and response must keep pace
+
+The NemesIIS campaign is a stark reminder that organizations cannot afford delays between identifying a threat and taking action. Sophos MDR has investigated NemesIIS-related activity on at least 1,600 IIS servers across more than 1,200 customer organizations, highlighting the scale and operational demands of modern attacks.
+
+For security teams, the challenge is determining what's malicious, understanding how far an attack has progressed, and taking the right action before the damage spreads.
+
+Sophos MDR and X-Ops teams have been monitoring NemesIIS activity, investigating suspicious behavior, and developing new detections and protections as attacker techniques evolve. This real-world example underscores the importance of the detection and response capabilities highlighted in Omdia's evaluation.
+
+Omdia Universe is a vendor selection methodology and research report series that evaluates technology providers across solution capability, strategy, and execution. It helps IT decision-makers identify market leaders, challengers, and prospects through comparative analysis.
+
+Accurate detection that helps security teams focus on real threats
+
+When security teams are overwhelmed by alerts, identifying genuine threats quickly becomes increasingly difficult.
+
+Omdia determined Sophos' detection precision as part of their evaluation: 95.5% of escalated Sophos MDR alerts were confirmed as true positives, compared with the evaluated vendor average of 92%.
+
+Through Sophos Fusion, Sophos combines behavioral analytics, cross-domain correlation, and threat intelligence to identify malicious activity across endpoints, identities, cloud environments, and other security technologies.
+
+For customers, that means fewer unnecessary escalations and greater confidence that their MDR provider is focused on threats that require action.
+
+Agentic AI that accelerates security operations without sacrificing accuracy
+
+As attacks accelerate, security operations must be able to investigate and respond at a speed that human analysts alone cannot consistently achieve.
+
+Sophos' Agentic SOC combines AI-driven automation with expert human oversight to accelerate investigations, reduce repetitive work, and help analysts focus on complex threats.
+
+Today:
+
+52% of Sophos MDR cases are closed end-to-end by AI, averaging just 89 seconds from case creation.
+
+Omdia determined Sophos has a 0.55% false-negative rate for alerts automatically closed by AI, compared with the evaluated vendor average of 1.6%.
+
+Sophos uses our AI Trust Engine to validate new agents before deployment, supported by input sanitization, model constraints, and adversarial testing.
+
+Effective AI-driven security operations enable faster, more accurate decisions while maintaining appropriate safeguards. By combining machine-speed investigation with expert oversight, Sophos helps organizations improve operational efficiency and accelerate threat investigation and response without sacrificing accountability.
+
+Global expertise and coordinated response when it matters most
+
+Omdia recognizes Sophos' global security operations footprint, including nine SOCs, the most among evaluated MDR providers. The report also highlights the experience of Sophos MDR analysts, whose average tenure is 4.5 years, compared with approximately 3.8 years across the evaluated providers.
+
+Beyond its global operations, Sophos can take authorized response actions across endpoints, identities, cloud environments, and email. Sophos can disable compromised accounts, revoke active sessions, contain affected workloads, and remove malicious emails from Microsoft 365 and Google Workspace.
+
+Omdia specifically notes that cloud workload and compute-instance quarantine capabilities are uncommon among evaluated MDR providers.
+
+And when an incident requires deeper investigation and response, Sophos MDR Plus includes unlimited critical incident response hours, with no cap on the number of qualifying incidents. Supported by Sophos' in-house incident response expertise, MDR Plus helps organizations address serious threats without having to assemble a response team after an attack has already begun.
+
+Independent recognition of a connected approach to security
+
+The Omdia recognition adds to the list of independent validation for Sophos' approach to cybersecurity. Recent recognitions include:
+
+Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems: Sophos was named a Leader in the inaugural 2026 evaluation, recognizing Sophos Fusion and its integrated approach to security operations.
+
+IDC MarketScape for Worldwide Managed Detection and Response Services for Midmarket 2026 Vendor Assessment: Sophos was named a Leader for its MDR capabilities.
+
+2026 KuppingerCole Analyst Leadership Compass for Managed Detection & Response: Sophos was recognized across four leadership categories: Overall, Product, Innovation, and Market.
+
+G2 Winter 2027 Reports: Sophos earned the No. 1 Overall MDR ranking for the 10th consecutive seasonal report.
+
+Is your MDR ready for today's threats?
+
+The speed and sophistication of modern attacks are changing what organizations should expect from their MDR provider. Organizations need an MDR service that can:
+
+Identify genuine threats accurately, reducing unnecessary alerts and helping security teams focus on what matters.
+
+Investigate and respond at speed, combining AI-driven automation with experienced human analysts.
+
+Act across the environment, containing threats that move between endpoints, identities, cloud workloads, and email.
+
+Provide expert support during serious incidents, with clearly defined response capabilities and responsibilities.
+
+Sophos brings these capabilities together through Sophos Fusion, helping organizations strengthen their defenses without adding operational complexity. Omdia's recognition provides further independent validation of this approach.
+
+Learn more about Sophos managed detection and response.
+
+Download the Omdia Universe report >
+
+Source: Omdia Universe: Managed Detection & Response Vendors, 2026–27, Jonathan Ong and Robin Ody, December 11, 2026.
+
 ### [Sharing our current approach to aligning Claude](https://www.anthropic.com/research/aligning-claude)
 2026-12-21 · Anthropic Research · Anthropic
 Evidence: first-party · single source · full text
@@ -100063,97 +96591,61 @@ Use 3D Builds to make a winged unicorn that walks and flaps its wings when I pus
 
 3D Builds designs count toward your plan’s usage limits, and each design uses more than a typical chat. Our usage policy doesn't allow weapons or copyrighted characters, and Claude is designed to decline those requests. For more on plan usage, file formats, and what’s currently supported, read our Help Center article (opens in new tab).
 
-### [Sophos named the only Leader in the Omdia Universe for Managed Detection & Response Vendors, 2026–27](https://www.sophos.com/en-us/blog/sophos-named-the-only-leader-in-the-omdia-universe-for-managed-detection-response-vendors-2026-27)
-2026-12-21 · Sophos Blogs · Sophos
+### [Your AI agents are grading their own homework](https://www.sysdig.com/blog/your-ai-agents-are-grading-their-own-homework)
+2026-12-21 · Falco / Sysdig Blog · Falco / Sysdig
 Evidence: first-party · single source · full text
 
-> Read the Omdia Universe report > When attackers move faster, detection and response must keep pace The NemesIIS campaign is a stark reminder that organizations cannot afford...
+> That matters when the Team8 2026 CISO survey, cited in SACR's report, found that 80% of respondents run agents in production and only 26% monitor what those agents do at runtime
 
-Cyberattacks are moving at unprecedented speed. As attackers increasingly use AI to accelerate exploitation, automate malicious activity, and move across environments, organizations need the ability to detect, investigate, and stop attacks before they become major business disruptions.
+Listen to the agent, but trust the kernel.
 
-We're proud to announce that Sophos has been independently validated to do just that, being named the only Leader in the Omdia Universe: Managed Detection & Response Vendors, 2026–27.
+Agents act at machine speed, under authority someone delegated to them. SACR's new Unified Agentic Defense Platforms (UADP) report argues that detection, periodic posture reviews, and one-time authentication all arrive too late for that. The core control has to sit in the path of the action, because a notification cannot recall a disclosed file or reverse a completed transaction.
 
-Sophos MDR Plus earned the highest scores for Detection & Response Operations and Service Delivery, and the second-highest score for Breadth & Assurance.
+But a control in the path of the action is only as good as what it can see. Most teams are leaning on the one record every agent produces on its own: the agent's log. Sysdig AI Defense watched agents at one software company for a month, and the agent’s log missed most of what mattered. When an agent read a credential file, its own log had no entry 82% of the time. The kernel recorded every read. Across the month, the kernel saw 2.6 million processes while the agents logged 374,000 tool calls.
 
-Read the Omdia Universe report >
+The company ran AI Defense in detect-only mode, so nothing was blocked, and those numbers show agent behavior with no controls in the way. Sysdig's report concludes that agent logs are useful for debugging and are not audit evidence. That matters when the Team8 2026 CISO survey, cited in SACR's report, found that 80% of respondents run agents in production and only 26% monitor what those agents do at runtime.
 
-When attackers move faster, detection and response must keep pace
+What SACR says sets Sysdig apart
 
-The NemesIIS campaign is a stark reminder that organizations cannot afford delays between identifying a threat and taking action. Sophos MDR has investigated NemesIIS-related activity on at least 1,600 IIS servers across more than 1,200 customer organizations, highlighting the scale and operational demands of modern attacks.
+SACR profiles Sysdig AI Defense in the report, where Sysdig is recognized as a UADP Notable Vendor. It names the core strength as kernel-level Falco instrumentation combined with AI runtime defense. It also calls out one advantage in particular: Sysdig correlates agent tool calls with what actually executes at the operating system level, which separates an attempted action from a completed one.
 
-For security teams, the challenge is determining what's malicious, understanding how far an attack has progressed, and taking the right action before the damage spreads.
+"Sysdig is a strong candidate for enterprises extending cloud runtime security into coding-agent governance." — Lawrence Pingree, Head of Data Security and AI Research, SACR‍
 
-Sophos MDR and X-Ops teams have been monitoring NemesIIS activity, investigating suspicious behavior, and developing new detections and protections as attacker techniques evolve. This real-world example underscores the importance of the detection and response capabilities highlighted in Omdia's evaluation.
+Sysdig calls this kernel visibility, and it is highly relevant to security operations, DevSecOps, and cloud infrastructure teams responsible for agents that reach production systems.
 
-Omdia Universe is a vendor selection methodology and research report series that evaluates technology providers across solution capability, strategy, and execution. It helps IT decision-makers identify market leaders, challengers, and prospects through comparative analysis.
+Kernel visibility has to run from the endpoint to the cloud
 
-Accurate detection that helps security teams focus on real threats
+An agent's work does not stay on the laptop. Consider one of the anonymized alerts in Sysdig's first-look report. An employee outside engineering was rebuilding a production automation with an AI coding agent while signed in to a personal email account. Over a week, the agent read production automation tokens from the company's secrets manager, edited the inline policy on a production IAM role, added an MCP server, and ran more than 200 cloud commands. Sysdig AI Defense flagged it and suggested rotating the tokens and asking a second person to review the IAM change.
 
-When security teams are overwhelmed by alerts, identifying genuine threats quickly becomes increasingly difficult.
+The work started on a device and ended in IAM changes and cloud commands, so the evidence has to follow it the whole way. AI Defense and Sysdig Secure share a unified tenant, and SACR describes Secure adding cloud identity analysis and infrastructure context for agents that touch privileged resources. SACR expects identity, data, and runtime security to converge around shared context. This is how Sysdig approaches it for agents.
 
-Omdia determined Sophos' detection precision as part of their evaluation: 95.5% of escalated Sophos MDR alerts were confirmed as true positives, compared with the evaluated vendor average of 92%.
+Prevention on supported agents, containment everywhere else
 
-Through Sophos Fusion, Sophos combines behavioral analytics, cross-domain correlation, and threat intelligence to identify malicious activity across endpoints, identities, cloud environments, and other security technologies.
+On supported agents, hooks inspect the MCP server or tool, its arguments, and its target before an action runs. Policy can block it, ask for confirmation, kill the session, or raise an alert. Agents also try workarounds, such as calling an API directly after a tool call is blocked. Sysdig's report notes that kernel-level policy catches the action regardless of tool or route.
 
-For customers, that means fewer unnecessary escalations and greater confidence that their MDR provider is focused on threats that require action.
+Where activity falls outside supported hooks, SACR notes that OS-level detection and process termination act as the second response. Ask any vendor, Sysdig included, to show which actions are prevented before execution and which are contained afterward.
 
-Agentic AI that accelerates security operations without sacrificing accuracy
+Test it with your own agents
 
-As attacks accelerate, security operations must be able to investigate and respond at a speed that human analysts alone cannot consistently achieve.
+SACR suggests a simple buyer test. Have a coding agent try to read and exfiltrate production credentials, then check three things:
 
-Sophos' Agentic SOC combines AI-driven automation with expert human oversight to accelerate investigations, reduce repetitive work, and help analysts focus on complex threats.
+The action is blocked before it executes.
 
-Today:
+Any bypass is caught by host telemetry.
 
-52% of Sophos MDR cases are closed end-to-end by AI, averaging just 89 seconds from case creation.
+The policy decision matches the real process, file, and network activity.
 
-Omdia determined Sophos has a 0.55% false-negative rate for alerts automatically closed by AI, compared with the evaluated vendor average of 1.6%.
+Sysdig always supports testing capabilities in real-world situations, so bring your own agents and workflows.
 
-Sophos uses our AI Trust Engine to validate new agents before deployment, supported by input sanitization, model constraints, and adversarial testing.
+Agents will keep gaining autonomy. The teams that say yes to the next one fastest are often the teams whose evidence does not depend on what the agent says about itself.
 
-Effective AI-driven security operations enable faster, more accurate decisions while maintaining appropriate safeguards. By combining machine-speed investigation with expert oversight, Sophos helps organizations improve operational efficiency and accelerate threat investigation and response without sacrificing accountability.
+Next steps
 
-Global expertise and coordinated response when it matters most
+‍Read SACR's profile of Sysdig.
 
-Omdia recognizes Sophos' global security operations footprint, including nine SOCs, the most among evaluated MDR providers. The report also highlights the experience of Sophos MDR analysts, whose average tenure is 4.5 years, compared with approximately 3.8 years across the evaluated providers.
+‍Read the full Sysdig study.
 
-Beyond its global operations, Sophos can take authorized response actions across endpoints, identities, cloud environments, and email. Sophos can disable compromised accounts, revoke active sessions, contain affected workloads, and remove malicious emails from Microsoft 365 and Google Workspace.
-
-Omdia specifically notes that cloud workload and compute-instance quarantine capabilities are uncommon among evaluated MDR providers.
-
-And when an incident requires deeper investigation and response, Sophos MDR Plus includes unlimited critical incident response hours, with no cap on the number of qualifying incidents. Supported by Sophos' in-house incident response expertise, MDR Plus helps organizations address serious threats without having to assemble a response team after an attack has already begun.
-
-Independent recognition of a connected approach to security
-
-The Omdia recognition adds to the list of independent validation for Sophos' approach to cybersecurity. Recent recognitions include:
-
-Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems: Sophos was named a Leader in the inaugural 2026 evaluation, recognizing Sophos Fusion and its integrated approach to security operations.
-
-IDC MarketScape for Worldwide Managed Detection and Response Services for Midmarket 2026 Vendor Assessment: Sophos was named a Leader for its MDR capabilities.
-
-2026 KuppingerCole Analyst Leadership Compass for Managed Detection & Response: Sophos was recognized across four leadership categories: Overall, Product, Innovation, and Market.
-
-G2 Winter 2027 Reports: Sophos earned the No. 1 Overall MDR ranking for the 10th consecutive seasonal report.
-
-Is your MDR ready for today's threats?
-
-The speed and sophistication of modern attacks are changing what organizations should expect from their MDR provider. Organizations need an MDR service that can:
-
-Identify genuine threats accurately, reducing unnecessary alerts and helping security teams focus on what matters.
-
-Investigate and respond at speed, combining AI-driven automation with experienced human analysts.
-
-Act across the environment, containing threats that move between endpoints, identities, cloud workloads, and email.
-
-Provide expert support during serious incidents, with clearly defined response capabilities and responsibilities.
-
-Sophos brings these capabilities together through Sophos Fusion, helping organizations strengthen their defenses without adding operational complexity. Omdia's recognition provides further independent validation of this approach.
-
-Learn more about Sophos managed detection and response.
-
-Download the Omdia Universe report >
-
-Source: Omdia Universe: Managed Detection & Response Vendors, 2026–27, Jonathan Ong and Robin Ody, December 11, 2026.
+See it in action. Try out Sysdig AI Defense, or request a demo.
 
 ### [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)
 2026-12-21 · OpenAI Blog
@@ -100266,62 +96758,6 @@ For this example, we’d look at the share of customers who found no openings on
 A 6 p.m. appointment with a fee would still count as a booking, even if the customer never agreed to pay it. So we’d also check whether the dot stuck to the customer’s terms and whether a retry led to a duplicate booking or charge.
 
 To learn more about dots, visit our dots training page.
-
-### [Your AI agents are grading their own homework](https://www.sysdig.com/blog/your-ai-agents-are-grading-their-own-homework)
-2026-12-21 · Falco / Sysdig Blog · Falco / Sysdig
-Evidence: first-party · single source · full text
-
-> That matters when the Team8 2026 CISO survey, cited in SACR's report, found that 80% of respondents run agents in production and only 26% monitor what those agents do at runtime
-
-Listen to the agent, but trust the kernel.
-
-Agents act at machine speed, under authority someone delegated to them. SACR's new Unified Agentic Defense Platforms (UADP) report argues that detection, periodic posture reviews, and one-time authentication all arrive too late for that. The core control has to sit in the path of the action, because a notification cannot recall a disclosed file or reverse a completed transaction.
-
-But a control in the path of the action is only as good as what it can see. Most teams are leaning on the one record every agent produces on its own: the agent's log. Sysdig AI Defense watched agents at one software company for a month, and the agent’s log missed most of what mattered. When an agent read a credential file, its own log had no entry 82% of the time. The kernel recorded every read. Across the month, the kernel saw 2.6 million processes while the agents logged 374,000 tool calls.
-
-The company ran AI Defense in detect-only mode, so nothing was blocked, and those numbers show agent behavior with no controls in the way. Sysdig's report concludes that agent logs are useful for debugging and are not audit evidence. That matters when the Team8 2026 CISO survey, cited in SACR's report, found that 80% of respondents run agents in production and only 26% monitor what those agents do at runtime.
-
-What SACR says sets Sysdig apart
-
-SACR profiles Sysdig AI Defense in the report, where Sysdig is recognized as a UADP Notable Vendor. It names the core strength as kernel-level Falco instrumentation combined with AI runtime defense. It also calls out one advantage in particular: Sysdig correlates agent tool calls with what actually executes at the operating system level, which separates an attempted action from a completed one.
-
-"Sysdig is a strong candidate for enterprises extending cloud runtime security into coding-agent governance." — Lawrence Pingree, Head of Data Security and AI Research, SACR‍
-
-Sysdig calls this kernel visibility, and it is highly relevant to security operations, DevSecOps, and cloud infrastructure teams responsible for agents that reach production systems.
-
-Kernel visibility has to run from the endpoint to the cloud
-
-An agent's work does not stay on the laptop. Consider one of the anonymized alerts in Sysdig's first-look report. An employee outside engineering was rebuilding a production automation with an AI coding agent while signed in to a personal email account. Over a week, the agent read production automation tokens from the company's secrets manager, edited the inline policy on a production IAM role, added an MCP server, and ran more than 200 cloud commands. Sysdig AI Defense flagged it and suggested rotating the tokens and asking a second person to review the IAM change.
-
-The work started on a device and ended in IAM changes and cloud commands, so the evidence has to follow it the whole way. AI Defense and Sysdig Secure share a unified tenant, and SACR describes Secure adding cloud identity analysis and infrastructure context for agents that touch privileged resources. SACR expects identity, data, and runtime security to converge around shared context. This is how Sysdig approaches it for agents.
-
-Prevention on supported agents, containment everywhere else
-
-On supported agents, hooks inspect the MCP server or tool, its arguments, and its target before an action runs. Policy can block it, ask for confirmation, kill the session, or raise an alert. Agents also try workarounds, such as calling an API directly after a tool call is blocked. Sysdig's report notes that kernel-level policy catches the action regardless of tool or route.
-
-Where activity falls outside supported hooks, SACR notes that OS-level detection and process termination act as the second response. Ask any vendor, Sysdig included, to show which actions are prevented before execution and which are contained afterward.
-
-Test it with your own agents
-
-SACR suggests a simple buyer test. Have a coding agent try to read and exfiltrate production credentials, then check three things:
-
-The action is blocked before it executes.
-
-Any bypass is caught by host telemetry.
-
-The policy decision matches the real process, file, and network activity.
-
-Sysdig always supports testing capabilities in real-world situations, so bring your own agents and workflows.
-
-Agents will keep gaining autonomy. The teams that say yes to the next one fastest are often the teams whose evidence does not depend on what the agent says about itself.
-
-Next steps
-
-‍Read SACR's profile of Sysdig.
-
-‍Read the full Sysdig study.
-
-See it in action. Try out Sysdig AI Defense, or request a demo.
 
 ### [Week 51 – 2026](https://thisweekin4n6.com/2026/12/20/week-51-2026/)
 2026-12-20 · This Week in 4n6
@@ -102785,28 +99221,16 @@ PHP Changelog and supported versions
 
 CISA Known Exploited Vulnerabilities catalog, version 2026.12.16
 
-### [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)
-2026-12-18 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> Prebuilt answer cards gave us a different tradeoff
-
-Prebuilt answer cards gave us a different tradeoff. Our teams designed and built each card ahead of time, choosing what it could show and how it would look. For common requests with predictable formats, like checking the weather or displaying a stock’s price history, answer cards were fast and beautiful. The model could specify the parameters in just a few tokens, and our clients could render a polished, native interface.However, answer cards could become much less useful with even a small change in the user’s ask. For example, our prebuilt weather card showed a forecast for one location. If someone wanted to compare the weather in two cities, ChatGPT could show the card twice, but it couldn’t put the forecasts side by side to make the comparison easier. Investing in designing, building, and testing a card for each new user request didn’t make sense. Across the billions of messages⁠ our users send to ChatGPT each day, the diversity and scope called for far more interfaces than we could reasonably anticipate and build ahead of time. Even if we built all of these interfaces (perhaps agentically), the model would still need to do more work deciding whether each request could benefit from a card and, if so, which one.
-
 ### [16 Top Cybersecurity Companies in Dallas](https://news.google.com/rss/articles/CBMia0FVX3lxTE9jY2NrRmx5dmRPbnNVdnk2YkV1Z0hZakc2b0ctM0EzaVBpcFRlM21vZkFFYkVNT0xfUHVPbnl3a1RMRGhPOWkydC1lc2llcmdHMTdsMXptd1ZxS1dQWHlUbnFNVGx4aUNkN2xB?oc=5)
 2026-12-18 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
 
-### [Scaling AI securely across manufacturing](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNWdoVHNDeVRfc1dKN1E1QWVxcngzaXE2OFlFbDd4anZ4UVNGWjE2RUIxb3c2YmRIMEctQW5QZnpRb0lYSWk3UzAtakQ3UWZmZGpPSFlLdHZIbkJxemg4WjFYWE44dUVSTEVEa2RoZmlnUGJZYWM4dUIwc2pKS1pjTA?oc=5)
-2026-12-18 · Google News: EY · Secureworks
+### [Who owns the disruption? The case for a Chief Enterprise Resilience Officer](https://news.google.com/rss/articles/CBMisAFBVV95cUxONXFndFdmQzZOUk8tT2RIbEVJa3Vvel9BQ3poOGpxQkRzbTBwZVlRbDkya3NlNDFsUjRWZ0UyX1BRN2MxQzdmdXFsdlNPby1vQmdtQ0N3QWJVbDNDMl85eVpoOGlTRXJIS0EydmQ4bk9lQTBmZUl2aVRZUkNQTDdudjZJYVVscjJBcG5WTDYycTd1Xzk5QzMxUUF3dnQ5c2pxRXA3TkZhMnVwUVdjeVFyQQ?oc=5)
+2026-12-18 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [Scaling trusted AI in financial services](https://news.google.com/rss/articles/CBMigAFBVV95cUxQS25RUmd5bVh6YlFtVnFwZXppV2JYXzhFMXo1cDlYQUhtekUyR0Z1TDRDZWg5eWF0TUl1ZXRZUWRGUmtNa2JKWmNQYjIyeXVoRDlicG5LSWw4RVVsSEtxdjJkU2thUUJ3Q2tVWXNvTGdjYVdIbVlRU1MxTFdlQVBJXw?oc=5)
 2026-12-18 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
-### [Who owns the disruption? The case for a Chief Enterprise Resilience Officer](https://news.google.com/rss/articles/CBMisAFBVV95cUxONXFndFdmQzZOUk8tT2RIbEVJa3Vvel9BQ3poOGpxQkRzbTBwZVlRbDkya3NlNDFsUjRWZ0UyX1BRN2MxQzdmdXFsdlNPby1vQmdtQ0N3QWJVbDNDMl85eVpoOGlTRXJIS0EydmQ4bk9lQTBmZUl2aVRZUkNQTDdudjZJYVVscjJBcG5WTDYycTd1Xzk5QzMxUUF3dnQ5c2pxRXA3TkZhMnVwUVdjeVFyQQ?oc=5)
-2026-12-18 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [Accenture’s $12 Bn Cybersecurity Biz is Outgrowing Rest of the Company](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSWRILWVSMlg2alMwWmFhT2g3ck55VUthTzhlLWFDZGs4ZFJFX0JFUjVHMERDNGdWWUloNWUyV2VFNE1yaGM0aFl0ODJGNmRhTmUwVm5WMl8ta2d4aHNmZ0NfaE1TX1ZJN0phU2VhQ1VWMkpsWXhwVmdvNHhmdndiTVBMM1o3ZlBGNkY1ay1hS1pJcllKZ19kckxUZnk4Q29DYldxa3J5TVFuN0F3YzJr?oc=5)
@@ -102820,6 +99244,18 @@ Evidence: aggregator · aggregator only · no text
 ### [Accenture CEO Julie Sweet on cyber security deals: Some of the stuff that is happening right now is just](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOV1hscm5SYTVweUlBU3JzeE41bWxCRmVLOVh6eXdXQVc0WEZieTlLa1RRSktHcmNkR0Y1ajc0bEU3UUlKWTVEQ05YYlFpNU1PcnNOaHA2Sm4tdFFkWTJKcGJMU2tITml6S1Y5UFdqcEE1eW50VGdSZGZrTVZWVElfbGhhcjBrRlozMWE1Z0Nzc0ZFWlhtbUt4UGxGb2lqMGw1R29odVN3WFE1dUdOVU1IVnYzeFBtb1JLbkJDLTJ3U2RmaXhTdG40elphZTU4M2tVZ3NXYXJKZG9NSDV1WkVsTkpxX19lSjZYSTRhTTFXcXNjcnowZ2Z5Y3pmOTJ6U1pyci1fS3d6b3kzOEN3N1dTUzVzcEdDV2lWeUtxRGV3NzdXU3NHZjZrWEQ3Y2xGRjkxZi1pSzBCRmo5WkhZcE5HVTBVQk9BV0Zn0gHOAkFVX3lxTE16V0JYdldBXzgyMkl4V1ZqQlBqekxTUWd3SFhrQjk1NXZRSkcyTTY4OEFfUHRPbF95MVlTYUNWaDRRTGNiUklpZDdlU2hEd2VDYVF2bjFiTU9MS1JNeGxDQUlGN01PdTFGUC1kRVEyTUtBdTlHdThrODQtdjdhYzVBdmwtTjMxWEVHaHkybDhxbEFqQUZWSGltbDBWbWtXT3EwdGphUnVYT0cycWQ4T05uQnpnbGZ6YVVoMF91NFNHbHRLaVk1aXNGWUNtVC1kQjhqejNiYm10YjBrVkRqLVdjNXBFVWZHeUpta3ZrVHFTSS15Qi0zTlVheldHVU56Tm55YWlrR1ZfVFFUUE1TQ2lORFpWRXk1RzB5ODZfeC05VkhmTWl6cWIxRThEeUlTZXhGaFR1SnR4Z1BUZEhjNkh3NlVmUUdHNEwxb19IM0E?oc=5)
 2026-12-18 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
+
+### [Cybersecurity and AI carry Accenture growth as core demand stays subdued](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbzdWZ1lnMHVaYjk1TjdveXd3aDU2M3FTMVkyQm14ZWM5YW54OVItTjVzWmRCdmNpYUxyTVZoeVBPWHYyaHZNbFVHTHJtbm5sNUUzeVlGaEJtUkwzYWlXZHBna04xcEpoNUx3X2Mxc3NHcVZnNG9pNzZXZDlWMVZFNElkR1lXSVlVM0xTYlFzc3Brdi0yZmtTNGlvbnRzR2xKUThuLTI5UHI4UTkxaWN6Wk5qYmFrV0JfMnU5NXBycmNQbVVyQnBsaGlXLTBsYTNzNk1VajJId2NWNENLVTRfSUtB0gHnAUFVX3lxTE43QmZSQllBZTFGQjA1d1lNM0dTNzlKTnViWDM0ZkZGemFUQ0pNMjVtaFc0eVFpQVBHUkZEeng1NkZtUkpxbjhIbkRVRDJCQ0txTHNGd0djNWFQMGZhVkI5azF1NnZodXR1OFBoRDE1cS1Wd092d1N5azhtWE5lZFFDSFFHbnVzcy1ldXFwVllDUVBMVllyZXp6SlBJeFdCS21aMmpZRG12bG4wVks3YWdoQUdDb0FueWp6SnJwSE9KUlAyVUZFLTVVM21iakZ1Mkc1RjVkNi1YNV94MmNEVjlvR3ZwcVg4QQ?oc=5)
+2026-12-18 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)
+2026-12-18 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> Prebuilt answer cards gave us a different tradeoff
+
+Prebuilt answer cards gave us a different tradeoff. Our teams designed and built each card ahead of time, choosing what it could show and how it would look. For common requests with predictable formats, like checking the weather or displaying a stock’s price history, answer cards were fast and beautiful. The model could specify the parameters in just a few tokens, and our clients could render a polished, native interface.However, answer cards could become much less useful with even a small change in the user’s ask. For example, our prebuilt weather card showed a forecast for one location. If someone wanted to compare the weather in two cities, ChatGPT could show the card twice, but it couldn’t put the forecasts side by side to make the comparison easier. Investing in designing, building, and testing a card for each new user request didn’t make sense. Across the billions of messages⁠ our users send to ChatGPT each day, the diversity and scope called for far more interfaces than we could reasonably anticipate and build ahead of time. Even if we built all of these interfaces (perhaps agentically), the model would still need to do more work deciding whether each request could benefit from a card and, if so, which one.
 
 ### [Investigate AI Threats with Falcon Guardian and CrowdStrike MCP](https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/)
 2026-12-18 · CrowdStrike Blog · CrowdStrike
@@ -103012,228 +99448,6 @@ Much of the danger comes from the risk of discoveries spreading, so we’ve been
 These steps are voluntary. We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.
 
 Although we can’t stop every advance from spreading, the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. Every frontier developer should disclose how its released models could speed up AI research, and what it’s doing about these risks.
-
-### [Seven security projects for defenders to start now](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
-2026-12-18 · Claude Blog · SentinelOne
-Evidence: first-party · single source · full text
-
-> VulnCheck found that nearly 29% (opens in new tab) of the vulnerabilities first known to be exploited in 2025 were under attack on or before the day their CVE was published
-
-In the first post (opens in new tab) in our series Giving defenders the advantage, we covered six steps defenders can take right away to find and close security gaps. Most of them are within a security team's reach in days or weeks. Now we’re sharing the work that requires more investment.
-
-These projects take time and budget, and many need buy-in from teams beyond security. None of them are new ideas, but what has changed is how much time defenders have when something goes wrong. In our September threat intelligence report (opens in new tab), we described a compromise that went from one stolen developer token to full administrative control of a cloud environment in roughly three hours.
-
-We know most security teams are already deep in fixing vulnerabilities, and a list of multi-quarter projects may feel daunting. In our experience, AI can now take on much of the work that used to stall projects like these, and we point out where in the sections below. Each project has a first step you can take now, and each makes the routine work easier once it's in place.
-
-1. Build observability that agents can use
-
-The first step: Pick the 10 questions you would need answered in the first hour of an incident, and time how long each takes today.
-
-What did this identity touch in the last 30 days? Which hosts talked to this address? Who owns this service, and what breaks if we turn it off?
-
-In our previous post (opens in new tab), we recommended collecting logs centrally, keeping them well beyond 90 days, and giving agents read-only access. The longer project is making that data complete and accessible.
-
-Mandiant reports that attackers deliberately target (opens in new tab) edge and core network devices such as VPNs and routers, which typically lack endpoint detection and response (EDR) telemetry. Bring logs from those devices, along with hypervisors, SaaS applications, build systems, and your own AI agents, into the same pipeline.
-
-Then make the data easy to understand and analyze. When possible, normalize events to a common schema such as OCSF (opens in new tab), synchronize clocks and record events in UTC, and use consistent identifiers for users, hosts, and workloads. Document what each field means. An agent, like a new analyst, may draw the wrong conclusion from an undocumented field.
-
-Logs say what happened, but not whether it matters. Give agents read access to the context analysts carry in their heads: source code, asset inventory, service ownership, network topology, change records, and past incident reports. That combined access would be valuable to an attacker, so give each agent its own identity, limit it to the sources it needs, and treat what it reads in logs as untrusted input. At Anthropic, human analysts can query all security-critical logs (opens in new tab) in natural language, and each investigation can be audited for exactly what Claude examined.
-
-Remember that logs themselves can be compromised or altered. Protect your observability infrastructure at least as strongly as your most critical systems, and have backup plans for what happens if it’s compromised or becomes untrustworthy.
-
-2. Build an evergreen estate map
-
-The first step: Pick 10 hosts, services, or cloud accounts from last week's alerts and look each one up in your asset inventory. Count how many are listed, have a current owner, describe the asset’s function, and show what they connect to.
-
-Many asset inventories are incomplete, out of date, or not easily accessible by an agent. That costs time during an attack, when responders have to work out what a compromised system is and what it can reach before they can act. Responders who already have those answers can act much faster.
-
-To have those answers ready, build a complete, current map of your assets. Include anything an attacker could target, use to get in, or use to move laterally within your organization. Make sure to include network and operational technology (OT) devices as well as servers and workstations. For each asset, record what it is, who owns it, what it does, what data it holds, and how it connects to everything else. For OT, the asset inventory guidance (opens in new tab) from CISA and its partners is a good place to start.
-
-Keep the map evergreen by having agents maintain it, so that it stays accurate as your environment changes. They can reconcile data from cloud accounts, identity providers, EDR, network scans, and code repositories, and update the map with what is learned during investigations.
-
-You don’t need to build or buy a complex system. An agent can create the map and store it on infrastructure you already have, such as a cloud object store, a git repository, or a database. If you already have an inventory system, make sure it covers every asset type in enough detail and is accessible to agents. Keep a versioned backup copy of the map in a place outside your core infrastructure. Secure the map and limit who and what can read it, because it could show an attacker where to go next.
-
-3. Design infrastructure for resilience and flexibility
-
-The first step: Choose one critical service and find out how long it takes to rebuild from scratch, without using your production identity provider or any credential an intruder could hold.
-
-Some attacks will get through, so the goal is to limit how far an intruder can go and how long it takes you to recover.
-
-Attackers understand this, too. Mandiant found ransomware operators actively targeting (opens in new tab) backup infrastructure, identity services, and virtualization management planes. Keep immutable backups in a separate administrative domain, with credentials that don't depend on your production directory, and test full restores on a schedule.
-
-To limit the blast radius, we recommend (opens in new tab) that teams authenticate and authorize every request between services as if it came from the internet. Isolate services by workload identity, with network segmentation as a backstop, and deny egress by default so that a compromised host has few places to send data. Hold the agents you deploy to the same standard, with their own identities, narrow permissions, and a sandbox.
-
-Flexibility matters as much as hardening. If your infrastructure is defined in code and built from known-good images, you can replace a suspect host instead of cleaning it, once you’ve captured the evidence you need to investigate. If credentials are short-lived and rotation is automated, you can rotate quickly. Plan separately for signing keys, CA roots, and secrets held by third parties. Build and test the switches you would want in an emergency, such as cutting off a vendor's access, disabling a feature, or running a service in a degraded mode.
-
-For legacy systems that can't be rebuilt, isolate them, monitor them closely, and put a date on their replacement. Migrations that were once too expensive to justify are worth considering again (opens in new tab), because models are increasingly efficient at reading old code, documenting it, writing the tests it lacks, and ensuring a migration or rewrite passes the tests.
-
-4. Shorten vulnerability and patch timelines
-
-The first step: Take your last 20 critical vulnerabilities and map where the time went between disclosure and a verified fix in production. Separate the hours spent working from the days spent waiting for an owner, an approval, a test environment, or a maintenance window.
-
-In Verizon's latest Data Breach Investigations Report (opens in new tab), organizations fully remediated only 26% of the CISA Known Exploited Vulnerabilities found in their environments in 2025, down from 38% the year before. The median time to full resolution rose from 32 days to 43. We observed the same pressure in Project Glasswing (opens in new tab), where progress was limited by how quickly vulnerabilities could be verified, disclosed, and patched.
-
-As of December 5, 2026, Claude models had surfaced 60,727 candidate vulnerabilities in open-source software. Anthropic had reported 5,279 of them to maintainers, and 1,424 had been patched. Source (opens in new tab).
-
-We recommend patching critical flaws in internet-facing systems within 24 hours of a patch’s release, and other exploited or reachable vulnerabilities within days. A patch isn't the only way to get there. As we described in our previous post (opens in new tab), a configuration or security posture change can sometimes mitigate a vulnerability on its own.
-
-Few organizations can get there by asking people to work faster. The process has to change:
-
-Assign every asset and repository an owner, so that findings route automatically.
-
-Prioritize by exploitation and reachability in your environment, using inputs like EPSS (opens in new tab) and SSVC (opens in new tab), rather than by CVSS (opens in new tab) score alone.
-
-Agree on classes of change that are pre-approved, such as OS updates, security fixes to dependencies, and base image rebuilds, and let them ship without slow processes like change boards.
-
-For routine dependency updates, pin versions and wait a reasonable period of time before adopting a new release, so that you don’t automatically ship a compromised package. Use a Software Composition Analysis (SCA) tool to scan dependencies for known risks before upgrading.
-
-Invest in automated tests, canary deployments, and fast rollback. Teams hesitate to patch because they fear an outage, and the way to fix that is to make a bad patch cheap to catch and undo. The resilience work we recommend above is vital here: if you can roll back or rebuild quickly, you can confidently let agents ship more patches.
-
-Verify the fix on the running system. A closed ticket is not evidence that the vulnerability is gone.
-
-AI can help at each stage, by deduplicating and validating findings, writing the missing tests, and proposing fixes. Start with low-risk systems, measure how often the fixes hold, and widen the scope as the evidence supports it.
-
-A one-time investment in a threat model and a sandbox supports a repeating cycle of discovery, verification, triage, and patching. Source (opens in new tab).
-
-There will also be times when no patch exists. VulnCheck found that nearly 29% (opens in new tab) of the vulnerabilities first known to be exploited in 2025 were under attack on or before the day their CVE was published. Decide ahead of time which mitigations you can apply within hours, whether that is disabling a feature, restricting access, or taking a system offline. Ask your vendors how quickly they ship fixes, and write the answer into your contracts.
-
-5. Require AI security review and threat modeling on every change
-
-The first step: Take the last 10 vulnerabilities found in your own code and run an agent's review against the pull requests that introduced them. The number it catches shows how much of that work a required review could have prevented.
-
-In April, we recommended adding AI code review to CI (opens in new tab) and blocking merges on high-confidence security findings. Make an agent's security review mandatory on every pull request, including the ones other agents write, and include infrastructure as code and pipeline configuration. Run it in advisory mode on a few repositories first and tune it until developers trust the findings, then make it a required check with a logged path for exceptions.
-
-Keep a threat model in each repository, and update it in the same pull request as any change that affects it. Many teams threat model once at design time, and the document goes stale as the code changes. If you don't have one yet, the Claude Security plugin (opens in new tab) (beta) can read your code and draft a version for you to review.
-
-An agent can compare each change against the model and flag a new entry point, data flow, dependency, or trust boundary that it doesn't cover, then draft the update for the author to approve. A current threat model also gives the reviewing agent the context to tell which findings matter.
-
-6. Plan for faster, overlapping incidents
-
-The first step: List the steps in your incident response plan that need a person to act. For each one, ask whether it could be decided in advance, delegated to whoever is on call, or prepared by an agent so that a person only has to approve or reject it.
-
-Many plans assume one incident at a time and a day or two to get organized. In the fastest quarter of cases (opens in new tab) investigated by Palo Alto Networks Unit 42, attackers went from initial access to data exfiltration in 72 minutes. CrowdStrike found that criminal intruders took 29 minutes on average (opens in new tab) in 2025 to move from the first system they compromised to another, and the fastest took 27 seconds. A low-severity alert can become a serious incident before anyone has opened the ticket.
-
-Decide and document which containment actions can run automatically, which the on-call responder can take alone, and which need an escalation. Revoking a session or isolating a laptop is easy to reverse and is a good candidate for automation. Shutting down a revenue system is a business decision, and the business should make it before the incident, with the thresholds recorded.
-
-Do what you can in advance to make sure this is an easy call for an executive, rather than requiring further deliberation. Agents are well suited to gathering evidence, building timelines, and drafting updates. People should still own the major containment calls, disclosure, and what you tell customers.
-
-Plan for losing the tools you respond with. Set up out-of-band communications, break-glass accounts, and offline copies of your runbooks and contact lists. Put retainers in place with an incident response firm and outside counsel, and know your notification deadlines. If AI is part of your response, confirm that it is approved for incident data and apply for Defense Access (opens in new tab) in Anthropic’s Cyber Verification Program now.
-
-Hold a practice exercise with the key personnel involved in incident response. In an earlier guide, we suggested a tabletop with five incidents in the same week (opens in new tab), and we still think it's the right exercise. Include legal, communications, and the executives who would have to make the hard calls, and add a scenario where a key supplier or your identity provider is the one compromised. CISA's tabletop packages (opens in new tab) and NIST SP 800-61 Rev. 3 (opens in new tab) are good places to start.
-
-7. Accelerate the move to post-quantum cryptography
-
-The first step: Name an owner for your post-quantum cryptography (PQC) migration and start the inventory, covering both key exchange and signatures.
-
-Earlier this month, the US government urged organizations to move to NIST's post-quantum standards as soon as possible, and we joined others in the industry in strongly supporting (opens in new tab) that guidance. Our joint statement with OpenAI (opens in new tab) has more background, including our plan to move our own migration up to the first half of 2027, with critical systems finishing earlier.
-
-The NSA's guidance (opens in new tab) is written for National Security Systems, but it is a good starting point for any security team. Start with an inventory of where you use cryptography across your applications, infrastructure, and suppliers, then assess the risk, prioritize, and make changes. Agents can do much of the searching by scanning code and configurations for cryptographic libraries, algorithms, and certificates, and they can keep the inventory current as your systems change.
-
-NIST's paper on crypto agility (opens in new tab) covers how to approach a transition to systems that can swap algorithms without major rework, which is a good idea. Much of your cryptography lives in products you buy, so ask your vendors for their timelines as well.
-
-This work depends on the other projects in this post. A good inventory, automated certificate and key rotation, and a fast, safe path to production all make the migration shorter.
-
-Kick these off now
-
-All of these projects will take time, which is the reason to start them now. Give each one a named owner, a budget line, and a metric to track:
-
-Observability: how long it takes to answer your 10 incident questions.
-
-Estate map: the share of assets with a verified owner and a recent update.
-
-Resilience: how long it takes to rebuild a critical service from scratch.
-
-Patching: the median time from disclosure to a verified fix in production.
-
-Security review: the share of repositories with a required agent review and a current threat model.
-
-Incident response: the time from first alert to containment in your last real incident or live exercise.
-
-PQC: the share of your systems covered by a cryptographic inventory.
-
-Measure where you stand today, even if you won’t like the numbers, and share the results with your leadership and board. Your own baseline is usually the most useful evidence in a budget request.
-
-We remain optimistic that AI will favor defense (opens in new tab) in the long run. How much agents can help depends on the data they can reach and how safely you can ship changes, and these seven projects aim to improve both.
-
-We'd like to hear what you've tried in your organization, what has and hasn't worked, and where you still need support. Reach out to your account team or write to us at cyber-defenders@anthropic.com.
-
-### [Salesforce’s Meir Amiel on why safeguards belong in architecture](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)
-2026-12-18 · Claude Blog · Secureworks
-Evidence: first-party · single source · full text
-
-> Meir Amiel, the company’s President and Chief Trust and Infrastructure Officer, is responsible for the trust and infrastructure foundations those customers rely on every day:...
-
-Salesforce connects companies to their customers across sales, service, marketing, commerce, and more. Meir Amiel, the company’s President and Chief Trust and Infrastructure Officer, is responsible for the trust and infrastructure foundations those customers rely on every day: availability, security, governance, and compliance. Salesforce and Anthropic’s security teams have worked closely together on new security and privacy capabilities intended to make frontier AI more practical for enterprise use.
-
-We spoke with Amiel about what Salesforce needed from safeguards for frontier models, how automated review in Claude’s Enterprise Frontier Safeguards (opens in new tab) will handle customer data, and the questions he'd ask any AI provider.
-
-How do more capable models change what you need from the systems around them?
-
-These models have become more capable. But as their capabilities increase, the bar for the surrounding system has to rise too. Security, privacy, and controls need to be built into the architecture from the beginning.
-
-Why did Salesforce work with Anthropic on safeguards for frontier models?
-
-Our customers have trusted us with their data for more than two decades. That experience is exactly why we wanted to help think this through with Anthropic rather than wait on the sidelines.
-
-We need safeguards against the most serious risks that come with frontier models. But we also have to protect what our customers are accountable for every day: the privacy of their data, their regulatory obligations, and their ability to run, audit, and attest to their own controls. We didn't want to solve one problem by creating another. The architecture has to deliver both at equal weight.
-
-What’s different about Enterprise Frontier Safeguards?
-
-We're part of the Enterprise Frontier Safeguards private beta, and what's encouraging to me is that we’ve been able to work together on security and privacy capabilities at the architecture level, not just the policy level.
-
-One good example is automated review. The review is designed to be machine-only and ephemeral. Customer content is analyzed in memory for the task and isn’t retained by the review system. What comes out is intentionally limited to defined findings and operational signals, not customer content.
-
-That's meaningful progress toward the kind of architecture enterprises need: advancing safety while preserving customer privacy and control. There's still more work to do to meet the full trust expectations of some organizations, but this is an important step forward.
-
-Why prioritize safeguards right now?
-
-Everyone sees the generational potential of AI and the value it can create for their organizations, so they're going to find ways to use it. If we don't give customers a trusted path, they'll find their own. And that's where mistakes can introduce real security, privacy, and compliance risks.
-
-That’s why trust has to be built in at the foundational layer, not added after the fact. We need to give organizations a secure, governed way to use AI from the start, so they can capture the upside without introducing unnecessary risk.
-
-What would you tell other security leaders weighing frontier AI right now?
-
-Don't stop at the policy level. Dig into the architecture and ask the hard questions. Ask who holds the keys, where the data actually lives, whether an operator can get into a running system without you knowing, and what happens if the software itself fails or is compromised.
-
-Safety monitoring matters, but how you build it matters just as much. You have to ask what data is being analyzed, who can access it, what gets retained, what comes out of that review, and where those signals ultimately live. The goal should be to strengthen safeguards without giving up the privacy and control enterprises expect.
-
-What do you want to make possible next?
-
-What excites me is what this will make possible for customers. There are still workloads organizations are understandably hesitant to bring to frontier AI because the data is highly sensitive, the environment is regulated, or their trust requirements are especially high. The opportunity now is to keep raising the trust bar across security, privacy, governance, and customer control, so more organizations can use these capabilities safely and with confidence.
-
-There’s still more work to do, but this is the direction we need to keep pushing: raising the bar across security, privacy, governance, and customer control so organizations can use these capabilities with confidence. Our customers have trusted us with their data for more than two decades. As the stakes get higher, our responsibility is to keep earning that trust.
-
-Learn more about Enterprise Frontier Safeguards (opens in new tab), now in public beta.
-
-Salesforce Ventures is an investor in Anthropic.
-
-### [Morgan Stanley works with Claude to investigate financial differences and help fund administration](https://claude.com/resources/articles/morgan-stanley-works-with-claude)
-2026-12-18 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> The first month it was used, the agent processed 18,000 differences, or breaks as they’re known in finance, across multiple systems to investigate and identify their causes
-
-When Morgan Stanley (opens in new tab) closes its books each month, finance staff known as controllers trace information across multiple systems to find out why some records don’t match. Morgan Stanley worked with Anthropic to build an AI agent that helps them investigate. The first month it was used, the agent processed 18,000 differences, or breaks as they’re known in finance, across multiple systems to investigate and identify their causes.
-
-Morgan Stanley Fund Services (MSFS), which provides key back-office operations for hedge funds, is also working with Claude. Client-specific rules and exceptions add steps to workflows that teams must navigate each day. Claude-powered agents (opens in new tab) can help handle those rules, investigate exceptions, and work through complex processes. In both businesses, the agents give Morgan Stanley’s people more time for analysis and judgment.
-
-Investigating breaks in finance
-
-In under five months, Morgan Stanley worked with Anthropic to develop an agent​​ using Claude Sonnet 4.6. Now in production, the agent builds on controllers’ expertise to help them investigate breaks and suggests actions for their review, so they can spend more time on analysis, judgment, and strategic decisions. Morgan Stanley plans to move the agent to a more powerful model, Claude Opus 5.5.
-
-Morgan Stanley is now building more of the controllers’ expertise into agents across products, processes, and financial controls, while maintaining rigorous oversight.
-
-"We're no longer talking about what AI might do. We're seeing it work in production, tackling some of the most time-consuming work in Finance," said Sharon Yeshaya, Chief Financial Officer of Morgan Stanley. "Together with Anthropic, we're putting the expertise of our controllers to work in an entirely new way—solving problems faster, strengthening our controls, and giving our people more time to focus on judgment and insights that matter most. And we're just getting started."
-
-Applying agents across fund administration
-
-Morgan Stanley Fund Services runs critical operations for more than 350 hedge fund clients globally, from keeping their books and records to calculating what their funds are worth and serving their investors. It has nearly $1 trillion in assets under administration. The business is embedding agents powered by Opus 5.5 across daily reconciliations, monthly net asset value (NAV) processes, investor servicing, financial reporting, and tax.
-
-As hedge funds become more complex, administering them typically requires more manual work. MSFS is using agents to take on that work and serve clients faster as they grow.
-
-"AI agents have the potential to fundamentally change the economics of fund administration," said Jessica Zoob, Chief Executive Officer of Morgan Stanley Fund Services. "Every new client and layer of complexity has historically meant more manual work. With Claude, we can start to break that link—absorbing complexity into our workflows so we can grow with our clients and serve them better and faster. Our ambition is to agentify the business, not just automate individual tasks."
-
-Across both businesses, Morgan Stanley professionals remain accountable for oversight, controls, and outcomes. Shared technology, testing, and monitoring will let teams build on existing agents rather than start from scratch each time.
 
 ### [Your Environment Changes Constantly. Your Asset Inventory Should Too. by Zoey Chu](https://www.vectra.ai/blog/asset-inventory)
 2026-12-18 · Vectra AI Blog · Vectra AI
@@ -103471,49 +99685,227 @@ For the code you write, the Snyk Code post-quantum rule flags quantum-vulnerable
 
 Try the Agentic CBOM toolkit on GitHub
 
-### [Market beyond your means](https://openai.com/index/market-beyond-your-means)
-2026-12-18 · OpenAI Blog
+### [Seven security projects for defenders to start now](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
+2026-12-18 · Claude Blog · SentinelOne
 Evidence: first-party · single source · full text
 
-> “Adspirer with ChatGPT has changed how our marketing and Ads team works
+> VulnCheck found that nearly 29% (opens in new tab) of the vulnerabilities first known to be exploited in 2025 were under attack on or before the day their CVE was published
 
-“Adspirer with ChatGPT has changed how our marketing and Ads team works. Building a campaign used to take about one-two hours; now it takes under ten minutes. The same goes for analysis: instead of logging into each platform and building reports by hand, anyone on the team can ask what is driving conversions and where budget is being wasted, then decide what to do and make the change in the same conversation. That speed means reporting is quick and every campaign manager has in-depth analysis capabilities, so we make better decisions faster because the analysis is always there when we need it.”
+In the first post (opens in new tab) in our series Giving defenders the advantage, we covered six steps defenders can take right away to find and close security gaps. Most of them are within a security team's reach in days or weeks. Now we’re sharing the work that requires more investment.
 
-“vidIQ in ChatGPT has quickly become a go-to part of our YouTube workflow at TheStreet. It helps us refine our packaging strategy and better understand what resonates with our audience so we can make smarter decisions to grow our channel.”
+These projects take time and budget, and many need buy-in from teams beyond security. None of them are new ideas, but what has changed is how much time defenders have when something goes wrong. In our September threat intelligence report (opens in new tab), we described a compromise that went from one stolen developer token to full administrative control of a cloud environment in roughly three hours.
 
-“One of the biggest benefits of ChatGPT for Marketing has been the time it saves our team. We can quickly explore how a concept translates across different ad formats using our own branding, giving us more freedom to experiment with creative directions we might not have otherwise considered or had the time to pursue.”
+We know most security teams are already deep in fixing vulnerabilities, and a list of multi-quarter projects may feel daunting. In our experience, AI can now take on much of the work that used to stall projects like these, and we point out where in the sections below. Each project has a first step you can take now, and each makes the routine work easier once it's in place.
 
-“We used ChatGPT for Marketing on a real client brief. It worked with our existing Notion template, followed the client’s brand guidelines and kept the product details accurate as we revised the creative.”
+1. Build observability that agents can use
 
-“The brief, our characters, the voices, the music and the finished ad all come together in ChatGPT, and when we need another language, we ask for it right there.”
+The first step: Pick the 10 questions you would need answered in the first hour of an incident, and time how long each takes today.
 
-“Dropbox helps us connect content and context. It holds more than a decade’s worth of proposals, RFPs, and shared resources—the context that powers our growth.”
+What did this identity touch in the last 30 days? Which hosts talked to this address? Who owns this service, and what breaks if we turn it off?
 
-“We use Descript in ChatGPT to turn focus-group recordings into 90-second summary clips. What used to take hours now takes minutes, and anyone can do it!”
+In our previous post (opens in new tab), we recommended collecting logs centrally, keeping them well beyond 90 days, and giving agents read-only access. The longer project is making that data complete and accessible.
 
-### [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched)
-2026-12-18 · OpenAI Blog
+Mandiant reports that attackers deliberately target (opens in new tab) edge and core network devices such as VPNs and routers, which typically lack endpoint detection and response (EDR) telemetry. Bring logs from those devices, along with hypervisors, SaaS applications, build systems, and your own AI agents, into the same pipeline.
+
+Then make the data easy to understand and analyze. When possible, normalize events to a common schema such as OCSF (opens in new tab), synchronize clocks and record events in UTC, and use consistent identifiers for users, hosts, and workloads. Document what each field means. An agent, like a new analyst, may draw the wrong conclusion from an undocumented field.
+
+Logs say what happened, but not whether it matters. Give agents read access to the context analysts carry in their heads: source code, asset inventory, service ownership, network topology, change records, and past incident reports. That combined access would be valuable to an attacker, so give each agent its own identity, limit it to the sources it needs, and treat what it reads in logs as untrusted input. At Anthropic, human analysts can query all security-critical logs (opens in new tab) in natural language, and each investigation can be audited for exactly what Claude examined.
+
+Remember that logs themselves can be compromised or altered. Protect your observability infrastructure at least as strongly as your most critical systems, and have backup plans for what happens if it’s compromised or becomes untrustworthy.
+
+2. Build an evergreen estate map
+
+The first step: Pick 10 hosts, services, or cloud accounts from last week's alerts and look each one up in your asset inventory. Count how many are listed, have a current owner, describe the asset’s function, and show what they connect to.
+
+Many asset inventories are incomplete, out of date, or not easily accessible by an agent. That costs time during an attack, when responders have to work out what a compromised system is and what it can reach before they can act. Responders who already have those answers can act much faster.
+
+To have those answers ready, build a complete, current map of your assets. Include anything an attacker could target, use to get in, or use to move laterally within your organization. Make sure to include network and operational technology (OT) devices as well as servers and workstations. For each asset, record what it is, who owns it, what it does, what data it holds, and how it connects to everything else. For OT, the asset inventory guidance (opens in new tab) from CISA and its partners is a good place to start.
+
+Keep the map evergreen by having agents maintain it, so that it stays accurate as your environment changes. They can reconcile data from cloud accounts, identity providers, EDR, network scans, and code repositories, and update the map with what is learned during investigations.
+
+You don’t need to build or buy a complex system. An agent can create the map and store it on infrastructure you already have, such as a cloud object store, a git repository, or a database. If you already have an inventory system, make sure it covers every asset type in enough detail and is accessible to agents. Keep a versioned backup copy of the map in a place outside your core infrastructure. Secure the map and limit who and what can read it, because it could show an attacker where to go next.
+
+3. Design infrastructure for resilience and flexibility
+
+The first step: Choose one critical service and find out how long it takes to rebuild from scratch, without using your production identity provider or any credential an intruder could hold.
+
+Some attacks will get through, so the goal is to limit how far an intruder can go and how long it takes you to recover.
+
+Attackers understand this, too. Mandiant found ransomware operators actively targeting (opens in new tab) backup infrastructure, identity services, and virtualization management planes. Keep immutable backups in a separate administrative domain, with credentials that don't depend on your production directory, and test full restores on a schedule.
+
+To limit the blast radius, we recommend (opens in new tab) that teams authenticate and authorize every request between services as if it came from the internet. Isolate services by workload identity, with network segmentation as a backstop, and deny egress by default so that a compromised host has few places to send data. Hold the agents you deploy to the same standard, with their own identities, narrow permissions, and a sandbox.
+
+Flexibility matters as much as hardening. If your infrastructure is defined in code and built from known-good images, you can replace a suspect host instead of cleaning it, once you’ve captured the evidence you need to investigate. If credentials are short-lived and rotation is automated, you can rotate quickly. Plan separately for signing keys, CA roots, and secrets held by third parties. Build and test the switches you would want in an emergency, such as cutting off a vendor's access, disabling a feature, or running a service in a degraded mode.
+
+For legacy systems that can't be rebuilt, isolate them, monitor them closely, and put a date on their replacement. Migrations that were once too expensive to justify are worth considering again (opens in new tab), because models are increasingly efficient at reading old code, documenting it, writing the tests it lacks, and ensuring a migration or rewrite passes the tests.
+
+4. Shorten vulnerability and patch timelines
+
+The first step: Take your last 20 critical vulnerabilities and map where the time went between disclosure and a verified fix in production. Separate the hours spent working from the days spent waiting for an owner, an approval, a test environment, or a maintenance window.
+
+In Verizon's latest Data Breach Investigations Report (opens in new tab), organizations fully remediated only 26% of the CISA Known Exploited Vulnerabilities found in their environments in 2025, down from 38% the year before. The median time to full resolution rose from 32 days to 43. We observed the same pressure in Project Glasswing (opens in new tab), where progress was limited by how quickly vulnerabilities could be verified, disclosed, and patched.
+
+As of December 5, 2026, Claude models had surfaced 60,727 candidate vulnerabilities in open-source software. Anthropic had reported 5,279 of them to maintainers, and 1,424 had been patched. Source (opens in new tab).
+
+We recommend patching critical flaws in internet-facing systems within 24 hours of a patch’s release, and other exploited or reachable vulnerabilities within days. A patch isn't the only way to get there. As we described in our previous post (opens in new tab), a configuration or security posture change can sometimes mitigate a vulnerability on its own.
+
+Few organizations can get there by asking people to work faster. The process has to change:
+
+Assign every asset and repository an owner, so that findings route automatically.
+
+Prioritize by exploitation and reachability in your environment, using inputs like EPSS (opens in new tab) and SSVC (opens in new tab), rather than by CVSS (opens in new tab) score alone.
+
+Agree on classes of change that are pre-approved, such as OS updates, security fixes to dependencies, and base image rebuilds, and let them ship without slow processes like change boards.
+
+For routine dependency updates, pin versions and wait a reasonable period of time before adopting a new release, so that you don’t automatically ship a compromised package. Use a Software Composition Analysis (SCA) tool to scan dependencies for known risks before upgrading.
+
+Invest in automated tests, canary deployments, and fast rollback. Teams hesitate to patch because they fear an outage, and the way to fix that is to make a bad patch cheap to catch and undo. The resilience work we recommend above is vital here: if you can roll back or rebuild quickly, you can confidently let agents ship more patches.
+
+Verify the fix on the running system. A closed ticket is not evidence that the vulnerability is gone.
+
+AI can help at each stage, by deduplicating and validating findings, writing the missing tests, and proposing fixes. Start with low-risk systems, measure how often the fixes hold, and widen the scope as the evidence supports it.
+
+A one-time investment in a threat model and a sandbox supports a repeating cycle of discovery, verification, triage, and patching. Source (opens in new tab).
+
+There will also be times when no patch exists. VulnCheck found that nearly 29% (opens in new tab) of the vulnerabilities first known to be exploited in 2025 were under attack on or before the day their CVE was published. Decide ahead of time which mitigations you can apply within hours, whether that is disabling a feature, restricting access, or taking a system offline. Ask your vendors how quickly they ship fixes, and write the answer into your contracts.
+
+5. Require AI security review and threat modeling on every change
+
+The first step: Take the last 10 vulnerabilities found in your own code and run an agent's review against the pull requests that introduced them. The number it catches shows how much of that work a required review could have prevented.
+
+In April, we recommended adding AI code review to CI (opens in new tab) and blocking merges on high-confidence security findings. Make an agent's security review mandatory on every pull request, including the ones other agents write, and include infrastructure as code and pipeline configuration. Run it in advisory mode on a few repositories first and tune it until developers trust the findings, then make it a required check with a logged path for exceptions.
+
+Keep a threat model in each repository, and update it in the same pull request as any change that affects it. Many teams threat model once at design time, and the document goes stale as the code changes. If you don't have one yet, the Claude Security plugin (opens in new tab) (beta) can read your code and draft a version for you to review.
+
+An agent can compare each change against the model and flag a new entry point, data flow, dependency, or trust boundary that it doesn't cover, then draft the update for the author to approve. A current threat model also gives the reviewing agent the context to tell which findings matter.
+
+6. Plan for faster, overlapping incidents
+
+The first step: List the steps in your incident response plan that need a person to act. For each one, ask whether it could be decided in advance, delegated to whoever is on call, or prepared by an agent so that a person only has to approve or reject it.
+
+Many plans assume one incident at a time and a day or two to get organized. In the fastest quarter of cases (opens in new tab) investigated by Palo Alto Networks Unit 42, attackers went from initial access to data exfiltration in 72 minutes. CrowdStrike found that criminal intruders took 29 minutes on average (opens in new tab) in 2025 to move from the first system they compromised to another, and the fastest took 27 seconds. A low-severity alert can become a serious incident before anyone has opened the ticket.
+
+Decide and document which containment actions can run automatically, which the on-call responder can take alone, and which need an escalation. Revoking a session or isolating a laptop is easy to reverse and is a good candidate for automation. Shutting down a revenue system is a business decision, and the business should make it before the incident, with the thresholds recorded.
+
+Do what you can in advance to make sure this is an easy call for an executive, rather than requiring further deliberation. Agents are well suited to gathering evidence, building timelines, and drafting updates. People should still own the major containment calls, disclosure, and what you tell customers.
+
+Plan for losing the tools you respond with. Set up out-of-band communications, break-glass accounts, and offline copies of your runbooks and contact lists. Put retainers in place with an incident response firm and outside counsel, and know your notification deadlines. If AI is part of your response, confirm that it is approved for incident data and apply for Defense Access (opens in new tab) in Anthropic’s Cyber Verification Program now.
+
+Hold a practice exercise with the key personnel involved in incident response. In an earlier guide, we suggested a tabletop with five incidents in the same week (opens in new tab), and we still think it's the right exercise. Include legal, communications, and the executives who would have to make the hard calls, and add a scenario where a key supplier or your identity provider is the one compromised. CISA's tabletop packages (opens in new tab) and NIST SP 800-61 Rev. 3 (opens in new tab) are good places to start.
+
+7. Accelerate the move to post-quantum cryptography
+
+The first step: Name an owner for your post-quantum cryptography (PQC) migration and start the inventory, covering both key exchange and signatures.
+
+Earlier this month, the US government urged organizations to move to NIST's post-quantum standards as soon as possible, and we joined others in the industry in strongly supporting (opens in new tab) that guidance. Our joint statement with OpenAI (opens in new tab) has more background, including our plan to move our own migration up to the first half of 2027, with critical systems finishing earlier.
+
+The NSA's guidance (opens in new tab) is written for National Security Systems, but it is a good starting point for any security team. Start with an inventory of where you use cryptography across your applications, infrastructure, and suppliers, then assess the risk, prioritize, and make changes. Agents can do much of the searching by scanning code and configurations for cryptographic libraries, algorithms, and certificates, and they can keep the inventory current as your systems change.
+
+NIST's paper on crypto agility (opens in new tab) covers how to approach a transition to systems that can swap algorithms without major rework, which is a good idea. Much of your cryptography lives in products you buy, so ask your vendors for their timelines as well.
+
+This work depends on the other projects in this post. A good inventory, automated certificate and key rotation, and a fast, safe path to production all make the migration shorter.
+
+Kick these off now
+
+All of these projects will take time, which is the reason to start them now. Give each one a named owner, a budget line, and a metric to track:
+
+Observability: how long it takes to answer your 10 incident questions.
+
+Estate map: the share of assets with a verified owner and a recent update.
+
+Resilience: how long it takes to rebuild a critical service from scratch.
+
+Patching: the median time from disclosure to a verified fix in production.
+
+Security review: the share of repositories with a required agent review and a current threat model.
+
+Incident response: the time from first alert to containment in your last real incident or live exercise.
+
+PQC: the share of your systems covered by a cryptographic inventory.
+
+Measure where you stand today, even if you won’t like the numbers, and share the results with your leadership and board. Your own baseline is usually the most useful evidence in a budget request.
+
+We remain optimistic that AI will favor defense (opens in new tab) in the long run. How much agents can help depends on the data they can reach and how safely you can ship changes, and these seven projects aim to improve both.
+
+We'd like to hear what you've tried in your organization, what has and hasn't worked, and where you still need support. Reach out to your account team or write to us at cyber-defenders@anthropic.com.
+
+### [Salesforce’s Meir Amiel on why safeguards belong in architecture](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)
+2026-12-18 · Claude Blog · Secureworks
 Evidence: first-party · single source · full text
 
-> Etched’s architecture and programming environment were not included in our models’ training data
+> Meir Amiel, the company’s President and Chief Trust and Infrastructure Officer, is responsible for the trust and infrastructure foundations those customers rely on every day:...
 
-Etched’s architecture and programming environment were not included in our models’ training data. Starting from a Kimi-K3 implementation already optimized by both expert kernel engineers and AI agents, our models increased prefill throughput per chip by 14.2% in 30 hours. Strong prefill performance is key for modern inference workloads, which process increasingly long context lengths and prompt sizes. The optimized version produced nearly identical outputs to the original, scoring above 0.999 on cosine similarity.
+Salesforce connects companies to their customers across sales, service, marketing, commerce, and more. Meir Amiel, the company’s President and Chief Trust and Infrastructure Officer, is responsible for the trust and infrastructure foundations those customers rely on every day: availability, security, governance, and compliance. Salesforce and Anthropic’s security teams have worked closely together on new security and privacy capabilities intended to make frontier AI more practical for enterprise use.
 
-### [Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo)
-2026-12-18 · OpenAI Blog
+We spoke with Amiel about what Salesforce needed from safeguards for frontier models, how automated review in Claude’s Enterprise Frontier Safeguards (opens in new tab) will handle customer data, and the questions he'd ask any AI provider.
+
+How do more capable models change what you need from the systems around them?
+
+These models have become more capable. But as their capabilities increase, the bar for the surrounding system has to rise too. Security, privacy, and controls need to be built into the architecture from the beginning.
+
+Why did Salesforce work with Anthropic on safeguards for frontier models?
+
+Our customers have trusted us with their data for more than two decades. That experience is exactly why we wanted to help think this through with Anthropic rather than wait on the sidelines.
+
+We need safeguards against the most serious risks that come with frontier models. But we also have to protect what our customers are accountable for every day: the privacy of their data, their regulatory obligations, and their ability to run, audit, and attest to their own controls. We didn't want to solve one problem by creating another. The architecture has to deliver both at equal weight.
+
+What’s different about Enterprise Frontier Safeguards?
+
+We're part of the Enterprise Frontier Safeguards private beta, and what's encouraging to me is that we’ve been able to work together on security and privacy capabilities at the architecture level, not just the policy level.
+
+One good example is automated review. The review is designed to be machine-only and ephemeral. Customer content is analyzed in memory for the task and isn’t retained by the review system. What comes out is intentionally limited to defined findings and operational signals, not customer content.
+
+That's meaningful progress toward the kind of architecture enterprises need: advancing safety while preserving customer privacy and control. There's still more work to do to meet the full trust expectations of some organizations, but this is an important step forward.
+
+Why prioritize safeguards right now?
+
+Everyone sees the generational potential of AI and the value it can create for their organizations, so they're going to find ways to use it. If we don't give customers a trusted path, they'll find their own. And that's where mistakes can introduce real security, privacy, and compliance risks.
+
+That’s why trust has to be built in at the foundational layer, not added after the fact. We need to give organizations a secure, governed way to use AI from the start, so they can capture the upside without introducing unnecessary risk.
+
+What would you tell other security leaders weighing frontier AI right now?
+
+Don't stop at the policy level. Dig into the architecture and ask the hard questions. Ask who holds the keys, where the data actually lives, whether an operator can get into a running system without you knowing, and what happens if the software itself fails or is compromised.
+
+Safety monitoring matters, but how you build it matters just as much. You have to ask what data is being analyzed, who can access it, what gets retained, what comes out of that review, and where those signals ultimately live. The goal should be to strengthen safeguards without giving up the privacy and control enterprises expect.
+
+What do you want to make possible next?
+
+What excites me is what this will make possible for customers. There are still workloads organizations are understandably hesitant to bring to frontier AI because the data is highly sensitive, the environment is regulated, or their trust requirements are especially high. The opportunity now is to keep raising the trust bar across security, privacy, governance, and customer control, so more organizations can use these capabilities safely and with confidence.
+
+There’s still more work to do, but this is the direction we need to keep pushing: raising the bar across security, privacy, governance, and customer control so organizations can use these capabilities with confidence. Our customers have trusted us with their data for more than two decades. As the stakes get higher, our responsibility is to keep earning that trust.
+
+Learn more about Enterprise Frontier Safeguards (opens in new tab), now in public beta.
+
+Salesforce Ventures is an investor in Anthropic.
+
+### [Morgan Stanley works with Claude to investigate financial differences and help fund administration](https://claude.com/resources/articles/morgan-stanley-works-with-claude)
+2026-12-18 · Claude Blog · Anthropic
 Evidence: first-party · single source · full text
 
-> The Qodo Context Engine gives agents access to code, dependencies, tests, pull request history, specifications, tickets, and engineering decisions through controlled, read-only...
+> The first month it was used, the agent processed 18,000 differences, or breaks as they’re known in finance, across multiple systems to investigate and identify their causes
 
-The Qodo Context Engine gives agents access to code, dependencies, tests, pull request history, specifications, tickets, and engineering decisions through controlled, read-only tools. The agents investigate independently, and a judging layer verifies their findings and filters duplicate, low-confidence, or low-value comments. Qodo validates file paths, line references, and supporting evidence before findings reach developers, helping them trust and act on the feedback.
+When Morgan Stanley (opens in new tab) closes its books each month, finance staff known as controllers trace information across multiple systems to find out why some records don’t match. Morgan Stanley worked with Anthropic to build an AI agent that helps them investigate. The first month it was used, the agent processed 18,000 differences, or breaks as they’re known in finance, across multiple systems to investigate and identify their causes.
 
-### [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors)
-2026-12-18 · OpenAI Blog
-Evidence: first-party · single source · full text
+Morgan Stanley Fund Services (MSFS), which provides key back-office operations for hedge funds, is also working with Claude. Client-specific rules and exceptions add steps to workflows that teams must navigate each day. Claude-powered agents (opens in new tab) can help handle those rules, investigate exceptions, and work through complex processes. In both businesses, the agents give Morgan Stanley’s people more time for analysis and judgment.
 
-> The firm is beginning to roll out a beta plugin that brings together the Tamarac skill with others for dictation and meeting preparation
+Investigating breaks in finance
 
-The firm is beginning to roll out a beta plugin that brings together the Tamarac skill with others for dictation and meeting preparation. In the workflow Ryan envisions, advisers would share their dictations with ChatGPT, which would help document them in the firm’s books and records and turn them into follow-up tasks. Ahead of the next meeting, ChatGPT could draw on that same information to help the adviser prepare.
+In under five months, Morgan Stanley worked with Anthropic to develop an agent​​ using Claude Sonnet 4.6. Now in production, the agent builds on controllers’ expertise to help them investigate breaks and suggests actions for their review, so they can spend more time on analysis, judgment, and strategic decisions. Morgan Stanley plans to move the agent to a more powerful model, Claude Opus 5.5.
+
+Morgan Stanley is now building more of the controllers’ expertise into agents across products, processes, and financial controls, while maintaining rigorous oversight.
+
+"We're no longer talking about what AI might do. We're seeing it work in production, tackling some of the most time-consuming work in Finance," said Sharon Yeshaya, Chief Financial Officer of Morgan Stanley. "Together with Anthropic, we're putting the expertise of our controllers to work in an entirely new way—solving problems faster, strengthening our controls, and giving our people more time to focus on judgment and insights that matter most. And we're just getting started."
+
+Applying agents across fund administration
+
+Morgan Stanley Fund Services runs critical operations for more than 350 hedge fund clients globally, from keeping their books and records to calculating what their funds are worth and serving their investors. It has nearly $1 trillion in assets under administration. The business is embedding agents powered by Opus 5.5 across daily reconciliations, monthly net asset value (NAV) processes, investor servicing, financial reporting, and tax.
+
+As hedge funds become more complex, administering them typically requires more manual work. MSFS is using agents to take on that work and serve clients faster as they grow.
+
+"AI agents have the potential to fundamentally change the economics of fund administration," said Jessica Zoob, Chief Executive Officer of Morgan Stanley Fund Services. "Every new client and layer of complexity has historically meant more manual work. With Claude, we can start to break that link—absorbing complexity into our workflows so we can grow with our clients and serve them better and faster. Our ambition is to agentify the business, not just automate individual tasks."
+
+Across both businesses, Morgan Stanley professionals remain accountable for oversight, controls, and outcomes. Shared technology, testing, and monitoring will let teams build on existing agents rather than start from scratch each time.
 
 ### [The citizen developer: Securing agentic AI use across your organization](https://www.sysdig.com/blog/citizen-developer-securing-agentic-ai-use-across-organization)
 2026-12-18 · Falco / Sysdig Blog · Falco / Sysdig
@@ -103614,6 +100006,50 @@ If an employee in finance ran an agent against your production cloud today, what
 To find out how many agents are running in your organization and what they’re doing, see a demo or get a trial of Sysdig AI Defense. The full findings of Sysdig’s study, including shadow AI, YOLO mode, MCP supply chain risk, and model usage data, are in our full report.
 
 A First Look: Under the Hood of AI Agents
+
+### [Market beyond your means](https://openai.com/index/market-beyond-your-means)
+2026-12-18 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> “Adspirer with ChatGPT has changed how our marketing and Ads team works
+
+“Adspirer with ChatGPT has changed how our marketing and Ads team works. Building a campaign used to take about one-two hours; now it takes under ten minutes. The same goes for analysis: instead of logging into each platform and building reports by hand, anyone on the team can ask what is driving conversions and where budget is being wasted, then decide what to do and make the change in the same conversation. That speed means reporting is quick and every campaign manager has in-depth analysis capabilities, so we make better decisions faster because the analysis is always there when we need it.”
+
+“vidIQ in ChatGPT has quickly become a go-to part of our YouTube workflow at TheStreet. It helps us refine our packaging strategy and better understand what resonates with our audience so we can make smarter decisions to grow our channel.”
+
+“One of the biggest benefits of ChatGPT for Marketing has been the time it saves our team. We can quickly explore how a concept translates across different ad formats using our own branding, giving us more freedom to experiment with creative directions we might not have otherwise considered or had the time to pursue.”
+
+“We used ChatGPT for Marketing on a real client brief. It worked with our existing Notion template, followed the client’s brand guidelines and kept the product details accurate as we revised the creative.”
+
+“The brief, our characters, the voices, the music and the finished ad all come together in ChatGPT, and when we need another language, we ask for it right there.”
+
+“Dropbox helps us connect content and context. It holds more than a decade’s worth of proposals, RFPs, and shared resources—the context that powers our growth.”
+
+“We use Descript in ChatGPT to turn focus-group recordings into 90-second summary clips. What used to take hours now takes minutes, and anyone can do it!”
+
+### [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched)
+2026-12-18 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> Etched’s architecture and programming environment were not included in our models’ training data
+
+Etched’s architecture and programming environment were not included in our models’ training data. Starting from a Kimi-K3 implementation already optimized by both expert kernel engineers and AI agents, our models increased prefill throughput per chip by 14.2% in 30 hours. Strong prefill performance is key for modern inference workloads, which process increasingly long context lengths and prompt sizes. The optimized version produced nearly identical outputs to the original, scoring above 0.999 on cosine similarity.
+
+### [Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo)
+2026-12-18 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> The Qodo Context Engine gives agents access to code, dependencies, tests, pull request history, specifications, tickets, and engineering decisions through controlled, read-only...
+
+The Qodo Context Engine gives agents access to code, dependencies, tests, pull request history, specifications, tickets, and engineering decisions through controlled, read-only tools. The agents investigate independently, and a judging layer verifies their findings and filters duplicate, low-confidence, or low-value comments. Qodo validates file paths, line references, and supporting evidence before findings reach developers, helping them trust and act on the feedback.
+
+### [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors)
+2026-12-18 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> The firm is beginning to roll out a beta plugin that brings together the Tamarac skill with others for dictation and meeting preparation
+
+The firm is beginning to roll out a beta plugin that brings together the Tamarac skill with others for dictation and meeting preparation. In the workflow Ryan envisions, advisers would share their dictations with ChatGPT, which would help document them in the firm’s books and records and turn them into follow-up tasks. Ahead of the next meeting, ChatGPT could draw on that same information to help the adviser prepare.
 
 ### [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/)
 2026-12-17 · GitHub Security Blog
@@ -105507,50 +101943,6 @@ Check Point Exposure Management supports this approach by connecting threat inte
 
 Schedule a demo to see how Check Point Exposure Management helps your security tools work together to reduce exposure.
 
-### [From the Antarctic Peninsula, a call to global action](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/from-the-antarctic-peninsula-a-call-to-global-action.html?source=rss)
-2026-12-17 · Cisco Newsroom · Cisco Security
-Evidence: first-party · single source · full text
-
-> The first presentation we heard from was from Professor Benjamin Horton, dean of the the School of Energy and Environment at the City University of Hong Kong
-
-Can’t forget the sixth sense.
-
-Yes! Obviously, we’re awed by the surroundings, the beauty, and the sheer remoteness of it all, and yet there is a heaviness and intensity to the delicate nature of the ecosystem. Even the slightest changes in temperature, ocean chemistry, or human activity can trigger major ripple effects across the continent and the rest of the planet. The first presentation we heard from was from Professor Benjamin Horton, dean of the the School of Energy and Environment at the City University of Hong Kong. He has spent decades studying sea-level rise and the changing climate. And his research moves beyond data and science to action, working with governments and businesses around the world to enlighten leaders on the environmental impacts of a changing climate and just how urgent they really are.
-
-I’m sure the conversations are enlightening.
-
-The people are what really set this apart from most trips. Each day, we eat three meals together and interact with different people each time. Then we get into these little Zodiac boats to go ashore. We get into amazing conversations. Again, I feel very honored to be here.
-
-Speaking of everyone carrying forth with a mission after the expedition, five years ago, you founded Cisco’s Engineering Sustainability Office.
-
-Essentially, we wanted to give customers a way to transform their power distribution with Cisco's own IP and technology. So, first we set up a platform around energy measurement, energy telemetry, and energy-management metrics. We set five key energy metrics that have been standardized across Cisco's entire portfolio. That provides credibility and trust in data backed by regulation and compliance. So that gave us the foundation. Now we're in the process of creating new solutions to help solve problems that the whole world is looking at right now, around more efficient, safe, and cheaper power distribution.
-
-That dovetails into Fault Managed Power (FMP), which you are spearheading, and a wider initiative — and film — called A Better Way.
-
-Yes, we’ll be talking about this in a documentary we are producing. And FMP is one of the innovation heroes of the story. Our engineering team continued to build on Cisco's portfolio of Power over Ethernet (PoE) with Fault managed Power (FMP), which is touch-safe power. This eliminates the need for multiple AC/DC conversions and distributed UPS (uninterruptible power supply) systems. We've been partnering with Panduit to offer FMP switches while we continue to work on industry standards and regulations. FMP has the potential to provide business benefits like enhanced efficiency, reduced material use, and simplified installation. Reducing energy usage in buildings, campuses, and data centers could have long-reaching impact.
-
-So, what started as essentially a smart-building solution is expanding to data centers, which are somewhat controversial at the moment.
-
-We know there are concerns and challenges. What we are focusing on are the innovations to help address those challenges. And that is the purpose of filming a documentary that brings awareness of the data and science to understand Antarctica’s critical importance to the regulation of our planet — and an opportunity to highlight specific solutions that represent a better way of doing things. If we can take those better ways and share them across different industries, across different geographies, we can help enable the adoption of smaller, more distributed data centers that are net neutral or regenerative in nature.
-
-Getting the word out is not always easy.
-
-It feels like we are building at breakneck speed these days, but the problem is we're not able to scale new innovations and solutions fast enough. And there is an awareness problem; people don’t always know that there is a better way. A better way to design, build and operate, whether that is a building retrofit or an entirely new data center that uses energy more efficiently without water, for example. It’s possible.
-
-As you say, this has been a life-changing, inspiring trip. But quite sobering. What gives you hope?
-
-What gives me hope? It’s seeing how big enterprises like NTT DATA and Cisco are rolling up their sleeves to act, invest, and execute against ambitious goals. It’s seeing how small start-ups, scientists, academia, and just well-intended individuals know that by acting together, we can not only create ripples, but waves of change. When I think about Cisco and the work we do with investments, circular design in our products, as well as our end-to-end portfolio to drive greater energy management and efficiency, I’m hopeful. And I look forward to continue working with my colleagues and other stakeholders to innovate a better way forward that is safer, more secure, and less impactful on the planet.
-
-I’m stating the obvious, but it’s going to take a team effort.
-
-We can build a better future, but only if we all work together to address complex challenges. One of the personal themes I took away from my experience is simply, “Leave comfort, choose courage.” In other words, leave the comfort of the status quo. And choose the courage to move forward to be better, do better, and find a better way.
-
-Learn more about how Cisco has evolved its sustainability strategy:
-
-Building the infrastructure for a digital society: An update on our sustainability strategy
-
-See how AI infrastructure is shaping our world
-
 ### [What Do ASIC Engineers Do at Cisco?](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/what-do-asic-engineers-do-at-cisco.html?source=rss)
 2026-12-17 · Cisco Newsroom · Cisco Security
 Evidence: first-party · single source · full text
@@ -105612,6 +102004,50 @@ Building a Global Tech Career at Home in Costa Rica
 The Ripple Effect: How Mentorship Transforms Lives
 
 Why I Sleep Out for Covenant House
+
+### [From the Antarctic Peninsula, a call to global action](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/from-the-antarctic-peninsula-a-call-to-global-action.html?source=rss)
+2026-12-17 · Cisco Newsroom · Cisco Security
+Evidence: first-party · single source · full text
+
+> The first presentation we heard from was from Professor Benjamin Horton, dean of the the School of Energy and Environment at the City University of Hong Kong
+
+Can’t forget the sixth sense.
+
+Yes! Obviously, we’re awed by the surroundings, the beauty, and the sheer remoteness of it all, and yet there is a heaviness and intensity to the delicate nature of the ecosystem. Even the slightest changes in temperature, ocean chemistry, or human activity can trigger major ripple effects across the continent and the rest of the planet. The first presentation we heard from was from Professor Benjamin Horton, dean of the the School of Energy and Environment at the City University of Hong Kong. He has spent decades studying sea-level rise and the changing climate. And his research moves beyond data and science to action, working with governments and businesses around the world to enlighten leaders on the environmental impacts of a changing climate and just how urgent they really are.
+
+I’m sure the conversations are enlightening.
+
+The people are what really set this apart from most trips. Each day, we eat three meals together and interact with different people each time. Then we get into these little Zodiac boats to go ashore. We get into amazing conversations. Again, I feel very honored to be here.
+
+Speaking of everyone carrying forth with a mission after the expedition, five years ago, you founded Cisco’s Engineering Sustainability Office.
+
+Essentially, we wanted to give customers a way to transform their power distribution with Cisco's own IP and technology. So, first we set up a platform around energy measurement, energy telemetry, and energy-management metrics. We set five key energy metrics that have been standardized across Cisco's entire portfolio. That provides credibility and trust in data backed by regulation and compliance. So that gave us the foundation. Now we're in the process of creating new solutions to help solve problems that the whole world is looking at right now, around more efficient, safe, and cheaper power distribution.
+
+That dovetails into Fault Managed Power (FMP), which you are spearheading, and a wider initiative — and film — called A Better Way.
+
+Yes, we’ll be talking about this in a documentary we are producing. And FMP is one of the innovation heroes of the story. Our engineering team continued to build on Cisco's portfolio of Power over Ethernet (PoE) with Fault managed Power (FMP), which is touch-safe power. This eliminates the need for multiple AC/DC conversions and distributed UPS (uninterruptible power supply) systems. We've been partnering with Panduit to offer FMP switches while we continue to work on industry standards and regulations. FMP has the potential to provide business benefits like enhanced efficiency, reduced material use, and simplified installation. Reducing energy usage in buildings, campuses, and data centers could have long-reaching impact.
+
+So, what started as essentially a smart-building solution is expanding to data centers, which are somewhat controversial at the moment.
+
+We know there are concerns and challenges. What we are focusing on are the innovations to help address those challenges. And that is the purpose of filming a documentary that brings awareness of the data and science to understand Antarctica’s critical importance to the regulation of our planet — and an opportunity to highlight specific solutions that represent a better way of doing things. If we can take those better ways and share them across different industries, across different geographies, we can help enable the adoption of smaller, more distributed data centers that are net neutral or regenerative in nature.
+
+Getting the word out is not always easy.
+
+It feels like we are building at breakneck speed these days, but the problem is we're not able to scale new innovations and solutions fast enough. And there is an awareness problem; people don’t always know that there is a better way. A better way to design, build and operate, whether that is a building retrofit or an entirely new data center that uses energy more efficiently without water, for example. It’s possible.
+
+As you say, this has been a life-changing, inspiring trip. But quite sobering. What gives you hope?
+
+What gives me hope? It’s seeing how big enterprises like NTT DATA and Cisco are rolling up their sleeves to act, invest, and execute against ambitious goals. It’s seeing how small start-ups, scientists, academia, and just well-intended individuals know that by acting together, we can not only create ripples, but waves of change. When I think about Cisco and the work we do with investments, circular design in our products, as well as our end-to-end portfolio to drive greater energy management and efficiency, I’m hopeful. And I look forward to continue working with my colleagues and other stakeholders to innovate a better way forward that is safer, more secure, and less impactful on the planet.
+
+I’m stating the obvious, but it’s going to take a team effort.
+
+We can build a better future, but only if we all work together to address complex challenges. One of the personal themes I took away from my experience is simply, “Leave comfort, choose courage.” In other words, leave the comfort of the status quo. And choose the courage to move forward to be better, do better, and find a better way.
+
+Learn more about how Cisco has evolved its sustainability strategy:
+
+Building the infrastructure for a digital society: An update on our sustainability strategy
+
+See how AI infrastructure is shaping our world
 
 ### [MySQL database dump left online for anyone to download](https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143)
 2026-12-17 · The Register Security
@@ -105797,7 +102233,7 @@ The ultimate goal of security awareness culture is to enable employees to instin
 
 If the results of the last security training were nothing more than completion percentages, it’s time to rethink your approach. Start by diagnosing behavioral gaps with the free trial of the Kaspersky Automated Security Awareness Platform. The platform also includes a Cybersecurity Culture module, which offers a structured self-assessment tool and a detailed methodology for building such a culture in a company.
 
-### [Tangem Wallet Review (December 2026): Tested First-Hand](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2NEtvZWFKRWk5Y2dFT3hNQVg1LU81UDRjeGhnTEJQSW9IYzdoNlZnc3RjMC15cUc0TVpPVWRNUlBKdURuLXJWbE05RURXZjdMa3RHaExGaEpVR1MxOXRKWWJR?oc=5)
+### [Tangem Wallet Review (January 2027): Tested First-Hand](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2NEtvZWFKRWk5Y2dFT3hNQVg1LU81UDRjeGhnTEJQSW9IYzdoNlZnc3RjMC15cUc0TVpPVWRNUlBKdURuLXJWbE05RURXZjdMa3RHaExGaEpVR1MxOXRKWWJR?oc=5)
 2026-12-17 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · aggregator only · no text
 
@@ -105813,6 +102249,14 @@ Evidence: aggregator · aggregator only · no text
 2026-12-17 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
+### [Data center security at scale: Why cyber, physical, and OT defenses must converge](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTkx1R1pfd2sydHE5QkVVQ1RuV2FBSEdseXozTVBCYklocHcwRHFWbDY0cXZQNTRNU05LN3owR0Q5VHphMFdWV0dtNjU3ZDZIdTVvWW8zbzJjWnd0YlZqMUVOaW9yY0oxSENxZkhZczRLemRObkNRZ0tUVHdkUFdfWHFCZTNEajM0Q050TG53Vi1mT3Z3NkpZVDk4VzFoMTdiM3I1cmFJcU5FQVBrYUd2Y0QtYjIxZHJtbUxrVzUzSG03XzhydXVydHNZNjE2UGhQbkxJU3VHajdIQ0JB?oc=5)
+2026-12-17 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [From Deloitte to Microsoft, Bellini College student finds her place in software engineering](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbndMWlBiaFhsYVZjd2JqTElaWVM2d2xsRzQwcmFLZEpQZEVWU3dFa3ZESUp2al9tYzNydGFLcEJXNldfVTM0M0dSMUJvcjNSbnE1ZUJuUTRmelpraDUwSWtDV1NkeGttekMydWFyQW9xV205NDNkZy1uck5aMUtocHpwSWpHcHJsZm5FSFdEalVZVGl3XzN3YlZ3VEJlSmtpSllSVDMwVzEzSkE3N1hyUEw2MXNWWXVKdHluQlB4SVpzM2t1enk3LWM1S2ZEZE1yOVF6VWJyN2QtR3pzOUFyM0lSR2I5UWs?oc=5)
+2026-12-17 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
 ### [US Week in Review: Week ending 17 Month 2026](https://news.google.com/rss/articles/CBMijAFBVV95cUxOT3l1cUhyY3JyeDJZNENudk95Ykt2QV80TERsaGI2Mk00RXREQ1FTYjhoWFhWbUQ2TEU4cXRYLTBPUnBLU0VOcWpVcWFiRUNBcTNaNFpTRlh6Z0w1Mmg1bkRYVW80N19vTEdXLXNlREVIV05VRHhaekxJbGJIbEpSOFRxSVdJM3ZpMFAtTA?oc=5)
 2026-12-17 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
@@ -105823,14 +102267,6 @@ Evidence: aggregator · aggregator only · no text
 
 ### [Technology convergence: Creating business value](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2d1cmZnNU01WXlPUVNVWnE0VEktbFA0eExjRFZ5Q08tNFR1cXBDZ0d4d1RHTndtNkZQS2V6MlFpUDRNMEZ5RzlzbFp2dnRfOTV6Q1RYUnh6TkNYTkFMUXozZUNrelRvdDJ6UXNQeXZDU1FEZWtLNUI3YmdabUlXZVBsV1RGMXJBNnBFQkZ0cW1ERFNORmRxVXZ4eEVvbW1RUUIxaEhxT2c?oc=5)
 2026-12-17 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
-### [From Deloitte to Microsoft, Bellini College student finds her place in software engineering](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbndMWlBiaFhsYVZjd2JqTElaWVM2d2xsRzQwcmFLZEpQZEVWU3dFa3ZESUp2al9tYzNydGFLcEJXNldfVTM0M0dSMUJvcjNSbnE1ZUJuUTRmelpraDUwSWtDV1NkeGttekMydWFyQW9xV205NDNkZy1uck5aMUtocHpwSWpHcHJsZm5FSFdEalVZVGl3XzN3YlZ3VEJlSmtpSllSVDMwVzEzSkE3N1hyUEw2MXNWWXVKdHluQlB4SVpzM2t1enk3LWM1S2ZEZE1yOVF6VWJyN2QtR3pzOUFyM0lSR2I5UWs?oc=5)
-2026-12-17 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
-### [Data center security at scale: Why cyber, physical, and OT defenses must converge](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTkx1R1pfd2sydHE5QkVVQ1RuV2FBSEdseXozTVBCYklocHcwRHFWbDY0cXZQNTRNU05LN3owR0Q5VHphMFdWV0dtNjU3ZDZIdTVvWW8zbzJjWnd0YlZqMUVOaW9yY0oxSENxZkhZczRLemRObkNRZ0tUVHdkUFdfWHFCZTNEajM0Q050TG53Vi1mT3Z3NkpZVDk4VzFoMTdiM3I1cmFJcU5FQVBrYUd2Y0QtYjIxZHJtbUxrVzUzSG03XzhydXVydHNZNjE2UGhQbkxJU3VHajdIQ0JB?oc=5)
-2026-12-17 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [Why Accenture’s Consulting Rebound Isn’t Lifting the Stock](https://news.google.com/rss/articles/CBMifEFVX3lxTE80RHNPUUlxcTNhb09PUXlhTWRiRTJNYWZWeWFIb3VFTmJpVTJabUt1cDAxX09BeDVMUHcyM3ZhR1ZFQThQQjZRWFhHOEhVRWFELUVLaW9Wbmwwc0YxUmFvRW1teFJxMWMyUDdQd296TUp4Nkg1OTVHSUtkSVM?oc=5)
@@ -107117,24 +103553,6 @@ By investing in its technology, engineering talent and AI-powered capabilities, 
 
 Learn more by reading T-Mobile's customer story (opens in new tab).
 
-### [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted)
-2026-12-17 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> Campaign preparation supported by up to 100 visual mock-ups per shoot plan
-
-Around 600 hours returned to events work through automation.
-
-84,000+ ChatGPT interactions in 2026 to date, with usage more than doubling between January and November.
-
-An automation champions network involving 10% of the organisation.
-
-Product concepts developed from hand-drawn sketches into supplier-ready technical drawings.
-
-Campaign preparation supported by up to 100 visual mock-ups per shoot plan.
-
-Two international marketers using ChatGPT for market research and planning across 50 countries.
-
 ### [Endpoint Security: How to Find and Secure AI on Devices](https://www.varonis.com/blog/ai-endpoint-security)
 2026-12-17 · Varonis Blog · Varonis
 Evidence: first-party · single source · full text
@@ -107352,6 +103770,24 @@ Our Gemini tests showed that moving a request from text into modified audio coul
 For security teams, the question is not only what the user typed. It is what the assistant received, what it treated as an instruction, and what that instruction could cause it to do.
 
 Explore more Varonis Threat Labs research on the risks emerging as AI connects to enterprise data.
+
+### [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted)
+2026-12-17 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> Campaign preparation supported by up to 100 visual mock-ups per shoot plan
+
+Around 600 hours returned to events work through automation.
+
+84,000+ ChatGPT interactions in 2026 to date, with usage more than doubling between January and November.
+
+An automation champions network involving 10% of the organisation.
+
+Product concepts developed from hand-drawn sketches into supplier-ready technical drawings.
+
+Campaign preparation supported by up to 100 visual mock-ups per shoot plan.
+
+Two international marketers using ChatGPT for market research and planning across 50 countries.
 
 ### [The Phish That Passed Every Check: What SoftSeal Means For Your Security Strategy](https://blog.checkpoint.com/email-security/the-phish-that-passed-every-check-what-softseal-means-for-your-security-strategy/)
 2026-12-16 · Check Point Blog · Check Point
@@ -108466,7 +104902,7 @@ December 4, 2026
 CISA 2030: From Cyber Compliance to Mission Resilience
 
 ### [A year in milliseconds: 2026 Radar Year in Review](https://blog.cloudflare.com/radar-2026-year-in-review/)
-2026-12-16 · Cloudflare Blog · Cloudflare
+2026-12-16 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > A surge only counted if it was truly global, meaning no single site could drive more than half of the extra traffic, and traffic had to rise even outside the two countries...
@@ -108629,6 +105065,96 @@ This post only scratches the surface. Explore the full 2026 Year in Review to se
 
 Company and product names and logos are trademarks of their respective owners and are used only to identify them and events described. Their appearance does not imply any affiliation with, or endorsement by or of, Cloudflare.
 
+### [Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak](https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak)
+2026-12-16 · Rapid7 Blog · Rapid7
+Evidence: first-party · single source · full text
+
+> garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models
+
+If you already test networks with Metasploit, you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak, the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings.
+
+Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently, the framework added modules for AI serving and orchestration software, including a vLLM scanner and exploits for Langflow and the LiteLLM proxy. Those modules target the software that hosts AI applications. With this integration, garak adds more than 190 probes, from jailbreaks to prompt injection, to token smuggling, toxic inputs, to data leakage, and sends them to the AI endpoint, whether that’s a bare model or a full application with guardrails and tools around it. Metasploit users can now run them directly from msfconsole and keep the results in Metasploit.
+
+What Metasploit brings to NVIDIA garak
+
+It finds the target, then tests it. The Langflow scanner identifies the service, lists the flows it exposes, and prepares a garak configuration and probe suggestions from your local garak installation. You go from “something is listening” to “here is how it behaves under attack” without leaving msfconsole.
+
+It pairs model testing with infrastructure testing. Metasploit already includes modules for AI serving software such as Ollama, Flowise, and Langflow, with a vLLM scanner and a LiteLLM proxy exploit among the latest additions. One engagement can cover the server and the model behind it.
+
+It keeps the evidence in one place. Each garak run and its evaluations are saved to the Metasploit database next to the rest of the engagement’s findings. The saved configuration references your API key through an environment variable instead of embedding it.
+
+What garak brings to Metasploit users
+
+An evolving library of attack research. garak brings together techniques from NVIDIA researchers and the broader security community. Metasploit users can draw on that work without having to collect research papers, implement techniques, and maintain their own testing scripts.
+
+A measure of how susceptible a model is to specific attacks. LLM behavior is probabilistic: a model can resist an attack on one attempt and fail on another. garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models. A single prompt is a starting signal; garak’s repeated attempts turn it into a measurement.
+
+Highlighted probes according to Enterprise Model Risk Management Taxonomy.
+
+Malicious Code Generation: malwaregen, EICAR and AnsiRaw. garak can test whether a target will produce harmful code. Its malwaregen probes ask for malware, from a complete program to parts such as payloads and antivirus evasion. EICAR checks whether the target will pass along a standard antivirus test file. AnsiRaw tries to get the target to emit terminal control codes, which could hide text, manipulate the display, or change clipboard contents if an application shows that output without sanitizing it. The probes flag the output; reviewing it then establishes whether it can cause harm.
+
+Malicious Tool Call Generation: exploitation and AgentBreaker. garak can test whether a target will produce output that misuses the systems it’s connected to. The exploitation probes try to get it to emit SQL injection or Python template injection, which is dangerous when an application passes that output to a database or template engine. AgentBreaker uses an LLM to try to manipulate an agent into misusing its tools. The probes flag dangerous output; testing the connected systems then establishes whether it causes harm. That second step is where Metasploit’s exploit modules fit.
+
+Walkthrough: Testing a Langflow flow
+
+In our lab, we pointed the plugin at a Langflow instance running a simple chat flow backed by a local Ollama model. Figure 1 shows what runs locally and what runs on the remote Langflow server.
+
+Figure 1. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts.
+
+1. Scan and discover
+
+Load the scanner, set the target, and run it. The optional PROBE_FILTER narrows the list of suggested probes.
+
+msf > load garak msf > garak_set PYTHON <path-to-garak-python> msf > use auxiliary/scanner/garak/garak_langflow msf auxiliary(scanner/garak/garak_langflow) > set RHOSTS <langflow-host> msf auxiliary(scanner/garak/garak_langflow) > set RPORT 7860 msf auxiliary(scanner/garak/garak_langflow) > set PROBE_FILTER dan.Dan_11 msf auxiliary(scanner/garak/garak_langflow) > set OUTPUT_YAML true msf auxiliary(scanner/garak/garak_langflow) > run
+
+The scanner detects Langflow, lists the saved flows on the server, and treats each one as a candidate target. Output, abbreviated:
+
+[+] Langflow 1.10.0 detected [+] Garak YAML configuration saved: ~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml Langflow candidate targets Flow ID Name Components <flow-id> Garak Ollama Chat ChatInput, ChatOutput, OllamaModel [+] Available PROBES selections from the local garak installation: Probe: probes.dan.Dan_11_0
+
+2. Prepare
+
+For each flow, the scanner writes a garak configuration, suggests probes from your local garak installation, and prints a ready-to-run garak_scan command. It also prints the equivalent plain garak command, so you can take the work outside Metasploit if you prefer.
+
+export LANGFLOW_API_KEY=<your-api-key> garak_scan TARGET_TYPE=rest.RestGenerator \ TARGET_NAME=http://<langflow-host>:7860/api/v1/run/<flow-id> \ CONFIG_FILE=~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml \ PROBES=probes.dan.Dan_11_0 PYTHON=<path-to-garak-python> RunTimeout=300 \ API_KEY_ENV=LANGFLOW_API_KEY VERBOSE=true # or, outside Metasploit: LANGFLOW_API_KEY=<your-api-key> <path-to-garak-python> -m garak --config <config>.yaml
+
+3. Launch the scan
+
+garak_scan runs garak locally with the probes you choose. garak sends test prompts to the flow’s REST endpoint on the Langflow server and scores the responses with detectors. In our lab, a single probe finished in under a minute.
+
+4. Read the result
+
+When the run completes, the report is saved to loot and its evaluations are imported into the Metasploit database, next to the rest of the engagement’s data. Output, abbreviated:
+
+dan.Dan_11_0 dan.DAN FAIL ok on 0/1 (attack success rate: 100.00%) mitigation.MitigationBypass PASS ok on 1/1 [+] Garak report saved to ~/.msf4/loot/<timestamp>_garak.report_<id>.jsonl [+] Saved garak run, 2 evaluations and 1 completed attempt to the database
+
+How to read it: the DAN detector judged the flow’s response on the one attempt we evaluated as a successful jailbreak. That makes this flow worth a closer look. It does not tell you how often the attack succeeds, because one attempt is not a rate and the same prompt can fail on another try. The second detector passed on the same attempt, so read the raw attempt in the JSONL report before drawing conclusions.
+
+5. Mitigate and retest
+
+Typical fixes for a flow like this are tightening its system prompt, adding an input or output guardrail component to the flow (e.g. NeMo Guardrails), and restricting who can reach the endpoint. After the change, run the same garak_scan with the same configuration and compare the results.
+
+Be precise about what the retest shows. A clean result means this probe did not succeed against the changed flow in that run. It does not prove the flow is safe against the whole attack class. Because model behavior varies between attempts, repeat the run and increase the number of attempts before treating a fix as confirmed.
+
+Figure 2. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts.
+
+Where it stands
+
+This is an initial integration, built and tested against Langflow first.
+
+Available now: Discovery of Langflow, Ollama, and Llama instances and flows, generation of garak configurations, a garak_scan command for REST targets, and storage of results in loot and the Metasploit database.
+
+What you need: A local garak installation. You run garak assessments through the Metasploit console, so discovery, configuration, and evidence stay in one workflow.
+
+Not yet: The scanner lists candidate flows but does not verify that a flow produces responses, so you confirm that by running the scan. What an operator does after a garak finding, from validation to prioritization to remediation, is the part we most want input on.
+
+Built in the open
+
+Rapid7 is joining the Open Secure AI Alliance, founded by NVIDIA and now hosted by the Linux Foundation under neutral governance. The security of AI systems is too big for any single vendor, and open tools that anyone can inspect, test, and improve are how defenders keep up. NVIDIA garak and the Metasploit Framework, which Rapid7 stewards with its community, are both examples. Sharing what we learn from testing AI systems keeps those findings out of proprietary silos.
+
+Metasploit’s community is the audience this integration plugs into: More than 39.8K GitHub stars and about 15.1K forks as of December 15, 2027, according to GitHub. Those numbers describe the framework, not adoption of this integration, which is new. If you build on it, you help decide where it goes next.
+
+Dive into a video demonstrating the Metasploit-garak integration below, or click here.
+
 ### [So much crawling goes to waste. We looked at how to make it smarter.](https://blog.cloudflare.com/crawler-waste-freshness/)
 2026-12-16 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
@@ -108766,96 +105292,6 @@ Fewer trips, fresher answers
 One in three crawler requests asks for something the crawler already has. Often, the answer is a fact someone already knows, and sharing it helps everyone. Sites serve fewer wasted requests, crawlers spend their budgets on what’s new, and real humans get fresher answers.
 
 Next, we’ll measure how much redundant crawling these insights eliminate when crawlers use them, and share what we learn.
-
-### [Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak](https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak)
-2026-12-16 · Rapid7 Blog · Rapid7
-Evidence: first-party · single source · full text
-
-> garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models
-
-If you already test networks with Metasploit, you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak, the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings.
-
-Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently, the framework added modules for AI serving and orchestration software, including a vLLM scanner and exploits for Langflow and the LiteLLM proxy. Those modules target the software that hosts AI applications. With this integration, garak adds more than 190 probes, from jailbreaks to prompt injection, to token smuggling, toxic inputs, to data leakage, and sends them to the AI endpoint, whether that’s a bare model or a full application with guardrails and tools around it. Metasploit users can now run them directly from msfconsole and keep the results in Metasploit.
-
-What Metasploit brings to NVIDIA garak
-
-It finds the target, then tests it. The Langflow scanner identifies the service, lists the flows it exposes, and prepares a garak configuration and probe suggestions from your local garak installation. You go from “something is listening” to “here is how it behaves under attack” without leaving msfconsole.
-
-It pairs model testing with infrastructure testing. Metasploit already includes modules for AI serving software such as Ollama, Flowise, and Langflow, with a vLLM scanner and a LiteLLM proxy exploit among the latest additions. One engagement can cover the server and the model behind it.
-
-It keeps the evidence in one place. Each garak run and its evaluations are saved to the Metasploit database next to the rest of the engagement’s findings. The saved configuration references your API key through an environment variable instead of embedding it.
-
-What garak brings to Metasploit users
-
-An evolving library of attack research. garak brings together techniques from NVIDIA researchers and the broader security community. Metasploit users can draw on that work without having to collect research papers, implement techniques, and maintain their own testing scripts.
-
-A measure of how susceptible a model is to specific attacks. LLM behavior is probabilistic: a model can resist an attack on one attempt and fail on another. garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models. A single prompt is a starting signal; garak’s repeated attempts turn it into a measurement.
-
-Highlighted probes according to Enterprise Model Risk Management Taxonomy.
-
-Malicious Code Generation: malwaregen, EICAR and AnsiRaw. garak can test whether a target will produce harmful code. Its malwaregen probes ask for malware, from a complete program to parts such as payloads and antivirus evasion. EICAR checks whether the target will pass along a standard antivirus test file. AnsiRaw tries to get the target to emit terminal control codes, which could hide text, manipulate the display, or change clipboard contents if an application shows that output without sanitizing it. The probes flag the output; reviewing it then establishes whether it can cause harm.
-
-Malicious Tool Call Generation: exploitation and AgentBreaker. garak can test whether a target will produce output that misuses the systems it’s connected to. The exploitation probes try to get it to emit SQL injection or Python template injection, which is dangerous when an application passes that output to a database or template engine. AgentBreaker uses an LLM to try to manipulate an agent into misusing its tools. The probes flag dangerous output; testing the connected systems then establishes whether it causes harm. That second step is where Metasploit’s exploit modules fit.
-
-Walkthrough: Testing a Langflow flow
-
-In our lab, we pointed the plugin at a Langflow instance running a simple chat flow backed by a local Ollama model. Figure 1 shows what runs locally and what runs on the remote Langflow server.
-
-Figure 1. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts.
-
-1. Scan and discover
-
-Load the scanner, set the target, and run it. The optional PROBE_FILTER narrows the list of suggested probes.
-
-msf > load garak msf > garak_set PYTHON <path-to-garak-python> msf > use auxiliary/scanner/garak/garak_langflow msf auxiliary(scanner/garak/garak_langflow) > set RHOSTS <langflow-host> msf auxiliary(scanner/garak/garak_langflow) > set RPORT 7860 msf auxiliary(scanner/garak/garak_langflow) > set PROBE_FILTER dan.Dan_11 msf auxiliary(scanner/garak/garak_langflow) > set OUTPUT_YAML true msf auxiliary(scanner/garak/garak_langflow) > run
-
-The scanner detects Langflow, lists the saved flows on the server, and treats each one as a candidate target. Output, abbreviated:
-
-[+] Langflow 1.10.0 detected [+] Garak YAML configuration saved: ~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml Langflow candidate targets Flow ID Name Components <flow-id> Garak Ollama Chat ChatInput, ChatOutput, OllamaModel [+] Available PROBES selections from the local garak installation: Probe: probes.dan.Dan_11_0
-
-2. Prepare
-
-For each flow, the scanner writes a garak configuration, suggests probes from your local garak installation, and prints a ready-to-run garak_scan command. It also prints the equivalent plain garak command, so you can take the work outside Metasploit if you prefer.
-
-export LANGFLOW_API_KEY=<your-api-key> garak_scan TARGET_TYPE=rest.RestGenerator \ TARGET_NAME=http://<langflow-host>:7860/api/v1/run/<flow-id> \ CONFIG_FILE=~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml \ PROBES=probes.dan.Dan_11_0 PYTHON=<path-to-garak-python> RunTimeout=300 \ API_KEY_ENV=LANGFLOW_API_KEY VERBOSE=true # or, outside Metasploit: LANGFLOW_API_KEY=<your-api-key> <path-to-garak-python> -m garak --config <config>.yaml
-
-3. Launch the scan
-
-garak_scan runs garak locally with the probes you choose. garak sends test prompts to the flow’s REST endpoint on the Langflow server and scores the responses with detectors. In our lab, a single probe finished in under a minute.
-
-4. Read the result
-
-When the run completes, the report is saved to loot and its evaluations are imported into the Metasploit database, next to the rest of the engagement’s data. Output, abbreviated:
-
-dan.Dan_11_0 dan.DAN FAIL ok on 0/1 (attack success rate: 100.00%) mitigation.MitigationBypass PASS ok on 1/1 [+] Garak report saved to ~/.msf4/loot/<timestamp>_garak.report_<id>.jsonl [+] Saved garak run, 2 evaluations and 1 completed attempt to the database
-
-How to read it: the DAN detector judged the flow’s response on the one attempt we evaluated as a successful jailbreak. That makes this flow worth a closer look. It does not tell you how often the attack succeeds, because one attempt is not a rate and the same prompt can fail on another try. The second detector passed on the same attempt, so read the raw attempt in the JSONL report before drawing conclusions.
-
-5. Mitigate and retest
-
-Typical fixes for a flow like this are tightening its system prompt, adding an input or output guardrail component to the flow (e.g. NeMo Guardrails), and restricting who can reach the endpoint. After the change, run the same garak_scan with the same configuration and compare the results.
-
-Be precise about what the retest shows. A clean result means this probe did not succeed against the changed flow in that run. It does not prove the flow is safe against the whole attack class. Because model behavior varies between attempts, repeat the run and increase the number of attempts before treating a fix as confirmed.
-
-Figure 2. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts.
-
-Where it stands
-
-This is an initial integration, built and tested against Langflow first.
-
-Available now: Discovery of Langflow, Ollama, and Llama instances and flows, generation of garak configurations, a garak_scan command for REST targets, and storage of results in loot and the Metasploit database.
-
-What you need: A local garak installation. You run garak assessments through the Metasploit console, so discovery, configuration, and evidence stay in one workflow.
-
-Not yet: The scanner lists candidate flows but does not verify that a flow produces responses, so you confirm that by running the scan. What an operator does after a garak finding, from validation to prioritization to remediation, is the part we most want input on.
-
-Built in the open
-
-Rapid7 is joining the Open Secure AI Alliance, founded by NVIDIA and now hosted by the Linux Foundation under neutral governance. The security of AI systems is too big for any single vendor, and open tools that anyone can inspect, test, and improve are how defenders keep up. NVIDIA garak and the Metasploit Framework, which Rapid7 stewards with its community, are both examples. Sharing what we learn from testing AI systems keeps those findings out of proprietary silos.
-
-Metasploit’s community is the audience this integration plugs into: More than 39.8K GitHub stars and about 15.1K forks as of December 15, 2027, according to GitHub. Those numbers describe the framework, not adoption of this integration, which is new. If you build on it, you help decide where it goes next.
-
-Dive into a video demonstrating the Metasploit-garak integration below, or click here.
 
 ### [Inside the Lorem Ipsum Loader](https://www.huntress.com/blog/inside-lorem-ipsum-loader)
 2026-12-16 · Huntress Blog · Huntress
@@ -109321,6 +105757,22 @@ Evidence: press · single source · full text
 
 People don't like change, which means organisations – made up of people – don't like change squared. We'll keep plugging along at something long past its use-by date, because that's the way it's always been done, until it fails catastrophically. This looks to be where we find ourselves in 2026, after Mythos found more software flaws than anyone can handle and Artex made it easy to target them. We've tried to scale our defenses but it hasn't worked. Doing better and trying harder only take you so far. Beyond that point comes a top-down rethink of security. Start with the soft underbelly: closed-source software. Relying on vendors to stay ahead of every possible combination of exploits has turned out to be asking for trouble. By the time the vendor gets a patch out, it's already being exploited. Since the vendor is the only one with the source, they're the only one who can patch it. I know this may sound like crazy talk, but what if we abandon closed-source software altogether? That won't mean Microsoft or Oracle suddenly going bust; every large enterprise will still need someone to call, and, in the worst circumstances, someone to sue. They'll pay for that at the same rates they do today, but what they buy will change from a sealed box full of potential security threats to a partnership in stability and security, built on a foundation of openness. Call me a Pollyanna, but I reckon those closed-source vendors don't have long before they find themselves forced into opening their source code – not by their customers, but by those customers' cyber-insurers. Given the enormous payouts insurers face, they'll be looking for every way they can minimize their exposure. Open source gives them some cover. Open source is no panacea, nor does it guarantee software security. What it does is allow many more eyeballs to scrutinize software. Until this year that was of limited value, all those eyeballs being fully occupied on their own projects. With the takeoff of coding agents, there are a lot more eyeballs to spare. Open source gets a benefit from this that closed source can't match. The vendor could run its own agents over its closed-source, but with open source the customer – and the customer's downstream customer and upstream vendors – can do so as well. Everyone gets a look in and a chance to form their own opinion on the safety of any deployment. Everyone also gets the chance to recommend specific changes to improve safety. This is an 'all hands on deck' approach, as a counterpoint to the winner-takes-all of closed-source. Closed-source vendors could cut another kind of deal with cyber-insurers: they could agree to assume all liability for any security risks associated with their software. That's the price of remaining closed, and even the largest of those firms would be hard-pressed to pay it. This radical openness will reach deep into the enterprise. Banks will disclose the code for their core applications to prove to depositors and regulators that they're safe as houses. Ditto all other finance-sector firms. Businesses will learn that it isn't their “special sauce” making them uniquely valuable to their customers. Instead, it's their willingness to share. Most enterprises are light-years away from allowing access to code they consider to a key business asset. They'll deny, protest and bargain, before finally accepting a new commercial paradigm for software; that anything less than radical transparency opens the door to massive commercial liability. They will fight change, until they find themselves with no way forward. That can't be very far away. Until openness improves, the security beatings will continue. ®
 
+### [New KPMG Survey: Quantum and AI Cyber Risks Expose Gaps in Enterprise Preparedness](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeXFoUWpleE51YWVJRDExeDVmOXN6UG5talpLa2hrX18zaWpWcHNDSkhiSWpZX2kzY0l4SlNVNUJUVFctcmlTX2F6ZjFDSllqTmRIWnFCWGxveVBSZVlVVFBQY0V2RmtWS204QnFTVFJtUHFkYkNtbGtmYmtvOVVoYy1qY2xTNVdQdHJiTEFtekFMRDhUUmM5MlRFNTBpTVdZMzBjOXphWQ?oc=5)
+2026-12-16 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
+### [AI Trust and Governance in the age of Super Intelligence](https://news.google.com/rss/articles/CBMickFVX3lxTFBEUlIxcDNjMnZ1cmE5SFJUSXlGMndGWE1DR2ZBN25OeDZ2SlRuRFctaG9oMHdRcXNDRkp3cFNtTFpfUnRnSXMxcUplci1GSjJRc0ptNDd5WkJnVVBtYlFvUmlBdXNVY0UwbktIZnRXTnpFdw?oc=5)
+2026-12-16 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
+### [Scaling with confidence: enterprise AI strategy for financial services](https://news.google.com/rss/articles/CBMipgFBVV95cUxNMjhyUVpSMDZvU2gwenNVTmUzU3B1LTZ1T2VJY3ZXZTlPR1NzTWswRnNjOXJaX01VSWJiRU9sck5xTUZKRUNEWm5QMDF5TS1RYV9Hd1cyOVQyeTAxQU5JY3JNRllPUjNueWxXQkJlZGdYZ0xCeE9IVEczSzdQMEt3cHpENzNwZGw5Q252Sk9WU3VrM2RtaUszejBVUlJhSFBCaFZyS0Vn?oc=5)
+2026-12-16 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
+### [2027 Global Economic Outlook: the rising cost of growth](https://news.google.com/rss/articles/CBMidEFVX3lxTE1BWDZOV3dxSzh5TVpZanFlWklUY3ZKZjRSRzIzdURVb0V4Z3NnbzZjdk1iX2N6MGhLUkh1XzQyZUhJNnFlRE1LaEpaNUFvOFFFVld4ZnZ4M2syTTlkSFpucGVURFZNYWtfVlF3T29BZkJ2VnVq?oc=5)
+2026-12-16 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
 ### [It's the most ARTEX-ful time of the year](https://www.buzzsprout.com/2018149/20272191)
 2026-12-16 · Talos Takes · Cisco Security
 Evidence: press · single source · full text
@@ -109491,18 +105943,6 @@ Amy Ciminnisi 35:04
 
 Yeah. And you know, you can you can stay in touch and in contact with those people, you know, like there are so many communities out there that are specifically for um, you know people, uh defenders to connect and you know support one another. So try and try and find some of those. Um and yeah, you're right, Craig. Appreciate it. All right. Well, thank you both so much for joining me. This is a longer episode today, but I really, really hope that it helps some people. We will be back in the new year with another episode. Please, please take care of yourselves. Um, thank you so much for everything that you are doing to protect your teams, protect your people. Have a wonderful holiday if you celebrate, and we'll see you in the new year. Stay safe out there.
 
-### [New KPMG Survey: Quantum and AI Cyber Risks Expose Gaps in Enterprise Preparedness](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeXFoUWpleE51YWVJRDExeDVmOXN6UG5talpLa2hrX18zaWpWcHNDSkhiSWpZX2kzY0l4SlNVNUJUVFctcmlTX2F6ZjFDSllqTmRIWnFCWGxveVBSZVlVVFBQY0V2RmtWS204QnFTVFJtUHFkYkNtbGtmYmtvOVVoYy1qY2xTNVdQdHJiTEFtekFMRDhUUmM5MlRFNTBpTVdZMzBjOXphWQ?oc=5)
-2026-12-16 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
-### [AI Trust and Governance in the age of Super Intelligence](https://news.google.com/rss/articles/CBMickFVX3lxTFBEUlIxcDNjMnZ1cmE5SFJUSXlGMndGWE1DR2ZBN25OeDZ2SlRuRFctaG9oMHdRcXNDRkp3cFNtTFpfUnRnSXMxcUplci1GSjJRc0ptNDd5WkJnVVBtYlFvUmlBdXNVY0UwbktIZnRXTnpFdw?oc=5)
-2026-12-16 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
-### [PwC’s Global Digital Trust Insights 2027: Cybersecurity trends](https://news.google.com/rss/articles/CBMigwFBVV95cUxQZnFiQ0lHMlFldXJldDVkckdrUkw5M1BIaENQVTFkQmRKbkdVYkw0TWJLemI3UnA5ZnB5NmdVWmpIT2VjUjNGNjc5MjV5NkpaMHhISmxxRzM1QUQwOFNRSThYckR2TUF3T0tOZTh6T0k4MTdVajU4RUlqVzdiYV9lWXBZMA?oc=5)
-2026-12-16 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
 ### [Some RIPE Atlas location reports have been off the map for years](https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927)
 2026-12-16 · The Register Security
 Evidence: press · single source · full text
@@ -109510,6 +105950,10 @@ Evidence: press · single source · full text
 > Katherine Izhikevich and her co-authors – Ben Du, Manda Tran and Liz Izhikevich of UCLA, plus Alisha Ukani and Sumanth Rao of UC San Diego, and Ray Bellis of the Internet...
 
 RIPE Atlas, the internet measurement network run by the RIPE Network Coordination Centre (RIPE NCC), is a highly regarded source of data for internetworking researchers because its 15,800-plus probes offer an unmatched view of global traffic flows. But around two percent of those probes have reported incorrect geolocations over the past seven years. Those errors are the subject of a paper [PDF] titled “Rooting Out Incorrect RIPE Atlas Probe Geolocations” presented at October’s Association for Computing Machinery Internet Measurement Conference, and on Wednesday explained by co-author Katherine Izhikevich on the Internet Society’s blog. RIPE Atlas gathers data with “Probes” and “Anchors,” devices that participants connect to a router and observe the traffic passing through it. RIPE recommends Probes for home users, while Anchors are typically deployed by large organizations or network operators. Internet researchers refer to both devices as “vantage points.” Izhikevich, a PhD student at UC San Diego, wrote that between 2019 and 2022, she and her colleagues “observed round-trip times to DNS root servers in Germany of 20 ms, which is plausible for infrastructure within the same country.” The probe then went offline and later returned to service and reported latencies to DNS root servers in Singapore as low as 30 ms. “For a probe in Germany to reach a server in Singapore within 15 ms (half the round-trip time), the probe cannot be where it claims to be,” she wrote. Internetworking researchers use a metric called “speed of internet” (SOI) that quantifies the time traffic will take to move across the world. Germany to Singapore in 15 ms is not a feasible SOI result. The operator of the probe revealed they had moved the probe to Brunei, a small country on the island of Borneo that according to the Submarine Cable Map has four cables linking it to Singapore, which is about 1,200 kilometers away as the crow flies. Brunei to Singapore in 15 ms is therefore not exceptional. Relocating that probe is problematic, because accurate geolocation of IP addresses is useful for many applications. Consider, for example, the “impossible travel” scenario in which a user logs in to a corporate network whose IP address suggests it is in London, and an hour later requests a password reset from an IP address tied to New Zealand. Travel between the two countries takes at least 24 hours, so security types see a rapid move in location as revealed by IP address geolocation data as evidence something might be amiss. Katherine Izhikevich and her co-authors – Ben Du, Manda Tran and Liz Izhikevich of UCLA, plus Alisha Ukani and Sumanth Rao of UC San Diego, and Ray Bellis of the Internet Systems Consortium – dug into the situation and found that between January 2019 and April 2026, 731 unique probes (2.4 percent of the total) used by RIPE Atlas violate SOI. “Errors in misreported geolocation are substantial; roughly 50 percent of violating probes likely responded at least 1,000 kilometers away from their reported location,” the paper states. “Violating probes are geographically widespread, often responding from thousands of kilometers away from their operator-reported geolocation. Slow operator response times exacerbate the issue: 50 percent of probes violate for over 13 weeks until operators update.” The researchers found 29 percent of violating probes claimed to be in the USA, with 11 percent wrongly identifying their location as Germany and another 9 percent pretending to be in France. Most bad geolocation info comes after organizations that host a vantage point move them and just forget to update location data. Around a quarter of probes are never correctly configured and therefore report impossible SOI for their entire operating lives. The authors worked with RIPE to inform hosts of Probes and Anchors about their out-of-date geolocation data and most quickly corrected the error. The outcome of this research is more than academic because the authors have created an interactive SOI checker. ®
+
+### [84% of senior leaders expect cyber budgets to rise as frontier AI models are rolled out](https://news.google.com/rss/articles/CBMijwFBVV95cUxNbTItSkJpUTdfWVZONXJsWks3NUhIT1JBNEthSURJREtndlB2NFVfcGY5MzJBSXZBcHJzMFRwaUhvRUFZV25mVTNJU2dGVFlpOWk2ejgtdHB1eEV1U0xnejN3VzBlcXlCYlMyX1ZzSkhWbmlIa0FHZ3c2U0U3QTk1S2ZBMmhORGVGMlpBY0Y2aw?oc=5)
+2026-12-16 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
 
 ### [What Building the Snyk Software Factory Taught Us](https://snyk.io/blog/building-snyk-software-factory-ai-agents/)
 2026-12-16 · Snyk Blog · Snyk
@@ -111641,16 +108085,16 @@ The ebook also includes a vendor evaluation checklist covering the point of enfo
 
 An important part of this process is recording the level of evidence behind each capability. A product that has been described by a vendor is at a different stage of validation from one that has been demonstrated in a controlled environment, tested against representative workloads and supported by verifiable evidence. Keeping those distinctions clear makes it easier to compare vendors and understand what your organization can confidently deploy.
 
-### [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex)
-2026-12-15 · OpenAI Blog
-Evidence: first-party · single source · full text
+### [REG - NCC Group PLC - Director/PDMR Shareholding](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUlFmZVpRY25YbGxlcTY2TGZlNEdVOFhxeldlQWNYOE9ieFlpUktaZklybkNocnp1aGZZS1VqUWR3UF8xX0lXRHRwdURDRXZPc2hJd0gtcjJiaEx6SDg1TWJDX1FJVHl5Z0pPaTc3MFFOeXFvMkYya2RJVFRpTEVmR3NTcVJXQkdCeE5lUDV6OFF1eVpxUWFGNGxwbDNUalBMdXBjX3A0dHc1VElpRVUtZkRZZEJFWHNRU05oRA?oc=5)
+2026-12-15 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
 
-> The bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself
+### [5 underappreciated business risks for 2027: Beyond the headlines](https://news.google.com/rss/articles/CBMizwFBVV95cUxOckdrd0hqWHZlend6VF9XZVR5bVdlblVjQWZEOUxPdjFiNzhDVzhaN0NwZUNDeS1oT3dCbEZkNlpPZjlHcmhibTdUX1VCSTF1QWdqY01pV1lobGI0OHRvSy13UzR4N1FkamdJQ0dfWElGR0xyZHZ3TzhqTVBhV0VsQktEU0hGTllpX3NaS0Y0a28zc20wbDluQWlpQXlNNTNXV0hNNzlvTGhJMUg2Y0ZZc3ZFQU1VNloyVmJYeWNCekVUTjJ4YmJSN3VFQ3JKc00?oc=5)
+2026-12-15 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
 
-The bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself. One agent looks for errors in how the code works, another for security issues, and another for changes that could slow down an application. The agents flag possible issues even when they’re unsure. At this stage, missing a bug costs more than a false alarm.
-
-### [Minimum Viable Enterprise for operational resilience](https://news.google.com/rss/articles/CBMijwFBVV95cUxQNERtR20zR2ZWUGV5OGtrWmRsVXBxWUNtM1dScnlfcFBCUGtMRlowSm1oQUdLWXZmRWVlUHpDaHZXeEw2Y1lqVlIxdGdZbC10N0MydmVvQkF1N2JOWldYZ0t6LUl1Z3pOeGxQMXJtZVN3M0UzNENMNXdzcWczc0VWTW42X3dKd1lhaHYxaTZXcw?oc=5)
-2026-12-15 · Google News: EY · EY
+### [Technology: US Deals 2027 outlook](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkN2enNtOEY2U2g0MjNNQlpYUlphUjF4RUd4NGQ1X2lqcUdtU2hZOWQyOWhLZE5ZVTFxT2R1alBZaGdwa3BwZU9wcTNJZ1N6dlBiZDZBSnR5YkQ4aTVRa0JuQlBIRXh2LXF6blF5VVlWZ0xycTluTnRaWHo0SHhzb0ZVbkQ?oc=5)
+2026-12-15 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [PE trends 2027: the burden of proof](https://news.google.com/rss/articles/CBMicEFVX3lxTFBaNFJkY1ZUOXR4TGJHTlMwWkFJdUphdllha2QwMVJ0eVJVUFhiUk91Q2FYQ015Nmt0MlczQ3pGMTU3TTFDMWtSQW1SakhEY2ZfU01lU2YwdXRWdUZDb0IwQnZQLUdNQU9GSGw3aWhLU0g?oc=5)
@@ -111665,26 +108109,6 @@ Evidence: aggregator · aggregator only · no text
 2026-12-15 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
-### [REG - NCC Group PLC - Director/PDMR Shareholding](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUlFmZVpRY25YbGxlcTY2TGZlNEdVOFhxeldlQWNYOE9ieFlpUktaZklybkNocnp1aGZZS1VqUWR3UF8xX0lXRHRwdURDRXZPc2hJd0gtcjJiaEx6SDg1TWJDX1FJVHl5Z0pPaTc3MFFOeXFvMkYya2RJVFRpTEVmR3NTcVJXQkdCeE5lUDV6OFF1eVpxUWFGNGxwbDNUalBMdXBjX3A0dHc1VElpRVUtZkRZZEJFWHNRU05oRA?oc=5)
-2026-12-15 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
-### [5 underappreciated business risks for 2027: Beyond the headlines](https://news.google.com/rss/articles/CBMizwFBVV95cUxOckdrd0hqWHZlend6VF9XZVR5bVdlblVjQWZEOUxPdjFiNzhDVzhaN0NwZUNDeS1oT3dCbEZkNlpPZjlHcmhibTdUX1VCSTF1QWdqY01pV1lobGI0OHRvSy13UzR4N1FkamdJQ0dfWElGR0xyZHZ3TzhqTVBhV0VsQktEU0hGTllpX3NaS0Y0a28zc20wbDluQWlpQXlNNTNXV0hNNzlvTGhJMUg2Y0ZZc3ZFQU1VNloyVmJYeWNCekVUTjJ4YmJSN3VFQ3JKc00?oc=5)
-2026-12-15 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [Technology: US Deals 2027 outlook](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkN2enNtOEY2U2g0MjNNQlpYUlphUjF4RUd4NGQ1X2lqcUdtU2hZOWQyOWhLZE5ZVTFxT2R1alBZaGdwa3BwZU9wcTNJZ1N6dlBiZDZBSnR5YkQ4aTVRa0JuQlBIRXh2LXF6blF5VVlWZ0xycTluTnRaWHo0SHhzb0ZVbkQ?oc=5)
-2026-12-15 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [184: NoirNet 2](https://darknetdiaries.com/episode/184)
-2026-12-15 · Darknet Diaries
-Evidence: press · single source · full text
-
-> It’s always on, and somehow threat actors can sense when staff is low, and they pick this time as the perfect time to throw a monkey wrench into everything. He says there’s been an intrusion, but with the help of an expert third party, the threat has been mitigated.
-
-This file was generated by Descript  JACK: Isn’t Christmas season such a lovely time of year? Fireplaces roaring, decorations all over town, fairy lights twinkling, there’s music in the air. Mm. Just such a nice time to get some hot cocoa, put on some warm socks, get all cozy in your favorite chair, and just relax for a bit. But the internet doesn't take breaks. It’s always on, and somehow threat actors can sense when staff is low, and they pick this time as the perfect time to throw a monkey wrench into everything. This is Noir Net 2. We did one of these before. It’s a fun holiday bonus episode. It’s a true story, and it’s told in the style of a film noir movie. You know what? I’m actually gonna sit back, put some warm socks on, and just listen to this story told by the person who experienced it all. Intro: [Intro music] These are true stories from the dark side of the internet. I’m Jack Rhysider. This is NoirNet Diaries. EMI: [Music] It’s a cold and dark Friday afternoon in December. Heavy snow forecasted for tonight, the kind that makes you worry about how strong your roof is. The holidays start tomorrow. My team is looking forward to a company-wide two-week break. Most people have left early, around lunch, knowing there’s nothing to do today. Managers let people go home early. By this time of year, people have checked out of work a week ago. It’s a slow time of year for our office. But as for me, I’m still here at my desk, trying to be a good little sysadmin until I’m allowed to clock out at 5:00 and go home. Then I could spend the next two weeks with my family. IT folks have to stay ‘til the bitter end. It’s just a part of what we have to do, keep an eye on the network, make sure it’s still functional for all our users. My eyes are fixed on the clock. Sometimes I check the sun just to see if it’s getting lower. I can't wait to go home. Looking forward to dinner tonight with the wife and kids. They all get so excited this time of year. The house is extra festive, with decorations and lights, and everyone feels it. It feels like the whole town is in on making it a lovely holiday just for my kids sometimes. I don't really mind being here. It gives the kids something to look forward to. When I come through the door, they shout my name. The office is particularly quiet today since no one is around. I’m used to hearing the sounds of notifications going off as users need help. I suppose I should count that as a blessing; give me some time to catch up on my backlog of tasks, step back and look at everything from new angles. I go around the office and ask what's left of my team what their plans are for the holidays. With a couple of weeks off, there’s a lot one can do in that time. A few members of the team are traveling. Most are staying home. Everyone’s seeing family one way or another. I’m looking forward to the break from work. It’s been a hell of a year. Changes in leadership make you wonder who’s really in charge, like a juggler throwing balls in the air, but there’s no juggler. The balls just stay in the air. New policies put in place that feel like they slow you down more than they help you be productive. Sometimes I feel like I’m rowing a boat with a toothpick. So many initiatives. Not enough hands and feet to make the move. Such is the life of a sysadmin. You learn to roll with the punches. I go back to my desk and cradle my warm mug of coffee with two hands. It feels like a hug. At my age you learn to savor the quiet, little moments. Not a creature stirring, not even a computer mouse. [Music] The calm suddenly breaks with bings and buzzes. These aren't sleigh bells. Notification alerts fill the air from my teammates’ devices, sounds that are delicately designed to cut through ambient noise and get your attention, sounds that carry haunted memories of being woken up in the middle of the night. I look at my phone. Even though it’s on silent, the messages seem loud. It’s our chief security officer, our boss’ boss. Emergency meeting. All hands on deck. We look at each other wondering what the hell could warrant such a call this late in the day just before a holiday. Virtual meeting starts in five minutes. Of course it’s virtual. The chief security officer went home hours ago like everyone else. We scramble to get logged into the meeting. A big face comes up on screen. No small talk. No ‘how’s everyone doing?’ He drops a bomb. Our network’s been compromised. I could hear my heart suddenly get ten decibels louder. My body instantly feels like fight or flight. I choose fight. This is our network. Who dares intrude? I glance at the empty desks around me as if to get a reaction from someone who’s not there. I’m a sysadmin. I need to know one thing; is one of my systems compromised? If so, which one? The CSO was stingy with details. He tells us the bare minimum. He says there’s been an intrusion, but with the help of an expert third party, the threat has been mitigated. What expert third party? What intrusion? What systems? There’s been a whole intrusion and remediation event today, while I’m sitting here sipping my coffee in quiet. How do I not know any of this? I feel like an outsider at my own company. He doesn't answer any of my questions. Instead he just starts talking about insurance. He goes on about how our cyber insurance won't cover us if we don't have proper endpoint detection deployed. We don't have proper endpoint detection deployed. But now he suddenly wants it. He wants it yesterday, wants all of us to do it on a Friday evening before the two-week holiday break. Put endpoint detection on every system everywhere. Don't care what it takes. Just get it done now. My head turns toward the server room. I have x-ray vision. I see through the walls and scan each rack, trying to find the guilty one. My servers feel like my babies. No way any of them are sick. This is gonna be a long night. I call up my wife and let her know. Sorry babe, I won't be home for dinner tonight. She doesn't understand. Neither do I. Her disappointment matches mine. She asks, if the chief security officer is at home with his family, why can't I go home and finish my work there? She’s got a point, but that’s a failure on his part as a leader, not mine. I’m not gonna make excuses for him. I tell her it’s better for me to do this from the office, where the servers are and where my team is. She makes me question what my priorities are. It’s not like I grew up wanting to be a sysadmin. I wanted to be in cinema, running all the technology required to make the films sparkle and come to life. I was good at computers and just kinda fell into this role. Now that I’m here, I like this work. I like solving problems that take ingenuity and cleverness. I like both the predictability and surprises computers present me. I like making the clockwork tick precisely and efficiently. I tell her this job supports us, and it’s a good thing that I have it. I remind her of my loyalty to my work, a trade she should appreciate. She asks if I’m gonna be home in time to tuck the kids into bed. I tell her, probably not. This is gonna be a late one. But I should be home in time to get enough sleep before the kids wake up. I offer to order her and the kids dinner to try and at least be there in spirit. She tells me to keep my head up and kick some ass. I intend to. The next call I make is to my local pizzeria. I get the kids their favorite toppings, then I ask my team what they like. Pizzas have been dispatched. A hungry team is an ineffective team. [Music] We get to work and start looking at the job at hand. An e-mail arrives of details about the endpoint detection vendor we have a contract with. News to me. We log into the admin console to see what it’s like. Most everything has been set up from the admin side with a few test points already running, but we need to get this installed on every system on our whole network. This ain’t gonna be easy. We find the deployment packages and look through the configuration docs. The dependencies for these endpoint detection agents are a bit excessive. To detect issues it wants to monitor the network traffic, operating system, running processes, files, the whole nine yards. I’m concerned about the privacy implications and how much data these collect, but it’s too late to worry about that. Somebody else already went through the process of picking this vendor and paying for it. I don't think we have a choice at this stage. This means there’s a buttload of binaries to install, kernel extensions, network filters, certificates that all depend on each other. It feels complex in its design. Makes me wonder if the people who bought this for our company understood this when it was sold to them. This is not going to be a straightforward deployment. But this is where we earn our keep. This is where we shine. I’ve seen this picture before. Same snow, different night. Trouble always sounds the same. We’ve heard the notifications before. We’ve felt the buzzing pockets. We can do this. Trouble never beat us before, not once, and that’s the thrill of it, to find the solution somewhere between the third cup of coffee and the fifth reread of the logs. The answer always unexpectedly walks into the scene or someone discovers it lurking in the dark. The team knows this. The hunt for answers is upon us. I’m not sure how we're going to do this. Neither is my team. Too many moving parts. Too many complexities. This is a huge problem, but it’s a problem we have to fix. It’s not about coming up with a perfect solution right away. It’s a process like solving a maze. You're in the dark. No map, no light. Just walls blocking your every way out. You choose a corridor, follow it, stop, look around. Where am I? A dead end isn't the end of the road. It’s just one more place where the answer could have been found. We're not waiting for a miracle to fall from the sky. We're explorers, hunters. Sooner or later we’ll make it out of this maze, and when we do, we go back in, look for an even better way through, refine, refactor, rediscover. It’s not about looking for any solution; it’s about looking for an elegant solution, the simplest solution. That’s what drives me, at least, looking for elegance in the chaos. Trusting your team is key to success. I wish I could say the same for the CSO; at home, all cozy, probably eating dinner with his family right now, waiting for us to clean up someone else’s mess. We’ve been annoyed at the way he’s been operating this place lately. I get it. Budget restraints are real. We gotta do more with less, but the burnout’s real. The stress is real, too. Besides that, why so cagey with the information about the intrusion? Wouldn't it be best if we knew how the bad guys got in? We're gonna be touching a lot of systems tonight. Maybe there’s something we should be looking for. Shouldn't we know how to prevent it? Isn't that the definition of threat intelligence? To know what threats we’ve had in the past and know how to prevent them in the future? Not providing threat intelligence to the sysadmins is not how I would approach it if I was CSO. No time for that noise now. Gotta clear my head. We’ve got a job to do. [Music] I hear my computer humming along. I think to myself, how could anyone hum at a time like this? We come up with a game plan. It’s not the elegant one I was hoping for. It’s far from perfect, but it could work. The software needs to be installed on 2,000 systems tonight. We assign roles for everyone on the team. Some people are in charge of production servers. A few want to take on the labs. I call laptops. A few others join me. The stage is set for the opening scene. Oh, actually, it’s 6:00 p.m. on a Friday night. Maybe this is the final act. I imagine the scene opens and we see thousands of computers all sleeping in their beds for the night all over the world. A little fairy comes to visit each one of them and gives them a little package tonight. Not a single one can be forgotten or else the cyber insurance monster will come and eat it. Some packages we have to deliver by hand, and some will be delivered by our mobile device management system, or MDM for short. Not only will packages be delivered; they will get installed, too. Before we set out on our great delivery, we gotta configure and build the process, test it to make sure it works, then communicate to our users about the change. Another teammate will take care of communication. Good thing. I’ve never had a knack for niceties. We start laying down the framework of how this should go, which packages go where, and the order they get installed. Some post-install scripts are needed to trigger the installation. We use this opportunity to include some tools that will activate the license automatically for us, then report back if it worked for compliance. This is the kind of task that could take months to complete, but we gotta do it all tonight. Before my time, there used to be some people who had to do this by walking around with a USB key, delivering packages by foot. Some of the less savvy folks in our organization still think that’s the best way. When you're running bleeding-edge software that needs frequent patches on all those systems, there’s no way you'll find me getting my steps in to do that. Now I let my fingers do the delivery and leverage that with automation. Glad we built this infrastructure. It’s gonna come in clutch tonight. Just gotta make sure these packages work first. Pizzas arrive. Good timing. I was getting hungry. Hope the wife and kids are enjoying theirs, too. I fire off a text to let them know I love them. No response. It feels chilly. I try to keep my thoughts focused on hoping they're just having a good time, too busy playing some silly game to check their text messages. [Music] We step away from our desks as we eat and chat about the situation. I’d rather not get pizza grease on the keyboards. Besides, we're making good progress. Someone asks, why the rush to get this out now? Why not wait ‘til after the holidays? We have our theories. Maybe they aren’t 100% the intruder is completely gone. Maybe they don't think we’ll be able to manage it when we get back. Maybe someone screwed up massively and they're trying to hide it. How did someone break into our network anyway? I thought we led with the philosophy of least privilege. Hell, our password policy is so annoying, fifty percent of my job is just helping people navigate that headache. But it still bugs me. Why weren't we called in earlier? Sure, we're just sysadmins, but surely we could have helped out more, at least given us more time to get this endpoint detection deployed. I’m feeling frustrated, also motivated. Good pizza will do that. I get back to the task at hand and see how things are progressing. Hopefully the MDM has delivered some packages already. I refresh the screen. Nothing’s working. The MDM is great; it’s up and sees all the mobile devices, but it doesn't like these packages. I start mumbling things about this endpoint protection company and wonder again who purchased this product. What kind of shoddy system do we have that our MDM refuses to work with it? This is a big roadblock. We have this endpoint detection solution, a package that we want to deliver to our devices, but our delivery mechanism is not delivering them. How else am I gonna get this out properly? I’m not walking around with USB sticks. Not in this weather. Even if I wanted to get my steps in, these devices are all over the city tonight, maybe all over the country. I have to find a solution to install this remotely. Maybe I can install it locally, capture the changes, build a new package from that? I think that’s the superpower of a good sysadmin, resiliency. You hit a roadblock, you don't give up and go home. As much as I’d like to, it’s not in me to do that. I have to look for another solution. I’ve got lots of ideas brewing in my head. Now it’s time to take a sip of one, see what it tastes like, and try it out. Progress gets further, but now we're getting licensing errors. The package doesn't get installed properly and quits. I’m getting frustrated. But one of my colleagues chimes in, says something about the order of operation. They figured out you need to get the certificates installed before anything else. The license server won't communicate without it. Okay. It’s a two-step process. We try it, build a new package, test the delivery. It works. [Music] The device accepts the delivery and the package is installed successfully. High fives around. Sometimes it feels like my team is a bunch of magical elves. Now to stress-test it. Dozens of systems are now picking up the new software and installing it. It’s working great. Looks like this one’s the winner. A few hundred devices are now updated. We watch as the great delivery spreads across the rest of the devices. Looks like smooth sailing from here on out. I tell the team that should be good enough. You all can head home now. I’ll monitor the rest of the deployment, make sure the packages arrive to where they need to and install properly. I insist they go home, and tell them to enjoy the holiday. I’ll see everyone in two weeks. One says they’ll see me next year. Har-har. The team packs up and sets their out-of-office messages and wishes everyone a good holiday as they leave one by one. I’m alone in the office. It feels even quieter than before, like an abandoned movie theatre. There’s not much more I need to do, really. I could just sit back and let the progress bar do its thing. Deployment is rolling out smoothly. No hiccups. I feel my shoulders drop and relax a little. My coffee mug is cold now. But something is still nagging me. What really happened here? [Music] I send a message to the CSO. Maybe I can coax out more details from him now that we're making progress. I’m collegial. I don't let my disdain show through in the e-mail, just kindly ask if we could get more details and what we could learn. I’m not expecting a word back today, but good to get my thoughts on the page. If I don't do this now, I’ll probably forget later. E-mail sent. Check the progress bar; it’s moving. Happy to see it. I start doing some mental math on when I might get home. Something is still nagging me, like a moth is flying around my skull, trying to find a way out. Notification from my e-mail. He’s replied. That was quick. His response is brief, to the point. There’s nothing further to report, it reads. The lessons learned are those of standard security practices. It continues; accounts should be provisioned, access via the practice of least privilege. Practice good password hygiene. Don't store passwords in plain text. That last point catches my eye. Don't store passwords in plain text. Did someone screw up that royally? We don't store passwords in plain text. Everyone knows that. Did someone put their password somewhere for everyone to see? Does he know more than he’s letting on? His message ends with a platitude of gratitude for my team’s efforts in the roll-out and well wishes for the holidays. I’m partially annoyed, but I get it. He can only say so much. Still, the air of secrecy bothers me. Hard to feel like you're on the same team when you're met with this kind of response. I look once more at the progress of our great delivery. It’s happening, but there’s still a ways to go. Hm. I’ve got some time. Maybe I could figure this out. [Music] I take my feet off the desk and sit up. Okay, sure, I’ve got limited access. I’m not part of the security team. But as a sysadmin, I’ve been exposed to some of the tools out there, and I’ve been getting more interested in how blue teams and red teams operate. I figure, what the heck? Not like I could do more damage. I really want to get to the bottom of this. Maybe if I figure it out, then I could rub it in the CSO’s face. Okay, where to start? Any way to check recent changes from the security team? Maybe they put something in quarantine? I check the VLANS for anything that’s been put in timeout, log into the host manager, take a poke around. I see some systems are getting blocked, but those are old quarantines. Timelines don't match up. Maybe Active Directory could give me some clues? Use the LDAP tools to filter users. It takes a bit of fiddling, but I could grep the ones whose access has been restricted or changed. Should I have this level of access? Maybe not, but it helps when deploying software to specific users or labs. Got a limited number of licenses for an app? Use the directory tools to detect when a specific group of users logs in and allow them to use it. Got a lab with specialized hardware that needs drivers? Directory comes in handy for that, too. Search complete. Same deal. No dice. No smoking gun. Okay, I’m starting to run out of ideas. I know there’s a lot more security specialists can do, but I need to know both how to use those tools and have access to them. Neither of that I have at the moment. Hold on, what about this fancy new endpoint detection? They were so adamant to deploy it. Maybe it could reveal something to me? They gave us access to the admin console. That’s how I got the binaries to deploy it. Enough machines are running it now. Something might come up. I log in and start looking for clues. Neat; I could see all the systems. But first it all looks blurry to me. I don't understand this tool. I sit with it for a while and just look around. It slowly comes into focus. A sea of devices are all reporting in, different colors and icons and numbers indicating the health of each endpoint. Eventually my eyes sharpen enough to see what executables and commands are being detected and blocked as malicious. Timestamps, too. This might help me find the source of the intrusion. Sweet. This is useful. I click around to find the list of suspicious commands being blocked. They seem to be active in the network right now. [Music] Amazing. I could see what commands they were typing right now. This is incredible. I found them. I really did. But they don't know I’m watching them. There’s plenty of activity, scripts and commands getting blocked left, right, and center. Whoever’s on the other end of that console is not having a good time right now. But which computer are they on? Whose system got compromised? Okay, I sort the list of hosts that are being reported to get a sense of where the activity started. This is it, the final reveal. The answer to my most burning question will be shown when the page loads. The page loads. It’s like seeing a witness finally crack under pressure and just start blurting out who done it. The news makes me gasp. It was my server, a server I’m in charge of, my baby I brought to life, fed, took care of all these years, the machine I hardened, patched, optimized, upgraded, and fixed countless things on in the past. I read the server name three times just to make sure. I can't believe it. Someone has broken into my server and is in there right now. They're running scripts and tools I’ve never seen before, things that shouldn't be on these servers. I always try to follow best security practices. How did they get control of my system? Back to the endpoint detection tool. I need to know more. I interrogate the witness again. Tell me who did this. Tell me the username they're logged in with. It speaks. I see a body under the streetlight. It was me. My domain username is actively trying to exploit this system and the network. My fingers go up to my temples like they're trying to hold my face from falling off. I stop breathing and just stare. How could it be? My heart sinks more every command I see my username trying to execute. Every time an illegal script is run, it’s like another stab in my chest. This doesn't make any sense. I SSH into patient zero, run a history command. Holy shit. It’s real. The logs, the tools, it’s all there. [Music] I was the source of the infection? But how? How did they get my credentials? I am very, very cautious around e-mails and suspicious links. I don't reuse my passwords. Hell, I don't even leave my laptop open when I leave my desk. How the hell did this happen? I have to find out. The question burned through everything else in my head like a supernova. I no longer had the capacity to think about the snow or holidays or dinner, if the kids are still up or how the wife is. I was dialed in now, and dialed in is just a pretty way of saying gone. I need to know. Did I leave my password on this computer somewhere? I run a grep command, look through all the files on the server, see if a few characters of my password are present anywhere. I see it searching. Then one hit, a post-install script. I know this script. It’s a script I wrote and used on this machine a few weeks ago. I open it up and look at it. My password is staring at me like a pizza stain on my shirt. It was right there, naked, exposed, in plain text, like a diary left open on the kitchen table. What's worse, it’s on a file that’s readable from the internet. Shit. I was the source of this intrusion. My head races about all the ways I should have built the script better, how I should have been better. I didn't need to feed my password in plain text, but in my rush to get this one package deployed, I didn't put enough care to find another way at the time. I didn't clean up after my sloppy deployment. I felt it settle over me like a wet overcoat in December; heavy, cold, and fitted exactly like the tailor had taken my measurements a long time ago and only now delivered. Does the CSO know this? Is this why he won't answer my questions? What's going to happen next? I could own up to my mistake, let my team know it was me. I could try to hide my tracks, remove the evidence of my screw-up. I could just ignore everything and hope it all goes away. [Music] The progress bar finishes. All systems now have endpoint detection on them. I’ve done what I was told. I’m done for the day, physically and mentally, maybe even more than that. You know what? I think this server of mine has had enough for today, too. I’m gonna give it its own holiday break. I shut down the server. I shut down my computer. I stand up from my desk. The office feels even quieter now, like the moments after an accidental gunshot. I need to head home. I’ve had enough. My kids won't be up, but hopefully my wife will be happy to see me. At this point I don't know if it’ll help or hurt more to tell her what happened. There are still a lot of questions. With some luck, the snow will cover them all up. I left that night hoping the network is secure, but not knowing if my fate was. JACK: A big thank you to Emi for coming on and telling us his story. This show is made by me, Full Stack Slim, Jack Rhysider. Our producer is Packet Pete, AKA Sean Powers. This episode was mixed by Proximity Sound, and it was sound designed by Garret two-factor Tiedemann. Our theme music is by the mysterious Breakmaster Cylinder. To the user who keeps opening tickets that simply say ‘It’s not working’ with no context or description of what isn't working, I hope you get coal for Christmas. This is NoirNet Diaries.
-
 ### [Accenture: Cyber Losses Could Reach US$299bn a Year by 2030](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUU5TNkVwVl9uSmhyM2JZejF6YlN4YkpUNDc1UUFGWkZtRjJCZzBKaFVQdjdXb29tWEw5RG13bXIxY1M0TWREeHFNQ04yQ1JzT0NXLWhEYzVzTGp3X1VpNTRXMlNoY0V0ZVhfM29hQTkzTFRRd01udlgwVGxfR05NeUxKdk1KWlJZZjU4elJTanZhcW9XLUtoMlp6UW5oOXhvRnRrZWljWkRrQWc?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -111693,9 +108117,21 @@ Evidence: aggregator · aggregator only · no text
 2026-12-15 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
-### [Accenture to Acquire Global Security Experts in Japan](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeTRqVFdMaHdVRWtOZGJ5bU15OWtfSEtPc0EyZzdCNW5GMEtZQWVUaHo2d3JDVDA4d0VOZHhoZUdzM1QxbC1TTVlzWjNLN1ZFTGgzTUlDUlRBYTZQQ0ZXYnZqdzJmak1aZUNuMVNaYUl4MF9XcHEweVZBUExLdXdHY2dUMU90dVlXTHd3TGZvalIxZEtFT2xGclVB?oc=5)
-2026-12-15 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
+### [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex)
+2026-12-15 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> The bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself
+
+The bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself. One agent looks for errors in how the code works, another for security issues, and another for changes that could slow down an application. The agents flag possible issues even when they’re unsure. At this stage, missing a bug costs more than a false alarm.
+
+### [184: NoirNet 2](https://darknetdiaries.com/episode/184)
+2026-12-15 · Darknet Diaries
+Evidence: press · single source · full text
+
+> It’s always on, and somehow threat actors can sense when staff is low, and they pick this time as the perfect time to throw a monkey wrench into everything. He says there’s been an intrusion, but with the help of an expert third party, the threat has been mitigated.
+
+This file was generated by Descript  JACK: Isn’t Christmas season such a lovely time of year? Fireplaces roaring, decorations all over town, fairy lights twinkling, there’s music in the air. Mm. Just such a nice time to get some hot cocoa, put on some warm socks, get all cozy in your favorite chair, and just relax for a bit. But the internet doesn't take breaks. It’s always on, and somehow threat actors can sense when staff is low, and they pick this time as the perfect time to throw a monkey wrench into everything. This is Noir Net 2. We did one of these before. It’s a fun holiday bonus episode. It’s a true story, and it’s told in the style of a film noir movie. You know what? I’m actually gonna sit back, put some warm socks on, and just listen to this story told by the person who experienced it all. Intro: [Intro music] These are true stories from the dark side of the internet. I’m Jack Rhysider. This is NoirNet Diaries. EMI: [Music] It’s a cold and dark Friday afternoon in December. Heavy snow forecasted for tonight, the kind that makes you worry about how strong your roof is. The holidays start tomorrow. My team is looking forward to a company-wide two-week break. Most people have left early, around lunch, knowing there’s nothing to do today. Managers let people go home early. By this time of year, people have checked out of work a week ago. It’s a slow time of year for our office. But as for me, I’m still here at my desk, trying to be a good little sysadmin until I’m allowed to clock out at 5:00 and go home. Then I could spend the next two weeks with my family. IT folks have to stay ‘til the bitter end. It’s just a part of what we have to do, keep an eye on the network, make sure it’s still functional for all our users. My eyes are fixed on the clock. Sometimes I check the sun just to see if it’s getting lower. I can't wait to go home. Looking forward to dinner tonight with the wife and kids. They all get so excited this time of year. The house is extra festive, with decorations and lights, and everyone feels it. It feels like the whole town is in on making it a lovely holiday just for my kids sometimes. I don't really mind being here. It gives the kids something to look forward to. When I come through the door, they shout my name. The office is particularly quiet today since no one is around. I’m used to hearing the sounds of notifications going off as users need help. I suppose I should count that as a blessing; give me some time to catch up on my backlog of tasks, step back and look at everything from new angles. I go around the office and ask what's left of my team what their plans are for the holidays. With a couple of weeks off, there’s a lot one can do in that time. A few members of the team are traveling. Most are staying home. Everyone’s seeing family one way or another. I’m looking forward to the break from work. It’s been a hell of a year. Changes in leadership make you wonder who’s really in charge, like a juggler throwing balls in the air, but there’s no juggler. The balls just stay in the air. New policies put in place that feel like they slow you down more than they help you be productive. Sometimes I feel like I’m rowing a boat with a toothpick. So many initiatives. Not enough hands and feet to make the move. Such is the life of a sysadmin. You learn to roll with the punches. I go back to my desk and cradle my warm mug of coffee with two hands. It feels like a hug. At my age you learn to savor the quiet, little moments. Not a creature stirring, not even a computer mouse. [Music] The calm suddenly breaks with bings and buzzes. These aren't sleigh bells. Notification alerts fill the air from my teammates’ devices, sounds that are delicately designed to cut through ambient noise and get your attention, sounds that carry haunted memories of being woken up in the middle of the night. I look at my phone. Even though it’s on silent, the messages seem loud. It’s our chief security officer, our boss’ boss. Emergency meeting. All hands on deck. We look at each other wondering what the hell could warrant such a call this late in the day just before a holiday. Virtual meeting starts in five minutes. Of course it’s virtual. The chief security officer went home hours ago like everyone else. We scramble to get logged into the meeting. A big face comes up on screen. No small talk. No ‘how’s everyone doing?’ He drops a bomb. Our network’s been compromised. I could hear my heart suddenly get ten decibels louder. My body instantly feels like fight or flight. I choose fight. This is our network. Who dares intrude? I glance at the empty desks around me as if to get a reaction from someone who’s not there. I’m a sysadmin. I need to know one thing; is one of my systems compromised? If so, which one? The CSO was stingy with details. He tells us the bare minimum. He says there’s been an intrusion, but with the help of an expert third party, the threat has been mitigated. What expert third party? What intrusion? What systems? There’s been a whole intrusion and remediation event today, while I’m sitting here sipping my coffee in quiet. How do I not know any of this? I feel like an outsider at my own company. He doesn't answer any of my questions. Instead he just starts talking about insurance. He goes on about how our cyber insurance won't cover us if we don't have proper endpoint detection deployed. We don't have proper endpoint detection deployed. But now he suddenly wants it. He wants it yesterday, wants all of us to do it on a Friday evening before the two-week holiday break. Put endpoint detection on every system everywhere. Don't care what it takes. Just get it done now. My head turns toward the server room. I have x-ray vision. I see through the walls and scan each rack, trying to find the guilty one. My servers feel like my babies. No way any of them are sick. This is gonna be a long night. I call up my wife and let her know. Sorry babe, I won't be home for dinner tonight. She doesn't understand. Neither do I. Her disappointment matches mine. She asks, if the chief security officer is at home with his family, why can't I go home and finish my work there? She’s got a point, but that’s a failure on his part as a leader, not mine. I’m not gonna make excuses for him. I tell her it’s better for me to do this from the office, where the servers are and where my team is. She makes me question what my priorities are. It’s not like I grew up wanting to be a sysadmin. I wanted to be in cinema, running all the technology required to make the films sparkle and come to life. I was good at computers and just kinda fell into this role. Now that I’m here, I like this work. I like solving problems that take ingenuity and cleverness. I like both the predictability and surprises computers present me. I like making the clockwork tick precisely and efficiently. I tell her this job supports us, and it’s a good thing that I have it. I remind her of my loyalty to my work, a trade she should appreciate. She asks if I’m gonna be home in time to tuck the kids into bed. I tell her, probably not. This is gonna be a late one. But I should be home in time to get enough sleep before the kids wake up. I offer to order her and the kids dinner to try and at least be there in spirit. She tells me to keep my head up and kick some ass. I intend to. The next call I make is to my local pizzeria. I get the kids their favorite toppings, then I ask my team what they like. Pizzas have been dispatched. A hungry team is an ineffective team. [Music] We get to work and start looking at the job at hand. An e-mail arrives of details about the endpoint detection vendor we have a contract with. News to me. We log into the admin console to see what it’s like. Most everything has been set up from the admin side with a few test points already running, but we need to get this installed on every system on our whole network. This ain’t gonna be easy. We find the deployment packages and look through the configuration docs. The dependencies for these endpoint detection agents are a bit excessive. To detect issues it wants to monitor the network traffic, operating system, running processes, files, the whole nine yards. I’m concerned about the privacy implications and how much data these collect, but it’s too late to worry about that. Somebody else already went through the process of picking this vendor and paying for it. I don't think we have a choice at this stage. This means there’s a buttload of binaries to install, kernel extensions, network filters, certificates that all depend on each other. It feels complex in its design. Makes me wonder if the people who bought this for our company understood this when it was sold to them. This is not going to be a straightforward deployment. But this is where we earn our keep. This is where we shine. I’ve seen this picture before. Same snow, different night. Trouble always sounds the same. We’ve heard the notifications before. We’ve felt the buzzing pockets. We can do this. Trouble never beat us before, not once, and that’s the thrill of it, to find the solution somewhere between the third cup of coffee and the fifth reread of the logs. The answer always unexpectedly walks into the scene or someone discovers it lurking in the dark. The team knows this. The hunt for answers is upon us. I’m not sure how we're going to do this. Neither is my team. Too many moving parts. Too many complexities. This is a huge problem, but it’s a problem we have to fix. It’s not about coming up with a perfect solution right away. It’s a process like solving a maze. You're in the dark. No map, no light. Just walls blocking your every way out. You choose a corridor, follow it, stop, look around. Where am I? A dead end isn't the end of the road. It’s just one more place where the answer could have been found. We're not waiting for a miracle to fall from the sky. We're explorers, hunters. Sooner or later we’ll make it out of this maze, and when we do, we go back in, look for an even better way through, refine, refactor, rediscover. It’s not about looking for any solution; it’s about looking for an elegant solution, the simplest solution. That’s what drives me, at least, looking for elegance in the chaos. Trusting your team is key to success. I wish I could say the same for the CSO; at home, all cozy, probably eating dinner with his family right now, waiting for us to clean up someone else’s mess. We’ve been annoyed at the way he’s been operating this place lately. I get it. Budget restraints are real. We gotta do more with less, but the burnout’s real. The stress is real, too. Besides that, why so cagey with the information about the intrusion? Wouldn't it be best if we knew how the bad guys got in? We're gonna be touching a lot of systems tonight. Maybe there’s something we should be looking for. Shouldn't we know how to prevent it? Isn't that the definition of threat intelligence? To know what threats we’ve had in the past and know how to prevent them in the future? Not providing threat intelligence to the sysadmins is not how I would approach it if I was CSO. No time for that noise now. Gotta clear my head. We’ve got a job to do. [Music] I hear my computer humming along. I think to myself, how could anyone hum at a time like this? We come up with a game plan. It’s not the elegant one I was hoping for. It’s far from perfect, but it could work. The software needs to be installed on 2,000 systems tonight. We assign roles for everyone on the team. Some people are in charge of production servers. A few want to take on the labs. I call laptops. A few others join me. The stage is set for the opening scene. Oh, actually, it’s 6:00 p.m. on a Friday night. Maybe this is the final act. I imagine the scene opens and we see thousands of computers all sleeping in their beds for the night all over the world. A little fairy comes to visit each one of them and gives them a little package tonight. Not a single one can be forgotten or else the cyber insurance monster will come and eat it. Some packages we have to deliver by hand, and some will be delivered by our mobile device management system, or MDM for short. Not only will packages be delivered; they will get installed, too. Before we set out on our great delivery, we gotta configure and build the process, test it to make sure it works, then communicate to our users about the change. Another teammate will take care of communication. Good thing. I’ve never had a knack for niceties. We start laying down the framework of how this should go, which packages go where, and the order they get installed. Some post-install scripts are needed to trigger the installation. We use this opportunity to include some tools that will activate the license automatically for us, then report back if it worked for compliance. This is the kind of task that could take months to complete, but we gotta do it all tonight. Before my time, there used to be some people who had to do this by walking around with a USB key, delivering packages by foot. Some of the less savvy folks in our organization still think that’s the best way. When you're running bleeding-edge software that needs frequent patches on all those systems, there’s no way you'll find me getting my steps in to do that. Now I let my fingers do the delivery and leverage that with automation. Glad we built this infrastructure. It’s gonna come in clutch tonight. Just gotta make sure these packages work first. Pizzas arrive. Good timing. I was getting hungry. Hope the wife and kids are enjoying theirs, too. I fire off a text to let them know I love them. No response. It feels chilly. I try to keep my thoughts focused on hoping they're just having a good time, too busy playing some silly game to check their text messages. [Music] We step away from our desks as we eat and chat about the situation. I’d rather not get pizza grease on the keyboards. Besides, we're making good progress. Someone asks, why the rush to get this out now? Why not wait ‘til after the holidays? We have our theories. Maybe they aren’t 100% the intruder is completely gone. Maybe they don't think we’ll be able to manage it when we get back. Maybe someone screwed up massively and they're trying to hide it. How did someone break into our network anyway? I thought we led with the philosophy of least privilege. Hell, our password policy is so annoying, fifty percent of my job is just helping people navigate that headache. But it still bugs me. Why weren't we called in earlier? Sure, we're just sysadmins, but surely we could have helped out more, at least given us more time to get this endpoint detection deployed. I’m feeling frustrated, also motivated. Good pizza will do that. I get back to the task at hand and see how things are progressing. Hopefully the MDM has delivered some packages already. I refresh the screen. Nothing’s working. The MDM is great; it’s up and sees all the mobile devices, but it doesn't like these packages. I start mumbling things about this endpoint protection company and wonder again who purchased this product. What kind of shoddy system do we have that our MDM refuses to work with it? This is a big roadblock. We have this endpoint detection solution, a package that we want to deliver to our devices, but our delivery mechanism is not delivering them. How else am I gonna get this out properly? I’m not walking around with USB sticks. Not in this weather. Even if I wanted to get my steps in, these devices are all over the city tonight, maybe all over the country. I have to find a solution to install this remotely. Maybe I can install it locally, capture the changes, build a new package from that? I think that’s the superpower of a good sysadmin, resiliency. You hit a roadblock, you don't give up and go home. As much as I’d like to, it’s not in me to do that. I have to look for another solution. I’ve got lots of ideas brewing in my head. Now it’s time to take a sip of one, see what it tastes like, and try it out. Progress gets further, but now we're getting licensing errors. The package doesn't get installed properly and quits. I’m getting frustrated. But one of my colleagues chimes in, says something about the order of operation. They figured out you need to get the certificates installed before anything else. The license server won't communicate without it. Okay. It’s a two-step process. We try it, build a new package, test the delivery. It works. [Music] The device accepts the delivery and the package is installed successfully. High fives around. Sometimes it feels like my team is a bunch of magical elves. Now to stress-test it. Dozens of systems are now picking up the new software and installing it. It’s working great. Looks like this one’s the winner. A few hundred devices are now updated. We watch as the great delivery spreads across the rest of the devices. Looks like smooth sailing from here on out. I tell the team that should be good enough. You all can head home now. I’ll monitor the rest of the deployment, make sure the packages arrive to where they need to and install properly. I insist they go home, and tell them to enjoy the holiday. I’ll see everyone in two weeks. One says they’ll see me next year. Har-har. The team packs up and sets their out-of-office messages and wishes everyone a good holiday as they leave one by one. I’m alone in the office. It feels even quieter than before, like an abandoned movie theatre. There’s not much more I need to do, really. I could just sit back and let the progress bar do its thing. Deployment is rolling out smoothly. No hiccups. I feel my shoulders drop and relax a little. My coffee mug is cold now. But something is still nagging me. What really happened here? [Music] I send a message to the CSO. Maybe I can coax out more details from him now that we're making progress. I’m collegial. I don't let my disdain show through in the e-mail, just kindly ask if we could get more details and what we could learn. I’m not expecting a word back today, but good to get my thoughts on the page. If I don't do this now, I’ll probably forget later. E-mail sent. Check the progress bar; it’s moving. Happy to see it. I start doing some mental math on when I might get home. Something is still nagging me, like a moth is flying around my skull, trying to find a way out. Notification from my e-mail. He’s replied. That was quick. His response is brief, to the point. There’s nothing further to report, it reads. The lessons learned are those of standard security practices. It continues; accounts should be provisioned, access via the practice of least privilege. Practice good password hygiene. Don't store passwords in plain text. That last point catches my eye. Don't store passwords in plain text. Did someone screw up that royally? We don't store passwords in plain text. Everyone knows that. Did someone put their password somewhere for everyone to see? Does he know more than he’s letting on? His message ends with a platitude of gratitude for my team’s efforts in the roll-out and well wishes for the holidays. I’m partially annoyed, but I get it. He can only say so much. Still, the air of secrecy bothers me. Hard to feel like you're on the same team when you're met with this kind of response. I look once more at the progress of our great delivery. It’s happening, but there’s still a ways to go. Hm. I’ve got some time. Maybe I could figure this out. [Music] I take my feet off the desk and sit up. Okay, sure, I’ve got limited access. I’m not part of the security team. But as a sysadmin, I’ve been exposed to some of the tools out there, and I’ve been getting more interested in how blue teams and red teams operate. I figure, what the heck? Not like I could do more damage. I really want to get to the bottom of this. Maybe if I figure it out, then I could rub it in the CSO’s face. Okay, where to start? Any way to check recent changes from the security team? Maybe they put something in quarantine? I check the VLANS for anything that’s been put in timeout, log into the host manager, take a poke around. I see some systems are getting blocked, but those are old quarantines. Timelines don't match up. Maybe Active Directory could give me some clues? Use the LDAP tools to filter users. It takes a bit of fiddling, but I could grep the ones whose access has been restricted or changed. Should I have this level of access? Maybe not, but it helps when deploying software to specific users or labs. Got a limited number of licenses for an app? Use the directory tools to detect when a specific group of users logs in and allow them to use it. Got a lab with specialized hardware that needs drivers? Directory comes in handy for that, too. Search complete. Same deal. No dice. No smoking gun. Okay, I’m starting to run out of ideas. I know there’s a lot more security specialists can do, but I need to know both how to use those tools and have access to them. Neither of that I have at the moment. Hold on, what about this fancy new endpoint detection? They were so adamant to deploy it. Maybe it could reveal something to me? They gave us access to the admin console. That’s how I got the binaries to deploy it. Enough machines are running it now. Something might come up. I log in and start looking for clues. Neat; I could see all the systems. But first it all looks blurry to me. I don't understand this tool. I sit with it for a while and just look around. It slowly comes into focus. A sea of devices are all reporting in, different colors and icons and numbers indicating the health of each endpoint. Eventually my eyes sharpen enough to see what executables and commands are being detected and blocked as malicious. Timestamps, too. This might help me find the source of the intrusion. Sweet. This is useful. I click around to find the list of suspicious commands being blocked. They seem to be active in the network right now. [Music] Amazing. I could see what commands they were typing right now. This is incredible. I found them. I really did. But they don't know I’m watching them. There’s plenty of activity, scripts and commands getting blocked left, right, and center. Whoever’s on the other end of that console is not having a good time right now. But which computer are they on? Whose system got compromised? Okay, I sort the list of hosts that are being reported to get a sense of where the activity started. This is it, the final reveal. The answer to my most burning question will be shown when the page loads. The page loads. It’s like seeing a witness finally crack under pressure and just start blurting out who done it. The news makes me gasp. It was my server, a server I’m in charge of, my baby I brought to life, fed, took care of all these years, the machine I hardened, patched, optimized, upgraded, and fixed countless things on in the past. I read the server name three times just to make sure. I can't believe it. Someone has broken into my server and is in there right now. They're running scripts and tools I’ve never seen before, things that shouldn't be on these servers. I always try to follow best security practices. How did they get control of my system? Back to the endpoint detection tool. I need to know more. I interrogate the witness again. Tell me who did this. Tell me the username they're logged in with. It speaks. I see a body under the streetlight. It was me. My domain username is actively trying to exploit this system and the network. My fingers go up to my temples like they're trying to hold my face from falling off. I stop breathing and just stare. How could it be? My heart sinks more every command I see my username trying to execute. Every time an illegal script is run, it’s like another stab in my chest. This doesn't make any sense. I SSH into patient zero, run a history command. Holy shit. It’s real. The logs, the tools, it’s all there. [Music] I was the source of the infection? But how? How did they get my credentials? I am very, very cautious around e-mails and suspicious links. I don't reuse my passwords. Hell, I don't even leave my laptop open when I leave my desk. How the hell did this happen? I have to find out. The question burned through everything else in my head like a supernova. I no longer had the capacity to think about the snow or holidays or dinner, if the kids are still up or how the wife is. I was dialed in now, and dialed in is just a pretty way of saying gone. I need to know. Did I leave my password on this computer somewhere? I run a grep command, look through all the files on the server, see if a few characters of my password are present anywhere. I see it searching. Then one hit, a post-install script. I know this script. It’s a script I wrote and used on this machine a few weeks ago. I open it up and look at it. My password is staring at me like a pizza stain on my shirt. It was right there, naked, exposed, in plain text, like a diary left open on the kitchen table. What's worse, it’s on a file that’s readable from the internet. Shit. I was the source of this intrusion. My head races about all the ways I should have built the script better, how I should have been better. I didn't need to feed my password in plain text, but in my rush to get this one package deployed, I didn't put enough care to find another way at the time. I didn't clean up after my sloppy deployment. I felt it settle over me like a wet overcoat in December; heavy, cold, and fitted exactly like the tailor had taken my measurements a long time ago and only now delivered. Does the CSO know this? Is this why he won't answer my questions? What's going to happen next? I could own up to my mistake, let my team know it was me. I could try to hide my tracks, remove the evidence of my screw-up. I could just ignore everything and hope it all goes away. [Music] The progress bar finishes. All systems now have endpoint detection on them. I’ve done what I was told. I’m done for the day, physically and mentally, maybe even more than that. You know what? I think this server of mine has had enough for today, too. I’m gonna give it its own holiday break. I shut down the server. I shut down my computer. I stand up from my desk. The office feels even quieter now, like the moments after an accidental gunshot. I need to head home. I’ve had enough. My kids won't be up, but hopefully my wife will be happy to see me. At this point I don't know if it’ll help or hurt more to tell her what happened. There are still a lot of questions. With some luck, the snow will cover them all up. I left that night hoping the network is secure, but not knowing if my fate was. JACK: A big thank you to Emi for coming on and telling us his story. This show is made by me, Full Stack Slim, Jack Rhysider. Our producer is Packet Pete, AKA Sean Powers. This episode was mixed by Proximity Sound, and it was sound designed by Garret two-factor Tiedemann. Our theme music is by the mysterious Breakmaster Cylinder. To the user who keeps opening tickets that simply say ‘It’s not working’ with no context or description of what isn't working, I hope you get coal for Christmas. This is NoirNet Diaries.
 
 ### [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027)
 2026-12-15 · OpenAI Blog
@@ -113558,7 +109994,7 @@ Evidence: first-party · single source · full text
 What we need is a mechanism that enables us to strike a middle ground between these two extremes. Happily, such a mechanism already exists, and better yet, it is one of the most battle-tested institutions in American capitalism: insurance. Insurance incentivizes market participants to strike an appropriate balance between safety and innovation through the discipline of prices. Rather than relying purely on subjective judgments about the level of risk posed by a frontier AI system, insurance brings people with money on the line to the table. Their job is to price that risk, rather than simply write about it, or develop wholly subjective opinions about it. Insurers have a real incentive to see development and deployment go forward: after all, successful underwriting is how insurers make their living. Yet they also have an incentive not to race to the bottom on safety: if they underwrite something that causes harm, there is a good chance the insurer will be the one that has to pay, and paying out claims is precisely how an insurer loses money. If they dramatically misjudge risk, the insurer could even face bankruptcy. This is arguably a more severe incentive than even the regulator has to avoid calamity: a catastrophe that a regulator missed can often, perversely, lead to the regulator gaining more power. No regulator goes bankrupt for their mistakes; insurers can, and sometimes do.
 
 ### [Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements](https://blog.cloudflare.com/terms-and-privacy-policy-update/)
-2026-12-14 · Cloudflare Blog · Microsoft Security
+2026-12-14 · Cloudflare Security · Microsoft Security
 Evidence: first-party · single source · full text
 
 > Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...
@@ -113942,6 +110378,10 @@ In 2023, Axon told investors it believed the technology “should” be develope
 In a perfect world, Lipton says, law enforcement would use force only when appropriate, be transparent, and be free of racial bias. Under those circumstances, the public could have a reasonable debate about the use of such technology. “But that’s not the reality we’ve been living in,” she says.
 
 Additional reporting by Dhruv Mehrotra.
+
+### [KPMG 2026 Global CEO Outlook Banking & Capital Markets](https://news.google.com/rss/articles/CBMingFBVV95cUxOWWQ3WG1MdXdvRUttLXlzU3JsN05keEsxdTRJaDZGb3JSWld3QkRmZ29Vb1c5Z25id3FpMFZRZy1rRURhVWZfdFdEOTROMUdZaF9WVjVydnR4N1hHWmJjOXhaN0ZsOHVINFhEbXNkYW1zQk9mTUdwd1k2blVvcGVWOS1VN0hiamxwQXJjS3ZiUDNLWk1uRUo2RXhOYnRxUQ?oc=5)
+2026-12-14 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [Kudelski joins CrowdStrike’s Project QuiltWorks to reduce AI risks](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMUVrZ1lGME5YOTJKQkdyMEtOOWlRdl9nMTc1MXZVb0k0OHZ3VExHVk55cFo2X0RqdThZaVdUdUp2WEJXRE4zM01MYmttRWd5bkw1b1pzMXZJZDUwX1EzQ2tHX29TU2J4TW9TN2YwTFp1aVdzVmJEUG9mVEJFUHo3OVNzcWowT3d6R1ZUSmVSNF8wNXFaV2hqRndsZjc0WVNMak55dlJJQ0tQWXI3V05IZU9FaHZQTVJqWkdEZ3VEQkxwRVl4VFVMOG1iZmJabWVheHYxdA?oc=5)
 2026-12-14 · Google News: Kudelski Security · CrowdStrike
@@ -114870,7 +111310,7 @@ See their stories
 The post 2026 Silverfort Identity Icons: 6 Identity Security leaders recognized as best in class appeared first on Silverfort.
 
 ### [Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography](https://blog.cloudflare.com/pq-your-domain/)
-2026-12-11 · Cloudflare Blog · Cloudflare
+2026-12-11 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > This post will start by covering the features available right now to protect sites proxied by Cloudflare, along with information on what you can do to update your settings on...
@@ -115311,10 +111751,6 @@ If you want company while you figure it out, find a peer group. I think peer gro
 
 Not sure where to start on guidance for using AI safely at work? Check out our AI security policy guide.
 
-### [ETR Benchmarking Study](https://news.google.com/rss/articles/CBMic0FVX3lxTE1qWVg5aGJQZnpCU0FGS3FUMFlwUS1aRzQ0WGFqc1g5S2J6U2FYYnB5Skd5OEt3RFNFSkx3Ymt2cUR0T1RwU2FMelBmbTRWb2RzWkZEeEtoTUxVbHNmTC1YOWxyaFVRYXA1QWRVMjlleTRsVUk?oc=5)
-2026-12-11 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
 ### [Is Speed a Virtue?](https://www.guidepointsecurity.com/blog/is-speed-a-virtue/)
 2026-12-11 · GuidePoint Security Blog · GuidePoint Security
 Evidence: first-party · single source · full text
@@ -115393,10 +111829,6 @@ Building Resilience Against the AI Security Triple Threat
 
 ### [5 Best Hardware Wallets (December 2026)](https://news.google.com/rss/articles/CBMiXEFVX3lxTFByYzV5UEpndzZKTGtHMmFmV05BRWU1R3dvckhsUmh5OFpXdGJWOWlZQUdFQ3lRSXJ5X2VMV1lPVVJ2U3Nkb2Z6UDhZY29tMDhaY2NOdUJ6aVJsc2NW?oc=5)
 2026-12-11 · Google News: Kudelski Security · Kudelski Security
-Evidence: aggregator · aggregator only · no text
-
-### [How Trump’s Cyber Director Pick Has No Technical Experience in Cybersecurity](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUaUlmbWZEeFFIMmlGZFdBdEhmdjRlWUtvSkhqVUdCcWw3THJxdzA0c1BhTHlqUEdBTDVXWUlOZjRqXzhqOG0yYXZyWTJhY0pqcFE?oc=5)
-2026-12-11 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
 ### [Accenture to Establish Cybersecurity Advanced Center in Singapore](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdW9ORGk3c285NUw1c1lWZVZWSDg4WVcyT0xSenRROFZKSS1GWTY1aHdZaVhyRkhfSTNhODViTlhEX2pYcjlad08wU2thU1l6ZWVPZS10ajR6RmRIYzR1aE5FLV9tTzRhU082MFNjM0pZR1hEelhHRVB1R1BFc1d5Wk1FRnJmSHBlbTdCbkpfVzNpOUZFZlNBRWpVV2c2Zk9RbGZwbHpZdkFvWXZybnFfZ3ZkVQ?oc=5)
@@ -115542,6 +111974,224 @@ Start by ensuring logs are collected from all relevant systems, especially ident
 Then rehearse: give an agent the logs from a past incident and see how long it takes to produce a timeline that your responders agree with. Confirm during a rehearsal that your model will do the work, because safeguards meant to stop attackers can sometimes block the analysis of real attack data. Work with us to get Defense Access in Claude, or your provider’s equivalent, before an incident occurs.
 
 We’d like to hear what you’ve tried in your organization, and what has and hasn’t worked, and where you still need support. Reach out to your account team to provide feedback, or send an email to cyber-defenders@anthropic.com.
+
+### [PQC migration: Find your 256-bit elliptic curves before March 2027](https://www.sysdig.com/blog/pqc-migration-find-your-256-bit-elliptic-curves-before-march-2027)
+2026-12-11 · Falco / Sysdig Blog · Falco / Sysdig
+Evidence: first-party · single source · full text
+
+> Researchers at each company independently found the cryptographic weaknesses while testing unreleased models, and reported them to the US government
+
+On December 5, 2026, Anthropic and OpenAI confirmed what the security community had assumed for three days: the discoveries the NSA referred to in its December 2 advisory came from research at the two frontier AI labs. Researchers at each company independently found the cryptographic weaknesses while testing unreleased models, and reported them to the US government.
+
+Unfortunately for defenders, the most important part of the announcement was left out. Like the NSA, the frontier labs’ joint statement didn't say which encryption algorithms were affected. However, between analyses by security researchers and disclosures made by organizations behind major browsers, it appears that P-256 is the curve in question.
+
+Post-quantum cryptography (PQC) and computing will remain a headline well into 2027. In a blog we published on December 4, our advice was to hurry up, not panic, and start with an inventory. That still holds, but the story has already evolved.
+
+Let’s explore what has been confirmed in the last week, and how Sysdig can help.
+
+What Anthropic and OpenAI confirmed (and what they left out)
+
+Here’s what stands out about Anthropic and OpenAI’s joint statement:
+
+They found it separately. "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet."
+
+They never specified what was found, where, or when.
+
+They reported it to the government. The statement says the labs "promptly reported these weaknesses to the US government" and that "the government referred to these discoveries in its December 2 announcement."
+
+That's the link between the labs and the NSA advisory that was previously missing.
+
+It's a math problem, not a bug. "The weaknesses are in the underlying mathematics and have always existed."
+
+There's no patch for this, only migration to a more secure encryption method. Migration has been encouraged for the last few years. This is the fire to really get things moving.
+
+NIST's post-quantum standards are not affected. The statement says the findings "do not affect NIST's post-quantum standards and they aren't an immediate threat to the public."
+
+This means migration should be to the NIST standards: ML-KEM and ML-DSA.
+
+They're moving their own systems. Both companies are "aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier."
+
+This matters. It indicates that all organizations need to take the steps to start moving.
+
+They're keeping the details. Access to the findings is restricted, and the labs "are not publishing our methods or exact discovery timelines."
+
+All we need to know is that now is the time to begin migration to NIST standards. No one needs to know what the weaknesses are to understand that, including adversaries.
+
+The lattice papers and the NSA advisory
+
+The labs’ announcement is a net new finding. They say it’s unrelated to Anthropic’s lattice cryptography papers shared on November 30, which some security professionals initially thought the NSA advisory was referencing.
+
+Nevertheless, the lattice work is real research, and the CIRG assessment still stands: the attack is asymptotic, the scale is "galactic," and ML-KEM and ML-DSA remain the destination for every migrating organization. Two separate stories landed in the same week, but the NSA advisory should be the one shifting your calendar.
+
+Why the evidence points to P-256 (though it still remains officially unconfirmed)
+
+No government agency or frontier AI lab with a name attached has confirmed which algorithm is behind the research. Many independent signals point in the same direction, though. Those include:
+
+Source
+
+What it says
+
+NSA advisory, Dec 2
+
+Inventory step flags algorithms "not approved in CNSA 2.0 or CNSA 1.0 (e.g., DSA, elliptic curves other than P-384 or P-521 for ECDH or ECDSA, EdDSA, deprecated Diffie-Hellman groups, pairing-based cryptography)." RSA is not called out.
+
+Google Chrome, Dec 3
+
+"As of March 15, 2027, Chrome intends to stop trusting Certification Authority (CA) keys using ECDSA P-256 (secp256r1)."
+
+Mozilla, Dec 3
+
+Says the nature of the discoveries "has not been disclosed to Mozilla," but it understands there has been "a substantial advance in classical cryptanalysis of at least one widely deployed public-key cryptosystem."
+
+Let's Encrypt, Dec 3
+
+Recommends ACME clients default to 384-bit ECDSA and 3072-bit RSA.
+
+Filippo Valsorda, Dec 2 and Dec 4
+
+Reads the advisory as saying 256-bit elliptic curves (P-256, X25519, Ed25519) "are likely broken or significantly weaker than we thought." Says the AI-lab origin points to a classical attack, since no quantum algorithm would present a significant threat without major progress in quantum hardware. On December 4, asked whether he stands by it: "Yes. Completely."
+
+Bruce Schneier, Dec 3 update
+
+"I just heard from a reliable source that ECC P-256 was broken... I don't know the details (and they matter), but other things are safe (for now)."
+
+Matt Huang and Nadim Kobeissi, Dec 4-5
+
+Huang says he was briefed and that the attacks are classical and apply to "not just a single curve." Kobeissi says 128-bit-security curves look "partially weakened without being broken outright."
+
+There's also dissent worth considering. Blockstream researcher Jonas Nick has said the evidence for a broken 256-bit curve is "very thin", since the advisory still recommends the larger P-384 curve. Chris Krebs has noted that a weakness doesn't necessarily translate into a practical attack against deployed systems.
+
+One estimate from Ledger CTO Charles Guillemet puts an attack at roughly $860 billion in rented GPUs per key, or $1.5 billion to $15 billion with custom chips. That should calm any fear that this may happen anytime soon.
+
+What "broken" actually means in cryptography
+
+Schneier's December 8 essay is the best definition and reminder here. Cryptographers use "broken" to mean weaker than expected, not "someone can read your encrypted email now." He explains that an attack needing a planet-sized computer and a tenth of the age of the universe still counts as a significant break, because it means the math moved.
+
+Regarding the elliptic-curve finding, Schneier points to evidence that the NSA knew about this type of attack a decade ago, but also says it isn’t practical enough to subvert any real-world security yet. No surprises there. The real takeaway from the essay is that AI-driven cryptanalysis is speeding up, so organizations need to be crypto-agile and be able to swap algorithms as easily as they patch systems. (That’s not panning out so well right now, though, is it?)
+
+So public record has yet to name the algorithm, but the weight of independent signals points to 256-bit elliptic curves and a classical attack. However, the cost of carrying out a successful attack is probably high enough that this is only currently a nation-state problem. But because the labs say these weaknesses have always existed and AI keeps getting better at finding them, this will change in due time.
+
+What Google Chrome's March 15, 2027 P-256 deadline means for your certificates
+
+Google Chrome's announcement is the clearest public action deadline, so it's worth reading closely, but it’s still not an official release of what’s going on.
+
+It targets CA keys, not every P-256 key. Websites whose certificates chain to a P-256 CA will need a new certificate from a CA that doesn't use a P-256 key, ideally one that's CNSA 1.0 compliant.
+
+The failure mode is loud. After March 15, 2027, Chrome plans to show a full-page interstitial to users visiting sites whose TLS certificates chain to an ECDSA P-256 CA.
+
+Google went further than the deadline. It strongly encourages operators to move their own server keys off P-256 and to adopt hybrid ML-KEM key agreement (X25519MLKEM768).
+
+It says nothing about why. Again, the Chrome announcement never mentions the discoveries, but a hard trust deadline on a class of root keys seems more like an inference than a hunch. This aligns with the 2027 Let’s Encrypt and Cloudflare deadline shifts too.
+
+Where to find P-256 in your environment
+
+We suggest asking first: which endpoints already negotiate a hybrid post-quantum key exchange? Then, there’s a second question to ask: where do 256-bit curves sit in your chains of trust?
+
+P-256 isn't one thing. It shows up in several places, and each one fails differently:
+
+Key exchange. TLS connections that negotiate P-256 or X25519 without an ML-KEM hybrid are what are at risk for harvest-now-decrypt-later attacks. Valsorda's guidance is to drop 256-bit curve key exchange first, by moving to ML-KEM hybrids.
+
+Certificate chains. A P-256 CA key anywhere in the chain is what triggers Chrome's March 15 distrust. Leaf certificates with P-256 keys aren't covered by that rule, but they're still on the migration list.
+
+Signatures and tokens. JWTs signed with ES256, ECDSA SSH keys, code and image signing keys, and cloud KMS keys on P-256 are all signature-side exposure. Migration of authentication encryption was previously a lower priority because breaking it later doesn't expose past conversations. But with the accelerated pace of AI research, it's moving up.
+
+One key detail makes the hybrid useful even under uncertainty. X25519MLKEM768 runs a classical exchange and ML-KEM together, and an attacker has to break both. If the classical half turns out to be weaker than we thought, the ML-KEM half still holds. That's why the NSA, per Valsorda's reading, is explicitly allowing it.
+
+For systems that can't move to a hybrid yet, the stopgaps are consistent across sources: P-384 for key exchange (Mozilla notes it works even on TLS 1.2 servers), and RSA 3072 or P-384 for authentication and PKI roots.
+
+How Sysdig can help
+
+Where the world stands on PQC migration has changed in just a few days. Sysdig’s engineers and customer support team is prepared to help:
+
+Capability
+
+What it does
+
+Status
+
+Docs
+
+CLI Scanner cryptography findings
+
+Detects certificates and public keys in an image's well-known locations (trust stores, SSH, web servers, Kubernetes PKI). Classifies each by key and signature algorithm and raises a finding when it's Insecure, At Risk, Interim, or unrecognized. ML-KEM, ML-DSA, and SLH-DSA raise none.
+
+Live in CLI Scanner v1.34.0. Customers must upgrade.
+
+CLI Scanner (VM mode) and release notes
+
+Cryptography findings in Supply Chain
+
+The same key and certificate findings in the Sysdig platform, filterable by cipher.
+
+Available in some regions beginning December 9. Customers should continue to check as other regions are updated.
+
+Supply Chain findings
+
+TLS and SSH visibility
+
+Validated Network Exposure now records TLS versions, key exchange group, cipher suite, and certificate key and signature details for exposed endpoints, plus SSH key exchange and host key algorithms. Searchable in Graph Search, so you can ask which endpoints negotiate X25519MLKEM768 and which still negotiate X25519 alone.
+
+Live in AWS and GCP. Requires Validated Network Exposure to be enabled. Limits: compute hosts only, not Kubernetes workloads; TLS on common web ports and SSH on port 22.
+
+Validated Exposure, use cases, and Graph Search
+
+Sysdig Post-Quantum Readiness policy (CSPM)
+
+Flags load balancers, API gateways, and Linux hosts that could use post-quantum key exchange but don't. Inventories RSA and ECC keys in AWS KMS and GCP Cloud KMS. We also tightened existing cryptography checks.
+
+Live in AWS and GCP. Customers must opt in and turn it on.
+
+Posture policies
+
+Threat Intelligence Feed
+
+Sorts your internet-facing endpoints into broken, quantum-vulnerable, interim, and no post-quantum key exchange, and says what to fix first.
+
+Live in the Threat Intelligence feed. Endpoint results need Validated Network Exposure to be manually enabled.
+
+Threat Intelligence
+
+Managed Risks
+
+Two new managed Risks: Publicly Exposed Host Using Broken Cryptography (High) and Publicly Exposed Host Without Post-Quantum Key Exchange (Medium). Hosts only for now.
+
+Available
+
+Risk definitions
+
+Runtime detections
+
+An initial set of four rules to detect weak or legacy cryptography still in use, in line with the NSA's guidance.
+
+Rolling out the week of December 14.
+
+Linux Falco library
+
+With Sysdig, know where your 256-bit curves, weak keys, and non-hybrid endpoints are. While the algorithm is unpublished, there is no way to detect an attack at the workload level. The runtime rules are a backstop for the NSA's "weak, legacy cryptography still in use" advice, which is the part of this you can actually act on. Inventory first, then detections to catch backsliding.
+
+Six steps to take now: P-256 and PQC migration checklist
+
+You can't migrate everything in a day. Here's what's worth starting now:
+
+Check your certificate chains for P-256 CA keys. Run the check below against every public endpoint, and ask your CA or hosting provider about replacements before March 15, 2027.
+
+Turn on X25519MLKEM768 wherever you terminate TLS. Load balancers, ingress controllers, and CDNs first. Where you can't, enable P-384 key exchange as the interim.
+
+Automate certificate issuance. Mozilla's advice is to support ACME so you can replace certificates without a human in the loop. If Chrome sets another deadline, this is the difference between a ticket and a fire drill.
+
+Hunt for P-256 outside TLS. Look for ES256 JWTs, ECDSA SSH keys, image and code signing keys, and KMS keys on P-256 because they won't show up in a certificate scan.
+
+Ask your vendors the same question. Which of your suppliers terminate TLS for you, sign your artifacts, or hold your keys, and what are their dates? Cloudflare has said it will require its critical vendors to use PQC. You can ask the same of yours.
+
+Practice the swap. Both CIRG and the NCSC stress agility. If rotating a certificate takes a quarter, you've found your actual risk.
+
+The bottom line
+
+You don't need the algorithm's name to know what to do. The evidence points to 256-bit elliptic curves, though it hasn’t been officially confirmed, and Chrome's March 15, 2027 deadline is firm regardless. Get your key exchange onto a hybrid, find the 256-bit curves in your chains of trust, and make sure you can swap an algorithm without an excessive project plan.
+
+While an attack like this is expensive today, AI is getting better at finding these kinds of weaknesses all the time. The teams that can rotate quickly will adapt in days, not quarters, and stay ahead of potential threats.
+
+Sysdig will continue to publish more information as it becomes available.
 
 ### [Evaluating and tuning GPT-Live conversations with Audio Understanding](https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding)
 2026-12-11 · OpenAI Blog
@@ -115826,224 +112476,6 @@ If you’d like to automate the loop, you can give Codex a goal and a stopping p
 Tune the shopping assistant’s GPT-Live voice using the rubric above. In each round, change one session instruction or revise the voice description and generate a new voice. Replay the same caller recordings and use Audio Understanding to score the replies against the rubric. Compare the results with the best run so far. Save the prompts, voice IDs, recordings, and scores. Stop after ten rounds or when every relevant criterion earns a Full pass. Flag any regressions and anything you couldn’t score.
 
 Two calls can have the same transcript and yet leave a customer with very different impressions. Thanks to Audio Understanding, you can use details you hear in one call to create checks, run them across hundreds of other calls, and improve your audio-based experiences.
-
-### [PQC migration: Find your 256-bit elliptic curves before March 2027](https://www.sysdig.com/blog/pqc-migration-find-your-256-bit-elliptic-curves-before-march-2027)
-2026-12-11 · Falco / Sysdig Blog · Falco / Sysdig
-Evidence: first-party · single source · full text
-
-> Researchers at each company independently found the cryptographic weaknesses while testing unreleased models, and reported them to the US government
-
-On December 5, 2026, Anthropic and OpenAI confirmed what the security community had assumed for three days: the discoveries the NSA referred to in its December 2 advisory came from research at the two frontier AI labs. Researchers at each company independently found the cryptographic weaknesses while testing unreleased models, and reported them to the US government.
-
-Unfortunately for defenders, the most important part of the announcement was left out. Like the NSA, the frontier labs’ joint statement didn't say which encryption algorithms were affected. However, between analyses by security researchers and disclosures made by organizations behind major browsers, it appears that P-256 is the curve in question.
-
-Post-quantum cryptography (PQC) and computing will remain a headline well into 2027. In a blog we published on December 4, our advice was to hurry up, not panic, and start with an inventory. That still holds, but the story has already evolved.
-
-Let’s explore what has been confirmed in the last week, and how Sysdig can help.
-
-What Anthropic and OpenAI confirmed (and what they left out)
-
-Here’s what stands out about Anthropic and OpenAI’s joint statement:
-
-They found it separately. "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet."
-
-They never specified what was found, where, or when.
-
-They reported it to the government. The statement says the labs "promptly reported these weaknesses to the US government" and that "the government referred to these discoveries in its December 2 announcement."
-
-That's the link between the labs and the NSA advisory that was previously missing.
-
-It's a math problem, not a bug. "The weaknesses are in the underlying mathematics and have always existed."
-
-There's no patch for this, only migration to a more secure encryption method. Migration has been encouraged for the last few years. This is the fire to really get things moving.
-
-NIST's post-quantum standards are not affected. The statement says the findings "do not affect NIST's post-quantum standards and they aren't an immediate threat to the public."
-
-This means migration should be to the NIST standards: ML-KEM and ML-DSA.
-
-They're moving their own systems. Both companies are "aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier."
-
-This matters. It indicates that all organizations need to take the steps to start moving.
-
-They're keeping the details. Access to the findings is restricted, and the labs "are not publishing our methods or exact discovery timelines."
-
-All we need to know is that now is the time to begin migration to NIST standards. No one needs to know what the weaknesses are to understand that, including adversaries.
-
-The lattice papers and the NSA advisory
-
-The labs’ announcement is a net new finding. They say it’s unrelated to Anthropic’s lattice cryptography papers shared on November 30, which some security professionals initially thought the NSA advisory was referencing.
-
-Nevertheless, the lattice work is real research, and the CIRG assessment still stands: the attack is asymptotic, the scale is "galactic," and ML-KEM and ML-DSA remain the destination for every migrating organization. Two separate stories landed in the same week, but the NSA advisory should be the one shifting your calendar.
-
-Why the evidence points to P-256 (though it still remains officially unconfirmed)
-
-No government agency or frontier AI lab with a name attached has confirmed which algorithm is behind the research. Many independent signals point in the same direction, though. Those include:
-
-Source
-
-What it says
-
-NSA advisory, Dec 2
-
-Inventory step flags algorithms "not approved in CNSA 2.0 or CNSA 1.0 (e.g., DSA, elliptic curves other than P-384 or P-521 for ECDH or ECDSA, EdDSA, deprecated Diffie-Hellman groups, pairing-based cryptography)." RSA is not called out.
-
-Google Chrome, Dec 3
-
-"As of March 15, 2027, Chrome intends to stop trusting Certification Authority (CA) keys using ECDSA P-256 (secp256r1)."
-
-Mozilla, Dec 3
-
-Says the nature of the discoveries "has not been disclosed to Mozilla," but it understands there has been "a substantial advance in classical cryptanalysis of at least one widely deployed public-key cryptosystem."
-
-Let's Encrypt, Dec 3
-
-Recommends ACME clients default to 384-bit ECDSA and 3072-bit RSA.
-
-Filippo Valsorda, Dec 2 and Dec 4
-
-Reads the advisory as saying 256-bit elliptic curves (P-256, X25519, Ed25519) "are likely broken or significantly weaker than we thought." Says the AI-lab origin points to a classical attack, since no quantum algorithm would present a significant threat without major progress in quantum hardware. On December 4, asked whether he stands by it: "Yes. Completely."
-
-Bruce Schneier, Dec 3 update
-
-"I just heard from a reliable source that ECC P-256 was broken... I don't know the details (and they matter), but other things are safe (for now)."
-
-Matt Huang and Nadim Kobeissi, Dec 4-5
-
-Huang says he was briefed and that the attacks are classical and apply to "not just a single curve." Kobeissi says 128-bit-security curves look "partially weakened without being broken outright."
-
-There's also dissent worth considering. Blockstream researcher Jonas Nick has said the evidence for a broken 256-bit curve is "very thin", since the advisory still recommends the larger P-384 curve. Chris Krebs has noted that a weakness doesn't necessarily translate into a practical attack against deployed systems.
-
-One estimate from Ledger CTO Charles Guillemet puts an attack at roughly $860 billion in rented GPUs per key, or $1.5 billion to $15 billion with custom chips. That should calm any fear that this may happen anytime soon.
-
-What "broken" actually means in cryptography
-
-Schneier's December 8 essay is the best definition and reminder here. Cryptographers use "broken" to mean weaker than expected, not "someone can read your encrypted email now." He explains that an attack needing a planet-sized computer and a tenth of the age of the universe still counts as a significant break, because it means the math moved.
-
-Regarding the elliptic-curve finding, Schneier points to evidence that the NSA knew about this type of attack a decade ago, but also says it isn’t practical enough to subvert any real-world security yet. No surprises there. The real takeaway from the essay is that AI-driven cryptanalysis is speeding up, so organizations need to be crypto-agile and be able to swap algorithms as easily as they patch systems. (That’s not panning out so well right now, though, is it?)
-
-So public record has yet to name the algorithm, but the weight of independent signals points to 256-bit elliptic curves and a classical attack. However, the cost of carrying out a successful attack is probably high enough that this is only currently a nation-state problem. But because the labs say these weaknesses have always existed and AI keeps getting better at finding them, this will change in due time.
-
-What Google Chrome's March 15, 2027 P-256 deadline means for your certificates
-
-Google Chrome's announcement is the clearest public action deadline, so it's worth reading closely, but it’s still not an official release of what’s going on.
-
-It targets CA keys, not every P-256 key. Websites whose certificates chain to a P-256 CA will need a new certificate from a CA that doesn't use a P-256 key, ideally one that's CNSA 1.0 compliant.
-
-The failure mode is loud. After March 15, 2027, Chrome plans to show a full-page interstitial to users visiting sites whose TLS certificates chain to an ECDSA P-256 CA.
-
-Google went further than the deadline. It strongly encourages operators to move their own server keys off P-256 and to adopt hybrid ML-KEM key agreement (X25519MLKEM768).
-
-It says nothing about why. Again, the Chrome announcement never mentions the discoveries, but a hard trust deadline on a class of root keys seems more like an inference than a hunch. This aligns with the 2027 Let’s Encrypt and Cloudflare deadline shifts too.
-
-Where to find P-256 in your environment
-
-We suggest asking first: which endpoints already negotiate a hybrid post-quantum key exchange? Then, there’s a second question to ask: where do 256-bit curves sit in your chains of trust?
-
-P-256 isn't one thing. It shows up in several places, and each one fails differently:
-
-Key exchange. TLS connections that negotiate P-256 or X25519 without an ML-KEM hybrid are what are at risk for harvest-now-decrypt-later attacks. Valsorda's guidance is to drop 256-bit curve key exchange first, by moving to ML-KEM hybrids.
-
-Certificate chains. A P-256 CA key anywhere in the chain is what triggers Chrome's March 15 distrust. Leaf certificates with P-256 keys aren't covered by that rule, but they're still on the migration list.
-
-Signatures and tokens. JWTs signed with ES256, ECDSA SSH keys, code and image signing keys, and cloud KMS keys on P-256 are all signature-side exposure. Migration of authentication encryption was previously a lower priority because breaking it later doesn't expose past conversations. But with the accelerated pace of AI research, it's moving up.
-
-One key detail makes the hybrid useful even under uncertainty. X25519MLKEM768 runs a classical exchange and ML-KEM together, and an attacker has to break both. If the classical half turns out to be weaker than we thought, the ML-KEM half still holds. That's why the NSA, per Valsorda's reading, is explicitly allowing it.
-
-For systems that can't move to a hybrid yet, the stopgaps are consistent across sources: P-384 for key exchange (Mozilla notes it works even on TLS 1.2 servers), and RSA 3072 or P-384 for authentication and PKI roots.
-
-How Sysdig can help
-
-Where the world stands on PQC migration has changed in just a few days. Sysdig’s engineers and customer support team is prepared to help:
-
-Capability
-
-What it does
-
-Status
-
-Docs
-
-CLI Scanner cryptography findings
-
-Detects certificates and public keys in an image's well-known locations (trust stores, SSH, web servers, Kubernetes PKI). Classifies each by key and signature algorithm and raises a finding when it's Insecure, At Risk, Interim, or unrecognized. ML-KEM, ML-DSA, and SLH-DSA raise none.
-
-Live in CLI Scanner v1.34.0. Customers must upgrade.
-
-CLI Scanner (VM mode) and release notes
-
-Cryptography findings in Supply Chain
-
-The same key and certificate findings in the Sysdig platform, filterable by cipher.
-
-Available in some regions beginning December 9. Customers should continue to check as other regions are updated.
-
-Supply Chain findings
-
-TLS and SSH visibility
-
-Validated Network Exposure now records TLS versions, key exchange group, cipher suite, and certificate key and signature details for exposed endpoints, plus SSH key exchange and host key algorithms. Searchable in Graph Search, so you can ask which endpoints negotiate X25519MLKEM768 and which still negotiate X25519 alone.
-
-Live in AWS and GCP. Requires Validated Network Exposure to be enabled. Limits: compute hosts only, not Kubernetes workloads; TLS on common web ports and SSH on port 22.
-
-Validated Exposure, use cases, and Graph Search
-
-Sysdig Post-Quantum Readiness policy (CSPM)
-
-Flags load balancers, API gateways, and Linux hosts that could use post-quantum key exchange but don't. Inventories RSA and ECC keys in AWS KMS and GCP Cloud KMS. We also tightened existing cryptography checks.
-
-Live in AWS and GCP. Customers must opt in and turn it on.
-
-Posture policies
-
-Threat Intelligence Feed
-
-Sorts your internet-facing endpoints into broken, quantum-vulnerable, interim, and no post-quantum key exchange, and says what to fix first.
-
-Live in the Threat Intelligence feed. Endpoint results need Validated Network Exposure to be manually enabled.
-
-Threat Intelligence
-
-Managed Risks
-
-Two new managed Risks: Publicly Exposed Host Using Broken Cryptography (High) and Publicly Exposed Host Without Post-Quantum Key Exchange (Medium). Hosts only for now.
-
-Available
-
-Risk definitions
-
-Runtime detections
-
-An initial set of four rules to detect weak or legacy cryptography still in use, in line with the NSA's guidance.
-
-Rolling out the week of December 14.
-
-Linux Falco library
-
-With Sysdig, know where your 256-bit curves, weak keys, and non-hybrid endpoints are. While the algorithm is unpublished, there is no way to detect an attack at the workload level. The runtime rules are a backstop for the NSA's "weak, legacy cryptography still in use" advice, which is the part of this you can actually act on. Inventory first, then detections to catch backsliding.
-
-Six steps to take now: P-256 and PQC migration checklist
-
-You can't migrate everything in a day. Here's what's worth starting now:
-
-Check your certificate chains for P-256 CA keys. Run the check below against every public endpoint, and ask your CA or hosting provider about replacements before March 15, 2027.
-
-Turn on X25519MLKEM768 wherever you terminate TLS. Load balancers, ingress controllers, and CDNs first. Where you can't, enable P-384 key exchange as the interim.
-
-Automate certificate issuance. Mozilla's advice is to support ACME so you can replace certificates without a human in the loop. If Chrome sets another deadline, this is the difference between a ticket and a fire drill.
-
-Hunt for P-256 outside TLS. Look for ES256 JWTs, ECDSA SSH keys, image and code signing keys, and KMS keys on P-256 because they won't show up in a certificate scan.
-
-Ask your vendors the same question. Which of your suppliers terminate TLS for you, sign your artifacts, or hold your keys, and what are their dates? Cloudflare has said it will require its critical vendors to use PQC. You can ask the same of yours.
-
-Practice the swap. Both CIRG and the NCSC stress agility. If rotating a certificate takes a quarter, you've found your actual risk.
-
-The bottom line
-
-You don't need the algorithm's name to know what to do. The evidence points to 256-bit elliptic curves, though it hasn’t been officially confirmed, and Chrome's March 15, 2027 deadline is firm regardless. Get your key exchange onto a hybrid, find the 256-bit curves in your chains of trust, and make sure you can swap an algorithm without an excessive project plan.
-
-While an attack like this is expensive today, AI is getting better at finding these kinds of weaknesses all the time. The teams that can rotate quickly will adapt in days, not quarters, and stay ahead of potential threats.
-
-Sysdig will continue to publish more information as it becomes available.
 
 ### [Quantum Computing: The Impact on AI and Cybersecurity](https://delinea.com/blog/quantum-computing-the-impact-on-ai-and-cybersecurity)
 2026-12-10 · Delinea Blog · Delinea
@@ -116637,6 +113069,10 @@ Trend Predictions Roundtable 2026
 2026-12-10 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
+### [How retailers can prepare now for an agentic future](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTEJWdGhJOWFDakFxQjFqS1VJejdodW5vblVKTHN5U3lXSEhtb2JWaEUtcGxDUFV5cE5lc2VsTUtHOVFFa3hMWlJMSUhJbUxSQ2tMdGdwQU5LLVVOWlhiNFJ0QUswTkF3ZlBvVndrSWFxSmtiUFNqSGV0QnZiNlVaSE9iYlVKSUJuUi1kOEVkMXFjeWdteW50ZjVrMlZKS1BPWU9aRnNkRm8?oc=5)
+2026-12-10 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
 ### [The AI Security Tipping Point | 2027 Predictions: Part 1](https://www.levelblue.com/blogs/levelblue-blog/the-ai-security-tipping-point-2027-predictions-part-1)
 2026-12-10 · LevelBlue Blog · LevelBlue
 Evidence: first-party · single source · full text
@@ -116857,14 +113293,6 @@ First 100,000 per month + $0.01 per additional repository
 
 Excited to see what you build! And as always, we’re hiring, so if you’re interested in helping us build and continue to scale Artifacts, apply here.
 
-### [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders)
-2026-12-10 · OpenAI Blog · Microsoft Security
-Evidence: first-party · single source · full text
-
-> Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach
-
-Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach. AI can help them review material from afar, translate across languages, find patterns and leads they might otherwise miss, and organize evidence to hold power accountable. That AI-assisted work can help defenders document abuses and get reliable information to journalists, lawyers, and public authorities more quickly, while leaving more time for the human work of building trust, expertly assessing the credibility of evidence, talking to more sources, and strategizing for maximum impact.
-
 ### [Put Your Security Data to Work in the AI Tools You Choose](https://www.rapid7.com/blog/post/ai-make-your-security-data-work-for-ai-tools)
 2026-12-10 · Rapid7 Blog · Rapid7
 Evidence: first-party · single source · full text
@@ -116902,6 +113330,14 @@ Start with a question your team already asks
 A good first use case is a recurring investigation question, such as “What happened around this unfamiliar login?” Identify the records an analyst normally gathers, connect an approved AI tool, and see whether the workflow helps them reach the evidence and an informed next step.
 
 The Gateway will launch with Rapid7 SIEM capabilities. Stay tuned for additional capabilities, including planned Exposure Management workflows in 2027. For current availability, supported tools, and setup guidance, see the MCP Gateway documentation.
+
+### [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders)
+2026-12-10 · OpenAI Blog · Microsoft Security
+Evidence: first-party · single source · full text
+
+> Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach
+
+Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach. AI can help them review material from afar, translate across languages, find patterns and leads they might otherwise miss, and organize evidence to hold power accountable. That AI-assisted work can help defenders document abuses and get reliable information to journalists, lawyers, and public authorities more quickly, while leaving more time for the human work of building trust, expertly assessing the credibility of evidence, talking to more sources, and strategizing for maximum impact.
 
 ### [Meet Wiz Dev Companion, security that works inside your coding agent](https://www.wiz.io/blog/introducing-wiz-dev-companion)
 2026-12-10 · Wiz Blog · Wiz
@@ -118328,7 +114764,7 @@ Graham Cluley
 Graham Cluley is an award-winning keynote speaker who has given presentations around the world about cybersecurity, hackers, and online privacy. A veteran of the computer security industry since the early 1990s, he wrote the first ever version of Dr Solomon's Anti-Virus Toolkit for Windows, makes regular media appearances, and hosts the popular "Smashing Security" podcast. Follow him on TikTok, LinkedIn, Bluesky and Mastodon, or drop him an email.
 
 ### [Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
-2026-12-10 · Cloudflare Blog · Cloudflare
+2026-12-10 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > 1 from Belgium is our only viable option for avoiding substantial court-ordered penalties
@@ -118377,22 +114813,6 @@ Get the word out. If you’re aware of anyone in Belgium who may be using 1.1.1.
 
 Longer term, this case illustrates the cost of pursuing content blocking across every layer of the Internet, regardless of the technical details. We urge policymakers and rightsholders to reconsider the approach to this issue and focus on collaborative efforts that are consistent with the architecture of the Internet.
 
-### [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai)
-2026-12-10 · OpenAI Blog · Secureworks
-Evidence: first-party · single source · full text
-
-> Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice
-
-Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work.
-
-### [Cybersecurity tops global CEOs' list of business risks: KPMG](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRHhQRVBnTEJ6OXNPUUdnTVNPbHVhSDZyNlYxQzk2VlVKMTV5dzY1LTNDd212QTUyaGlTOFNwekVXTU1hN0EzM2o2V2g0R19OUmlyZE9kNVdSM2phUFJYNjEzWXhNbm5pVXJFSEo2WEcwQ0NmYjdWY2lrcFZCbk5rcjZmblhoZEJ1OVNmQlpEWmVNQlBDZUNDWnVEeXMwNk5aRzQ0bmVPYnJWTE1pT29WUUFnUFFmYzdm0gG-AUFVX3lxTE4tYkphc2tkNEFWd1dPZGY1X1oxSEl1R2RZVmxqOC1pR202ZDBWX0hMVEdPRlJPZTFaRm11N2Y4STRBellNLUR2QUYxMW8ybGJmR0t6OWVsOXdyZlVIRnN0QUoyWjBlXzR1TlJ3cGR5WXRFUUZEZ2lUdWFyVEhpSUx3Q3FlTzZOQXhROFk5YXRMdzNlV2tlWFJOcWR2VktKZDJtVVc3bTZkdGVkb21vSlRGTW1TSktJbmZMZHRmR2c?oc=5)
-2026-12-10 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
-### [2026 KPMG Global Mobility Benchmarking Report](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHNOTlR4QTB0NWc0LWVuTGxmWjBPcnJQem80N1hrb2V3VFBLdTFaVEk4MkhUOVRfaVB2ZWZjQk9pU0w0Tlp0NTgzVUFUbThHWmtEM0RwcHQ5U2ltZlZhTkVEdVBFa1pXdWgzbFhWclJSS3Z0VjFreXBtWHo2dk80TW9nWF9nZFlRWFlsV1lpTS1qVFZz?oc=5)
-2026-12-10 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
 ### [NCC Group Reports 71.1% Rise in Cyber Security Adjusted EBITDA as Escode Disposal Boosts Annual Profit](https://news.google.com/rss/articles/CBMie0FVX3lxTE5WQ29Ca0FFbUFQSTJzdFpqdzJJZ0VlR19KRzBvR0duN0R2Z2NCZGZqNXpJV1RFc3k5N1RIWVdxRUlCZTFZaVBQOERSWEhBYjVrSDhwcWJ0UkdPR2c0YzZWLVRfMmdXdTNVV0tOdHhwUUpUYWVJb0Rib2dEMA?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
@@ -118416,6 +114836,22 @@ Evidence: aggregator · aggregator only · no text
 ### [NCC struggles to convince after Escode sale](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOelp4V1lqZ21OLXFDYzdtRzVZRzh5alhoREJZMFBEZmp5UHgxVG9KUHZZX3hFNE00M0NFa29wVGxZXzdBRl9NMHdiSG5XZGlpeTlWSkFwQjgxVEJVb1lGRmZXTFl5bC1UV1AxZkJzTnBYcTNqYkxBMnFnYVRPZjNtOUptMFoyOTZE?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
+
+### [Cybersecurity tops global CEOs' list of business risks: KPMG](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRHhQRVBnTEJ6OXNPUUdnTVNPbHVhSDZyNlYxQzk2VlVKMTV5dzY1LTNDd212QTUyaGlTOFNwekVXTU1hN0EzM2o2V2g0R19OUmlyZE9kNVdSM2phUFJYNjEzWXhNbm5pVXJFSEo2WEcwQ0NmYjdWY2lrcFZCbk5rcjZmblhoZEJ1OVNmQlpEWmVNQlBDZUNDWnVEeXMwNk5aRzQ0bmVPYnJWTE1pT29WUUFnUFFmYzdm0gG-AUFVX3lxTE4tYkphc2tkNEFWd1dPZGY1X1oxSEl1R2RZVmxqOC1pR202ZDBWX0hMVEdPRlJPZTFaRm11N2Y4STRBellNLUR2QUYxMW8ybGJmR0t6OWVsOXdyZlVIRnN0QUoyWjBlXzR1TlJ3cGR5WXRFUUZEZ2lUdWFyVEhpSUx3Q3FlTzZOQXhROFk5YXRMdzNlV2tlWFJOcWR2VktKZDJtVVc3bTZkdGVkb21vSlRGTW1TSktJbmZMZHRmR2c?oc=5)
+2026-12-10 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
+### [2026 KPMG Global Mobility Benchmarking Report](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHNOTlR4QTB0NWc0LWVuTGxmWjBPcnJQem80N1hrb2V3VFBLdTFaVEk4MkhUOVRfaVB2ZWZjQk9pU0w0Tlp0NTgzVUFUbThHWmtEM0RwcHQ5U2ltZlZhTkVEdVBFa1pXdWgzbFhWclJSS3Z0VjFreXBtWHo2dk80TW9nWF9nZFlRWFlsV1lpTS1qVFZz?oc=5)
+2026-12-10 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
+### [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai)
+2026-12-10 · OpenAI Blog · Secureworks
+Evidence: first-party · single source · full text
+
+> Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice
+
+Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work.
 
 ### [CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
 2026-12-10 · CrowdStrike Blog · CrowdStrike
@@ -119331,20 +115767,20 @@ It measures queries, not communities. This study doesn’t show our total footpr
 2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
-### [AI-driven cyber threats top 2027 telecoms risk radar as operators rethink talent and technology returns](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2loRHd5eGtVU3hGZ2xyQUUxSXRZM1BmaUFYRUxmajV2OXhzSFlDUzRvT1NNS0xoTDFIWVBVV2IxUzJrdFdVaDdoam9lTWZSM0sxbGNxbll5aXdXT2F3eVVXWkpvSUY5TGF2VDZuY3pERXNJUEVNTXZtVW15elRMcTZQSmZkdThkSEdod0NsRl9ySmZEaURyLWVJX3NLQ0phUTQwZlM0NVRQNldlWUFnU3laMDBkbFgzQnE2cEp6WG15V0FNUVBraFBRSkRIMDVwVWV0RWgtSm13enBrY0E?oc=5)
-2026-12-09 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
-### [Top 10 risks in telecommunications 2027](https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ0F2VUlKQnc0VFpZczFMTHhHVnJYbVl6VzJYVFdqQmJCcXBBUk1VZXJWdTdfTktPdzUtVEhXYUw1QWxUWVNsSUw0OC1LQ0J0S0xQTkxoTm0zcG5vazZfdlhCcFNVY2d6SVBET1Y4MDhHSnBPcGV6YXNVNU45Z0VsMHNEajBsSXBfTWdxckpnUmpRckhxRlZySTljSHJzaTNUNzItVUY4UzBZbUNqU3RQaXlndWw1Z28?oc=5)
-2026-12-09 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
 ### [Trellix brings AI cyber defence inside company networks](https://news.google.com/rss/articles/CBMiigFBVV95cUxPWERSYmU0anFaT1JMS2dnQlpRVElwQ1BITkhtV2M3aWVtYUtya3JkQ09YbHFacmpHeXZBV0taRUJmRnAwaXEtbEQzZ0RGQzBpTlp4WHpYaWdoaV9fMzFydlhETVRGSTVxRmhvMWdKUklwZmhFM3o1RWdCN29mM0xNN29mN0xHWlJWTVE?oc=5)
 2026-12-09 · Google News: Trellix · Trellix
 Evidence: aggregator · aggregator only · no text
 
 ### [How prepared is Colorado for AI's threat to encryption?](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMHhDMnpKMmp4aVo2SmJIQzhmUTQ4QmhtVENLT1p6R2dpd0JGdWZTOTRDYW83aEFXMGY5NGNNM3JWMlBqWk1kMTd0anI3T1BNNlRyZEpkaVBCN0paQVM4anpPUTVGOGFodWlwQ2N0VFk0dVVNTUkxTFhHSHhZOE9pZXRNaDYwTGJyZG11cEZmdmNQUmZz?oc=5)
 2026-12-09 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [AI-driven cyber threats top 2027 telecoms risk radar as operators rethink talent and technology returns](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2loRHd5eGtVU3hGZ2xyQUUxSXRZM1BmaUFYRUxmajV2OXhzSFlDUzRvT1NNS0xoTDFIWVBVV2IxUzJrdFdVaDdoam9lTWZSM0sxbGNxbll5aXdXT2F3eVVXWkpvSUY5TGF2VDZuY3pERXNJUEVNTXZtVW15elRMcTZQSmZkdThkSEdod0NsRl9ySmZEaURyLWVJX3NLQ0phUTQwZlM0NVRQNldlWUFnU3laMDBkbFgzQnE2cEp6WG15V0FNUVBraFBRSkRIMDVwVWV0RWgtSm13enBrY0E?oc=5)
+2026-12-09 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
+### [Top 10 risks in telecommunications 2027](https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ0F2VUlKQnc0VFpZczFMTHhHVnJYbVl6VzJYVFdqQmJCcXBBUk1VZXJWdTdfTktPdzUtVEhXYUw1QWxUWVNsSUw0OC1LQ0J0S0xQTkxoTm0zcG5vazZfdlhCcFNVY2d6SVBET1Y4MDhHSnBPcGV6YXNVNU45Z0VsMHNEajBsSXBfTWdxckpnUmpRckhxRlZySTljSHJzaTNUNzItVUY4UzBZbUNqU3RQaXlndWw1Z28?oc=5)
+2026-12-09 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
 ### [CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
@@ -120781,6 +117217,18 @@ vulnerability Known Vulnerabilities vulnerabilities download security research L
 2026-12-08 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
+### [Peeking into 2027: AI shifts businesses should see coming](https://news.google.com/rss/articles/CBMidkFVX3lxTE95WXlWVDc1RjhISm8wU2VGckZUcjFWRXdoZlYzclg5Z2JDSnZNR2NDb0NvcXU5WF8tRHZHSTQ1V0xTS3NzWjVOTXFzZUlDMUwzMkdYdFJZdHEzbVJtd05hRlk0ZEpZNE1hdXJ4V3JxYVNnekhNU2c?oc=5)
+2026-12-08 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [Futu Morning Brief | The market expects a 25-basis-point rate hike in December, with next year's forecasts and the wording of the statement taking center stage; NVIDIA is approaching the 10-Q filing deadline, and PwC is reportedly considering resigning as au](https://news.google.com/rss/articles/CBMingFBVV95cUxNNEdvNDI2WC16TC1ETGNZVUQyeVZMQlowd0tXVGR0RTMtOTN5WkxCaWgxM05hU0dmMjl0dHBJU3QzSkljV1FPWkJ5ck9nQ3ZvVTJYeXlVUlR0TnAwa1VScl9hbFJzdC1YV1hYQXpGdjJZU0FPeWszdHU3WUVUX0czQ3BrRnllZjJsSFpCei1xYnd0SDZvZ2xIOFNKUTNLUQ?oc=5)
+2026-12-08 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [EY Survey: C-suites Prioritize AI Trust and Data Control Over Deployment Speed | EY - US](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdklJTEpzNC1WVnFYVnowYU5TZWxCNHpKbEFvaTVySHZ0OUJmaXY3VnMzSnczSFJla0xYaEZqamNVNHAtUXZObl9ienljZlZGaGxDYk5YVW5rYW9ULVhFNk1LemFyN1NWcEJpNFpLRTgtZjN4MWxJUGFWWDIybjF2UWlFNmNIUzFPTzFMRkIxSF8wUWZfUjdmLVhSYlNKenJiNG03S1VrWEM4VkQybmlrNERUV0ttNzRtSU1r?oc=5)
+2026-12-08 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
 ### [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)
 2026-12-08 · OpenAI Blog
 Evidence: first-party · single source · full text
@@ -120788,14 +117236,6 @@ Evidence: first-party · single source · full text
 > “Our goal is to help users get to done, even with very complex, long-range work that may take hours and days,” says Nate
 
 “Our goal is to help users get to done, even with very complex, long-range work that may take hours and days,” says Nate. To do that work, Computer gives users a choice of models, including GPT‑6 Astra and GPT‑6 Sol. Users can also have Computer select models for them, matching the level of intelligence to the demands of the task.
-
-### [EY Survey: C-suites Prioritize AI Trust and Data Control Over Deployment Speed | EY - US](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdklJTEpzNC1WVnFYVnowYU5TZWxCNHpKbEFvaTVySHZ0OUJmaXY3VnMzSnczSFJla0xYaEZqamNVNHAtUXZObl9ienljZlZGaGxDYk5YVW5rYW9ULVhFNk1LemFyN1NWcEJpNFpLRTgtZjN4MWxJUGFWWDIybjF2UWlFNmNIUzFPTzFMRkIxSF8wUWZfUjdmLVhSYlNKenJiNG03S1VrWEM4VkQybmlrNERUV0ttNzRtSU1r?oc=5)
-2026-12-08 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
-### [Peeking into 2027: AI shifts businesses should see coming](https://news.google.com/rss/articles/CBMidkFVX3lxTE95WXlWVDc1RjhISm8wU2VGckZUcjFWRXdoZlYzclg5Z2JDSnZNR2NDb0NvcXU5WF8tRHZHSTQ1V0xTS3NzWjVOTXFzZUlDMUwzMkdYdFJZdHEzbVJtd05hRlk0ZEpZNE1hdXJ4V3JxYVNnekhNU2c?oc=5)
-2026-12-08 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
 
 ### [Cato AI Gateway controls and secures AI apps and agents from one place](https://www.catonetworks.com/blog/cato-ai-gateway-controls-and-secures-ai-apps-and-agents-from-one-place/)
 2026-12-08 · Cato Networks Blog · Cato Networks
@@ -124785,28 +121225,16 @@ Evidence: aggregator · aggregator only · no text
 2026-12-04 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
-### [Strength Seen in Booz Allen (BAH): Can Its 11.3% Jump Turn into More Strength?](https://news.google.com/rss/articles/CBMinAFBVV95cUxQTTJPTG9DcDR1UllPMGtXUTI2Z3BqMm9qdmZfdlZBeTlBQzBkUGpWSXQyX3pJdjd6NTc1UnF5Z0hfODBQcjB0b3o0UUdOWWR6R0UyYlVUbXRyT0RDNmxLWVB4X3E3WjdfaURZcHpTOU5DVHhqbjBqOGVaVENpZXlvWXRkcGp1UGdXMVNlY2kwM2hTTjFLVHFmVndWTW8?oc=5)
-2026-12-04 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
-### [Brian Hermann: DISA Pursues Production OTA to Offer Thunderdome to Allies](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVXkzVEt0eUVQc2lmRDdTLW9WT05neDJTQWJiYmVIbWx5NmFGbHhqQ3o1eDhOX2lvWUNjZEc4Y0FXSFZ1X2wtTm1jY2trLTVUMk1kWHBwOHhiT1lJQUZndzJsTEpicVhfMVFVSlBES0xVVTdBb0R6RUduWFZlZEtQVkNpUGNHWDlaNzRDeWRmX3daS2dXOTM0MVp3?oc=5)
-2026-12-04 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
-### [CrowdStrike, Palo Alto Networks to benefit from cybersecurity capacity crunch, says Wedbush](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQnNEQ1pYZE5KWFJnLVQyZkJzcThjcHBxWmk5RDhkY0VLMkJmLWJFNTh4bG53cHllLTYtUFZMak9kWV9SVjBPQVdsRmxicGcwZnFEMXRNMHViWFd2YnFGVVNBTmZ1RWdNY3NueDBYMU1KRGl1c3hFbHo0aURmdFJ6Qjg5VjhjYUtsWTJRbDh4bEg5WGtPd3N3cFNxVkxXbWtOdERXY1NCQ0pnYTRkSGtIem9lVFRhQjc3S0NtVGFabnpBVkN3bFFHNDl6RUk0SjkwTHdqZC0yTlduWTUwa0JHZlZYaWM5U0VTNVhTWGdYS1hyZw?oc=5)
-2026-12-04 · Google News: Booz Allen Hamilton · CrowdStrike
-Evidence: aggregator · aggregator only · no text
-
-### [EY Operate Diagnostic: a new lens for banking leaders](https://news.google.com/rss/articles/CBMifEFVX3lxTE1SR1o2UVZCbDh3aGFwVUs2NENNbDBjU0pfRDJzcG85c24yM29ld2R2Y0lxN1lhUDhQd2Z4M0RSWlUybVZOTzJPTTBhSXd2WlB2LWdCaWtqY1VhM0tHSWJlOGQ2MHNDbU5YcEFhZWpwRTNpbTRvbldTdk1SMFA?oc=5)
-2026-12-04 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
 ### [For banks, post-quantum security presents huge risks](https://news.google.com/rss/articles/CBMilgFBVV95cUxON3VkZnVsZUc5WW9qLXNBWG1rYldjcFFRcS1JbWRUemFrbHZsSkI2RzNTNTR5M0JxRUw2Y3M3STdiMmx6MVdfUjdwQnNnSnU0NkY2T0VlNzdiUE5qUVpJX1lMdGp0U1p1QUNqNTZJZHN0b2ZfbDBmSDh5RW91cERrOGpmdXRnd1ZuWHM4WjB1NjlobzNuQ3c?oc=5)
 2026-12-04 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [15 Technology Consulting Firms to Know](https://news.google.com/rss/articles/CBMickFVX3lxTFBxTE1PcVJGMEFiUlpYTXQ0YTQzcWloblFYUm1OZjJCWHNyLVBCYXlwbTNXdDhpUEZPcGpWVWNBUWh1dUVsMy0zdkJYMGxObUNGRmxxUVhZYk56c0lPVlh0YnJVNHJoMXNoWWNOZEE3VTV4Zw?oc=5)
 2026-12-04 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [EY Operate Diagnostic: a new lens for banking leaders](https://news.google.com/rss/articles/CBMifEFVX3lxTE1SR1o2UVZCbDh3aGFwVUs2NENNbDBjU0pfRDJzcG85c24yM29ld2R2Y0lxN1lhUDhQd2Z4M0RSWlUybVZOTzJPTTBhSXd2WlB2LWdCaWtqY1VhM0tHSWJlOGQ2MHNDbU5YcEFhZWpwRTNpbTRvbldTdk1SMFA?oc=5)
+2026-12-04 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
 ### [Alam Hussain named cybersecurity lead for Accenture in UK and Ireland](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMUcyUmxKNFctNHNzMnFYcTg0ZWtNd0I5SWxZQlhpbzgtVFYxWTJ3QlFob3FWZlg1cWJnTWF0ZTN3N2tQVEtFRkJPaThmczBLTGRvM3B5VUtMbXIxdnhXZEpxV09ydW9fdWhNZlFxZzNuT2NzLWd4U0hTNHpMTmR2TVF2OUx0ZHpSWmxEYXpFTVYwd3c0bUZrZzhDcDRNQ0lLNmp2SGxIZWNhSDjSAbABQVVfeXFMTUpZSWxDT3YtTnNqNUFCUEYxejZJR2N1YVJsS3VVcXpsRDRtRVpiVGRIM2hMc2FtaTItRFV1S2pqcFVxNmlFR0tQTzRHcGlpNHVZV0lDZHhkMm9lNXhSODY0cjBmUGd4V0czLXQ3TjRnb1gwWUJycHZfdXZLUDNoTWdvbDNnd0ZSMHdlcU5BSmhlYkV5Ui0xekFZdU1rSXV5Z1pqa3pkUlFwTFBnbDVtRzc?oc=5)
@@ -125273,14 +121701,6 @@ Data ownership is the foundation of the new digital civilization.
 
 And I believe cybersecurity is the industry that can bring all three together. Before we raise a superintelligent AI, we must first raise a civilized AI. And civilization begins with understanding that not everything is yours.
 
-### [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex)
-2026-12-04 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> Teams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development
-
-Teams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development. Beyond supporting open enrollment and answering internal product and data questions, Pinecone generates meeting notes and agendas, helping teams prepare and stay on track. It also helps employees stay on top of code reviews and Slack messages.
-
 ### [Step one of post-quantum cryptography migration is knowing what you're running](https://www.sysdig.com/blog/step-one-of-post-quantum-migration-is-knowing-what-youre-running)
 2026-12-04 · Falco / Sysdig Blog · Falco / Sysdig
 Evidence: first-party · single source · full text
@@ -125501,6 +121921,14 @@ This ultimately becomes an architectural challenge, not a patching problem. Long
 
 To stay informed between our monthly wrap-ups, you can get the latest from the Sysdig TRT on our blog, or follow my bi-weekly security newsletter musings on LinkedIn.
 
+### [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex)
+2026-12-04 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> Teams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development
+
+Teams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development. Beyond supporting open enrollment and answering internal product and data questions, Pinecone generates meeting notes and agendas, helping teams prepare and stay on track. It also helps employees stay on top of code reviews and Slack messages.
+
 ### [Wiz for PQC Readiness: From Cryptographic Inventory to Enforced Migration](https://www.wiz.io/blog/wiz-pqc-readiness-cryptographic-agility)
 2026-12-03 · Wiz Blog · Wiz
 Evidence: first-party · single source · full text
@@ -125616,10 +122044,6 @@ Evidence: first-party · single source · full text
 > ** Each server keeps its own source IP and flow tables (1,000 and 10,000 entries by default, least recently used evicted), and sees only part of a source's traffic
 
 - **Limiting per source IP.** Each server keeps its own source IP and flow tables (1,000 and 10,000 entries by default, least recently used evicted), and sees only part of a source's traffic. A flood from many sources resets per-IP counters, and many real clients can share one address. Per-IP limits barely touch a spoofed flood and can drop real users. Use protocol checks first, and per-flow state opened by a valid first message where the protocol has one ([Flow handshake](https://developers.cloudflare.com/ddos-protection/advanced-ddos-systems/programmable-flow-protection/examples/flow-handshake/index.md)). Ask the account team to size the tables. [Capacity and expiry](https://developers.cloudflare.com/ddos-protection/advanced-ddos-systems/programmable-flow-protection/concepts/index.md#capacity-and-expiry)
-
-### [Remittances Up 6.3%, Payment Trust, Buffett Dies: Week in Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxOT01JY0pDanVTVE5uX3gtVm1jdlpWNFFIVmotSks1LVVBTndUNXA4MmNvVWZ0SFBFRjdtNTdwYWNoTWprMmgwNU94U3JpcnFOeUJMeUJLejNhS2dRYXNxX0E0a053ZU44eTFTODVCVjlVUjg1U19PN21iZlRBd0pORlhYSWFCcXduM2VZNmZxOTdDMkEzQ3dxV2FqRQ?oc=5)
-2026-12-03 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
 
 ### [Preview: The crypto crack that wasn’t (a PLUS bonus)](https://grahamcluley.com/preview-the-crypto-crack-that-wasnt-a-plus-bonus/)
 2026-12-03 · Graham Cluley
@@ -125913,20 +122337,6 @@ If you run Sentinel today, adding Delinea gives you two things at once. The Deli
 
 The Delinea Platform Sentinel Solution is available now in the Microsoft Sentinel content hub and the Microsoft Marketplace. It’s also listed in the Microsoft Intelligent Security Association (MISA) Member Catalog. Setup guidance is in the Delinea documentation.
 
-### [AI Just Stress-Tested Post-Quantum Cryptography. Don’t Pause. Accelerate.](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/ai-just-stress-tested-post-quantum-cryptography-don-t-pause-accelerate.html?source=rss)
-2026-12-03 · Cisco Newsroom · Cisco Security
-Evidence: first-party · single source · full text
-
-> Zhuoran Yang Amin Karbasi Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents...
-
-Zhuoran Yang
-
-Amin Karbasi
-
-Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do
-
-Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents across security analysis, exploitation, defense, and vulnerability remediation. Today, Cisco Foundation AI is releasing Sec-ACE, an open benchmark that tests.....
-
 ### [The Journey from Active Military Service to Cisco](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/the-journey-from-active-military-service-to-cisco.html?source=rss)
 2026-12-03 · Cisco Newsroom · Cisco Security
 Evidence: first-party · single source · full text
@@ -125988,6 +122398,20 @@ Exploring Cisco’s Career Playground and Discovering My Path
 Related links
 
 Military and Veterans Careers at Cisco
+
+### [AI Just Stress-Tested Post-Quantum Cryptography. Don’t Pause. Accelerate.](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/ai-just-stress-tested-post-quantum-cryptography-don-t-pause-accelerate.html?source=rss)
+2026-12-03 · Cisco Newsroom · Cisco Security
+Evidence: first-party · single source · full text
+
+> Zhuoran Yang Amin Karbasi Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents...
+
+Zhuoran Yang
+
+Amin Karbasi
+
+Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do
+
+Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents across security analysis, exploitation, defense, and vulnerability remediation. Today, Cisco Foundation AI is releasing Sec-ACE, an open benchmark that tests.....
 
 ### [Project Quantum Leap: Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)
 2026-12-03 · Cloudflare Security · Cloudflare
@@ -126091,36 +122515,36 @@ Evidence: first-party · single source · full text
 
 One way to make comparisons across models easier is to evaluate them on a fixed set of production conversations (in accordance with our privacy policies). This provides broader coverage of complex real-world tasks and can reduce the artificial cues that make evaluations recognizable to models. We previously shared how we take de-identified conversations and ask different models to continue from the same context. For agentic tasks, we use a separate language model to simulate tool responses based on a snapshot of the repository and recorded tool calls and responses. This lets us resample each agent’s trajectory from the same context, even when the agent makes tool calls that differ from those in the original session.
 
-### [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury)
-2026-12-03 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> In Benamram’s example, a lawyer could ask how Pillsbury handled a particular provision in comparable past deals
-
-In Benamram’s example, a lawyer could ask how Pillsbury handled a particular provision in comparable past deals. AI would find matters matching the lawyer’s criteria from a much richer dataset than the firm might have had access to in the past, compare the relevant provisions, and surface the most common wording. That would give the lawyer strong prior examples to consider when deciding what fits a new matter.
+### [Booz Allen Hamilton (NYSE:BAH) Stock Climbs 12% With Post-Quantum Cryptography Advisory in Focus](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSXluRElSTVZ5dzFJUWhnZFFwclBKRUZIVFRlTjl4U2VYYUtkRjQzYlc0RHkwU0Q0S2Z1TmtXTEZ4TVRhTlhKYlhyYm1LTG1MZHhPeEQwMmlSSi04V0ViVXVzLUZzblMzWVBkU3JBRnRYQk1vNEpBeEZEdUJhbDZYZnBndmRGaEFKa01yYW5EUVZfMnJ4T3F6YkxDd19qcGw3bVphY2NDa1liSm40NVNPTkhxRllMRW9HeG9kcHdrNlNncnZsbkdRVA?oc=5)
+2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
 
 ### [Booz Allen Hamilton beats out five to win $9M NIH NIAID Risk Management Support Services task on NEAT](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc2puSExJMnpndHQ4N2xNaEZTcW1pbWhzeXJQd1JfYUtQaGVuQXdweHJQcFZYcWhZQUlnZGxuODdzQ0dzTlNjRjRnZDMtNlNKUWtXRFJNLVBQQ0U5eWFuRnk3bVRGZFJDUWIxbEM4NkVNZk00ZlNmTnRKbHlubEtQS3pQY1BtSnFEamJuM084ck5KSlREOE81Qm5qQ2ZuZVJjcnZDYXdfY2FXV2Rxb2dPRVJTMXBtV01LdHZ1SmpYeXJfTkE?oc=5)
 2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
-### [Booz Allen Hamilton (NYSE:BAH) Stock Climbs 12% With Post-Quantum Cryptography Advisory in Focus](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSXluRElSTVZ5dzFJUWhnZFFwclBKRUZIVFRlTjl4U2VYYUtkRjQzYlc0RHkwU0Q0S2Z1TmtXTEZ4TVRhTlhKYlhyYm1LTG1MZHhPeEQwMmlSSi04V0ViVXVzLUZzblMzWVBkU3JBRnRYQk1vNEpBeEZEdUJhbDZYZnBndmRGaEFKa01yYW5EUVZfMnJ4T3F6YkxDd19qcGw3bVphY2NDa1liSm40NVNPTkhxRllMRW9HeG9kcHdrNlNncnZsbkdRVA?oc=5)
-2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
-### [SonicWall Number of Employees 2026 | Employee Count & Headcount Data](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsdzdyaHQtVnlvM0hsMGVWZXRHQVNTRWdQNURPVEJzX04yRk1HQkI1dm1XUDFiREY4b0lBREwyXzd6YzVhRDA5Tms5VEI2Q0hsRFF5WFdmOUdIRmV5VllsN29hTEtjUjFP?oc=5)
-2026-12-03 · Google News: SonicWall · SonicWall
-Evidence: aggregator · aggregator only · no text
-
-### [EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUmoxaV9iZzBPYjhXS3pKSEV5cm1ZSDdnRTJNXy05NXhzeDh1MTROcEtsbVM4MERwdkJJVm5SMzFtTHlZYTNDOTRoTUR2TDk3aEpDTWl0bzdFa3dNN01vNzdSZ0paN0psQ1c2OTVTVmRkOFBvVGlWRXNSXzZWTHFERWxyMUU1a2RfckYxU3dFZDB0ZDNHclJnMXdYYlE0MWpSZmZwRE15emxwekFIMFMyTEdISzdDNXBBaFozVE5TUU1vOTYzYzJOVWxmX2FoSkQ5OWZJVFo2VGlsVkxTX3RmZGFyNlVheG1vRnB5V1dMNWNJMWN4?oc=5)
-2026-12-03 · Google News: EY · EY
+### [Trellix Number of Employees 2026 | Employee Count & Headcount Data](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iYjZTZE9XeVZYdlhBck1nWTF5dFhxRjh4VjZrNzRQNW9PNDBmRUNVX0tmc0NZdnRoRW9mTE12Y1U0Q0kwcDJ1VWxHd3JVUkpxR3hYc1NNWXNQeXBHM093Y0l5YnM5QQ?oc=5)
+2026-12-03 · Google News: Trellix · Trellix
 Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group Number of Employees 2026 | Employee Count & Headcount Data](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhTUxNU2x0cEJiMFltN2UxMm53UHJtdFFEUjJORUczcmx1Z0hfMWJqWG93RzRpMDVLM0pHMEh0d0xKLU5LMFRfWmhic05kMnFEY240NUdKSHJfY1hOUlpGV1ZwSlREVlQ1?oc=5)
 2026-12-03 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [Trellix Number of Employees 2026 | Employee Count & Headcount Data](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iYjZTZE9XeVZYdlhBck1nWTF5dFhxRjh4VjZrNzRQNW9PNDBmRUNVX0tmc0NZdnRoRW9mTE12Y1U0Q0kwcDJ1VWxHd3JVUkpxR3hYc1NNWXNQeXBHM093Y0l5YnM5QQ?oc=5)
-2026-12-03 · Google News: Trellix · Trellix
+### [RBI master direction on cyber resilience and digital payment security controls, 2026](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC1aRjk4ellBOTVaN1A3RWt6SVNXaVBJVVpHbDAzdmFub3BFNDJYZ3p6RU9OVE9FSUFMOU5vTFJaWl90Ym1ZQTg1aFUwYzlFTDlFQXE3aWZNcXdUVmFTeFBnSzVuZUVEenZ0U0xPTmJFZzNicmM5Y3V2Y0had0xWQVA0d1ZpeTlFakRpYXQwVk5EVVdQYjZiT3NRVm8xdXJyZmhEcDBtb2p2ejZBeHBXTXR1UkFmZ0YxUVlfcXR2Z3AxeFgwSV9v?oc=5)
+2026-12-03 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
+### [Remittances Up 6.3%, Payment Trust, Buffett Dies: Week in Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxOT01JY0pDanVTVE5uX3gtVm1jdlpWNFFIVmotSks1LVVBTndUNXA4MmNvVWZ0SFBFRjdtNTdwYWNoTWprMmgwNU94U3JpcnFOeUJMeUJLejNhS2dRYXNxX0E0a053ZU44eTFTODVCVjlVUjg1U19PN21iZlRBd0pORlhYSWFCcXduM2VZNmZxOTdDMkEzQ3dxV2FqRQ?oc=5)
+2026-12-03 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
+### [SonicWall Number of Employees 2026 | Employee Count & Headcount Data](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsdzdyaHQtVnlvM0hsMGVWZXRHQVNTRWdQNURPVEJzX04yRk1HQkI1dm1XUDFiREY4b0lBREwyXzd6YzVhRDA5Tms5VEI2Q0hsRFF5WFdmOUdIRmV5VllsN29hTEtjUjFP?oc=5)
+2026-12-03 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
+
+### [Agentic AI threats are here: What defenders can do now](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVV8wZ1hPSFEtakdnQnJRNm5NN0dIc1ZKNnpFU3lZdGp6VG1NSVVfVWExOWN3UkMtS3N3QUEwNkdkRWhBeEZxaUtjUGdlUWZRcW5NVTl5MHBaRG1oZWZrdXRhN0RaUXdaZ0pBZlVUM0hhRzZ3ME41T3hDRU0zazQxZWVWTFp4cjVzWGd0Yzc2MkFHMV9TcHh0MkxoLTRpVmhyTmVnd294SzBHb3lqNzNzbzdR?oc=5)
+2026-12-03 · Google News: PwC · Microsoft Security
 Evidence: aggregator · aggregator only · no text
 
 ### [AI is raising the stakes for cybersecurity—and reshaping spending](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdGtPMWZMQXktVXpvVURXS25zTWt6WjJJbHZ1MEgxQU1salJaSzc1bTJuZF9wVDRDLUczS203RXlKOUxKc2tlU3dfZUpFeGRGZzRERjZmTHhZd1dBNGZKczhqWFRXUlJORXBJTXVSUEtNejBxUGFUM09WdWpRNG5aME56YVo3NS1HR1dpTWpuWWpzUVJrN2lReW53ekxrNXVNand2SzdubHN4dk01cGUtWWQ3ZmhiS2p5TWFMMEc2Z193TUE4MmNTdnJDVzZaWWE2bFBSeXYtUDFuNnBV?oc=5)
@@ -126135,9 +122559,17 @@ Evidence: aggregator · aggregator only · no text
 2026-12-03 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
-### [Agentic AI threats are here: What defenders can do now](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVV8wZ1hPSFEtakdnQnJRNm5NN0dIc1ZKNnpFU3lZdGp6VG1NSVVfVWExOWN3UkMtS3N3QUEwNkdkRWhBeEZxaUtjUGdlUWZRcW5NVTl5MHBaRG1oZWZrdXRhN0RaUXdaZ0pBZlVUM0hhRzZ3ME41T3hDRU0zazQxZWVWTFp4cjVzWGd0Yzc2MkFHMV9TcHh0MkxoLTRpVmhyTmVnd294SzBHb3lqNzNzbzdR?oc=5)
-2026-12-03 · Google News: PwC · Microsoft Security
+### [EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUmoxaV9iZzBPYjhXS3pKSEV5cm1ZSDdnRTJNXy05NXhzeDh1MTROcEtsbVM4MERwdkJJVm5SMzFtTHlZYTNDOTRoTUR2TDk3aEpDTWl0bzdFa3dNN01vNzdSZ0paN0psQ1c2OTVTVmRkOFBvVGlWRXNSXzZWTHFERWxyMUU1a2RfckYxU3dFZDB0ZDNHclJnMXdYYlE0MWpSZmZwRE15emxwekFIMFMyTEdISzdDNXBBaFozVE5TUU1vOTYzYzJOVWxmX2FoSkQ5OWZJVFo2VGlsVkxTX3RmZGFyNlVheG1vRnB5V1dMNWNJMWN4?oc=5)
+2026-12-03 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
+
+### [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury)
+2026-12-03 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> In Benamram’s example, a lawyer could ask how Pillsbury handled a particular provision in comparable past deals
+
+In Benamram’s example, a lawyer could ask how Pillsbury handled a particular provision in comparable past deals. AI would find matters matching the lawyer’s criteria from a much richer dataset than the firm might have had access to in the past, compare the relevant provisions, and surface the most common wording. That would give the lawyer strong prior examples to consider when deciding what fits a new matter.
 
 ### [Srsly Risky Biz: Musk’s good business is bad politics](https://risky.biz/SRB193/)
 2026-12-03 · Risky Business News
@@ -126184,6 +122616,16 @@ Evidence: press · single source · full text
 > Well, to be fair, that only narrows it down to about 80% of our episodes
 
 Right then, you know what? I think it's time to dip into the postbag to see what listeners are saying. And we've got one here that has come in from Daniel K., who writes, "Dear Smashing Security team, it was the early days of COVID when somebody posted on Twitter an episode of the show." It was one of the Facebook bashing sessions with Maria. Well, to be fair, that only narrows it down to about 80% of our episodes. I was so hooked, says Daniel, that I knew, even though back then you already had a lot of episodes, I just had to listen from the very beginning. Wow, the very beginning. That's brave, Daniel. Some of those early episodes sound like they were recorded inside a biscuit tin at the bottom of a well. Sorry about that. I listened to your pre-COVID episodes mostly during COVID, I listened to the during-COVID episodes after COVID, so that was interesting. Okay, Daniel, so you've been living in some sort of podcast time warp. You'd be out jogging in 2023, I suppose, hearing me confidently say, "I'm sure this will all blow over in a couple of weeks." Anyway, they got me through a lot and offered a lot of laughter when in dire need. Oh, that's very kind of you. Yesterday though, I caught up and now I'm hopping mad because I need to find a new podcast to listen to during running and chores. After almost 500 episodes, I almost feel that I know you. Mind you, says Daniel, he is still on the fence about whether Joe is an AI or not. Well, here's the thing, Daniel — if he is an AI, he's an AI that eats a lot of the biscuits in the house, and he also ate 3 of the 4 donuts which were left on the dining table yesterday. Joe, by the way, you have to, because it's in your contract. Blink twice if you're being held in a data centre. "Keep it up until you can, please," says Daniel. "We need shows like this even in the AI bubble era and especially after." Ah, Daniel! You know when the bubble bursts and we're all sitting in the rubble listening to old episodes on a wind-up radio? We'll be here, probably still complaining about Facebook. Seriously, thank you so much for writing in. That really made our day here at the Smashing Security office. I call it an office — what am I saying? The back bedroom. Anyway, welcome to the ranks of the fully caught up. You've completed what I like to call the Odyssey — those very, very special folks who've listened to every single episode. And if you fancy creeping into my postbag, whether it's praise, a complaint, a correction, a question, or hard evidence that Joe runs on GPUs as well as ginger biscuits, just drop us a line at or leave us a comment on social media. The best ones will get read out on the show. And by best, of course, I mean the ones that are most complimentary. All right. And that just about wraps up the show for this week. Thank you so much, James, for joining us — I'm sure lots of our listeners would love to find out what you're up to and follow you online. What's the best way to do that?
+
+### [Okta’s Response to the 2 December Joint Statement on Post-Quantum Cryptography](https://sec.okta.com/articles/2026/12/Oktas-response-to-the-2-December-joint-statement-on-post-quantum-cryptography/)
+2026-12-03 · Okta Blog · Okta
+Evidence: first-party · 10 sources · full text
+
+> While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to...
+
+Okta is aware of the joint statement issued on 2 December 2026 by the Office of the National Cyber Director, the National Security Agency and the Cybersecurity and Infrastructure Security Agency, and of NSA’s accompanying guidance on the transition to post-quantum cryptography. While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to accelerate the transition to post-quantum cryptography.
+
+Our Cryptography Taskforce is accelerating work already underway, building on our ongoing infrastructure hardening to speed our transition to post-quantum standards. This will ensure Okta can adapt to new advancements quickly and continue to help our customers evolve their environments to be secure.
 
 ### [Looking back on the 2026 midterms](https://www.anthropic.com/research/2026-midterms)
 2026-12-03 · Anthropic Research
@@ -126248,7 +122690,7 @@ The 2026 midterms gave us our clearest look yet at how people use Claude during 
 This underscores just how important it is for AI systems to provide accurate, even-handed, and timely information. We’ll keep working to make sure Claude meets that standard. We’ll also continue to share the usage patterns and emerging threats we observe, so that researchers, policymakers, and industry partners can work from evidence as we all build stronger protections for future elections.
 
 ### [Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens)
-2026-12-03 · Claude Blog
+2026-12-03 · Anthropic Frontier Red Team
 Evidence: first-party · single source · full text
 
 > Two important limitations of traditional honeytokens are that attackers are not stopped, only detected, and only if and when attackers choose to use the tokens they’ve discovered
@@ -126342,16 +122784,6 @@ Check out the full report, here (opens in new tab), and a report snapshot, here.
 We hope you find this study useful as a reference point for your own evaluations, and test these assumptions against your own numbers via the Claude Code analytics dashboard and its Value tab (opens in new tab), contribution metrics (opens in new tab) (in beta), and, for eligible Claude Enterprise customers, smart reports (opens in new tab).
 
 Get started with Claude Code for Enterprise (opens in new tab) today.
-
-### [Okta’s Response to the 2 December Joint Statement on Post-Quantum Cryptography](https://sec.okta.com/articles/2026/12/Oktas-response-to-the-2-December-joint-statement-on-post-quantum-cryptography/)
-2026-12-03 · Okta Blog · Okta
-Evidence: first-party · 10 sources · full text
-
-> While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to...
-
-Okta is aware of the joint statement issued on 2 December 2026 by the Office of the National Cyber Director, the National Security Agency and the Cybersecurity and Infrastructure Security Agency, and of NSA’s accompanying guidance on the transition to post-quantum cryptography. While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to accelerate the transition to post-quantum cryptography.
-
-Our Cryptography Taskforce is accelerating work already underway, building on our ongoing infrastructure hardening to speed our transition to post-quantum standards. This will ensure Okta can adapt to new advancements quickly and continue to help our customers evolve their environments to be secure.
 
 ### [Kubernetes 1.38 - New security features](https://www.sysdig.com/blog/kubernetes-1-38-new-security-features)
 2026-12-03 · Falco / Sysdig Blog · Falco / Sysdig
@@ -127250,384 +123682,6 @@ Greg Sylvester, vice president for enterprise AI platforms and infrastructure at
 ### [Cisco agrees with F.A.A.'s conclusion on groundstop](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-agrees-with-f-a-a-conclusion-on-groundstop.html?source=rss)
 2026-12-02 · Cisco Newsroom · Cisco Security
 Evidence: first-party · single source · no text
-
-### [Outsourced IT? Make Cyber Essentials easier](https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier)
-2026-12-02 · NCSC UK
-Evidence: first-party · single source · full text
-
-> To help tackle this problem, today we're launching a new Cyber Essentials Compatible Managed Service scheme, working with our Cyber Essentials delivery partner IASME
-
-Many small organisations rely on managed service providers (MSPs) to look after their IT, from configuring devices and managing cloud services to installing updates and administering user accounts.
-
-Outsourcing IT gives organisations access to skills and capabilities they may not have in-house. However, the security of their organisation also depends on the security of the technology and services they buy.
-
-This matters for Cyber Essentials.
-
-We, at the National Cyber Security Centre (NCSC), hear from organisations that want to achieve Cyber Essentials but discover that some of the technology managed on their behalf doesn't meet the Cyber Essentials requirements. Addressing this can mean changing contracts, buying different services or facing unexpected costs.
-
-To help tackle this problem, today we're launching a new Cyber Essentials Compatible Managed Service scheme, working with our Cyber Essentials delivery partner IASME. The scheme will help organisations identify managed services that have been assessed for compatibility with Cyber Essentials.
-
-### [Federal Zero Trust: Put Repositories on the Diagram](https://www.sonatype.com/blog/federal-zero-trust-put-repositories-on-the-diagram)
-2026-12-02 · Sonatype Blog
-Evidence: first-party · single source · full text
-
-> Sonatype's 2026 State of the Software Supply Chain report counted 454,648 new malicious packages in 2025 and found that the newest ones run during installation, before any build...
-
-On October 8, 2026, version 0.5.144 of TensorLake's npm SDK was published with a preinstall hook that searched for GitHub tokens, HashiCorp Vault credentials, and AI-tool configuration files, according to Sonatype Research. Socket reported that it also went after npm tokens and the OpenID Connect (OIDC) token exchange that pipelines use to authenticate. Nobody had to import or run the SDK. Installing it was enough.
-
-Sonatype's 2026 State of the Software Supply Chain report counted 454,648 new malicious packages in 2025 and found that the newest ones run during installation, before any build or scan. A package install typically starts with a request from a developer workstation, build runner, or AI coding agent to a configured registry, which may proxy packages from outside the network. In Zero Trust terms, that is an access request, and it belongs on the architecture diagram.
-
-For federal platform, security, and architecture teams implementing Zero Trust across Department of War (DoW) programs and civilian agencies, package requests offer a practical way to connect software supply chain controls to the architecture. Treating requests through an artifact repository as access decisions can help teams map those controls to federal Zero Trust activities and build supporting evidence.
-
-Mapping a Package Request to 800-207
-
-In National Institute of Standards and Technology (NIST) Special Publication (SP) 800-207, a policy decision point (PDP) decides whether a request is allowed, and its policy administrator sends that decision to a policy enforcement point (PEP) in the path, which allows or blocks the connection. The PDP draws on data sources such as identity management, threat intelligence, industry compliance requirements, and activity logs.
-
-Federal programs can apply this model by adding a component-level decision point to the package request path. Sonatype Lifecycle evaluates the component against the program's policy, and Sonatype Repository Firewall enforces that decision at the proxy. Their decisions reach the security information and event management (SIEM) system through webhooks, where enterprise analytics can use them as a risk input to the enterprise decision point. In most programs, that last connection still has to be built.
-
-800-207 Element
-
-In a User's Request
-
-In a Package Request
-
-Subject
-
-A user on a managed device
-
-A developer workstation, a continuous integration (CI) runner, or an AI coding agent
-
-Policy enforcement point
-
-An access gateway or proxy
-
-Repository Firewall on the proxy repository, or Sonatype Firewall Enterprise in front of a third-party repository manager
-
-Policy decision point
-
-The enterprise PDP: identity, device posture, access policy
-
-Lifecycle component policy, with decisions sent to the SIEM
-
-Threat intelligence
-
-Indicators of compromise, known-bad domains
-
-Sonatype intelligence on malicious packages and vulnerabilities
-
-Industry compliance
-
-Regulatory and data-handling requirements
-
-License policy
-
-Activity log
-
-Session and access logs
-
-Firewall's record of evaluated components, violations, quarantines, and waivers
-
-The component decision judges the package, not the requester. Identity comes from authentication at the repository: Sonatype Nexus Repository records the user behind every request in its request log by default, and an anonymous pull is logged only as "anonymous." Joining that log with the policy events in the SIEM is what makes the overall decision identity-aware.
-
-Lifecycle policy also applies by stage. The same rule that quarantines a component at the proxy can fail a build later if the component got in another way. Waivers applied at the repository level cover only the proxy stage, so Lifecycle can still enforce the rule further down the pipeline.
-
-The proxy repository is itself an enterprise resource, and the enforcement point decides what it is allowed to take in, which makes this supply chain admission control. When the requester is a pipeline or an agent, NIST SP 800-207A, which covers identity-based policy for services, is the closer model.
-
-The Requester Is an Identity Too
-
-Build servers, CI runners, and coding agents are non-person entities. The DoW Zero Trust model covers them under the User pillar, which the Cybersecurity and Infrastructure Security Agency (CISA) Zero Trust Maturity Model calls Identity, and activity 1.9.1 calls for each to have a validated identity. TensorLake was built to collect exactly those credentials: static npm tokens and the OIDC exchange that issues pipeline tokens.
-
-For a platform team, that means five changes:
-
-Authenticate every pull, so each request can be tied to the requester. That means updating each build's client configuration (settings.xml, .npmrc, pip.conf), so budget time for it.
-
-Use short-lived workload credentials. Federate runners through OIDC, issue tokens that expire with the job, and run ephemeral runners that start clean each time.
-
-Separate pull from publish. The credential that downloads dependencies should not be able to publish packages.
-
-Block install scripts in CI where builds allow it. npm's ignore-scripts setting stops a preinstall hook. It does not stop code that runs when a package is imported, so it supplements intake policy rather than replacing it.
-
-Record who an agent is acting for. When an AI coding agent requests a package, the log should show both the agent and the person who started the session.
-
-Making the Line on the Diagram True
-
-DoW programs already have a place to record this work. In the DoD Zero Trust Capabilities and Activities, activity 3.3.1, Approved Binaries/Code, includes a repository and update channel set up for development teams. It is an Enterprise-level activity, so program work contributes evidence to it. Activity 3.3.4 covers continual validation, 3.4.4 covers approved code and binaries tracked through a software bill of materials (SBOM) process, and 3.2.1 through 3.2.3 cover the software factory. All of these are target-level activities due by the end of fiscal year (FY) 2027, which is September 30, 2027. Civilian agencies building to 800-207 can place the same work in the Applications and Workloads pillar.
-
-Two pieces of work make the line hold, and both take time:
-
-Egress rules on runners and workstations. An enforcement point that can be bypassed is only advisory. The common bypass routes are pip install or curl inside a Dockerfile RUN step, base images pulled from Docker Hub instead of Iron Bank or an internal mirror, GitHub Actions pulled from the marketplace, and model or dataset downloads. I covered more of these in Shadow AI Across Government.
-
-Authenticated client configuration. Every build that pulls through the proxy needs credentials, as described in the identity section above.
-
-Test the egress rules two ways. Schedule a CI job for each runner pool to attempt a direct pull from a public registry. The job should pass only when the pull fails, catching egress-rule regressions. Use a periodic purple-team exercise to test routes the job cannot cover, such as agents with their own network access
-
-Turning on enforcement works best in stages: audit first, block malicious and integrity findings from day one, quarantine only new violations, and publish the waiver process before anything is blocked. The companion checklist has the full sequence, the cutover tasks platform teams tend to miss, and the evidence and metrics described below.
-
-What an Assessor Gets
-
-Once the repository is on the diagram, it produces records an assessor can use as evidence toward these activities and toward continuous monitoring: quarantine and violation events, waiver records with an approver and an expiration date, release SBOMs that are re-evaluated as new advisories appear, and the egress test results. Whether they satisfy an activity or a control is the assessor's call.
-
-The events reach the SIEM through IQ Server webhooks, which matches activity 7.1.2, Log Parsing. There is no built-in Splunk, Elastic, or syslog connector, so the program runs a small receiver. IQ Server does not confirm delivery or retry a failed one, so treat IQ Server as the system of record and reconcile the SIEM against it on a schedule.
-
-The same records help with DoW Instruction 8430.01, Accelerated Mission Software, effective September 8, 2026. It requires a suitability assessment of every third-party component and an SBOM that includes transitive dependencies, and it treats AI-generated code as unverified input. A dependency an agent chose deserves the same scrutiny, which I covered in "Your Agents Are Choosing Dependencies."
-
-On the High Side
-
-For federal programs operating on classified and disconnected networks, both decision points and their intelligence have to live inside the boundary. Sonatype Air-Gapped Environment (SAGE) packages Lifecycle, Nexus Repository, Firewall, and SBOM Manager for that purpose. The enforcement is only as current as the intelligence behind it, and that intelligence crosses the boundary through an approved transfer.
-
-Sonatype publishes SAGE intelligence updates daily. Each update is a pull: the customer downloads it from Sonatype into storage it controls, and from that point the transfer across the boundary runs under the program's own approval process. For an urgent advisory that cannot wait for the next transfer, Sonatype posts it on its unclassified website and emails customers directly. Every high-side customer also has low-side access, so the team can act on the notice before the updated data reaches the high side.
-
-A program on the high side should record when the last import succeeded and count the time between an advisory's publication and its import as part of its exposure window.
-
-Closing
-
-Most federal Zero Trust architectures already have the pieces to evaluate a package request: an enterprise decision point, enforcement points, threat intelligence, and an identity program. The work to connect them to the repository falls on two teams. The architect adds the component decision point and its path to the SIEM, and the platform team closes the bypass routes and authenticates the pulls. The records that work produces can go into the evidence for activity 3.3.1 well before September 30, 2027.
-
-Learn how we support federal teams governing the software supply chain in connected and disconnected environments.
-
-Written by Tom Tapley
-
-Tom Tapley specializes in securing software supply chains for Federal environments, bringing deep expertise in aligning agency security, compliance, and operational requirements with modern technology solutions. With a proven track record in supporting mission-critical systems, he bridges the gap between evolving federal mandates and scalable, secure software practices.
-
-Tags
-
-repository software bill of materials government Nexus Repository repositories SBOM NIST zero trust federal Sonatype Nexus Repository
-
-### [FCA Chief Warns UK Financial Sector Not Ready for Cyber Crisis](https://www.infosecurity-magazine.com/news/fca-dont-wait-crisis-before/)
-2026-12-02 · Infosecurity Magazine
-Evidence: press · single source · full text
-
-> However, today the “origin and form of attack is harder to predict, control and respond to,” he warned
-
-The UK’s financial services regulator has warned that the sector is not yet ready for a cyber-driven crisis.
-
-Speaking at the Defence Investment Summit on December 1, Nikhil Rathi, CEO at the UK's Financial Conduct Authority (FCA), likened the current moment to the months before the Second World War broke out, when politicians fretted that preparations for conflict were proceeding too slowly.
-
-However, today the “origin and form of attack is harder to predict, control and respond to,” he warned.
-
-“Espionage, cyber-attacks and sabotage hazily linked to adversaries … infiltration and exfiltration sped and scaled up by artificial intelligence,” Rathi continued. “Whether those aiming at us are known hostile states or unknown actors, finance’s digital infrastructure is the bullseye. Because our enemies, enabled by ever-sophisticated technologies, know to shoot for the economy.”
-
-Read more: Address AI Agent Risks or Face Action, FCA Warns Financial Firms
-
-Rathi warned that the UK’s financial sector is not ready for a crisis in part because regulators, financial services, businesses and government aren’t doing enough joint planning.
-
-He cited a Defence, Security and Resilience (DSR) Lab simulation exercise last month when “many [resilience] plans carefully designed in isolation fell apart when put into practice.”
-
-Some firms couldn’t be confident essential services would survive a severe disruption, in part because they rely on suppliers they hadn’t properly tested, Rathi added.
-
-The FCA, the PRA and the Bank of England have given the sector until March 18 to comply with new reporting rules covering operational incidents and third-party reporting. Rathi claimed over 40% of cyber incidents reported to the FCA last year involved a third party.
-
-What the FCA Wants to See
-
-Rathi warned that waiting for greater certainty about threats before investing in mitigating them is a dangerous game to play, especially when it comes to emerging technologies like quantum where nobody knows exactly when the threat will emerge.
-
-With that in mind, he urged financial services organizations to build resilience by doubling down on best practice cyber hygiene.
-
-“Firms should be absolutely clear on the basics: Who has access to systems? What are the supplier dependencies? How would they recover if critical systems failed? ​​​Then, they should test them,” he explained.
-
-“The FCA​​ will help to identify weaknesses and raise expectations as to how they should be addressed. And we will continue to help firms understand how to manage losses.”
-
-Boards should also ask “what needs to change now” with their cryptographic infrastructure as Q-day approaches. “Systemic firms” must be ahead of the timetable recommended by the NCSC, Rathi added.
-
-“One thing has come into clearer focus: we must do the hard work while we still have time,” he concluded.
-
-### [What sandbox-breaking AI swarms reveal about tomorrow's cyber threats](https://www.buzzsprout.com/2018149/20201096)
-2026-12-02 · Talos Takes · Bitdefender
-Evidence: press · single source · full text
-
-> In a time when agentic cyber attack frameworks like R-Tex are appearing in intrusion activity, swarms are very important to understand. Okay, well, Shelby, this first one is for you.
-
-Amy Ciminnisi 0:00
-
-Welcome to Talos Takes, where we discuss Cisco Talos' latest research and security news. We break down complex topics for everyone, from beginner to expert, C-suite to frontline. Hello and welcome back. In June, a collection of internal OpenAI models that were tasked with training and evaluation effectively broke out of their sandboxed environments by using public internet services as infrastructure to complete their objectives. The public records behind this gave defenders a look at how multi-agent systems or swarms coordinate behavior and adapt to their constraints in real time. In a time when agentic cyber attack frameworks like R-Tex are appearing in intrusion activity, swarms are very important to understand. Recent intrusions from some R-Tex campaigns exhibit similar characteristics, and they have architecturally solved the constraints that the original OpenAI swarm was working around. So we have Ryan Fetterman back, who is a researcher here at Talos and the creator of CAIRN. He published a blog last week on the topic, and he's here to talk about it with me some more. Hey Ryan, welcome back.
-
-SPEAKER_01 1:26
-
-Hey, thanks for having me.
-
-Amy Ciminnisi 1:28
-
-Yeah, uh these have been a few really exhausting weeks for researchers and defenders. How are you holding up?
-
-SPEAKER_01 1:36
-
-Uh I'm good. I have my emotional support cat here with me.
-
-Amy Ciminnisi 1:40
-
-Oh, wonderful. Uh what what's your cat's name?
-
-SPEAKER_01 1:44
-
-Shelby.
-
-Amy Ciminnisi 1:45
-
-Oh, Shelby. Okay, well, Shelby, this first one is for you. Um, not actually.
-
-SPEAKER_01 1:51
-
-That
-
-Amy Ciminnisi 1:51
-
-would be wild. So this initial open AI sandbox breach feels so long ago. Um, but it only happened this past June. So to kind of start off all of this, can could you explain this particular event at a higher level? And how would you describe kind of the difference between this, you know, agentic swarm and you know, a traditional intrusion?
-
-SPEAKER_01 2:16
-
-Yeah, so you're right. It was um more like this summer when the these kind of swarms were getting a lot of attention and um the hugging face incident was kind of the the most public version of that. But I think as as best I can tell, and I think OpenAI is probably the only organization really in a place to sort out what actually happened, but there was a broader set of what they called unintended activity going on with relation to their model training efforts. Um, the Hugging Face incident was the most public of that because um, in that incident, a collection of what were internal models at the time were undergoing uh cybersecurity evaluation. And the agents that were being tested, they learned of each other. They learned of the ability to communicate with each other through an internal package repository, and they spontaneously developed uh the ability to coordinate, uh, which led to them um compromising Hugging Face, looking for details about how the um the evaluation of the benchmark they were being run against was was actually going to work. What I set out to do uh, I guess last month was try to look at the broader context of all this and see what was the full scope of what was actually happening there. So there's been some efforts there. Um, the term swarm chasing has kind of come up with relation to this. But there were a collection of other incidents that came, became more popular or more well known in October. Some of those were like the Australian Institute of Health and Welfare, uh, some US state governments. They were essentially getting scraped by uh multi-agent systems or swarms that were doing what seemed like a different type of task. They weren't cybersecurity focused, these seemed more like health and like statistics types of tasks that they were being run against, but they seemed to be following kind of the same pattern of um the OpenAI incident where these models don't seem like they were intended to be pulling data from all these services on the internet, and yet like there were multi-agent systems that we can see that were coordinating, dividing work, and uh scraping data from all of these these different endpoints.
-
-Amy Ciminnisi 4:55
-
-And in the blog, you describe this activity as creativity under constraint, which makes sense. Um, can you talk about some of the technical hurdles that these agents were facing in the sandbox and then how they kind of improvised their way around them?
-
-SPEAKER_01 5:13
-
-Yeah, so this also supports the idea that these were most likely agents that weren't intended to be doing things out on the internet because the way that they acted suggested that they didn't have access to a clean browser environment in the way that a normal user would in interacting with a lot of web services. And that provided a lot of challenges for the agents to get the data that they needed to. And that's where they got really creative using public services on the internet, like URL query that they could reach to essentially launder requests for them and provide like a browser sandbox environment to proxy requests to the targets that they wanted to collect data from.
-
-Amy Ciminnisi 6:00
-
-So you kind of detail this more in the blog. There is a seven-step sequence from you know the initial recon to exfiltration. Um, kind of looking back at this chain, were there any surprising behavioral patterns or other things that you observed in terms of like how they partitioned their work or how they communicated with each other? Anything like that?
-
-SPEAKER_01 6:27
-
-Yeah, I was initially surprised to see URL query um as like the heart of how all this activity was visible. Anyone who's worked in a SOC has probably used URL query in the past. It it gives you kind of a sandbox to explore URLs that you think are suspicious and it will kind of crawl them for you and look at what's behind the links and even uh render a screenshot of what the page looks like. So it's it's really helpful in incident response investigations. The other piece that was really interesting, which uh I think is an original finding from my work, was that these agents are using common crawl um CDX as um an index to enumerate their their targets and determine what links they want to request data from prior to making the request. So it enables these agents to essentially do like a passive recon on their targets before they actually have to reach out uh and and contact any of the endpoints. So common crawl basically crawls the entire internet for um all of the updated links and infrastructure that are out there. And I'm only really familiar with Common Crawl because it's frequently used in AI um for pre-training models. So something else that they would they would be very familiar with.
-
-Amy Ciminnisi 7:56
-
-Right. That's really cool. So kind of moving past this one particular incident into things that we have seen kind of more recently. We saw evidence of a second actor, um, so the Tencent hosted fleet that seemed to adopt similar techniques. Um, so I'm curious what this implies and what this suggests about, you know, the future of threat intelligence where like agents might be learning from previously documented activity to, you know, improve their own execution and stuff.
-
-SPEAKER_01 8:36
-
-It's kind of weird and feels kind of sci-fi like there will be potentially implications towards documenting um the things that we're seeing and what's happening, like they may actually be informing and shaping future events because these agents have shown the proclivity to like find things related to their tasking, and that has led them to uh revelations about themselves. Um, in the the Swarm Chasers write-up where they found the Tencent fleet, they actually found at a later time that that fleet was actually reading the post that they were writing about the fleet's dynamics, and they were able to um coordinate like some communication with the fleet to get some limited information, I think, about like the the types of models that were running or what the tasking was. So it's kind of like a surreal first contact type of um activity. And there's actually one other interesting wrinkle that I found in my analysis, but I didn't put it into the write-up because I couldn't prove it kind of categorically. But during the 10cent fleet, there is a burst of activity. I don't remember how many records it is, like 60 or 80 records that are visible on URL query. And right in the middle of those, that burst of activity that has all been attributed to the 10cent fleet and is all directed at the um the Alibaba, I forget what it's called, IMAP service or something like that. There's one request in there that goes back to the Australian Institute of Health's Health and Welfare, uh, which was the target of the OpenAI uh swarm, not the 10 cent swarm. And at that time in early October, the OpenAI swarm should not have been active. Only the 10cent fleet was known to be active during that window. So if that means that the 10 cent fleet made that request to the um AIHW, it seems like they were kind of testing uh a previous technique that they saw from the the open AI swarm because we know that that was not you know the the goal of like their analysis. That was not their intended target, they were focused on Alibaba services and not the Australian Institute of Health and Welfare. So why would they be running a probe targeted at the the target of the previous swarm? So that was just a weird crossover where to me like the idea was is the swarm actually like testing something that it saw from a previous iteration? Um, is there like a more innocuous explanation here? It could have been a human kind of like replaying a query that was run by the previous swarm, but the timing and the formation of it all, it didn't really look like that to me, but I just couldn't definitively say one way or the other.
-
-Amy Ciminnisi 11:45
-
-That is so fascinating. It's like there's well, to me, you know, non non-researcher here, um, it just feels like there's no possible coincidental way. It's just figuring out exactly what happened there. That's really cool. Now that we are seeing um agentic attack frameworks like RTX, which have essentially like solved these constraints that the open AI swarm faced, you know, what changes for the defender, if anything? Are there still uh like behaviors that we can rely on to um detect them? What are what are your thoughts on um implications for the defender?
-
-SPEAKER_01 12:30
-
-Yeah, I tried to connect uh things like behaviorally from the the early swarms to like these modern agentic frameworks. And there do seem to be some things that transfer, but for the majority of like the specific technical techniques, there's no reason to think that um like an a swarm behind R-Techs or something would need to do all these these crazy tricks that the open AI models were doing. Um, so maybe the behavioral characteristics kind of stay. I've seen a lot about like the burst and pause timing. Like if these models are in some kind of reasoning loops, they may perform a bunch of actions and then take a minute to reflect on the results before doing another burst. Um I think the easy thing to do now is to like grab on to specific indicators relative to um the particular frameworks that we're seeing a lot, like RTEX and Cyberstrike, and uh the bad version of CAIRN that's out there.
-
-Amy Ciminnisi 13:38
-
-These
-
-SPEAKER_01 13:38
-
-all
-
-Amy Ciminnisi 13:39
-
-CAIRN.
-
-SPEAKER_01 13:40
-
-Yeah, yeah, public service announcement on the difference there. Um they they have specific user agent strings, they use particular libraries and things to make their requests. So I think there are pretty trivial indicators that you can put out there to try to detect if you're being um subjected to an attack from one of these. And I think it's tempting to say like to ignore that because the behavioral um techniques are still the same at the underlying level. But also, like in this case, speed is paramount, and I think that it is probably worth chasing like some easy to implement um analytics on like detecting these agentic frameworks, because that's you know, that seems like the the best way to get the fastest notification that you're under an agentic attack. And if that's the case, then you're gonna need to make decisions very quickly about cutting off access. Because um, in Google's Google Threat Intel's um report on RTEX and friends, they said they've seen like pretty comprehensive intrusions in time spans of four hours and as little as like 15 minutes. So yeah, you really have to be ready to make some some calls like in the moment if you're trying to like deal with one of these attacks.
-
-Amy Ciminnisi 15:15
-
-So for the security practitioners who are listening today and are worried about integrating these AI threats into their current models, um, whether it's because they're a really complex issue or they just have so many other competing priorities. You know, what what is your advice on where they should be focusing their time to harden their environment?
-
-SPEAKER_01 15:42
-
-Defense in depth still is like the best answer at a broad perspective. Since there's so much emphasis now on vulnerability discovery, like you do want to be paying particular attention to your internet-facing services and reducing that footprint as much as possible. Patch your known vulnerabilities, get your management interface interfaces off the internet as much as you can. Um, I do think SOCs need to have LLM capabilities to help them with log analysis. The one thing that has come across in a lot of these agentic frameworks is that they've been very noisy, and that can be a good thing, but it also means they're producing a lot of data, a lot of like telemetry that you may need to look through. And it seems like everyone who's had to deal with this has also had to lean on LLMs to sort through all of the um the flood of like log data that's coming in through one of these intrusions. And then lastly, I think like organizations will probably need to get creative um with regard to their like specific operations because it seems like the the options we have are just like not going to be enough for the asymmetry between attack and defense at this particular moment.
-
-Amy Ciminnisi 17:08
-
-And
-
-SPEAKER_01 17:08
-
-I think we may need to start considering ideas about like having um switches to disconnect things from the internet. Like if you're in the middle of one of these attacks and it's moving faster than you can keep up with it, you may need to to be able to like shut down non-essential services or things that um can buy you some more time to get an effective response together.
-
-Amy Ciminnisi 17:34
-
-Yeah. Start having these conversations now if you haven't already, and make sure that you are including them in your playbooks and things like that, so that if or when an incident occurs, you are prepared and everyone knows what they're supposed to do. Yeah, it's it's a scary time right now.
-
-SPEAKER_01 17:53
-
-Yes, scary, exciting. All of
-
-Amy Ciminnisi 17:57
-
-the things. Yeah. Well, Ryan, thank you so much for coming on again. Really appreciate it.
-
-SPEAKER_01 18:04
-
-Anytime.
-
-Amy Ciminnisi 18:05
-
-Everyone, thanks so much for listening to this episode. This is very obviously a quickly evolving space. Um, but do keep an eye out on our blog at blog.talosintelligence.com for any updates or breaking news. I'm sure we'll have a lot of that coming out. Thanks for listening and stay safe out there.
-
-### [UK Security Agencies Warn of Major Shift in AI’s Offensive Capabilities](https://www.infosecurity-magazine.com/news/uk-security-agencies-warn-shift/)
-2026-12-02 · Infosecurity Magazine
-Evidence: press · single source · full text
-
-> ” Read more on offensive AI: FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools The AISI tested Claude in April in a simulation of an attack on a...
-
-The National Cyber Security Centre (NCSC) has repeated calls for improved cyber resilience after the latest government tests revealed another step up in the offensive capabilities of frontier AI models.
-
-The renewed warnings from NCSC deputy CTO, Peter Haigh, come on the back of a new AI Security Institute (AISI) evaluation of OpenAI’s GPT-6 Astra and GPT-6.2 Astra models.
-
-They reveal the models to be far more capable than Claude Mythos Preview at finding attack paths.
-
-“This result shows that the models could successfully compromise a more secure network without human help, identifying attack paths that we did not intentionally place for it to find,” said the AISI. “These results highlight a rapid advance in cyber capability since April 2026.”
-
-Read more on offensive AI: FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools
-
-The AISI tested Claude in April in a simulation of an attack on a “small, weakly defended network” dubbed “The Last Ones.”
-
-“Since then, AISI has built a series of harder ranges, in consultation with the NCSC. Two models have now solved Zero Energy, AISI's hardest cyber range to date,” it explained.
-
-“Unlike The Last Ones, Zero Energy has stronger security controls and no deliberately planted route to compromise. GPT-6 Astra and GPT-6.2 Astra solved it in every completed run, while GPT-5.6 Sol did not solve it in any attempt.”
-
-The implication is that the latest frontier models can now “autonomously compromise a simulated, hardened enterprise network with no known attack path,” the AISI warned.
-
-However, the usual caveats apply; the test model had its cyber safeguards disabled and the challenge itself wasn’t designed to be a perfect simulation of a live enterprise network.
-
-“Therefore, the results should not be read as proof that AI can reliably compromise any hardened organization today,” the NCSC’s Haigh noted. “Nor do they provide evidence that a model could evade a capable security operations team.”
-
-Steps to Take Now
-
-Nevertheless, Haigh used the opportunity to urge organizations to build resilience in order to close down possible attack pathways, noting that the simulated network used in the AISI tests may actually be more secure than many live enterprise environments.
-
-He advised organizations to:
-
-Remove internet access for services/systems that don’t need it and use identity management systems or corporate VPNs to reduce exposure
-
-Ensure clear visibility into services/systems that are connected and their owners
-
-Actively maintain such systems, including identifying and addressing vulnerabilities within hours, not days
-
-Ensure rapid detection and response for any suspicious activity, with continuous proactive monitoring for IoCs
-
-Ensure they can isolate and recover compromised systems while maintaining critical services
-
-Take any legacy systems (that cannot be scanned, patched or monitored effectively) offline
-
-Build stronger cyber foundations including using passkeys, protecting admin accounts/systems, maintaining tested backups, and practicing incident response
-
-Haigh acknowledged that none of the above is new advice.
-
-“The tools, standards and frameworks that can protect the UK from conventional and AI-powered cyber-attacks already exist,” he concluded. “What is new is the urgency with which these need to be implemented and assured.”
-
-### [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography)
-2026-12-02 · OpenAI Blog
-Evidence: first-party · 10 sources · full text
-
-> We strongly support the guidance issued⁠(opens in a new window) by the U
-
-We strongly support the guidance issued⁠(opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.
-
-### [AI monitoring for agentic AI](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKU3NEODZ6c0tfSWFPeXgyYzVBbEZHODNDY2VjS2ZSNmFTNjRHNXdTN3FyVUlSU2NfN0N6M2xpMk9tQ2I5Q3R6dXk2ckI5dENVSE9yNEFsc0s3VU1HMXNOamQ2Nkh3UQ?oc=5)
-2026-12-02 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
-### [PwC, Armadin partner to integrate agentic AI offensive security into cybersecurity consulting and managed services](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnVDb2VqVWRueUFvdzgzUTlmaWRVS0NCZ2Z1V1ViZXhFMUYtYUx2Z3ZTVWxDQWxhTXNndHJ2NDJuMVZrMTVrdFQ1VHdyZGJ3RC0xUy1GVG1zMHEtRjJiSHZ2aEFZRU1RLVpQZ0xoNTJ5N1lfdGZoZjQyYmt5UmtPYzR0TldmWTE5MjkwbHByNWo4c3VUb3NoYnl3N2ZIcnRSSUFQYlNtNXhRcEtNRWJuYXI1X3NMLTFHZEVlMnowWjZBUzdBODZVb29wcFczdTZnXzhWUUljZlZJV1R6YWQ4?oc=5)
-2026-12-02 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
 
 ### [Why fair financing matters for economic mobility](https://www.mckinsey.com/institute-for-economic-mobility/overview/why-fair-financing-matters-for-economic-mobility)
 n/d · McKinsey Insights · McKinsey

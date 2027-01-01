@@ -1,4 +1,181 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+e889506a9ede,e889506a9ede,2027-01-01 12:10 UTC,"Attacks, Breaches & Threat Intel",ESET,Malwarebytes Labs,Endpoint Security; Identity Security Posture Management; Mobile Security,Article,The 30-minute New Year security reset,https://www.malwarebytes.com/blog/how-to/2027/01/the-30-minute-new-year-security-reset,Trusted Advisor in our Malwarebytes app for iPhone can notify you when an iOS update is available,"In this article
+
+Seven quick security tasks you can start in 30 minutes
+
+If you only have 15 minutes, secure your email and start updating your devices
+
+These steps can help protect your accounts and make it easier to recover if something goes wrong
+
+Here’s a New Year’s resolution you can start and finish today: the 30-minute security reset.
+
+Between the holidays and the first workday of January, spend half an hour working through these seven steps. They cover common security gaps, from reused passwords and old devices to missing backups. You don’t need to be technical. Start at the top and stop whenever your time runs out.
+
+If you only have 15 minutes, make sure you at least do steps 1, 2 and 3. Anything you finish is a gain. If you need help, ask a computer-savvy friend or relative.
+
+And don’t forget to give yourself a virtual pat on the back for each step you can skip, because you’ve already taken care of it.
+
+The seven steps
+
+Step
+
+Minutes
+
+Goal
+
+1. Secure your email
+
+5
+
+Passkey or strong 2FA on the account that resets everything else
+
+2. Update your devices and apps
+
+5
+
+Phone, computer, browser, router
+
+3. Check for breaches
+
+4
+
+Find exposed accounts and fix reused passwords
+
+4. Review devices signed in to your accounts
+
+4
+
+Sign out of unfamiliar devices and remove unwanted app access
+
+5. Back up and test
+
+5
+
+A copy you can actually restore
+
+6. Set up recovery
+
+4
+
+Recovery codes and a trusted contact
+
+7. Scan your devices
+
+3
+
+Catch what slipped through
+
+Step 1: Secure your email
+
+Whoever controls your main email address can reset the password for almost everything else. Adding a passkey or two-factor authentication (2FA) makes it harder for someone else to sign in.
+
+General steps for most email providers
+
+Sign in to your email account and go to Settings or Account Security.
+
+Look for 2-Step Verification, Two-Factor Authentication, or Security & sign-in. You can also go directly to the security settings for Gmail, Outlook/Microsoft, or Yahoo Mail.
+
+If your provider offers passkeys, you can set one up as a secure way to sign in. You can also turn on two-factor authentication. An authenticator app, such as Google Authenticator or Microsoft Authenticator, or a sign-in prompt is generally preferable to a text message code. Text codes still offer added protection if that’s what’s available.
+
+Follow the prompts to turn on your chosen method.
+
+Step 2: Update everything
+
+Check for updates on your phone, computer, browser, important apps, and router. Some updates may take a while to download and install, so start with the devices you use most and come back to the rest.
+
+Browsers
+
+We have an update guide for Chrome that should work fine for most other browsers as well.
+
+If you haven’t installed the free Malwarebytes Browser Guard extension yet, this would be a great time. It blocks ads, trackers, malicious websites, and more.
+
+Windows computers
+
+Click the Start button, then open Settings.
+
+Select Windows Update.
+
+Click Check for updates. If updates are available, follow the prompts to download and install them. Your computer may need to restart.
+
+After restarting, go back to Windows Update and check again. If it says You’re up to date, you’re all set.
+
+Still on Windows 10? Find updates under Settings > Update & Security > Windows Update. Microsoft ended regular security updates for Windows 10 in October 2025. That means your computer may say You’re up to date even though it’s no longer receiving security fixes.
+
+Macs
+
+Choose System Settings from the Apple menu in the corner of your screen. Click General in the sidebar, then Software Update. If an update is available, follow the prompts to install it.
+
+Android devices
+
+For most Android phones, open Settings, find Software update or System update (sometimes under System or About phone) and check for updates. Follow the instructions to download, install, and restart. Menu names vary between vendors and even models, but the process is broadly the same.
+
+iPhones and iPads
+
+Go to Settings > General > Software Update and install the latest update available for your device. Trusted Advisor in our Malwarebytes app for iPhone can notify you when an iOS update is available.
+
+Financial and other important apps
+
+Check your device’s app store for updates to your banking, financial, and other important apps, and install any that are available.
+
+Routers
+
+Check the manufacturer’s app or admin page for firmware updates, and turn on automatic updates if offered. If your router no longer receives security updates, consider replacing it. You can usually find an end-of-life date for specific router models on the manufacturer’s website.
+
+Step 3: Check for breaches
+
+It’s useful to know what information about you has been exposed. Enter your email addresses at Malwarebytes Digital Footprint Scan to check whether your information has appeared in known breaches.
+
+Change exposed passwords and any passwords you’ve reused, starting with email, banking, and shopping accounts. Being included in a breach doesn’t necessarily mean someone has accessed your account. But attackers can try exposed email and password combinations on other sites in attacks known as credential stuffing.
+
+Consider a password manager if you need help creating and keeping track of strong, unique passwords.
+
+Step 4: Review devices signed in to your accounts
+
+Some phishing kits can steal session tokens to bypass multi-factor authentication. These tokens help keep you signed in, so reviewing the devices connected to your accounts is a good safety measure.
+
+Open Google’s Security Checkup, which covers security events, devices, and added protections. Then check your Apple account and Microsoft account. If you have time, check your social media and shopping accounts, too.
+
+Sign out of devices you no longer own or don’t recognize.
+
+Remove access for third-party apps you no longer use.
+
+If something looks wrong, change the password and use the option to sign out of all sessions, if available. Do this from a device you trust and that is free of malware.
+
+Step 5: Back up and test
+
+Having a working backup can help you recover important files if your device is lost, damaged, or affected by ransomware.
+
+Professionals use a 3-2-1 rule for backups: three copies of your data, on two types of media, with one copy offsite. At home, that could mean the original files on your device, a copy on an external drive, and a copy in the cloud.
+
+You decide what matters most to back up. If you don’t already have a backup, start with your most important files. The first backup may take longer than five minutes, but you can leave it running.
+
+After creating the backups, try restoring and opening a photo or document from the backup to check it works.
+
+Step 6: Set up recovery
+
+Prepare for the possibility of losing your phone—or having it stolen—before it happens. Recovery codes and up-to-date account details can help you get back into your accounts.
+
+Save recovery codes for important accounts in a password manager or print them and keep them somewhere safe.
+
+Add a recovery email or phone number you control.
+
+Set up a backup sign-in method, such as a security key or another trusted device, where available. If your phone is the only second factor, you’re one lost phone away from a lockout.
+
+Consider setting up a legacy contact or emergency access with someone you trust. We cover this in more detail in the bonus step below.
+
+Step 7: Scan your devices
+
+Start a scan with your security software on your computer and your phone. A full scan may take longer than three minutes, but you can leave it running while you do something else.
+
+Bonus step
+
+Did you finish that list and still have time left? There’s another New Year’s resolution you could consider: How to prepare your digital accounts for after your death. Again, it’s not something you need to finish in one go, but it’s worth considering.
+
+Something feel off? Check it before you click.
+
+Malwarebytes Scam Guard helps you analyze suspicious links, texts, and screenshots instantly.
+
+Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android.",first-party,1,full
 e02ba8023279,e02ba8023279,2026-12-30 08:58 UTC,"Attacks, Breaches & Threat Intel",ESET,Bleeping Computer,Server & Workload Protection; Data Security Posture Management; Vulnerability Management; Identity Security Posture Management,Article,"Apache Software Foundation discloses breach, resets credentials",https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/,The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident,"The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.
 
 Founded in 1999 as a US-based 501(c)(3) non-profit organization to support the Apache HTTP Server, the ASF is now an influential organization that provides financial and legal backing for hundreds of open-source software projects.
