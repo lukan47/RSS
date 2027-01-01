@@ -4592,6 +4592,38 @@ def write_explorer() -> None:
         f.write(page)
 
 
+def write_dashboard_data(label: str, board, trending, movers) -> None:
+    """archive/data/dashboard_data.json: the dashboard widgets' public data in one file for the CI Overwatch Analyst page.
+    Never includes private triage data. A failure here is logged and never stops the digest."""
+    try:
+        board = board or {}
+        stories = []
+        for st in trending or []:
+            item = {k: st.get(k) for k in ("id", "title", "link", "source", "date", "category", "vendor", "modules", "sources",
+                                           "articles", "recent_articles", "latest", "exploited", "score")}
+            item["context"] = (st.get("context") or "")[:300]
+            item["members"] = [{k: m.get(k) for k in ("id", "source", "title", "link", "date")} for m in (st.get("members") or [])[:30]]
+            stories.append(item)
+        sources, sh = [], {}
+        try:
+            with open(SOURCE_HEALTH_FILE, encoding="utf-8") as f:
+                sh = json.load(f)
+            sources = [{k: r.get(k) for k in ("name", "status", "error", "failures", "items", "last_ok", "last_article", "d7", "d30")}
+                       for r in sh.get("sources", [])]
+        except (OSError, ValueError):
+            pass
+        data = {"generated": label, "built": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                "window_days": LOOKBACK_HOURS // 24, "kpis": board.get("kpis"), "trending": stories,
+                "deals": board.get("deals"), "events": board.get("events"), "movers": movers,
+                "health": board.get("health"), "sources": sources, "stale_days": sh.get("stale_days"),
+                "blocks": board.get("blocks")}
+        os.makedirs(DATA_DIR, exist_ok=True)
+        with open(os.path.join(DATA_DIR, "dashboard_data.json"), "w", encoding="utf-8", newline="\n") as f:
+            json.dump(data, f, ensure_ascii=False, separators=(",", ":"), default=str)
+    except Exception as exc:  # noqa: BLE001
+        print(f"  [WARN] could not write dashboard_data.json: {exc}", file=sys.stderr)
+
+
 def main() -> None:
     pht_now   = datetime.now(PHT)
     label     = pht_now.strftime("%Y-%m-%d %H:%M PHT")
@@ -4670,6 +4702,7 @@ def main() -> None:
                 source_health_file=SOURCE_HEALTH_FILE, events_seed="events_seed.json")
         except Exception as exc:
             print(f"  [WARN] dashboard widgets unavailable this run: {exc}", file=sys.stderr)
+    write_dashboard_data(label, board, trending, movers)
     print(f"  Article store: {len(master)} article(s) -> {ARTICLES_FILE}", file=sys.stderr)
 
     # ── Export latest acquisition and top announcements to GitHub Actions env ───────────────────
@@ -4784,7 +4817,8 @@ def main() -> None:
     # â”€â”€ Guard: private triage names must never appear in a public file â”€â”€
     if ci_private is not None:
         public_files = [REPORT_FILE, arch_path, os.path.join(EXPORT_DIR, "digest.json"), os.path.join(EXPORT_DIR, "digest.csv"),
-                        os.path.join(EXPORT_DIR, "digest.md"), os.path.join(DATA_DIR, "deals.json"), (board or {}).get("events_db", "")]
+                        os.path.join(EXPORT_DIR, "digest.md"), os.path.join(DATA_DIR, "deals.json"), os.path.join(DATA_DIR, "dashboard_data.json"),
+                        (board or {}).get("events_db", "")]
         leaks, notes = ci_private.guard_public_outputs(public_files, db_path=ci_private.configured_path())
         for n in notes:
             print("  [WARN] " + n, file=sys.stderr)

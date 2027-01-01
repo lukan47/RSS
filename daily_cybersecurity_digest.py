@@ -1718,6 +1718,7 @@ STORY_GAP_DAYS = 4         # a gap longer than this inside a group starts a new 
 TRENDING_DAYS = 7
 TRENDING_POOL = 10          # stories kept for the carousel (shown three at a time)
 TRENDING_MIN_SOURCES = 3
+TRENDING_FILL_SOURCES = 2   # empty slots are filled with the best stories seen by at least this many sources
 _STORY_STOP = frozenset(
     "a an the and or for of in on at to is are was were be been have has had with from by as its not but this that over after new says said via how why "
     "what when who your you our their into out up down more most than can will may could would about against between during attack attacks flaw bug hackers "
@@ -1825,7 +1826,7 @@ def assign_stories(entries: list[dict]) -> None:
 
 
 def trending_stories(entries: list[dict], now=None, days: int = TRENDING_DAYS, limit: int = TRENDING_POOL,
-                     min_sources: int = TRENDING_MIN_SOURCES) -> list[dict]:
+                     min_sources: int = TRENDING_MIN_SOURCES, min_fill: int = TRENDING_FILL_SOURCES) -> list[dict]:
     """Stories covered by the most distinct sources in the last `days` days, best first."""
     now = now or datetime.now(timezone.utc)
     cutoff = now - timedelta(days=days)
@@ -1838,7 +1839,7 @@ def trending_stories(entries: list[dict], now=None, days: int = TRENDING_DAYS, l
     for sid, members in by_story.items():
         recent = [m for m in members if m.get("date") and not m.get("podcast") and datetime.fromisoformat(m["date"]) >= cutoff]
         sources = {m["source"] for m in recent}
-        if len(sources) < min_sources:
+        if len(sources) < min(min_sources, min_fill):
             continue
         latest = max(datetime.fromisoformat(m["date"]) for m in recent)
         age_h = (now - latest).total_seconds() / 3600
@@ -1861,8 +1862,12 @@ def trending_stories(entries: list[dict], now=None, days: int = TRENDING_DAYS, l
                          "st": source_type(m["source"]), "ns": m.get("nsrc", 1), "tx": text_quality(m.get("text_source", ""))}
                         for m in sorted(members, key=lambda m: m.get("date") or "", reverse=True)],
             "recent_articles": len(recent), "latest": latest.isoformat(), "exploited": exploited, "score": round(score, 1),
+            "_tier": 0 if len(sources) >= min_sources else 1,
         })
-    ranked.sort(key=lambda t: (-t["score"], t["latest"]), reverse=False)
+    # stories at or above min_sources first (best score first), then the best smaller stories fill any empty slots
+    ranked.sort(key=lambda t: (t["_tier"], -t["score"], t["latest"]), reverse=False)
+    for t in ranked:
+        t.pop("_tier", None)
     return ranked[:limit]
 
 
