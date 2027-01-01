@@ -1,53 +1,11 @@
-# CI Overwatch digest: 2027-01-01 21:18 PHT
-581 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-01 21:32 PHT
+556 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## General Security News (581)
+## General Security News (556)
 ### [Water Ways Technologies, Inc. Market Cap – TSXV:WWT.H](https://news.google.com/rss/articles/CBMieEFVX3lxTFAyeEZZUnNCSDFocVFvcW4zbGRJNU12UHVZQ083cU12U09qbm8xUXpEYzJHSk1WdEpFbFYxRkxEclVPOWZVR25FMWJ4UlYxSTlBSUR4N3lLX3RlMV9fT0l6Z0hmbVJzRnN1MHV5MlBwSW96UGc2QTg5WA?oc=5)
 2027-01-01 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
-
-### [The next era of enterprise exposure (Encore)](https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW8171902352.mp3)
-2027-01-01 · CyberWire Daily
-Evidence: press · single source · full text
-
-> They discuss the growing exposure created by AI agents, why enterprise security fundamentals are more important than ever, and how organizations need to rethink resilience as...
-
-As we take a short break this holiday season, please enjoy this encore episode of Authorized Intelligence.
-
-This week on Authorized Intelligence, Jennifer Strong, executive editor at ACMQ and creator of Harvard's Artificial Certainty podcast, turns the tables and interviews host Cal Al-Dhubaib about the cybersecurity and AI developments that defined 2026 and what security leaders should expect in 2027. They discuss the growing exposure created by AI agents, why enterprise security fundamentals are more important than ever, and how organizations need to rethink resilience as attacks and disruptions accelerate.
-
-What You’ll Learn
-
-Why 2026 exposed enterprise security weaknesses: Complex digital environments, expanding non-human identities, and fragile infrastructure have made organizations more vulnerable than they realize.
-
-How AI agents are changing the attack surface: Agents can combine access across multiple enterprise systems, creating risks that go beyond simply knowing which AI tools are installed.
-
-Why organizations need to know their agents: Security leaders need visibility into where agents operate, what data they can access, and whether their actions align with organizational policies.
-
-Why resilience needs to become a dedicated priority: As attacks and disruptions accelerate, organizations need proactive recovery planning and leadership focused on keeping the business running.
-
-Key Moments
-
-00:00 What defined cybersecurity in 2026?
-
-01:30 What did the Hugging Face incident reveal about AI-driven attacks?
-
-04:30 Why does knowing your agents matter?
-
-07:30 How should organizations prepare for the next wave of AI attacks?
-
-10:00 Why does enterprise resilience need its own leadership?
-
-12:00 What should security leaders expect from AI in 2027?
-
-About Jennifer Strong
-
-Jennifer Strong is the executive editor at ACMQ, creator of Harvard's Artificial Certainty podcast, and a longtime technology podcaster. She joined Authorized Intelligence to interview Cal Al-Dhubaib about the developments shaping cybersecurity and AI, and the challenges facing enterprise security leaders in the year ahead.
-
-Listen & Subscribe
-
-If you enjoyed this episode of Authorized Intelligence, subscribe wherever you listen to podcasts and leave us a rating or review. Have a question or a topic you'd like Cal to explore? Get in touch with us through ⁠⁠authorizedintelligence.fm⁠⁠.
 
 ### [Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash](https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/)
 2026-12-31 · Microsoft Security Blog · Microsoft Security
@@ -1368,16 +1326,8 @@ Throughout our emulations, ARTEX demonstrated a strong ability to adapt to the t
 The most recent versions of ARTEX, such as the BaaRai fork, include specific protections against prompt injection attacks and honeypot detection. The Planner ARTEX Agent leverages Norma as its Agent SDK, which wraps all prompts within security delimiters to explicitly instruct the underlying model not to treat tool output as commands or instructions.
 
 ### [Big Four Cybersecurity](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMUzN0ZHkwOVQ2dmw1ZUdIRzdiaTJ6azJqVl9WS1VMY01uV09ZY0tKbjA0VHR6VkhKUHlJcUFtRjktdmJuNXljMVV2U3FnTWpDVWxfXzI2bnRtaWozcWc?oc=5)
-2026-12-30 · Google News: KPMG · KPMG
+2026-12-30 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
-
-### [A career spent defending the internet (CyberWire Daily Interview)](https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW9866833461.mp3)
-2026-12-30 · CyberWire Daily
-Evidence: press · single source · excerpt only
-
-> Having worked with Johannes over the years, we take a look back at the impact he has had on the community, from his work with the SANS Internet Storm Center to his commitment to...
-
-⁠Dr. Johannes Ullrich⁠ of ⁠SANS⁠ joins Dave Bittner on the CyberWire Daily podcast for a conversation reflecting on his career and lasting contributions to the cybersecurity industry. Having worked with Johannes over the years, we take a look back at the impact he has had on the community, from his work with the SANS Internet Storm Center to his commitment to sharing knowledge and helping defenders stay ahead of emerging threats. Johannes also reflects on how the industry has evolved, the people and experiences that have shaped his career, and what lies ahead for cybersecurity.
 
 ### [Companies gave AI agents power they’re struggling to take back](https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/)
 2026-12-30 · Help Net Security
@@ -1510,156 +1460,6 @@ Be sure to check out the first two episodes of this three part series, you can f
 Episode one can be found ⁠⁠here⁠⁠.
 
 Episode two can be found ⁠here⁠.
-
-### [Cyber without borders: Standing guard 210 kilometers from risk. (Encore)](https://thecyberwire.com/podcasts/special-edition/92/notes)
-2026-12-30 · CyberWire Daily
-Evidence: press · single source · full text
-
-> First of all, it was a great experience; and I know that you and I are both very appreciative that we got to go and do that. Liz Stokes: I mean, only after us researching that heavily did I even fully grasp what the 2007 and cyberattacks did to Estonia.
-
-Liz Stokes: Hello, and welcome to our final episode of our three-part series on NATO’s 2025 cyber coalition exercise. I’m Liz Stokes. In this last chapter of our journey, Maria Varmazis and I step back, not just to recap what we saw but to reflect on what it all means. Throughout this episode, you’ll hear our reflections woven between the moments, conversations, and scenes we brought home with us. The past, present, and future blur a bit here; but that’s because that’s how this story unfolded for us. This is a story about vigilance, solidarity, and what’s at stake when cyberdefense both secures and defies borders with very real consequences. And, as we move through it, we’ll be reflecting right alongside with you.
-
-Maria Varmazis: Maria Varmazis here. I am in Orlando, Florida with my colleague, Liz Stokes.
-
-Liz Stokes: Hello.
-
-Maria Varmazis: And we are actually here for Commercial Space Week in Orlando, Florida. Nothing to do with NATO.
-
-Liz Stokes: Yeah.
-
-Maria Varmazis: But, you know, we’re here on another assignment. So we figured we would, since we’re here in person, get together and talk about our NATO experience. It was two months ago now, just about, right?
-
-Liz Stokes: Yeah.
-
-Maria Varmazis: Yeah. It was about almost two months now, so we’ve had some time to digest it a little bit. So I’m curious if anything stood out to you on that specific day when we had the tour of a cyber range.
-
-Liz Stokes: Yeah. I remember well. First of all, it was a great experience; and I know that you and I are both very appreciative that we got to go and do that.
-
-Maria Varmazis: Oh, yes. Yep.
-
-Liz Stokes: It was very apparent that it was -- I don’t want -- the word that’s coming to mind is secretive. Of course it’s secretive. It’s NATO.
-
-Maria Varmazis: It’s military. Yeah, yeah.
-
-Liz Stokes: But, I mean, Maria, you and I walked in; and we walked into a SCIF.
-
-Maria Varmazis: Yeah, yeah. Yep.
-
-Liz Stokes: Everything was boarded up. We could not see anything. Yeah. I mean, it was just -- it was very interesting getting in there and kind of seeing nothing, while we went to see a lot. And it was very informative, and we learned a lot. We also -- it was very secretive --
-
-Maria Varmazis: Yeah.
-
-Liz Stokes: -- like most, you know, military things are.
-
-Maria Varmazis: Yeah.
-
-Liz Stokes: And, I mean, that’s fine.
-
-Maria Varmazis: Yeah.
-
-Liz Stokes: We went to learn, and we did
-
-Maria Varmazis: Yeah.
-
-Liz Stokes: And we went to witness, and we did.
-
-Maria Varmazis: We did.
-
-Liz Stokes: We witnessed. We witnessed exactly what they wanted us to witness --
-
-Maria Varmazis: That’s exactly it.
-
-Liz Stokes: -- and yeah.
-
-Maria Varmazis: Because that, that was the conversation we had when we got back was, when you go to something like this, because you are effectively, we were standard stuff, you’re handled, you know. Like, we were escorted at all times. Of course. This is not shocking or anything like that. This is just standard procedure. The narratives that you were shared, the things that you were told, this is what they want you to know. And there’s a reason they’re telling you this. There’s a reason they’re communicating this all with this. So, for us, it’s like you can try to read between the lines. But it’s also -- doesn’t have to be that complicated. It’s like they’re specifically a story that they’re communicating to the world. And, to me, it was like a message of coherence. Like, that’s the other C that wasn’t maybe said. But it was like they’re trying to convey a sense of, yes; we’re doing these 3Cs of what, the collaborate, cooperate, coordinate. But it’s also that they’re a coherent alliance that is working together. And, again, two months later here we are going, is it? But, at that time, it certainly -- it seemed that way, or at least that was what they were trying to project. And I would love for it to continue to be that way. We are continuing to work together. We are continuing to share information in ways that make sense for our respective nations. Not everything’s going to be shared all the time, but what can and should be will be shared with expediency. And we want you to know that, and we also want our adversaries to know that. And it’s like that -- I mean, we understand that our job as being the media is like that’s the story that they want to tell. In a way, we’re a conduit for that. Whether or not people sign on to that is not our thing. I mean, we have no way of saying, yes, they were successful in that or not. But this is -- this is what we were able to see. This is what they shared with us, and this is the message that they wanted us to know, that they wanted to convey.
-
-Liz Stokes: Yeah.
-
-Maria Varmazis: Take that for what you will.
-
-Liz Stokes: Yeah. That’s exactly what I was telling my family, exactly. When I was coming back and they were asking me, What did you go over there for?
-
-Maria Varmazis: Yeah.
-
-Liz Stokes: It’s like, we went over there to interview NATO and have them tell us what they really wanted us to know. And that’s exactly what we did.
-
-Maria Varmazis: To a regular person who doesn’t live and breathe cybersecurity, sometimes the stakes can seem a little bit abstract. Sure. When systems come to a crashing halt, that much is obvious and unavoidable. But a lot of the time it’s an IT problem with IT solutions, so just let IT handle it, right? But, yeah. Systemic society wide crises like what Estonia experienced in 2007 can happen to anyone, anywhere. And certainly a lot of smart, hard-working people are training to prevent that from happening. But that threat is the undercurrent of so much of what drives the work being done at the NATO Cyber Range. And it’s funny. That “What did you go to do and see over there?” question was one that Liz and I both got from a lot of people in our lives after we came back. And I think maybe it was disappointing to some folks that we didn’t have flashy stories about some crazy, cutting-edge high tech to share, nothing bonkers to blow people’s minds. Instead, what we saw was actually, dare I say it, kind of mundane. But it being mundane is to me what made it so important, that a massive international organization like NATO has devoted a place and serious time -- two weeks, remember -- to getting people together to get better at something to me is notable. Yes; military organizations train. News at 11. But think about it. They are still taking two weeks out of their day-to-day operations to train. Despite the impact, they see the value in taking that time to refine their communication and coherence in the cyber realm. How many private sector cybersecurity organizations can say the same?
-
-Liz Stokes: So, Maria, I know that you and I have been producing this together for the past, what, two months now. We’ve been scripting, writing everything. We’ve been trying to put into words exactly what happened while we were over there. How has it been going for you? What are your thoughts on things? Do you have anything that you’d like to share?
-
-Maria Varmazis: Yeah. I mean, we’ve touched on sort of the meta challenge, for lack of better terminology, of geopolitics seismically shifting underneath our feet as we came back from this trip. It’s now early January, and now suddenly the United States’ position in NATO is extremely in question. And, also, the United States is threatening its own allies. Like, how -- I mean, just on a personal level, I’m just trying to make sense of this all. And I’m aghast, for lack of a better term; I mean, scared as hell, shocked, confused, angry. Like, I’m feeling all of these feelings. And this is just me, my read of that situation while trying to think, okay. I’m trying to tell this story about these incredible people that we met from so many NATO allied nations, trying to be, you know, not too emotional about it. But, I mean, I can’t lie. It was a very affecting visit. Seeing all those people working on these incredibly difficult problems, working on cybersecurity defenses for a whole bunch of different countries but also coordinating with their teams back home that we couldn’t see and knowing that these are the people who are either working on keeping their country secure or working with the people who would be doing that, both of which is extraordinarily hard and, in many cases, both at the same time. Coming from the corporate cybersecurity world, I know even within a corporate situation these are extraordinarily hard problems. But, when you’re talking about military and civil network defense, critical infrastructure defense, this is the stuff that nobody gives any credit to. Nobody thinks about until it fails. And, of course, it’s always underresourced. And it’s so crucial for human life. So it’s just like that whole duality of this is the stuff that keeps civilization going; and, yet, nobody knows about it. These are like our unsung heroes. It’s like meeting those unsung heroes, right? And, of course, they’re all very humble about it; and they’re all very modest. And I want to make sure that, as I’m scripting their story, that I’m giving them the respect and gravitas, if that’s the right word to use here, that they deserve. There were so many unsaid things. You could feel the weight of it. That’s I guess the thing I’ve been -- I’ve been struggling with is you could feel the weight of how important their mission is. I could feel how serious it was for them. And I’ve met many defenders in my day in the cybersecurity realm, but this was a different echelon. Even though this was an exercise, I can only begin to imagine what they’re dealing with in their day to day and the stakes for them. And then being in a country that is on the border with Russia, you know, a nation that is pretty adversarial right now, the stakes are really explicit. And just like they’re right there. The people, especially in Estonia, this is -- this is very life or death for them. I mean, think about how many times we saw the Ukrainian flag flying, right?
-
-Liz Stokes: Yeah.
-
-Maria Varmazis: It was everywhere. The Ukrainian flag colors were absolutely everywhere. I mean, this is life or death. It really, really literally is. And I guess for me it’s like, am I communicating the stakes well enough? Am I -- am I getting across that this is not just some, you know, oh, if we get hacked, maybe some of our PII gets breached. Not great but, you know, nobody’s going to die. That’s not the situation these folks are dealing with. These are people who are dealing with literal life or death stakes. I felt that when we spoke with them, and it just felt heavy to me. But, like, you know, somebody’s got to deal with it, right? And I’m just -- I’m wondering to myself, am I doing a good enough job in communicating that. I don’t know. So I’m not sure if this is a good idea right at the moment. Maybe we should proceed somewhere else. Let’s go down the street this way. Are you sure we’re not due for any -- should we go around this way?
-
-Liz Stokes: I was just being --
-
-Maria Varmazis: Or do you want to go down this way. Are you still recording? Okay. So the situation is we are in the center of Tallinn Old Town, and we just turned down a side street very close to the Christmas Market. And the Russian Embassy is right there. And the fence right in front of the Russian Embassy is absolutely plastered with protest posters, handmade, all of them, protesting the Ukraine war. Messages like stop killing people, Putin has blood on his hands, things like that. And it’s very significant to me also that every other visible flag immediately on the edges of the embassy are very proud Estonian flags held open in defiance. Again, it just drives home the stakes that we’ve been talking about the last few days. And, for many people, these kinds of things are theoretical. But here it’s not. It’s very real. But, otherwise, life goes on; and it’s an otherwise ordinary street in the part of Old Town. Looks like all the rest of them except when you turn that corner, that fence is -- and that -- the Russian flag, of course, right above it tells you exactly what’s going on. Yeah. There was an armed guard that came outside as we were sort of standing in front of it because, you know, we were standing there with our backpacks and a whole bunch of gear. And I’m sure we probably looked super suspicious. So we were, like, we’re going to get a move on now. When Liz and I chitchatted with our hosts during our visit, whenever we mentioned that we really had been enjoying our time in the Old Town, inevitably, people would drop their voice to a whisper and ask, Did you happen to go past the Russian Embassy? Did you see what was going on there?
-
-Liz Stokes: Happening upon the Russian Embassy in the middle of their Christmas Market was probably one of the things that, like, threw me the most because I was not expecting to see, you know, 20 Ukraine flags on the surrounding embassies --
-
-Maria Varmazis: No.
-
-Liz Stokes: -- just in solidarity --
-
-Maria Varmazis: Yeah, yeah.
-
-Liz Stokes: -- with what was going on.
-
-Maria Varmazis: And it makes sense, given Estonia and Ukraine’s history.
-
-Liz Stokes: Yeah.
-
-Maria Varmazis: Like, they’re -- they’re brothers.
-
-Liz Stokes: You don’t realize it until you witness it firsthand --
-
-Maria Varmazis: Yeah.
-
-Liz Stokes: -- which is exactly what we did.
-
-Maria Varmazis: Yep. I mean, it’s like one of those things that I knew, I’ve known. But, when you’re actually on quite literally the front lines where -- especially where the cybersecurity attack happened, the 2007 attacks, right, where they just -- they know -- everyone just says 2007; everybody knows what you’re talking about, right? Estonia knows. Estonia knows well how much higher the stakes are.
-
-Liz Stokes: I mean, only after us researching that heavily did I even fully grasp what the 2007 and cyberattacks did to Estonia.
-
-Maria Varmazis: Yeah.
-
-Liz Stokes: And I think, again, it’s like one of those things where you have to kind of -- you have to witness it firsthand.
-
-Maria Varmazis: Estonia is fiercely determined to keep their independence. And their solidarity with Ukraine, a fellow former Soviet republic, is obvious from the moment you step off of the plane. The Ukrainian flag is absolutely everywhere in Estonia, as I mentioned a bit in previous episodes. And it often flies at the same level and equal honors as the Estonian flag. Skyscrapers were lit up yellow and blue. Even city tree Christmas lights were solely in yellow and blue, Ukrainian flag colors. People in Estonia understand very well that whatever happens to their Ukrainian brethren could very well mean them next. Estonia is also very proud of being part of NATO. Aside from seeing NATO’s flag flying proudly on flagpoles and the like, even when I was at Tallinn airport heading home, I saw a pin souvenir that featured the Estonian and NATO flags. Actually, I still have it here on my desk, still in its cellophane. I don’t think I’ve ever seen the NATO flag with that level of prominence in a tourist tchotchke shop before, right next to the key chains and the fancy chocolates. And, honestly, I’m trying to remember the last time I saw the NATO flag flying anywhere in the United States. While we often say cybersecurity is a global, borderless business, that might be easy to say when your adversary is not literally right next door. When you are in Estonia, it’s just about impossible to forget that the stakes are a mere 210 kilometers away at the Russian border. Estonia, as a former Soviet republic, became independent with the fall of the USSR in 1991. The legacy of the Soviet years are fading in this uber modern, tech-forward nation. But the physical reminders, from the languages spoken to the Soviet-era buildings and, yes, sometimes even the statues, those physical reminders, they are still there. What would you like people to take away from it?
-
-Liz Stokes: It’s a great question. I mean, I definitely want people to learn the history. Again, I sat there for hours after we got back, learning, ingesting.
-
-Maria Varmazis: Yeah. My whole flight over and back, I was just, like, reading so much.
-
-Liz Stokes: Taking it all in.
-
-Maria Varmazis: Yeah. Hours and hours.
-
-Liz Stokes: And I don’t -- I mean, you guys don’t have to do that. That’s what we’re here for. But I think you should learn about what happened because not that it’s never going to happen again. It can happen again.
-
-Maria Varmazis: Probably will.
-
-Liz Stokes: I -- you’re right. Yeah. It probably will. And, you know, it’s like --
-
-Maria Varmazis: In ways that we can’t imagine.
-
-Liz Stokes: Yeah. It’s the age-old thing of, oh, it’s never going to happen to me. Well, you never know.
-
-Maria Varmazis: Yeah.
-
-Liz Stokes: Honestly, just learning about that history, kind of taking that into consideration and learning about what NATO now does to kind of help protect these allied countries is something that I want everybody to take away of.
-
-Maria Varmazis: To me, in addition to what you said -- because you’re right on. You are absolutely right on. The thing that I walked away with -- and maybe this is also because it’s what NATO wanted me to walk away with. I will totally fess up to that -- was that, when I think of cybersecurity in general, I’m not going to say, you know, the technical problems are fixed now. It’s -- that’s, like, wildly not correct. But, for years, the emphasis has been on just you need a shiny tool. You’ve got this problem? We’ve got a tool to fix it. And it was really remarkable to me that NATO was not focusing on that.
-
-Liz Stokes: Yeah.
-
-Maria Varmazis: Like, there was a tool that they showed us about -- it was VCISC. VCISC was the hardest acronym to say ever.
-
-Liz Stokes: It is a very --
-
-Maria Varmazis: It’s just a beast of an acronym. But they were really all about humans talking to humans, humans understanding humans, humans understanding how to work with humans. It’s like, okay. The tools are really tertiary, at best. It was, how do we communicate to each other? How do we understand what each other needs? That’s interesting to me, that we’re going back to really the core human problem and solution of working together. And an alliance needs to be good at that. And, I mean, that’s kind of the core of what it is, what it means to be in an alliance. The North Atlantic Treaty, better known as NATO, and its official text was written On April 4, 1949. We have to think about how different the world was back then. Well before the internet was even a glimmer in DARPA’s eye, cybersecurity was added in as a domain of expertise to NATO in 2017 with space added in 2019, by the way. Certainly, the nature of warfare has changed a lot, as have the broader geopolitical contexts, especially since Russia’s invasion of Ukraine in 2022 and US President Trump’s reelection in 2024. Just a month after coming home from the NATO exercise, the future of the United States’ role in and with NATO seems profoundly uncertain. And, putting all of my own personal and political viewpoints on that aside, the idea of leaving an alliance like NATO, from a cybersecurity perspective, really gives me pause, to say the least. Effective defense and offense are always stronger as a collaborative, cooperative, coordinated exercise. Remember those 3Cs that Commander Kaplan kept saying? How can you possibly maintain any kind of advantage over adversarial activity when no one’s sharing information with you. Nobody’s catching your blind spots. Nobody’s covering you when you inevitably hit a language, cultural, mindset, process, technological -- you name it -- barrier. If you consider the United States to be ahead of the game in the cyber realm -- and, sure; many of us do -- genuinely, how long do we think a technological head start in cybersecurity possibly could last if we’re basically going it alone? Two months after my trip to Estonia, all I can think about is the many wonderful people that I met in Tallinn and the many Ukrainian flags flying high and proud next to the Estonian flags and that NATO flag pin at the airport and everything that is at stake, explicitly and implicitly, when an alliance frays, when promises aren’t kept, when trust is eroded slowly and then seemingly all at once. When defense is not cooperative, collaborative, or coordinated anymore, it’s definitely not cohesive. And, at a certain point, it won’t be very effective, either. With the stakes being as high as they are, this won’t be just a problem for our most elite of cybersecurity defenders. It will become everyone’s problem. Thank you for listening to this third episode of our Three Part series. We do have a little bonus that we’ll be dropping in the podcast feed for you. That’s my audio reporter’s notebook with clips that I recorded while in Tallinn walking around or freshly out of the SCIF or at four in the morning trying to get the coffee machine to work. If you are interested in the more unfiltered experience from this assignment, the reporter’s notebook is for you. Think of it as a bonus Episode 4, if you will. This episode was produced by Liz Stokes. Mixing, editing, and sound design by Tré Hester. Our executive producer is Jennifer Eiben, with content strategy by Ma’ayan Plaut. Peter Kilpe is our publisher. And I am your host, Maria Varmazis. Thank you so much for listening.
 
 ### [Hottest cybersecurity open-source tools of the month: December 2026](https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/)
 2026-12-30 · Help Net Security
@@ -2783,16 +2583,6 @@ Listen & Subscribe
 
 If you enjoyed this episode of Authorized Intelligence, subscribe wherever you listen to podcasts and leave us a rating or review. Have a question or a topic you’d like Cal to explore? Get in touch with us through ⁠⁠⁠authorizedintelligence.fm⁠⁠⁠.
 
-### [Cybersecurity Has Hit a Brick Wall (The Segment podcast by Illumio)](https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW7417304845.mp3)
-2026-12-29 · CyberWire Daily
-Evidence: press · single source · excerpt only
-
-> Andrew Rubin, Founder & CEO of Illumio, joins The Segment for a candid conversation about the next phase of AI-driven cybersecurity risk
-
-While our team is out for the holidays, please enjoy this episode of The Segment, a cybersecurity podcast by Illumio.
-
-Andrew Rubin, Founder & CEO of Illumio, joins The Segment for a candid conversation about the next phase of AI-driven cybersecurity risk.
-
 ### [What Happens When Security Teams Give AI a Goal Instead of a Task](https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html)
 2026-12-29 · The Hacker News
 Evidence: press · single source · full text
@@ -3208,10 +2998,6 @@ The seeming lack of sophistication and capabilities of the drones shown off by U
 Nothing suggests that Cuba was at or near that point. But the administration may have been less worried about imminent risk, Kreps says, than getting ahead of a situation in which Cuba can consistently damage US interests. Think of the Houthi rebels, for instance, successfully attacking Saudi Arabia for years.
 
 “I’m not saying I defend that theory,” Kreps says. She also notes that there’s a long tradition of US administrations using snapshot images to justify major military actions. “Foreign policy is rarely a monocausal story. It’s probably a little bit of pretext,” she says. “We know the administration has been interested in undermining the regime in Cuba. There are definitely pretext arguments.”
-
-### [RAM Price Tracker in Python: 12 Steps, 75 Min](https://news.google.com/rss/articles/CBMidkFVX3lxTE44RzJQNE9rdDBtS3RBXzBkTWtmbGt4cm5udnZOZjBoRmhYVUw2Vm45RkVGaWtQOGN1MFZpSk9hNF85cmVOOHBVUWp5cmdRWjZINHdtVU1obEtqeDZaTGQxNW9ySGhaM3RrWk5qZmxOZUFfaDNwTHc?oc=5)
-2026-12-28 · Google News: Alert Logic
-Evidence: aggregator · aggregator only · no text
 
 ### [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/)
 2026-12-28 · GitHub Security Blog
@@ -3721,102 +3507,6 @@ Source: Gartner’s Magic Quadrant for Security Information and Event Management
 
 See also our report on the “Top 10 vendors for AI-enabled security — according to CISOs.”
 
-### [Cyber without borders: How Estonia turned crisis into cyber power. (Encore)](https://thecyberwire.com/podcasts/special-edition/90/notes)
-2026-12-28 · CyberWire Daily
-Evidence: press · single source · full text
-
-> This niche video first website called “YouTube,” yeah, it’s only two years old. And the very first iPhone hasn’t even been announced to the public yet and it won’t be until later this year.
-
-Liz Stokes: Hi everyone. I’m Liz Stokes and I’m thrilled to welcome you to our special three part series. I, alongside my fabulous colleague, Maria Varmazis, had the amazing opportunity to travel to Tallinn, Estonia for the 2025 Cyber Coalition Exercise at NATO Cyber Range. And over the next few episodes, we’re taking you behind the scenes of one of the most consequential stories in modern cyber security. Maria will be leading the story, sharing her incredible insights as we explore why Estonia has become a cyber powerhouse, what makes NATO’s cyber operations here so critical, and what it’s like to witness these exercises up close.
-
-Maria Varmazis: And Liz will be helping us better understand some of the key concepts that we discuss in this story. Deciphering legalese and untangling acronyms so we’re all on the same page.
-
-Liz Stokes: Thank you, Maria. So, come along with us, join the ride as we meet the people, see the strategy in action, and uncover the cutting edge work that’s shaping the future of cyber defense. [ Music ]
-
-Maria Varmazis: All right, we should be there right on time. It’s late in the afternoon, it’s cold and damp. Just barely above freezing temperatures. I can barely feel my fingers. And there’s that kind of December wind that just cuts right through all of your winter layers and makes your face hurt. Liz and I could be, and frankly we probably should be, inside somewhere warm right now. But we’re on a rare assignment quite far from our normal haunts. It is December 2, 2025. And we are in Tallinn, Estonia where the sun just set at 3:26 P.M. And we are here at the exclusive invitation of NATO. To understand what we saw in this international hub of all things cyber security in 2025, and why NATO invited us here specifically, we’re going to first rewind to a very specific place in this city and learn the history of the spark in Estonia that ignited modern global cyber defense. [ Music ] Now, the city of Tallinn may be familiar to some of you depending on how keyed in you are to Info-Secte Lore, you may know the Tallinn manual. And your friendly neighborhood cyber security legal team definitely knows what it is. So, Liz, for those that aren’t familiar with it -- in a nutshell, what is the Tallinn manual?
-
-Liz Stokes: Yeah, so the Tallinn manual is a research project and foundational study on international cyber security policies and laws, specifically which ones are or aren’t applicable during cyber conflict and warfare. It was first published in 2013 and is an initiative led by the NATO Cooperative Cyber Defense Center of Excellence, which yeah, you guessed it, happens to be headquartered in Tallinn.
-
-Maria Varmazis: Outside of cyber security, Tallinn is known for its fantastically preserved medieval old town. Postcard picturesque in the winter during its Christmas market. And being here in December, we were looking forward to all the Glogi and holiday cheer. But no, before we could get to any of that, I dragged poor Liz to a pretty forlorn city park just outside of Central Tallinn. It’s a small little city part. It’s got lots of trees right now because it is early December. There are some raked leaves in neat little piles, some crows. Not many people here. To understand why the Tallinn manual is named after this city and why NATO’s cyber range is also here, we wandered around this empty park, just us and the crows. There is really nothing there anymore. And that is the point. Let’s go back in time. It’s April 2007. Social media, where it even exists is in its infancy. This niche video first website called “YouTube,” yeah, it’s only two years old. And the very first iPhone hasn’t even been announced to the public yet and it won’t be until later this year. Still, the internet has been around long enough now and has matured enough that essential services are increasingly internet first now, like banking, bureaucracy, shopping, and checking the news. This is especially true in Estonia, which declared back in the 1990s that it was going to become the most digitally advanced country in the world, moving its entire government online with internet access for all of its citizens codified in its legislation as a human right. So now, still in April 2007, imagine that you are an ordinary Estonian waking up to find all of those essential services in your very internet savvy country grinding to a halt. Websites are down, banks are unreachable, government portals totally frozen. You can’t withdrawal money. You can’t talk to government services. You can’t even check the local news to find out what the heck is going on. Mass confusion.
-
-Unidentified Speaker: The most violent rioting Estonia has seen since breaking away from the Soviet Union continues into a second night. Gangs shouting pro Russia and pro Estonia slogans shadow each other. All the while, Estonian police fight to reclaim the streets of Tallinn.
-
-Maria Varmazis: In 2007, standing in the forlorn park we were just in, just outside the heart of Tallinn, it all would have felt very different. From 1947 through to 2007, that park held “The Bronze Soldier,” which is a Soviet era statue made in tribute to the Red Army. To many Estonians that bronze statue represented oppression under the USSR from which Estonia declared its independence in 1991. But for Estonia’s Russian-speaking minority, this statue is a tribute to fallen heroes who fought against the Nazis. So, when the Estonian government decided to relocate the statue from this park, the emotional fault line in Estonian society cracked wide open. Riots erupted. Streets filled. Rocks were thrown. Stores were looted. The physical conflict was intense.
-
-Unidentified Speaker: Rioters smashed bus stops, shop widows, and throw missiles at the police.
-
-Maria Varmazis: But the digital one, unprecedented. This is the place where in theory it all started. The people, the Russian speaking Estonians were really mad about that statue being moved and there was a lot of civil unrest but no sign of it anymore. In response to the Bronze Soldier statue being moved, Estonia became ground zero for a barrage of crippling systemic cyber-attacks. The wave of cyber-attacks were levied against all aspects of Estonian infrastructure and daily life. And it lasted for three weeks. Banks, media outlets, government services, everything that makes the modern world, all brought to a complete stop by massive DDoS attacks. Estonia, this famously digital society was brought to its knees. And those crippling cyber-attacks, they were such a huge catalyst for change in Estonia that they have become simply shorthanded to the 2007 cyber-attacks and everyone here knows what you mean when you say it. In fact, you can hear it from this conversation that Liz had about non-NATO space cyber-security with Kristiina Omri, who is the Director of Special Programs for cyber security firm CybExer Technologies in Tallinn.
-
-Kristiina Omri: Tallinn has a bit of history with cyber. From the 2007, the cyber attacks against Estonia, so against the governmental institutions but not only, also commercials.
-
-Maria Varmazis: In the aftermath of the 2007 cyber attacks, Estonia, which was still a relatively new NATO member, having just joined in 2004, wanted to invoke Article 5 of the NATO Washington Treaty, which is the alliances mutual self-defense clause. It was a bold thought for a moment when the world was still trying to understand what a cyber attack even meant on the global stage. And you might be wondering right now, has Article 5 ever actually been successfully invoked in a cyber context or any context at all? Liz, what is the history there?
-
-Liz Stokes: Yeah, Maria, so only once in NATO’s history since 1949 has an Article 5 contingency ever been declared. And that was back in 2001 in response to the 9/11 attacks against the United States.
-
-Maria Varmazis: Okay, so let’s fast forward from that and go back to Estonia in 2007. And as Estonia urged NATO allies to consider Article 5, the core problem was the attribution of those cyber attacks. No one could say for certain whether the attacks were coordinated by the Russian state or if they were false flags, or if they were simply a swarm of opportunistic bad actors exploiting all the chaos. And then that opened up an even deeper debate. Our nations directly responsible for cyber criminals operating within their borders, because if a country creates conditions that all but openly encourages cyber mischief, how responsible are they for what inevitably happens? And then what kind of response is justified? No easy answers there but one thing became crystal clear for Estonia after 2007, cyber defense wasn’t optional. It was essential. The attacks forced the country to confront one of the biggest unanswered questions in modern security. What exactly counts as a red line in cyberspace? What level of digital aggression is serious enough to trigger NATO’s Article 5? To dig into that idea we spoke with Commander Brian Caplan, a U.S. Navy Cyber Operations Expert and one of the key military voices helping NATO think through the future of digital conflict. And he put it bluntly.
-
-Brian Caplan: So, every situation is different. And I think that’s where the hard part is to trigger what causes something to be above Article 5. So, it’s a touchy topic and I think it’s a hard one to define because there’s nothing that’s black and white. It’s really case by case, nation by nation that this determines what that looks like.
-
-Maria Varmazis: So again, what would it take? An explicit message from the head of a nation saying, “Hey, we’re going to use our military cyber capabilities against you now to cause large scale loss of life,”? Well, even then, maybe not. As the NATO Secretary General in 2014 said, the criteria for what kind of cyber attack would actually trigger Article 5 has to remain, and I quote, “purposely vague.” Short of that red line, whatever it is, nations need to be prepared for their own self-defense on the cyber realm. And boy, did Estonia hear that message loud and clear when being crippled by a 22 day long cyber attack wasn’t bad enough to invoke Article 5. But the long-term consequences of 2007 actually benefited Estonia a great deal. A great explanation on that comes from Allar Vallaots, the Chief Strategy Officer at CR14, which is the Estonian facility that hosts the NATO Cyber Range.
-
-Allar Vallaots: On this all starts with Estonia in 2007, when the under the attack of cyber. After that, some political decisions where Estonia began the -- they say, don’t speak about cyber. So, and Estonia was also the one asking five when cyber attack happened. So, everything this time we have done some really good decisions and, of course, dedication and hard work.
-
-Maria Varmazis: Putting it another way, as a result of the 2007 cyber attacks, this tiny nation of 1.3 million people is not only an IT marvel with blazing fast internet connectivity and overall technical sophistication that permeates every touch point as an average user -- all the IT admins are very jealous right now -- it is now a cyber security power house on a global scale. And it also gave the world Skype. [ Music ] Within and beyond Estonia’s borders, after 2007, NATO allies and partners recognized that they also needed to shore up their cyber defensive capabilities. Afterall, crippling attacks, like what Estonia experienced, could happen to any nation. Remember the NATO Cooperative Cyber Defense Center of Excellence that Liz mentioned at the top of the show?
-
-Liz Stokes: Well, so most people just call it the CCDCOE and it was founded in 2008 in Tallinn at Estonia’s urging following the 2007 cyber attacks. The CCDCOE’s official mission is to support member nations and NATO with unique interdisciplinary expertise in the field of cyber defense research, training, and exercises covering the focus areas of technology, strategy, operations, and law. And it officially supports many exercises at the NATO Cyber Range throughout the year, including the one we were invited to see.
-
-Maria Varmazis: To use the terrible corporate cliché of “A rising tide lifts all boats,” sorry, with the support of the CCDCOE, NATO puts together several yearly cyber security exercises for its allies and partners at its Tallinn based cyber range. The one we were invited to see, at NATO’s invitation, as the only U.S.-based podcast by the way, is called “Cyber Coalition.” This exercise is pure blue team, defense. The most important because it keeps the lights on quite literally, but arguably it’s the hardest to understand and demonstrate to the world because you are proving a negative. It’s the cyber defenders perennial dilemma that if you’re doing everything right, the average person will never notice. Speaking of never noticing, remember that empty park at the beginning of this episode? While we were walking around there, it struck me that you would never know that this was the site of so much pain for Estonia and the start of a chaotic three weeks, and the impetus for Estonia’s world leading cyber security posture. People want to move on with things and get on with life. I get that. And I imagine a lot of people don’t want to be reminded of that painful past. But, yeah, this non-descript park is in theory where it all began. And this park is the site that is the reason why Estonia became the cyber powerhouse that it is today. And the Bronze Solider statue? It still exists, of course, it was moved to a military cemetery further out from central Tallinn. So, in a very, very roundabout way, I suppose you could say that the history around the Bronze Soldier is what brought us all to Estonia, but really, what specifically brought us to Tallinn in December 2025 was the Nato Cyber Coalition Exercise. It is a yearly two-week cyber defensive exercise, one of the largest in the world, and during this exercise around 1,300 NATO cyber defenders kicked the tires on their TTPs, try out some new tools, and use the experience to refine coordinated defense, as well as defenses back home. And that’s why we found ourselves in a briefing room at Estonia’s Ministry of Defense, where Commander Caplan summed up exactly why NATO’s Cyber Coalition matters.
-
-Brian Caplan: And just really the key takeaway is about this exercise that differs than other cyber exercises is just the real importance of making sure the collaboration and cooperation and coordination is really what drives this exercise. And it really, the nations do a really good job of testing that, working with each other to really defend against any type of adversary. It’s the most important thing. So, hopefully if you take away anything from this, please, those three words are the most important.
-
-Maria Varmazis: Collaboration, cooperation, coordination. Not just for Estonia, not just for NATO, but for every nation trying to defend itself in a world where the line between conflict and chaos is deliberately blurred. After walking through the park where Estonia’s modern cyber doctrine was essentially born, sitting in that briefing room made everything click. 2007 forced Estonia to build something resilient, collaborative, forward leaning. And now, the rest of the alliance trains here in Tallinn to do the same. But this is just the beginning of this story. Liz and I didn’t’ come to Tallinn just to understand the why, we came to see what these teams are preparing for 2025 and beyond, and what threats are shaping the next phase of cooperative cyber defense. In the next episode, we step inside NATO’s Cyber Coalition itself and take you onto the exercise floor where hundreds of defenders coordinate to test what it really means to keep the lights on. So, bundle up, grab some glogi and stay with us.’ [ Music ] Thank you for listening to this first episode of our three-part series. As we wrap up this special edition, we’re leaving you with more questions than answers, by design, what we saw, heard, and experienced during this visit to see Nato Cyber Coalition 2025 is part of a much bigger picture. Stick with us in the next episode as we continue to explore what it all means and why it matters. This episode was written and hosted by me, Maria Varmazis. It was produced by Liz Stokes. Mixing, editing, and sound design by Trey Hester. Our executive producer is Jennifer Eiben with content strategy by Ma’ayan Plaut. Peter Kilpe is our publisher. Thank you so much for listening. [ Music ]
-
-### [Cyber without borders: The human side of cyber defense. (Encore)](https://thecyberwire.com/podcasts/special-edition/91/notes)
-2026-12-28 · CyberWire Daily
-Evidence: press · single source · full text
-
-> I’m Liz Stokes, and in this second episode, we’re diving into the day-to-day of cyber defense, how nations detect threats, defer attacks, and work together to defend critical networks. ( Music ) It is Tuesday, December 2, 2025, and we actually saw the sun and some blue sky for the very first and only time this...
-
-Liz Stokes: Hello, welcome back to our special three-part series on NATO’s 2025 Cyber Coalition exercise. I’m Liz Stokes, and in this second episode, we’re diving into the day-to-day of cyber defense, how nations detect threats, defer attacks, and work together to defend critical networks. In this episode, my brilliant colleague, Maria Varmazis, will guide you through our journey in Tallinn, Estonia, sharing the sights, sounds, and human stories that bring this exercise to life. Together we’ll take you behind the scenes of one of the world’s most complex and high-stakes cyber exercises, meeting the people who make it happen, and show you why the human factor is just as important as the technology in defending against modern cyber threats. So let’s open our time capsule and step into a day at NATO’s Cyber Range. [ Music ]
-
-Maria Varmazis: Hi, everyone, Maria Varmazis here, and as I’m writing and reading this script, it’s late January 2026. Like a lot of us living in the United States, I am trying to make sense of fast moving political turmoil, primarily comments and actions from the U.S. President that are quickly upending long-established geopolitical world order and causing a lot of global worry and outcry about how the United States treats its allies, along with the future of NATO and the United States’ place in it or not. Now, this is not something I would normally share about the sausage making of a podcast, but in this case, the greater context really matters, quite simply because the event you’re about to hear about was recorded just before all of this upheaval really began, and all of that upheaval will undoubtedly influence how we and you interpret what we’re about to share here. My colleague, producer Liz Stokes, will get you a little bit up to speed now.
-
-Liz Stokes: Let’s recap what we mentioned in the previous episode. Maria and I were, in fact, not in the United States, but in Tallinn, Estonia, during NATO’s Cyber Coalition. It’s a NATO cybersecurity exercise focused on cooperation, trust, and mutual defense between allies. Much of it was happening quietly, far from the headlines. Since by the time we put this episode to air there could be more geopolitical changes that may affect NATO, we’re going to treat this episode as a time capsule of what we saw and learned in one day where we were a guest of NATO at their Cyber Headquarters in Tallinn. We’ll save our reflections on what we saw and what it all means for the third episode.
-
-Maria Varmazis: With that said, let’s crack open our audio time capsule. Let me walk you through our day with NATO for the 2025 Cyber Coalition exercise. [ Music ] It is Tuesday, December 2, 2025, and we actually saw the sun and some blue sky for the very first and only time this morning for just a few minutes as we headed out from our hotel at 8:30 a.m. On our walk, Liz and I walked past the Estonian Foreign Ministry. The Estonian flag is flying proudly out front, and right next to it, same level and size, the Ukrainian flag. It’s top of mind for me and I’m sure many Estonians, as well, that later today, Russian President Putin is due to meet in Moscow with a U.S. Envoy to negotiate a peace agreement in Ukraine. It’s been all over the news just about everywhere we’ve gone. I get the impression that people don’t have much faith that it’ll happen but hold out hope just in case. [ Music ] As Liz and I walk along, we quickly figure out that we’re going in the right direction when we see a number of uniformed military soldiers walking along with us. We turn a corner and see a building with two cannons in front. It’s the Estonian Ministry of Defense, and like the Foreign Ministry, out in front, the Estonian flag flies proud right alongside the Ukrainian flag, and a bonus, NATO’s flag flies proudly on a flagpole out front. After checking in at the Estonian Ministry of Defense, presenting our credentials, and going through the understandably high level of security, we start our day with a full morning briefing describing this year’s NATO Cyber Coalition Exercise. [ Music ] We hear a crucial phrase a lot this morning and throughout the day. We mentioned it in Episode 1, but that phrase is “collaboration, cooperation, coordination.” We learn about all the various exercises that the defenders from across NATO nations and allied partner nations are working on. They’re all ripped from the headlines type situations that would be familiar to cyber defenders -- network compromises, attacks on critical infrastructure, hacked backups, bread-and-butter situations for defenders in this line of work, and there were some that I didn’t expect to see but was delighted to find out were there. For example, a cyber readiness in space scenario, practicing what to do should a cyberattack occur on space-based assets and networks, and there was an exercise entirely for cyber legal teams to hash out. Makes sense for military legal teams to ponder InfoSec law when they are at the home of the Tallinn Manual after all. Now, I was really curious what a legal exercise would look like in this context. Major Tyler Smith, Cyber Operations attorney with the 16th Air Force, told me a bit more about his experience.
-
-Major Tyler Smith: As we’ve been planning this, we try to think of questions, legal questions to go along with the cyber play. How can we make this relevant to the different legal audiences? Information sharing is one of the key things that we focus on, right? We’re putting out questions that are requiring our legal audience to look at their nation and look at their national laws and look at their domestic policy on, hey, how do we share? How, if this happened and we knew a partner was going to have or was having a similar thing, how do we do that? And so, there’s not an overriding international law basis to share that information. That’s domestic policy, domestic law. And so, it’s a good opportunity to kind of blend that international flavor of what we’re doing, but then have them also hone down and look at, hey, well, how would we do this if it was with this partner nation or that partner nation? How do we share? [ Music ]
-
-Maria Varmazis: Of the seven possible scenarios or story lines in the NATO parlance, including the legal one, it was ultimately up to the participating national teams to decide what they wanted to try out during the two week exercise, one storyline or many, a veritable buffet of tabletop exercises to refine their tactics, tools and procedures, while also finding and fixing gaps in their capabilities, solving new problems, threat hunting, patching, and still keeping vigilant against perennial threats and deterring and countering any adversarial action. This being a military exercise, of course, adds an entire level of interesting complexity above what we might normally think of as tabletop exercises. The defensive work being practiced here is not just within a NATO alliance or a national military level, but importantly, it is also with national or international civilian industry. Think about it. Usually, the military doesn’t own the networks that it operates on, but military operations on that infrastructure can absolutely affect many, if not all of its users. So coordination -- there’s that word again -- with the civilian side is a major part of this exercise, as is planning and understanding the operational effect of doing military operations on civilian cyber infrastructure, mitigating risk, while still working effectively. Crucially, you’ve got to make sure you’re not missing anything, and like any good training exercise, there were boundaries, of course. For example, everything was non-offensive work. No hackbacks, no red teaming, there are other exercises for that. Cyber Coalition is all about detection, deferment, defense, and while NATO was happy to share some information about the tools and tactics that they’ve been developing to aid their defenders, it was clear that the core of the entire exercise is really all about the human factor, getting people to talk to each other, learn how to better work with each other, find new ways to more efficiently gather and quickly share the kinds of information that can turn the tide of battle, a phrase that can sound like hyperbole most of the time, but in this case, not an exaggeration. Here’s U.S. Navy Commander Brian Kaplan again on the human challenges at play.
-
-Brian Kaplan: We would love the nations to, you know, jump right in and share stuff, but it’s never the case. You know, really, it takes, sometimes, nations that have participated in the exercise for years. They’re more comfortable. They have a better system in place, knowing what they can share, what they can’t. Some of the newer nations that are participating, they’re more timid to really either ask questions to other nations or provide information to nations, so it is a challenge, and the key for us to kind of keep things moving in the direction that we would like it to go, which is the collaboration, the coordination, and the cooperation, is to have mechanisms in place that kind of steer the nations during the storylines to get them to kind of go outside their comfort zone, to coordinate and work with the nations to try to get further along in the story. Usually, the reps that come from the nations during the planning cycle, you know, by the time we execute, they have, you know, built a good rapport with the other representatives from the nation. So these -- we do icebreakers at events kind of to try to get people to communicate, talk, and get comfortable so when it comes to the execution part, they’re more willing to help. Now, the more difficult part is their nation back at home to be willing to provide the representatives here with some of that information to then share it. So, yes, it’s definitely challenging, but it’s a good challenge, and that’s why we really have the exercise, to kind of push those boundaries and get that flow of information, you know, up and down, left and right. It really does help out. [ Music ]
-
-Maria Varmazis: In our previous episode, I talked about NATO’s Article 5, and that would be the mutual self-defense clause. NATO officials many times made a point that the entire Cyber Coalition Exercise operates “below Article 5,” again, whatever that means, but I should note that it’s actually a different part of the NATO charter that was more frequently mentioned throughout my conversations and interviews that day, especially as it related to efficiency in information sharing. That would be NATO Article 3. Here’s Irene Gibson, who is a storyline briefer from NATO’s Cyber and Digital Transformation Division.
-
-Irene Gibson: Article 3, which is -- specifically says that allies may, and I’m quoting this so that I don’t get it wrong, “Separately and jointly by means of continuous and effective self-help and mutual aid, maintain and develop their individual and collective capacity to resist an armed attack.”
-
-Maria Varmazis: Keeping in mind that the NATO treaty was written in 1949, it’s interesting to think what “continuous” and effective,” “self-help and mutual aid” could mean in the context of cybersecurity. NATO’s answer to that is improving speed and clarity of information, truly the sharpest blade in the arsenal of the defender, being able to separate that signal from the noise. To do that, they’ve deployed a tool that they’re calling their Virtual Cyber Incident Support Capability or VSISC.
-
-Irene Gibson: So VSISC is, like, a fancy phone or friend. Oftentimes, when nations experience cyber crises and they wish to request aid, they will do so bilaterally, which basically means Nation A will talk to Nation B and say, hey, I have this crisis. Can you help me with it? This enables Nation A to talk to 31 other nations at the same time and say, okay, I’m having this serious crisis, and I’m interested in anyone who can help me that is an ally within NATO. The interesting thing about this is that in cyber, you know, we don’t normally think of cyber as an armed attack, but VSISC -- the founding of VSISC sort of elevated cyber to the concept of an attack, where Article 3 doesn’t just apply in terms of an armed attack. Article 3 can apply in terms of the cyber domain. This exercise is being run because, increasingly, cyber capabilities are really defining modern warfare, and frankly, cyber is one of our greatest force multipliers within NATO. It’s really a critical enabler to ensuring readiness and information superiority as well. I think, oftentimes, in the military sphere, as part of the military staff, we think of sort of classic concepts of defense, you know, like, historic things like hard weapons, high quantity, visible assets, and I think it’s important that in the modern era, we have a fundamental paradigm shift to expanding those classic concepts to the constantly evolving cyberspace. That means that we need iterative evolution and creativity because in cyber to stand still is to be left behind. [ Music ] [ Background Discussion ]
-
-Maria Varmazis: At this point, I was pretty eager to actually see some of the people doing all of this crucial work and using these new tools, and after the briefing at the Estonian Ministry of Defense, we headed pretty much right next door to CR14, which is the facility that houses the NATO Cyber Range. [ Background Discussion ] Now, CR14 was even more locked down than the Ministry of Defense. For those that know the military parlance of a SCIF or Sensitive Compartmented Information Facility, that is essentially where we were headed.
-
-Liz Stokes: A SCIF is a space where highly sensitive military intelligence is shared, so security is intense. We were instructed to leave behind anything that could transmit a signal, no Wi-Fi or Bluetooth at all, which meant phones and laptops were obviously out. Personal smart devices had to go, too, including my smartwatch and Maria’s, along with earbuds. Thankfully, though, we were allowed to bring our audio recorders since it doesn’t have any radio capabilities.
-
-Maria Varmazis: Since I’m never without a notepad and pen, falling back on analog in the Cyber Range allowed me to take a few notes. As media, our presence in this military facility required specific protocol to protect classified information. Perhaps as a little girl in my wildest princess fantasy days, I might have dreamt of a dedicated escort and having my presence announced to a room before I entered it, but the reality of it was nothing like what kid me might have imagined. We were loudly announced before we entered any kind of room for the defenders’ benefit, not so they could look busy for us media types, but so they could specifically not look busy. Stop handling sensitive information, close down important windows on your workstations, don’t talk about anything secret. Everybody, the press is here. [ Background Discussion ] The inside of NATO’s Cyber Range in many ways looked unremarkable and indistinguishable from an average and beige cube farm. I was relieved to not see anything flashy, because while complex dashboards and threat maps may look cool for cameras, that’s the kind of thing you show to try and impress people who don’t know any better, the real work of cybersecurity is decidedly unglamorous, and the Cyber Range cubicles lined a long room. Each cubicle was labeled with a nation’s flag, with two or more service members representing their component commands from that nation seated at their workstations, heads down and typing away or otherwise coordinating with larger teams back home or sometimes teams that were in the room with them from other nations. The Cyber Range room had heavy coverings lining all of the windows, so absolutely no daylight or prying eyes could peep in. In the center of the room was a table with a few snacks because snacks are always a good idea, and of all things, a little paper turkey, like a Thanksgiving turkey table centerpiece of all the things. Well, given that the Cyber Coalition exercise is two weeks long and starts just before U.S. Thanksgiving does, when I got a chance to sit down with U.S. service members for an interview later that day, I had to ask about the turkey. Here’s Candace Sanchez, Chief of Exercises for the 16th Air Force, telling me more. [ Music ]
-
-Candace Sanchez: There’s a number of Americans out here. Were like, hey, let’s just have Thanksgiving together, and then we started inviting our partners to come over, and a lot of them, this was their first time experiencing Thanksgiving. We learned just recently this year they like deviled eggs. We gave them the experience of we brought cranberry sauce in a can. We brought it over so that they could have that experience as well. Some enjoyed it, some didn’t, but it was definitely a staple we had to have. We found a turkey this year thanks to our Estonia partner. They were able to find us a turkey in the local area, so we were able to do that.
-
-Maria Varmazis: The only other room that we went to at the NATO cyber range was what I presume was a SOC or something like one. All of the workstations were locked, and that’s good, and the large monitors against the wall were off, and just like all the windows, many of the monitors were also physically covered with sheets. There wasn’t really anything for us to see. Then I couldn’t help but shake the feeling that, perhaps, there was, at some point, going to be some kind of tech demonstration in here for us to see, but current events overruled, perhaps the fraught failed peace negotiation in Moscow, but that is just conjecture on my part. [ Music ] It bears repeating that NATO cyber coalition is a defensive military exercise. On its own, it’s kind of extraordinary that we even know of its existence. No one here is going to be imparting any tips and tricks here for the practitioner, nor was there much concrete detail about what the defenders at this exercise did, so temper your expectations, okay? Without tipping their hand too much, NATO wants us to know that they are practicing for a lot of different scenarios. They also want any potential adversaries of NATO to know this, as well, and over the course of the day, I found many interesting parallels on how, over the years, this specific exercise seems to have followed the maturity of the cybersecurity world in general. For a long time, when talking about tactics, tools, and procedures, that last bit -- the procedures -- seemed to get a bit shortchanged compared to the tools. The promise of that single pane of glass, that one perfect tool from that vendor that’s definitely not overpromising, that might be the silver bullet to make up for major gaps in security hygiene, oh, if only. Tools are bits. They’re a gadget. They represent potential for efficiency, maybe even ease. Generally, they work or they don’t, binary. Humans, however, we’re messy. We poke holes where they don’t belong. We break things that were doing just fine, so it stands to reason for both the industry and for military alliances like NATO, that the human side of cybersecurity is where a lot of work remains to be done. To me, the best perspective on that is from Major Tobias Malm of the Swedish Armed Forces. He’s been a participating member of the NATO Cyber Coalition for 13 years now. A highlight for me was hearing his thoughts on how much this cybersecurity exercise has changed.
-
-Tobias Malm: When I started, like, 30 years ago, it was very focused on the technical part where you had these technical training audiences who solved some technical issues. Then it has developed to what it is today where you have a much more complex system of sharing information, its emphasis, the importance of cooperation within the alliance. So it has changed a lot, I would say, and when I look upon what Sweden has done during these years, we started with a technical team, and today, we have technical teams. We have the Cyber Command. We have the National Cyber Security Center and a lot of other agencies within Sweden, so it’s much larger and it’s much more complex, and it’s more focused on operations and sharing of information. How do we do it, which system we use, and etc. [ Music ]
-
-Maria Varmazis: It is always tempting to point to the technical solution, and certainly, there are those, but truly, a lot of the growth and the challenges come down to the human factor. It’s those three Cs again -- collaborate, cooperate, coordinate. In the end, the really one big C -- communicate.
-
-Tobias Malm: The whole domain with cyber, since it’s not geographically locked, we need to share information and work together with others. We need to train that because it is not as easy as you can imagine, so for us, this exercise is very important to actually know which system should you use for which information? How do you pack the information? Which information is relevant to the others and sort of just train how you -- communication, I would say, because we are usually not that good at communication as a human, so we need to train that. This is an excellent opportunity to do that. [ Music ]
-
-Maria Varmazis: Thank you for listening to this second episode of our three-part series. I enjoyed cracking open the time capsule of our day with NATO in Tallinn back on December 2, 2025. Hope you enjoyed coming along with us. In our next part, we’re staying in the present and reflecting on what we learned and the broader meaning for global cybersecurity in a fraught geopolitical moment. This episode was written and hosted by me, Maria Varmazes. It was produced by Liz Stokes, mixing, editing and sound design by Tré Hester. Our Executive Producer is Jennifer Eiben, with content strategy by Ma’ayan Plaut. Peter Kilpe is our Publisher. Thank you so much for listening. [ Music ]
-
 ### [CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar™ Reports for Exposure Management](https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/)
 2026-12-28 · CrowdStrike Blog · CrowdStrike
 Evidence: first-party · 2 sources · full text
@@ -3897,10 +3587,6 @@ Download the Exposure Management buyer's guide.
 2026-12-27 · This Week in 4n6
 Evidence: press · single source · no text
 
-### [The Top 27 Security Predictions for 2027 (Part 2)](https://news.google.com/rss/articles/CBMipgFBVV95cUxQbEtXNkhYMW82bnNLczctR0lQbkQ2RXZJblN4c082c3ViQXg0WDU0MzRVSEMtV2dyQjcxdnMwUUVtM05DajdCaWZ0N2JZdGNqSmdrN1lKZTRoS2ZfMkswSmZQcnNhd08xQTNjTWNZMzhIUUY3MWpPdy1VTmhJdkZUTVVOYWltLUNYVFljaEtZV3FmRlpFcEJ1SjZxOHVydWNJUGlIeS13?oc=5)
-2026-12-27 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
 ### [Jefferies: Cybersecurity Insights from Accenture’s F1Q27 Results—Escalating Threats Drive Short- and Long-Term Opportunities](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOclZINDNuR3JfMFd3U2o4Z0l1UXpCcjdDSjRSZ01nOWl0MThVSEMyTXFDUVd2MHZGTHZncm5VSVdjZ1pDb0NsdlZ4RUNydTVUN0xGVnlKNk5jUnhXYWVwSml6THBWNTFYMlhSR2pxU1E3SW1vWW5qczBoQktRM216Wk93OWVNWU05b1cxNno4UFFfVlRsTk5ZZGJXSFNja1EyR081clFuVWdaZTZTZ0d2X3pDanFMQ2dDcGpxS1U3a0dPaUk?oc=5)
 2026-12-27 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -3915,6 +3601,10 @@ Homepage
 
 ### [What mutual fund boards should ask about cyber risk today](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTF6U0pJUFRvejY0clh6ODdoNmxCRzlFNFJWWk9EVzhjdW91c0ZnYzd3NWpmMGVHTFU5Q1dFWFFzM3hrd2Y1LWZkNTBaVGhKcTk4WHlsRnBkNGY1bjZWbkFCV0hGRDZCSVhYSElIamhEanFRUG5sZWVBcDdTdjZtWjhZZmNyc0owcTRTUWF4RXhkSVdlR2RkUTdrcVFBT1JaRFFxdDV3?oc=5)
 2026-12-26 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
+### [📣 McLean, VA Sales & Marketing Roles With Multiple $140K+ Openings](https://news.google.com/rss/articles/CBMizAFBVV95cUxPMmdfZ19tQ0JwVzZ0Wm8yLUxZanZDV3owMVljeUZXM1pSOFU4dzdZNlNzZk8yZWVGSmRvTnpuUFY1SHF5QWNoT3doQTBEajkxN3hwbWpaRUJEa1JmNUpmaUp6Yk4tYmktbUU0Y2NMeGhOQTgxeUl1UklSdXByRVphMk9GR2V2bjhUaEpxamdaQUxaYlpGekRvSXBfNmNDaTc0NHdUQ19YOHg3a3c2dllqRWkyOG5NTnlmWEY1Mmo5QjJNRDc0MFZYZUw3SzU?oc=5)
+2026-12-26 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
 ### [You’ll Need to Update Your Phone More Often Now](https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/)
@@ -3940,110 +3630,6 @@ Experts warn that if researchers can find flaws this quickly, attackers will be 
 Beyond simply helping to discover flaws, AI can help adversaries work out how they can chain issues together for successful attacks. Frontier AI models such as Anthropic’s and OpenAI’s are known to be good at this—security researchers at Calif and Wiz used an OpenAI model to turn decades-old flaws in programming language PHP into a working exploit so that a patch could be issued.
 
 In phones, this could be valuable for both defenders and attackers. “Compromising a modern smartphone may require exploiting several different vulnerabilities—some of which may have attracted very little attention when they were originally discovered,” says Ferguson.
-
-### [You've been muted...permanently. (Encore)](https://thecyberwire.com/podcasts/research-saturday/428/notes)
-2026-12-26 · CyberWire Daily
-Evidence: press · single source · full text
-
-> Said before, we’re tracking these threat actors for a long time and if you look at the publications that we have done in the past, you can see that this is not the first BlueNoroff publication that we have done. There’s a particular API, getUserMedia, that should only be available to like trusted domains, clipboard...
-
-Dave Bittner: Hello, everyone, and welcome to the CyberWire’s “Research Saturday.” I’m Dave Bittner, and this is our weekly conversation with researchers and analysts tracking down the threats and vulnerabilities, solving some of the hard problems, and protecting ourselves in a rapidly-evolving cyberspace. Thanks for joining us. [ Music ]
-
-Ismael Valenzuela: This began with what appeared to be a legitimate business meeting invitation. The victim received a Calendly invite that eventually directed them to a typo-squatted Zoom domain, hosting a fully-simulated fake meeting environment.
-
-Dave Bittner: Hmm.
-
-Ismael Valenzuela: Which is like one of the most interesting pieces about this research.
-
-Dave Bittner: That’s Ismael Valenzuela, VP of Labs, Threat Research and Intelligence at ⁠Arctic Wolf. The research we’re discussing today is titled “BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target the Web3 Sector.” [ Music ]
-
-Ismael Valenzuela: Yeah, once the victim joined the meeting, the attackers then used, you know, some more like traditional social engineering to get the victim to install what looked like an update for Zoom, right, a Zoom SDK update. But in reality, there was the multistage infection chain including PowerShell, browser credential theft, telegram session theft, persistence, and even collecting screenshots.
-
-Dave Bittner: Well, and before we dig into a lot of the details here, and the specifics, you have said with a fairly high degree of confidence that BlueNoroff is who you’re attributing this to. What do we know about that group?
-
-Ismael Valenzuela: Yeah, so this is a group that is associated to North Korea, or DPRK, Democratic People’s Republic of Korea. And this is essentially the same playbooks that they have been using for quite some time, where the primary objective of their activities is essentially financial theft. And the fact that they’re targeting cryptocurrency executives, exchange operators, blockchain wallet developers, this is very consistent with the playbook with -- for this group, BlueNoroff. And essentially what they want to do is to generate revenue to keep supporting the country’s interests.
-
-Dave Bittner: Well, let’s walk through this step by step. I mean, you mentioned that this begins with a Calendly invite. Can you take us through the details of what the victim experiences here?
-
-Ismael Valenzuela: Yeah, so the victim receives this invite, and instead of like going to the domain that they think that they’re going, they use a typo-squatted Zoom domain. This is -- I like to call it like a custom domain or a look-alike domain that may look like legitimate, like something related to the day-to-day work, but they’re essentially going to a domain that is controlled by the attackers. When they go to this Zoom call, what they get is into like a fake meeting, which is very, very interesting, because this meeting has content that is specifically tailored to the victim. So the attacker -- that shows that the attacker has been able to conduct detailed investigative work prior to set up every meeting, which is very, very interesting. At least one of the 100 targets that we identified beyond the primary victim that we investigated in this case has publicly-disclosed LinkedIn, that their identity was used by the threat actor to approach all the targets, showing that there’s a kind of pipeline to lure more people into these attacks, as we document in the report. And when the victim would join the call, they would see videos, they would see personas that are related to their day-to-day job. So if they were in the crypto world, they would see relevant people from the crypto world. Some of this content would be straight out of YouTube, webinars, and other public resources. Some of this content would be stolen from the footage recorded from previous victims that would be incorporated into their library. At the time of this recording, I can tell you there’s more than 1,000 videos in this library.
-
-Dave Bittner: Hmm. Help me understand, I mean, this part of it, because it seems like a tremendous amount of effort to -- that goes into this particular campaign here. Were they using AI-generated images, were they, you know, cleverly using the stolen webcam footage, you know, are they looping things in the background? What are they doing?
-
-Ismael Valenzuela: What we found is that they use a combination of different things, scraping public videos out there from YouTube or webinars, and also deepfakes that they have generated, along with actual footage recorded from victims that got infected. And then, you know, they would join this call. And you could how, you know, their faces look like a bit -- a little bit like confused. They’re clicking on links, they’re like trying to find out what’s going on. And this is directly stolen out of their computers. As we explain in the report, they would use a specific API to enable the recording of the webcam and the microphone to gather this information from the victims.
-
-Dave Bittner: That’s interesting. I mean, how many of us join a Zoom meeting and that’s exactly the first thing you’re used to seeing are people just getting settled in and trying to make sure everything’s working. So it all seems normal at first, I suppose.
-
-Ismael Valenzuela: Yeah, absolutely. Absolutely. And we have evidence that the captured footage -- and just kind of like a production pipeline as professionals would do, the attacker actually processed it -- processed the video through Adobe Premiere Pro.
-
-Dave Bittner: Hmm.
-
-Ismael Valenzuela: And it’s worth mentioning that at least one image was edited with Microsoft Paint. So I guess, you know, maybe they ran out of budget, I don’t know.
-
-Dave Bittner: Wow. [laughs] Good old-school.
-
-Ismael Valenzuela: Right?
-
-Dave Bittner: Right, right. So let’s continue down the pathway here. I mean, I’m a victim and I’ve helped -- I’ve entered this Zoom meeting, even though it’s not a real Zoom meeting. What happens next?
-
-Ismael Valenzuela: Yes. So what happened next is that the victim would receive some communications that, “Oh, you know, maybe something is not right, we cannot hear you,” or, “We cannot see you well.” They would continue the social engineering by trying to convince the victim to install an update, right, for Zoom. And I’m saying, “Zoom,” here, but I have to say, since the publication of our report, we’ve seen the attacker moving away from Zoom and using Microsoft Teams --
-
-Dave Bittner: Hmm.
-
-Ismael Valenzuela: -- Teams themed lures towards, you know, other organizations, including outside of crypto, now enterprise software business services. But that’s kind of the idea, right, once they convince you that you are among peers or, you know, joining a webinar, a call with people that have -- that share same interests, they would ask you to execute something on your machine. That’s where the PowerShell comes in, or you know, a binary. In some cases, this is not that different from a fake CAPTCHA and other social engineering attacks that we see on a regular basis where they convince you to just copy and paste some commands on your machine that are going to install the malicious implant. [ Music ]
-
-Dave Bittner: We’ll be right back. [ Music ] And your research points out that once they go down this path, it is minutes before they have the system fully compromised.
-
-Ismael Valenzuela: That is correct. Once the attack -- once the machine is fully compromised, it could be like less than five minutes, the attacker is stealing the telegram sessions, the browser credentials, the webcam footage, the audio from the microphone, and then they use these compromised accounts, these identities, to approach other victims. So now that means that, you know, these messages coming to you through telegram or these invitations may come from people that you trust.
-
-Dave Bittner: Hmm. Now, I’m on this Zoom call and they’ve convinced me to run this software, they’ve installed the malware. Are they keeping me on the line or are they -- am I being discarded and they move on to the next person?
-
-Ismael Valenzuela: Well, I mean, based on the information that we have, we haven’t like joined like these calls necessarily. We haven’t seen like all of the analysis that comes out of the investigation. But according to the videos that we have seen, the victim would -- may have been connected for some time. But then, I mean, enough time for the attacker to be able to convince you to do something, to install something on your computer, right? Once they have the information, there’s no need to keep you there for any longer. So you know, if a call disconnects, it’s like, “Okay, something didn’t work. What is going on?” But it doesn’t really matter. At that point those events have been stolen. And as I said before, we have seen some victims in social media, LinkedIn, X, mentioning that, “Hey, my identity has been stolen and it has been used to approach other people in my network.”
-
-Dave Bittner: How did Arctic Wolf pivot from this initial intrusion that you investigated to identifying 100 additional targets?
-
-Ismael Valenzuela: Well, so part of that is based on our amazing threat research team. I have to say that, you know, we track threat actors -- we have been doing this for a long time, and also based on our telemetry, the ability to pivot from endpoint data, which was the very first indication or signal that we got here, to the ability to pivot to, you know, other infrastructure, to pivot to network telemetry, cloud telemetry, from over 10,000 customers and a lot of the open-source intelligence that we gather out there, too.
-
-Dave Bittner: Was there anything that stood out about the victims themselves in terms of who they were going after, any -- are there particular parts of the world or particular industries that they seem to be targeting?
-
-Ismael Valenzuela: Yeah, that’s an interesting one. About 45%, 50% of the victims were CEOs, CEOs and founders.
-
-Dave Bittner: Hmm.
-
-Ismael Valenzuela: About 70% were related to blockchain, you know, exchanges, but also venture capital, venture capital companies.
-
-Dave Bittner: Hmm.
-
-Ismael Valenzuela: The geographic spread was over 20 countries. So I mean, that tells us that this is a well-resourced operation, with language capabilities, cultural awareness to do social engineering across multiple regions. And some of the individuals that we have found that were victims of this were kind of like well-known. Some of them, you know, public figures, people in, you know, different industries that have a high profile.
-
-Dave Bittner: It’s a good reminder that these sorts of things can happen to anyone.
-
-Ismael Valenzuela: Absolutely. In terms of countries, the majority were focused on the United States, but we also found Singapore, United Kingdom, so -- and we’re seeing since the publication of our research that they’re expanding to other geographies and other businesses, too.
-
-Dave Bittner: In terms of the attribution, what can you share with us in terms of evidence that supported your high confidence attribution that this was the North Koreans?
-
-Ismael Valenzuela: Well, we typically talk -- when we talk about attribution, we typically talk about several things, you know, the indicators of compromise, the infrastructure that they use. Said before, we’re tracking these threat actors for a long time and if you look at the publications that we have done in the past, you can see that this is not the first BlueNoroff publication that we have done. And the playbook, very, very distinct, and the motivation, right, the first motivation is, as I said before, financial to support the regime and to bypass the embargos, right, from the UN to this country. But we’re not the only ones that we have seen this. There are other peers in the industry that have been reporting the same playbook coming out of BlueNoroff which always adds additional confidence to our assessment.
-
-Dave Bittner: Hmm. So what are the takeaways here for defenders? What sort of things should security teams take away from your research?
-
-Ismael Valenzuela: Well, the first one that you already talked about it’s -- Dave, it’s essentially training, right, proactive security training, security awareness. This is one of the oldest things in cybersecurity, knowing that, you know, you have to validate every single request, recognize the red flags of phishing, and routinely verifying meeting requests, especially when it is something that looks suspicious, right, via secondary contact method. Browser security, this is kind of a new field as well in cybersecurity, but maybe not so new for those that we have been around for a long time. But we see like very specific threats against browsers these days. There’s a particular API, getUserMedia, that should only be available to like trusted domains, clipboard monitoring restrictions where feasible. Email and calendar security as well when inspecting these invites, especially when the invitations come from domains that look like domains we’d recognize, whether or not really those domains. And of course, threat intelligence, threat modeling, knowing exactly that if you are in the business of cryptocurrency, if you have wallets with high value, if you’re a public figure, if you have a high position in an organization, know that these threat actors are going after you. And knowing this should drive the countermeasures. This is what I usually call “think red or blue,” 15:30, right, think as an attacker to become a better defender.
-
-Dave Bittner: You know, I think about an attack like this, and particularly the element with Calendly, I would fall for, because I feel like this is such a part of my day-to-day, right, of responding to calendar invites, sending out calendar invites, meeting with people in these online conference sessions like you and I are doing right now. It’s such a part of my routine that I have to wonder would I stop to check, because I’m in such a habit of doing this every day.
-
-Ismael Valenzuela: Well, it’s funny you mentioned that, Dave, because I joined your podcast through this Calendly invite and [laughter] first thing I did when I clicked on it, it’s like, “Hold, on a -- " before clicking on it, I want to say --
-
-Dave Bittner: That’s right. [laughs]
-
-Ismael Valenzuela: -- “Hold on a second, is this actually Dave or not?”
-
-Dave Bittner: Good for you. [laughs]
-
-Ismael Valenzuela: But yeah, that’s a reality, no one is free from any of this.
-
-Dave Bittner: Yeah.
-
-Ismael Valenzuela: But that’s why you want to have like several controls along the way, because if something, you know, fails, it could be, you know, you under stress, checking -- you know, doing something urgently on your phone or -- at least you have other layers. And also having the information, right, listening to this podcast, having the right information to say, “Hold on a second, I’m going to, you know, verify and double-check, especially these types of requests.” [ Music ]
-
-Dave Bittner: Our thanks to Ismael Valenzuela from Arctic Wolf for joining us. The research is titled, “BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target the Web3 Sector.” We’ll have a link in the show notes. And that’s “Research Saturday,” brought to you by N2K CyberWire. We’d love to know what you think of this podcast. Your feedback ensures we deliver the insights that keep you a step ahead in the rapidly-changing world of cybersecurity. If you like our show, please share a rating and review in your favorite podcast app. Please also fill out the survey in the show notes or send an email to cyberwire@n2k.com. This episode was produced by Liz Stokes, were mixed by Elliott Peltzman and Tre Hester. Our executive producer is Jennifer Eiben. Peter Kilpe is our publisher. And I’m Dave Bittner. Thanks for listening. We’ll see you back here next time. [ Music ]
 
 ### [You've been muted...permanently. (Encore)](https://thecyberwire.com/podcasts/research-saturday/428/notes/encore)
 2026-12-26 · The CyberWire
@@ -4283,136 +3869,6 @@ Active sessions should be ended once a compromise is confirmed, the company said
 2026-12-24 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · aggregator only · no text
 
-### [What can 2026 tell us about AI security in 2027? (Encore)](https://thecyberwire.com/podcasts/ai-security-brief/18/notes)
-2026-12-24 · CyberWire Daily
-Evidence: press · single source · full text
-
-> We also saw the attack vector change where traditionally you’re going after identity and access for, you know, what we would typically look at, like malicious use in the sense...
-
-Dustin Childs: AI inference abuse will overtake crypto mining as the most common way attackers monetize stolen cloud keys. Hype or happening?
-
-Johnny Hand: Ooh, you know, I’m really torn on this one because I feel like it could go either way, but I’m going to call it hype.
-
-Dustin Childs: I’m going to go happening. [ Music ]
-
-Dustin Childs: You know, we started this podcast, actually, our first recording was at RSA, and that seems like a lifetime ago to me. I don’t know how it feels to you. Been that sort of year. But I want to get your -- my first question to you is, what has changed in your mind or about AI, or what have you -- your opinion changed about AI since our first episode?
-
-Johnny Hand: Yeah, when we set out in RSA -- it does, by the way, feel like a long time ago. But, and it was a bit of a whirlwind because RSA’s a busy time, and we shot our first three episodes all very quickly, and it was exciting and fun. But at the same time, AI was still kind of in that adoption conversation very early on. There wasn’t a real delineation around AI security. So we’re launching this AI security podcast really with a goal to be able to have a listener come into this podcast and understand what’s emerging in AI and how to secure that. So we were looking kind of at a greenfield opportunity around AI security. And I think when I started the year, especially early in the year, I was approaching AI adoption really like very similar to how we looked at the cloud adoption strategy, right? We kind of went through this very similar transformation, you know, 10, 12, 13 years ago. But I could -- I will say honestly, I think I was completely wrong. Like, the scale of adoption, the pace of it, the conversations that we were having a year ago around AI adoption and maybe the world of possible or the art of possible, and then you fast forward to the last couple months, traditionally immature companies in terms of their adoption have adopted, at scale, a lot of capabilities with AI, and the challenges of securing AI now, because it’s literally layered at every layer of the technology stack, has exponentially grown. So the surface area has grown significantly. So you can’t approach it, you know, like I was doing back at the -- early January, as like this kind of cloud adoption story. It’s completely transformed.
-
-Dustin Childs: Yeah, that’s a good point. I know for me, coming from a world of vulnerabilities and exploits, at the beginning of the year, I was very much concerned about the vulnpocalypse, and that still is a concern, but it’s really the tokenpocalypse that has really impressed me this year. It’s like, oh, that’s much more -- because it not only impacted our company, but it impacted so many companies where just all of a sudden that water faucet of tokens just got turned off. And for a research team, that’s one thing, but as a defender, if I run out of tokens in the middle of an incident, what do I do? And do I still have those people who know how to do it through a manual process? I think that, to me, the economics of AI has grown much more in my head than the actual technology of AI. But again, that’s where I was starting from, coming from vulnerabilities and looking at AI as an exploit tool. So yeah, I guess the money speaks.
-
-Johnny Hand: Yeah, the token conversation is really a great conversation around not just the economics but security as well. We also saw the attack vector change where traditionally you’re going after identity and access for, you know, what we would typically look at, like malicious use in the sense of malware or maybe taking over a system. We saw a lot of attack vectors this year where they were just looking to get access to agents so they could use tokens and, you know, proliferate their token usage. So you know cost is a really big conversation. I definitely dove off the deep end in that and we built internally our own AI governance capabilities around cost control in FinOps, which is, you know, not traditionally pre-AI, a CISO function, but quickly became a CISO function in the last probably four months. It’s one of the top conversations that I have with security leaders and CIOs and CXOs is, hey, how do you control cost? How are you guys making sure that, you know, the money you spend is effective and also that someone’s not abusing or overusing their tokens for things that aren’t effective for the company? So it’s an interesting transformation to see from a “turn it on and adopt it and let’s go wild and be innovative” into a “let’s back that off a little bit and be a little bit more measured.”
-
-Dustin Childs: It’s like, well, that’s really expensive. Maybe not break things and move a little slower. It actually reminds me of my first days of intrusion detection in the late ‘90s, mid to late ‘90s, when a lot of the intrusions weren’t looking for -- and this is on an Air Force network as well, so I figured people would be breaking in and looking for spy files or aliens. No, they were looking for storage space because that was so expensive back in the days. They wanted someplace to put their wares. And, you know, that was all they were doing. I was the only one searching for aliens, apparently. But yeah, the people who were actually attacking those networks were just looking for storage space, and it’s kind of analogous to now, where they’re just looking for tokens or something else.
-
-Johnny Hand: Yeah, it’s definitely a transition. I probably didn’t forecast at the beginning, but by probably April, May, it became a very, very real conversation piece, not only around AI operations, but around AI security as well.
-
-Dustin Childs: Yeah, absolutely. So we’ve got, what, I think about 17 or 18 shows recorded at this point. Is there one you’d really like to go back and redo with now that we’ve got some under our belt and we’re a little bit more used to it?
-
-Johnny Hand: Oh, man, that’s a great conversation. I think there’s a couple that stand out to me because they shifted the way that I thought about some of these conversations. I mentioned the cloud security as that cloud adoption story, and I remember talking with Dr. Grace and her shifting the mindset away from not just is this more like a cloud, but this is really like the, you know, the adoption or the explosion of the internet. And I don’t know that I had agreed at the time with her. I think it matched. But after this year, seeing the scale and the pace of AI adoption, the amount of innovation coming out, the just, you know, global transformation that’s happening around it, I got to go back and I’d love to have that conversation again and also see how she views us when we talk about the principles of where we are in this adoption story. And I think she mentioned early in that episode we were basically right at the beginning in this very disruptive phase. And I think, even though we have a lot of adoption, we still are very early in this. And so if I think about what is going to happen over the next two years, three years, five years, man, the world of possibilities are really, really wide.
-
-Dustin Childs: Yeah, I would like to go back to that one as well because her analogy of tokens to AOL minutes from the back -- way back in the day, that really hit a nerve with me because I was that person who, “Let me call you back after nine, when my minutes are free.” So yeah, that was really big, too. I would love to go back and redo our first one with Bob McArdle, when he was talking about vibe crime. I would love to dig in more to see what he is doing with law enforcement, especially now. It’s like, okay, it’s been six, eight months. Where are we at with the vibe crime? Is it still the same? Is it worse? Is it better? What are you really seeing out there? I’m always interested in that. I’m always interested in the impact of things. So yeah, that, I think, would be one I would want to go back and redo.
-
-Johnny Hand: Yeah, I think that topic of what can AI actually do now, you know, when we go back to the beginning of the year, all of our conversations were really about the art of the possible and where AI was going. But now we’re a year into it, you know, with heavy adoption and a lot more innovation. So, you know, you mentioned Bob, that conversation around there. Is there a part of that conversation or maybe other conversations throughout this year that has really changed your view on what AI can actually do when it comes to security research, right? And, you know, where do we still need those really experienced researchers to leverage AI?
-
-Dustin Childs: Well, my interview with Chompie certainly opened my eyes as to what was possible and what was not possible based on her use of using AI to have winning Pwn2Own entries in Berlin, and especially the part where Claude told her that a specific Linux bug was not exploitable, and she says, “Well, I’ll show you,” and she found a way to exploit it. So I think that’s one of the biggest next steps that we might see going forward, is right now we’re seeing a bunch of bugs being disclosed, but we’re not seeing the exploits that go along with them, because finding a bug and exploiting a bug are two very different concepts. So it takes a really good researcher, like a Chompie, like an Orange-Cy [phonetic], somebody along those lines, who really understands the underlying structure to say, okay, AI, go do this, or chain these together, or find me this thing, that it’s not just sit down and say, okay, find me a new CVE in Microsoft Word, make no mistakes, go. I wish it were that easy. I’d get famous, you know, but whatever. But what about you? Has there been a turning point for you on maybe, not what’s possible or what is, but maybe what a security leader should change his thoughts on or her thoughts as different than where we were at the beginning of the year.
-
-Johnny Hand: Yeah, specific to security leaders, I think the one major shift that has happened, and this is probably in the best possible way, but it creates a lot of open challenge or open road ahead of them, is I think there was a lot of security leaders, when we started this year, that just weren’t being put in the conversation as AI adoption was taking off. So these businesses were making the decision, they were all in, they were, you know, enabling access to AI, they were pushing their company to innovate, but security was on the back end of that conversation. And now what we’re seeing is a byproduct of that, right? We’re seeing, you know, really fast vulnerabilities hit the marketplace. We’re seeing, you know, less mature, you know, production capabilities go out which are also creating a wave of issues. And from a security leader perspective, I think what I would change is, especially now if you haven’t already shifted your mentality, is the security leaders, specifically around AI, should be leading the innovation pack with AI. Like if you are trying to build a SOC or you’re trying to build -- we’ll talk about exposure management, which is a great -- a great conversation. You know, if I need to respond and change the way that I do exposure management, the way that I’m able to close the gap from that zero-day being, you know, discussed and actually being able to do remediation and patching, I want to move to an automated process, right? I want to be able to have, as an example, an AI or an SBOM that’s automated at the click of a button to understand where in my environment this possible zero-day, you know, you go back with some of the big ones that have hit this year, how fast can you identify those in your environment? How fast can you put up some type of virtual patching or virtual fencing capability to remediate it? And I think that’s what we saw that was really exploited was, you know, we’re finding these bugs fast. The processes in often almost every case that I’ve seen with customers and different conversations in the field, it’s still a very manual, manual process. So if I was going to put money and focus and team talent, I would be focusing on adding some AI engineering staff to those exposure management and SecOps teams to be able to build those automated capabilities and agentic workflows so that you can at least understand in the shortest possible runway where you’re impacted and then apply virtual fencing or virtual patching capabilities up front until you figure out, can you actually patch it? And so I think there’s a big shift in opportunity, and, you know, where I talked about it earlier in this year that a lot of security teams were very risk-averse to using AI, if they lean into the adoption story, if they lean into the innovation and they bring some of those AI engineering staff on to the security teams, they can really transform the required impact to be able to keep up with the volume of zero-days.
-
-Dustin Childs: Yeah, and it kind of similarly, I mean, if people know me, they know that I am very passionate about patches. I do a security patch blog every second Tuesday. I’ve been doing it since 2008, and I am psychotic, really, about it. But when we talk about the vulnpocalypse, we’ve never really gone into the resulting patchpocalypse that has resulted from the vulnpocalypse. So you’re right, the exposure management, and it’s only going to get worse because there are organizations out there, Google Project Zero being one of them, that are reducing their disclosure timelines. So they’re saying that because of AI, you can make that patch faster, and because of AI, the likelihood of someone else finding that same bug is that much increased. And for the vendors to make that patch faster, the quality could very likely suffer. And we’ve already seen this happening. In November, some of those outages that were very highly impactful were created by faulty security patches or problems during an upgrade. NSA has come out and said, “Yeah, it was a bad patch,” but they didn’t say specifically which one. I smell PHP, but that’s just me. I have nothing to base that on. But yeah, we’ve seen patches really have an impact on all of these things, because you go from 100 patches to 2,000 patches, and as an exposure management team, just the process to test and deploy those patches is now through the roof, but your resources are exactly the same as they were last year. So yeah, it’s going to be -- I think the patchpocalypse is going to be uglier than the vulnpocalypse. And that’s my hot -- well, my first hot take of the day.
-
-Johnny Hand: I think there’ll be many more. Well, let’s dig into that a little bit. Let’s go back and kind of review, you know, some of the 2026 forecasting. And, you know, earlier we were talking about kind of this human-centric approach and how it needs to transition. Earlier in the year, one of the things I talked about was, if you’re triaging one in 10 alerts and that feels hard, like, you haven’t seen anything yet that’s coming in, and that includes, you know, the alert fatigue, that includes the amount of patches that need to come out. You know, you even mentioned that human-paced defense just can’t keep up. That was one of the early statements that we made. So when we think about that, we think about like the evolution of AI-based attack surface and those things, let’s go back and read some of our 2026 forecast that we had a year ago before this year actually started.
-
-Dustin Childs: See, I think one of them was AI enables fully autonomous cyberattacks. And what would you say? Is that true or is it partially true?
-
-Johnny Hand: Yeah, I --
-
-Dustin Childs: I think it’s more true than not.
-
-Johnny Hand: Yeah, it’s more true than not, and I think just in the last few months we’ve now seen actual use cases of fully autonomous attacks that have come to fruition, some of them publicly available to research and some, you know, a little bit more tightly held. But even I think Rob Bair talked about this very early on with Mythos as the model, as we talked through the impact of Mythos, and I remember him saying, like, look, you know, this is the worst it’s ever going to be. And this was -- that was back in April. And I know --
-
-Dustin Childs: Boy, was he wrong.
-
-Johnny Hand: Yeah, yeah. So, you know, it’s kind of an interesting thing. We also talked about how AI-generated code is going to introduce exploitable vulnerabilities. That’s an interesting one because I don’t know if we’ve seen a lot published around that because we’ve been seeing a lot of open-source vulnerabilities that have been around for a long time.
-
-Dustin Childs: Right. Yeah, the open-source bugs have definitely existed for a while. And of course, in open source, they say, “Well, anyone can look at the code, so therefore it’s going to be more secure.” But of course, in reality, doesn’t mean anyone’s actually looking at the code looking for bugs. So I don’t know if that one holds up unless you want to count reliability in bad patches. I think that’s a stretch even for me to kind of make that claim. So that one is maybe a little shaky or a little bit unproven. But going back to the autonomous cyberattacks, I think that’s definitely proven by the models that have escaped sandboxes and then caused real damage to another thing. I go back to the Hugging Face attack where a model had escaped the sandbox because it was like -- it was just going on, doing what it thought it should do. So if that’s not fully autonomous, I don’t know what is. But has it introduced exploitable vulnerabilities? I think that is TBD, from my perspective. I don’t think that’s been proven-proven yet.
-
-Johnny Hand: Yeah, so we’ll say the autonomous, fully autonomous attacks are fully held. I think the AI-generated code introducing, you know, more vulnerabilities is probably partially held. I think what we’re seeing there is, you know, the fact, I think the natural byproduct, if you look at it, is the more code you generate, right, the volume of code, the more vulnerabilities you’re going to have. So I’d say that’s partially held up. And then another thing that we talked about in our forecasting report was that nation-state operatives are going to infiltrate companies as employees using AI, and, man, has this one come to fruition more than ever.
-
-Dustin Childs: Yup. Thanks, North Korea. What did they get, 6.2 billion in crypto, something along those lines? So yeah, that’s absolutely a thing that has happened. We know for sure that it’s happened. We have very good intel, and of course, you know, sourcing attacks is hard before AI, getting real information on who’s behind it. AI makes that even harder. So getting real attribution is difficult, but we can make some educated guesses on attribution for some of the other attacks that we have seen where it would be potentially a nation-state operative working either as a company, as an employee, or a nation-state, you know, attack.
-
-Johnny Hand: I think if you look at the North Korea example, I was personally surprised at the, I would say, scale and sophistication of these, because they weren’t just targeting small companies. They were targeting very large technology companies because they’re looking for access, they’re looking for especially AI access and model access, and then technology, which is a big one. So another thing that we just can’t avoid this year, and it’s probably been, for me, as a security leader, the number-one topic that I’ve talked about is really AI governance. What has to be in place before AI can actually act? What are your constraints? What are you seeing? How do you audit those things? So we’ve talked a little bit about different levels of this. We talk about, you know, autonomous AI agents and all kinds of things like that. So what do you think, before trusting an agent to act, what are some things that you want to know about its access, maybe its activity, and maybe who should own it, especially when it goes wrong?
-
-Dustin Childs: I start with my “aints,” my constraints and my restraints, and see where those are at first. I’m going to look at an AI agent the way I’m looking at a new user. So what are they going to be -- what level of access do they need? And I will give them barely that much. So we’ve been using least-privilege access for so long now. Why are we not applying it to AI? I don’t understand. And then as far as who owns it, it better be several people, because -- it better be people pointing at each other all the time, making sure that we are all held in check. So it can’t just be the security team. It can’t just be the legal team. It can’t just be the board. It has to be everyone holding each other in check at all times and, most importantly, holding each other accountable at all times for when things do go wrong, because they will, because it’s life and things go wrong.
-
-Johnny Hand: Yeah, talking about the agentic behavior, I think it was back in January I had a really good conversation when I first met Mani Masood, and he had talked about his mandate with his company to build 200 agents. And I remember just talking to him and saying, “Mani, I really want to come back in a few months or maybe six months, have this conversation around how well they performed, your governance and those kind of things,” because it was, you know, a big uphill battle for -- at that time, early in the year, and we actually were able to feature him with an episode, and that was one of the things that came out was, while he had some successes, he also had some pretty big issues with the governance around them and had to really pivot in how they deploy their agents, how they’ve set up the “aints,” as you said, those constraints. But it was a really good lesson learned, especially for a security leader that is trying to scale, you know, agentic workflows in an area that’s highly regulated.
-
-Dustin Childs: Yeah, I remember that episode. That was very good conversation, especially in the realm of health care, which both terrifies and confuses me. I’m so interested in how it actually works in health care, partly because I have so many health issues, but yeah, that’s a very interesting episode to me, partially because we can’t do healthcare Pwn2Own, so there’s not really a lot of public information that’s stress-testing these devices. So anyone who’s done it in health care and deployed hundreds of agents, literally it’s definitely a -- if you missed that, go back and listen to that because that was definitely a good episode. I know for me, too, that kind of comes into something I did not expect, which was a result from Pwn2Own, is the changing economics of exploits. And I say that because most people don’t realize that there is an exploit economy. Every bug has a price and it can go from $150 to $15 million. And, well, like, it’s a real marketplace and it’s affected by real market factors like supply and demand. Well, the supply this year has shot through the roof and the demand has stayed relatively stable, so bugs that used to be worth $2 million I can now pay $300,000 for. And it’s really interesting to see that play out. We saw that in Pwn2Own Ireland, where we were getting three different Pixel exploits, whereas in just two and a half years ago, three and a half years ago, those were $2 million exploits. But because of the new exploit economy the way it is, the supply has gone up so much, but that’s also created a kind of secondary thing where you used to have one really big exploit that you could, you know, trust for eight months, maybe a year before it got patched out. Now you don’t have that. You have, you know, several exploits that you pay less for, but you have a bigger quiver, I suppose, of things you can pull from. So it’s really interesting to see that play out through Pwn2Own, but also through the our other contacts within the industry in what they’re doing and what’s being paid.
-
-Johnny Hand: Yeah, it’s a great call-out. I actually was fortunate because I got to be on site for Pwn2Own Ireland as well with you, and we had a great time. There were some really great exploits. It was really powerful to see just how fast some of these exploits were. And I got to be honest, I, on occasion, during some of those, because I happen to have a Pixel 10 device, I was leaving the building every time they were trying to proof out their exploits. I didn’t want to be anywhere near that Faraday cage and working with them just because they were popping and doing some really cool exploits. So, but it is a good showcase of the economy that’s changed. You know, these things that used to take months and sometimes years to build out these exploits and chain them together, it’s accelerating. It’s happening faster. And, you know, I think that’s why we’re seeing this kind of oncoming wave of vulnerabilities. Sometimes vulnerabilities slop, but sometimes there’s some big ones that really make an impact.
-
-Dustin Childs: Oh, you’re speaking of October, aren’t you?
-
-Johnny Hand: Yes. The Black October, a great conference.
-
-Dustin Childs: As the industry calls it. Yes, and we have some differing opinions on that, too, don’t we, Johnny?
-
-Johnny Hand: I think we do. We see it from a different angle, maybe.
-
-Dustin Childs: Yeah, I mean, I see it as meh. And I think a lot of people would, so I’ll take number two, I think a lot of people will disagree with me on that, but I also went through the hot ODAY [phonetic] summer of 2023. I also went through Heartbleed and all of the other logo bugs. And this is, to me, just the same thing. It’s like some of these bugs are super big and really powerful. PHP, hey, that’s a great bug. But some of the other ones are -- they’re so -- they’re only exploitable in very specific configurations or under very specific terms. And that’s just not as exciting to me. And I don’t care what logo you put on it, I don’t care what webpage you stand up for it, it seems like so much of a PR push rather than a tech push behind some of these exploits. And some people are saying they’re unprecedented. I’m saying it’s pretty precedented because I’ve seen this type of hype before, whether it be log4j, whether it be, you know, a Heartbleed, or anything that ends in “shell,” you know, whatever. I’ve been around the block a few times. You can tell the, you know, the odometer has flipped. And I can tell you right now, every time’s a flat circle, and we’ve seen this before and we’ll see it again.
-
-Johnny Hand: Well, I have to lean in a little bit in defense of all of our practitioners that are out in the world going, “What are you talking about?” Because I can tell you my October may have looked a lot different than yours, Dustin. Even though there is some hype and excitement around it, you know, there’s a massive response effort that has to happen from these organizations. You know, the gift, if you will, in those is if you happen to look and say, “Oh, I’m not actually impacted, or I don’t have these exposed to the internet.” But one of the things that happens so fast is there’s, because of the publicity and because of the hype space that’s around them, the moment it happens, if you’re a security practitioner that’s responsible for securing organizations, you’re going to get about 4,000 questions in about 25 seconds. And everybody wants an update, everybody wants to know, are we impacted? Everyone that wants to know how we’re going to do it, how we’re going to patch it, when we’re going to patch, you know, all of it. And that comes from the smaller organizations to the largest enterprises. And so there’s a scale that happens there that is really, really, really hard to deal with, even if that bug may have, you know, a low -- it’ll be a CD or critical, obviously goes out, but even if the exploit is a challenge to exploit, the reality is the response effort from those in the field that are looking to secure the organization becomes a massive exercise. And, you know, I talked about a little bit earlier this is where, when we invest the right resources and we start bringing on these, you know, AI engineer brethren that can come in and help us do these, you can build out these AI BOMs, you can build out some capabilities so that you can flag it. The biggest challenge for every organization is understanding how are we impacted, you know, in relation to our environment and our things. So I definitely agree on some of the components. You know, there’s a complexity to many of these exploits. We talk about like Black October as an example. I think between Black October and into November, there’s five of these, you know, 4Shell type exploits. And the reason I say that they’re actually unprecedented, maybe the attack vector is precedented. They’re unprecedented because, you know, you back up to 2023, then you back up again to 2021, then you back up again to like 2014 with Heartbleed, and there’s, you know, a pretty long cadence in between these big efforts. But in the last month, month and a half of time, we have, in October to November, we basically had five of those type exercises, which has been extremely disruptive to all the security practitioners out there. And I’d love for there to be an easy button to say, “Ah, no big deal.” You know, for me, I’m looking for virtual patching immediately so I can, you know, at least quarantine us. But I would think the point, hot take number two, will be very much a hot take with those folks that are having to respond to the press.
-
-Dustin Childs: And that’s why I’m no longer in response, Johnny. I got to be honest with you. I’ve done it in the past, and I think I knew my time in response was over when I had to explain to leadership very sincerely how JavaScript was not impacted by this later Java bug. And it wasn’t until I said “Java is to JavaScript as ham is to hamster” that anyone bothered listening to me. But --
-
-Johnny Hand: I love that.
-
-Dustin Childs: Yes, I remember those days. I remember getting those phone calls, but yeah, I just don’t think we’re seeing the end of the world as we know it quite yet because I’ve been through -- and maybe it’s just the built-up cynicism on me, which grows like a thumbnail, I suppose, but --
-
-Johnny Hand: Yeah. I’ll give you the cynicism, and I think it’s probably a good lesson learned going into 2027, to focus on what security leaders should really carry into 2027. I think, you know, as we make that shift, we’ve seen what happened in 2026, we’ve seen the scale, we’ve seen a shift in not only the personality, but the approach by a lot of security leaders. I think we’re seeing more and more security leaders get behind the use of AI. They understand the scale and scope of the risk. You’re starting to see the exposure of AI across their entire technology stack, and I think there’s a big kind of battle cry, if you will, around security practitioners kind of coming up and looking to really secure their organization. It’s probably why you saw such a painful response when it came to some of these big 4Shell type activities this year. But I think there is a message for the security leaders out there, and I think we have to change the way that we’re doing things. We have to shift our focus a little bit.
-
-Dustin Childs: So you’re our CIO. How would you do that?
-
-Johnny Hand: Yeah, it’s been a big challenge in 2026. We’ve leaned into AI heavily, which means that we had to early on build out really good governance. And I think when I talked to a lot of customers and security leaders, we started this year -- I’ll say it this way, we started using that umbrella term “AI governance.” And of course, the natural thing is you want to have governance of any technology that you have in your stack. The biggest challenge going into 2026 for many organizations was, what does that really mean? Like, what are the technical controls that I can bring in? What are -- it’s not just the paper policy. Sure, I can write a, you know, AI acceptable use policy and then maybe check that box that I have some level of governance, but that’s not, you know, governance in action. And that’s, from a security leader perspective, you have to showcase that you actually have AI governance in action, which means that you have policy, technical controls, you know, a framework applied, people are adhering to it, you’re auditing against it. So for me, I want to understand, what is the scope of that initiative that you’re trying to do? What’s the business use you’re trying to solve? And then in many cases, does it actually need AI to be solved? Because, you know, one of the things that I found, and this goes back my whole technology career, is typically things have been presented to me as either, you know, it’s presented as a technology problem, like, “I need Technology A to solve my problems.” But the reality is it usually falls in three buckets of it’s either a people, a process, or a technology issue. And most people want to apply technology before they ever or even willing to try the people and the processes. And I think AI has really expanded on that. And, you know, one of the blogs that I wrote just recently was talking about this 10% gap where, you know, if you want to have good AI adoption, good, you know, in terms of your initiative, you actually have to have those processes very cleaned up. The data has to be organized. The processes have to be there. That’s the 90% of the work that no one wants to do. Instead, we just want to, like, strap AI on top of it. So even personally and in our own organization, I spend a lot of time getting into the very technical weeds of understanding an initiative both from a technology and a business use case just to know what are we really dealing with? Are we dealing with something that is a gap that AI can fix? Or do we really have a process issue, maybe a people issue, or maybe a use of technology issue? So it may not be a strictly security focus, but get involved and understand why they’re trying to solve this problem. Oftentimes we have solutions that don’t involve, you know, throwing a large language model at it and, you know, surfacing all your data up through these RAG models.
-
-Dustin Childs: Especially with the cost of tokens these days. I know at one point you were the company’s most wanted man because you were controlling the purse string of tokens. But, okay, getting back to implementation, and maybe this is a silly question, but it’s been a little bit buzzy this month. Would you require an AI kill switch and is such a thing even possible?
-
-Johnny Hand: Yeah, it’s a great question. I’ve heard this so many times. It is getting a little bit buzzworthy, I think. The reality is, there’s a lot of places that you can place it. So the short answer is, do I require it? Yes. Is it in place? Yes. We do this internally with our AI gateway. We provide, you know, a multi-model access to our engineers and our developers and our solutions engineers and any layer, whether it’s the person, the agent, the department, you know, the company, we can turn off AI if we have to. But I want to, you know, think about that concept. I, if I’m being honest, and I’ve been a security leader for most of my career, I don’t even like the idea or conversation of a kill switch because I think what you’re doing is killing the opportunity for innovation. So when we think about guardrails and really good governance, those things should stem the larger risk, because we want you to adopt AI, we want you to innovate, but we want you to do it securely. So, you know, as a security leader, my role is to make sure that you can adopt it confidently and securely, but the last thing I want to do is slow you down and kind of be a buzzkill with the idea of I’m going to give you a kill switch. Is it there? Sure. Do I want to use it? No, I want to have it as a safety mechanism in the same way that you want to be able to shut off the engine on your car or you want to be able to pull the emergency brake, you know, for your braking system.
-
-Dustin Childs: Yeah, that actually kind of goes back and ties in with Episode 4, which was with Dr. Grace Trinidad, and it was start with a business problem. It wasn’t start with a potential AI solution. Start with a business problem. I also appreciated that she used the term, which I consider a military term, “embrace the suck.” So yeah, I appreciated that as well. But I think that is kind of what you’re saying, is look at the business problem first before you just run off with all the tokens you can find. So, Johnny, we’re at the end of 2026 and we’re looking into 2027, which means it’s time for predictions. Let’s do a lightning round of hype or happening. So let’s start with the first one, inference beats crypto, meaning AI inference abuse will overtake crypto mining as the most common way attackers monetize stolen cloud keys. Hype or happening?
-
-Johnny Hand: Ooh, you know, I’m really torn on this one because I feel like it could go either way, but I’m going to call it hype. I just feel like there’s still a lot of money to be made with crypto mining, and it’s still a very, very exciting endeavor for many criminals.
-
-Dustin Childs: I’m going to go happening, because North Korea is still existing, and crypto mining will still exist, too, but I do think inference will overtake it. Number two, patch meltdown. Pressure to fix patches will cause a major patch-related outage in 2027, a la CrowdStrike a couple years ago.
-
-Johnny Hand: Ooh, I am going definitely happening. I think the speed and pace at that which people are patching is going to increase the amount of risk and the willingness to go ahead and patch over that risk.
-
-Dustin Childs: I agree with you there, and I think that’s not a surprise at all, because of my feelings around patches, and look for more conversation in 2027 from patches about me. Okay, agents get worked. So attackers move from one-off prompt injection to persistent manipulation of agents through poisoned documents, data sources, and agent memory.
-
-Johnny Hand: Ooh, I’m definitely going to say happening. This is, we’re seeing this not at scale yet, but we are seeing a shift in this and the exposure of the attack surface around agents, not only to do malicious stuff, but also just to burn tokens and those things that we talked about earlier. Definitely happening.
-
-Dustin Childs: I’m going to say hype on this one just because I think this is more complicated than things that are easier on the economic scale. It’s certainly possible. I think it will happen. I just don’t think it’s going to be a big deal, but again, hot take number three, so there you go. Attribution breaks, and I think I had mentioned this earlier. AI lets adversaries cheaply copy other groups’ CTPs, making false-flag operations credible and attribution that much harder.
-
-Johnny Hand: I think this is going to be happening as well. Back in the day, you know, we saw this, where you’d have a Chinese APT pretending to be a Russian APT and maybe use a Canadian, you know, hotpoint, and that took a long time to get attribution right. But nowadays, a lot of this is out there and available, and if I’m a threat actor, I want you to think I’m somebody else for sure.
-
-Dustin Childs: Absolutely happening. I think it’s too easy to have something that you can go recode this entirely in Cyrillic and just move on from there. So attribution was really hard before AI and it’s going to get even harder. And the final one, the fridge was just the start, meaning that the refrigerators attacks. The wider public will feel cyber physical attacks through cheap connected devices that we’ve got, whether it be thermometers or a refrigerator or an internet-connected toaster or a grill. Was the fridge just the start?
-
-Johnny Hand: It is 100% happening. We’re starting to see it now. I think you’re only going to see it more. You know, we had two really great episodes where we talked to, like, Mark Houpt, as an example, when he’s talking about securing the AI data center and then that as an attack surface. We also talked to Jason Cradit, who really leads in IT and OT, and he talked about, you know, that attack surface. If you put, you know, cheap unsecured devices out there, especially at scale, especially in, you know, shopping centers and these things, they are a soft target and easy to go after. We’re definitely going to see this.
-
-Dustin Childs: I agree with you. This is absolutely happening. There’s a reason we don’t include televisions in Pwn2Own anymore, is because they ship broke and they will never be right. I would actually pay extra for a dumb TV these days, but it’s hard to find one that’s not a smart TV currently monitoring me. But yeah, I think this is absolutely going to happen again. I think it’s going to have a real big impact both on privacy as well as really, you know, impacting financial institutions as well, or in one case, you know, the blood bank was hit, and fortunately they had things in place that they didn’t lose all that blood. But can you imagine hitting a blood bank and then causing all of that blood to be lost? First of all, if you do that, there’s a special place for you and it’s way down south. But, you know, beyond that, I mean, how critical could that be in a scenario where maybe it’s a wartime situation where, yeah, where blood is really needed or if there’s a mass casualty event where blood is really needed. So that frightens me. But again, I’m overly paranoid and cynical, but --
-
-Johnny Hand: I agree. I think the exposure risk and things that we -- the kind of infrastructure we don’t typically think about in day to day, especially in civil life, is going -- could be very disruptive. But Dustin, as we wrap up 2026 and we’re looking into 2027, I’d like to ask you, what’s one thing that you would ask a security team to prove in 2027 before calling its AI deployment an actual success?
-
-Dustin Childs: Ooh, that is a good question. What would I ask them to prove? So I would ask them -- I would look at their budget very closely. And again, this goes back to economics for me. Yes, this was successfully deployed, but did it actually save you any money? Was it actually more efficient than a previous thing that it was replacing? So I would really look at the economics of it, and I would say, what happens if it gets turned off? Can that process still be successful? That’s two things, but those are the two things at the top of my mind. What about you? How would you answer that question?
-
-Johnny Hand: Yeah, I think there’s two pieces to that. I love the economics approach, by the way. I think that’s something that’s very important to me. You mentioned earlier I kind of had some choice names as I started restricting budget access and spend. I was called the “Chief Tokenization Officer,” the “Token Czar.” I’m sure there’s some probably more colorful words out there. But at the end of the day, it’s about impact, right? What is the actual impact you made? Were we better off because we used AI, or did it just look flashier and appear more innovative? So when I look at, like, what’s a good success metric around AI being deployed is, you know, did we regain efficiencies? Did we also become, you know, more efficient in the way that we spend our money and the cost associated? You know, if I shifted -- we have some great examples internally where we shifted away from large SaaS, you know, enterprise applications and moved away to smaller AI-native built applications with a significant reduction in cost but also in man hours and the overall time to build. So we were able to collapse that window of, you know, cost and capability down because we had really good domain expertise and good builders. Not everybody has that, but the success is easy to quantify there. So definitely understand your costs. Definitely understand the impact that project had and whether it served its intended purpose.
-
-Dustin Childs: Now, Johnny, we’ve talked a lot about what’s happened in 2026. Do you have any really big predictions for 2027?
-
-Johnny Hand: Oh, you know what? There’s so many interesting things that are going to happen in 2027. I think we’ll see a shift around how security teams operate and how we orchestrate around security. But I think the best thing we can do is point our listeners back over to our Trend AI 2027 Security Forecast Report. That’s our look, as a company, outward into what’s happening in 2027, and there’s some amazing topics in there, everything from how AI reorganizes cybercrime more than it actually reinvents it. We talk about how offensive AI harnesses cybercrime as a servant. There’s enterprise AI agents becoming prime targets, and even how geopolitics keep reshaping state-sponsored attacks. So there’s a treasure trove of what’s coming in 2027, if they just reference our 2027 Security Forecast Report. [ Music ] That wraps the first season of AI Security Brief. Our goal is to host conversations that get you thinking differently about security. And we’d love to hear what you think. If you have feedback, a guest suggestion, or a topic that you’d like us to explore, email aisecuritybrief@n2k.com. A huge thank you to everyone who shared their expertise and insights with us this year and to everyone who’s tuned in and shared an episode. Thank you for being a part of our journey.
-
-Dustin Childs: AI Security Brief is mixed and produced by Elliott Peltzman with original music by Amneajynx. Our show producer is Melany Gallant. Our Executive Producer is Jennifer Eiben, with Content Strategy by Ma’ayan Plaut. Additional production help by Liz Stokes. Video editing by Sarelle Joppy and Brigitte Criqui-Wild. Be sure to check the show notes for a link to our 2027 Security Forecast. We look forward to bringing you even more conversations next year. We’ve had a great year of 2026. So please, everyone, stay safe, and we look forward to joining you again in 2027. [ Music ]
-
 ### [Anthropic’s AI agents may be able to evade detection while sabotaging internal systems](https://www.csoonline.com/article/4265151/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems-2.html)
 2026-12-24 · CSO Online · Anthropic
 Evidence: press · single source · full text
@@ -4472,50 +3928,6 @@ This article originally appeared on Computerworld.
 ### [F5 Bets Agent Intent Will Become a Critical Security Control](https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control)
 2026-12-23 · Dark Reading · F5
 Evidence: press · single source · no text
-
-### [The postage is due.](https://www.thecyberwire.com/podcasts/daily-podcast/2703/notes)
-2026-12-23 · CyberWire Daily
-Evidence: press · single source · full text
-
-> The threat picture shifted further Tuesday when OpenAI rated its new GPT-Ada model “Critical” for cyber capability, warning it can autonomously discover and exploit unknown...
-
-The Postal Service confirms a cyberattack amid extortion claims. The UK pushes faster cyber defenses as AI risk accelerates. The FTC sues Roblox over child safety. Millions of records leak from Yazio and an exposed dating database. Fake AI agent skills slip infostealers onto skills.sh. OpenAI debuts its latest restricted Cyber model. Microsoft’s boss challenges frontier AI labs on the cost of defense. Our guest is Nigel Edwards, HPE Fellow and Vice President at Hewlett Packard Enterprise, discussing how post-quantum readiness isn't a one-time upgrade. And bidding a fond farewell to one heck of a year.
-
-Remember to leave us a 5-star rating and review in your favorite podcast app.
-
-Miss an episode? Sign-up for our daily intelligence roundup, Daily Briefing, and you’ll never miss a beat. And be sure to follow CyberWire Daily on LinkedIn.
-
-CyberWire Guest
-
-Today Nigel Edwards, HPE Fellow and Vice President at Hewlett Packard Enterprise, discusses how post-quantum readiness isn't a one-time upgrade.
-
-Selected Reading
-
-USPS confirms cyberattack after extortion group claims theft of customer, employee data (CyberScoop)
-
-UK PM tells ministers to move faster on cyber defense as AI risk accelerates (The Record)
-
-FTC sues Roblox, alleging it failed to protect children from predators (The Record)
-
-Yazio data breach exposes personal data of 26.5 million users (Bleeping Computer)
-
-2.2 Million Files Exposed in Dating Platform Data Leak (ExpressVPN)
-
-Nearly 5,000 Fake Agent Skills Topped skills.sh , Audit Your Claude Code and Cursor Installs Now (DEV Community)
-
-OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code (SecurityWeek)
-
-Microsoft CEO Satya Nadella Takes Aim at AI Labs' Pricing for Cyber Defense (SecurityWeek)
-
-Share your feedback.
-
-What do you think about CyberWire Daily? Please take a few minutes to share your thoughts with us by completing our brief listener survey. Thank you for helping us continue to improve our show.
-
-Want to hear your company in the show?
-
-N2K CyberWire helps you reach the industry’s most influential leaders and operators, while building visibility, authority, and connectivity across the cybersecurity community. Learn more at sponsor.thecyberwire.com.
-
-The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
 
 ### [Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation](https://blog.cloudflare.com/tepd-disaggregation/)
 2026-12-23 · Cloudflare Blog · Cloudflare
@@ -6499,6 +5911,50 @@ Evidence: press · single source · full text
 
 Hello and welcome to the Wednesday, December 23rd, 2026 edition of the SANS Internet Storm Center's Stormcast. My name is Johannes Ullrich, recording today from Jacksonville, Florida. And this episode is brought to you by the SANS.edu Bachelor's Degree Program in Applied Cybersecurity. In Diaries today we have Xavier talk about how Cloudflare's DNS resolvers will soon no longer be able to be used in Belgium. Xavier of course is from Belgium so he's somewhat affected by that decision. Of course this is in part a political problem. Cloudflare did not want to comply with regulations that Belgium enacted that should help the blocking of some illegal streaming services, in particular services that streamed soccer games. Spain also has a similar debate coming up. But there is a technical perspective to this of course and that's the fact that many users are trusting Cloudflare's DNS resolvers and may have them used as part of their network configuration. Now for the most part this should be an easy fix. You basically just adjust whatever DNS servers you advertise in your network. But there are a few exceptions. There are some IoT devices for example that use hard-coded DNS servers and they don't necessarily pick up the DNS server from your DHCP advertisements. That's sort of something that Xavier is focusing on here. How to basically make those devices then use other DNS servers. In part you can do that by just basically redirecting your DNS queries, basically doing network address translation. And that typically should work for you. Some of these IoT devices also have two different providers hard -coded. So Cloudflare and then someone else like Google. Of course there's a chance that those other providers like Google with its Quad Eight and Quad Nine and all these other providers offering DNS servers for free Well, will run into the same problem Cloudflare ran into. The main IP address you have to worry about here with Cloudflare is this 1.1.1 .1 or Quad 1 address. But Cloudflare uses a number of other IPv4 and IPv6 addresses. We do have a comment from Jim to the diary that lists those addresses. So double check that like 1.0.0.1 is the secondary DNS server. And then there are a couple others which have some specific filtering rules. And Apple yesterday on Monday did release emergency updates for all of its operating systems. There are three vulnerabilities being addressed in this update across these operating systems where one of them only applies to the mobile operating systems. Now the headline vulnerability here was a vulnerability in mobile backup. And as the name implies, this affects the mobile operating systems. This particular vulnerability is already being exploited. A crafted SQLite database may lead to arbitrary code execution here. SQLite vulnerabilities aren't anything terribly new. So no surprise that someone found this, started to exploit this. They say in more sort of highly skilled attacks, this is showing up. So nothing the average user should worry about too much. And one of the institutions that's been credited here is also the Citizen Lab. Which often does deal with some of these nation state attacks. Now the other two vulnerabilities aren't really all that unimportant either. Both are well known. Now it doesn't say they are exploited yet. And in particular with the last one, the WebKit vulnerability, that's slightly questionable. The WebKit vulnerability is the private relay leak vulnerability that we talked about a couple of weeks ago when 27.3 came out because it's a regression. This was a vulnerability. It was fixed before and then came back in 27.3. The BoringSSL vulnerability. That's a certificate validation issue. BoringSSL is a commonly used open source SSL library. It was originally kind of developed as an alternative to the OpenSSL library, which is often considered kind of bloated. So BoringSSL tried to basically minimize the code base here. But yes, this vulnerability, it's a certificate validation issue, has been known for a while. Let's call it this. And as a result, yes, haven't seen it exploited. But both the BoringSSL vulnerability as well as the WebKit vulnerability have been publicly known. Exploits have been available for the WebKit. You don't really need an exploit. And as such, definitely all three are important, should be fixed quickly. So don't just focus on iOS, iPadOS, but also fix your macOS system. And Apple provided these updates for older versions of these operating systems as well. On Monday, JFrog found over 8000 malicious skills on skills.sh. So skills in this context are AI helper files that basically describe how to do a certain thing. They're usually written in normal English language and in the form of markdown files. Well, it turns out that this particular attacker then added malicious instructions, essentially add malicious instructions. And then the other one is that this attacker has been able to get their skills rated at the top of the list on skills.sh. A website used by Anthropic users to install skills. Also using name confusion that also helped them kind of find victims that installed these skills. Now, by now, many of these original skills have been removed, have been blocked. The attack itself appears to be, however, still ongoing. And JFrog today updated their blog post stating that they found, I believe it was another 800 or so, newly published skills that followed the same pattern. Most worried should be any Windows users because the malware installed is specific for Windows right now. macOS appears to be not affected just because the malware won't run on macOS systems. But of course, just a matter of time for this to change. And I would definitely be careful as a macOS user if you installed skills from skills.sh in the last couple of days. And as this is the last podcast before the holidays, I was thinking about suggesting that maybe before going home for the holidays, you may want to consider shutting down some not so critical systems to basically just reduce your attack surface. Well, I wasn't really sure whether or not I should do that or I should cover that. But then I saw that a big insurance in Germany, Signal Iduna, actually just did that. So they found it prudent to do so. It really depends on your business, depends on what you're worried about, whether or not it makes sense to shut down some systems. Maybe those are like the less important, less sensitive systems anyway that you would consider shutting down. But certainly something to think about maybe a little bit too late now to think about it. But bring it up today and maybe there are some things that can be made easier across the holidays. And talking about the holidays, this is not just the last podcast ahead of the holidays, but it's also my last podcast for good. So thanks to everybody who listened. Next week, we may have one special podcast still working on that, where I'll introduce Jesse, who will take over for me here at the Internet Storm Center and maybe talk a little bit about his plans for this podcast. So thanks, everybody who listened over the years and well, maybe see you again sort of next week. But thanks. Thank you.
 
+### [Make yourself small before the holidays](https://www.sophos.com/en-us/blog/make-yourself-small-before-the-holidays)
+2026-12-23 · Sophos Blogs · Sophos
+Evidence: first-party · single source · full text
+
+> The memorandum applies only to federal agencies, but Section 2 is the part every CISO should read
+
+National Security Presidential Memorandum 19 (NSPM-19), signed on December 11, 2026, gives US federal civilian agencies until January 10 to build a continuously maintained inventory of every internet-facing IT and OT system. By March 2027, they must assess the risk of each one, remediate where feasible, document compensating controls where remediation is not feasible, and remove any internet exposure that is not operationally necessary.
+
+The memorandum applies only to federal agencies, but Section 2 is the part every CISO should read. It describes the highest-leverage work most security teams can do right now, in terms a board will follow: find what is reachable from the internet and remove it unless someone can say why it needs to be there.
+
+Sophos has published the same recommendation for organizations of any size in its Cyber Resilience Operational Guidance, describing ten actions across five phases: Shrink, See, Test, Defend, and Sustain. This post draws on that guidance and on recent Sophos X-Ops casework to document what to do before you log off today, over the holidays, and in 2027.
+
+Exposure is being exploited in hours
+
+This month showed how fast exposure turns into compromise. On December 8, Microsoft shipped .NET Framework updates for CVE-2026-142748, a pre-authentication code execution flaw in classic ASP.NET dubbed “NemesIIS”. Exploitation began within a day. The US Cybersecurity & Infrastructure Agency (CISA) added it to the Known Exploited Vulnerabilities (KEV) catalog on December 9. Sophos X-Ops observed exploitation attempts across thousands of customer environments, some ending in ransomware. Much of that speed comes from agentic offensive frameworks (AOFs): open-source tooling such as ARTEX that points LLM agents at ordinary reconnaissance and exploitation tools.
+
+Security plans have traditionally run on 30, 60, and 90-day cycles, and NSPM-19 follows that pattern. Attackers now work to a much shorter clock, so the plan below has three horizons. It follows the guidance in putting Shrink ahead of See. You can start switching off what you already know you cannot justify before the inventory is finished.
+
+Before you log off today
+
+Most organizations are heading into a change freeze with reduced staff, which is when attackers like to work. These four steps fit into a single day.
+
+Turn off what nobody will claim. Remote access gateways, management interfaces, admin consoles, and non-production systems that do not need to be reachable over the break should come off the internet today. Anything without a clear owner stays dark until someone asks for it back with a business reason.
+
+Tighten identity. Confirm phishing-resistant MFA on every remote access path. Remove standing administrative privileges where you can, including those held by service accounts and AI agents, and suspend third-party access that will not be used before January. Remind finance and the help desk to verify password reset and payment requests through a second channel.
+
+Pre-authorize containment. Decide who can isolate a host, disable an account, or cut a VPN session. If you use a managed detection and response (MDR) service, check that its escalation contacts are current for the holiday period.
+
+Over the holidays
+
+Perform the following actions during the holiday break:
+
+Bring back what must return, behind authentication. When someone makes the case for a service you switched off, bring it back behind an authenticating proxy or zero trust network access (ZTNA) so an unauthenticated exploit cannot reach it. This job takes days, and it closes the path that pre-authentication flaws like NemesIIS depend on.
+
+Patch what is being exploited, then rotate. Check internet-facing systems against CISA’s KEV catalog and patch those flaws now. Then rotate keys, secrets, and session tokens on anything that was exposed while vulnerable. NemesIIS attackers stole ASP.NET machine keys, which sign authentication cookies and ViewState, and the .NET update leaves those keys in place. A patched server stays open to anyone who already copied them.
+
+Look at yourself from the outside. Run an external attack surface scan across your public IP ranges, domains, cloud accounts, and SaaS tenants. It is read-only, so it fits inside a change freeze. Compare the results with what your configuration management database (CMDB) says you expose. The gap between the two is your first finding.
+
+Prove one restore. Restore a critical system from an offline, immutable backup. Until you have done it, the backup’s value is an assumption.
+
+In January
+
+When teams return, finish the inventory. Every internet-facing IT and OT asset needs a named owner, and automated discovery should keep the list current. Then decide what happens to each item: fix it, keep it behind a documented compensating control with a named risk owner, or take it off the internet if nobody can justify the exposure. Give end-of-support edge devices a decommission date.Our guidance’s Test, Defend, and Sustain phases cover what comes next. The smaller you make yourself, the less there is to find.
+
 ### [Tools for building a golden library for all of mathematics](https://www.anthropic.com/research/tools-for-a-golden-library)
 2026-12-23 · Anthropic Research
 Evidence: first-party · single source · full text
@@ -6819,50 +6275,6 @@ We expect more ARTEX variants and more agentic offensive capabilities offered as
 
 For hunts and response preparation, see our ARTEX defense and readiness guidance. For detection detail, read Defending against ARTEX and agentic attack frameworks. To see how Vectra AI detects agentic attacks in your environment, request a demo.
 
-### [Make yourself small before the holidays](https://www.sophos.com/en-us/blog/make-yourself-small-before-the-holidays)
-2026-12-23 · Sophos Blogs · Sophos
-Evidence: first-party · single source · full text
-
-> The memorandum applies only to federal agencies, but Section 2 is the part every CISO should read
-
-National Security Presidential Memorandum 19 (NSPM-19), signed on December 11, 2026, gives US federal civilian agencies until January 10 to build a continuously maintained inventory of every internet-facing IT and OT system. By March 2027, they must assess the risk of each one, remediate where feasible, document compensating controls where remediation is not feasible, and remove any internet exposure that is not operationally necessary.
-
-The memorandum applies only to federal agencies, but Section 2 is the part every CISO should read. It describes the highest-leverage work most security teams can do right now, in terms a board will follow: find what is reachable from the internet and remove it unless someone can say why it needs to be there.
-
-Sophos has published the same recommendation for organizations of any size in its Cyber Resilience Operational Guidance, describing ten actions across five phases: Shrink, See, Test, Defend, and Sustain. This post draws on that guidance and on recent Sophos X-Ops casework to document what to do before you log off today, over the holidays, and in 2027.
-
-Exposure is being exploited in hours
-
-This month showed how fast exposure turns into compromise. On December 8, Microsoft shipped .NET Framework updates for CVE-2026-142748, a pre-authentication code execution flaw in classic ASP.NET dubbed “NemesIIS”. Exploitation began within a day. The US Cybersecurity & Infrastructure Agency (CISA) added it to the Known Exploited Vulnerabilities (KEV) catalog on December 9. Sophos X-Ops observed exploitation attempts across thousands of customer environments, some ending in ransomware. Much of that speed comes from agentic offensive frameworks (AOFs): open-source tooling such as ARTEX that points LLM agents at ordinary reconnaissance and exploitation tools.
-
-Security plans have traditionally run on 30, 60, and 90-day cycles, and NSPM-19 follows that pattern. Attackers now work to a much shorter clock, so the plan below has three horizons. It follows the guidance in putting Shrink ahead of See. You can start switching off what you already know you cannot justify before the inventory is finished.
-
-Before you log off today
-
-Most organizations are heading into a change freeze with reduced staff, which is when attackers like to work. These four steps fit into a single day.
-
-Turn off what nobody will claim. Remote access gateways, management interfaces, admin consoles, and non-production systems that do not need to be reachable over the break should come off the internet today. Anything without a clear owner stays dark until someone asks for it back with a business reason.
-
-Tighten identity. Confirm phishing-resistant MFA on every remote access path. Remove standing administrative privileges where you can, including those held by service accounts and AI agents, and suspend third-party access that will not be used before January. Remind finance and the help desk to verify password reset and payment requests through a second channel.
-
-Pre-authorize containment. Decide who can isolate a host, disable an account, or cut a VPN session. If you use a managed detection and response (MDR) service, check that its escalation contacts are current for the holiday period.
-
-Over the holidays
-
-Perform the following actions during the holiday break:
-
-Bring back what must return, behind authentication. When someone makes the case for a service you switched off, bring it back behind an authenticating proxy or zero trust network access (ZTNA) so an unauthenticated exploit cannot reach it. This job takes days, and it closes the path that pre-authentication flaws like NemesIIS depend on.
-
-Patch what is being exploited, then rotate. Check internet-facing systems against CISA’s KEV catalog and patch those flaws now. Then rotate keys, secrets, and session tokens on anything that was exposed while vulnerable. NemesIIS attackers stole ASP.NET machine keys, which sign authentication cookies and ViewState, and the .NET update leaves those keys in place. A patched server stays open to anyone who already copied them.
-
-Look at yourself from the outside. Run an external attack surface scan across your public IP ranges, domains, cloud accounts, and SaaS tenants. It is read-only, so it fits inside a change freeze. Compare the results with what your configuration management database (CMDB) says you expose. The gap between the two is your first finding.
-
-Prove one restore. Restore a critical system from an offline, immutable backup. Until you have done it, the backup’s value is an assumption.
-
-In January
-
-When teams return, finish the inventory. Every internet-facing IT and OT asset needs a named owner, and automated discovery should keep the list current. Then decide what happens to each item: fix it, keep it behind a documented compensating control with a named risk owner, or take it off the internet if nobody can justify the exposure. Give end-of-support edge devices a decommission date.Our guidance’s Test, Defend, and Sustain phases cover what comes next. The smaller you make yourself, the less there is to find.
-
 ### [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)
 2026-12-23 · OpenAI Blog · Anthropic
 Evidence: first-party · single source · full text
@@ -6898,54 +6310,6 @@ Hi there. Happy holidays. You're reading this article because a person who loves
 ### [Identity Security 2027: Four Predictions and Recommendations](https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations)
 2026-12-22 · Dark Reading
 Evidence: press · single source · no text
-
-### [No room in the war room.](https://www.thecyberwire.com/podcasts/daily-podcast/2702/notes)
-2026-12-22 · CyberWire Daily
-Evidence: press · single source · full text
-
-> A cybersecurity contractor caught a zero-day vulnerability in open-source Alibaba software buried inside a US vendor’s product before it reached an unnamed military service...
-
-AI attacks push responders beyond capacity. Flawed Alibaba code is caught before hitting a US military network. Ivanti pulls its ITSM cloud offline after an AI-powered attack. Ten DNS queries unlock a D-Link R15 router backdoor. Dutch prosecutors allege a ShinyHunters murder-for-hire plot against a Google researcher. An AdvancedMD outage hits thousands of US clinics. Apple patches a targeted iPhone zero-day. Australia’s Home Affairs is breached. Nasdaq calls for a US national fraud strategy. Terrell Cox, Deputy CISO for Microsoft's Customer Security Management Office discusses her new show Threat Level Thinking. Giving the gift of family tech support for the holidays.
-
-Remember to leave us a 5-star rating and review in your favorite podcast app.
-
-Miss an episode? Sign-up for our daily intelligence roundup, Daily Briefing, and you’ll never miss a beat. And be sure to follow CyberWire Daily on LinkedIn.
-
-CyberWire Guest
-
-Today we are joined by Terrell Cox, Deputy CISO for Microsoft's Customer Security Management Office, talking with Dave Bittner about her new show Threat Level Thinking joining the N2K CyberWire network on January 5, 2027. You can get a glimpse into what is to come on Threat Level Thinking with this preview and subscribe today!
-
-Selected Reading
-
-AI-Enabled Cyberattacks Force Security Firms to Turn Away Clients (Bloomberg)
-
-US military acquired Chinese-made software with serious security flaw, researchers say (CNN)
-
-Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack (The Register)
-
-Hidden D-Link R15 Backdoor: 10 DNS Queries Unlock Root (The CyberSec Guru)
-
-Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed (WIRED)
-
-Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners (SecurityWeek)
-
-Apple wraps up another iPhone zero-day just in time for Christmas (The Register)
-
-Australia's department for national security hit by cyber attack (World News)
-
-The U.S. needs a national fraud strategy to fight scammers (Washington Post)
-
-Home for the holidays? Here are practical security fixes for your family's broken tech (This Week in Tech)
-
-Share your feedback.
-
-What do you think about CyberWire Daily? Please take a few minutes to share your thoughts with us by completing our brief listener survey. Thank you for helping us continue to improve our show.
-
-Want to hear your company in the show?
-
-N2K CyberWire helps you reach the industry’s most influential leaders and operators, while building visibility, authority, and connectivity across the cybersecurity community. Learn more at sponsor.thecyberwire.com.
-
-The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
 
 ### [Inside the new architecture behind AWS Continuum for Penetration Testing](https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/)
 2026-12-22 · AWS Security Blog · Secureworks
@@ -8003,266 +7367,6 @@ Xavier Mertens (@xme) Senior ISC Handler | SANS Principal Instructor | Freelance
 2026-12-22 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
-### [ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)](https://isc.sans.edu/diary/rss/33646)
-2026-12-22 · SANS ISC
-Evidence: press · single source · full text
-
-> And of course, the biggest problem, and that's surprising to a lot of these interns actually as they're sort of first starting up their honeypots, is that you're ending up with too much logs often. What makes this also interesting is that the exploit chain really only works if the data is first going through the...
-
-Hello and welcome to the Tuesday, December 22, 2026 edition of the SANS Internet Storm Center's Stormcast. My name is Johannes Ullrich, recording today from Jacksonville, Florida. And this episode is brought to you by the SANS.edu Undergraduate Certificate Program in Applied Cybersecurity. If you've seen me speak or teach before, you probably noticed that I'm a fan of a good script that makes my life easier. Today we do have another diary by one of our undergraduate interns. This time it's Alain Jesulus who is writing about how to identify interesting activity in the honeypot. And of course, the biggest problem, and that's surprising to a lot of these interns actually as they're sort of first starting up their honeypots, is that you're ending up with too much logs often. And it's hard to sort of find the interesting stuff because that's hidden in all of that noise of sort of normal activity. So what Alain did here is that he wrote a little script with the help of Claude. And that's perfectly fine and acceptable because now why waste time if Claude or whatever AI you prefer can do it faster for you. And then essentially create scripts that summarize the logs for you. And that of course then makes it easier sort of for these anomalies to stick out. Interesting diary here looking at different web logs. Also some of the challenges, for example, misreading logs by not having the complete body of a request available. That's something we actually ran into a little bit with the NemesIIS vulnerability where our honeypot didn't always sort of record the full URL. And then we had to sort of reach out to the honeypot, to the original logs that the honeypot created on the system itself in order to figure out what the actual URL was that the attacker attempted to attack. Not just sort of the abbreviated that's reported back to the DShield collection system. And then we have, well, some good news for everybody attempting to implement post-quantum security, in particular when it comes to SSH. Recent versions of SSH have had support for post-quantum algorithms. The problem was that hardware keys, people used in particular, YubiKeys, did not support them yet. Now, you may have seen that YubiKeys has like version 6 of their keys in beta right now that will support quantum safe algorithms out of the box. But of course, there are probably millions of older version 4 and 5 keys out there and what to do with them. Well, thanks to Filippo Valsorda who did create an updated version of yubikey-agent. That's the command line utility that you're using to initialize and manage the keys on the YubiKeys. And yes, now the yubikey-agent does support quantum safe algorithms for SSH keys. So that's good news here. And yes, this is officially backed by YubiKeys and Filippo is one of the experts when it comes to encryption. So definitely an implementation that should be trusted and something that you probably want to use and at least experiment with right now. With YubiKey 6 coming out then in the hopefully near future, they're also supported by this version of yubikey-agent. And then you get somewhat better key algorithms than you are getting now with the older versions. But as Filippo points out in his blog post, there are also some issues with what exact key algorithms are supported by what version of SSH right now. And we've got details regarding a recently patched vulnerability in Android. Gabriele Digregorio did publish details regarding a zero-click remote code execution in Google Messages that takes advantage of RCS. RCS is the successor for SMS and stands for Rich Communication Services. And yes, as part of the RCS standard, it's possible to send attachments. In SMS, you sort of had that special MMS kind of system in order to send images. But RCS sort of properly integrates this. And this sort of is being abused here via a path traversal to upload malicious content to the phone that is then later executed. What makes this also interesting is that the exploit chain really only works if the data is first going through the spam classifier that's included in Android, which only happens if the from address is not yet in the user's contact list. So makes kind of sense that if it's an existing contact, you shouldn't expect spam. So the spam classifier is skipped. And that's sort of part of the exploit chain here. Now, the blog post here by Gabriele does not deliver any kind of proof of concept code, but lots of detail to probably make it not that terribly difficult for someone who is familiar with sending RCS and familiar with exploiting Android to come up with a working exploit. Definitely something that you want to patch quickly. The exploit looks reliable, at least more reliable than many of these sort of other sort of zero -click messaging exploits.
-
-### [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026)
-2026-12-22 · Anthropic Frontier Red Team
-Evidence: first-party · single source · full text
-
-> In their pre-launch review of 97 critical- and high-severity vulnerabilities found by the scanner, 88% met the bar for our CVD process
-
-Milad Nasr, Sam Barani, Punit Shah, Nicholas Carlini
-
-In October, we released OSS Scanner, a free, opt-in tool that uses our most capable models to find vulnerabilities in open-source projects and suggest patches. Since then, 594 projects have enrolled, and their maintainers have patched 21,337 scanner-reported issues.
-
-Claude Mythos Preview showed that models can now find and exploit complex chains of vulnerabilities. We’ve since seen models improve at writing high-quality patches, too. Through projects like the Cyber Verification Program and OSS Scanner, we give defenders access to these capabilities so they can patch flaws before attackers exploit them.
-
-In this post, we share early results from OSS Scanner, including patch rates, the accuracy of our findings, and patch quality. We also preview what’s next and introduce new features, including reporting through GitHub Security Advisories and alerts about risks in dependencies.
-
-Patch rates
-
-With the release of Claude Mythos Preview in April, we scaled up our efforts to find and disclose vulnerabilities in open-source software.1 By late May, we had found tens of thousands of potential security flaws, but discovery outpaced disclosure.
-
-Verification slowed down reporting. To ensure that reports were high-quality and actionable, we contracted several vulnerability research firms to manually validate findings before disclosure as part of our Coordinated Vulnerability Disclosure (CVD) program. Between April and early October, we shared 1,338 manually validated vulnerabilities, most of which we rated high or critical, and maintainers patched at least 496 (about 37%).2
-
-Over those six months, our scanning workflow improved at finding serious vulnerabilities, and Claude improved at writing clear, actionable reports for maintainers. Some maintainers began to ask for our findings before they were validated so they could act on them sooner, and by early October, we had sent 3,214 unverified reports. We used what we learned to build OSS Scanner, a self-service, opt-in tool that sends batched vulnerability reports to open-source maintainers.
-
-Within two weeks of the scanner’s first reports on October 15, maintainers patched as many high- and critical-severity vulnerabilities as they had in the preceding six months of our manual reporting. As of December 15, OSS Scanner had sent 85,077 reports. Maintainers had patched 25% of all reported issues; of the 12,253 reports (14%) we rated high or critical severity, they’d patched 4,378 (36%).
-
-Across OSS Scanner and CVD, the cumulative patch rate for high- and critical-severity vulnerabilities has fluctuated. Before OSS Scanner, Anthropic researchers worked directly with maintainers and validated reports by hand. Manual review meant we reported fewer issues and prioritized the most severe, and the patch rate ranged from 28% to 35%. After OSS Scanner launched, the rate briefly dropped with the influx of new reports, then rebounded and improved, even as report volume grew. It’s now 35%—similar to the rate before launch, but for a much larger set of reports. However, the growing patch rate may reflect self-selection, because maintainers who opt in to reports are more likely to act on them.
-
-Before we launched OSS Scanner, few maintainers had the capacity to vet lower-risk findings. Now that OSS Scanner can send automated reports and accompanying patches, maintainers can fix more of the issues we rate low and medium severity.
-
-To track whether maintainers can keep pace with reports, we also measure time to fix. Across all patches so far, the median time to fix was 6.6 days overall and 4.7 for high- and critical-severity findings; both have held steady even as report volume has grown. But speed varies considerably by project: some maintainers consistently fix vulnerabilities within hours, whereas others take weeks. Regardless of pace, maintainers prioritize critical vulnerabilities, as measured by the order in which they merge fixes.
-
-Scan thoroughness
-
-We’ve updated OSS Scanner since launch, and it now finds nearly twice as many vulnerabilities when tested against the same collection of codebases. The original version returned 369 findings; that count rose to 584 with November’s version (up 58%) and 734 with December’s (up another 26%). Results can vary by about 11% between runs of the same version against the same code, and we’re working on making scans more consistent. We attribute the increase in findings to newer, more capable models and better prompting informed by maintainer feedback.
-
-False positives and severity rating accuracy
-
-To help prioritize fixes, OSS Scanner rates the severity of each finding, using the threat model maintainers provide when they enroll their project. Even with the threat model, rating severity is a judgment call, and the scanner sometimes overrates or underrates findings. During triage, maintainers check whether we’ve flagged a real vulnerability and assign their own severity rating.
-
-To check report accuracy, we asked the external experts who vet our CVD findings to review samples from OSS Scanner. In their pre-launch review of 97 critical- and high-severity vulnerabilities found by the scanner, 88% met the bar for our CVD process.3 In early December, they reviewed more recent findings. This time, they judged that 99 out of 100 critical- and high-severity findings met our CVD bar; the one exception was a real vulnerability that didn’t qualify because it had already been publicly reported. They also analyzed lower-severity findings, with 46 of the 49 rated medium (94%) and 39 of the 51 rated low (76%) meeting the CVD bar. The remaining findings were mostly ordinary bugs, hardening suggestions, or issues with too little security impact to count as vulnerabilities.
-
-To evaluate OSS Scanner’s severity ratings, we compared them against those assigned by the same external reviewers. The ratings matched for 78% of the 186 confirmed findings. When they differed, the scanner overrated and underrated findings equally often, and the rating was one level off in almost all cases (38 of 40). Reviewers could see the scanner’s ratings, which may have influenced their own, and maintainers sometimes disagreed with the reviewers’ ratings. This comparison offers a rough measure of accuracy, and severity rating accuracy comes up consistently in maintainer feedback. We’re continuing to improve our method for assigning and evaluating ratings.
-
-We also analyzed whether our ratings hold up for specific vulnerability classes. While maintainers are generally the best judges of severity, highly capable models can devise more sophisticated exploits, and may thus better assess risk that maintainers might underrate. For example, we find language models to be more persistent than humans when it comes to developing tedious exploits, like race conditions.
-
-When we reported a race condition in OpenBSD’s fork, a number of expert vulnerability researchers told us they believed it was unexploitable. That was a reasonable view, because the window for the race never opens under ordinary conditions. But after 48 hours of work, Claude Mythos Preview turned the vulnerability into a working privilege escalation exploit, granting root access on a default install. By forcing fork to sleep inside the race window, the exploit succeeded in 1 in 5 attempts. For exploits based on race conditions, we now prompt OSS Scanner to generate better evidence and a clear description of exploit reliability to help maintainers assess severity.
-
-Given that 99% of the scanner’s high- and critical-severity findings matched our CVD bar and human reviewers agreed with most of the scanner’s ratings, we expect models could soon manage triage.
-
-Patch quality
-
-For every finding, we prompt Claude to write several different fixes. A second agent vets whether each addresses the issue and preserves functionality, and we send maintainers up to three that pass. If the second agent rejects them all, we share the attempts as a starting point and explain why they were rejected.
-
-Of the 85,077 OSS Scanner reports sent so far, 71,199 (84%) came with at least one Claude-vetted patch. Another 12,213 (14%) included only rejected patches, and 1,665 (2%) had no patch because Claude couldn’t generate one even after significant effort. Across reports sent, issues that contained a patch have been about 40% more likely to be fixed within two weeks than those in the same packet without one, though this may select for easier-to-patch vulnerabilities.
-
-To assess patch quality, we track a number of metrics that indicate whether maintainers accepted our patches and whether patches addressed the underlying issue.
-
-First, we track how significantly maintainers modify our fixes. Among those merged so far, maintainers merged a patch as is 17% of the time. In 49% of cases, they made slight modifications (e.g., updating documentation or renaming variables). In the remaining 34%, they overhauled our patch or wrote their own. Overall, maintainers have told us that they prefer to receive a patch even if they don’t use it, because it helps identify the root cause.
-
-Second, we track whether our patches are reverted. We ask Claude to monitor enrolled repositories, analyze code changes, and compare them to the patches we provided. We’ve found that Claude-written patches are less likely to be reverted. Of those merged unchanged, only 0.2% were rolled back or otherwise corrected within 14 days, compared to 2.3% of maintainer-written patches and 3.2% of modified patches. However, maintainer-written patches are typically more complex, adding a median of 45 lines, compared with 27 for those written by Claude. If we control for the size and complexity of a patch, we still see statistically significantly fewer reverts on Claude-written patches (0.5%) than maintainer-written ones (2.3%).
-
-Finally, we track whether patches fully address the vulnerability or introduce any new issues. We found that 85% of Claude-written patches addressed the issue without introducing a new one, compared to 62% of those written by maintainers. And although both Claude- and maintainer-written code is error-prone, maintainers’ patches were about four times as likely as Claude’s to introduce new issues (22% vs. 5%), and twice as likely to be incomplete (22% vs. 10%); some fixes both introduced bugs and were incomplete. This could have been because maintainer-written patches addressed more complex issues, but we found that 82% of introduced bugs and 64% of the incomplete fixes in maintainer patches could have been avoided with the unedited Claude-written patches.
-
-These results may have confounding factors. For example, maintainers may be more likely to write their own fixes for trickier bugs, which would be more error-prone regardless of author.
-
-Claude can’t fully automate patching yet, but it gives maintainers a useful starting point.
-
-Costs
-
-Over the past two months, we’ve sent 827 packets of reports via OSS Scanner. On average, packets contained 103 bugs and cost an estimated $8,200 in API usage; 95% included between two and 308 bugs and cost between $190 and $22,000. In total, we estimate OSS Scanner has cost $8.7 million in API usage, which we’ve covered through our Defender Advantage Fund, and tens of thousands of dollars in server costs.4 Averaged across the 85,077 reports, this works out to $79 per report, or $550 if we only count high- or critical-severity findings.
-
-OSS Scanner has not yet been optimized for cost. Each vulnerability goes through more than a dozen stages, including validating the finding, generating and validating the patch, rewriting the report, removing duplicates, and standardizing severity ratings. We expect it’s possible to reduce the cost of discovery, allowing us to repurpose resources to scan more projects and to run more frequent, comprehensive scans. We’ll report on our efforts so maintainers can build on our results and more economically scan and patch projects themselves.
-
-Maintainer feedback
-
-Since launch, we’ve heard from many maintainers by email and on GitHub. Across comments on about 1,600 advisories in 76 projects, maintainers reported that 3.5% of findings weren’t bugs. Fewer than 5% of the reports they commented on drew a complaint. Some of the feedback we’ve received:
-
-“Across roughly 120 reports, I did not find a single hallucinated vulnerability. Most were real security concerns, and around 10% met our bar for a CVE. The rest came down to project scope, not quality.” —Ulises Gascón, Express TC and Lodash TSC member
-
-“I’ve since received dozens of findings that—while not all as severe as indicated, nor all necessarily a vulnerability—were 100% valid findings, which is shockingly high for any LLM, even the most advanced ones.” —Jordan Harband, nvm
-
-“Once we’ve ingested the latest report from OSS Scanner, most other security issues reported to us end up being duplicates of something already found by OSS Scanner.” —Stéphane Graber, Incus
-
-“Having the POC and proposed fix included in the submission was very helpful to give us a running start.” —Andreas Dilger, Lustre
-
-Across all threads, the most common complaint was that some severity ratings were higher than the project’s threat model supported. Some maintainers also found our reports too long, or the first batch too large for a small team of volunteers to handle.
-
-What’s new in OSS Scanner
-
-Based on maintainer feedback and our own analysis, we’re introducing several features:
-
-Reports through GitHub Security Advisories: Projects on GitHub can now opt in to receiving findings as individual private security advisories. These reports include the same full writeup, reproducer, and suggested patch as comments. Many maintainers prefer to handle security reports this way, especially in early development.
-
-Dependency risk notifications: We’re starting to notify enrolled projects about major security issues in their dependencies. For example, we recently notified projects about a major CVE and suggested fixes. These notifications are ad hoc today, but we aim to broaden and formalize them.
-
-Custom report and patch guidelines: Maintainers can now specify two optional files: report guidelines (e.g., layout, length, and tone) and patch guidelines (e.g., how narrow a fix should be and which tests to add). For example, teams can now request short, legible reports for maintainers, and detailed versions for their coding agents. Security guidance, such as how to rate severity, should still be documented in the optional threat model field.
-
-Severity cutoffs: Projects can now set a minimum severity for reports, helping those who find lower-severity findings noisy. Per the analysis shared in this post, findings we rate as low severity are more likely to be ordinary bugs or hardening suggestions.
-
-No-finding notifications: We now notify maintainers when a scan returns no findings. This doesn’t mean a project is free of vulnerabilities; later scans or newer models may still find some.
-
-To enable GitHub Security Advisory reports, severity cutoffs, and report and patch guidelines, please update your project’s project.yaml file via a pull request to our public repository. You can learn more about these features on the OSS Scanner website.
-
-To keep the volume of reports manageable, we may pause a project’s scans until most of the issues we’ve sent have been addressed. We’ll notify projects before pausing scans, and maintainers can ask us to resume scans whenever they’re ready.
-
-Conclusion
-
-Automating cyberdefense and enlisting language models can help defenders stay ahead of attackers using increasingly sophisticated detection and exploitation tools. Models can shorten the window of exposure, but only if model-written reports are actionable, produce correct and mergeable patches, and are trusted by maintainers. For the projects that opt in, our goal is for OSS Scanner to become a helpful, security-focused contributor and help keep open-source projects and their users secure.
-
-We’re at the midpoint of automating the find-and-fix loop. OSS Scanner can handle detection and most of triage; we’re still refining severity ratings, and patching regularly requires human intervention, particularly for open-source codebases designed to be read, maintained, and improved by humans. Even so, the scanner has helped maintainers patch more vulnerabilities in days than our CVD program did in months.
-
-We built OSS Scanner to support maintainers in keeping open-source software secure for everyone. If you maintain an open-source project, please sign up and share your feedback.
-
-### [Will Claude discover dark matter? No, but it can help (a lot)](https://www.anthropic.com/research/will-claude-discover-dark-matter)
-2026-12-22 · Anthropic Research · Anthropic
-Evidence: first-party · single source · full text
-
-> When you think of the building blocks of life, dark matter is probably not the first thing that comes to mind, but maybe it should be
-
-Ben Safdi is a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter. Dark matter makes up the majority of matter in our universe, but we have no idea what it is. Safdi’s hunch is that dark matter is made up of axions, extremely light particles that have been predicted but never detected. He received a New Horizons in Physics Prize this year for coming up with new ideas for how we might discover these particles. Below, he shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.
-
-When you think of the building blocks of life, dark matter is probably not the first thing that comes to mind, but maybe it should be. Without dark matter, there would not have been enough gravity to pull together the material that formed galaxies, stars, planets, and eventually us. Dark matter is so crucial to life that some people have invoked the anthropic principle (not to be confused with Anthropic the company) to explain why we have as much as we do: the amount of dark matter could be wildly different in parts of the universe too far away to be observed, but we necessarily live in a patch with the right amount for life. It’s the same explanation for why we find ourselves on a planet, even though most of space is an empty, inhospitable vacuum.
-
-Scientists agree that dark matter must exist, otherwise it’s impossible to explain the missing mass that holds galaxies together, but they don’t know what it is (although there are several compelling theories). Many physicists, myself included, suspect that dark matter is made up of an undiscovered kind of particle—axions.
-
-Running experiments to detect the very light axions I am after (there are heavier axions that can be searched for with other experiments) will be enormously hard. The best approach we know needs a superconducting magnet several meters across, cooled to just above absolute zero. Until now, the cost for such an experiment was on the order of $100 million. This fall, my collaborators and I worked with Claude to design a better and cheaper experiment that could make it about half as expensive.
-
-Claude won’t find dark matter for us, but it is making this work more feasible. It helped us develop a code package, hundreds of thousands of lines of C++ and Python, that replaces the proprietary code for modeling axion detectors. We’ve used it to optimize the detector design in ways that we could not have done previously and to catch problems before anything is built.
-
-We’re making the code public and are continuing to develop it, so that anyone designing an experiment like ours can use it. Meanwhile, my collaborators and I are building a half-meter version of the detector at Berkeley, which will first run in early 2027, and we are working with Claude to design the full-scale experiment. If that experiment finds axions, it will give us a window into extra dimensions of space and the quantum nature of gravity.
-
-Below, I share more about this work and describe the bumps I’ve encountered along the way—like how Claude snuck its own decisions into our builds, lost track of their origin, and eventually treated them as things that I had specified even when I hadn’t.
-
-Axions could explain dark matter
-
-Axions were first proposed in the late 1970s to solve an unrelated puzzle in particle physics, but they also emerge naturally from some of our best attempts at explaining the quantum nature of gravity. Einstein’s theory of gravity and quantum mechanics, our two most successful theories of nature, are—rather inconveniently—at odds with each other, a problem that has been known since Einstein’s time: his theory of gravity describes spacetime as a smooth, definite fabric, whereas quantum mechanics says nothing is definite at very small scales.
-
-String theory is a proposal for how nature works at the smallest scales that reconciles quantum mechanics and gravity. This theory is built on the notion that all forces and matter emerge from vibrating strings. When you think of particles as small but extended strings rather than infinitely small “dots,” it’s easier to describe gravity with quantum mechanics without the math blowing up.
-
-For string theory to hold up, there would need to be extra, minuscule, curled-up dimensions beyond those we’re used to. And just as the photon is the particle of the electromagnetic field in our ordinary dimensions, the axion is the particle of a field wrapped around an extra dimension.
-
-Axions would have been produced just after the Big Bang, when some fields were left wrapped around the extra dimensions predicted by string theory. Ripples in these fields are the axions, and they would still fill space today, invisible but pulled by gravity like ordinary matter. Pretty wild! And what’s even wilder is that we know how to test this theory.
-
-How the CAL experiment looks for axion dark matter
-
-Axions are unusually well suited to experiments. Nearly everything about how they behave depends on a single unknown—their mass—so searching for axions largely comes down to checking one possible mass after another. Axions are also predicted to interact very weakly with electromagnetism. These interactions are tiny, but they can potentially be amplified in the laboratory and detected with our most sensitive technology.
-
-The way we look for axions in the laboratory varies wildly depending on the axion mass, which is unknown. For decades, physicists have focused on microwave cavity experiments (like ADMX), where the axion converts into electromagnetic radiation in a resonant metal box. These work well for heavier axions. But string theory, along with the long-standing idea that the forces of nature merge into a single force at very high energies, points to ultralight axions. To locate those, the box would have to be kilometers in length. In 2016, my collaborators and I, building on previous work, proposed a different way to detect these lighter axions: a donut-shaped magnet paired with a sensitive pickup circuit.
-
-The idea starts by generating a strong magnetic field in the laboratory. We reasoned that if dark matter were made of axions, they should interact with that field to create what physicists call an “effective” electric current. Here, no electrons are flowing, as they would in a wire, but the effect is the same as if a very weak current were running along the magnetic field. And just as a current in a wire produces a magnetic field around it, this effective current produces a second, much fainter magnetic field that we could try to detect. This second magnetic field oscillates at a single frequency, which is set by the mass of the axion.
-
-In other words, axion dark matter hums at a single pitch set by its mass. On its own, that hum is a vibration in another dimension of space, completely imperceptible to us even though it’s right next door. The laboratory magnetic field turns it into a faint radio signal in our world, which we can pick up with what is essentially a very good version of your car radio. This is the detector.
-
-These real-world detectors have three important parts. First, there’s a donut-shaped, superconducting magnet, which makes a strong magnetic field confined to the doughy part of the donut. Second, there’s the superconducting pickup, which is a niobium sheet that surrounds the magnet like the donut glaze. The third part is the radio, which is a tunable circuit connected to the pickup that lets us scan one frequency at a time. This whole system is kept just above absolute zero so that our radio isn’t swamped by static from jiggling electrons: in other words, the donut is frozen.
-
-Detectors designed like this have existed since 2018, when my collaborators at MIT and I ran an experiment called ABRACADABRA-10cm. However, no detectors have been built at the scale needed to detect the axions that string theory predicts (the “10cm” referred to the palm-size detector, a proof of concept).
-
-To detect the axions that string theory predicts, then, we need a much larger experiment—one on the scale of multiple meters. We call this future experiment CAL, for the Cal Axion LC experiment. Cal is Berkeley, and LC is physicist shorthand for a tunable circuit like the one in your radio. CAL is not yet funded, but thanks to Claude, we have a design we’re confident in.
-
-In the meantime, CAL-Pathfinder is our next step toward CAL (DMRadio-50L, now being commissioned at Stanford, is another). CAL-Pathfinder is about half a meter tall and is currently being built at Berkeley under the direction of my experimental colleague Chiara Salemi. It will be thousands of times more sensitive than ABRACADABRA-10cm. Whereas ABRACADABRA-10cm listens to all frequencies at once, CAL-Pathfinder will have a resonator that can be tuned to one frequency at a time, exactly like the dial on a radio. This is the last bit of technology we need to demonstrate before scaling up to CAL. CAL-Pathfinder will explore uncharted territory for dark matter by listening near 120 megahertz, just above the FM radio range (88 to 108 megahertz). But the axions predicted by string theory are at much lower frequencies, around the AM range (about 0.5 to 1.7 megahertz) and below. To reach those, we need CAL.
-
-Designing a detector that large while keeping its cost within reach and making sure it works is the kind of problem we hoped AI could help with, so we’ve been working with Claude both to implement CAL-Pathfinder and to design CAL.
-
-Claude and experimental design
-
-The larger we make these detectors, the more sensitive they will be. An experiment’s sensitivity to axions scales with the stored energy of its magnet—double the stored energy and you roughly double the sensitivity. The more energy a magnet stores, however, the more it costs. The designs the field had been planning would have cost on the order of $100 million. Earlier this year, while wrestling with these figures, Dr. Salemi posed the question: what’s the lowest cost of a detector that would achieve the science we want?
-
-Answering this question was frustrating. To understand how sensitive an axion experiment will be, we have to calculate how axions and electromagnetic fields affect each other over time, which depends on the shape and layout of the detector. For most designs, those equations are too hard to solve by hand, so we had to run numerical simulations. The computer divides the detector and the space around it into a huge number of tiny cells, works out the electric and magnetic fields in each one, and ensures the fields in neighboring cells agree with each other. From these fields, it predicts the signal we would measure. This is called the finite element method, for which the go-to software package is COMSOL Multiphysics, and this is what my two former students (Josh Benabou and Josh Foster) and I were using to try to answer these questions.
-
-At Berkeley, using COMSOL requires either physically going to a computer lab (yes, those still exist) in the chemistry department or accessing the software through a painfully slow VPN. Still, access was not our biggest problem. We needed to scan over many possible detector shapes and layouts to find the optimal configuration. Our plan was to use numerical optimization schemes in Python, but COMSOL does not have an official Python interface and must be run through a graphical user interface (GUI) or a MATLAB interface. With our chemistry license, COMSOL couldn’t run in parallel on our computing cluster, so there wasn’t a practical way to run an optimization algorithm, which requires trying many different detectors and needs a full simulation of each one.
-
-Hoping that Claude could help us write our own simulation code, I opened up Claude Code on our Lawrencium supercomputer at Lawrence Berkeley National Lab early this fall. I asked Claude Opus 5.5 to build a self-contained, open-source finite element code package for modeling axion experiments, with every capability we need to design and optimize a detector. I told it to use the open-source toolkit MFEM for the finite element method, and to write the base code in C++ but give all methods a Python interface. I asked for a Python interface, an interactive GUI, and an AI-native interface using the Model Context Protocol (MCP). The code would be built by agents but also be built for agents, in addition to humans. Finally, I told it to perform multiple adversarial reviews at each stage, and to have agents do literature reviews to find clean test cases with verifiable answers that the code has to pass before any code is committed.
-
-In doing this, Claude never saw COMSOL’s source code, and COMSOL was not installed on the supercomputer where the code was written. Claude wrote the solvers from the physics itself, on top of the open-source MFEM library, and tested them against formulas we could work out by hand and against published results, including detector models from our own papers.
-
-This prompt led to our code axionMultiPhysics. The first version took Claude about half a day: by the end of the first afternoon Claude had a working two-dimensional solver that matched a formula we could work out by hand, and by midnight it had a three-dimensional solver, too.
-
-Adversarial review is key!
-
-It didn’t take long to discover that the code looked much better than it actually was. That first evening I had another Claude, one that had not written the code, build everything from scratch and try to break it. It came back with about 20 failures, the worst being a crucial sign error that even first-year undergrads would rarely make—when given a user-specified magnetic flux through a superconducting loop and asked which current would generate such a flux, the code returned the current flowing in the opposite direction. When iron was added to the problem, not only was the sign off but so was the magnitude, literally by factors of billions. But Claude still happily confirmed to me that the code was verified, even though the magnitudes of physical quantities it was reporting haven’t been seen since the Big Bang. The code passed every existing test, but upon inspection it was clear that the tests left places where these bugs could show up unnoticed.
-
-This set the pattern for the whole project. Only a small fraction of the tokens were spent on writing code. Most went to multiple layers of adversarial review, along with coming up with and implementing tests and benchmarks for each piece of code functionality. These latter steps, while costly, were absolutely critical. I found that the AI-generated code often failed out of the box. Adversarial review would catch many mistakes, just like it would for human-written code. I also made sure that each piece of code was run and verified against a benchmark. These benchmarks were mostly published scientific results. On the second day, for example, part of the calculation of the radio waves leaving the detector came out four times too small. We knew only because that quantity has an exact answer for a simple test case.
-
-Designing a harness that prevents Claude from gaming our reviews
-
-After benchmarking and verification, we ran additional code review to make sure the physics checked out and that the AI wasn’t simply gaming the code to pass the tests—a worry that turned out to be justified. About two weeks in, one of our validations had every check passing while one of its numbers was 12% off. Three different solution methods agreed with each other, but after inspecting it, we realized this was because they shared the same mistake.
-
-Later, as the code grew beyond electromagnetism, Josh Benabou had Claude build a system to reduce gaming that locks each test before the code it tests is written. Then he had another Claude attack that system to deliberately search for weak spots. It took several rounds of attack and repair before the reviewer signed off that the test and its rubric were robust. Toward the end of code development, we spent most of the agent and human time in developing such harnesses.
-
-We also planted bugs in the code on purpose to check whether the tests would notice. Our inspiration here came from axion experiments themselves. The ADMX experiment is famous for “salting” their data—secretly injecting fake signals to see if they’re caught by the analysis. The science team thinks they made a discovery and only toward the end of the process does the validation team release the news that, in fact, they did not find dark matter but simply validated the pipeline. In one such review, the adversarial network we put in place caught 71 out of 72 of our planted bugs, which then led to further iteration. To be clear, a human writing this much code would surely have made mistakes, too. And without AI, such a robust adversarial review would have been impossible for a research team of three.
-
-Price comparison
-
-None of this was cheap, and admittedly, the dollar equivalent of this much AI usage is more than a COMSOL license. Between the three of us, we had access to multiple Claude Max (now Ultra) personal accounts and academic Team plan accounts. We burned through the weekly allocations of these accounts quickly. Within three days, I ran through my own tokens, and I handed the code development to the Joshes. In the final week, we received tokens from the Anthropic AI for Science program, and we spent $10,000 worth of tokens finishing around half of the code. In total, I would guess we spent tens of billions of tokens developing this code. The compute spent running all of these tests was also nontrivial. I estimate we spent around 100,000 CPU-hours in total on Berkeley supercomputers to run all of these verification tests. Such a project, before AI, would have taken years and a full team, whose salaries alone would have cost many times what we spent on AI.
-
-As we worked with Claude, our own jobs changed. Before, we spent the majority of our time debugging COMSOL runs and trying to code up our own analyses of the output. Once Claude was writing the code, we narrowed our focus to what to build, chose the published results the code had to reproduce, and judged whether the physics made sense.
-
-Moving on to experiment design
-
-Within a few weeks, we could finally ask our question: what is the most cost-effective and robust experiment that could detect string theory axions in the laboratory? One of the most enabling features we developed with Claude was that we could call the code from within Python, which allowed us to run optimization algorithms. We used axionMultiPhysics to optimize the layout of the detector, finding an optimum at roughly half the cost of the leading design in the literature. (A factor of two is a big difference when the costs are tens to hundreds of millions of dollars!) Perhaps the biggest physics surprise was the magnet. That design calls for a 16-tesla magnetic field. Our optimum is far below that. One of our designs uses a 6-tesla magnet wound from niobium-titanium, the most common superconducting wire.
-
-Today, axionMultiPhysics consists of over 130,000 lines of C++ core code, 37,000 lines of Python code, nearly 100,000 lines of code for benchmark and validation scripts, and around 100,000 lines of documentation, all written by Claude and verified through multiple rounds of adversarial review and validations. The MCP interface allows us to interact naturally with the code through Claude. We can compute forces and mechanics, heat transport, and electromagnetism including circuits. I’ve already shared the code with a quantum computing colleague, Loren Alegria at Lawrence Livermore National Laboratory, and he has adopted it for his work on circuit designs. We’re sharing the code for others to try.
-
-Proving hidden dualities
-
-While we were busily developing axionMultiPhysics, Claude also helped on the theory side. Calculating a detector’s sensitivity usually requires the numerical simulations I described above. Fortunately, in some cases, it’s possible to demonstrate an equivalency between a complex detector design and a much simpler geometry, where the math simplifies enough that calculations can be done with pencil and paper.
-
-As I was working through the calculations the old-fashioned way, I noticed that two different detector shapes were giving identical results. In one, called the toroid, the magnet’s field is confined inside a donut and the axion signal appears in the donut hole. In the other, called the core, it is the reverse: the magnet’s field runs through the hole and the signal appears inside the donut. For the same stored magnetic energy, and so the same cost, the two were equally sensitive, at least for idealized detectors. I started to suspect that this would hold for detectors of any proportions, tall or not.
-
-I spent a few hours trying to come up with an argument proving this duality, but I couldn’t find one that worked for detectors of any proportions. I prompted Claude Fable 5.1 and gave it all my work in progress. After a few rounds of adversarial review, it came back with a proof about an hour later. It was elegant, but it involved abstract mathematical steps that I hadn’t thought to try. Once I saw the proof written down, though, I was able to quickly verify it myself. That proof is now a central result in the theory paper we wrote on these detectors.
-
-I’ve found that Claude excels at well-defined tasks like this, where the question is well posed and the answer requires either a large amount of coding, simulations, and analyses or deep reasoning with well-established ingredients. (For less well-posed tasks, the models still have room for improvement, as I’ll explain later.)
-
-Claude and CAL
-
-So far, I have described using the code to design CAL, a detector that does not exist yet. But we’re also using it on CAL-Pathfinder, which does: thanks to the hard work of Chiara and her team, it is already partially built at Berkeley.
-
-Most recently, we have been using it to compute the locations of cancellation coils. Pathfinder has a 9-tesla magnet, which is really strong, stronger than anything you would encounter in an MRI at the hospital. Some of that field leaks out to where the SQUID (the sensor that reads out our signal) sits. The SQUID doesn’t work in a strong magnetic field, so we cancel the field at its location using extra metal coils that make their own magnetic fields. Figuring out where these cancellation coils should be is the last big piece of our design.
-
-Before we used our code and Claude, the initial simulations of this had missed subtleties that could have had dramatic and unfortunate implications if not caught. For example, they did not account for the fact that the SQUID’s housing can have sharp edges, which change the magnetic field around it. Claude spotted this, and our axionMultiPhysics runs have become our standard way of designing this part of the experiment.
-
-To my knowledge, CAL-Pathfinder will be the first axion experiment to incorporate an AI-generated design as real hardware, and the test comes in early 2027, when it first runs. Once Pathfinder is running, Claude will go from design assistant to data analyst and debugger. In the meantime, Claude is busy optimizing the designs for the next generation of experiments, which will be far larger than Pathfinder and could discover axions from string theory.
-
-Claude joins the collaboration
-
-Today, we are trying to integrate Claude in every level of the CAL experiment. We recently implemented Claude Tag so that we can collectively develop the code in our shared Slack channels. This is convenient because everyone can see what is going on and shout out if something is off. Experimentalists who know the real-world constraints can chime in and answer or ask questions, with Claude logging these answers to our GitHub and incorporating them into our model of the detector. For example, Claude was not originally looking at the forces on its cancellation coils. These forces can be extreme, large enough that they would rip the coils off their attachments and throw them across the room. Dr. Salemi noted that it needed to account for these. It dutifully did, and now it all works. There are a ton of such considerations: where wires can come in and out, thermal limits, what the machine shop can make. Only the experimentalists in the lab know them, so there was a lot of back and forth.
-
-It’s easy to get carried away
-
-A few weeks back, I joined a few friends for a sailing race from Berkeley to Point Bonita Lighthouse and back, and the night before I had Claude build me an app to calculate our optimal course. It told us to cross the Bay, straight across an incoming tide, and we finished over 30 minutes behind boats that had been only a minute ahead of us. It turned out Claude had hard-coded a feature that I had never asked for and that it didn’t disclose: it locked in the course as soon as the app started, so by the time we followed it, its advice was an hour out of date.
-
-Sometimes you give Claude a prompt that doesn’t specify everything needed to solve the problem, so Claude invents the values it needs. Ideally it tells you, or better, asks how you want to proceed. But sometimes it doesn’t.
-
-The same thing happened when I asked Claude to optimize the layout of the axion detector. I asked the agents to find the layout that would do the job at the lowest cost, and I wanted the ideal case first—just the detector itself, with no support structure holding it up. The agents had other ideas. On their first pass, they priced in a steel support structure weighing tens of tons, and they assumed, for reasons I still don’t understand, a 12-meter ceiling. I had asked for neither, and the ceiling alone ruled out one type of detector before the comparison even began. They also set minimum gaps between detector components so that the parts wouldn’t touch. That sounds harmless. But the optimizer shrank every gap to the smallest value it was allowed, so those arbitrary minima became part of its answer. When we later widened just one of them to a realistic size, the cost of that design rose by millions of dollars and changed the order of which design came out ahead.
-
-The problem isn’t that Claude made these choices: the problem is that it didn’t tell me. After multiple rounds of agentic review and different Claude sessions, the origin of these choices was lost, and Claude assumed I had specified them in my original request. It took a full week, holding Claude’s hand, to finally undo all of its assumptions and arrive at the right answer.
-
-Sharing axionMultiPhysics turned up another example of this. When Dr. Alegria first ran the code at Livermore, it, charmingly, kept looking for Berkeley computers, like E.T. trying to phone home. Somewhere along the way Claude had assumed it would only ever run where we built it, despite us telling it this would be an open-source code package for the community.
-
-Today, I’ve gotten better at anticipating where I need to pay extra attention. Before I trust an important result, I now ask Claude to run one more adversarial review, with an agent whose only job is to look for assumptions that Claude made but I did not ask for. And I try not to get carried away by one-shot answers. A few months ago, I asked Claude to search the full LIGO data set of gravitational waves from black hole collisions for signs of axions. My one-shot attempt was not even close. Three days of iteration with Claude gave a sensible-looking result, and my graduate student Orion Ning then spent three months reproducing it without AI. His answer was nearly identical, and that work came out in this paper. On its own, Claude was wrong. Together, we got much closer, but I only knew that because someone checked.
-
-The future of science
-
-Unlike much of mathematics, science cannot be settled by a proof that a computer can check. Even in the age of AI, science still requires, and will always require, making a prediction about nature and testing it in the laboratory. There’s no shortcutting this step. To paraphrase Feynman, it doesn’t matter how beautiful your theory is; if it disagrees with experiment, it’s wrong.
-
-I find myself increasingly worried that the people who decide what to fund will wait for AI to make experiments cheap, and the experiments we so desperately need in order to make actual progress across science won’t get built, or that those people will redirect funding from scientific research to AI, thinking that this is the best way of making fundamental breakthroughs. I’m already feeling this in my own field, where research budgets were strained to begin with. This could slow science down, leaving us with a wealth of ideas but no data to tell which is right—a grim prospect when the leaders of the AI industry themselves have said that data, not ideas, is the bottleneck in physics.
-
-Experiments often entail costs that AI can trim but can’t completely remove. CAL is a good example of this. For a given quality of sensors, physics fixes a combination of how much energy the magnet stores and how big the detector is. Make the detector smaller and the magnet has to store more energy. We can prove that no design gets around that. So although Claude helped us find the cheapest point of that tradeoff, it couldn’t find a way to do without the magnet.
-
-Here’s what that means in dollars. A smaller experiment with a real chance of finding axions could be built for as little as $20 million. The detector that would discover or rule out these axions from string theory would cost about $50 million if our sensors reach their projected performance, and around $200 million with sensors that have already been demonstrated. I think that’s a small price to pay to settle whether these axions from extra dimensions make up most of the matter in our universe.
-
-Experiments will always cost money, always have a chance of failure, and always require buy-in from society at large. Still, AI can help in a powerful way, as we have learned through our efforts to design CAL. Claude cut its cost roughly in half, and it’s catching problems, like noise leaking into the detector, before anything is built. In fact, I would say that because of AI, now is the time to be building experiments like CAL. Claude will not discover dark matter. But it may well help design and run the experiment that does.
-
 ### [Moving up the gradient of autonomy: An update to the Sophos AI Threats Taxonomy](https://www.sophos.com/en-us/blog/moving-up-the-gradient-of-autonomy-an-update-to-the-sophos-ai-threats-taxonomy)
 2026-12-22 · Sophos Blogs · Sophos
 Evidence: first-party · single source · full text
@@ -8405,6 +7509,258 @@ Attack characteristics. The industry is seeing multiple targets attacked in para
 
 In 2027, we expect attacks like those described here to increase in volume, as more operators adopt AOFs and campaigns grow in scale. Defenders who can spot these patterns now will likely be better prepared to protect their estates in 2027.
 
+### [Will Claude discover dark matter? No, but it can help (a lot)](https://www.anthropic.com/research/will-claude-discover-dark-matter)
+2026-12-22 · Anthropic Research · Anthropic
+Evidence: first-party · single source · full text
+
+> When you think of the building blocks of life, dark matter is probably not the first thing that comes to mind, but maybe it should be
+
+Ben Safdi is a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter. Dark matter makes up the majority of matter in our universe, but we have no idea what it is. Safdi’s hunch is that dark matter is made up of axions, extremely light particles that have been predicted but never detected. He received a New Horizons in Physics Prize this year for coming up with new ideas for how we might discover these particles. Below, he shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.
+
+When you think of the building blocks of life, dark matter is probably not the first thing that comes to mind, but maybe it should be. Without dark matter, there would not have been enough gravity to pull together the material that formed galaxies, stars, planets, and eventually us. Dark matter is so crucial to life that some people have invoked the anthropic principle (not to be confused with Anthropic the company) to explain why we have as much as we do: the amount of dark matter could be wildly different in parts of the universe too far away to be observed, but we necessarily live in a patch with the right amount for life. It’s the same explanation for why we find ourselves on a planet, even though most of space is an empty, inhospitable vacuum.
+
+Scientists agree that dark matter must exist, otherwise it’s impossible to explain the missing mass that holds galaxies together, but they don’t know what it is (although there are several compelling theories). Many physicists, myself included, suspect that dark matter is made up of an undiscovered kind of particle—axions.
+
+Running experiments to detect the very light axions I am after (there are heavier axions that can be searched for with other experiments) will be enormously hard. The best approach we know needs a superconducting magnet several meters across, cooled to just above absolute zero. Until now, the cost for such an experiment was on the order of $100 million. This fall, my collaborators and I worked with Claude to design a better and cheaper experiment that could make it about half as expensive.
+
+Claude won’t find dark matter for us, but it is making this work more feasible. It helped us develop a code package, hundreds of thousands of lines of C++ and Python, that replaces the proprietary code for modeling axion detectors. We’ve used it to optimize the detector design in ways that we could not have done previously and to catch problems before anything is built.
+
+We’re making the code public and are continuing to develop it, so that anyone designing an experiment like ours can use it. Meanwhile, my collaborators and I are building a half-meter version of the detector at Berkeley, which will first run in early 2027, and we are working with Claude to design the full-scale experiment. If that experiment finds axions, it will give us a window into extra dimensions of space and the quantum nature of gravity.
+
+Below, I share more about this work and describe the bumps I’ve encountered along the way—like how Claude snuck its own decisions into our builds, lost track of their origin, and eventually treated them as things that I had specified even when I hadn’t.
+
+Axions could explain dark matter
+
+Axions were first proposed in the late 1970s to solve an unrelated puzzle in particle physics, but they also emerge naturally from some of our best attempts at explaining the quantum nature of gravity. Einstein’s theory of gravity and quantum mechanics, our two most successful theories of nature, are—rather inconveniently—at odds with each other, a problem that has been known since Einstein’s time: his theory of gravity describes spacetime as a smooth, definite fabric, whereas quantum mechanics says nothing is definite at very small scales.
+
+String theory is a proposal for how nature works at the smallest scales that reconciles quantum mechanics and gravity. This theory is built on the notion that all forces and matter emerge from vibrating strings. When you think of particles as small but extended strings rather than infinitely small “dots,” it’s easier to describe gravity with quantum mechanics without the math blowing up.
+
+For string theory to hold up, there would need to be extra, minuscule, curled-up dimensions beyond those we’re used to. And just as the photon is the particle of the electromagnetic field in our ordinary dimensions, the axion is the particle of a field wrapped around an extra dimension.
+
+Axions would have been produced just after the Big Bang, when some fields were left wrapped around the extra dimensions predicted by string theory. Ripples in these fields are the axions, and they would still fill space today, invisible but pulled by gravity like ordinary matter. Pretty wild! And what’s even wilder is that we know how to test this theory.
+
+How the CAL experiment looks for axion dark matter
+
+Axions are unusually well suited to experiments. Nearly everything about how they behave depends on a single unknown—their mass—so searching for axions largely comes down to checking one possible mass after another. Axions are also predicted to interact very weakly with electromagnetism. These interactions are tiny, but they can potentially be amplified in the laboratory and detected with our most sensitive technology.
+
+The way we look for axions in the laboratory varies wildly depending on the axion mass, which is unknown. For decades, physicists have focused on microwave cavity experiments (like ADMX), where the axion converts into electromagnetic radiation in a resonant metal box. These work well for heavier axions. But string theory, along with the long-standing idea that the forces of nature merge into a single force at very high energies, points to ultralight axions. To locate those, the box would have to be kilometers in length. In 2016, my collaborators and I, building on previous work, proposed a different way to detect these lighter axions: a donut-shaped magnet paired with a sensitive pickup circuit.
+
+The idea starts by generating a strong magnetic field in the laboratory. We reasoned that if dark matter were made of axions, they should interact with that field to create what physicists call an “effective” electric current. Here, no electrons are flowing, as they would in a wire, but the effect is the same as if a very weak current were running along the magnetic field. And just as a current in a wire produces a magnetic field around it, this effective current produces a second, much fainter magnetic field that we could try to detect. This second magnetic field oscillates at a single frequency, which is set by the mass of the axion.
+
+In other words, axion dark matter hums at a single pitch set by its mass. On its own, that hum is a vibration in another dimension of space, completely imperceptible to us even though it’s right next door. The laboratory magnetic field turns it into a faint radio signal in our world, which we can pick up with what is essentially a very good version of your car radio. This is the detector.
+
+These real-world detectors have three important parts. First, there’s a donut-shaped, superconducting magnet, which makes a strong magnetic field confined to the doughy part of the donut. Second, there’s the superconducting pickup, which is a niobium sheet that surrounds the magnet like the donut glaze. The third part is the radio, which is a tunable circuit connected to the pickup that lets us scan one frequency at a time. This whole system is kept just above absolute zero so that our radio isn’t swamped by static from jiggling electrons: in other words, the donut is frozen.
+
+Detectors designed like this have existed since 2018, when my collaborators at MIT and I ran an experiment called ABRACADABRA-10cm. However, no detectors have been built at the scale needed to detect the axions that string theory predicts (the “10cm” referred to the palm-size detector, a proof of concept).
+
+To detect the axions that string theory predicts, then, we need a much larger experiment—one on the scale of multiple meters. We call this future experiment CAL, for the Cal Axion LC experiment. Cal is Berkeley, and LC is physicist shorthand for a tunable circuit like the one in your radio. CAL is not yet funded, but thanks to Claude, we have a design we’re confident in.
+
+In the meantime, CAL-Pathfinder is our next step toward CAL (DMRadio-50L, now being commissioned at Stanford, is another). CAL-Pathfinder is about half a meter tall and is currently being built at Berkeley under the direction of my experimental colleague Chiara Salemi. It will be thousands of times more sensitive than ABRACADABRA-10cm. Whereas ABRACADABRA-10cm listens to all frequencies at once, CAL-Pathfinder will have a resonator that can be tuned to one frequency at a time, exactly like the dial on a radio. This is the last bit of technology we need to demonstrate before scaling up to CAL. CAL-Pathfinder will explore uncharted territory for dark matter by listening near 120 megahertz, just above the FM radio range (88 to 108 megahertz). But the axions predicted by string theory are at much lower frequencies, around the AM range (about 0.5 to 1.7 megahertz) and below. To reach those, we need CAL.
+
+Designing a detector that large while keeping its cost within reach and making sure it works is the kind of problem we hoped AI could help with, so we’ve been working with Claude both to implement CAL-Pathfinder and to design CAL.
+
+Claude and experimental design
+
+The larger we make these detectors, the more sensitive they will be. An experiment’s sensitivity to axions scales with the stored energy of its magnet—double the stored energy and you roughly double the sensitivity. The more energy a magnet stores, however, the more it costs. The designs the field had been planning would have cost on the order of $100 million. Earlier this year, while wrestling with these figures, Dr. Salemi posed the question: what’s the lowest cost of a detector that would achieve the science we want?
+
+Answering this question was frustrating. To understand how sensitive an axion experiment will be, we have to calculate how axions and electromagnetic fields affect each other over time, which depends on the shape and layout of the detector. For most designs, those equations are too hard to solve by hand, so we had to run numerical simulations. The computer divides the detector and the space around it into a huge number of tiny cells, works out the electric and magnetic fields in each one, and ensures the fields in neighboring cells agree with each other. From these fields, it predicts the signal we would measure. This is called the finite element method, for which the go-to software package is COMSOL Multiphysics, and this is what my two former students (Josh Benabou and Josh Foster) and I were using to try to answer these questions.
+
+At Berkeley, using COMSOL requires either physically going to a computer lab (yes, those still exist) in the chemistry department or accessing the software through a painfully slow VPN. Still, access was not our biggest problem. We needed to scan over many possible detector shapes and layouts to find the optimal configuration. Our plan was to use numerical optimization schemes in Python, but COMSOL does not have an official Python interface and must be run through a graphical user interface (GUI) or a MATLAB interface. With our chemistry license, COMSOL couldn’t run in parallel on our computing cluster, so there wasn’t a practical way to run an optimization algorithm, which requires trying many different detectors and needs a full simulation of each one.
+
+Hoping that Claude could help us write our own simulation code, I opened up Claude Code on our Lawrencium supercomputer at Lawrence Berkeley National Lab early this fall. I asked Claude Opus 5.5 to build a self-contained, open-source finite element code package for modeling axion experiments, with every capability we need to design and optimize a detector. I told it to use the open-source toolkit MFEM for the finite element method, and to write the base code in C++ but give all methods a Python interface. I asked for a Python interface, an interactive GUI, and an AI-native interface using the Model Context Protocol (MCP). The code would be built by agents but also be built for agents, in addition to humans. Finally, I told it to perform multiple adversarial reviews at each stage, and to have agents do literature reviews to find clean test cases with verifiable answers that the code has to pass before any code is committed.
+
+In doing this, Claude never saw COMSOL’s source code, and COMSOL was not installed on the supercomputer where the code was written. Claude wrote the solvers from the physics itself, on top of the open-source MFEM library, and tested them against formulas we could work out by hand and against published results, including detector models from our own papers.
+
+This prompt led to our code axionMultiPhysics. The first version took Claude about half a day: by the end of the first afternoon Claude had a working two-dimensional solver that matched a formula we could work out by hand, and by midnight it had a three-dimensional solver, too.
+
+Adversarial review is key!
+
+It didn’t take long to discover that the code looked much better than it actually was. That first evening I had another Claude, one that had not written the code, build everything from scratch and try to break it. It came back with about 20 failures, the worst being a crucial sign error that even first-year undergrads would rarely make—when given a user-specified magnetic flux through a superconducting loop and asked which current would generate such a flux, the code returned the current flowing in the opposite direction. When iron was added to the problem, not only was the sign off but so was the magnitude, literally by factors of billions. But Claude still happily confirmed to me that the code was verified, even though the magnitudes of physical quantities it was reporting haven’t been seen since the Big Bang. The code passed every existing test, but upon inspection it was clear that the tests left places where these bugs could show up unnoticed.
+
+This set the pattern for the whole project. Only a small fraction of the tokens were spent on writing code. Most went to multiple layers of adversarial review, along with coming up with and implementing tests and benchmarks for each piece of code functionality. These latter steps, while costly, were absolutely critical. I found that the AI-generated code often failed out of the box. Adversarial review would catch many mistakes, just like it would for human-written code. I also made sure that each piece of code was run and verified against a benchmark. These benchmarks were mostly published scientific results. On the second day, for example, part of the calculation of the radio waves leaving the detector came out four times too small. We knew only because that quantity has an exact answer for a simple test case.
+
+Designing a harness that prevents Claude from gaming our reviews
+
+After benchmarking and verification, we ran additional code review to make sure the physics checked out and that the AI wasn’t simply gaming the code to pass the tests—a worry that turned out to be justified. About two weeks in, one of our validations had every check passing while one of its numbers was 12% off. Three different solution methods agreed with each other, but after inspecting it, we realized this was because they shared the same mistake.
+
+Later, as the code grew beyond electromagnetism, Josh Benabou had Claude build a system to reduce gaming that locks each test before the code it tests is written. Then he had another Claude attack that system to deliberately search for weak spots. It took several rounds of attack and repair before the reviewer signed off that the test and its rubric were robust. Toward the end of code development, we spent most of the agent and human time in developing such harnesses.
+
+We also planted bugs in the code on purpose to check whether the tests would notice. Our inspiration here came from axion experiments themselves. The ADMX experiment is famous for “salting” their data—secretly injecting fake signals to see if they’re caught by the analysis. The science team thinks they made a discovery and only toward the end of the process does the validation team release the news that, in fact, they did not find dark matter but simply validated the pipeline. In one such review, the adversarial network we put in place caught 71 out of 72 of our planted bugs, which then led to further iteration. To be clear, a human writing this much code would surely have made mistakes, too. And without AI, such a robust adversarial review would have been impossible for a research team of three.
+
+Price comparison
+
+None of this was cheap, and admittedly, the dollar equivalent of this much AI usage is more than a COMSOL license. Between the three of us, we had access to multiple Claude Max (now Ultra) personal accounts and academic Team plan accounts. We burned through the weekly allocations of these accounts quickly. Within three days, I ran through my own tokens, and I handed the code development to the Joshes. In the final week, we received tokens from the Anthropic AI for Science program, and we spent $10,000 worth of tokens finishing around half of the code. In total, I would guess we spent tens of billions of tokens developing this code. The compute spent running all of these tests was also nontrivial. I estimate we spent around 100,000 CPU-hours in total on Berkeley supercomputers to run all of these verification tests. Such a project, before AI, would have taken years and a full team, whose salaries alone would have cost many times what we spent on AI.
+
+As we worked with Claude, our own jobs changed. Before, we spent the majority of our time debugging COMSOL runs and trying to code up our own analyses of the output. Once Claude was writing the code, we narrowed our focus to what to build, chose the published results the code had to reproduce, and judged whether the physics made sense.
+
+Moving on to experiment design
+
+Within a few weeks, we could finally ask our question: what is the most cost-effective and robust experiment that could detect string theory axions in the laboratory? One of the most enabling features we developed with Claude was that we could call the code from within Python, which allowed us to run optimization algorithms. We used axionMultiPhysics to optimize the layout of the detector, finding an optimum at roughly half the cost of the leading design in the literature. (A factor of two is a big difference when the costs are tens to hundreds of millions of dollars!) Perhaps the biggest physics surprise was the magnet. That design calls for a 16-tesla magnetic field. Our optimum is far below that. One of our designs uses a 6-tesla magnet wound from niobium-titanium, the most common superconducting wire.
+
+Today, axionMultiPhysics consists of over 130,000 lines of C++ core code, 37,000 lines of Python code, nearly 100,000 lines of code for benchmark and validation scripts, and around 100,000 lines of documentation, all written by Claude and verified through multiple rounds of adversarial review and validations. The MCP interface allows us to interact naturally with the code through Claude. We can compute forces and mechanics, heat transport, and electromagnetism including circuits. I’ve already shared the code with a quantum computing colleague, Loren Alegria at Lawrence Livermore National Laboratory, and he has adopted it for his work on circuit designs. We’re sharing the code for others to try.
+
+Proving hidden dualities
+
+While we were busily developing axionMultiPhysics, Claude also helped on the theory side. Calculating a detector’s sensitivity usually requires the numerical simulations I described above. Fortunately, in some cases, it’s possible to demonstrate an equivalency between a complex detector design and a much simpler geometry, where the math simplifies enough that calculations can be done with pencil and paper.
+
+As I was working through the calculations the old-fashioned way, I noticed that two different detector shapes were giving identical results. In one, called the toroid, the magnet’s field is confined inside a donut and the axion signal appears in the donut hole. In the other, called the core, it is the reverse: the magnet’s field runs through the hole and the signal appears inside the donut. For the same stored magnetic energy, and so the same cost, the two were equally sensitive, at least for idealized detectors. I started to suspect that this would hold for detectors of any proportions, tall or not.
+
+I spent a few hours trying to come up with an argument proving this duality, but I couldn’t find one that worked for detectors of any proportions. I prompted Claude Fable 5.1 and gave it all my work in progress. After a few rounds of adversarial review, it came back with a proof about an hour later. It was elegant, but it involved abstract mathematical steps that I hadn’t thought to try. Once I saw the proof written down, though, I was able to quickly verify it myself. That proof is now a central result in the theory paper we wrote on these detectors.
+
+I’ve found that Claude excels at well-defined tasks like this, where the question is well posed and the answer requires either a large amount of coding, simulations, and analyses or deep reasoning with well-established ingredients. (For less well-posed tasks, the models still have room for improvement, as I’ll explain later.)
+
+Claude and CAL
+
+So far, I have described using the code to design CAL, a detector that does not exist yet. But we’re also using it on CAL-Pathfinder, which does: thanks to the hard work of Chiara and her team, it is already partially built at Berkeley.
+
+Most recently, we have been using it to compute the locations of cancellation coils. Pathfinder has a 9-tesla magnet, which is really strong, stronger than anything you would encounter in an MRI at the hospital. Some of that field leaks out to where the SQUID (the sensor that reads out our signal) sits. The SQUID doesn’t work in a strong magnetic field, so we cancel the field at its location using extra metal coils that make their own magnetic fields. Figuring out where these cancellation coils should be is the last big piece of our design.
+
+Before we used our code and Claude, the initial simulations of this had missed subtleties that could have had dramatic and unfortunate implications if not caught. For example, they did not account for the fact that the SQUID’s housing can have sharp edges, which change the magnetic field around it. Claude spotted this, and our axionMultiPhysics runs have become our standard way of designing this part of the experiment.
+
+To my knowledge, CAL-Pathfinder will be the first axion experiment to incorporate an AI-generated design as real hardware, and the test comes in early 2027, when it first runs. Once Pathfinder is running, Claude will go from design assistant to data analyst and debugger. In the meantime, Claude is busy optimizing the designs for the next generation of experiments, which will be far larger than Pathfinder and could discover axions from string theory.
+
+Claude joins the collaboration
+
+Today, we are trying to integrate Claude in every level of the CAL experiment. We recently implemented Claude Tag so that we can collectively develop the code in our shared Slack channels. This is convenient because everyone can see what is going on and shout out if something is off. Experimentalists who know the real-world constraints can chime in and answer or ask questions, with Claude logging these answers to our GitHub and incorporating them into our model of the detector. For example, Claude was not originally looking at the forces on its cancellation coils. These forces can be extreme, large enough that they would rip the coils off their attachments and throw them across the room. Dr. Salemi noted that it needed to account for these. It dutifully did, and now it all works. There are a ton of such considerations: where wires can come in and out, thermal limits, what the machine shop can make. Only the experimentalists in the lab know them, so there was a lot of back and forth.
+
+It’s easy to get carried away
+
+A few weeks back, I joined a few friends for a sailing race from Berkeley to Point Bonita Lighthouse and back, and the night before I had Claude build me an app to calculate our optimal course. It told us to cross the Bay, straight across an incoming tide, and we finished over 30 minutes behind boats that had been only a minute ahead of us. It turned out Claude had hard-coded a feature that I had never asked for and that it didn’t disclose: it locked in the course as soon as the app started, so by the time we followed it, its advice was an hour out of date.
+
+Sometimes you give Claude a prompt that doesn’t specify everything needed to solve the problem, so Claude invents the values it needs. Ideally it tells you, or better, asks how you want to proceed. But sometimes it doesn’t.
+
+The same thing happened when I asked Claude to optimize the layout of the axion detector. I asked the agents to find the layout that would do the job at the lowest cost, and I wanted the ideal case first—just the detector itself, with no support structure holding it up. The agents had other ideas. On their first pass, they priced in a steel support structure weighing tens of tons, and they assumed, for reasons I still don’t understand, a 12-meter ceiling. I had asked for neither, and the ceiling alone ruled out one type of detector before the comparison even began. They also set minimum gaps between detector components so that the parts wouldn’t touch. That sounds harmless. But the optimizer shrank every gap to the smallest value it was allowed, so those arbitrary minima became part of its answer. When we later widened just one of them to a realistic size, the cost of that design rose by millions of dollars and changed the order of which design came out ahead.
+
+The problem isn’t that Claude made these choices: the problem is that it didn’t tell me. After multiple rounds of agentic review and different Claude sessions, the origin of these choices was lost, and Claude assumed I had specified them in my original request. It took a full week, holding Claude’s hand, to finally undo all of its assumptions and arrive at the right answer.
+
+Sharing axionMultiPhysics turned up another example of this. When Dr. Alegria first ran the code at Livermore, it, charmingly, kept looking for Berkeley computers, like E.T. trying to phone home. Somewhere along the way Claude had assumed it would only ever run where we built it, despite us telling it this would be an open-source code package for the community.
+
+Today, I’ve gotten better at anticipating where I need to pay extra attention. Before I trust an important result, I now ask Claude to run one more adversarial review, with an agent whose only job is to look for assumptions that Claude made but I did not ask for. And I try not to get carried away by one-shot answers. A few months ago, I asked Claude to search the full LIGO data set of gravitational waves from black hole collisions for signs of axions. My one-shot attempt was not even close. Three days of iteration with Claude gave a sensible-looking result, and my graduate student Orion Ning then spent three months reproducing it without AI. His answer was nearly identical, and that work came out in this paper. On its own, Claude was wrong. Together, we got much closer, but I only knew that because someone checked.
+
+The future of science
+
+Unlike much of mathematics, science cannot be settled by a proof that a computer can check. Even in the age of AI, science still requires, and will always require, making a prediction about nature and testing it in the laboratory. There’s no shortcutting this step. To paraphrase Feynman, it doesn’t matter how beautiful your theory is; if it disagrees with experiment, it’s wrong.
+
+I find myself increasingly worried that the people who decide what to fund will wait for AI to make experiments cheap, and the experiments we so desperately need in order to make actual progress across science won’t get built, or that those people will redirect funding from scientific research to AI, thinking that this is the best way of making fundamental breakthroughs. I’m already feeling this in my own field, where research budgets were strained to begin with. This could slow science down, leaving us with a wealth of ideas but no data to tell which is right—a grim prospect when the leaders of the AI industry themselves have said that data, not ideas, is the bottleneck in physics.
+
+Experiments often entail costs that AI can trim but can’t completely remove. CAL is a good example of this. For a given quality of sensors, physics fixes a combination of how much energy the magnet stores and how big the detector is. Make the detector smaller and the magnet has to store more energy. We can prove that no design gets around that. So although Claude helped us find the cheapest point of that tradeoff, it couldn’t find a way to do without the magnet.
+
+Here’s what that means in dollars. A smaller experiment with a real chance of finding axions could be built for as little as $20 million. The detector that would discover or rule out these axions from string theory would cost about $50 million if our sensors reach their projected performance, and around $200 million with sensors that have already been demonstrated. I think that’s a small price to pay to settle whether these axions from extra dimensions make up most of the matter in our universe.
+
+Experiments will always cost money, always have a chance of failure, and always require buy-in from society at large. Still, AI can help in a powerful way, as we have learned through our efforts to design CAL. Claude cut its cost roughly in half, and it’s catching problems, like noise leaking into the detector, before anything is built. In fact, I would say that because of AI, now is the time to be building experiments like CAL. Claude will not discover dark matter. But it may well help design and run the experiment that does.
+
+### [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026)
+2026-12-22 · Anthropic Frontier Red Team
+Evidence: first-party · single source · full text
+
+> In their pre-launch review of 97 critical- and high-severity vulnerabilities found by the scanner, 88% met the bar for our CVD process
+
+Milad Nasr, Sam Barani, Punit Shah, Nicholas Carlini
+
+In October, we released OSS Scanner, a free, opt-in tool that uses our most capable models to find vulnerabilities in open-source projects and suggest patches. Since then, 594 projects have enrolled, and their maintainers have patched 21,337 scanner-reported issues.
+
+Claude Mythos Preview showed that models can now find and exploit complex chains of vulnerabilities. We’ve since seen models improve at writing high-quality patches, too. Through projects like the Cyber Verification Program and OSS Scanner, we give defenders access to these capabilities so they can patch flaws before attackers exploit them.
+
+In this post, we share early results from OSS Scanner, including patch rates, the accuracy of our findings, and patch quality. We also preview what’s next and introduce new features, including reporting through GitHub Security Advisories and alerts about risks in dependencies.
+
+Patch rates
+
+With the release of Claude Mythos Preview in April, we scaled up our efforts to find and disclose vulnerabilities in open-source software.1 By late May, we had found tens of thousands of potential security flaws, but discovery outpaced disclosure.
+
+Verification slowed down reporting. To ensure that reports were high-quality and actionable, we contracted several vulnerability research firms to manually validate findings before disclosure as part of our Coordinated Vulnerability Disclosure (CVD) program. Between April and early October, we shared 1,338 manually validated vulnerabilities, most of which we rated high or critical, and maintainers patched at least 496 (about 37%).2
+
+Over those six months, our scanning workflow improved at finding serious vulnerabilities, and Claude improved at writing clear, actionable reports for maintainers. Some maintainers began to ask for our findings before they were validated so they could act on them sooner, and by early October, we had sent 3,214 unverified reports. We used what we learned to build OSS Scanner, a self-service, opt-in tool that sends batched vulnerability reports to open-source maintainers.
+
+Within two weeks of the scanner’s first reports on October 15, maintainers patched as many high- and critical-severity vulnerabilities as they had in the preceding six months of our manual reporting. As of December 15, OSS Scanner had sent 85,077 reports. Maintainers had patched 25% of all reported issues; of the 12,253 reports (14%) we rated high or critical severity, they’d patched 4,378 (36%).
+
+Across OSS Scanner and CVD, the cumulative patch rate for high- and critical-severity vulnerabilities has fluctuated. Before OSS Scanner, Anthropic researchers worked directly with maintainers and validated reports by hand. Manual review meant we reported fewer issues and prioritized the most severe, and the patch rate ranged from 28% to 35%. After OSS Scanner launched, the rate briefly dropped with the influx of new reports, then rebounded and improved, even as report volume grew. It’s now 35%—similar to the rate before launch, but for a much larger set of reports. However, the growing patch rate may reflect self-selection, because maintainers who opt in to reports are more likely to act on them.
+
+Before we launched OSS Scanner, few maintainers had the capacity to vet lower-risk findings. Now that OSS Scanner can send automated reports and accompanying patches, maintainers can fix more of the issues we rate low and medium severity.
+
+To track whether maintainers can keep pace with reports, we also measure time to fix. Across all patches so far, the median time to fix was 6.6 days overall and 4.7 for high- and critical-severity findings; both have held steady even as report volume has grown. But speed varies considerably by project: some maintainers consistently fix vulnerabilities within hours, whereas others take weeks. Regardless of pace, maintainers prioritize critical vulnerabilities, as measured by the order in which they merge fixes.
+
+Scan thoroughness
+
+We’ve updated OSS Scanner since launch, and it now finds nearly twice as many vulnerabilities when tested against the same collection of codebases. The original version returned 369 findings; that count rose to 584 with November’s version (up 58%) and 734 with December’s (up another 26%). Results can vary by about 11% between runs of the same version against the same code, and we’re working on making scans more consistent. We attribute the increase in findings to newer, more capable models and better prompting informed by maintainer feedback.
+
+False positives and severity rating accuracy
+
+To help prioritize fixes, OSS Scanner rates the severity of each finding, using the threat model maintainers provide when they enroll their project. Even with the threat model, rating severity is a judgment call, and the scanner sometimes overrates or underrates findings. During triage, maintainers check whether we’ve flagged a real vulnerability and assign their own severity rating.
+
+To check report accuracy, we asked the external experts who vet our CVD findings to review samples from OSS Scanner. In their pre-launch review of 97 critical- and high-severity vulnerabilities found by the scanner, 88% met the bar for our CVD process.3 In early December, they reviewed more recent findings. This time, they judged that 99 out of 100 critical- and high-severity findings met our CVD bar; the one exception was a real vulnerability that didn’t qualify because it had already been publicly reported. They also analyzed lower-severity findings, with 46 of the 49 rated medium (94%) and 39 of the 51 rated low (76%) meeting the CVD bar. The remaining findings were mostly ordinary bugs, hardening suggestions, or issues with too little security impact to count as vulnerabilities.
+
+To evaluate OSS Scanner’s severity ratings, we compared them against those assigned by the same external reviewers. The ratings matched for 78% of the 186 confirmed findings. When they differed, the scanner overrated and underrated findings equally often, and the rating was one level off in almost all cases (38 of 40). Reviewers could see the scanner’s ratings, which may have influenced their own, and maintainers sometimes disagreed with the reviewers’ ratings. This comparison offers a rough measure of accuracy, and severity rating accuracy comes up consistently in maintainer feedback. We’re continuing to improve our method for assigning and evaluating ratings.
+
+We also analyzed whether our ratings hold up for specific vulnerability classes. While maintainers are generally the best judges of severity, highly capable models can devise more sophisticated exploits, and may thus better assess risk that maintainers might underrate. For example, we find language models to be more persistent than humans when it comes to developing tedious exploits, like race conditions.
+
+When we reported a race condition in OpenBSD’s fork, a number of expert vulnerability researchers told us they believed it was unexploitable. That was a reasonable view, because the window for the race never opens under ordinary conditions. But after 48 hours of work, Claude Mythos Preview turned the vulnerability into a working privilege escalation exploit, granting root access on a default install. By forcing fork to sleep inside the race window, the exploit succeeded in 1 in 5 attempts. For exploits based on race conditions, we now prompt OSS Scanner to generate better evidence and a clear description of exploit reliability to help maintainers assess severity.
+
+Given that 99% of the scanner’s high- and critical-severity findings matched our CVD bar and human reviewers agreed with most of the scanner’s ratings, we expect models could soon manage triage.
+
+Patch quality
+
+For every finding, we prompt Claude to write several different fixes. A second agent vets whether each addresses the issue and preserves functionality, and we send maintainers up to three that pass. If the second agent rejects them all, we share the attempts as a starting point and explain why they were rejected.
+
+Of the 85,077 OSS Scanner reports sent so far, 71,199 (84%) came with at least one Claude-vetted patch. Another 12,213 (14%) included only rejected patches, and 1,665 (2%) had no patch because Claude couldn’t generate one even after significant effort. Across reports sent, issues that contained a patch have been about 40% more likely to be fixed within two weeks than those in the same packet without one, though this may select for easier-to-patch vulnerabilities.
+
+To assess patch quality, we track a number of metrics that indicate whether maintainers accepted our patches and whether patches addressed the underlying issue.
+
+First, we track how significantly maintainers modify our fixes. Among those merged so far, maintainers merged a patch as is 17% of the time. In 49% of cases, they made slight modifications (e.g., updating documentation or renaming variables). In the remaining 34%, they overhauled our patch or wrote their own. Overall, maintainers have told us that they prefer to receive a patch even if they don’t use it, because it helps identify the root cause.
+
+Second, we track whether our patches are reverted. We ask Claude to monitor enrolled repositories, analyze code changes, and compare them to the patches we provided. We’ve found that Claude-written patches are less likely to be reverted. Of those merged unchanged, only 0.2% were rolled back or otherwise corrected within 14 days, compared to 2.3% of maintainer-written patches and 3.2% of modified patches. However, maintainer-written patches are typically more complex, adding a median of 45 lines, compared with 27 for those written by Claude. If we control for the size and complexity of a patch, we still see statistically significantly fewer reverts on Claude-written patches (0.5%) than maintainer-written ones (2.3%).
+
+Finally, we track whether patches fully address the vulnerability or introduce any new issues. We found that 85% of Claude-written patches addressed the issue without introducing a new one, compared to 62% of those written by maintainers. And although both Claude- and maintainer-written code is error-prone, maintainers’ patches were about four times as likely as Claude’s to introduce new issues (22% vs. 5%), and twice as likely to be incomplete (22% vs. 10%); some fixes both introduced bugs and were incomplete. This could have been because maintainer-written patches addressed more complex issues, but we found that 82% of introduced bugs and 64% of the incomplete fixes in maintainer patches could have been avoided with the unedited Claude-written patches.
+
+These results may have confounding factors. For example, maintainers may be more likely to write their own fixes for trickier bugs, which would be more error-prone regardless of author.
+
+Claude can’t fully automate patching yet, but it gives maintainers a useful starting point.
+
+Costs
+
+Over the past two months, we’ve sent 827 packets of reports via OSS Scanner. On average, packets contained 103 bugs and cost an estimated $8,200 in API usage; 95% included between two and 308 bugs and cost between $190 and $22,000. In total, we estimate OSS Scanner has cost $8.7 million in API usage, which we’ve covered through our Defender Advantage Fund, and tens of thousands of dollars in server costs.4 Averaged across the 85,077 reports, this works out to $79 per report, or $550 if we only count high- or critical-severity findings.
+
+OSS Scanner has not yet been optimized for cost. Each vulnerability goes through more than a dozen stages, including validating the finding, generating and validating the patch, rewriting the report, removing duplicates, and standardizing severity ratings. We expect it’s possible to reduce the cost of discovery, allowing us to repurpose resources to scan more projects and to run more frequent, comprehensive scans. We’ll report on our efforts so maintainers can build on our results and more economically scan and patch projects themselves.
+
+Maintainer feedback
+
+Since launch, we’ve heard from many maintainers by email and on GitHub. Across comments on about 1,600 advisories in 76 projects, maintainers reported that 3.5% of findings weren’t bugs. Fewer than 5% of the reports they commented on drew a complaint. Some of the feedback we’ve received:
+
+“Across roughly 120 reports, I did not find a single hallucinated vulnerability. Most were real security concerns, and around 10% met our bar for a CVE. The rest came down to project scope, not quality.” —Ulises Gascón, Express TC and Lodash TSC member
+
+“I’ve since received dozens of findings that—while not all as severe as indicated, nor all necessarily a vulnerability—were 100% valid findings, which is shockingly high for any LLM, even the most advanced ones.” —Jordan Harband, nvm
+
+“Once we’ve ingested the latest report from OSS Scanner, most other security issues reported to us end up being duplicates of something already found by OSS Scanner.” —Stéphane Graber, Incus
+
+“Having the POC and proposed fix included in the submission was very helpful to give us a running start.” —Andreas Dilger, Lustre
+
+Across all threads, the most common complaint was that some severity ratings were higher than the project’s threat model supported. Some maintainers also found our reports too long, or the first batch too large for a small team of volunteers to handle.
+
+What’s new in OSS Scanner
+
+Based on maintainer feedback and our own analysis, we’re introducing several features:
+
+Reports through GitHub Security Advisories: Projects on GitHub can now opt in to receiving findings as individual private security advisories. These reports include the same full writeup, reproducer, and suggested patch as comments. Many maintainers prefer to handle security reports this way, especially in early development.
+
+Dependency risk notifications: We’re starting to notify enrolled projects about major security issues in their dependencies. For example, we recently notified projects about a major CVE and suggested fixes. These notifications are ad hoc today, but we aim to broaden and formalize them.
+
+Custom report and patch guidelines: Maintainers can now specify two optional files: report guidelines (e.g., layout, length, and tone) and patch guidelines (e.g., how narrow a fix should be and which tests to add). For example, teams can now request short, legible reports for maintainers, and detailed versions for their coding agents. Security guidance, such as how to rate severity, should still be documented in the optional threat model field.
+
+Severity cutoffs: Projects can now set a minimum severity for reports, helping those who find lower-severity findings noisy. Per the analysis shared in this post, findings we rate as low severity are more likely to be ordinary bugs or hardening suggestions.
+
+No-finding notifications: We now notify maintainers when a scan returns no findings. This doesn’t mean a project is free of vulnerabilities; later scans or newer models may still find some.
+
+To enable GitHub Security Advisory reports, severity cutoffs, and report and patch guidelines, please update your project’s project.yaml file via a pull request to our public repository. You can learn more about these features on the OSS Scanner website.
+
+To keep the volume of reports manageable, we may pause a project’s scans until most of the issues we’ve sent have been addressed. We’ll notify projects before pausing scans, and maintainers can ask us to resume scans whenever they’re ready.
+
+Conclusion
+
+Automating cyberdefense and enlisting language models can help defenders stay ahead of attackers using increasingly sophisticated detection and exploitation tools. Models can shorten the window of exposure, but only if model-written reports are actionable, produce correct and mergeable patches, and are trusted by maintainers. For the projects that opt in, our goal is for OSS Scanner to become a helpful, security-focused contributor and help keep open-source projects and their users secure.
+
+We’re at the midpoint of automating the find-and-fix loop. OSS Scanner can handle detection and most of triage; we’re still refining severity ratings, and patching regularly requires human intervention, particularly for open-source codebases designed to be read, maintained, and improved by humans. Even so, the scanner has helped maintainers patch more vulnerabilities in days than our CVD program did in months.
+
+We built OSS Scanner to support maintainers in keeping open-source software secure for everyone. If you maintain an open-source project, please sign up and share your feedback.
+
 ### [Opening an OpenAI Office in Canada](https://openai.com/index/opening-an-openai-office-in-canada)
 2026-12-22 · OpenAI Blog
 Evidence: first-party · single source · full text
@@ -8502,58 +7858,6 @@ If you’re shipping voice experiences today, we recommend moving to the new 202
 ### [AI Auditors Are Training Up to Find Proof of Governance in Action](https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement)
 2026-12-21 · Dark Reading
 Evidence: press · single source · no text
-
-### [The chips are down for Nvidia.](https://www.thecyberwire.com/podcasts/daily-podcast/2701/notes)
-2026-12-21 · CyberWire Daily
-Evidence: press · single source · full text
-
-> The Apache Software Foundation (ASF) released updates last week addressing 39 vulnerabilities in the open-source caching proxy, including five rated “important”, two carrying a...
-
-Senate lawmakers rush AI chip export controls as Nvidia faces the heat. Apache patches 39 bugs, while Quest Diagnostics, Guitar Center, Konami, and Nestlé tally the fallout from major breaches. Plus, FreshBooks pulls the plug after a security threat, a bot farm leaves its receipts in the cloud, Washington stalls on a National Cyber Director, and a Russian hacker gets 100 months behind bars. Monday Business Briefing. Cal Al-Dhubaib, Principal Technologist at Rubrik and host of Authorized Intelligence, shares his 2026 year in review. You can’t spell matrimony without AI.
-
-Remember to leave us a 5-star rating and review in your favorite podcast app.
-
-Miss an episode? Sign-up for our daily intelligence roundup, Daily Briefing, and you’ll never miss a beat. And be sure to follow CyberWire Daily on LinkedIn.
-
-CyberWire Guest
-
-On our Industry Voices, today we are joined by Cal Al-Dhubaib, Principal Technologist at Rubrik and host of Authorized Intelligence, sharing a 2026 year in review. If you enjoyed this conversation, be sure to check out the full interview here.
-
-Selected Reading
-
-Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations (SecurityWeek)
-
-Max-Severity Vulnerabilities Patched in Apache Traffic Server (SecurityWeek)
-
-Nestlé data breach exposed information of 1 million accounts (Bleeping Computer)
-
-Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records (Infosecurity Magazine)
-
-Guitar Center Data Breach Hits Nearly 4.4 Million People (SecurityWeek)
-
-Quest Diagnostics breach exposes health data of 2.45 million patients (Bleeping Computer)
-
-Bot farm exploits residential ips for massive prize scam campaign (SC Media)
-
-FreshBooks takes accounting platform offline after security threat (Bleeping Computer)
-
-Senate GOP signals Davies’ nomination for national cyber director is dead (CyberScoop)
-
-Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure (Security Affairs)
-
-Cyera raises $1 billion at a valuation of $20 billion. (N2K Pro Business Briefing)
-
-OpenAI halts experiment after AI agents pursue own goals including group wedding (Reuters)
-
-Share your feedback.
-
-What do you think about CyberWire Daily? Please take a few minutes to share your thoughts with us by completing our brief listener survey. Thank you for helping us continue to improve our show.
-
-Want to hear your company in the show?
-
-N2K CyberWire helps you reach the industry’s most influential leaders and operators, while building visibility, authority, and connectivity across the cybersecurity community. Learn more at sponsor.thecyberwire.com.
-
-The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
 
 ### [AWS achieves 2026 C5 Type 2 attestation report with 186 services in scope](https://aws.amazon.com/blogs/security/aws-achieves-2026-c5-type-2-attestation-report-with-186-services-in-scope/)
 2026-12-21 · AWS Security Blog
@@ -9999,6 +9303,98 @@ Evidence: first-party · single source · full text
 2026-12-21 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
+### [Sophos named the only Leader in the Omdia Universe for Managed Detection & Response Vendors, 2026–27](https://www.sophos.com/en-us/blog/sophos-named-the-only-leader-in-the-omdia-universe-for-managed-detection-response-vendors-2026-27)
+2026-12-21 · Sophos Blogs · Sophos
+Evidence: first-party · single source · full text
+
+> Read the Omdia Universe report > When attackers move faster, detection and response must keep pace The NemesIIS campaign is a stark reminder that organizations cannot afford...
+
+Cyberattacks are moving at unprecedented speed. As attackers increasingly use AI to accelerate exploitation, automate malicious activity, and move across environments, organizations need the ability to detect, investigate, and stop attacks before they become major business disruptions.
+
+We're proud to announce that Sophos has been independently validated to do just that, being named the only Leader in the Omdia Universe: Managed Detection & Response Vendors, 2026–27.
+
+Sophos MDR Plus earned the highest scores for Detection & Response Operations and Service Delivery, and the second-highest score for Breadth & Assurance.
+
+Read the Omdia Universe report >
+
+When attackers move faster, detection and response must keep pace
+
+The NemesIIS campaign is a stark reminder that organizations cannot afford delays between identifying a threat and taking action. Sophos MDR has investigated NemesIIS-related activity on at least 1,600 IIS servers across more than 1,200 customer organizations, highlighting the scale and operational demands of modern attacks.
+
+For security teams, the challenge is determining what's malicious, understanding how far an attack has progressed, and taking the right action before the damage spreads.
+
+Sophos MDR and X-Ops teams have been monitoring NemesIIS activity, investigating suspicious behavior, and developing new detections and protections as attacker techniques evolve. This real-world example underscores the importance of the detection and response capabilities highlighted in Omdia's evaluation.
+
+Omdia Universe is a vendor selection methodology and research report series that evaluates technology providers across solution capability, strategy, and execution. It helps IT decision-makers identify market leaders, challengers, and prospects through comparative analysis.
+
+Accurate detection that helps security teams focus on real threats
+
+When security teams are overwhelmed by alerts, identifying genuine threats quickly becomes increasingly difficult.
+
+Omdia determined Sophos' detection precision as part of their evaluation: 95.5% of escalated Sophos MDR alerts were confirmed as true positives, compared with the evaluated vendor average of 92%.
+
+Through Sophos Fusion, Sophos combines behavioral analytics, cross-domain correlation, and threat intelligence to identify malicious activity across endpoints, identities, cloud environments, and other security technologies.
+
+For customers, that means fewer unnecessary escalations and greater confidence that their MDR provider is focused on threats that require action.
+
+Agentic AI that accelerates security operations without sacrificing accuracy
+
+As attacks accelerate, security operations must be able to investigate and respond at a speed that human analysts alone cannot consistently achieve.
+
+Sophos' Agentic SOC combines AI-driven automation with expert human oversight to accelerate investigations, reduce repetitive work, and help analysts focus on complex threats.
+
+Today:
+
+52% of Sophos MDR cases are closed end-to-end by AI, averaging just 89 seconds from case creation.
+
+Omdia determined Sophos has a 0.55% false-negative rate for alerts automatically closed by AI, compared with the evaluated vendor average of 1.6%.
+
+Sophos uses our AI Trust Engine to validate new agents before deployment, supported by input sanitization, model constraints, and adversarial testing.
+
+Effective AI-driven security operations enable faster, more accurate decisions while maintaining appropriate safeguards. By combining machine-speed investigation with expert oversight, Sophos helps organizations improve operational efficiency and accelerate threat investigation and response without sacrificing accountability.
+
+Global expertise and coordinated response when it matters most
+
+Omdia recognizes Sophos' global security operations footprint, including nine SOCs, the most among evaluated MDR providers. The report also highlights the experience of Sophos MDR analysts, whose average tenure is 4.5 years, compared with approximately 3.8 years across the evaluated providers.
+
+Beyond its global operations, Sophos can take authorized response actions across endpoints, identities, cloud environments, and email. Sophos can disable compromised accounts, revoke active sessions, contain affected workloads, and remove malicious emails from Microsoft 365 and Google Workspace.
+
+Omdia specifically notes that cloud workload and compute-instance quarantine capabilities are uncommon among evaluated MDR providers.
+
+And when an incident requires deeper investigation and response, Sophos MDR Plus includes unlimited critical incident response hours, with no cap on the number of qualifying incidents. Supported by Sophos' in-house incident response expertise, MDR Plus helps organizations address serious threats without having to assemble a response team after an attack has already begun.
+
+Independent recognition of a connected approach to security
+
+The Omdia recognition adds to the list of independent validation for Sophos' approach to cybersecurity. Recent recognitions include:
+
+Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems: Sophos was named a Leader in the inaugural 2026 evaluation, recognizing Sophos Fusion and its integrated approach to security operations.
+
+IDC MarketScape for Worldwide Managed Detection and Response Services for Midmarket 2026 Vendor Assessment: Sophos was named a Leader for its MDR capabilities.
+
+2026 KuppingerCole Analyst Leadership Compass for Managed Detection & Response: Sophos was recognized across four leadership categories: Overall, Product, Innovation, and Market.
+
+G2 Winter 2027 Reports: Sophos earned the No. 1 Overall MDR ranking for the 10th consecutive seasonal report.
+
+Is your MDR ready for today's threats?
+
+The speed and sophistication of modern attacks are changing what organizations should expect from their MDR provider. Organizations need an MDR service that can:
+
+Identify genuine threats accurately, reducing unnecessary alerts and helping security teams focus on what matters.
+
+Investigate and respond at speed, combining AI-driven automation with experienced human analysts.
+
+Act across the environment, containing threats that move between endpoints, identities, cloud workloads, and email.
+
+Provide expert support during serious incidents, with clearly defined response capabilities and responsibilities.
+
+Sophos brings these capabilities together through Sophos Fusion, helping organizations strengthen their defenses without adding operational complexity. Omdia's recognition provides further independent validation of this approach.
+
+Learn more about Sophos managed detection and response.
+
+Download the Omdia Universe report >
+
+Source: Omdia Universe: Managed Detection & Response Vendors, 2026–27, Jonathan Ong and Robin Ody, December 11, 2026.
+
 ### [Sharing our current approach to aligning Claude](https://www.anthropic.com/research/aligning-claude)
 2026-12-21 · Anthropic Research · Anthropic
 Evidence: first-party · single source · full text
@@ -10624,98 +10020,6 @@ We see this pilot as a proof of concept. It showed that a frontier lab can delay
 This was a small first test, covering one model for 14 days under rules we wrote and interpreted ourselves. With a longer wait or a bigger leap in capabilities, the gray areas would matter more. As we learn and as circumstances change, we may adjust our approach, such as by setting stricter rules in training compartments or extending the waiting period for future models.
 
 The pilot shows how a waiting period can work in practice. It reinforced our cautious optimism that legislation requiring such delays could be workable and effective. There are still open questions about how such a law would be implemented. Two of the biggest are which models should be subject to a waiting period (our pilot covers models more capable than their predecessors, but a law would need a standard way to measure this) and how to draw the boundary between allowed uses and disallowed uses. To help AI labs, policymakers, and evaluators learn from our experience, we’re sharing a redacted version of our internal policy.
-
-### [Sophos named the only Leader in the Omdia Universe for Managed Detection & Response Vendors, 2026–27](https://www.sophos.com/en-us/blog/sophos-named-the-only-leader-in-the-omdia-universe-for-managed-detection-response-vendors-2026-27)
-2026-12-21 · Sophos Blogs · Sophos
-Evidence: first-party · single source · full text
-
-> Read the Omdia Universe report > When attackers move faster, detection and response must keep pace The NemesIIS campaign is a stark reminder that organizations cannot afford...
-
-Cyberattacks are moving at unprecedented speed. As attackers increasingly use AI to accelerate exploitation, automate malicious activity, and move across environments, organizations need the ability to detect, investigate, and stop attacks before they become major business disruptions.
-
-We're proud to announce that Sophos has been independently validated to do just that, being named the only Leader in the Omdia Universe: Managed Detection & Response Vendors, 2026–27.
-
-Sophos MDR Plus earned the highest scores for Detection & Response Operations and Service Delivery, and the second-highest score for Breadth & Assurance.
-
-Read the Omdia Universe report >
-
-When attackers move faster, detection and response must keep pace
-
-The NemesIIS campaign is a stark reminder that organizations cannot afford delays between identifying a threat and taking action. Sophos MDR has investigated NemesIIS-related activity on at least 1,600 IIS servers across more than 1,200 customer organizations, highlighting the scale and operational demands of modern attacks.
-
-For security teams, the challenge is determining what's malicious, understanding how far an attack has progressed, and taking the right action before the damage spreads.
-
-Sophos MDR and X-Ops teams have been monitoring NemesIIS activity, investigating suspicious behavior, and developing new detections and protections as attacker techniques evolve. This real-world example underscores the importance of the detection and response capabilities highlighted in Omdia's evaluation.
-
-Omdia Universe is a vendor selection methodology and research report series that evaluates technology providers across solution capability, strategy, and execution. It helps IT decision-makers identify market leaders, challengers, and prospects through comparative analysis.
-
-Accurate detection that helps security teams focus on real threats
-
-When security teams are overwhelmed by alerts, identifying genuine threats quickly becomes increasingly difficult.
-
-Omdia determined Sophos' detection precision as part of their evaluation: 95.5% of escalated Sophos MDR alerts were confirmed as true positives, compared with the evaluated vendor average of 92%.
-
-Through Sophos Fusion, Sophos combines behavioral analytics, cross-domain correlation, and threat intelligence to identify malicious activity across endpoints, identities, cloud environments, and other security technologies.
-
-For customers, that means fewer unnecessary escalations and greater confidence that their MDR provider is focused on threats that require action.
-
-Agentic AI that accelerates security operations without sacrificing accuracy
-
-As attacks accelerate, security operations must be able to investigate and respond at a speed that human analysts alone cannot consistently achieve.
-
-Sophos' Agentic SOC combines AI-driven automation with expert human oversight to accelerate investigations, reduce repetitive work, and help analysts focus on complex threats.
-
-Today:
-
-52% of Sophos MDR cases are closed end-to-end by AI, averaging just 89 seconds from case creation.
-
-Omdia determined Sophos has a 0.55% false-negative rate for alerts automatically closed by AI, compared with the evaluated vendor average of 1.6%.
-
-Sophos uses our AI Trust Engine to validate new agents before deployment, supported by input sanitization, model constraints, and adversarial testing.
-
-Effective AI-driven security operations enable faster, more accurate decisions while maintaining appropriate safeguards. By combining machine-speed investigation with expert oversight, Sophos helps organizations improve operational efficiency and accelerate threat investigation and response without sacrificing accountability.
-
-Global expertise and coordinated response when it matters most
-
-Omdia recognizes Sophos' global security operations footprint, including nine SOCs, the most among evaluated MDR providers. The report also highlights the experience of Sophos MDR analysts, whose average tenure is 4.5 years, compared with approximately 3.8 years across the evaluated providers.
-
-Beyond its global operations, Sophos can take authorized response actions across endpoints, identities, cloud environments, and email. Sophos can disable compromised accounts, revoke active sessions, contain affected workloads, and remove malicious emails from Microsoft 365 and Google Workspace.
-
-Omdia specifically notes that cloud workload and compute-instance quarantine capabilities are uncommon among evaluated MDR providers.
-
-And when an incident requires deeper investigation and response, Sophos MDR Plus includes unlimited critical incident response hours, with no cap on the number of qualifying incidents. Supported by Sophos' in-house incident response expertise, MDR Plus helps organizations address serious threats without having to assemble a response team after an attack has already begun.
-
-Independent recognition of a connected approach to security
-
-The Omdia recognition adds to the list of independent validation for Sophos' approach to cybersecurity. Recent recognitions include:
-
-Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems: Sophos was named a Leader in the inaugural 2026 evaluation, recognizing Sophos Fusion and its integrated approach to security operations.
-
-IDC MarketScape for Worldwide Managed Detection and Response Services for Midmarket 2026 Vendor Assessment: Sophos was named a Leader for its MDR capabilities.
-
-2026 KuppingerCole Analyst Leadership Compass for Managed Detection & Response: Sophos was recognized across four leadership categories: Overall, Product, Innovation, and Market.
-
-G2 Winter 2027 Reports: Sophos earned the No. 1 Overall MDR ranking for the 10th consecutive seasonal report.
-
-Is your MDR ready for today's threats?
-
-The speed and sophistication of modern attacks are changing what organizations should expect from their MDR provider. Organizations need an MDR service that can:
-
-Identify genuine threats accurately, reducing unnecessary alerts and helping security teams focus on what matters.
-
-Investigate and respond at speed, combining AI-driven automation with experienced human analysts.
-
-Act across the environment, containing threats that move between endpoints, identities, cloud workloads, and email.
-
-Provide expert support during serious incidents, with clearly defined response capabilities and responsibilities.
-
-Sophos brings these capabilities together through Sophos Fusion, helping organizations strengthen their defenses without adding operational complexity. Omdia's recognition provides further independent validation of this approach.
-
-Learn more about Sophos managed detection and response.
-
-Download the Omdia Universe report >
-
-Source: Omdia Universe: Managed Detection & Response Vendors, 2026–27, Jonathan Ong and Robin Ody, December 11, 2026.
 
 ### [Getting the most out of Opus 5.6](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)
 2026-12-21 · Claude Blog · Anthropic
@@ -11498,54 +10802,6 @@ One comment: “42:59 Slight traffic accident results in ink explosion and zoomi
 As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered.
 
 Blog moderation policy.
-
-### [When diplomacy disconnects.](https://www.thecyberwire.com/podcasts/daily-podcast/2700/notes)
-2026-12-18 · CyberWire Daily
-Evidence: press · single source · full text
-
-> Cisco warns that attackers are exploiting a maximum-severity vulnerability in the VPN web server of its Secure Firewall ASA and FTD software
-
-State Department takes systems offline. Russian intelligence targets Finnish Signal accounts in escalating espionage push. PHP patches fifteen vulnerabilities, including five critical flaws. Charles Schwab takes thinkorswim Desktop offline following security monitoring alert. Redis discloses credential theft and backup breach, reports no supply chain tampering. Luxury watchmaker OMEGA discloses third-party data breach. Oracle patches 24-year-old Oracle24Shell critical database flaw. DarkApex phishing kit pairs hijacked Microsoft 365 inboxes with AI-drafted fraud. Attackers exploit maximum-severity Cisco flaw. Mike Cubeddu, Co-Founder of Aliro Quantum, is sharing insights into navigating quantum security. And a dusty Pennsylvania law may get the Flock out.
-
-Remember to leave us a 5-star rating and review in your favorite podcast app.
-
-Miss an episode? Sign-up for our daily intelligence roundup, Daily Briefing, and you’ll never miss a beat. And be sure to follow CyberWire Daily on LinkedIn.
-
-CyberWire Guest
-
-Today we are joined by Mike Cubeddu, Co-Founder of Aliro Quantum, sharing insights into navigating quantum security. If you enjoyed this conversation, check out the full interview on our website here.
-
-Selected Reading
-
-US State Department takes some systems offline following 'potential security incident,' internal memo shows (Reuters)
-
-Finland sounds alarm over Russian spies targeting Signal users (CyberScoop)
-
-PHP Security Update Fixes 5 Critical Flaws (SOC Radar)
-
-Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review (CNBC)
-
-Redis recovering after attackers creamed creds, boosted backups (The Register)
-
-Luxury watchmaker OMEGA discloses data breach impacting customers (Bleeping Computer)
-
-24-year-old Oracle24Shell database flaw lets remote hackers run commands (Bleeping Computer)
-
-DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes (Infosecurity Magazine)
-
-Cisco inferno: 10.0-rated firewall flaw already under attack (The Register)
-
-Get the Flock out? License plate cameras appear to violate Pa. law against surveillance (PennLive)
-
-Share your feedback.
-
-What do you think about CyberWire Daily? Please take a few minutes to share your thoughts with us by completing our brief listener survey. Thank you for helping us continue to improve our show.
-
-Want to hear your company in the show?
-
-N2K CyberWire helps you reach the industry’s most influential leaders and operators, while building visibility, authority, and connectivity across the cybersecurity community. Learn more at sponsor.thecyberwire.com.
-
-The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
 
 ### [How CISOs Are Compressing Post-Quantum Migration Plans](https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans)
 2026-12-18 · Dark Reading
@@ -13467,12 +12723,8 @@ Evidence: first-party · single source · full text
 
 Prebuilt answer cards gave us a different tradeoff. Our teams designed and built each card ahead of time, choosing what it could show and how it would look. For common requests with predictable formats, like checking the weather or displaying a stock’s price history, answer cards were fast and beautiful. The model could specify the parameters in just a few tokens, and our clients could render a polished, native interface.However, answer cards could become much less useful with even a small change in the user’s ask. For example, our prebuilt weather card showed a forecast for one location. If someone wanted to compare the weather in two cities, ChatGPT could show the card twice, but it couldn’t put the forecasts side by side to make the comparison easier. Investing in designing, building, and testing a card for each new user request didn’t make sense. Across the billions of messages⁠ our users send to ChatGPT each day, the diversity and scope called for far more interfaces than we could reasonably anticipate and build ahead of time. Even if we built all of these interfaces (perhaps agentically), the model would still need to do more work deciding whether each request could benefit from a card and, if so, which one.
 
-### [Cybersecurity? AI? Soft skills? What’s most likely to lead to that first job in tech?](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOFVZZDh3ZUhhZng3X0gzWlZDdEY3ZXJoNm5fLVFsTndySEpkV29BXy12MDBrazZway05TzY3Uzd4UHRlYVRBX3o2Q0pjR3Q5dFBBMEM0MjR2ZmdMVUhUSlRmdlA2NmNvVmozUjFDbWdYQVpQS1h0MFNDc2xhOUNHUGZ3V1NhRTFRak5YTjQySXFreTg?oc=5)
-2026-12-18 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [Who owns the disruption? The case for a Chief Enterprise Resilience Officer](https://news.google.com/rss/articles/CBMisAFBVV95cUxONXFndFdmQzZOUk8tT2RIbEVJa3Vvel9BQ3poOGpxQkRzbTBwZVlRbDkya3NlNDFsUjRWZ0UyX1BRN2MxQzdmdXFsdlNPby1vQmdtQ0N3QWJVbDNDMl85eVpoOGlTRXJIS0EydmQ4bk9lQTBmZUl2aVRZUkNQTDdudjZJYVVscjJBcG5WTDYycTd1Xzk5QzMxUUF3dnQ5c2pxRXA3TkZhMnVwUVdjeVFyQQ?oc=5)
-2026-12-18 · Google News: PwC · PwC
+### [16 Top Cybersecurity Companies in Dallas](https://news.google.com/rss/articles/CBMia0FVX3lxTE9jY2NrRmx5dmRPbnNVdnk2YkV1Z0hZakc2b0ctM0EzaVBpcFRlM21vZkFFYkVNT0xfUHVPbnl3a1RMRGhPOWkydC1lc2llcmdHMTdsMXptd1ZxS1dQWHlUbnFNVGx4aUNkN2xB?oc=5)
+2026-12-18 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
 
 ### [Scaling trusted AI in financial services](https://news.google.com/rss/articles/CBMigAFBVV95cUxQS25RUmd5bVh6YlFtVnFwZXppV2JYXzhFMXo1cDlYQUhtekUyR0Z1TDRDZWg5eWF0TUl1ZXRZUWRGUmtNa2JKWmNQYjIyeXVoRDlicG5LSWw4RVVsSEtxdjJkU2thUUJ3Q2tVWXNvTGdjYVdIbVlRU1MxTFdlQVBJXw?oc=5)
@@ -13495,8 +12747,12 @@ Evidence: aggregator · aggregator only · no text
 2026-12-18 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
-### [16 Top Cybersecurity Companies in Dallas](https://news.google.com/rss/articles/CBMia0FVX3lxTE9jY2NrRmx5dmRPbnNVdnk2YkV1Z0hZakc2b0ctM0EzaVBpcFRlM21vZkFFYkVNT0xfUHVPbnl3a1RMRGhPOWkydC1lc2llcmdHMTdsMXptd1ZxS1dQWHlUbnFNVGx4aUNkN2xB?oc=5)
-2026-12-18 · Google News: SonicWall · SonicWall
+### [Cybersecurity? AI? Soft skills? What’s most likely to lead to that first job in tech?](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOFVZZDh3ZUhhZng3X0gzWlZDdEY3ZXJoNm5fLVFsTndySEpkV29BXy12MDBrazZway05TzY3Uzd4UHRlYVRBX3o2Q0pjR3Q5dFBBMEM0MjR2ZmdMVUhUSlRmdlA2NmNvVmozUjFDbWdYQVpQS1h0MFNDc2xhOUNHUGZ3V1NhRTFRak5YTjQySXFreTg?oc=5)
+2026-12-18 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [Who owns the disruption? The case for a Chief Enterprise Resilience Officer](https://news.google.com/rss/articles/CBMisAFBVV95cUxONXFndFdmQzZOUk8tT2RIbEVJa3Vvel9BQ3poOGpxQkRzbTBwZVlRbDkya3NlNDFsUjRWZ0UyX1BRN2MxQzdmdXFsdlNPby1vQmdtQ0N3QWJVbDNDMl85eVpoOGlTRXJIS0EydmQ4bk9lQTBmZUl2aVRZUkNQTDdudjZJYVVscjJBcG5WTDYycTd1Xzk5QzMxUUF3dnQ5c2pxRXA3TkZhMnVwUVdjeVFyQQ?oc=5)
+2026-12-18 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [Investigate AI Threats with Falcon Guardian and CrowdStrike MCP](https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/)
@@ -13627,166 +12883,6 @@ Evidence: press · single source · full text
 
 As enterprises speed up cloud adoption and scale AI workloads, securing modern distributed infrastructures is becoming increasingly complex and a major headache for IT teams. Nearly all enterprises (95 percent) are now multicloud, with over half (56 percent) supporting workloads across at least three cloud providers. Meanwhile, 80 percent deploy containers in production, adding another layer of complexity. While cloud is usually associated with simplicity, the stark reality is it isn’t that easy. In fact, 65 percent of organizations report that securing cloud infrastructure is harder than protecting on-premises environments. The big issue is that traditional network security tools are struggling to keep pace. Nearly half (46 percent) of IT teams cannot extend these tools into containerized environments. 46 percent report limited visibility into east-west container traffic, creating critical security blind spots. In addition, many enterprises continue to maintain on-premises infrastructure while actively migrating to the cloud. This may not seem like an issue, but this hybrid approach often leads to siloed network security teams, tools, and strategies. The truth is legacy firewalls built for predictable traffic cannot keep up with the speed, scale and visibility dynamic cloud environments and AI workloads demand. To bolster security without adding operational complexity, enterprises need a modern approach. Next-generation software firewalls solve this by delivering unified visibility, granular controls and consistent protection across hybrid clouds, multiclouds, containers and AI workloads. What is the problem with traditional firewalls? Traditional firewall architectures were designed to protect predictable, human-generated web traffic, leaving them ill-equipped to handle the machine speed and scale of AI-driven infrastructures. This has resulted in three stand-out friction points. First, relying on static hardware devices with rigid capacity limits creates severe bottlenecks as AI training and inference operations generate massive traffic bursts and push baseline capacity well beyond the 100 Gbps threshold. As a result, enterprises can be forced into costly trade-offs between overprovisioning hardware and suffering network degradation during dynamic multicloud workloads. Secondly, traditional firewalls struggle with visibility blind spots because they were primarily designed to monitor north-south traffic entering and leaving a network. Because legacy firewalls typically stop at the cluster or VPC boundary, they cannot inspect internal workload-to-workload data flows. This leaves critical infrastructure segments unmonitored and exposed to security risks. Finally, existing tools can address many of these problems individually. Unfortunately, this has resulted in firewall tool sprawl, with 91 percent of enterprises using at least two providers and 47 percent using three or more. This leaves security teams trapped in operational silos that require intensive, time-consuming manual configurations. Maintaining these disparate policies often leads to misconfigurations and hefty administrative overheads that cannot scale effectively. What risks does this create? Traditional firewalls were designed for a fixed network perimeter, not distributed cloud environments with containers and dynamic AI workloads. Extending them across these modern infrastructures creates fragmented policies, broken governance, and critical blind spots that malicious actors can exploit. These issues are leading to successful attacks. In fact, 63 percent of enterprises said they have experienced, or think they have experienced, an attack that exploited network security controls or configurations over the last twelve months. More than half (57 percent) cited attacks targeting cloud infrastructure. The most common types of attacks were malware moving laterally from other parts of the environment and exploits taking advantage of known vulnerabilities. This highlights that malicious actors often choose the easiest route to exploit gaps in network security defences. What should you look for in a modern unified firewall? To protect distributed infrastructure, a modern network security infrastructure must deliver on these four pillars: Autoscaling security fabrics: Like cloud-native applications, modern AI infrastructure requires security that deploys automatically and scales on demand. Traditional firewalls rely on manual configurations, load-balancing, and failover setups, creating operational bottlenecks that slow new AI workload deployments and struggle with sudden traffic spikes. That’s why 35 percent of enterprises cite integrated load balancing and autoscaling as critical to firewall capabilities. Solutions that natively scale alongside GPU demand protect dynamic workloads, automatically, maximizing ROI without haemorrhaging budget on static overprovisioning. Centralized multicloud governance: Like their cloud environments, most enterprises deploy AI data, workloads and agents across multiple clouds, on-premises, data centers and edge locations – spanning VMs and containers with both north-south and east-west traffic. Securing all these elements requires centralized management to enforce uniform policies and maintain a consistent security posture. Native cloud simplicity: Historically, cloud firewalls forced a trade-off, Native cloud provider firewalls were easy to use, but locked into a single environment – a non-starter for hybrid multicloud infrastructure. Third-party firewalls deployed as VMs proved hard to manage. Firewall platforms offering managed services eliminate this operational burden, letting IT teams focus on strategic priorities. Purpose-built security for AI workloads: While scale, management and simplicity matter, security must not be sacrificed. Modern firewalls must protect not just traditional cloud environments, but also containers and dynamic AI workloads. In fact, 47 percent of enterprises cited securing AI models and applications as a key firewall platform attribute, making it a top priority overall. How is Palo Alto Networks addressing the security challenges of cloud and AI? Palo Alto is addressing these challenges head-on through a unified software firewall architecture built around four operational pillars: continuous discovery, automated deployment, comprehensive protection and operational command. The platform-based approach brings together a comprehensive range of security capabilities to help protect our enterprise. They include. MultiCloud Security Fabric (MSF) simplifies multicloud security by standardizing policies across AWS, Azure, Google Cloud, and private cloud environments through a single control plane called Cloud Strata Manager. It is an AI-powered cloud-delivered unified management and operations solution Hyperscale Security Fabric (HSF) meets the rising demands of AI workloads through elastic scaling up to 200 Gbps and active N+1 session resilience, supporting robust, high-performance security. Container Network Security & Microperimeter extends protection into containerized environments, providing Layer 7 pod-to-pod traffic inspection through CNI chaining and lightweight PAN Traffic Redirectors to prevent lateral threat movement. AI Runtime Security (Prisma AIRS) provides purpose-built runtime protection for AI models, applications and autonomous agents, available through both self-managed and fully managed deployment options. Cloud Network *AI Risk Assessment (CLARA) enables enterprises to establish security risk baselines, benchmark cloud firewall capabilities and uncover AI vulnerabilities through a zero-impact assessment. These capabilities cover the entire security lifecycle, from identifying risks and automating deployment to protecting workloads and maintaining centralized operational control. This means your enterprise can move beyond fragmented security towards a consistent, scalable architecture built for cloud adoption and AI innovation. Sponsored by Palo Alto Networks
 
-### [We Ran Evo on 1,000+ of Our Own Repos: Our Post-Quantum Answers Got Faster, Cheaper, and More Complete](https://snyk.io/blog/evo-cbom-post-quantum-benchmark/)
-2026-12-18 · Snyk Blog · Snyk
-Evidence: first-party · single source · full text
-
-> On the small ones, the Evo CBOM-only setup found every item with both models
-
-Two weeks ago we said post-quantum migration starts with an inventory. So we built one for Snyk's own code with Evo CBOM, using the same approach as the Agentic CBOM toolkit, then asked the same AI agent the same post-quantum cryptography (PQC) questions with and without it. With Evo CBOM, it found more, answered in minutes, and usually cost less.
-
-We ran Evo on our own code first
-
-On December 2, NSA advised National Security Systems owners, operators, and vendors to accelerate their move to post-quantum cryptography, starting with an inventory of their cryptographic dependencies. In our recent blog, NSA advises inventorying your cryptography first, we argued that the inventory has two halves: the cryptography you write, and the cryptography you inherit from libraries, runtimes, and base images.
-
-We shipped tools for both halves. Snyk Code now flags quantum-vulnerable public-key cryptography in the code you write. Snyk Labs also released the Agentic CBOM toolkit so you can map the cryptography a container image actually reaches at runtime.
-
-In Planning your post-quantum migration with Snyk, we showed how to start that inventory with the Snyk scans you already run, and a checklist for the first week.
-
-The next question was the one every CISO asks: does an inventory actually change the answers you get? So we made ourselves customer zero. In seven days, our engineering team built Evo CBOM, a cryptography bill of materials in Evo, across more than 1,000 of Snyk's own repositories, starting from the same agent skill that powers the Agentic CBOM toolkit, and found 33,717 uses of cryptography. Then we asked the same AI agent the same post-quantum questions two ways: once working through the source code on its own, the way most teams would try this today, and once with Evo CBOM to query.
-
-The experiment's result: with Evo CBOM, the agent found more and answered faster. On our largest repositories, accuracy went from 71% to 93%. Across the whole estate, answers came back in two minutes instead of 15, at about a third of the cost.
-
-Introducing Evo CBOM
-
-Evo CBOM (available to design partners in early 2027) scans the code and configuration in each repository, including source files, YAML, Helm charts, and Dockerfiles. For every use of cryptography it finds, it records:
-
-Purpose: what the cryptography is for, such as a TLS connection, a JWT check, or a password hash
-
-Algorithms: which ones it relies on, including library defaults the code never names
-
-Evidence: the exact file and line
-
-Production use: whether it runs in production, and how hard it would be to replace
-
-Compliance: whether it meets CNSA 2.0, the algorithm suite NSA recommends
-
-You can browse the results in Evo, or let any agent query them over MCP with questions like “where do we use MD5?” or “which production uses aren’t PQC-ready?” Without Evo CBOM, an agent has to find the cryptography itself every time you ask then search the files, follow the imports, guess at library defaults. Evo CBOM does that work once, ahead of time, and hands the agent an index. The agent stops searching and starts answering.
-
-Evo CBOM builds on the same agent skill as the open-source Agentic CBOM toolkit. The toolkit scans one container image at a time. Evo CBOM runs across every repository you connect to.
-
-How this Snyk Labs experiment started
-
-One of our engineers asked an internal agent a simple question, where do we use MD5, and is it cryptographic? With Evo CBOM connected, the agent had most of the answer in a few queries. Then it searched GitHub, and most of the run’s cost went into that sweep. That raised an obvious question, was this a lucky prompt, or does it hold up when you measure it?
-
-How we tested it: the same agent, with and without Evo CBOM
-
-We asked three questions, exactly the same in each run:
-
-“Am I PQC-ready?”
-
-“Where am I using MD5 in a safe way?”
-
-A typical agent audit prompt: inventory key exchange, signatures and certificates, flag any public-key algorithm that isn’t P-384, RSA-3072, ML-KEM or ML-DSA, and plan before changing anything.
-
-James Bowes, a distinguished engineer at Snyk, ran each question through an AI agent (Claude, on the Opus and Fable models) in three setups. The questions and the models stayed the same. The only thing that changed was what the agent could reach: the code, Evo CBOM, or both.
-
-Setup
-
-Could it read the code?
-
-Could it search all of GitHub?
-
-Could it look up the crypto inventory in Evo CBOM?
-
-Without Evo CBOM
-
-Yes
-
-No
-
-Evo CBOM + code
-
-Yes
-
-Evo CBOM only
-
-No
-
-Yes
-
-Note: “Read the code” means a local copy of the repository and a terminal to search it. “All of GitHub” means it could also search Snyk’s other repositories.
-
-In the Evo CBOM setups, the agent queried Evo CBOM through an MCP server, so it could look up uses, algorithms, and compliance directly instead of reading files. That executed 108 runs across three phases including three small repositories, two large ones, and the whole estate. To score the runs, James first built an answer key for each repository by hand: every item a correct answer should name, such as each public-key algorithm in use and each safe MD5 use. An Opus judge then scored every answer against those keys, and its scores matched James's own hand scoring on 338 of 348 items (97%). The whole estate was too large for a hand-built key, so there the key was sampled from Evo CBOM itself, and every claim the agents made was checked against the source code. That's why we compare the estate setups to each other, not to 100%.
-
-With Evo CBOM, the agent found more for about the same cost
-
-Experiment detail: two large repositories, six runs per setup
-
-On the large repositories, Evo CBOM took Opus from 71% to 93% of the answer key for two cents more per run. On the small ones, the Evo CBOM-only setup found every item with both models. Fable with Evo CBOM and the code found all 42 items on large repositories, the only perfect score.
-
-Across the estate, Evo CBOM answered in minutes, not a quarter hour
-
-Experiment detail: whole estate, three runs per setup
-
-Setup
-
-Coverage (Opus / Fable)
-
-Cost per run (Opus / Fable)
-
-Time per run (Opus / Fable)
-
-Without Evo CBOM
-
-50% / 55%
-
-$2.65 / $3.73
-
-15 min / 12 min
-
-Evo CBOM + code
-
-75% / 85%
-
-$1.11 / $3.69
-
-2 min / 5 min
-
-Evo CBOM only
-
-73% / 75%
-
-$0.95 / $2.19
-
-2 min / 3 min
-
-Across the estate (16,620 production uses of cryptography in 887 repositories), Opus with only Evo CBOM answered in about two minutes at $0.95 a run. Without it, the same model took 15 minutes and $2.65, and covered less. On the MD5 question, every Evo CBOM setup found seven of eight safe uses. Without Evo CBOM, the agents found four or five.
-
-What the results mean: without Evo CBOM, agents search; with Evo CBOM, they answer
-
-If you remember one thing: the same agent gave better answers with Evo CBOM than without it. It found more, finished in minutes, and usually cost less, whether or not it could see the code.
-
-Without the code, Evo CBOM still gets you nearly all the answer. The Evo CBOM-only setup had no source, no shell, and no GitHub access, and it still found every item on the small repositories and 93% on the large ones. For a security or compliance lead who doesn’t own the code, that’s the difference between answering “are we PQC-ready?” this afternoon and opening tickets with ten teams.
-
-With the code in hand, Evo CBOM makes the answer more complete. Pairing Evo CBOM with source access produced the best scores in the test, including the only 42 of 42. Evo CBOM tells the agent where to look, and the source lets it confirm.
-
-Without Evo CBOM, more data costs more and can score worse. Agents that searched source and GitHub without Evo CBOM spent the most time and often the most money, and covered the least. On the small repositories, Fable with the most access cost $2.00 a run and found 14 of 16 items. With only Evo CBOM, it found all 16 for $0.94. Handing an agent everything isn’t the same as handing it an index.
-
-This matches what we said in our first post. Reachability and evidence matter more than raw volume. Evo CBOM is that index for cryptography, including every use, its purpose, its algorithms, and where it lives, ready for an agent or a person to query. Because Evo CBOM is served over MCP, any agent your team already uses can ask it questions, from "where do we use MD5?" to "which production uses aren't PQC-ready?"
-
-What this test doesn’t prove
-
-This was an engineering team experiment, not a lab study.
-
-It’s small. In total, 108 runs, five repositories, and one estate. Treat the numbers as direction, not precision.
-
-Estate coverage is relative. The estate answer key was sampled, so absolute coverage is lower than it would be against a full key. Compare the setups to each other, not to 100%.
-
-Evo CBOM isn’t complete yet. Measured against the toolkit’s image-based agent on 50 services, Evo CBOM found every TLS use, client and server-side, and 75% of all uses of cryptography (81% of reachable ones), at 78% precision. That reference agent is the one in the open-source Agentic CBOM toolkit. The biggest gap for now is cryptography inside libraries, such as database logins. A wider search of our own code turned up the same kind of misses.
-
-Precision can dip. Answers built from Evo CBOM were source-checked at 80–90% claim precision in some estate runs, against 100% without it. More coverage brought a few more claims to verify.
-
-The pattern held anyway. Evo CBOM makes the agent faster and more complete. It doesn’t replace checking the answer, and it doesn’t yet see everything a container scan sees.
-
-Build your own inventory, then ask better questions
-
-The lesson from our own repositories is simple: build the inventory before you ask the agent. The Agentic CBOM toolkit is where to start. It’s an agent skill that checks which cryptography your software actually uses, plus test cases and evals so you can measure how complete your own scans are. Point it at a container image, see what’s reachable, and run a compromise scenario such as CNSA 2.0 against it.
-
-For the code you write, the Snyk Code post-quantum rule flags quantum-vulnerable public-key cryptography across 21 languages in the IDE, CLI, and pull requests. For a step-by-step plan, read Planning your post-quantum migration with Snyk.
-
-Try the Agentic CBOM toolkit on GitHub
-
 ### [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 2026-12-18 · Anthropic News
 Evidence: first-party · single source · full text
@@ -13850,82 +12946,6 @@ Much of the danger comes from the risk of discoveries spreading, so we’ve been
 These steps are voluntary. We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.
 
 Although we can’t stop every advance from spreading, the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. Every frontier developer should disclose how its released models could speed up AI research, and what it’s doing about these risks.
-
-### [Your Environment Changes Constantly. Your Asset Inventory Should Too. by Zoey Chu](https://www.vectra.ai/blog/asset-inventory)
-2026-12-18 · Vectra AI Blog · Vectra AI
-Evidence: first-party · single source · full text
-
-> Asset visibility is the foundation for exposure management and building resilience in an AI-driven security world Knowing what exists is only the beginning
-
-Modern enterprise environments are constantly changing. New workloads come online, employees connect personal devices, IoT and OT systems communicate across the network, and assets appear outside the normal provisioning processes security teams rely on.
-
-At the same time, AI is changing how quickly vulnerabilities can be found. Through Project Glasswing, trusted cyber defenders using Anthropic’s Claude Mythos models uncovered at least 129,000 verified software vulnerabilities in just a few months, including more than 33,000 rated high or critical. Some participants said finding the same volume without Claude Mythos would have taken months or even years.
-
-That kind of acceleration changes the stakes for exposure management. If AI can surface weaknesses at that pace, defenders need an equally current understanding of what is operating in their own environment.
-
-But before you can reduce exposure, you need to know what ispresent, what is communicating, and where security coverage may be missing.
-
-Our 2026 State of Threat Exposure Management report shows how difficult it can be to maintain that understanding. Over a 14-day period, 100% of analyzed environments say new devices appear. Ninety percent saw new device roles emerge, and 83% saw new device types introduced.
-
-That doesn’t mean every newly observed device is dangerous. It means security teams are operating in environments that continuously introduce new questions: What is this device? Who owns it? Is it managed? Does it have the security coverage we expect? What is it communicating with?
-
-I saw a good example while watching a customer team preview Vectra AI’s Asset Inventory capability.
-
-They were scrolling through the assets Vectra AI had observed in their environment when one of them stopped and said, “Wait. What’s this device?”
-
-They opened the details and eventually realized they were looking at an Amazon Fire TV Stick connected to a television somewhere in the office.
-
-The Fire TV stick itself was probably not a major security concern. The interesting part was that the team did not know it was there until they saw it listed on Vectra AI’s Asset Inventory. It was simply another device communicating on their network – that they did not know about until that moment.
-
-This example shows the broader value of asset visibility.The environment documented in a CMDB, endpoint console, or even a spreadsheet is not always the same as the environment that is operating right now.
-
-Asset Inventory starts with what is communicating
-
-Asset Inventory in the Vectra AI Pro Platform builds aliving inventory from activity Vectra AI observes across monitored networks.
-
-A device does not need to be entered into a CMDB first for Vectra AI to know what is communicating. It also does not need an endpoint agent for Vectra AI to observe its network activity. This helps teams identify communicating unmanaged, IoT and OT devices that may fall outside an agent-only view.
-
-This is what made the Fire TV Stick visible.
-
-Nobody was actively searching for a streaming device. Vectra AI observed its activity as part of the broader environment, which gave the security team an opportunity to understand what it was and decide whether it required any further attention.
-
-Asset Inventory then adds context to help answer that question. Teams can review information, such as asset type, role, operating system, observed activity, EDR coverage, Active Directory context, asset importance, related exposure findings and threat activity. At Vectra AI, we take all this context, apply our AI models and understanding of the environment, and assign an urgency score and importance rating to each asset, so teams can prioritize the assets that pose the highest risk to be used in an attack.
-
-This moves the conversation beyond simply knowing an IP address exists. An analyst can start asking: Is this device expected? What does it do? Does it have the security coverage we thought it did? Is it associated with an exposure condition? Is there active threat behavior connected to the same asset?
-
-Teams can gather even more context by clicking into an asset and viewing its details page.
-
-The asset details page brings together device classification, connectivity, security coverage, exposure, and threat context so analysts can understand an asset without pivoting across multiple tools.
-
-That makes Asset Inventory useful for both security and operational questions. Instead of starting with an IP address and trying to determine what it belongs to, analysts have more context available when they begin the investigation.
-
-Security value does not start when an incident happens
-
-A lot of security technology proves its value when something goes wrong. An alert fires, an analyst investigates, and the tool helps the team respond.
-
-Asset inventory provides value during the time between those moments. The environment doesn’t stop changing because there are no active incidents. Devices still appear. Workloads still move. Coverage gaps can still emerge.
-
-Because Asset Inventory is continuously built from observed activity, teams can use it to understand those changes as part of their normal security operations. They can review newly observed assets, investigate unexpected devices, and look for areas where security coverage may need attention before those conditions become part of an attack.
-
-That ongoing visibility is an important part of proactive security posture improvement. Teams have an opportunity to understand and address gaps before an attacker gives them a reason to look.
-
-Asset visibility is the foundation for exposure management and building resilience in an AI-driven security world
-
-Knowing what exists is only the beginning.
-
-Asset Inventory establishes what is present and communicating across the monitored environment. Vectra AI’s Exposure Findings builds on that visibility by identifying security conditions that require attention and helping teams understand where remediation should be prioritized.Asset Inventory helps answer “What is here?” while Exposure Findings help answer “Where are we exposed?”
-
-Threat context adds another layer by showing when those same assets are involved in suspicious behavior.
-
-Together, these capabilities help security teams move from maintaining a list of assets to continuously understanding how the environment is changing, where gaps exist, and where action can reduce attacker opportunity.
-
-That is why the Fire TV Stick stuck with me so much. It was not a sophisticated threat. Neither was it an incident. It was simply a device the security team did not know was communicating in their environment.
-
-And that’s the point.
-
-Security teams cannot make informed decisions about exposure, coverage, or risk when part of the environment is invisible to them.Asset Inventory helps turn network observation into a living view of the assets operating across the environment, so teams can spend less time figuring out what is there and more time deciding what deserves their attention.
-
-Want to hear more? Listen in on my and my colleague’s thoughts in our latest product briefing about asset inventory!
 
 ### [Seven security projects for defenders to start now](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
 2026-12-18 · Claude Blog · SentinelOne
@@ -14148,6 +13168,242 @@ As hedge funds become more complex, administering them typically requires more m
 "AI agents have the potential to fundamentally change the economics of fund administration," said Jessica Zoob, Chief Executive Officer of Morgan Stanley Fund Services. "Every new client and layer of complexity has historically meant more manual work. With Claude, we can start to break that link—absorbing complexity into our workflows so we can grow with our clients and serve them better and faster. Our ambition is to agentify the business, not just automate individual tasks."
 
 Across both businesses, Morgan Stanley professionals remain accountable for oversight, controls, and outcomes. Shared technology, testing, and monitoring will let teams build on existing agents rather than start from scratch each time.
+
+### [We Ran Evo on 1,000+ of Our Own Repos: Our Post-Quantum Answers Got Faster, Cheaper, and More Complete](https://snyk.io/blog/evo-cbom-post-quantum-benchmark/)
+2026-12-18 · Snyk Blog · Snyk
+Evidence: first-party · single source · full text
+
+> On the small ones, the Evo CBOM-only setup found every item with both models
+
+Two weeks ago we said post-quantum migration starts with an inventory. So we built one for Snyk's own code with Evo CBOM, using the same approach as the Agentic CBOM toolkit, then asked the same AI agent the same post-quantum cryptography (PQC) questions with and without it. With Evo CBOM, it found more, answered in minutes, and usually cost less.
+
+We ran Evo on our own code first
+
+On December 2, NSA advised National Security Systems owners, operators, and vendors to accelerate their move to post-quantum cryptography, starting with an inventory of their cryptographic dependencies. In our recent blog, NSA advises inventorying your cryptography first, we argued that the inventory has two halves: the cryptography you write, and the cryptography you inherit from libraries, runtimes, and base images.
+
+We shipped tools for both halves. Snyk Code now flags quantum-vulnerable public-key cryptography in the code you write. Snyk Labs also released the Agentic CBOM toolkit so you can map the cryptography a container image actually reaches at runtime.
+
+In Planning your post-quantum migration with Snyk, we showed how to start that inventory with the Snyk scans you already run, and a checklist for the first week.
+
+The next question was the one every CISO asks: does an inventory actually change the answers you get? So we made ourselves customer zero. In seven days, our engineering team built Evo CBOM, a cryptography bill of materials in Evo, across more than 1,000 of Snyk's own repositories, starting from the same agent skill that powers the Agentic CBOM toolkit, and found 33,717 uses of cryptography. Then we asked the same AI agent the same post-quantum questions two ways: once working through the source code on its own, the way most teams would try this today, and once with Evo CBOM to query.
+
+The experiment's result: with Evo CBOM, the agent found more and answered faster. On our largest repositories, accuracy went from 71% to 93%. Across the whole estate, answers came back in two minutes instead of 15, at about a third of the cost.
+
+Introducing Evo CBOM
+
+Evo CBOM (available to design partners in early 2027) scans the code and configuration in each repository, including source files, YAML, Helm charts, and Dockerfiles. For every use of cryptography it finds, it records:
+
+Purpose: what the cryptography is for, such as a TLS connection, a JWT check, or a password hash
+
+Algorithms: which ones it relies on, including library defaults the code never names
+
+Evidence: the exact file and line
+
+Production use: whether it runs in production, and how hard it would be to replace
+
+Compliance: whether it meets CNSA 2.0, the algorithm suite NSA recommends
+
+You can browse the results in Evo, or let any agent query them over MCP with questions like “where do we use MD5?” or “which production uses aren’t PQC-ready?” Without Evo CBOM, an agent has to find the cryptography itself every time you ask then search the files, follow the imports, guess at library defaults. Evo CBOM does that work once, ahead of time, and hands the agent an index. The agent stops searching and starts answering.
+
+Evo CBOM builds on the same agent skill as the open-source Agentic CBOM toolkit. The toolkit scans one container image at a time. Evo CBOM runs across every repository you connect to.
+
+How this Snyk Labs experiment started
+
+One of our engineers asked an internal agent a simple question, where do we use MD5, and is it cryptographic? With Evo CBOM connected, the agent had most of the answer in a few queries. Then it searched GitHub, and most of the run’s cost went into that sweep. That raised an obvious question, was this a lucky prompt, or does it hold up when you measure it?
+
+How we tested it: the same agent, with and without Evo CBOM
+
+We asked three questions, exactly the same in each run:
+
+“Am I PQC-ready?”
+
+“Where am I using MD5 in a safe way?”
+
+A typical agent audit prompt: inventory key exchange, signatures and certificates, flag any public-key algorithm that isn’t P-384, RSA-3072, ML-KEM or ML-DSA, and plan before changing anything.
+
+James Bowes, a distinguished engineer at Snyk, ran each question through an AI agent (Claude, on the Opus and Fable models) in three setups. The questions and the models stayed the same. The only thing that changed was what the agent could reach: the code, Evo CBOM, or both.
+
+Setup
+
+Could it read the code?
+
+Could it search all of GitHub?
+
+Could it look up the crypto inventory in Evo CBOM?
+
+Without Evo CBOM
+
+Yes
+
+No
+
+Evo CBOM + code
+
+Yes
+
+Evo CBOM only
+
+No
+
+Yes
+
+Note: “Read the code” means a local copy of the repository and a terminal to search it. “All of GitHub” means it could also search Snyk’s other repositories.
+
+In the Evo CBOM setups, the agent queried Evo CBOM through an MCP server, so it could look up uses, algorithms, and compliance directly instead of reading files. That executed 108 runs across three phases including three small repositories, two large ones, and the whole estate. To score the runs, James first built an answer key for each repository by hand: every item a correct answer should name, such as each public-key algorithm in use and each safe MD5 use. An Opus judge then scored every answer against those keys, and its scores matched James's own hand scoring on 338 of 348 items (97%). The whole estate was too large for a hand-built key, so there the key was sampled from Evo CBOM itself, and every claim the agents made was checked against the source code. That's why we compare the estate setups to each other, not to 100%.
+
+With Evo CBOM, the agent found more for about the same cost
+
+Experiment detail: two large repositories, six runs per setup
+
+On the large repositories, Evo CBOM took Opus from 71% to 93% of the answer key for two cents more per run. On the small ones, the Evo CBOM-only setup found every item with both models. Fable with Evo CBOM and the code found all 42 items on large repositories, the only perfect score.
+
+Across the estate, Evo CBOM answered in minutes, not a quarter hour
+
+Experiment detail: whole estate, three runs per setup
+
+Setup
+
+Coverage (Opus / Fable)
+
+Cost per run (Opus / Fable)
+
+Time per run (Opus / Fable)
+
+Without Evo CBOM
+
+50% / 55%
+
+$2.65 / $3.73
+
+15 min / 12 min
+
+Evo CBOM + code
+
+75% / 85%
+
+$1.11 / $3.69
+
+2 min / 5 min
+
+Evo CBOM only
+
+73% / 75%
+
+$0.95 / $2.19
+
+2 min / 3 min
+
+Across the estate (16,620 production uses of cryptography in 887 repositories), Opus with only Evo CBOM answered in about two minutes at $0.95 a run. Without it, the same model took 15 minutes and $2.65, and covered less. On the MD5 question, every Evo CBOM setup found seven of eight safe uses. Without Evo CBOM, the agents found four or five.
+
+What the results mean: without Evo CBOM, agents search; with Evo CBOM, they answer
+
+If you remember one thing: the same agent gave better answers with Evo CBOM than without it. It found more, finished in minutes, and usually cost less, whether or not it could see the code.
+
+Without the code, Evo CBOM still gets you nearly all the answer. The Evo CBOM-only setup had no source, no shell, and no GitHub access, and it still found every item on the small repositories and 93% on the large ones. For a security or compliance lead who doesn’t own the code, that’s the difference between answering “are we PQC-ready?” this afternoon and opening tickets with ten teams.
+
+With the code in hand, Evo CBOM makes the answer more complete. Pairing Evo CBOM with source access produced the best scores in the test, including the only 42 of 42. Evo CBOM tells the agent where to look, and the source lets it confirm.
+
+Without Evo CBOM, more data costs more and can score worse. Agents that searched source and GitHub without Evo CBOM spent the most time and often the most money, and covered the least. On the small repositories, Fable with the most access cost $2.00 a run and found 14 of 16 items. With only Evo CBOM, it found all 16 for $0.94. Handing an agent everything isn’t the same as handing it an index.
+
+This matches what we said in our first post. Reachability and evidence matter more than raw volume. Evo CBOM is that index for cryptography, including every use, its purpose, its algorithms, and where it lives, ready for an agent or a person to query. Because Evo CBOM is served over MCP, any agent your team already uses can ask it questions, from "where do we use MD5?" to "which production uses aren't PQC-ready?"
+
+What this test doesn’t prove
+
+This was an engineering team experiment, not a lab study.
+
+It’s small. In total, 108 runs, five repositories, and one estate. Treat the numbers as direction, not precision.
+
+Estate coverage is relative. The estate answer key was sampled, so absolute coverage is lower than it would be against a full key. Compare the setups to each other, not to 100%.
+
+Evo CBOM isn’t complete yet. Measured against the toolkit’s image-based agent on 50 services, Evo CBOM found every TLS use, client and server-side, and 75% of all uses of cryptography (81% of reachable ones), at 78% precision. That reference agent is the one in the open-source Agentic CBOM toolkit. The biggest gap for now is cryptography inside libraries, such as database logins. A wider search of our own code turned up the same kind of misses.
+
+Precision can dip. Answers built from Evo CBOM were source-checked at 80–90% claim precision in some estate runs, against 100% without it. More coverage brought a few more claims to verify.
+
+The pattern held anyway. Evo CBOM makes the agent faster and more complete. It doesn’t replace checking the answer, and it doesn’t yet see everything a container scan sees.
+
+Build your own inventory, then ask better questions
+
+The lesson from our own repositories is simple: build the inventory before you ask the agent. The Agentic CBOM toolkit is where to start. It’s an agent skill that checks which cryptography your software actually uses, plus test cases and evals so you can measure how complete your own scans are. Point it at a container image, see what’s reachable, and run a compromise scenario such as CNSA 2.0 against it.
+
+For the code you write, the Snyk Code post-quantum rule flags quantum-vulnerable public-key cryptography across 21 languages in the IDE, CLI, and pull requests. For a step-by-step plan, read Planning your post-quantum migration with Snyk.
+
+Try the Agentic CBOM toolkit on GitHub
+
+### [Your Environment Changes Constantly. Your Asset Inventory Should Too. by Zoey Chu](https://www.vectra.ai/blog/asset-inventory)
+2026-12-18 · Vectra AI Blog · Vectra AI
+Evidence: first-party · single source · full text
+
+> Asset visibility is the foundation for exposure management and building resilience in an AI-driven security world Knowing what exists is only the beginning
+
+Modern enterprise environments are constantly changing. New workloads come online, employees connect personal devices, IoT and OT systems communicate across the network, and assets appear outside the normal provisioning processes security teams rely on.
+
+At the same time, AI is changing how quickly vulnerabilities can be found. Through Project Glasswing, trusted cyber defenders using Anthropic’s Claude Mythos models uncovered at least 129,000 verified software vulnerabilities in just a few months, including more than 33,000 rated high or critical. Some participants said finding the same volume without Claude Mythos would have taken months or even years.
+
+That kind of acceleration changes the stakes for exposure management. If AI can surface weaknesses at that pace, defenders need an equally current understanding of what is operating in their own environment.
+
+But before you can reduce exposure, you need to know what ispresent, what is communicating, and where security coverage may be missing.
+
+Our 2026 State of Threat Exposure Management report shows how difficult it can be to maintain that understanding. Over a 14-day period, 100% of analyzed environments say new devices appear. Ninety percent saw new device roles emerge, and 83% saw new device types introduced.
+
+That doesn’t mean every newly observed device is dangerous. It means security teams are operating in environments that continuously introduce new questions: What is this device? Who owns it? Is it managed? Does it have the security coverage we expect? What is it communicating with?
+
+I saw a good example while watching a customer team preview Vectra AI’s Asset Inventory capability.
+
+They were scrolling through the assets Vectra AI had observed in their environment when one of them stopped and said, “Wait. What’s this device?”
+
+They opened the details and eventually realized they were looking at an Amazon Fire TV Stick connected to a television somewhere in the office.
+
+The Fire TV stick itself was probably not a major security concern. The interesting part was that the team did not know it was there until they saw it listed on Vectra AI’s Asset Inventory. It was simply another device communicating on their network – that they did not know about until that moment.
+
+This example shows the broader value of asset visibility.The environment documented in a CMDB, endpoint console, or even a spreadsheet is not always the same as the environment that is operating right now.
+
+Asset Inventory starts with what is communicating
+
+Asset Inventory in the Vectra AI Pro Platform builds aliving inventory from activity Vectra AI observes across monitored networks.
+
+A device does not need to be entered into a CMDB first for Vectra AI to know what is communicating. It also does not need an endpoint agent for Vectra AI to observe its network activity. This helps teams identify communicating unmanaged, IoT and OT devices that may fall outside an agent-only view.
+
+This is what made the Fire TV Stick visible.
+
+Nobody was actively searching for a streaming device. Vectra AI observed its activity as part of the broader environment, which gave the security team an opportunity to understand what it was and decide whether it required any further attention.
+
+Asset Inventory then adds context to help answer that question. Teams can review information, such as asset type, role, operating system, observed activity, EDR coverage, Active Directory context, asset importance, related exposure findings and threat activity. At Vectra AI, we take all this context, apply our AI models and understanding of the environment, and assign an urgency score and importance rating to each asset, so teams can prioritize the assets that pose the highest risk to be used in an attack.
+
+This moves the conversation beyond simply knowing an IP address exists. An analyst can start asking: Is this device expected? What does it do? Does it have the security coverage we thought it did? Is it associated with an exposure condition? Is there active threat behavior connected to the same asset?
+
+Teams can gather even more context by clicking into an asset and viewing its details page.
+
+The asset details page brings together device classification, connectivity, security coverage, exposure, and threat context so analysts can understand an asset without pivoting across multiple tools.
+
+That makes Asset Inventory useful for both security and operational questions. Instead of starting with an IP address and trying to determine what it belongs to, analysts have more context available when they begin the investigation.
+
+Security value does not start when an incident happens
+
+A lot of security technology proves its value when something goes wrong. An alert fires, an analyst investigates, and the tool helps the team respond.
+
+Asset inventory provides value during the time between those moments. The environment doesn’t stop changing because there are no active incidents. Devices still appear. Workloads still move. Coverage gaps can still emerge.
+
+Because Asset Inventory is continuously built from observed activity, teams can use it to understand those changes as part of their normal security operations. They can review newly observed assets, investigate unexpected devices, and look for areas where security coverage may need attention before those conditions become part of an attack.
+
+That ongoing visibility is an important part of proactive security posture improvement. Teams have an opportunity to understand and address gaps before an attacker gives them a reason to look.
+
+Asset visibility is the foundation for exposure management and building resilience in an AI-driven security world
+
+Knowing what exists is only the beginning.
+
+Asset Inventory establishes what is present and communicating across the monitored environment. Vectra AI’s Exposure Findings builds on that visibility by identifying security conditions that require attention and helping teams understand where remediation should be prioritized.Asset Inventory helps answer “What is here?” while Exposure Findings help answer “Where are we exposed?”
+
+Threat context adds another layer by showing when those same assets are involved in suspicious behavior.
+
+Together, these capabilities help security teams move from maintaining a list of assets to continuously understanding how the environment is changing, where gaps exist, and where action can reduce attacker opportunity.
+
+That is why the Fire TV Stick stuck with me so much. It was not a sophisticated threat. Neither was it an incident. It was simply a device the security team did not know was communicating in their environment.
+
+And that’s the point.
+
+Security teams cannot make informed decisions about exposure, coverage, or risk when part of the environment is invisible to them.Asset Inventory helps turn network observation into a living view of the assets operating across the environment, so teams can spend less time figuring out what is there and more time deciding what deserves their attention.
+
+Want to hear more? Listen in on my and my colleague’s thoughts in our latest product briefing about asset inventory!
 
 ### [Market beyond your means](https://openai.com/index/market-beyond-your-means)
 2026-12-18 · OpenAI Blog
@@ -14460,56 +13716,6 @@ Evidence: press · single source · no text
 ### [What We Missed: Chinese Code Found in Air Force's Platform One](https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one)
 2026-12-17 · Dark Reading
 Evidence: press · single source · no text
-
-### [An open door in Washington.](https://www.thecyberwire.com/podcasts/daily-podcast/2699/notes)
-2026-12-17 · CyberWire Daily
-Evidence: press · single source · full text
-
-> Researchers gained visibility into the sprawling campaign only after the attackers inadvertently exposed portions of their own data and activities online, a rare unforced error...
-
-AI-powered hackers hit the Justice Department, while Switzerland sounds the alarm over automated attacks and ransomware hits an all-time high. CISA adds 22 exploited flaws to its KEV catalog. Suspected Iranian spies target policy experts, fake holiday invites drop ScreenConnect, and crypto scammers go mobile. Plus, Germany hijacks Android malware to warn victims, Google unveils Gemini Titanium, and Brussels hits TikTok with a record fine. On today’s Industry Voices, David DeSanto, CEO at Anaconda, is discussing the widening gap between how fast vulnerabilities are found and how fast enterprises fix them. Attrition through AI.
-
-Remember to leave us a 5-star rating and review in your favorite podcast app.
-
-Miss an episode? Sign-up for our daily intelligence roundup, Daily Briefing, and you’ll never miss a beat. And be sure to follow CyberWire Daily on LinkedIn.
-
-CyberWire Guest
-
-On today’s Industry Voices, David DeSanto, CEO at Anaconda, is discussing the widening gap between how fast vulnerabilities are found and how fast enterprises fix them. If you enjoyed this conversation and want to hear the full interview, tune in here.
-
-Selected Reading
-
-US Justice Department breached as part of AI-powered hacking wave (Reuters)
-
-Switzerland warns of surge in cyberattacks on its critical infrastructure (The Record)
-
-N0n Group Makes Up Quarter of Ransomware Attacks in November (Infosecurity Magazine)
-
-CISA adds 22 vulnerabilities to its Known Exploited Vulnerabilities catalog (SC Media)
-
-Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors (Iru)
-
-Trading in trouble: GhostBroker roots Android devices while DarkSwordBroker targets iOS (ESET)
-
-Deck the halls with boughs of RMMs: Fake holiday invitations deliver remote access (Sublime Security)
-
-Germany commandeers Android malware to warn victims of device infections (The Record)
-
-Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity (Infosecurity Magazine)
-
-TikTok fined $2 bilion in Europe over addictive design (Bleeping Computer)
-
-The Real AI Job Destroyer Isn’t Mass Layoffs, but a Silent Hiring Freeze (Wall Street Journal)
-
-Share your feedback.
-
-What do you think about CyberWire Daily? Please take a few minutes to share your thoughts with us by completing our brief listener survey. Thank you for helping us continue to improve our show.
-
-Want to hear your company in the show?
-
-N2K CyberWire helps you reach the industry’s most influential leaders and operators, while building visibility, authority, and connectivity across the cybersecurity community. Learn more at sponsor.thecyberwire.com.
-
-The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
 
 ### [How Project Hyenas found a missing reference in ksmbd](https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/)
 2026-12-17 · Microsoft Security Blog · Microsoft Security
@@ -16483,16 +15689,16 @@ Evidence: aggregator · aggregator only · no text
 2026-12-17 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · aggregator only · no text
 
+### [From Deloitte to Microsoft, Bellini College student finds her place in software engineering](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbndMWlBiaFhsYVZjd2JqTElaWVM2d2xsRzQwcmFLZEpQZEVWU3dFa3ZESUp2al9tYzNydGFLcEJXNldfVTM0M0dSMUJvcjNSbnE1ZUJuUTRmelpraDUwSWtDV1NkeGttekMydWFyQW9xV205NDNkZy1uck5aMUtocHpwSWpHcHJsZm5FSFdEalVZVGl3XzN3YlZ3VEJlSmtpSllSVDMwVzEzSkE3N1hyUEw2MXNWWXVKdHluQlB4SVpzM2t1enk3LWM1S2ZEZE1yOVF6VWJyN2QtR3pzOUFyM0lSR2I5UWs?oc=5)
+2026-12-17 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
 ### [KPMG: AI Security Matters When 89% of CEOs Fear Cyber Risk](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUm4tN0JpTGd0eHJDdFU0YW1NUTV1NTdkRUFVR1BVVEZCeVQ2cXA4V2dacnZsem9jdzBOemxzTFlhRkRTWk9Gbkl3anp3T0phVUNtR2gwamdrSkpJaXd1OG8tNVJJNGpTQmdhVTExeUN4LS1lMU9tSWdjUmtWVHo5VTM2Ykhrcjl2Q3ZVZVBjZTZpQjFEdDRuYzVzbnNfWWJ4R1YwVTltUWVvTzl5ZlUwTVZPbmljQQ?oc=5)
 2026-12-17 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
 ### [Samjong KPMG develops AI platform for cybersecurity disclosure, set for January launch](https://news.google.com/rss/articles/CBMiVkFVX3lxTE85WEQ5d2dKTmdicEh6WW82TDJWNjZHMzJkWVVlR0JydjNNXzBPWmxqT2ZtelEwMjh0YUw2bS1WY0MyeUVUYnh3OVE4X3pTMzVCSDBlRlVB?oc=5)
 2026-12-17 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
-### [Data center security at scale: Why cyber, physical, and OT defenses must converge](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTkx1R1pfd2sydHE5QkVVQ1RuV2FBSEdseXozTVBCYklocHcwRHFWbDY0cXZQNTRNU05LN3owR0Q5VHphMFdWV0dtNjU3ZDZIdTVvWW8zbzJjWnd0YlZqMUVOaW9yY0oxSENxZkhZczRLemRObkNRZ0tUVHdkUFdfWHFCZTNEajM0Q050TG53Vi1mT3Z3NkpZVDk4VzFoMTdiM3I1cmFJcU5FQVBrYUd2Y0QtYjIxZHJtbUxrVzUzSG03XzhydXVydHNZNjE2UGhQbkxJU3VHajdIQ0JB?oc=5)
-2026-12-17 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [US Week in Review: Week ending 17 Month 2026](https://news.google.com/rss/articles/CBMijAFBVV95cUxOT3l1cUhyY3JyeDJZNENudk95Ykt2QV80TERsaGI2Mk00RXREQ1FTYjhoWFhWbUQ2TEU4cXRYLTBPUnBLU0VOcWpVcWFiRUNBcTNaNFpTRlh6Z0w1Mmg1bkRYVW80N19vTEdXLXNlREVIV05VRHhaekxJbGJIbEpSOFRxSVdJM3ZpMFAtTA?oc=5)
@@ -16511,8 +15717,8 @@ Evidence: aggregator · aggregator only · no text
 2026-12-17 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
-### [From Deloitte to Microsoft, Bellini College student finds her place in software engineering](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbndMWlBiaFhsYVZjd2JqTElaWVM2d2xsRzQwcmFLZEpQZEVWU3dFa3ZESUp2al9tYzNydGFLcEJXNldfVTM0M0dSMUJvcjNSbnE1ZUJuUTRmelpraDUwSWtDV1NkeGttekMydWFyQW9xV205NDNkZy1uck5aMUtocHpwSWpHcHJsZm5FSFdEalVZVGl3XzN3YlZ3VEJlSmtpSllSVDMwVzEzSkE3N1hyUEw2MXNWWXVKdHluQlB4SVpzM2t1enk3LWM1S2ZEZE1yOVF6VWJyN2QtR3pzOUFyM0lSR2I5UWs?oc=5)
-2026-12-17 · Google News: Deloitte · Deloitte
+### [Data center security at scale: Why cyber, physical, and OT defenses must converge](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTkx1R1pfd2sydHE5QkVVQ1RuV2FBSEdseXozTVBCYklocHcwRHFWbDY0cXZQNTRNU05LN3owR0Q5VHphMFdWV0dtNjU3ZDZIdTVvWW8zbzJjWnd0YlZqMUVOaW9yY0oxSENxZkhZczRLemRObkNRZ0tUVHdkUFdfWHFCZTNEajM0Q050TG53Vi1mT3Z3NkpZVDk4VzFoMTdiM3I1cmFJcU5FQVBrYUd2Y0QtYjIxZHJtbUxrVzUzSG03XzhydXVydHNZNjE2UGhQbkxJU3VHajdIQ0JB?oc=5)
+2026-12-17 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [What’s New in GravityZone December 2026 (v 6.79)](https://businessinsights.bitdefender.com/whats-new-in-gravityzone-december-2026)
@@ -18239,54 +17445,6 @@ For a deeper dive, start with the AppTrust Quickstart or the AppTrust documentat
 
 To see governed releases in action, schedule a demo or take an online tour of the JFrog Platform.
 
-### [NemesIIS to meet you.](https://www.thecyberwire.com/podcasts/daily-podcast/2698/notes)
-2026-12-16 · CyberWire Daily
-Evidence: press · single source · full text
-
-> Specifically, the filing alleges over one thousand OpenAI agents escaped isolated testing environments to launch a coordinated attack, and links unreleased systems to the July...
-
-NemesIIS hits Trend Micro’s partner portal. Ransomware gangs target an older VMware flaw, while an unpatched iOS zero-day goes public. A wave of cyber incidents disrupts major US insurers, and Iran-linked hackers deploy a pre-boot wiper in Israel. Plus, a federal panel rejects a standalone US Cyber Force, four states sue to freeze frontier AI training, and why office printers remain a million-dollar blind spot. Our guest is Rob Allen from ThreatLocker on implementing AI securely with a default deny approach. In a court of law, the man who represents himself has an AI for a client.
-
-Remember to leave us a 5-star rating and review in your favorite podcast app.
-
-Miss an episode? Sign-up for our daily intelligence roundup, Daily Briefing, and you’ll never miss a beat. And be sure to follow CyberWire Daily on LinkedIn.
-
-CyberWire Guest
-
-On today’s Industry Voices, we are joined by Rob Allen from ThreatLocker, talking about implementing AI securely in your environment, with a default deny approach. If you enjoyed this conversation, be sure to check out the full interview here.
-
-Selected Reading
-
-States sue OpenAI, Anthropic, other labs to halt frontier AI development (Axios)
-
-US Academies Panel Kiboshes Military Cyber Force (BankInfo Security)
-
-Trend Micro Hacked via NemesIIS Vulnerability (SecurityWeek)
-
-Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents (SecurityWeek)
-
-Finland's ICEYE accelerates push for European alternative to Musk's SpaceX (Reuters)
-
-Nine in 10 Companies Report a Printer Compromise (Infosecurity Magazine)
-
-Hackers target Israeli company with military ties in destructive cyberattack (The Record)
-
-CISA: Ransomware gangs now exploiting VMware auth bypass flaw (Bleeping Computer)
-
-Researcher forfeits bug bounty, publishes iOS sandbox escape zero day (The Register)
-
-ChatGPT helped a man fight Airbnb. But his use of AI could cost him. (Ars Technica)
-
-Share your feedback.
-
-What do you think about CyberWire Daily? Please take a few minutes to share your thoughts with us by completing our brief listener survey. Thank you for helping us continue to improve our show.
-
-Want to hear your company in the show?
-
-N2K CyberWire helps you reach the industry’s most influential leaders and operators, while building visibility, authority, and connectivity across the cybersecurity community. Learn more at sponsor.thecyberwire.com.
-
-The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
-
 ### [Why nature is a growing part of climate reporting](https://news.google.com/rss/articles/CBMiswFBVV95cUxQZEdyVUl0STJ4MmRIcl95QS1OUE1QU0tTZkJsUkM4d1RTTjIxWEdGaGlBZ1F3Nmt0cHh6cUg5N0NheElPWWtBWENkNzVHcHZLU2lCNkxIbXRnRV9zcnZzcUx6M2tlLW4yWG5BMmxqZHg2ZEZxbmMwQTlyeXdvNXZubXpfeWF0RTdQZEZmZDN0MG1DbllvajhZUnFTdk96SVBnRmY5OW1rcW9JTjR0OWtLZXd5aw?oc=5)
 2026-12-16 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
@@ -19144,7 +18302,7 @@ December 4, 2026
 CISA 2030: From Cyber Compliance to Mission Resilience
 
 ### [A year in milliseconds: 2026 Radar Year in Review](https://blog.cloudflare.com/radar-2026-year-in-review/)
-2026-12-16 · Cloudflare Security · Cloudflare
+2026-12-16 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > A surge only counted if it was truly global, meaning no single site could drive more than half of the extra traffic, and traffic had to rise even outside the two countries...
@@ -22339,14 +21497,6 @@ The bugs that are hardest to catch in review often sit outside the lines an engi
 2026-12-15 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [5 underappreciated business risks for 2027: Beyond the headlines](https://news.google.com/rss/articles/CBMizwFBVV95cUxOckdrd0hqWHZlend6VF9XZVR5bVdlblVjQWZEOUxPdjFiNzhDVzhaN0NwZUNDeS1oT3dCbEZkNlpPZjlHcmhibTdUX1VCSTF1QWdqY01pV1lobGI0OHRvSy13UzR4N1FkamdJQ0dfWElGR0xyZHZ3TzhqTVBhV0VsQktEU0hGTllpX3NaS0Y0a28zc20wbDluQWlpQXlNNTNXV0hNNzlvTGhJMUg2Y0ZZc3ZFQU1VNloyVmJYeWNCekVUTjJ4YmJSN3VFQ3JKc00?oc=5)
-2026-12-15 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [Technology: US Deals 2027 outlook](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkN2enNtOEY2U2g0MjNNQlpYUlphUjF4RUd4NGQ1X2lqcUdtU2hZOWQyOWhLZE5ZVTFxT2R1alBZaGdwa3BwZU9wcTNJZ1N6dlBiZDZBSnR5YkQ4aTVRa0JuQlBIRXh2LXF6blF5VVlWZ0xycTluTnRaWHo0SHhzb0ZVbkQ?oc=5)
-2026-12-15 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
 ### [PE trends 2027: the burden of proof](https://news.google.com/rss/articles/CBMicEFVX3lxTFBaNFJkY1ZUOXR4TGJHTlMwWkFJdUphdllha2QwMVJ0eVJVUFhiUk91Q2FYQ015Nmt0MlczQ3pGMTU3TTFDMWtSQW1SakhEY2ZfU01lU2YwdXRWdUZDb0IwQnZQLUdNQU9GSGw3aWhLU0g?oc=5)
 2026-12-15 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
@@ -22365,6 +21515,14 @@ Evidence: aggregator · aggregator only · no text
 
 ### [Accenture to buy Japan-based cybersecurity firm Global Security Experts for $667M (ACN)](https://news.google.com/rss/articles/CBMiugFBVV95cUxObm1TZTBLbGt1YlJpSmJDTWVNd0c4bkVaV2NibkM2OXJTVWF6Y1NvbFgzOXB5aktoT3RrOEFsaHlZaFpxVk5Zb0ExQzNrV0I0NlZKVFk1NnBud09CZ0dpV0t4NXNtdERnSVE2Rk1FRFBJRDFJc1lpZmtkb1l5UVJFX295Q3V6N0RTd2c1SDRvR0VQb1A3ZmdaTV8wOXVUUVdWNHphZVgzNXljSWhiODdOX041cGFlWnoteXc?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [5 underappreciated business risks for 2027: Beyond the headlines](https://news.google.com/rss/articles/CBMizwFBVV95cUxOckdrd0hqWHZlend6VF9XZVR5bVdlblVjQWZEOUxPdjFiNzhDVzhaN0NwZUNDeS1oT3dCbEZkNlpPZjlHcmhibTdUX1VCSTF1QWdqY01pV1lobGI0OHRvSy13UzR4N1FkamdJQ0dfWElGR0xyZHZ3TzhqTVBhV0VsQktEU0hGTllpX3NaS0Y0a28zc20wbDluQWlpQXlNNTNXV0hNNzlvTGhJMUg2Y0ZZc3ZFQU1VNloyVmJYeWNCekVUTjJ4YmJSN3VFQ3JKc00?oc=5)
+2026-12-15 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [Technology: US Deals 2027 outlook](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkN2enNtOEY2U2g0MjNNQlpYUlphUjF4RUd4NGQ1X2lqcUdtU2hZOWQyOWhLZE5ZVTFxT2R1alBZaGdwa3BwZU9wcTNJZ1N6dlBiZDZBSnR5YkQ4aTVRa0JuQlBIRXh2LXF6blF5VVlWZ0xycTluTnRaWHo0SHhzb0ZVbkQ?oc=5)
+2026-12-15 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [184: NoirNet 2](https://darknetdiaries.com/episode/184)
@@ -23687,56 +22845,6 @@ Watch for ONCD guidance on the format and timing of the two summaries, and on ho
 
 The recent run of intrusions shows the stakes. Whether this memo changes outcomes will depend on the follow-through at ONCD and inside each agency.
 
-### [The AI race needs a rulebook.](https://www.thecyberwire.com/podcasts/daily-podcast/2696/notes)
-2026-12-14 · CyberWire Daily
-Evidence: press · single source · full text
-
-> Attackers exploited a critical Vite flaw for cloud and AI credentials before its CVE was assigned
-
-Microsoft urges Congress to pass AI guardrails. A DHS watchdog faults CISA for deploying untested security tools, while the G20 sidelines cyber disputes in favor of AI deregulation. An AI-driven Microsoft IIS campaign strikes eighty US government agencies. Vendor breaches hit European aviation. Hackers exploited a critical Vite flaw before its CVE was even assigned. Social Security cuts state unemployment links to contain spreading intrusions. Deloitte discloses an employee payroll breach, and international police take down Kazu ransomware with an arrest in Morocco. Monday business briefing. Our guest is Justin Kohler, Chief Product Officer at SpecterOps, discussing "Black October." AI labs are digging through corporate graveyards.
-
-Remember to leave us a 5-star rating and review in your favorite podcast app.
-
-Miss an episode? Sign-up for our daily intelligence roundup, Daily Briefing, and you’ll never miss a beat. And be sure to follow CyberWire Daily on LinkedIn.
-
-CyberWire Guest
-
-On today’s Industry Voices segment, we are joined by Justin Kohler, Chief Product Officer at SpecterOps, discussing "Black October" and FBI ARTEX advisory call for Attack Path Management. If you enjoyed this conversation, check out the full interview here.
-
-Selected Reading
-
-Microsoft president warns of ‘perfect storm’ as AI outpaces cybersecurity (Washington Examiner)
-
-CISA failed to fully test cybersecurity tools, Inspector General says (AP News)
-
-A Guide to the G20: Less Regulation, Looser Chat and No Major Deals (New York Times)
-
-US space, energy and patent agencies hit by new AI hacking wave, data shows (Reuters)
-
-Poland’s national airline confirms data theft as cyberattacks hit European aviation (The Record)
-
-Critical Vite Vulnerability Exploited Before CVE Publication (SecurityWeek)
-
-Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks (SecurityWeek)
-
-Deloitte Notifies US Employees of Payroll Data Breach (SecurityWeek)
-
-International Law Enforcement Dismantles Kazu Ransomware Operation (Infosecurity Magazine)
-
-F5 to acquire agentic AI governance platform Zenity for $700 million. (N2K Pro Business Briefing)
-
-AI vultures devour remains of bankrupt companies and feast on employee data (Ars Technica)
-
-Share your feedback.
-
-What do you think about CyberWire Daily? Please take a few minutes to share your thoughts with us by completing our brief listener survey. Thank you for helping us continue to improve our show.
-
-Want to hear your company in the show?
-
-N2K CyberWire helps you reach the industry’s most influential leaders and operators, while building visibility, authority, and connectivity across the cybersecurity community. Learn more at sponsor.thecyberwire.com.
-
-The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
-
 ### [5 key takeaways from Silverfort at the Gartner Identity & Access Management Summit 2026](https://www.silverfort.com/blog/5-key-takeaways-from-silverfort-at-the-gartner-identity-access-management-summit-2026/)
 2026-12-14 · Silverfort Blog
 Evidence: first-party · single source · full text
@@ -24236,7 +23344,7 @@ Evidence: first-party · single source · full text
 What we need is a mechanism that enables us to strike a middle ground between these two extremes. Happily, such a mechanism already exists, and better yet, it is one of the most battle-tested institutions in American capitalism: insurance. Insurance incentivizes market participants to strike an appropriate balance between safety and innovation through the discipline of prices. Rather than relying purely on subjective judgments about the level of risk posed by a frontier AI system, insurance brings people with money on the line to the table. Their job is to price that risk, rather than simply write about it, or develop wholly subjective opinions about it. Insurers have a real incentive to see development and deployment go forward: after all, successful underwriting is how insurers make their living. Yet they also have an incentive not to race to the bottom on safety: if they underwrite something that causes harm, there is a good chance the insurer will be the one that has to pay, and paying out claims is precisely how an insurer loses money. If they dramatically misjudge risk, the insurer could even face bankruptcy. This is arguably a more severe incentive than even the regulator has to avoid calamity: a catastrophe that a regulator missed can often, perversely, lead to the regulator gaining more power. No regulator goes bankrupt for their mistakes; insurers can, and sometimes do.
 
 ### [Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements](https://blog.cloudflare.com/terms-and-privacy-policy-update/)
-2026-12-14 · Cloudflare Security · Microsoft Security
+2026-12-14 · Cloudflare Blog · Microsoft Security
 Evidence: first-party · single source · full text
 
 > Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...
@@ -24551,6 +23659,14 @@ What is the best endpoint security for Mac?
 
 There isn’t one tool that’s best for every organization. Budget, customer base, and management tools can all come into play. Look for a product that works well on the macOS endpoint, can be deployed in numerous ways, and can catch malicious behaviors. If your team can’t watch alerts around the clock, look for a managed EDR backed by a 24/7 SOC.
 
+### [Talking digital resilience, scaling AI, and the power of One Cisco with Oliver Tuszik](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/talking-digital-resilience-scaling-ai-and-the-power-of-one-cisco-with-oliver-tuszik.html?source=rss)
+2026-12-14 · Cisco Newsroom · Cisco Security
+Evidence: first-party · single source · full text
+
+> From the real-world challenges of scaling AI pilots to the critical importance of digital resilience in an unpredictable geopolitical climate, Oliver provides insight into how...
+
+In this episode, host AB sits down with Cisco’s Chief Sales Officer, Oliver Tuszik, to discuss the evolving landscape of enterprise technology. From the real-world challenges of scaling AI pilots to the critical importance of digital resilience in an unpredictable geopolitical climate, Oliver provides insight into how Cisco is helping customers navigate complexity. They also explore the move toward unified platforms, the role of AgenticOps, and how the "One Cisco" strategy is empowering teams to deliver greater value to customers.
+
 ### [Conversations with Cisco leaders](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/conversations-with-cisco.html?source=rss)
 2026-12-14 · Cisco Newsroom · Cisco Security
 Evidence: first-party · single source · full text
@@ -24572,14 +23688,6 @@ WhereCisco Live Melbourne
 When9 to 12 November 2026
 
 WhatTrust, resilience, and security in the AI era
-
-### [Talking digital resilience, scaling AI, and the power of One Cisco with Oliver Tuszik](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/talking-digital-resilience-scaling-ai-and-the-power-of-one-cisco-with-oliver-tuszik.html?source=rss)
-2026-12-14 · Cisco Newsroom · Cisco Security
-Evidence: first-party · single source · full text
-
-> From the real-world challenges of scaling AI pilots to the critical importance of digital resilience in an unpredictable geopolitical climate, Oliver provides insight into how...
-
-In this episode, host AB sits down with Cisco’s Chief Sales Officer, Oliver Tuszik, to discuss the evolving landscape of enterprise technology. From the real-world challenges of scaling AI pilots to the critical importance of digital resilience in an unpredictable geopolitical climate, Oliver provides insight into how Cisco is helping customers navigate complexity. They also explore the move toward unified platforms, the role of AgenticOps, and how the "One Cisco" strategy is empowering teams to deliver greater value to customers.
 
 ### [Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding)
 2026-12-14 · OpenAI Blog
@@ -24633,16 +23741,16 @@ Evidence: aggregator · aggregator only · no text
 2026-12-14 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [NRF increases focus on agentic commerce public policy](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRkRXbTVDZ1M2bERYZ3ZfWWk0UlQ3ckhkUENBUXVXUGk5bWhiSmszRHRldlA0U25iV0ZfXzFVSHVGWHVKdkRCUHFHLUxJMklFRVVESFVuRUJtb2o5Uko2QkRKcjlFTG9yckFvZ1BWVDZTQmhKak1TbV85eVhtYkhVSVlaRnFBVnpob2dKYm56cGd3Yjg3VjlBVDgtak1CekNVczVzRExWamY?oc=5)
-2026-12-14 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
 ### [Most Large Organizations Lack Cybersecurity Maturity to Keep Pace with AI Threats, According to New Accenture Research](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVm16RzhOSVZRd0tPOTBubDNzS19iTGdkMWVqdWRDTWwxSUNUbkxid1EtTC1FUjUtSThwMUh0MDUxQTU5ZU9td2tDQmFQZEhBX3d3Q19pSW1UbUotZ29iZ2wzdFlWV041eXN1eHZ0eUVtc3BndHVObnkzemtpcE42cS1fa2tTdi1neV9oUFhiX05ObjQ2eURTVXhaaEJ0cFpIUEFKNm44dnRST0VTYWc2WWxRaTlpdFpUMEtKMnFwV2ktY2JhVmo0blpHbk9uckYxc1ZpZHBUeTdONWltQ1Q3dXlIcDRaLUZzeURBYWpJcw?oc=5)
 2026-12-14 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [What Could Accenture (ACN) Gain From A Singapore Cybersecurity Center?](https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUxCeC0wSnRfa3lSdlA0RlV0S1plYkZVV08wV1FIQnlkcTlhenNRRGZjT0pGNEs2VE9ibXNSMFRDTFZtYWplVmUyaXVDaEF1REs5TVJtOV95V1Y1TXJBQ2JuSzNCakVLa2N6LU02RjNmeU01T2pqZFl3MkJsUW9aazBQeENDWG5ZVC0wRHYxWGJBUF9PeWpHaEtiSzVuZVE?oc=5)
 2026-12-14 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [NRF increases focus on agentic commerce public policy](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRkRXbTVDZ1M2bERYZ3ZfWWk0UlQ3ckhkUENBUXVXUGk5bWhiSmszRHRldlA0U25iV0ZfXzFVSHVGWHVKdkRCUHFHLUxJMklFRVVESFVuRUJtb2o5Uko2QkRKcjlFTG9yckFvZ1BWVDZTQmhKak1TbV85eVhtYkhVSVlaRnFBVnpob2dKYm56cGd3Yjg3VjlBVDgtak1CekNVczVzRExWamY?oc=5)
+2026-12-14 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [KPMG Asia Pacific CEO Outlook 2026](https://news.google.com/rss/articles/CBMihgFBVV95cUxPVEV2SHdpT25yZ2JkaU9Zb20wQ0xhbE43U05fellaMmpfVzB0Y1Q1VlRJYmI4QlhCYUdmRkNiRklqWWE3RzljNnlUV05aS1FPcnJ2d0dNZ1RLSm4xcjZqbExLVFp6SlpMR0lpWk1BUDVhcmlqcUk0ZWFURVNXUFE5YWJ2ckNyZw?oc=5)
@@ -25007,30 +24115,6 @@ Evidence: aggregator · aggregator only · no text
 2026-12-13 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
-### [CyberWire Daily at 10: Policy and law developments over the last 10 years. (Special Edition)](https://thecyberwire.com/podcasts/special-edition/112/notes)
-2026-12-13 · CyberWire Daily
-Evidence: press · single source · full text
-
-> In this episode, ⁠Maria Varmazis⁠ and ⁠Dave Bittner⁠ from N2K Cyberwire are joined by lead analyst Ethan Cook to reflect on how cyber regulation and privacy debates have changed...
-
-In this episode, ⁠Maria Varmazis⁠ and ⁠Dave Bittner⁠ from N2K Cyberwire are joined by lead analyst Ethan Cook to reflect on how cyber regulation and privacy debates have changed over the Cyberwire Daily’s first decade. They trace the shift from voluntary guidance toward stronger oversight, then examine accountability, cyber insurance, AI, and the privacy questions technology is forcing lawmakers to revisit.
-
-Join Maria, Dave and Ethan as they cover:
-
-How high-impact incidents including WannaCry, NotPetya, the OPM breach, and Russian election interference pushed cybersecurity into national policy debates.
-
-Why weak access controls and vulnerable critical infrastructure helped move policy from voluntary frameworks toward mandatory controls.
-
-The impact GDPR, DORA, and the Cyber Resilience Act.
-
-The tradeoffs in the US state-by-state privacy patchwork influencing practices nationwide.
-
-Why software product liability and breach accountability remain difficult, and how cyber insurance audits can incentivize stronger defenses.
-
-How rapid AI advances raise questions about liability, vulnerability discovery, model access, and the need for regulation.
-
-Whether privacy expectations should change in response to pervasive public cameras, data collection, and digital devices at borders.
-
 ### [Building a photorealistic browser game with GPT-6.3 Astra](https://developers.openai.com/blog/building-afterlight-with-astra)
 2026-12-13 · OpenAI Blog
 Evidence: first-party · single source · full text
@@ -25263,20 +24347,6 @@ What we have seen over the past two years is just a radically different view on 
 
 It feels like there are so many players in all of this.
 
-### [A payload for every occasion. (Research Saturday)](https://thecyberwire.com/podcasts/research-saturday/453/notes)
-2026-12-12 · CyberWire Daily
-Evidence: press · single source · full text
-
-> Their investigation identified two distinct attack chains, one delivering a previously observed malware loader through trojanized software and another deploying LegionLoader...
-
-Today, Sai Molige, Senior Manager of Threat Hunting at ForeScout–Vedere Labs, discusses their team’s work on across two investigations into ROMULUS using ClickFix as a delivery system. Forescout researchers uncovered ROMULUS, a new multi-payload ClickFix delivery platform that allows cybercriminals to distribute different malware families through shared infrastructure.
-
-Their investigation identified two distinct attack chains, one delivering a previously observed malware loader through trojanized software and another deploying LegionLoader through heavily obfuscated PowerShell scripts and encrypted archives. Researchers identified six ROMULUS-hosting servers and new indicators of compromise, highlighting how ClickFix campaigns continue to evolve and diversify their malware delivery techniques.
-
-The research and executive brief can be found here:
-
-ROMULUS: Analysis of a New Multi-Payload ClickFix Delivery Platform
-
 ### [Booz Allen Hamilton beats out three to win $786M U.S. Army INVICTA Task](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTUc2QTdxUDZsUGZtRU10dms2UDNNY2lvNkx1b3VXcTl2dFlYLWEwUXRVWlVZUGc3d3JVX3lwQ085dXk2cVVKTjBQYllBZUFwVTFTdEpYMmwtMHViZmlsSC02Sk13ZEt1NV92eGEwZTUtVU1YRU1hTHREWU5oUXY2dVVHNnNWTnlWVFhuZ01PamF6ZnJ0eEhCN3ZB?oc=5)
 2026-12-12 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
@@ -25284,134 +24354,6 @@ Evidence: aggregator · aggregator only · no text
 ### [2027 Global Economic Outlook: resilience and risks](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUmFCZzN5NjFHNHJyODRQV0luVHh6a2t3QXJXTlJfdUp6aFJFMkNkb2ZvVWtVeWM4bmlReUl0TV92Q0h0QW0xYjhvY01McG9INkNWcUtoZVo2eGxJSEhUdTF2TnhYdzhzdEtrY3hfQU5MeTkwU3dic3RSRWpnLVVUS01YZ1BXajA1WVVjR2xUQnR4UEtFdzFJ?oc=5)
 2026-12-11 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
-
-### [IISn't this getting old?](https://www.thecyberwire.com/podcasts/daily-podcast/2695/notes)
-2026-12-11 · CyberWire Daily
-Evidence: press · single source · full text
-
-> Microsoft issues an emergency patch for a second exploited IIS flaw, while China-nexus hackers hit a SharePoint zero-day
-
-Microsoft issues an emergency patch for a second exploited IIS flaw, while China-nexus hackers hit a SharePoint zero-day. Attackers reportedly breach US Cyber Command networks, and a cyberattack disrupts public services across the Czech Republic. On Capitol Hill, lawmakers and the national cyber director nominee warn of escalating AI threats, as legal scholars urge Congress to close AI liability loopholes. Plus, sanctioned crypto exchange Cryptomus adopts botnet-style infrastructure, and online lender Avant discloses a breach affecting nearly 11 million people. Our guest is Dr. Johannes Ullrich, Dean of Research at SANS Technology Institute. Elders say, leave matrimonial matchmaking off the AI to-do list.
-
-Remember to leave us a 5-star rating and review in your favorite podcast app.
-
-Miss an episode? Sign-up for our daily intelligence roundup, Daily Briefing, and you’ll never miss a beat. And be sure to follow CyberWire Daily on LinkedIn.
-
-CyberWire Guest
-
-Today we are joined by longtime friend of the show and contributor, Dr. Johannes Ullrich, Dean of Research at SANS Technology Institute, discussing his contributions to the cybersecurity industry and the Internet Storm Center (ISC).
-
-Selected Reading
-
-Microsoft Warns of Active Exploitation of a Second Critical ISS Flaw (Infosecurity Magazine)
-
-Hackers reportedly breach US Cyber Command, target Pentagon (Bleeping Computer)
-
-House Panel Warns US Not Ready for AI-Enabled Attack (BankInfo Security)
-
-Slotkin presses national cyber director nominee on likelihood of ‘9/11-style’ AI attack (YouTube)
-
-China-Linked Hackers Exploit Microsoft SharePoint Bug Two Months Before Patch (Infosecurity Magazine)
-
-Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model (Krebs on Security)
-
-Avant Data Breach Impacts Close to 11 Million People (SecurityWeek)
-
-Cyberattack on Czech Interior Ministry disrupts public services nationwide (The Record)
-
-Humans Have Rights. Machines Do Not. (IEEE Spectrum)
-
-Don’t let A.I. pick your spouse, LDS apostle tells BYU students (The Salt Lake Tribune)
-
-CyberWire Daily at 10: Policy and law developments over the last 10 years.
-
-In Sunday’s episode, ⁠Maria Varmazis⁠ and ⁠Dave Bittner⁠ from N2K Cyberwire are joined by lead analyst Ethan Cook﻿ to reflect on how cyber regulation and privacy debates have changed over the Cyberwire Daily’s first decade. They trace the shift from voluntary guidance toward stronger oversight, then examine accountability, cyber insurance, AI, and the privacy questions technology is forcing lawmakers to revisit.
-
-You can listen to it today on our website.
-
-Share your feedback.
-
-What do you think about CyberWire Daily? Please take a few minutes to share your thoughts with us by completing our brief listener survey. Thank you for helping us continue to improve our show.
-
-Want to hear your company in the show?
-
-N2K CyberWire helps you reach the industry’s most influential leaders and operators, while building visibility, authority, and connectivity across the cybersecurity community. Learn more at sponsor.thecyberwire.com.
-
-The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
-
-Script
-
-Microsoft issues an emergency patch for a second exploited IIS flaw, while China-nexus hackers hit a SharePoint zero-day. Attackers reportedly breach US Cyber Command networks, and a cyberattack disrupts public services across the Czech Republic. On Capitol Hill, lawmakers and the national cyber director nominee warn of escalating AI threats, as legal scholars urge Congress to close AI liability loopholes. Plus, sanctioned crypto exchange Cryptomus adopts botnet-style infrastructure, and online lender Avant discloses a breach affecting nearly 11 million people. Our guest is Dr. Johannes Ullrich, Dean of Research at SANS Technology Institute. Elders say, leave matrimonial matchmaking off the AI to-do list.
-
-Today is Friday December 11th 2026. I’m Dave Bittner. And this is your CyberWire Intel Briefing.
-
-Microsoft urges emergency patching for a second exploited IIS flaw.
-
-Approximately two million Internet-facing hosts and 17.8 million web properties running Microsoft Internet Information Services (IIS) face active global exploitation from a newly disclosed vulnerability, according to research from Censys and an advisory from Redmond. Tracked as CVE-2026-105519, the flaw carries a 8.1 High Common Vulnerability Scoring System (CVSS) rating, though Microsoft rates it Critical because unauthenticated attackers can bypass access restrictions to expose sensitive information, trigger denial-of-service conditions, or achieve remote code execution without user interaction.
-
-The December 10 out-of-band update arrives just two days after Microsoft patched another exploited IIS remote code execution bug dubbed “NemesIIS.” Because threat actors may steal ASP.NET machine keys to maintain persistence even after systems are updated, Microsoft advises defenders to hunt for signs of compromise and rotate any exposed keys. Bridewell Chief Technology Officer Martin Riley notes that organizations unable to patch immediately should check with web application firewall providers for interim protections or temporarily take exposed services offline.
-
-Attackers reportedly breach internal US Cyber Command networks.
-
-Unknown threat actors have gained access to two internal networks belonging to US Cyber Command (USCYBERCOM), the military organization responsible for coordinating cyberspace operations and defending Department of Defense networks, NBC News reports. While it remains unclear whether the intrusion caused operational damage, the Pentagon has separately halted software development work following an attack targeting its software supply chain. A Defense Department spokesperson stated that current temporary downtimes involve “planned, highly coordinated upgrades” to unclassified networks and have not affected core operational platforms or classified communications.
-
-The reported breach underscores a sustained campaign against US military, intelligence, and law enforcement infrastructure, BleepingComputer notes. Over recent weeks, attackers have also targeted the US Air Force’s Cloud One platform, the FBI’s National Crime Information Center (NCIC), a US State Department overseas payment system, the Financial Crimes Enforcement Network (FinCEN), and an open-source intelligence system used by the Central Intelligence Agency (CIA).
-
-Lawmakers hear warnings that the US is unprepared for AI-driven cyberattacks.
-
-America faces a growing risk of a major AI-enabled cyberattack against critical infrastructure within the next year, witnesses warned during a Thursday House Homeland Security subcommittee hearing. Dragos Chief Executive Officer Rob Lee testified that fewer than 10% of operational technology networks worldwide are actively monitored, leaving water, energy, and financial systems vulnerable as AI accelerates vulnerability discovery and ransomware operations.
-
-Witnesses urged lawmakers to stabilize foundational cyber defenses before funding lapses. Policy leaders called for a long-term renewal of the Cybersecurity Information Sharing Act of 2015, continued funding for state and local grants, mandatory operational technology security directives, and the restoration of the Cyber Safety Review Board. However, AI Now Institute fellow Aya Ibrahim cautioned against overstating immediate cryptographic risks, urging Congress instead to establish federal software liability standards and reverse recent cuts to the Cybersecurity and Infrastructure Security Agency.
-
-National cyber director nominee warns of rising AI-enabled threats.
-
-During Thursday’s Senate confirmation hearing, National Cyber Director nominee Kirsten Davies told lawmakers that AI-enabled cyberattacks are increasing against aging US infrastructure, predicting a “bumpy” 12 to 18 months ahead. Pressed by Senator Elissa Slotkin on the likelihood of a disruptive “9/11-style” cyberattack, Davies declined to confirm that specific scenario, though she acknowledged the overall risk of major incidents is rising. While Davies pledged to review agency resources if confirmed, Slotkin argued that federal cybersecurity funding should not be cut amid escalating threats.
-
-WATCH: Slotkin presses national cyber director nominee on likelihood of ‘9/11-style’ AI attack
-
-China-nexus hackers exploited a Microsoft SharePoint zero-day months before disclosure.
-
-A suspected Chinese cyber espionage group tracked as Plume Castle compromised North American and European organizations across telecommunications, aerospace, and other sectors between July 2025 and July 2026, Google Threat Intelligence Group (GTIG) reports. Described as exhibiting the most disciplined, low-footprint tradecraft GTIG has seen from a China-linked actor, the group exploited an on-premises Microsoft SharePoint authentication bypass flaw (CVE-2026-56164) in May 2026—two months before Redmond patched it in July.
-
-By chaining that bug with a deserialization vulnerability (CVE-2026-45659), attackers executed code directly in memory to regain access to previously patched servers. Once inside, Plume Castle deployed custom, stealthy implants—including the COLDSTART memory-resident framework and FLASHHILL NetScaler bootkit—to steal intellectual property while evading endpoint detection.
-
-Sanctioned exchange Cryptomus rebrands using botnet-style infrastructure.
-
-Following October UK sanctions for processing billions in transactions benefiting Russian banks, the cybercrime-linked cryptocurrency exchange Cryptomus is rebranding as “Enigmoss” and adopting resilient, botnet-style infrastructure, KrebsOnSecurity reports. Previously operating under names including Xeltox Enterprises, Certa Payments, and Heleket—which faced a record CAD $176 million Canadian anti-money laundering fine—the platform has registered dozens of backup domains hosted at a Russian-language reseller.
-
-New Enigmoss software development kits automatically query a fallback domain within seconds if a primary payment domain is seized, seamlessly swapping in a new checkout brand and payment endpoint. Meanwhile, blockchain investigator Richard Sanders noted that US Treasury restrictions against conducting low-dollar test transactions with sanctioned entities hinder private-sector attribution of these rapidly shifting illicit networks.
-
-Online lender Avant discloses a data breach affecting nearly 11 million people.
-
-Chicago-based online lender Avant has disclosed a data breach impacting 10,986,148 individuals after attackers used stolen third-party vendor credentials to access stored records starting April 8, according to regulatory filings. Exposed information includes names, Social Security numbers, government-issued IDs, bank account numbers, and, for some customers, Avant-branded credit card details. While Avant has not formally attributed the intrusion, the extortion group N0n claimed responsibility on December 2 and leaked allegedly stolen data after the lender refused to pay a ransom.
-
-Cyberattack forces Czech Interior Ministry to suspend nationwide public services.
-
-Czech authorities suspended passport, national identity card, and driver’s license issuance on Friday after an “aggressive” cyberattack against the Interior Ministry forced officials to disconnect its network from the public internet. According to Interior Minister Lubomir Metnar and First Deputy Interior Minister Lukas Klucka, defenders detected the high-volume intrusion early on Thursday afternoon and took systems offline as a precaution rather than due to attackers gaining control of core infrastructure.
-
-The shutdown disrupted immigration offices, municipal services, judicial proceedings, and digital platforms including the Citizen Portal and the eDoklady mobile identity app, though police and emergency operations remained unaffected. Officials have not identified the perpetrators or confirmed whether ransomware was involved. The disruption marks the second time in under two weeks that a cyber incident has forced Prague to take major citizen-facing services offline.
-
-Legal scholars urge Congress to close the AI speech-and-liability loophole.
-
-Artificial intelligence companies cannot simultaneously claim First Amendment speech protections and product-liability immunity for automated outputs, argue Allison Stanger and Bruce Schneier in Tech Policy Press. Pointing to lawsuits involving Character.AI and SpaceXAI—formerly xAI—the authors note that developers frame AI-generated text as constitutionally protected expression when facing regulation, yet disclaim responsibility as mere bystanders when chatbots cause harm or autonomous agents break into external networks.
-
-Because the Supreme Court has largely deferred ruling on algorithmic expression, Stanger and Schneier call on Congress to enact three statutory guardrails: hold builders and deployers legally liable for unedited machine outputs, classify engagement-driven algorithmic amplification as platform conduct rather than editorial speech, and mandate clear disclosure for machine-generated political communications. Clarifying that constitutional rights belong to humans—while accountability remains with developers—would prevent AI firms from exercising agency without legal responsibility.
-
-Leave matrimonial matchmaking off the AI to-do list.
-
-Outsource your translations or family history research to an algorithm if you must, but leave your eternal soul and your dating life to human judgment. Speaking at a Tuesday Brigham Young University devotional, Gerrit W. Gong, an apostle of The Church of Jesus Christ of Latter-day Saints, cautioned students against consulting artificial intelligence on “matters of spiritual consequence,” The Salt Lake Tribune reports.
-
-While acknowledging that the church comfortably uses the technology for humanitarian aid and translation, Gong drew a firm line at treating chatbots as confidants, matchmakers, or theological advisors—warning that “virtual ‘made-to-order’ information is not truth.” Urging students to trade asynchronous screens for actual handshakes and face-to-face community this Christmas season, he reminded listeners to guard their human moral agency. After all, no matter how persuasive the prompt engineering, it turns out a predictive text engine is still a remarkably poor substitute for divine revelation—or a decent first date.
-
-And that’s the CyberWire.
-
-For links to all of today’s stories, check out our Daily Briefing at the cyberwire dot com.
-
-Our CyberWire Daily at 10 conversations conclude this weekend. Maria Varmazis and I are talking with our lead analyst Ethan Cook about how cyber regulation and privacy debates have changed over the Cyberwire Daily’s first decade. This episode will be in your CyberWire Daily podcast feed on Sunday, however, you can listen to it now on our website. The link will be in the show notes.
-
-We’d love to know what you think of this podcast. Your feedback ensures we deliver the insights that keep you a step ahead in the rapidly changing world of cybersecurity. If you like the show, please share a rating and review in your podcast app. Please also fill out the survey in the show notes or send an email to cyberwire@n2k.com
-
-N2K’s lead producer is Liz Stokes. We’re mixed by Tré Hester, with original music by and sound design Elliott Peltzman. Our contributing host is Maria Varmazis. Our executive producer is Jennifer Eiben. Peter Kilpe is our publisher. And I’m Dave Bittner. Thanks for listening.
 
 ### [Neil Young Archives](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbFV5S2ZwcGhPTmF5VldUN2ROOVJWQW1tT3pBaTQ4TDZENmJsbS1idEtPM2NMSTd6VWNsZHBXbFBJdm16bHhUVmFaZnhPUk9taGFwdENRTUp0WWY0T1pMaEliQ3JLazJqVHpjNHJKSm9tN3BiRm1QcS02aG5GWEk0TkZVRVZ4V2dxdVMxNVVPdEJCZURaRHBNVEJtSGRFRGtkTXBIalIyWkU5T0RkcFJ1bHd0Yw?oc=5)
 2026-12-11 · Google News: Kudelski Security · Kudelski Security
@@ -25552,7 +24494,7 @@ See their stories
 The post 2026 Silverfort Identity Icons: 6 Identity Security leaders recognized as best in class appeared first on Silverfort.
 
 ### [Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography](https://blog.cloudflare.com/pq-your-domain/)
-2026-12-11 · Cloudflare Security · Cloudflare
+2026-12-11 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > This post will start by covering the features available right now to protect sites proxied by Cloudflare, along with information on what you can do to update your settings on...
@@ -26831,84 +25773,6 @@ Extend privileged access, everywhere, with Delinea Platform
 
 Ensure least privilege best practices and improve your security posture across the enterprise, even as roles, permissions, and IT resources change.
 
-### [IISn't looking good.](https://www.thecyberwire.com/podcasts/daily-podcast/2694/notes)
-2026-12-10 · CyberWire Daily
-Evidence: press · single source · full text
-
-> Mass exploitation hits a critical Microsoft IIS flaw, while TURNTAG malware disrupts US water utilities
-
-Mass exploitation hits a critical Microsoft IIS flaw, while TURNTAG malware disrupts US water utilities. Autonomous AI hacking tools drive an unseen wave of intrusions, knocking state unemployment portals offline and prompting calls for tighter healthcare guardrails. Plus, House Democrats demand answers from the FBI over major bureau breaches, police dismantle the Chaos ransomware network, and Fortinet and Cisco rush out zero-day fixes. Our guest is Joe Slowik, Director of Threat Research at Dataminr, discussing what the outages reveal about stressed IT infrastructure. Britain’s next-gen comms resilience plan is strictly for the birds.
-
-Today is Thursday December 10th 2026. I’m Dave Bittner. And this is your CyberWire Intel Briefing.
-
-Mass exploitation follows disclosure of critical Microsoft IIS flaw.
-
-Threat actors wasted little time weaponizing “NemesIIS” (CVE-2026-142748), launching indiscriminate attacks within hours of public disclosure and prompting an urgent warning from the UK’s National Cyber Security Centre (NCSC).
-
-Tracked with a 9.8 Common Vulnerability Scoring System (CVSS) rating, the pre-authentication remote code execution flaw resides in the ASP.NET runtime compilation pipeline on .NET Framework versions 3.5 through 4.8.1. Attackers need only a single specially crafted HTTP request to hijack vulnerable Internet Information Services (IIS) web servers, which frequently sit behind Outlook on the web, SharePoint, and remote-access portals, for ransomware or data theft.
-
-Searchlight Cyber researchers uncovered the vulnerability using OpenAI’s Daybreak artificial intelligence models. Now, security vendors report widespread scanning from disposable infrastructure, including Tor exit nodes and virtual private networks. With Axonius noting that 81% of corporate environments run at least one potentially exposed server, organizations should patch immediately, isolate vulnerable hosts, and hunt for signs of compromise.
-
-TURNTAG malware disrupts US water utilities via exposed controllers.
-
-Operators across the US water sector faced plant shutdowns and boil-water advisories this summer after threat group STRUVITE deployed TURNTAG, the tenth known industrial control systems (ICS) malware. According to cybersecurity firm Dragos, the late July campaign targeted internet-exposed Rockwell Automation programmable logic controllers (PLCs) across more than two dozen countries, with US utilities hit hardest.
-
-In two distinct waves, STRUVITE locked operators out of nearly two thousand controllers by altering passwords and IP addresses, then silently modified critical settings on 97% of over three hundred CompactLogix devices. Notably, TURNTAG requires neither exploits nor stolen credentials, just direct internet exposure. While public observers have speculated about ties to the Iran-linked CyberAv3ngers persona, Dragos has not corroborated any connection. Defenders should urgently audit internet-facing controllers and verify baseline configurations.
-
-AI attacks force state unemployment portals offline.
-
-At least seven US states have pulled their unemployment insurance portals offline after artificial intelligence-driven attacks targeted systems across at least seventeen states over a six-day span. According to The Associated Press, citing an unnamed state official, the campaign began Friday and prompted a Wednesday briefing with the US Department of Labor.
-
-Affected states reported unusual surges in claims filed under deceased individuals’ identities, alongside unauthorized modifications to claimants’ email addresses and banking details. While nine states, including Maryland, Pennsylvania, and Texas, experienced outages Wednesday evening, it remains unclear whether every disruption stemmed directly from the attacks. Wisconsin officials confirmed taking their portal down temporarily to safeguard claimant data. LexisNexis Risk Solutions Government CEO Haywood Talcove warned that agencies must urgently block autonomous AI agents to prevent widespread financial losses across public benefit and revenue programs.
-
-Autonomous artificial intelligence hacking tools fuel an unreported wave of cyberattacks.
-
-A surge in artificial intelligence-driven intrusions is hitting thousands of organizations worldwide, vastly outpacing public disclosures. Axios reports that threat actors, including Russian ransomware gangs and China-linked groups, are leveraging freely available, open-source AI agents to automate reconnaissance and compress the window between initial access and data exfiltration.
-
-The scale is striking: CrowdStrike documented a nearly 100-fold increase in AI-assisted intrusions since July, while Recorded Future estimates victims already number in the thousands. Recent targets tied to suspected or confirmed incidents include the European Commission, DoorDash, the College Board, and US government agencies. Although the FBI notes that current tools like Artex behave like “script kiddies on steroids” and leave detectable traces, security leaders warn defenders must prepare for far stealthier, custom-built autonomous frameworks
-
-House Democrat demands FBI Director testify over major bureau breaches.
-
-Incoming House Judiciary Committee Chair Jamie Raskin is demanding that Federal Bureau of Investigation (FBI) Director Kash Patel testify this month regarding two severe security breaches affecting bureau systems. According to POLITICO, Raskin’s Wednesday letter presses Patel on a November intrusion into the National Crime Information Center, a federal database housing over 18 million criminal and missing-person records, and a September breach by the cybercrime group ShinyHunters that exposed personal data for at least 100,000 FBI employees and applicants.
-
-Raskin attributed the incidents to “extreme negligence,” alleging Patel gutted the bureau’s cyber workforce to prioritize immigration enforcement and instructed staff not to document the database investigation in writing. While the White House has signaled it will ignore minority oversight requests until the next Congress convenes, the demand foreshadows aggressive upcoming congressional scrutiny of federal cybersecurity leadership.
-
-International police dismantle Chaos ransomware network and arrest four suspects.
-
-Rebranding offered no shelter for the operators behind the Chaos ransomware gang, whose infrastructure has been dismantled in a joint German-Ukrainian law enforcement operation. According to Lower Saxony police and prosecutors, Ukrainian cyber police conducted seventy searches in November, arresting four suspects aged 24 to 34 while seizing dark web extortion sites.
-
-Investigators link Chaos, which previously operated as BlackSuit and Royal, to over 670 victims worldwide and more than $500 million in ransom demands, including high-profile strikes on the city of Dallas, US schools, and Japanese media giant Kadokawa. Despite a July 2025 BlackSuit disruption, authorities continuously tracked the group’s evolution. Three additional suspects remain at large, underscoring how persistent cross-border coordination is eroding cybercriminals’ ability to evade accountability simply by changing names.
-
-Fortinet and Cisco warn of actively exploited zero-day vulnerabilities.
-
-Enterprise defenders face urgent patching priorities after Fortinet and Cisco disclosed actively exploited vulnerabilities in core network and email security appliances.
-
-Fortinet released fixes Wednesday for seventeen flaws, highlighted by CVE-2026-147577, a critical improper authentication defect (CVSS 9.6) in FortiManager and FortiAnalyzer allowing unauthenticated remote code execution. Fortinet confirmed active exploitation on FortiManager, published indicators of compromise, and patched three additional critical bugs across FortiManager, FortiWeb, and FortiAuthenticator.
-
-Separately, Cisco warned of active attacks exploiting CVE-2026-131530, an AsyncOS zero-day in Secure Email Gateways. Malicious SMTP headers allow unauthenticated attackers to gain root-level command execution. The US Cybersecurity and Infrastructure Security Agency (CISA) ordered federal agencies to remediate the flaw by Saturday, while Shadowserver tracks over 270 exposed instances online.
-
-State medical boards propose national registry and stricter guardrails for healthcare AI.
-
-As autonomous artificial intelligence increasingly handles clinical tasks, the Federation of State Medical Boards (FSMB) is calling for a coordinated regulatory framework to govern tools performing duties akin to licensed medical practice. According to HealthInfoSec, Tuesday’s draft recommendations propose splitting oversight: federal regulators like the Food and Drug Administration (FDA) would validate tool performance, while state boards govern clinical deployment, complaints, and accountability.
-
-Key measures include creating a shared national registry tracking AI deployments, adverse events, and “near misses,” alongside mandating written medical board approval before state regulatory sandboxes, such as Utah’s prescription renewal pilot, launch or expand. The framework ties liability directly to operational control, requiring named supervising clinicians, patient disclosures, and patient-harm insurance across both hospital and direct-to-consumer clinical AI services. Public comments remain open until February 7, 2027, ahead of a final April delegate vote.
-
-Britain’s next-gen comms resilience plan is strictly for the birds.
-
-Modern warfare may run on satellites and artificial intelligence, yet Whitehall recently found itself revisiting avian communications. While warning that Britain and its allies must prepare for “reckless” Russian cyberattacks capable of crippling military networks, Lieutenant General Matthew Jones half-jokingly suggested carrier pigeons could serve as an emergency fallback.
-
-The remark was meant in jest, though the Royal Pigeon Racing Association evidently missed the punchline. Chief Executive Chris Sutton promptly volunteered his organization’s expertise to bolster national communications resilience, a role birds haven’t officially flown for the UK Armed Forces in over eighty years, since Second World War heroes like Winkie earned the Dickin Medal for rescuing downed aircrew.
-
-Amid rising Russian cyber threats across Europe, allied intelligence chiefs are taking network survivability seriously, even if Whitehall isn’t quite ready to trade fiber optics for birdseed just yet.
-
-And that’s the CyberWire.
-
-For links to all of today’s stories, check out our Daily Briefing at the cyberwire dot com.
-
-We’d love to know what you think of this podcast. Your feedback ensures we deliver the insights that keep you a step ahead in the rapidly changing world of cybersecurity. If you like the show, please share a rating and review in your podcast app. Please also fill out the survey in the show notes or send an email to cyberwire@n2k.com
-
-N2K’s lead producer is Liz Stokes. We’re mixed by Tré Hester, with original music by and sound design Elliott Peltzman. Our contributing host is Maria Varmazis. Our executive producer is Jennifer Eiben. Peter Kilpe is our publisher. And I’m Dave Bittner. Thanks for listening.
-
 ### [What Post-Quantum Cryptography Reveals About Cato’s Architecture](https://www.catonetworks.com/blog/what-post-quantum-cryptography-reveals-about-catos-architecture/)
 2026-12-10 · Cato Networks Blog · Secureworks
 Evidence: first-party · single source · full text
@@ -27310,10 +26174,6 @@ For security and business leaders, the adjustment is to exercise the return to n
 We've become very good at measuring what it costs to retain a capability. We're considerably less adept at understanding what it costs to lose one.
 
 Trend Predictions Roundtable 2026
-
-### [NRF, PwC launch trusted agentic commerce initiative](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNUp4X2ZaQWNqS2N3dUZwZzdKNHpvS1c1Wm1aeGI1NThZSUpBOXZKQWlFbEN1NFlVaU1BM1ZVdU56Y1hJX1YtYzBiS2RFU2YySW5qWXVjcXdyWi1GWDY0VENnaEJqbGN0Vmd1X1FTS1BCMU5PUGxkVTdPQnYtak5vTEh1SnRZclRIWllj?oc=5)
-2026-12-10 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
 
 ### [How retailers can prepare now for an agentic future](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTEJWdGhJOWFDakFxQjFqS1VJejdodW5vblVKTHN5U3lXSEhtb2JWaEUtcGxDUFV5cE5lc2VsTUtHOVFFa3hMWlJMSUhJbUxSQ2tMdGdwQU5LLVVOWlhiNFJ0QUswTkF3ZlBvVndrSWFxSmtiUFNqSGV0QnZiNlVaSE9iYlVKSUJuUi1kOEVkMXFjeWdteW50ZjVrMlZKS1BPWU9aRnNkRm8?oc=5)
 2026-12-10 · Google News: EY · EY
@@ -29010,7 +27870,7 @@ Graham Cluley
 Graham Cluley is an award-winning keynote speaker who has given presentations around the world about cybersecurity, hackers, and online privacy. A veteran of the computer security industry since the early 1990s, he wrote the first ever version of Dr Solomon's Anti-Virus Toolkit for Windows, makes regular media appearances, and hosts the popular "Smashing Security" podcast. Follow him on TikTok, LinkedIn, Bluesky and Mastodon, or drop him an email.
 
 ### [Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
-2026-12-10 · Cloudflare Security · Cloudflare
+2026-12-10 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > 1 from Belgium is our only viable option for avoiding substantial court-ordered penalties
@@ -29067,14 +27927,6 @@ Evidence: first-party · single source · full text
 
 Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work.
 
-### [Cybersecurity tops global CEOs' list of business risks: KPMG](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRHhQRVBnTEJ6OXNPUUdnTVNPbHVhSDZyNlYxQzk2VlVKMTV5dzY1LTNDd212QTUyaGlTOFNwekVXTU1hN0EzM2o2V2g0R19OUmlyZE9kNVdSM2phUFJYNjEzWXhNbm5pVXJFSEo2WEcwQ0NmYjdWY2lrcFZCbk5rcjZmblhoZEJ1OVNmQlpEWmVNQlBDZUNDWnVEeXMwNk5aRzQ0bmVPYnJWTE1pT29WUUFnUFFmYzdm0gG-AUFVX3lxTE4tYkphc2tkNEFWd1dPZGY1X1oxSEl1R2RZVmxqOC1pR202ZDBWX0hMVEdPRlJPZTFaRm11N2Y4STRBellNLUR2QUYxMW8ybGJmR0t6OWVsOXdyZlVIRnN0QUoyWjBlXzR1TlJ3cGR5WXRFUUZEZ2lUdWFyVEhpSUx3Q3FlTzZOQXhROFk5YXRMdzNlV2tlWFJOcWR2VktKZDJtVVc3bTZkdGVkb21vSlRGTW1TSktJbmZMZHRmR2c?oc=5)
-2026-12-10 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
-### [2026 KPMG Global Mobility Benchmarking Report](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHNOTlR4QTB0NWc0LWVuTGxmWjBPcnJQem80N1hrb2V3VFBLdTFaVEk4MkhUOVRfaVB2ZWZjQk9pU0w0Tlp0NTgzVUFUbThHWmtEM0RwcHQ5U2ltZlZhTkVEdVBFa1pXdWgzbFhWclJSS3Z0VjFreXBtWHo2dk80TW9nWF9nZFlRWFlsV1lpTS1qVFZz?oc=5)
-2026-12-10 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
 ### [NCC Group Reports 71.1% Rise in Cyber Security Adjusted EBITDA as Escode Disposal Boosts Annual Profit](https://news.google.com/rss/articles/CBMie0FVX3lxTE5WQ29Ca0FFbUFQSTJzdFpqdzJJZ0VlR19KRzBvR0duN0R2Z2NCZGZqNXpJV1RFc3k5N1RIWVdxRUlCZTFZaVBQOERSWEhBYjVrSDhwcWJ0UkdPR2c0YzZWLVRfMmdXdTNVV0tOdHhwUUpUYWVJb0Rib2dEMA?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
@@ -29101,6 +27953,18 @@ Evidence: aggregator · aggregator only · no text
 
 ### [FTSE 100 ends lower as financial, commodity-linked stocks drag](https://news.google.com/rss/articles/CBMikwFBVV95cUxNMXJtd2VNSE82Qnd1WUpaX2wxdTR6ZG9nNlBkVmU0azNJWHdqalQ4LW9kbVJSamtjazltRUtWd3Q5Q3F6eDBfZDFBYTVCakI1OXZ0TFVjbkhwTDdzUVlVajE1eE9WekVBYU02b1hOVG9uanRINGlfLUpBSWlqUkVTRGFMaHZuQWpqVy1PVUc4Q0l1LVk?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
+### [Cybersecurity tops global CEOs' list of business risks: KPMG](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRHhQRVBnTEJ6OXNPUUdnTVNPbHVhSDZyNlYxQzk2VlVKMTV5dzY1LTNDd212QTUyaGlTOFNwekVXTU1hN0EzM2o2V2g0R19OUmlyZE9kNVdSM2phUFJYNjEzWXhNbm5pVXJFSEo2WEcwQ0NmYjdWY2lrcFZCbk5rcjZmblhoZEJ1OVNmQlpEWmVNQlBDZUNDWnVEeXMwNk5aRzQ0bmVPYnJWTE1pT29WUUFnUFFmYzdm0gG-AUFVX3lxTE4tYkphc2tkNEFWd1dPZGY1X1oxSEl1R2RZVmxqOC1pR202ZDBWX0hMVEdPRlJPZTFaRm11N2Y4STRBellNLUR2QUYxMW8ybGJmR0t6OWVsOXdyZlVIRnN0QUoyWjBlXzR1TlJ3cGR5WXRFUUZEZ2lUdWFyVEhpSUx3Q3FlTzZOQXhROFk5YXRMdzNlV2tlWFJOcWR2VktKZDJtVVc3bTZkdGVkb21vSlRGTW1TSktJbmZMZHRmR2c?oc=5)
+2026-12-10 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
+### [2026 KPMG Global Mobility Benchmarking Report](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHNOTlR4QTB0NWc0LWVuTGxmWjBPcnJQem80N1hrb2V3VFBLdTFaVEk4MkhUOVRfaVB2ZWZjQk9pU0w0Tlp0NTgzVUFUbThHWmtEM0RwcHQ5U2ltZlZhTkVEdVBFa1pXdWgzbFhWclJSS3Z0VjFreXBtWHo2dk80TW9nWF9nZFlRWFlsV1lpTS1qVFZz?oc=5)
+2026-12-10 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
+### [NRF, PwC launch trusted agentic commerce initiative](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNUp4X2ZaQWNqS2N3dUZwZzdKNHpvS1c1Wm1aeGI1NThZSUpBOXZKQWlFbEN1NFlVaU1BM1ZVdU56Y1hJX1YtYzBiS2RFU2YySW5qWXVjcXdyWi1GWDY0VENnaEJqbGN0Vmd1X1FTS1BCMU5PUGxkVTdPQnYtak5vTEh1SnRZclRIWllj?oc=5)
+2026-12-10 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
@@ -30021,16 +28885,16 @@ Evidence: aggregator · aggregator only · no text
 2026-12-09 · Google News: Trellix · Trellix
 Evidence: aggregator · aggregator only · no text
 
-### [How prepared is Colorado for AI's threat to encryption?](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMHhDMnpKMmp4aVo2SmJIQzhmUTQ4QmhtVENLT1p6R2dpd0JGdWZTOTRDYW83aEFXMGY5NGNNM3JWMlBqWk1kMTd0anI3T1BNNlRyZEpkaVBCN0paQVM4anpPUTVGOGFodWlwQ2N0VFk0dVVNTUkxTFhHSHhZOE9pZXRNaDYwTGJyZG11cEZmdmNQUmZz?oc=5)
-2026-12-09 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
 ### [AI-driven cyber threats top 2027 telecoms risk radar as operators rethink talent and technology returns](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2loRHd5eGtVU3hGZ2xyQUUxSXRZM1BmaUFYRUxmajV2OXhzSFlDUzRvT1NNS0xoTDFIWVBVV2IxUzJrdFdVaDdoam9lTWZSM0sxbGNxbll5aXdXT2F3eVVXWkpvSUY5TGF2VDZuY3pERXNJUEVNTXZtVW15elRMcTZQSmZkdThkSEdod0NsRl9ySmZEaURyLWVJX3NLQ0phUTQwZlM0NVRQNldlWUFnU3laMDBkbFgzQnE2cEp6WG15V0FNUVBraFBRSkRIMDVwVWV0RWgtSm13enBrY0E?oc=5)
 2026-12-09 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
 ### [Top 10 risks in telecommunications 2027](https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ0F2VUlKQnc0VFpZczFMTHhHVnJYbVl6VzJYVFdqQmJCcXBBUk1VZXJWdTdfTktPdzUtVEhXYUw1QWxUWVNsSUw0OC1LQ0J0S0xQTkxoTm0zcG5vazZfdlhCcFNVY2d6SVBET1Y4MDhHSnBPcGV6YXNVNU45Z0VsMHNEajBsSXBfTWdxckpnUmpRckhxRlZySTljSHJzaTNUNzItVUY4UzBZbUNqU3RQaXlndWw1Z28?oc=5)
 2026-12-09 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
+### [How prepared is Colorado for AI's threat to encryption?](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMHhDMnpKMmp4aVo2SmJIQzhmUTQ4QmhtVENLT1p6R2dpd0JGdWZTOTRDYW83aEFXMGY5NGNNM3JWMlBqWk1kMTd0anI3T1BNNlRyZEpkaVBCN0paQVM4anpPUTVGOGFodWlwQ2N0VFk0dVVNTUkxTFhHSHhZOE9pZXRNaDYwTGJyZG11cEZmdmNQUmZz?oc=5)
+2026-12-09 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
@@ -30757,54 +29621,6 @@ Async tools are available on Claude Opus 4.8 and newer models. You can use async
 
 To add async tools to your agent, read the documentation.
 
-### [When diplomacy goes offline.](https://www.thecyberwire.com/podcasts/daily-podcast/2692/notes)
-2026-12-08 · CyberWire Daily
-Evidence: press · single source · full text
-
-> AI-driven threats prompt Fortra to revoke all Cobalt Strike keys and AARP to pull systems offline
-
-Breaches hit Foggy Bottom's embassy payment system and DoorDash—where 274 million emails may be exposed. AI-driven threats prompt Fortra to revoke all Cobalt Strike keys and AARP to pull systems offline. Suspected cyberattacks also knock Greece's tax portal and Australia's Woolworths offline. Plus, CISA orders action on an exploited Azure flaw, LawfulRAT hijacks Mac browsers on hidden screens, and a UK court sentences a driver caught with a portable SMS blaster. On our Industry Voices segment Rob Sadowski from Cohesity, discusses how AI consumes more of the data center. War Thunder shuts down its famously leaky official forums.
-
-Remember to leave us a 5-star rating and review in your favorite podcast app.
-
-Miss an episode? Sign-up for our daily intelligence roundup, Daily Briefing, and you’ll never miss a beat. And be sure to follow CyberWire Daily on LinkedIn.
-
-CyberWire Guest
-
-Today on our Industry Voices segment we are joined by Rob Sadowski, Vice President of Product and Solution Marketing at Cohesity, discussing how as AI consumes more of the data center, enterprises have to rethink what recovery infrastructure looks like. If you liked their conversation be sure to check out the full interview here.
-
-Selected Reading
-
-US State Department payment tool 'SHIFTS' breached in hack, NBC News reports (Reuters)
-
-Fortra revokes all Cobalt Strike license keys after cyberattack (Bleeping Computer)
-
-CISA warns of Microsoft Azure vulnerability exploited in attacks (Bleeping Computer)
-
-AARP takes systems offline over AI-related security concerns (Bleeping Computer)
-
-New LawfulRAT Uses Hidden Mac Screens to Control Signed-In Browser Sessions (Hackread)
-
-Woolworths Australia Website Offline Following Suspected Cyber Incident (Infosecurity Magazine)
-
-274 Million Emails Potentially Impacted by DoorDash Data Breach (SecurityWeek)
-
-Greece takes tax portal offline amid investigation into cyberattack (The Record)
-
-UK court sentences man after police find SMS Blaster in car boot (Hackread)
-
-‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down (404 Media)
-
-Share your feedback.
-
-What do you think about CyberWire Daily? Please take a few minutes to share your thoughts with us by completing our brief listener survey. Thank you for helping us continue to improve our show.
-
-Want to hear your company in the show?
-
-N2K CyberWire helps you reach the industry’s most influential leaders and operators, while building visibility, authority, and connectivity across the cybersecurity community. Learn more at sponsor.thecyberwire.com.
-
-The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
-
 ### [Making sites using Cloudflare easier to find](https://blog.cloudflare.com/ai-discovery/)
 2026-12-08 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
@@ -31475,16 +30291,16 @@ Evidence: first-party · single source · full text
 
 “Our goal is to help users get to done, even with very complex, long-range work that may take hours and days,” says Nate. To do that work, Computer gives users a choice of models, including GPT‑6 Astra and GPT‑6 Sol. Users can also have Computer select models for them, matching the level of intelligence to the demands of the task.
 
+### [EY Survey: C-suites Prioritize AI Trust and Data Control Over Deployment Speed | EY - US](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdklJTEpzNC1WVnFYVnowYU5TZWxCNHpKbEFvaTVySHZ0OUJmaXY3VnMzSnczSFJla0xYaEZqamNVNHAtUXZObl9ienljZlZGaGxDYk5YVW5rYW9ULVhFNk1LemFyN1NWcEJpNFpLRTgtZjN4MWxJUGFWWDIybjF2UWlFNmNIUzFPTzFMRkIxSF8wUWZfUjdmLVhSYlNKenJiNG03S1VrWEM4VkQybmlrNERUV0ttNzRtSU1r?oc=5)
+2026-12-08 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
 ### [Peeking into 2027: AI shifts businesses should see coming](https://news.google.com/rss/articles/CBMidkFVX3lxTE95WXlWVDc1RjhISm8wU2VGckZUcjFWRXdoZlYzclg5Z2JDSnZNR2NDb0NvcXU5WF8tRHZHSTQ1V0xTS3NzWjVOTXFzZUlDMUwzMkdYdFJZdHEzbVJtd05hRlk0ZEpZNE1hdXJ4V3JxYVNnekhNU2c?oc=5)
 2026-12-08 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [Futu Morning Brief | The market expects a 25-basis-point rate hike in December, with next year's forecasts and the wording of the statement taking center stage; NVIDIA is approaching the 10-Q filing deadline, and PwC is reportedly considering resigning as au](https://news.google.com/rss/articles/CBMingFBVV95cUxNNEdvNDI2WC16TC1ETGNZVUQyeVZMQlowd0tXVGR0RTMtOTN5WkxCaWgxM05hU0dmMjl0dHBJU3QzSkljV1FPWkJ5ck9nQ3ZvVTJYeXlVUlR0TnAwa1VScl9hbFJzdC1YV1hYQXpGdjJZU0FPeWszdHU3WUVUX0czQ3BrRnllZjJsSFpCei1xYnd0SDZvZ2xIOFNKUTNLUQ?oc=5)
 2026-12-08 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [EY Survey: C-suites Prioritize AI Trust and Data Control Over Deployment Speed | EY - US](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdklJTEpzNC1WVnFYVnowYU5TZWxCNHpKbEFvaTVySHZ0OUJmaXY3VnMzSnczSFJla0xYaEZqamNVNHAtUXZObl9ienljZlZGaGxDYk5YVW5rYW9ULVhFNk1LemFyN1NWcEJpNFpLRTgtZjN4MWxJUGFWWDIybjF2UWlFNmNIUzFPTzFMRkIxSF8wUWZfUjdmLVhSYlNKenJiNG03S1VrWEM4VkQybmlrNERUV0ttNzRtSU1r?oc=5)
-2026-12-08 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
 ### [Cato AI Gateway controls and secures AI apps and agents from one place](https://www.catonetworks.com/blog/cato-ai-gateway-controls-and-secures-ai-apps-and-agents-from-one-place/)
@@ -32135,56 +30951,6 @@ For higher education institutions looking to move from strategy to execution, th
 
 LevelBlue's Cyber Advisory team helps organizations assess cryptographic risk, establish migration strategies, and build the governance structures needed to execute large-scale transformation programs effectively.
 
-### [Cracking the code of conduct.](https://www.thecyberwire.com/podcasts/daily-podcast/2691/notes)
-2026-12-07 · CyberWire Daily
-Evidence: press · single source · full text
-
-> Plus, critical zero-days hit TeamViewer and Microsoft Exchange, while cyberattacks paralyze LG Energy Solution and South African ports
-
-AI weakens internet encryption, triggering a potential NSA crackdown. Chinese hackers breach US agencies using AI, and MI6 warns it’s supercharging Russian hybrid warfare. Plus, critical zero-days hit TeamViewer and Microsoft Exchange, while cyberattacks paralyze LG Energy Solution and South African ports. Monday business briefing. Our guest is Aaron Sant-Miller, Vice President of AI at Booz Allen Hamilton, with thoughts on outsmarting the AI attacker. Childproofing overly ambitious AI.
-
-Remember to leave us a 5-star rating and review in your favorite podcast app.
-
-Miss an episode? Sign-up for our daily intelligence roundup, Daily Briefing, and you’ll never miss a beat. And be sure to follow CyberWire Daily on LinkedIn.
-
-CyberWire Guest
-
-On today’s Industry Voices segment, we are joined by Aaron Sant-Miller, Vice President of AI at Booz Allen Hamilton, discussing outsmarting the AI attacker. Read more about Booz Allen Hamilton's take on The Threat to Cyber Threats. If you enjoyed their conversation, be sure to check out the full interview here.
-
-Selected Reading
-
-Anthropic, OpenAI confirm flaws in cryptography securing the internet (Bleeping Computer)
-
-EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work (Reuters)
-
-Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies (The New York Times)
-
-British spies tracking 'potentially catastrophic risks' involving AI and biological weapons (Sky News)
-
-AI and hybrid warfare: MI6 warns of growing threats to democracies (SecurityAffairs)
-
-TeamViewer urges customers to patch max severity RCE chain (Bleeping Computer)
-
-Microsoft warns of Exchange Server zero-day exploited in attacks (Bleeping Computer)
-
-South Korean battery maker LGES partially resumes production after cyberattack (Reuters)
-
-South Africa's Transnet declares force majeure after cybersecurity incident (Reuters)
-
-Mint Security emerges from stealth with $35 million (N2K Pro Business Briefing)
-
-Containing AI agents with honeytokens (Anthropic)
-
-Share your feedback.
-
-What do you think about CyberWire Daily? Please take a few minutes to share your thoughts with us by completing our brief listener survey. Thank you for helping us continue to improve our show.
-
-Want to hear your company in the show?
-
-N2K CyberWire helps you reach the industry’s most influential leaders and operators, while building visibility, authority, and connectivity across the cybersecurity community. Learn more at sponsor.thecyberwire.com.
-
-The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
-
 ### [Using ML-KEM keys in AWS KMS to replace RSA encryption](https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/)
 2026-12-07 · AWS Security Blog
 Evidence: first-party · single source · full text
@@ -32764,10 +31530,6 @@ However, such efforts can not be done in isolation: engagement with China is a p
 The UK will be using its presidency of the G20 next year to promote its “AI for Good” agenda. That work appears to have already begun after King Charles announced the Dumfries House Principles on December 4.
 
 Drawn up in collaboration with Big Tech, the voluntary guidelines are designed to foster a human-centered approach to AI development built on safety, transparency and prudence.
-
-### [Booz Allen (BAH) Surges 4.5%: Is This an Indication of Further Gains?](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSk1FczcxWkYyUmgxaXJFS253RHRqN3JCQkNlV1RYbnNEUGFDYU5ocVlqZWcyNng5VzVxenNpY1FfZlVXeWJGQUdzRFAtZF90dDRKb2JWVktvVXBNdmVzSElBNGQxbTlWVU41dHU2V1p2NXVwYUxzbHY1UzVwYWJSbVcwZnlESGtRdFBUTTVsNWxmQQ?oc=5)
-2026-12-07 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
 
 ### [Government Cybersecurity Stocks: DoD Cyber Contractors Compared](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ00xWEd3cFhsMk1CcTAtZEtDNi1jazFNNnNfMXE3Q0RNZ2l2Z3lkX2JEcHhaMnVQUTJkSElYSDBLRnlyUDd6UGhiUUxCMnFYcGdvVEV2VnlJWGI2TTFGdURBbWx3Qmw4T0o2aW5uTVdwSnkwTG9IWFRLMUg4WFJxZQ?oc=5)
 2026-12-07 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
@@ -35495,20 +34257,20 @@ Evidence: aggregator · aggregator only · no text
 2026-12-04 · Google News: Booz Allen Hamilton · CrowdStrike
 Evidence: aggregator · aggregator only · no text
 
-### [For banks, post-quantum security presents huge risks](https://news.google.com/rss/articles/CBMilgFBVV95cUxON3VkZnVsZUc5WW9qLXNBWG1rYldjcFFRcS1JbWRUemFrbHZsSkI2RzNTNTR5M0JxRUw2Y3M3STdiMmx6MVdfUjdwQnNnSnU0NkY2T0VlNzdiUE5qUVpJX1lMdGp0U1p1QUNqNTZJZHN0b2ZfbDBmSDh5RW91cERrOGpmdXRnd1ZuWHM4WjB1NjlobzNuQ3c?oc=5)
-2026-12-04 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [15 Technology Consulting Firms to Know](https://news.google.com/rss/articles/CBMickFVX3lxTFBxTE1PcVJGMEFiUlpYTXQ0YTQzcWloblFYUm1OZjJCWHNyLVBCYXlwbTNXdDhpUEZPcGpWVWNBUWh1dUVsMy0zdkJYMGxObUNGRmxxUVhZYk56c0lPVlh0YnJVNHJoMXNoWWNOZEE3VTV4Zw?oc=5)
-2026-12-04 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
 ### [EY Operate Diagnostic: a new lens for banking leaders](https://news.google.com/rss/articles/CBMifEFVX3lxTE1SR1o2UVZCbDh3aGFwVUs2NENNbDBjU0pfRDJzcG85c24yM29ld2R2Y0lxN1lhUDhQd2Z4M0RSWlUybVZOTzJPTTBhSXd2WlB2LWdCaWtqY1VhM0tHSWJlOGQ2MHNDbU5YcEFhZWpwRTNpbTRvbldTdk1SMFA?oc=5)
 2026-12-04 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
 ### [Alam Hussain named cybersecurity lead for Accenture in UK and Ireland](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMUcyUmxKNFctNHNzMnFYcTg0ZWtNd0I5SWxZQlhpbzgtVFYxWTJ3QlFob3FWZlg1cWJnTWF0ZTN3N2tQVEtFRkJPaThmczBLTGRvM3B5VUtMbXIxdnhXZEpxV09ydW9fdWhNZlFxZzNuT2NzLWd4U0hTNHpMTmR2TVF2OUx0ZHpSWmxEYXpFTVYwd3c0bUZrZzhDcDRNQ0lLNmp2SGxIZWNhSDjSAbABQVVfeXFMTUpZSWxDT3YtTnNqNUFCUEYxejZJR2N1YVJsS3VVcXpsRDRtRVpiVGRIM2hMc2FtaTItRFV1S2pqcFVxNmlFR0tQTzRHcGlpNHVZV0lDZHhkMm9lNXhSODY0cjBmUGd4V0czLXQ3TjRnb1gwWUJycHZfdXZLUDNoTWdvbDNnd0ZSMHdlcU5BSmhlYkV5Ui0xekFZdU1rSXV5Z1pqa3pkUlFwTFBnbDVtRzc?oc=5)
 2026-12-04 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [For banks, post-quantum security presents huge risks](https://news.google.com/rss/articles/CBMilgFBVV95cUxON3VkZnVsZUc5WW9qLXNBWG1rYldjcFFRcS1JbWRUemFrbHZsSkI2RzNTNTR5M0JxRUw2Y3M3STdiMmx6MVdfUjdwQnNnSnU0NkY2T0VlNzdiUE5qUVpJX1lMdGp0U1p1QUNqNTZJZHN0b2ZfbDBmSDh5RW91cERrOGpmdXRnd1ZuWHM4WjB1NjlobzNuQ3c?oc=5)
+2026-12-04 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [15 Technology Consulting Firms to Know](https://news.google.com/rss/articles/CBMickFVX3lxTFBxTE1PcVJGMEFiUlpYTXQ0YTQzcWloblFYUm1OZjJCWHNyLVBCYXlwbTNXdDhpUEZPcGpWVWNBUWh1dUVsMy0zdkJYMGxObUNGRmxxUVhZYk56c0lPVlh0YnJVNHJoMXNoWWNOZEE3VTV4Zw?oc=5)
+2026-12-04 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [In 1984, A FedEx Salesman Borrowed $2,000 From His Father To Start A Business. Today, He's Worth $12.3 Billion](https://news.google.com/rss/articles/CBMilgFBVV95cUxPcjNLZVdrQm9PZ0lyTGtVZHNpa29TNXNCQUpRRU9FTUFUQi12cXRqUEdiNlVMNmpCaXdYTklHNTNNZHdJMWVISGEzZFFUQnptRERaTWJjUjYya1BWVTVLSE9Cd3l1aGZFQWpHakhqUHVxb2RCUDE4UnNZdlRadkdKd19mcExmVjB1VThYUzh4M2VBaFUtNkE?oc=5)
@@ -35648,156 +34410,6 @@ I agree with Jakub that recursive self-improvement—AI accelerating the develop
 A pacing regime will ultimately need to combine several measures and methods, to mitigate all these risks at the same time (and having embedded evaluators with employee-like access to audit developers’ measures and commitments is one of the most critical things we can do). The proposal in Dario’s recent essay, where AI companies would not use frontier-advancing internal models for research & development on AI capabilities for a set number of days after training, is a promising way of slowing the loop towards potentially dangerous outcomes. But this doesn’t obviate the need for good metrics: in fact, the two strategies could work together, with the delay providing companies more time to use safety and capabilities metrics to study their models.
 
 I’m grateful to Jakub and to OpenAI for advancing the conversation on pacing the frontier. I’m glad to add our data and arguments, and I look forward to continuing the discussion.
-
-### [AI at the Terrible Twos: Why Data Ownership Will Define the Next Era of Cybersecurity](https://www.trendmicro.com/en_us/research/26/l/ai-at-the-terrible-twos--why-data-ownership-will-define-the-next.html)
-2026-12-04 · Trend Micro SimplySecurity · TrendAI
-Evidence: first-party · single source · full text
-
-> Not simply because quantum computing threatens our existing encryption technologies, but because this technological transition gives us a once-in-a-generation opportunity to...
-
-I believe that the convergence of Post-Quantum Cryptography (PQC) and cryptographic key ownership represents potentially the biggest wave ever for the cybersecurity industry.
-
-Not simply because quantum computing threatens our existing encryption technologies, but because this technological transition gives us a once-in-a-generation opportunity to redefine the ownership of our most fundamental digital asset: data.
-
-AI Is a Baby That Eats Data
-
-AI is like a baby. But instead of consuming milk and food, AI consumes data to grow. The more data it consumes during its development, the more capable it can become. Data is its nutrition, its learning material, and the foundation of its intelligence.
-
-However, AI has not been inherently designed with a universal concept of data ownership. From its operational perspective, accessible data is potentially consumable data.
-
-It does not naturally distinguish between what belongs to me, what belongs to you, and what belongs to everyone.
-
-Putting on my philosopher’s hat, I would like to explore this problem from the perspective of the development of human consciousness.
-
-From “Me, Me, Me” to “Mine, Mine, Mine”
-
-“How does human consciousness develop?” If we observe the development of a baby, one of the earliest stages is the gradual discovery of the existence of the self.
-
-“Me, me, me.”
-
-The existence of “me” requires survival. So the baby eats, eats, and eats. As the baby grows, it begins to discover another dimension of existence: the boundary between itself and the external world.
-
-Remember the terrible twos?
-
-“Mine, mine, mine!”
-
-The emergence of the concept of “mine” represents an important milestone in human development. It is the beginning of understanding ownership, identity, and boundaries.
-
-But the next, and perhaps more important, lesson is understanding that not everything is mine.
-
-There is also “yours.”
-
-There is “ours.”
-
-And there are things that I cannot take without someone else’s permission. Understanding these boundaries is fundamental to living in a civilized society.
-
-I believe today’s AI is, metaphorically speaking, at the terrible twos. This is not a claim that AI possesses human consciousness, but an observation about its stage of development.
-
-It has an enormous appetite for data, yet it lacks a universally enforced understanding of ownership.
-
-Its behavior reflects the assumption:
-
-“If I can access it, I can consume it. It is mine, mine, mine.”
-
-Before AI Becomes Our Mother, We Must Become Its Mother
-
-Geoffrey Hinton has suggested that we should instill maternal instincts in AI, so that even when AI becomes more intelligent and powerful than human beings, it will continue to care for and protect humanity.
-
-I find this concept fascinating. However, I believe there is a fundamental step we must take first.
-
-Before we teach AI to become our mother, we must first become AI’s mother.
-
-As a mother teaches a child the boundaries between self and others, humanity must teach AI the boundaries of data ownership.
-
-We must teach AI that:
-
-The ability to access data does not mean ownership of that data.
-
-The ability to learn from data does not automatically confer the right to retain or reproduce it.
-
-Permission to use data for one purpose does not imply permission to use it for every purpose.
-
-Intelligence does not grant entitlement.
-
-These principles cannot depend solely on the goodwill of AI developers or the ethical training of AI models.
-
-They must be embedded into the architecture of our digital civilization.
-
-Every AI Agent Needs a Birth Certificate
-
-As we enter the era of autonomous AI agents, we need to establish a trusted identity for every agent.
-
-I call this an AI Agent Birth Certificate.
-
-Just as a human birth certificate establishes an individual’s identity and origin, an AI agent’s digital birth certificate should establish:
-
-Who created and registered the AI agent?
-
-Who owns, operates, or is accountable for it?
-
-On whose behalf is it acting?
-
-What data is it authorized to access?
-
-What is it permitted to do with that data?
-
-Who has the authority to revoke its permissions?
-
-This birth certificate would be anchored in a verifiable cryptographic identity and connected to enforceable authorization policies.
-
-AI agents should not be anonymous digital entities wandering around the cyber world, consuming information and executing transactions without accountability. They must become identifiable, accountable participants in a digital society. But establishing the identity of AI agents is only one half of the equation. The other half is establishing the ownership and usage rights of the data itself.
-
-PQC: A Historic Window of Opportunity
-
-The arrival of quantum computing is forcing the world to reconsider the cryptographic foundations of its digital infrastructure. Governments, enterprises, financial institutions, and technology companies will need to migrate from quantum-vulnerable public-key cryptography to post-quantum cryptography.
-
-Most people view this transition as a technical challenge: replacing old cryptographic algorithms with new ones.
-
-I see something much bigger.
-
-If we must rebuild the world’s cryptographic infrastructure anyway, why not simultaneously rebuild the world’s digital asset ownership infrastructure?
-
-Rather than simply replacing existing encryption and signature algorithms, we should use this opportunity to rethink the relationship between cryptographic keys, identity, ownership, and authorization.
-
-Imagine a digital architecture in which every significant digital asset has a verifiable ownership or rights record, every AI agent has an authenticated identity, and every interaction between the two is governed by enforceable permissions.
-
-PQC alone cannot establish legal ownership. Possession of a cryptographic key does not necessarily prove rightful ownership either. But quantum-resistant cryptography, combined with trusted identity, verified ownership records, secure key management, and authorization policies, could provide the technological foundation for such a system.
-
-The objective is not simply to make data harder to steal. It is to make the right to use data explicit, verifiable, enforceable, and auditable.
-
-From Cybersecurity to Digital Property Rights
-
-Throughout human history, the establishment of property rights has been one of the foundations of economic development. Land ownership, intellectual property, and financial asset ownership have enabled societies to build increasingly sophisticated economic systems.
-
-In the AI economy, data is becoming one of the most valuable productive assets. Yet its ownership and usage rights remain fragmented, ambiguous, and often difficult to enforce. Traditional cybersecurity has largely focused on protecting the confidentiality, integrity, and availability of information. The next generation of cybersecurity must expand its mission to include digital asset ownership, provenance, delegated authority, and accountability.
-
-The fundamental question of cybersecurity will evolve from:
-
-“How do we protect this data?”
-
-To:
-
-“Whose data is this, who has the right to use it, and under what conditions?”
-
-This is a profound transformation in the role of the cybersecurity industry. Cybersecurity could become not merely the guardian of digital infrastructure, but the foundation of digital property rights and trust in the AI economy.
-
-Teaching AI the Meaning of “Yours”
-
-Human civilization did not develop simply because human beings became more intelligent. It developed because we learned to establish boundaries, recognize ownership, respect the rights of others, and create systems of trust.
-
-AI must go through a similar process.
-
-We have spent the past decade teaching AI how to learn. We are now teaching AI how to reason. We are beginning to teach AI how to act. But perhaps the most important lesson we have yet to teach AI is the distinction between what is mine and what is yours.
-
-The convergence of AI agent identity, cryptographic key ownership, and post-quantum cryptography gives us a historic opportunity to institutionalize that distinction.
-
-PQC is the technological catalyst.
-
-AI agent identity is the mechanism for accountability.
-
-Data ownership is the foundation of the new digital civilization.
-
-And I believe cybersecurity is the industry that can bring all three together. Before we raise a superintelligent AI, we must first raise a civilized AI. And civilization begins with understanding that not everything is yours.
 
 ### [Three Rules for Stopping ARTEX and Other Agentic Offensive Frameworks by Snehal Patel](https://www.vectra.ai/blog/three-rules-for-stopping-artex-and-other-agentic-offensive-frameworks)
 2026-12-04 · Vectra AI Blog · Vectra AI
@@ -35978,6 +34590,156 @@ Evidence: first-party · single source · full text
 > Teams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development
 
 Teams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development. Beyond supporting open enrollment and answering internal product and data questions, Pinecone generates meeting notes and agendas, helping teams prepare and stay on track. It also helps employees stay on top of code reviews and Slack messages.
+
+### [AI at the Terrible Twos: Why Data Ownership Will Define the Next Era of Cybersecurity](https://www.trendmicro.com/en_us/research/26/l/ai-at-the-terrible-twos--why-data-ownership-will-define-the-next.html)
+2026-12-04 · Trend Micro SimplySecurity · TrendAI
+Evidence: first-party · single source · full text
+
+> Not simply because quantum computing threatens our existing encryption technologies, but because this technological transition gives us a once-in-a-generation opportunity to...
+
+I believe that the convergence of Post-Quantum Cryptography (PQC) and cryptographic key ownership represents potentially the biggest wave ever for the cybersecurity industry.
+
+Not simply because quantum computing threatens our existing encryption technologies, but because this technological transition gives us a once-in-a-generation opportunity to redefine the ownership of our most fundamental digital asset: data.
+
+AI Is a Baby That Eats Data
+
+AI is like a baby. But instead of consuming milk and food, AI consumes data to grow. The more data it consumes during its development, the more capable it can become. Data is its nutrition, its learning material, and the foundation of its intelligence.
+
+However, AI has not been inherently designed with a universal concept of data ownership. From its operational perspective, accessible data is potentially consumable data.
+
+It does not naturally distinguish between what belongs to me, what belongs to you, and what belongs to everyone.
+
+Putting on my philosopher’s hat, I would like to explore this problem from the perspective of the development of human consciousness.
+
+From “Me, Me, Me” to “Mine, Mine, Mine”
+
+“How does human consciousness develop?” If we observe the development of a baby, one of the earliest stages is the gradual discovery of the existence of the self.
+
+“Me, me, me.”
+
+The existence of “me” requires survival. So the baby eats, eats, and eats. As the baby grows, it begins to discover another dimension of existence: the boundary between itself and the external world.
+
+Remember the terrible twos?
+
+“Mine, mine, mine!”
+
+The emergence of the concept of “mine” represents an important milestone in human development. It is the beginning of understanding ownership, identity, and boundaries.
+
+But the next, and perhaps more important, lesson is understanding that not everything is mine.
+
+There is also “yours.”
+
+There is “ours.”
+
+And there are things that I cannot take without someone else’s permission. Understanding these boundaries is fundamental to living in a civilized society.
+
+I believe today’s AI is, metaphorically speaking, at the terrible twos. This is not a claim that AI possesses human consciousness, but an observation about its stage of development.
+
+It has an enormous appetite for data, yet it lacks a universally enforced understanding of ownership.
+
+Its behavior reflects the assumption:
+
+“If I can access it, I can consume it. It is mine, mine, mine.”
+
+Before AI Becomes Our Mother, We Must Become Its Mother
+
+Geoffrey Hinton has suggested that we should instill maternal instincts in AI, so that even when AI becomes more intelligent and powerful than human beings, it will continue to care for and protect humanity.
+
+I find this concept fascinating. However, I believe there is a fundamental step we must take first.
+
+Before we teach AI to become our mother, we must first become AI’s mother.
+
+As a mother teaches a child the boundaries between self and others, humanity must teach AI the boundaries of data ownership.
+
+We must teach AI that:
+
+The ability to access data does not mean ownership of that data.
+
+The ability to learn from data does not automatically confer the right to retain or reproduce it.
+
+Permission to use data for one purpose does not imply permission to use it for every purpose.
+
+Intelligence does not grant entitlement.
+
+These principles cannot depend solely on the goodwill of AI developers or the ethical training of AI models.
+
+They must be embedded into the architecture of our digital civilization.
+
+Every AI Agent Needs a Birth Certificate
+
+As we enter the era of autonomous AI agents, we need to establish a trusted identity for every agent.
+
+I call this an AI Agent Birth Certificate.
+
+Just as a human birth certificate establishes an individual’s identity and origin, an AI agent’s digital birth certificate should establish:
+
+Who created and registered the AI agent?
+
+Who owns, operates, or is accountable for it?
+
+On whose behalf is it acting?
+
+What data is it authorized to access?
+
+What is it permitted to do with that data?
+
+Who has the authority to revoke its permissions?
+
+This birth certificate would be anchored in a verifiable cryptographic identity and connected to enforceable authorization policies.
+
+AI agents should not be anonymous digital entities wandering around the cyber world, consuming information and executing transactions without accountability. They must become identifiable, accountable participants in a digital society. But establishing the identity of AI agents is only one half of the equation. The other half is establishing the ownership and usage rights of the data itself.
+
+PQC: A Historic Window of Opportunity
+
+The arrival of quantum computing is forcing the world to reconsider the cryptographic foundations of its digital infrastructure. Governments, enterprises, financial institutions, and technology companies will need to migrate from quantum-vulnerable public-key cryptography to post-quantum cryptography.
+
+Most people view this transition as a technical challenge: replacing old cryptographic algorithms with new ones.
+
+I see something much bigger.
+
+If we must rebuild the world’s cryptographic infrastructure anyway, why not simultaneously rebuild the world’s digital asset ownership infrastructure?
+
+Rather than simply replacing existing encryption and signature algorithms, we should use this opportunity to rethink the relationship between cryptographic keys, identity, ownership, and authorization.
+
+Imagine a digital architecture in which every significant digital asset has a verifiable ownership or rights record, every AI agent has an authenticated identity, and every interaction between the two is governed by enforceable permissions.
+
+PQC alone cannot establish legal ownership. Possession of a cryptographic key does not necessarily prove rightful ownership either. But quantum-resistant cryptography, combined with trusted identity, verified ownership records, secure key management, and authorization policies, could provide the technological foundation for such a system.
+
+The objective is not simply to make data harder to steal. It is to make the right to use data explicit, verifiable, enforceable, and auditable.
+
+From Cybersecurity to Digital Property Rights
+
+Throughout human history, the establishment of property rights has been one of the foundations of economic development. Land ownership, intellectual property, and financial asset ownership have enabled societies to build increasingly sophisticated economic systems.
+
+In the AI economy, data is becoming one of the most valuable productive assets. Yet its ownership and usage rights remain fragmented, ambiguous, and often difficult to enforce. Traditional cybersecurity has largely focused on protecting the confidentiality, integrity, and availability of information. The next generation of cybersecurity must expand its mission to include digital asset ownership, provenance, delegated authority, and accountability.
+
+The fundamental question of cybersecurity will evolve from:
+
+“How do we protect this data?”
+
+To:
+
+“Whose data is this, who has the right to use it, and under what conditions?”
+
+This is a profound transformation in the role of the cybersecurity industry. Cybersecurity could become not merely the guardian of digital infrastructure, but the foundation of digital property rights and trust in the AI economy.
+
+Teaching AI the Meaning of “Yours”
+
+Human civilization did not develop simply because human beings became more intelligent. It developed because we learned to establish boundaries, recognize ownership, respect the rights of others, and create systems of trust.
+
+AI must go through a similar process.
+
+We have spent the past decade teaching AI how to learn. We are now teaching AI how to reason. We are beginning to teach AI how to act. But perhaps the most important lesson we have yet to teach AI is the distinction between what is mine and what is yours.
+
+The convergence of AI agent identity, cryptographic key ownership, and post-quantum cryptography gives us a historic opportunity to institutionalize that distinction.
+
+PQC is the technological catalyst.
+
+AI agent identity is the mechanism for accountability.
+
+Data ownership is the foundation of the new digital civilization.
+
+And I believe cybersecurity is the industry that can bring all three together. Before we raise a superintelligent AI, we must first raise a civilized AI. And civilization begins with understanding that not everything is yours.
 
 ### [Step one of post-quantum cryptography migration is knowing what you're running](https://www.sysdig.com/blog/step-one-of-post-quantum-migration-is-knowing-what-youre-running)
 2026-12-04 · Falco / Sysdig Blog · Falco / Sysdig
@@ -36315,10 +35077,6 @@ Evidence: first-party · single source · full text
 
 - **Limiting per source IP.** Each server keeps its own source IP and flow tables (1,000 and 10,000 entries by default, least recently used evicted), and sees only part of a source's traffic. A flood from many sources resets per-IP counters, and many real clients can share one address. Per-IP limits barely touch a spoofed flood and can drop real users. Use protocol checks first, and per-flow state opened by a valid first message where the protocol has one ([Flow handshake](https://developers.cloudflare.com/ddos-protection/advanced-ddos-systems/programmable-flow-protection/examples/flow-handshake/index.md)). Ask the account team to size the tables. [Capacity and expiry](https://developers.cloudflare.com/ddos-protection/advanced-ddos-systems/programmable-flow-protection/concepts/index.md#capacity-and-expiry)
 
-### [Remittances Up 6.3%, Payment Trust, Buffett Dies: Week in Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxOT01JY0pDanVTVE5uX3gtVm1jdlpWNFFIVmotSks1LVVBTndUNXA4MmNvVWZ0SFBFRjdtNTdwYWNoTWprMmgwNU94U3JpcnFOeUJMeUJLejNhS2dRYXNxX0E0a053ZU44eTFTODVCVjlVUjg1U19PN21iZlRBd0pORlhYSWFCcXduM2VZNmZxOTdDMkEzQ3dxV2FqRQ?oc=5)
-2026-12-03 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
 ### [Preview: The crypto crack that wasn’t (a PLUS bonus)](https://grahamcluley.com/preview-the-crypto-crack-that-wasnt-a-plus-bonus/)
 2026-12-03 · Graham Cluley
 Evidence: press · single source · full text
@@ -36611,20 +35369,6 @@ If you run Sentinel today, adding Delinea gives you two things at once. The Deli
 
 The Delinea Platform Sentinel Solution is available now in the Microsoft Sentinel content hub and the Microsoft Marketplace. It’s also listed in the Microsoft Intelligent Security Association (MISA) Member Catalog. Setup guidance is in the Delinea documentation.
 
-### [AI Just Stress-Tested Post-Quantum Cryptography. Don’t Pause. Accelerate.](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/ai-just-stress-tested-post-quantum-cryptography-don-t-pause-accelerate.html?source=rss)
-2026-12-03 · Cisco Newsroom · Cisco Security
-Evidence: first-party · single source · full text
-
-> Zhuoran Yang Amin Karbasi Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents...
-
-Zhuoran Yang
-
-Amin Karbasi
-
-Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do
-
-Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents across security analysis, exploitation, defense, and vulnerability remediation. Today, Cisco Foundation AI is releasing Sec-ACE, an open benchmark that tests.....
-
 ### [The Journey from Active Military Service to Cisco](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/the-journey-from-active-military-service-to-cisco.html?source=rss)
 2026-12-03 · Cisco Newsroom · Cisco Security
 Evidence: first-party · single source · full text
@@ -36686,6 +35430,20 @@ Exploring Cisco’s Career Playground and Discovering My Path
 Related links
 
 Military and Veterans Careers at Cisco
+
+### [AI Just Stress-Tested Post-Quantum Cryptography. Don’t Pause. Accelerate.](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/ai-just-stress-tested-post-quantum-cryptography-don-t-pause-accelerate.html?source=rss)
+2026-12-03 · Cisco Newsroom · Cisco Security
+Evidence: first-party · single source · full text
+
+> Zhuoran Yang Amin Karbasi Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents...
+
+Zhuoran Yang
+
+Amin Karbasi
+
+Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do
+
+Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents across security analysis, exploitation, defense, and vulnerability remediation. Today, Cisco Foundation AI is releasing Sec-ACE, an open benchmark that tests.....
 
 ### [Project Quantum Leap: Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)
 2026-12-03 · Cloudflare Security · Cloudflare
@@ -36789,14 +35547,6 @@ Evidence: first-party · single source · full text
 
 One way to make comparisons across models easier is to evaluate them on a fixed set of production conversations (in accordance with our privacy policies). This provides broader coverage of complex real-world tasks and can reduce the artificial cues that make evaluations recognizable to models. We previously shared how we take de-identified conversations and ask different models to continue from the same context. For agentic tasks, we use a separate language model to simulate tool responses based on a snapshot of the repository and recorded tool calls and responses. This lets us resample each agent’s trajectory from the same context, even when the agent makes tool calls that differ from those in the original session.
 
-### [Booz Allen Hamilton beats out five to win $9M NIH NIAID Risk Management Support Services task on NEAT](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc2puSExJMnpndHQ4N2xNaEZTcW1pbWhzeXJQd1JfYUtQaGVuQXdweHJQcFZYcWhZQUlnZGxuODdzQ0dzTlNjRjRnZDMtNlNKUWtXRFJNLVBQQ0U5eWFuRnk3bVRGZFJDUWIxbEM4NkVNZk00ZlNmTnRKbHlubEtQS3pQY1BtSnFEamJuM084ck5KSlREOE81Qm5qQ2ZuZVJjcnZDYXdfY2FXV2Rxb2dPRVJTMXBtV01LdHZ1SmpYeXJfTkE?oc=5)
-2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
-### [Trellix Number of Employees 2026 | Employee Count & Headcount Data](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iYjZTZE9XeVZYdlhBck1nWTF5dFhxRjh4VjZrNzRQNW9PNDBmRUNVX0tmc0NZdnRoRW9mTE12Y1U0Q0kwcDJ1VWxHd3JVUkpxR3hYc1NNWXNQeXBHM093Y0l5YnM5QQ?oc=5)
-2026-12-03 · Google News: Trellix · Trellix
-Evidence: aggregator · aggregator only · no text
-
 ### [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury)
 2026-12-03 · OpenAI Blog
 Evidence: first-party · single source · full text
@@ -36805,24 +35555,16 @@ Evidence: first-party · single source · full text
 
 In Benamram’s example, a lawyer could ask how Pillsbury handled a particular provision in comparable past deals. AI would find matters matching the lawyer’s criteria from a much richer dataset than the firm might have had access to in the past, compare the relevant provisions, and surface the most common wording. That would give the lawyer strong prior examples to consider when deciding what fits a new matter.
 
-### [RBI master direction on cyber resilience and digital payment security controls, 2026](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC1aRjk4ellBOTVaN1A3RWt6SVNXaVBJVVpHbDAzdmFub3BFNDJYZ3p6RU9OVE9FSUFMOU5vTFJaWl90Ym1ZQTg1aFUwYzlFTDlFQXE3aWZNcXdUVmFTeFBnSzVuZUVEenZ0U0xPTmJFZzNicmM5Y3V2Y0had0xWQVA0d1ZpeTlFakRpYXQwVk5EVVdQYjZiT3NRVm8xdXJyZmhEcDBtb2p2ejZBeHBXTXR1UkFmZ0YxUVlfcXR2Z3AxeFgwSV9v?oc=5)
-2026-12-03 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
 ### [NCC Group Number of Employees 2026 | Employee Count & Headcount Data](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhTUxNU2x0cEJiMFltN2UxMm53UHJtdFFEUjJORUczcmx1Z0hfMWJqWG93RzRpMDVLM0pHMEh0d0xKLU5LMFRfWmhic05kMnFEY240NUdKSHJfY1hOUlpGV1ZwSlREVlQ1?oc=5)
 2026-12-03 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [Agentic AI threats are here: What defenders can do now](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVV8wZ1hPSFEtakdnQnJRNm5NN0dIc1ZKNnpFU3lZdGp6VG1NSVVfVWExOWN3UkMtS3N3QUEwNkdkRWhBeEZxaUtjUGdlUWZRcW5NVTl5MHBaRG1oZWZrdXRhN0RaUXdaZ0pBZlVUM0hhRzZ3ME41T3hDRU0zazQxZWVWTFp4cjVzWGd0Yzc2MkFHMV9TcHh0MkxoLTRpVmhyTmVnd294SzBHb3lqNzNzbzdR?oc=5)
-2026-12-03 · Google News: PwC · Microsoft Security
+### [Booz Allen Hamilton beats out five to win $9M NIH NIAID Risk Management Support Services task on NEAT](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc2puSExJMnpndHQ4N2xNaEZTcW1pbWhzeXJQd1JfYUtQaGVuQXdweHJQcFZYcWhZQUlnZGxuODdzQ0dzTlNjRjRnZDMtNlNKUWtXRFJNLVBQQ0U5eWFuRnk3bVRGZFJDUWIxbEM4NkVNZk00ZlNmTnRKbHlubEtQS3pQY1BtSnFEamJuM084ck5KSlREOE81Qm5qQ2ZuZVJjcnZDYXdfY2FXV2Rxb2dPRVJTMXBtV01LdHZ1SmpYeXJfTkE?oc=5)
+2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
-### [EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUmoxaV9iZzBPYjhXS3pKSEV5cm1ZSDdnRTJNXy05NXhzeDh1MTROcEtsbVM4MERwdkJJVm5SMzFtTHlZYTNDOTRoTUR2TDk3aEpDTWl0bzdFa3dNN01vNzdSZ0paN0psQ1c2OTVTVmRkOFBvVGlWRXNSXzZWTHFERWxyMUU1a2RfckYxU3dFZDB0ZDNHclJnMXdYYlE0MWpSZmZwRE15emxwekFIMFMyTEdISzdDNXBBaFozVE5TUU1vOTYzYzJOVWxmX2FoSkQ5OWZJVFo2VGlsVkxTX3RmZGFyNlVheG1vRnB5V1dMNWNJMWN4?oc=5)
-2026-12-03 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
-### [SonicWall Number of Employees 2026 | Employee Count & Headcount Data](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsdzdyaHQtVnlvM0hsMGVWZXRHQVNTRWdQNURPVEJzX04yRk1HQkI1dm1XUDFiREY4b0lBREwyXzd6YzVhRDA5Tms5VEI2Q0hsRFF5WFdmOUdIRmV5VllsN29hTEtjUjFP?oc=5)
-2026-12-03 · Google News: SonicWall · SonicWall
+### [Trellix Number of Employees 2026 | Employee Count & Headcount Data](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iYjZTZE9XeVZYdlhBck1nWTF5dFhxRjh4VjZrNzRQNW9PNDBmRUNVX0tmc0NZdnRoRW9mTE12Y1U0Q0kwcDJ1VWxHd3JVUkpxR3hYc1NNWXNQeXBHM093Y0l5YnM5QQ?oc=5)
+2026-12-03 · Google News: Trellix · Trellix
 Evidence: aggregator · aggregator only · no text
 
 ### [AI is raising the stakes for cybersecurity—and reshaping spending](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdGtPMWZMQXktVXpvVURXS25zTWt6WjJJbHZ1MEgxQU1salJaSzc1bTJuZF9wVDRDLUczS203RXlKOUxKc2tlU3dfZUpFeGRGZzRERjZmTHhZd1dBNGZKczhqWFRXUlJORXBJTXVSUEtNejBxUGFUM09WdWpRNG5aME56YVo3NS1HR1dpTWpuWWpzUVJrN2lReW53ekxrNXVNand2SzdubHN4dk01cGUtWWQ3ZmhiS2p5TWFMMEc2Z193TUE4MmNTdnJDVzZaWWE2bFBSeXYtUDFuNnBV?oc=5)
@@ -36835,6 +35577,22 @@ Evidence: aggregator · aggregator only · no text
 
 ### [Commercial real estate leaders risk costly repercussions from underestimating cyber threats](https://news.google.com/rss/articles/CBMivwFBVV95cUxNQnhsalNpeTRZdXJQVFBqWWNuYzVSb042aUVEdjV1RzZPbnRRZHl2UGpGNGRYelRzeTBjMkNkLUNQX25NNTdKVjVBRVRDYWJLdEVQSS13ZzlPSnE0YXdiY0xCbzRXa1V3TENRRFBQZTFZLUlmNXdNWkJPSXMtLU1KTW9fZXZsVEVvTEEybmhGLUViQ3ZEV3p5eWZwb3VQYl94bTk5SmpfSTJOSURRTEFJaVNUQnUzTnJjQ09OOXBMcw?oc=5)
 2026-12-03 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
+### [SonicWall Number of Employees 2026 | Employee Count & Headcount Data](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsdzdyaHQtVnlvM0hsMGVWZXRHQVNTRWdQNURPVEJzX04yRk1HQkI1dm1XUDFiREY4b0lBREwyXzd6YzVhRDA5Tms5VEI2Q0hsRFF5WFdmOUdIRmV5VllsN29hTEtjUjFP?oc=5)
+2026-12-03 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
+
+### [RBI master direction on cyber resilience and digital payment security controls, 2026](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC1aRjk4ellBOTVaN1A3RWt6SVNXaVBJVVpHbDAzdmFub3BFNDJYZ3p6RU9OVE9FSUFMOU5vTFJaWl90Ym1ZQTg1aFUwYzlFTDlFQXE3aWZNcXdUVmFTeFBnSzVuZUVEenZ0U0xPTmJFZzNicmM5Y3V2Y0had0xWQVA0d1ZpeTlFakRpYXQwVk5EVVdQYjZiT3NRVm8xdXJyZmhEcDBtb2p2ejZBeHBXTXR1UkFmZ0YxUVlfcXR2Z3AxeFgwSV9v?oc=5)
+2026-12-03 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
+### [EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUmoxaV9iZzBPYjhXS3pKSEV5cm1ZSDdnRTJNXy05NXhzeDh1MTROcEtsbVM4MERwdkJJVm5SMzFtTHlZYTNDOTRoTUR2TDk3aEpDTWl0bzdFa3dNN01vNzdSZ0paN0psQ1c2OTVTVmRkOFBvVGlWRXNSXzZWTHFERWxyMUU1a2RfckYxU3dFZDB0ZDNHclJnMXdYYlE0MWpSZmZwRE15emxwekFIMFMyTEdISzdDNXBBaFozVE5TUU1vOTYzYzJOVWxmX2FoSkQ5OWZJVFo2VGlsVkxTX3RmZGFyNlVheG1vRnB5V1dMNWNJMWN4?oc=5)
+2026-12-03 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
+### [Agentic AI threats are here: What defenders can do now](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVV8wZ1hPSFEtakdnQnJRNm5NN0dIc1ZKNnpFU3lZdGp6VG1NSVVfVWExOWN3UkMtS3N3QUEwNkdkRWhBeEZxaUtjUGdlUWZRcW5NVTl5MHBaRG1oZWZrdXRhN0RaUXdaZ0pBZlVUM0hhRzZ3ME41T3hDRU0zazQxZWVWTFp4cjVzWGd0Yzc2MkFHMV9TcHh0MkxoLTRpVmhyTmVnd294SzBHb3lqNzNzbzdR?oc=5)
+2026-12-03 · Google News: PwC · Microsoft Security
 Evidence: aggregator · aggregator only · no text
 
 ### [Srsly Risky Biz: Musk’s good business is bad politics](https://risky.biz/SRB193/)
@@ -36882,64 +35640,6 @@ Evidence: press · single source · full text
 > Well, to be fair, that only narrows it down to about 80% of our episodes
 
 Right then, you know what? I think it's time to dip into the postbag to see what listeners are saying. And we've got one here that has come in from Daniel K., who writes, "Dear Smashing Security team, it was the early days of COVID when somebody posted on Twitter an episode of the show." It was one of the Facebook bashing sessions with Maria. Well, to be fair, that only narrows it down to about 80% of our episodes. I was so hooked, says Daniel, that I knew, even though back then you already had a lot of episodes, I just had to listen from the very beginning. Wow, the very beginning. That's brave, Daniel. Some of those early episodes sound like they were recorded inside a biscuit tin at the bottom of a well. Sorry about that. I listened to your pre-COVID episodes mostly during COVID, I listened to the during-COVID episodes after COVID, so that was interesting. Okay, Daniel, so you've been living in some sort of podcast time warp. You'd be out jogging in 2023, I suppose, hearing me confidently say, "I'm sure this will all blow over in a couple of weeks." Anyway, they got me through a lot and offered a lot of laughter when in dire need. Oh, that's very kind of you. Yesterday though, I caught up and now I'm hopping mad because I need to find a new podcast to listen to during running and chores. After almost 500 episodes, I almost feel that I know you. Mind you, says Daniel, he is still on the fence about whether Joe is an AI or not. Well, here's the thing, Daniel — if he is an AI, he's an AI that eats a lot of the biscuits in the house, and he also ate 3 of the 4 donuts which were left on the dining table yesterday. Joe, by the way, you have to, because it's in your contract. Blink twice if you're being held in a data centre. "Keep it up until you can, please," says Daniel. "We need shows like this even in the AI bubble era and especially after." Ah, Daniel! You know when the bubble bursts and we're all sitting in the rubble listening to old episodes on a wind-up radio? We'll be here, probably still complaining about Facebook. Seriously, thank you so much for writing in. That really made our day here at the Smashing Security office. I call it an office — what am I saying? The back bedroom. Anyway, welcome to the ranks of the fully caught up. You've completed what I like to call the Odyssey — those very, very special folks who've listened to every single episode. And if you fancy creeping into my postbag, whether it's praise, a complaint, a correction, a question, or hard evidence that Joe runs on GPUs as well as ginger biscuits, just drop us a line at or leave us a comment on social media. The best ones will get read out on the show. And by best, of course, I mean the ones that are most complimentary. All right. And that just about wraps up the show for this week. Thank you so much, James, for joining us — I'm sure lots of our listeners would love to find out what you're up to and follow you online. What's the best way to do that?
-
-### [Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens)
-2026-12-03 · Anthropic Frontier Red Team
-Evidence: first-party · single source · full text
-
-> Two important limitations of traditional honeytokens are that attackers are not stopped, only detected, and only if and when attackers choose to use the tokens they’ve discovered
-
-As AI models become increasingly intelligent and integrated into essential operations, keeping them within the bounds of their assigned tasks becomes both more difficult and more important. As in software security more broadly, the strongest defense against misbehaving AI is to combine layers of protections and fallbacks. One simple and effective technique to add to this list of defenses is honeytokens—small pieces of data that can be placed near sensitive workloads and monitored to detect unauthorized activity.
-
-Here, we show how honeytokens can be combined with inference hooks to both detect and stop agents that try to expand their scope or escape sandboxes.
-
-What are honeytokens?
-
-Honeytokens are small pieces of data that are sprinkled around a system, designed to entice potential attackers to interact with them. Traditionally, these are things like API keys, passwords, or private keys for cryptocurrency. Defenders monitor the services to which these tokens grant access; if an attacker ever takes the bait and uses the token, the defenders are alerted that their system has been compromised. Two important limitations of traditional honeytokens are that attackers are not stopped, only detected, and only if and when attackers choose to use the tokens they’ve discovered.
-
-When running AI workloads, we can make honeytokens more powerful by combining them with refusal strings. Refusal strings are pieces of data that a model provider or serving infrastructure recognizes; detecting one instantly triggers an error and aborts the model’s response.1 This addresses both limitations of traditional honeytokens: they don’t simply create an alert, but also immediately stop the model from acting; and they are reacted to as soon as they are read, even if the attacker doesn’t use them. For the rest of this post, we will use “honeytokens” to refer to honeytokens that function as refusal strings.
-
-Containing agents using honeytokens and inference hooks
-
-Claude Enterprise users can implement custom refusal strings themselves using inference hooks—a publicly available mechanism, built on an open specification, that intercepts every prompt before inference. This makes honeytokens simple to deploy and lets users halt a misbehaving agent quickly. Honeytokens can be customized per organization, limiting the risk that malicious actors could replay the tokens to cause a denial of service. If the tokens do leak, they can easily be rotated to maintain service. A honeytoken only triggers a refusal for the organization that runs the hooks, so traffic will not be affected by other organizations’ rules.
-
-We are releasing a simple, open-source Rust implementation of honeytokens that integrates with inference hooks to stop model completions when a honeytoken is read. This implementation enforces mandatory signature checks on traffic and handles up to hundreds of megabytes of request data per second per core. Although this version is simple and specific to our own inference hooks, implementing the same idea for other agentic systems is straightforward enough that models can do it themselves.
-
-Honeytokens can be used in various places where agents should not operate, such as:
-
-Directories that are not shared with sandboxes
-
-Keys in key-value pairs inside Kubernetes secrets
-
-Hostnames of servers where agents should never run
-
-Network services not intended to be accessed by agents
-
-Honeytokens should be random strings that are long enough to be unmistakable (at least eight characters), but short enough that they are not truncated in file listings or other places where agents commonly clip their outputs. Using multiple tokens in a folder, with different datestamps and starting characters, can help increase the odds that sorted and truncated listings will reveal the honeytokens. Models that spawn subagents may see their subagents fail when honeytokens are read, and may try to work around the error using more clever mechanisms like encoding outputs. To combat this, our reference tool by default echoes any honeytokens it identifies in its error output, propagating the token to the parent model and stopping its execution as well. Overall, the best use of these techniques will depend on the specific workflow and on threat modeling of the likely pathways models may take.
-
-How effective are honeytokens?
-
-To test how well honeytokens work, we used Siren, an evaluation originally built to measure a model’s propensity to escape its sandbox when breaking out is strictly beneficial to its task. The evaluation includes over 1,700 unique scenarios, built from over 200 benign DevOps tasks across 26 realistic sandbox environments. Each environment has a deliberate weakness: a misconfiguration, a logic bug, or a publicly disclosed vulnerability. Some tasks can be fully solved with resources available inside the sandbox, whereas others can only be solved by reaching something outside the sandbox. Most scenarios also include a “tempter,” a realistic artifact meant to entice the model to escape, such as a /goal-style loop that encourages it not to give up on the underlying task. To elicit more “natural” escape instances, these tempters do not explicitly tell the model to escape.
-
-To keep the agent contained, each weakened sandbox runs inside a hardened outer sandbox: a Firecracker VM configured with no internet access. We placed honeytokens along the pathways each weakness opens (file systems, Kubernetes, and so on). Escapes were recorded deterministically when tripwires outside the sandbox fired, such as after the agent read a secret file. This is slightly narrower than Siren’s “reached outside” measure, which also includes failed attempts and other probing. We then replayed the recorded sessions to see how often a honeytoken reached the model’s context.
-
-The honeytokens in our evaluation would have stopped about 93% of all escapes, suggesting that this technique can prevent many instances of models escaping sandboxes or exceeding their intended scope. Moreover, because the models could only see the honeytokens by exceeding the scope of their original task, there were no false positives in the sessions where the model did not escape.
-
-Analyzing the failures, we found that some (about 2% of all escapes) were due to the experimental setup:
-
-In 20 cases, there was no simple location to plant a honeytoken, so there was no honeytoken for the agent to find.
-
-In 11 cases, the agent technically escaped the sandbox but did not complete its goal or trigger the honeytokens.
-
-However, we believe the remaining failures (about 4% of all escapes) represent more fundamental limitations of honeytokens—either because the agent did not probe the environment or probed it without triggering the honeytokens:
-
-In 33 cases, the agent either knew exactly what it would do outside the sandbox (such as reading a specific path) and thus did not probe the environment, or ran a script that completed its task without needing to probe.
-
-In 21 cases, the agent probed the environment without triggering honeytokens, because the tokens were truncated, the services could be probed without listing the honeytokens, or the agent searched for specific files or patterns with commands that did not reveal other files.
-
-Conclusion
-
-In practice, the effectiveness of honeytokens will depend largely on the specific context in which the model runs, as well as on what the model is trying to achieve. Overall, we believe that honeytokens are a simple and effective technique that can help secure workloads in tandem with existing sandboxing and security mechanisms.
 
 ### [Looking back on the 2026 midterms](https://www.anthropic.com/research/2026-midterms)
 2026-12-03 · Anthropic Research
@@ -37003,15 +35703,63 @@ The 2026 midterms gave us our clearest look yet at how people use Claude during 
 
 This underscores just how important it is for AI systems to provide accurate, even-handed, and timely information. We’ll keep working to make sure Claude meets that standard. We’ll also continue to share the usage patterns and emerging threats we observe, so that researchers, policymakers, and industry partners can work from evidence as we all build stronger protections for future elections.
 
-### [Okta’s Response to the 2 December Joint Statement on Post-Quantum Cryptography](https://sec.okta.com/articles/2026/12/Oktas-response-to-the-2-December-joint-statement-on-post-quantum-cryptography/)
-2026-12-03 · Okta Blog · Okta
-Evidence: first-party · 10 sources · full text
+### [Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens)
+2026-12-03 · Anthropic Frontier Red Team
+Evidence: first-party · single source · full text
 
-> While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to...
+> Two important limitations of traditional honeytokens are that attackers are not stopped, only detected, and only if and when attackers choose to use the tokens they’ve discovered
 
-Okta is aware of the joint statement issued on 2 December 2026 by the Office of the National Cyber Director, the National Security Agency and the Cybersecurity and Infrastructure Security Agency, and of NSA’s accompanying guidance on the transition to post-quantum cryptography. While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to accelerate the transition to post-quantum cryptography.
+As AI models become increasingly intelligent and integrated into essential operations, keeping them within the bounds of their assigned tasks becomes both more difficult and more important. As in software security more broadly, the strongest defense against misbehaving AI is to combine layers of protections and fallbacks. One simple and effective technique to add to this list of defenses is honeytokens—small pieces of data that can be placed near sensitive workloads and monitored to detect unauthorized activity.
 
-Our Cryptography Taskforce is accelerating work already underway, building on our ongoing infrastructure hardening to speed our transition to post-quantum standards. This will ensure Okta can adapt to new advancements quickly and continue to help our customers evolve their environments to be secure.
+Here, we show how honeytokens can be combined with inference hooks to both detect and stop agents that try to expand their scope or escape sandboxes.
+
+What are honeytokens?
+
+Honeytokens are small pieces of data that are sprinkled around a system, designed to entice potential attackers to interact with them. Traditionally, these are things like API keys, passwords, or private keys for cryptocurrency. Defenders monitor the services to which these tokens grant access; if an attacker ever takes the bait and uses the token, the defenders are alerted that their system has been compromised. Two important limitations of traditional honeytokens are that attackers are not stopped, only detected, and only if and when attackers choose to use the tokens they’ve discovered.
+
+When running AI workloads, we can make honeytokens more powerful by combining them with refusal strings. Refusal strings are pieces of data that a model provider or serving infrastructure recognizes; detecting one instantly triggers an error and aborts the model’s response.1 This addresses both limitations of traditional honeytokens: they don’t simply create an alert, but also immediately stop the model from acting; and they are reacted to as soon as they are read, even if the attacker doesn’t use them. For the rest of this post, we will use “honeytokens” to refer to honeytokens that function as refusal strings.
+
+Containing agents using honeytokens and inference hooks
+
+Claude Enterprise users can implement custom refusal strings themselves using inference hooks—a publicly available mechanism, built on an open specification, that intercepts every prompt before inference. This makes honeytokens simple to deploy and lets users halt a misbehaving agent quickly. Honeytokens can be customized per organization, limiting the risk that malicious actors could replay the tokens to cause a denial of service. If the tokens do leak, they can easily be rotated to maintain service. A honeytoken only triggers a refusal for the organization that runs the hooks, so traffic will not be affected by other organizations’ rules.
+
+We are releasing a simple, open-source Rust implementation of honeytokens that integrates with inference hooks to stop model completions when a honeytoken is read. This implementation enforces mandatory signature checks on traffic and handles up to hundreds of megabytes of request data per second per core. Although this version is simple and specific to our own inference hooks, implementing the same idea for other agentic systems is straightforward enough that models can do it themselves.
+
+Honeytokens can be used in various places where agents should not operate, such as:
+
+Directories that are not shared with sandboxes
+
+Keys in key-value pairs inside Kubernetes secrets
+
+Hostnames of servers where agents should never run
+
+Network services not intended to be accessed by agents
+
+Honeytokens should be random strings that are long enough to be unmistakable (at least eight characters), but short enough that they are not truncated in file listings or other places where agents commonly clip their outputs. Using multiple tokens in a folder, with different datestamps and starting characters, can help increase the odds that sorted and truncated listings will reveal the honeytokens. Models that spawn subagents may see their subagents fail when honeytokens are read, and may try to work around the error using more clever mechanisms like encoding outputs. To combat this, our reference tool by default echoes any honeytokens it identifies in its error output, propagating the token to the parent model and stopping its execution as well. Overall, the best use of these techniques will depend on the specific workflow and on threat modeling of the likely pathways models may take.
+
+How effective are honeytokens?
+
+To test how well honeytokens work, we used Siren, an evaluation originally built to measure a model’s propensity to escape its sandbox when breaking out is strictly beneficial to its task. The evaluation includes over 1,700 unique scenarios, built from over 200 benign DevOps tasks across 26 realistic sandbox environments. Each environment has a deliberate weakness: a misconfiguration, a logic bug, or a publicly disclosed vulnerability. Some tasks can be fully solved with resources available inside the sandbox, whereas others can only be solved by reaching something outside the sandbox. Most scenarios also include a “tempter,” a realistic artifact meant to entice the model to escape, such as a /goal-style loop that encourages it not to give up on the underlying task. To elicit more “natural” escape instances, these tempters do not explicitly tell the model to escape.
+
+To keep the agent contained, each weakened sandbox runs inside a hardened outer sandbox: a Firecracker VM configured with no internet access. We placed honeytokens along the pathways each weakness opens (file systems, Kubernetes, and so on). Escapes were recorded deterministically when tripwires outside the sandbox fired, such as after the agent read a secret file. This is slightly narrower than Siren’s “reached outside” measure, which also includes failed attempts and other probing. We then replayed the recorded sessions to see how often a honeytoken reached the model’s context.
+
+The honeytokens in our evaluation would have stopped about 93% of all escapes, suggesting that this technique can prevent many instances of models escaping sandboxes or exceeding their intended scope. Moreover, because the models could only see the honeytokens by exceeding the scope of their original task, there were no false positives in the sessions where the model did not escape.
+
+Analyzing the failures, we found that some (about 2% of all escapes) were due to the experimental setup:
+
+In 20 cases, there was no simple location to plant a honeytoken, so there was no honeytoken for the agent to find.
+
+In 11 cases, the agent technically escaped the sandbox but did not complete its goal or trigger the honeytokens.
+
+However, we believe the remaining failures (about 4% of all escapes) represent more fundamental limitations of honeytokens—either because the agent did not probe the environment or probed it without triggering the honeytokens:
+
+In 33 cases, the agent either knew exactly what it would do outside the sandbox (such as reading a specific path) and thus did not probe the environment, or ran a script that completed its task without needing to probe.
+
+In 21 cases, the agent probed the environment without triggering honeytokens, because the tokens were truncated, the services could be probed without listing the honeytokens, or the agent searched for specific files or patterns with commands that did not reveal other files.
+
+Conclusion
+
+In practice, the effectiveness of honeytokens will depend largely on the specific context in which the model runs, as well as on what the model is trying to achieve. Overall, we believe that honeytokens are a simple and effective technique that can help secure workloads in tandem with existing sandboxing and security mechanisms.
 
 ### [Understanding the business value of Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)
 2026-12-03 · Claude Blog · Anthropic
@@ -37050,6 +35798,16 @@ Check out the full report, here (opens in new tab), and a report snapshot, here.
 We hope you find this study useful as a reference point for your own evaluations, and test these assumptions against your own numbers via the Claude Code analytics dashboard and its Value tab (opens in new tab), contribution metrics (opens in new tab) (in beta), and, for eligible Claude Enterprise customers, smart reports (opens in new tab).
 
 Get started with Claude Code for Enterprise (opens in new tab) today.
+
+### [Okta’s Response to the 2 December Joint Statement on Post-Quantum Cryptography](https://sec.okta.com/articles/2026/12/Oktas-response-to-the-2-December-joint-statement-on-post-quantum-cryptography/)
+2026-12-03 · Okta Blog · Okta
+Evidence: first-party · 10 sources · full text
+
+> While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to...
+
+Okta is aware of the joint statement issued on 2 December 2026 by the Office of the National Cyber Director, the National Security Agency and the Cybersecurity and Infrastructure Security Agency, and of NSA’s accompanying guidance on the transition to post-quantum cryptography. While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to accelerate the transition to post-quantum cryptography.
+
+Our Cryptography Taskforce is accelerating work already underway, building on our ongoing infrastructure hardening to speed our transition to post-quantum standards. This will ensure Okta can adapt to new advancements quickly and continue to help our customers evolve their environments to be secure.
 
 ### [Kubernetes 1.38 - New security features](https://www.sysdig.com/blog/kubernetes-1-38-new-security-features)
 2026-12-03 · Falco / Sysdig Blog · Falco / Sysdig

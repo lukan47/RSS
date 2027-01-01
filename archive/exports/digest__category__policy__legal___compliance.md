@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2027-01-01 21:18 PHT
-64 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-01 21:32 PHT
+65 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (64)
+## Policy, Legal & Compliance (65)
 ### [ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
 2027-01-01 · The Hacker News
 Evidence: press · single source · full text
@@ -2422,6 +2422,10 @@ Speaking at VulnCon26 in Scottsdale, Arizona, on April 14, 2026 Nuno Rodrigues C
 From now, existing European CNAs and Roots eligible to join the ENISA TL-Root hierarchy will have the opportunity to transition voluntarily through a phased and coordinated process.
 
 The announcement was followed by the addition of new European CNAs, including password manager Passbolt.
+
+### [Global bank CEOs bullish on growth, but regulation tops threats: KPMG | NZ Adviser](https://news.google.com/rss/articles/CBMiswFBVV95cUxQcno2cjNoRUFYeml1cTc1UzV2elpKazQ5MVlVNkVzUnBUMGlEMXl1YkFCZTIxRVNOTTVHaUx6Y1BlUEIzYmhpQ2ZxMVVBQzhSSzRVeVY1YTJad1ExZnYyUXZ1dUJYSl8xUWRmT2ZYZnQtdW5FcUUwZXgtWC1MRlVxb2hsZ1hlMGxMUDNHSlBHTVlTX3FOU0NWMUtraHRNSy1PZEdwd21iRVZLQXFCNFpFS0JLYw?oc=5)
+2026-12-04 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [NSA Advises Inventorying Your Cryptography First: Here's How to Start Today](https://snyk.io/blog/nsa-post-quantum-cryptography-inventory-cbom/)
 2026-12-04 · Snyk Blog · SentinelOne

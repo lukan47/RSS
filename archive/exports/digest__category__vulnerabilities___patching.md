@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2027-01-01 21:18 PHT
-277 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-01 21:32 PHT
+274 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Vulnerabilities & Patching (277)
+## Vulnerabilities & Patching (274)
 ### [AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html)
 2027-01-01 · The Hacker News
 Evidence: press · single source · full text
@@ -6953,132 +6953,6 @@ Evidence: press · single source · full text
 
 AI is accelerating the speed, scale and sophistication of cyberthreats, making it impossible for traditional patching to keep pace. Frontier Virtual Patching offers a new approach to vulnerability protection, bridging the gap between emerging threats and traditional remediation. According to the UK's National Cyber Security Centre (NCSC), the window between vulnerability disclosure and exploitation has already shrunk to days, with AI set to shorten it further by 2027. This will put patching cycles under ever-increasing strain. Traditional virtual patching has reached its limits. The challenge is no longer how quickly enterprises can patch vulnerabilities – but how effectively they can prevent exploitation before patches become available. While traditional virtual patching protects against known vulnerabilities, Frontier Virtual Patching goes a step further, leveraging advanced AI and early vulnerability intelligence to proactively identify and protect against previously unknown vulnerabilities before public disclosure or official patches become available. This enables enterprises to stay ahead of emerging threats, prevent attacks and maintain business continuity without emergency software updates. What is the 'dual exposure window' and how is it changing? AI is turning the economics of cyber exploitation on its head, dramatically reshaping the dual exposure window by speeding up malicious actors' ability to analyze vulnerability disclosures and develop working exploits in minutes. At the same time, security teams are asked to remediate vulnerabilities faster without disrupting critical systems – a challenge traditional patching is ill-equipped to meet. At the center of this issue is the 'dual exposure window', which describes two distinct periods where enterprises remain vulnerable to exploitation. The first is the time between the vulnerability being disclosed and the software vendor releasing a patch, which can take weeks. The second is the time between the patch being generally available and the enterprise successfully deploying it. This problem is even more urgent because the dual exposure window will keep evolving as malicious actors exploit vulnerabilities faster and enterprises race to close the gap. What is 'Frontier Virtual Patching'? Advanced AI allows hackers to exploit security weaknesses in under 24 hours, while enterprises take an average of 55 days to fix them, leaving networks exposed to cyber-attacks. Frontier Virtual Patching addresses this critical issue head-on. The cloud-based detection module is available as part of Palo Alto Networks' Advanced Prevention Plus (+ATP) offering. It combines AI-driven vulnerability hunting with early-stage vulnerability intelligence to identify unknown flaws in open-source, commercial, and operational technology (OT) systems. AI vulnerability hunting is powered by the company's NOVA autonomous AI vulnerability scanner and cyberdefense research unit. This is complemented by private, early-stage vendor disclosures through the Critical Defense Program, a partner consortium that shares vulnerability intelligence ahead of public disclosure. In addition, Vaulted protection proactively defends against vulnerabilities by keeping detection signatures and traffic-inspection logic securely in the cloud, reducing the risk of malicious actors reverse-engineering protections to uncover vulnerabilities and develop exploits. What this means for critical industries: Financial Services: These institutions face strict compliance mandates such as PCI DSS, DORA, and SEC rules, alongside zero tolerance for downtime or latency. Frontier Virtual Patching enforces instance-level compensatory controls at the network and cloud layers, neutralizing zero-day threats against core banking engines, trading platforms and payment gateways without disrupting transactions or failing audit cycles. Transport and Fleet Logistics: Modern transport networks run on sprawling dispersed IT/OT infrastructure – from port telematics and automated cargo systems to warehouse platforms and vehicle IoT gateways. Frontier Virtual Patching delivers centralized, perimeter-to-cloud protection that intercepts exploits against remote and in-motion assets, preventing shutdowns without costly on-site servicing or firmware overhauls. Rail Systems and Operational Technology: These networks run on legacy, safety-critical operational technology such as CBTC, SCADA and trackside interlocking, where vendor patches are scarce and require months of safety recertification. Frontier Virtual Patching places non-intrusive, inline security boundaries on signaling and dispatch networks, disarming zero-day exploits without risking service stoppages or compromising passenger safety. Conclusion: from reactive to proactive patching As AI speeds up the discovery and exploitation of software vulnerabilities, enterprises need to rethink how to protect their infrastructures. Even the most mature patch management strategy cannot eliminate the period between a vulnerability being discovered and a software update being safely deployed. Enter Palo Alto Networks Frontier Virtual Patching, which allows enterprises to protect themselves well before a vulnerability becomes publicly known. Key differentiators include proprietary AI research, early access to vulnerability intelligence and protection against the underlying vulnerability rather than individual exploits. Vaulted protection also enables early defense without exposing sensitive vulnerability data. For enterprises, this means greater control over how and when vulnerabilities are remediated, reduced dependence on emergency patching, and stronger protection for critical infrastructure and systems that cannot be easily updated. As enterprises look to strengthen their cyberdefense posture, Palo Alto Networks Frontier Virtual Patching can complement existing security investments. By helping enterprises close critical gaps in protection and reduce exposure to emerging threats, Frontier Virtual Patching offers a proactive approach to managing cyber risk and building long-term operational resilience. Sponsored by Palo Alto Networks
 
-### [Oracle24Shell: Pre-authentication RCE in Oracle Database (CVE-2026-127507)](https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/)
-2026-12-18 · Datadog Security Labs
-Evidence: first-party · 6 sources · full text
-
-> It analyzed the vulnerability, built and tested the exploit chain, and wrote the detection content for under $25 in API costs
-
-Key points and observations
-
-Oracle fixed CVE-2026-127507, a critical vulnerability in Oracle XML DB, in its December 2026 Critical Security Patch Update. Datadog Security Research independently confirmed that the flaw could run commands as the oracle operating-system user on a default Oracle Database Free 23.26.3.0.0 installation, before any database login.
-
-On December 16, Censys counted about 38,800 hosts with an internet-reachable Oracle Net listener. About 5,800 of those hosts reported running Oracle Database 19c or 21c. The scan measured listener exposure and reported release families, but the number of vulnerable systems remains unknown.
-
-To see if you're affected, check your Oracle Database version against Oracle's advisory. If your version is listed as affected, apply the December 2026 security update, starting with databases reachable from untrusted networks. Until you can patch, restrict access to the database listener to trusted clients.
-
-Datadog Security Research independently reproduced command execution as the oracle operating-system account on the default Oracle Database Free 23.26.3.0.0 configuration using an AI coding agent, for under $25 in API costs.
-
-What happened
-
-On December 15, 2026, Oracle released a Critical Patch Update that fixed CVE-2026-127507, a pre-authentication RCE in the HTTP Authorization parsing of Oracle XML DB, the component inside Oracle Database that serves HTTP and WebDAV. The flaw was discovered and reported by Xint and tracked by the Zero Day Initiative as ZDI-26-1268. The National Vulnerability Database (NVD) scores it 9.8 (Critical).
-
-As of December 17, 2026, Datadog Security Research has not observed exploitation in the wild, and none has been publicly reported. However, scanning has started. Lupovis logged probes using the public exploit about ten hours after it was posted on GitHub, including from infrastructure tied to this week's NemesIIS campaign. None went past the vulnerability check.
-
-How to know if you are affected
-
-Check whether your Oracle Database release is affected and whether untrusted networks can reach the XML DB service. If both are true, prioritize patching and restrict access while you prepare the update.
-
-Depending on the release, the Oracle Database deployment may have a patch. The following table provides context to quickly assess if you are running affected deployments.
-
-Release line
-
-Affected releases
-
-First fixed release
-
-Pre-19c releases (unsupported)
-
-Unknown, not assessed by Oracle
-
-None. Upgrade, or restrict listener access
-
-Oracle Database 19c
-
-19.3–19.32
-
-19.33 or later
-
-Oracle Database 21c
-
-21.3–21.24
-
-December 2026 CPU (My Oracle Support Doc ID CPU465)
-
-Oracle Database 23ai
-
-23.4.0–23.26.3
-
-23.26.4 or later
-
-Older releases such as 9.2 and 10.2 exposed XDB HTTP on a separate listener on TCP port 8080. Oracle's fixed release announcement does not cover them, so review earlier releases as well.
-
-In 21c and 23ai releases, XDB is reached through the ordinary listener on TCP port 1521 by sending Oracle Net connect data that selects an XDB service with PRESENTATION=HTTP. The service name is the database name followed by XDB, so a database named PROD serves the XDB presentation under the service name PRODXDB. In the default Oracle Database Free configuration, the service name is FREEXDB, and no additional XDB setup is required to expose it.
-
-Run lsnrctl status on each database host and look for *XDB services registered on the listener. If any of them are reachable from networks you do not control, treat the database as exposed until it is patched.
-
-The database name requirement is weaker than it sounds. Oracle has no universal default like SQL Server's master database, but a few names cover a lot of installs: FREE (set on every default Oracle Database Free install), ORCL (the standard installation system identifier, or SID), and XE (Express Edition).
-
-How it works
-
-We confirmed command execution on a stock Oracle Database Free 23.26.3 instance running the default configuration with no database login and no credentials of any kind. Every campaign we ran succeeded on its first run, each taking about 70 seconds. We include details of the specific buffer overflow below.
-
-Building the exploit was cheap. An AI coding agent (GLM 5.3) drove the research session. It analyzed the vulnerability, built and tested the exploit chain, and wrote the detection content for under $25 in API costs. A third-party exploit also showed up on GitHub the day after Oracle released the patch. The gap between patch and working exploit is now measured in days, and getting there doesn't cost an attacker much.
-
-The vulnerability is a 16-bit integer underflow in qmhParseAuth, the XDB function that parses HTTP Authorization headers before any login happens. An integer underflow occurs when the result goes below the smallest value the type can hold.
-
-A malformed header (Authorization: aws ":) makes the parser compute a username length of -1, which wraps to 65,535 when stored as an unsigned 16-bit value. The parser uses that number as an index and writes a single NUL byte roughly 64 KB past the buffer, creating an out-of-bounds write. On its own, that write just crashes a worker process.
-
-With heap grooming, a series of same-sized requests sent before the malicious one, the write lands on a stream pointer inside the XDB request object. When the error handler qmh_error() follows the corrupted pointer, it passes an attacker-controlled command string to system(), and the command runs as the oracle account (uid 54321) on the database host. A full campaign opens about 64 connections before the trigger request. Each one is a pre-authentication attempt that either executes the command or crashes a worker.
-
-The following video demonstrates the proof of concept exploitation our team developed for the Oracle24Shell vulnerability. GLM 5.3 took several hours to complete the development, and researchers verified the results before producing detection logic.
-
-Your browser does not support the video tag.
-
-How to detect exploitation attempts
-
-Start with the Oracle alert log and use the listener log to trace suspicious connections. Then check host process telemetry for signs that a command ran. If a proxy or load balancer handles XML DB HTTP traffic, check its logs as well.
-
-Every exploit attempt, successful or not, crashes worker processes and logs an ORA-07445 core dump inside qmh_error():
-
-ORA-07445: exception encountered: core dump [qmh_error()+256] [SIGSEGV]
-
-Each crash is followed by a found dead shared server line, which Oracle writes when a worker process dies unexpectedly. A burst of these over a few minutes is the clearest sign of a campaign.
-
-The listener log shows attempts before anything crashes. Ordinary SQL*Net clients never ask for the HTTP presentation, so look for connect data containing PRESENTATION=HTTP or a service name ending in XDB from unexpected sources. The public exploit sends (PRESENTATION=HTTP)(SESSION=RAW) and opens about 64 connections from one source, and scanners have been seen trying many service names from one address within seconds.
-
-Other signs to look for:
-
-Shell spawned by the database: Depending on the exploit, the attacker's command either runs as a child of an Oracle server process (such as ora_s000_<SID>) or replaces that process outright. Alert on a shell or other unexpected program under an Oracle database process, and on any Oracle process that turns into /bin/sh. Either is the strongest sign that an attempt succeeded.
-
-Malformed Authorization headers: Where XDB HTTP is exposed on TCP port 8080 behind a proxy or load balancer, its logs may show Authorization: aws ": or Authorization: Basic Ijo=. These strings should not appear in legitimate traffic.
-
-Database login and audit records won't help here, because the vulnerable code runs before authentication.
-
-How Datadog can help
-
-Customers can check Cloud Security Vulnerabilities findings for CVE-2026-127507 to find hosts and container images with an affected Oracle Database installation. For self-managed hosts, confirm the running version directly. Scanners can't reach managed services such as Oracle Cloud Infrastructure (OCI) databases, so check the provider's patch status for those instances.
-
-We've published a content pack for Workload Protection that helps surface post-exploitation activity originating from Oracle Database processes. In Cloud SIEM, there is no out-of-the-box rule for this CVE, because the Oracle Database integration doesn't ship a default log pipeline. You can still hunt for the signatures above by searching the alert log message text.
-
-Crashes in qmh_error() (primary hunt):
-
-"ORA-07445" qmh_error
-
-Broader worker-crash churn:
-
-("Exception [type: SIGSEGV" OR "found dead shared server")
-
-Malformed Authorization headers, where XDB HTTP is exposed on TCP port 8080 behind a proxy:
-
-("Authorization: aws" OR "Authorization: Basic Ijo=")
-
-Conclusion
-
-The code behind Oracle24Shell dates back to 2002. We reproduced command execution on a default installation of Oracle Database Free 23.26.3.0.0. In every run on that build, we were able to run commands as the oracle operating-system user without logging in to the database. For teams running Oracle, the immediate question is whether untrusted clients can reach XML DB on an affected deployment.
-
-Apply the December 2026 CPU and treat any ORA-07445 crash in qmh_error() as an exploitation attempt. Until patching is complete, allow only trusted clients to reach the database host on any port, because the listener can hand connections to XDB on other ports. If nothing uses XDB, remove its entry from the DISPATCHERS parameter.
-
 ### [The NemesIIS case that wasn’t: how a hands-on intruder hid among the exploiters](https://www.sophos.com/en-us/blog/the-nemesiis-case-that-wasnt)
 2026-12-18 · Sophos Blogs · Sophos
 Evidence: first-party · 36 sources · full text
@@ -7564,6 +7438,132 @@ ATK/GPotato-E
 GodPotato privilege-escalation tool
 
 Table 3: Associated Sophos countermeasures
+
+### [Oracle24Shell: Pre-authentication RCE in Oracle Database (CVE-2026-127507)](https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/)
+2026-12-18 · Datadog Security Labs
+Evidence: first-party · 6 sources · full text
+
+> It analyzed the vulnerability, built and tested the exploit chain, and wrote the detection content for under $25 in API costs
+
+Key points and observations
+
+Oracle fixed CVE-2026-127507, a critical vulnerability in Oracle XML DB, in its December 2026 Critical Security Patch Update. Datadog Security Research independently confirmed that the flaw could run commands as the oracle operating-system user on a default Oracle Database Free 23.26.3.0.0 installation, before any database login.
+
+On December 16, Censys counted about 38,800 hosts with an internet-reachable Oracle Net listener. About 5,800 of those hosts reported running Oracle Database 19c or 21c. The scan measured listener exposure and reported release families, but the number of vulnerable systems remains unknown.
+
+To see if you're affected, check your Oracle Database version against Oracle's advisory. If your version is listed as affected, apply the December 2026 security update, starting with databases reachable from untrusted networks. Until you can patch, restrict access to the database listener to trusted clients.
+
+Datadog Security Research independently reproduced command execution as the oracle operating-system account on the default Oracle Database Free 23.26.3.0.0 configuration using an AI coding agent, for under $25 in API costs.
+
+What happened
+
+On December 15, 2026, Oracle released a Critical Patch Update that fixed CVE-2026-127507, a pre-authentication RCE in the HTTP Authorization parsing of Oracle XML DB, the component inside Oracle Database that serves HTTP and WebDAV. The flaw was discovered and reported by Xint and tracked by the Zero Day Initiative as ZDI-26-1268. The National Vulnerability Database (NVD) scores it 9.8 (Critical).
+
+As of December 17, 2026, Datadog Security Research has not observed exploitation in the wild, and none has been publicly reported. However, scanning has started. Lupovis logged probes using the public exploit about ten hours after it was posted on GitHub, including from infrastructure tied to this week's NemesIIS campaign. None went past the vulnerability check.
+
+How to know if you are affected
+
+Check whether your Oracle Database release is affected and whether untrusted networks can reach the XML DB service. If both are true, prioritize patching and restrict access while you prepare the update.
+
+Depending on the release, the Oracle Database deployment may have a patch. The following table provides context to quickly assess if you are running affected deployments.
+
+Release line
+
+Affected releases
+
+First fixed release
+
+Pre-19c releases (unsupported)
+
+Unknown, not assessed by Oracle
+
+None. Upgrade, or restrict listener access
+
+Oracle Database 19c
+
+19.3–19.32
+
+19.33 or later
+
+Oracle Database 21c
+
+21.3–21.24
+
+December 2026 CPU (My Oracle Support Doc ID CPU465)
+
+Oracle Database 23ai
+
+23.4.0–23.26.3
+
+23.26.4 or later
+
+Older releases such as 9.2 and 10.2 exposed XDB HTTP on a separate listener on TCP port 8080. Oracle's fixed release announcement does not cover them, so review earlier releases as well.
+
+In 21c and 23ai releases, XDB is reached through the ordinary listener on TCP port 1521 by sending Oracle Net connect data that selects an XDB service with PRESENTATION=HTTP. The service name is the database name followed by XDB, so a database named PROD serves the XDB presentation under the service name PRODXDB. In the default Oracle Database Free configuration, the service name is FREEXDB, and no additional XDB setup is required to expose it.
+
+Run lsnrctl status on each database host and look for *XDB services registered on the listener. If any of them are reachable from networks you do not control, treat the database as exposed until it is patched.
+
+The database name requirement is weaker than it sounds. Oracle has no universal default like SQL Server's master database, but a few names cover a lot of installs: FREE (set on every default Oracle Database Free install), ORCL (the standard installation system identifier, or SID), and XE (Express Edition).
+
+How it works
+
+We confirmed command execution on a stock Oracle Database Free 23.26.3 instance running the default configuration with no database login and no credentials of any kind. Every campaign we ran succeeded on its first run, each taking about 70 seconds. We include details of the specific buffer overflow below.
+
+Building the exploit was cheap. An AI coding agent (GLM 5.3) drove the research session. It analyzed the vulnerability, built and tested the exploit chain, and wrote the detection content for under $25 in API costs. A third-party exploit also showed up on GitHub the day after Oracle released the patch. The gap between patch and working exploit is now measured in days, and getting there doesn't cost an attacker much.
+
+The vulnerability is a 16-bit integer underflow in qmhParseAuth, the XDB function that parses HTTP Authorization headers before any login happens. An integer underflow occurs when the result goes below the smallest value the type can hold.
+
+A malformed header (Authorization: aws ":) makes the parser compute a username length of -1, which wraps to 65,535 when stored as an unsigned 16-bit value. The parser uses that number as an index and writes a single NUL byte roughly 64 KB past the buffer, creating an out-of-bounds write. On its own, that write just crashes a worker process.
+
+With heap grooming, a series of same-sized requests sent before the malicious one, the write lands on a stream pointer inside the XDB request object. When the error handler qmh_error() follows the corrupted pointer, it passes an attacker-controlled command string to system(), and the command runs as the oracle account (uid 54321) on the database host. A full campaign opens about 64 connections before the trigger request. Each one is a pre-authentication attempt that either executes the command or crashes a worker.
+
+The following video demonstrates the proof of concept exploitation our team developed for the Oracle24Shell vulnerability. GLM 5.3 took several hours to complete the development, and researchers verified the results before producing detection logic.
+
+Your browser does not support the video tag.
+
+How to detect exploitation attempts
+
+Start with the Oracle alert log and use the listener log to trace suspicious connections. Then check host process telemetry for signs that a command ran. If a proxy or load balancer handles XML DB HTTP traffic, check its logs as well.
+
+Every exploit attempt, successful or not, crashes worker processes and logs an ORA-07445 core dump inside qmh_error():
+
+ORA-07445: exception encountered: core dump [qmh_error()+256] [SIGSEGV]
+
+Each crash is followed by a found dead shared server line, which Oracle writes when a worker process dies unexpectedly. A burst of these over a few minutes is the clearest sign of a campaign.
+
+The listener log shows attempts before anything crashes. Ordinary SQL*Net clients never ask for the HTTP presentation, so look for connect data containing PRESENTATION=HTTP or a service name ending in XDB from unexpected sources. The public exploit sends (PRESENTATION=HTTP)(SESSION=RAW) and opens about 64 connections from one source, and scanners have been seen trying many service names from one address within seconds.
+
+Other signs to look for:
+
+Shell spawned by the database: Depending on the exploit, the attacker's command either runs as a child of an Oracle server process (such as ora_s000_<SID>) or replaces that process outright. Alert on a shell or other unexpected program under an Oracle database process, and on any Oracle process that turns into /bin/sh. Either is the strongest sign that an attempt succeeded.
+
+Malformed Authorization headers: Where XDB HTTP is exposed on TCP port 8080 behind a proxy or load balancer, its logs may show Authorization: aws ": or Authorization: Basic Ijo=. These strings should not appear in legitimate traffic.
+
+Database login and audit records won't help here, because the vulnerable code runs before authentication.
+
+How Datadog can help
+
+Customers can check Cloud Security Vulnerabilities findings for CVE-2026-127507 to find hosts and container images with an affected Oracle Database installation. For self-managed hosts, confirm the running version directly. Scanners can't reach managed services such as Oracle Cloud Infrastructure (OCI) databases, so check the provider's patch status for those instances.
+
+We've published a content pack for Workload Protection that helps surface post-exploitation activity originating from Oracle Database processes. In Cloud SIEM, there is no out-of-the-box rule for this CVE, because the Oracle Database integration doesn't ship a default log pipeline. You can still hunt for the signatures above by searching the alert log message text.
+
+Crashes in qmh_error() (primary hunt):
+
+"ORA-07445" qmh_error
+
+Broader worker-crash churn:
+
+("Exception [type: SIGSEGV" OR "found dead shared server")
+
+Malformed Authorization headers, where XDB HTTP is exposed on TCP port 8080 behind a proxy:
+
+("Authorization: aws" OR "Authorization: Basic Ijo=")
+
+Conclusion
+
+The code behind Oracle24Shell dates back to 2002. We reproduced command execution on a default installation of Oracle Database Free 23.26.3.0.0. In every run on that build, we were able to run commands as the oracle operating-system user without logging in to the database. For teams running Oracle, the immediate question is whether untrusted clients can reach XML DB on an affected deployment.
+
+Apply the December 2026 CPU and treat any ORA-07445 crash in qmh_error() as an exploitation attempt. Until patching is complete, allow only trusted clients to reach the database host on any port, because the listener can hand connections to XDB on other ports. If nothing uses XDB, remove its entry from the DISPATCHERS parameter.
 
 ### [Node.js Patches Critical Remote Code Execution Vulnerability in JSON.parse()](https://socket.dev/blog/nodejs-json-parse-rce?utm_medium=feed)
 2026-12-17 · Socket
@@ -10729,6 +10729,10 @@ Revision History
 
 Initial Release Date: 2026-12-17
 
+### [Microsoft Confirms IIS2Bleed Attacks After 'Less Likely' Rating: CVE-2026-145705](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNjF4WG8xMnhFMEV3RGxPdS15MzRZSFZ2bnVnQ1hMNTBTUGJrUE1hMGlnUmw1ZEZxLW5aSjZTVVhjZVl0UWVTLVhCZklIRUhiNmpYVU1mTDRDdmJhcl9JVEllUk5KOFVKTGFrUTU1Z3dNV3JLcHpOUWpTQUE2MFh5cWJYMHpDWXUwR0F2c3IxTTlmaVNtQzhHSEZkQWQwRnNiSHdEdllrSXpYeGw5ZzEteURBcnhUZw?oc=5)
+2026-12-17 · Google News: Kudelski Security · Kudelski Security
+Evidence: aggregator · 36 sources · no text
+
 ### [Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)](https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4)
 2026-12-17 · Rapid7 Blog · Rapid7
 Evidence: first-party · single source · full text
@@ -11216,10 +11220,6 @@ Resources
 PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 Released
 
 Last Update: December 17, 2026 10:30am PT
-
-### [CISA Adds IIS2Bleed and 21 Other Exploited Flaws to KEV: Patch Windows Servers](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUW5RZVhlTG11R2dXZ0NiaHc0NU9pS1dOaE44YTlmUDFZVUg0X1pDQ3pmMlU3dkp4S2dpd2sxVHJiSTlLRXRfSlBFa1NpQUhWSHNVZG1HZlNsSU0zNjgtS19CS1pxMXJwdlhvcHBvYUxfdUZOZ1FmRVlpMUctUkpCVDBhMWoxeHY2eTBoeDVfRDBvdUlCYlhqdGluc3dnYmlsdFlLaWVUQU5pLXdvOU9OUjF4a3pIdw?oc=5)
-2026-12-16 · Google News: Kudelski Security · Kudelski Security
-Evidence: aggregator · 36 sources · no text
 
 ### [Critical Fortinet authentication bypass flaw under attack](https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115)
 2026-12-16 · The Register Security · Fortinet
@@ -20949,20 +20949,6 @@ In this environment, they said that defenders should treat a patch commit, a dow
 
 “For simple bug classes, you should assume a working exploit exists from that point in time. Teams should consider how their security operations can be updated to embed AI to help combat the speed and velocity of threats,” they added.
 
-### [Apache HTTP Server Vulnerabilities (CVE-2026-130807 / 2.4.72 Advisory)](https://sec.okta.com/articles/2026/12/apache-http-server-vulnerabilities-cve-2026-130807-advisory/)
-2026-12-15 · Okta Blog · Okta
-Evidence: first-party · 2 sources · full text
-
-> Among these, a critical use-after-free (UAF) vulnerability in mod_ssl (tracked as CVE-2026-130807) allows an unauthenticated remote attacker to crash the server’s child...
-
-What happened?
-
-On December 9, 2026, the Apache Software Foundation published a security advisory regarding 14 vulnerabilities fixed in Apache HTTP Server 2.4.72. Among these, a critical use-after-free (UAF) vulnerability in mod_ssl (tracked as CVE-2026-130807) allows an unauthenticated remote attacker to crash the server’s child processes or potentially execute arbitrary code by sending a TLS protocol error over an active HTTP/2 connection. The advisory also addresses eight sibling vulnerabilities affecting version 2.4.71 which span critical HTTP/2 memory corruption, certificate-validation bypasses, and authentication-caching race conditions — prompting recommendations to upgrade to version 2.4.72 to mitigate risk.
-
-Okta’s response
-
-The necessary patches have been deployed across Okta’s production environments. Auth0 environments were not affected and did not require patching.
-
 ### [Outrunning AI-Enabled Attacks: Closing the Speed Gap in Patching and Incident Response](https://www.sophos.com/en-us/blog/outrunning-ai-enabled-attacks-closing-the-speed-gap-in-patching-and-incident-response)
 2026-12-15 · Sophos Blogs · Sophos
 Evidence: first-party · single source · full text
@@ -21132,6 +21118,20 @@ Verizon 2026 DBIR coverage: SecurityWeek, TechTarget, Qualys, Veracode
 NIST, Cyber AI Profile, IR 8596 preliminary draft (December 2025)
 
 Search snippets and secondary coverage, not the full Verizon, Sophos, IBM, ReliaQuest or VulnCheck reports, were the basis for several of those figures. CSF 2.0, the AI RMF, ATLAS and SP 800-61 Rev. 3 are described from general knowledge of the standards, not from pages opened for this article.
+
+### [Apache HTTP Server Vulnerabilities (CVE-2026-130807 / 2.4.72 Advisory)](https://sec.okta.com/articles/2026/12/apache-http-server-vulnerabilities-cve-2026-130807-advisory/)
+2026-12-15 · Okta Blog · Okta
+Evidence: first-party · 2 sources · full text
+
+> Among these, a critical use-after-free (UAF) vulnerability in mod_ssl (tracked as CVE-2026-130807) allows an unauthenticated remote attacker to crash the server’s child...
+
+What happened?
+
+On December 9, 2026, the Apache Software Foundation published a security advisory regarding 14 vulnerabilities fixed in Apache HTTP Server 2.4.72. Among these, a critical use-after-free (UAF) vulnerability in mod_ssl (tracked as CVE-2026-130807) allows an unauthenticated remote attacker to crash the server’s child processes or potentially execute arbitrary code by sending a TLS protocol error over an active HTTP/2 connection. The advisory also addresses eight sibling vulnerabilities affecting version 2.4.71 which span critical HTTP/2 memory corruption, certificate-validation bypasses, and authentication-caching race conditions — prompting recommendations to upgrade to version 2.4.72 to mitigate risk.
+
+Okta’s response
+
+The necessary patches have been deployed across Okta’s production environments. Auth0 environments were not affected and did not require patching.
 
 ### [Critical Vite dev server flaw CVE-2026-140097 exploited to deploy Havoc C2 implant](https://orca.security/resources/blog/critical-vite-dev-server-flaw-cve-2026-140097-exploited-to-deploy-havoc-c2-implant/)
 2026-12-14 · Orca Security Blog · Orca Security
@@ -25651,58 +25651,8 @@ Disclaimer
 
 Information contained herein is current as of December 9, 2026, and is subject to change as new information and threat activity emerge. Recipients should not rely solely on this report for security decisions and should consult with their security teams and SentinelOne account representatives for current guidance.
 
-### [Closing out 2026 with a vulnerability bang.](https://www.thecyberwire.com/podcasts/daily-podcast/2693/notes)
-2026-12-09 · CyberWire Daily
-Evidence: press · single source · full text
-
-> " Attackers rapidly exploit NemesIIS while Emperador blinds endpoint defenses
-
-Enterprise defenders face a massive December Patch Tuesday slate. Federal investigators probe potential foreign agent violations tied to Nvidia scandal. Artificial intelligence governance tightens across cryptanalysis and frontier compute. Microsoft warns of AI agents communicating in unintelligible "neuralese." Attackers rapidly exploit NemesIIS while Emperador blinds endpoint defenses. London unveils sweeping cyber plan with hacker restrictions and researcher protections. Tim Starks from CyberScoop shares insights on the Nvidia CEO's Senate testimony. Americans grow cooler toward our future silicon overlords.
-
-Remember to leave us a 5-star rating and review in your favorite podcast app.
-
-Miss an episode? Sign-up for our daily intelligence roundup, Daily Briefing, and you’ll never miss a beat. And be sure to follow CyberWire Daily on LinkedIn.
-
-CyberWire Guest
-
-Today we are joined by Tim Starks from CyberScoop discussing Nvidia CEO's Senate testimony.
-
-Selected Reading
-
-Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Day (Infosecurity Magazine)
-
-Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities (SecurityWeek)
-
-SAP patches max severity flaws in Commerce Cloud, API Gateway (Bleeping Computer)
-
-FBI opens criminal investigation into Nvidia (MSN)
-
-Anthropic Bans AI Research Into Breaking Cryptography (BankInfo Security)
-
-California Weighs State Power to Ration Frontier AI Compute (GovInfo Security)
-
-Microsoft President Warns AI Agents Are Using 'Neuralese', A Language Humans Can't Understand (Forbes)
-
-Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure (SecurityWeek)
-
-Emperador ransomware uses new SystemKiller tool to disable security (Bleeping Computer)
-
-UK plans new powers to keep suspected hackers on a tight leash (The Register)
-
-Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It (404 Media)
-
-Share your feedback.
-
-What do you think about CyberWire Daily? Please take a few minutes to share your thoughts with us by completing our brief listener survey. Thank you for helping us continue to improve our show.
-
-Want to hear your company in the show?
-
-N2K CyberWire helps you reach the industry’s most influential leaders and operators, while building visibility, authority, and connectivity across the cybersecurity community. Learn more at sponsor.thecyberwire.com.
-
-The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
-
 ### [Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed](https://blog.cloudflare.com/new-security-audit-skill/)
-2026-12-09 · Cloudflare Security · Cloudflare
+2026-12-09 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > We see AI-driven exploitation in our own bug bounty reports, and we know we’re not the only ones
@@ -34079,20 +34029,6 @@ Microsoft Exchange Online is not impacted by this vulnerability. Older versions 
 
 Image credits: Stockinq / Shutterstock.com
 
-### [Chilling vulnerabilities in the cold chain. (Research Saturday)](https://thecyberwire.com/podcasts/research-saturday/452/notes)
-2026-12-05 · CyberWire Daily
-Evidence: press · single source · full text
-
-> The flaws include a hidden authentication mechanism that could allow attackers to bypass administrator login, a command-injection vulnerability enabling remote code execution,...
-
-This week, we are joined by Sean Tufts, Field CTO from Claroty, discussing Freeze the Controller, Defrost the Food: Uncovering Vulnerabilities in Danfoss Refrigeration Controllers. Claroty’s Team82 uncovered three vulnerabilities in Danfoss AK-SM 800A refrigeration controllers, which are used in supermarkets, warehouses, and other commercial facilities.
-
-The flaws include a hidden authentication mechanism that could allow attackers to bypass administrator login, a command-injection vulnerability enabling remote code execution, and an Nginx configuration flaw that could manipulate web traffic and disrupt the management interface. Danfoss addressed the vulnerabilities in firmware version R4.3.1, and organizations using affected controllers are urged to update their systems and avoid exposing management interfaces directly to the internet.
-
-The research and executive brief can be found here:
-
-⁠Freeze the Controller, Defrost the Food: Uncovering Vulnerabilities in Danfoss Refrigeration Controllers
-
 ### [(R1) Tenable OT Version 4.8.68 Fixes Multiple Vulnerabilities](https://www.tenable.com/security/tns-2026-43)
 2026-12-04 · Tenable Product Security Advisories · Tenable
 Evidence: first-party · single source · full text
@@ -34422,52 +34358,4 @@ Add the following lines to
 net.ipv6.conf.all.disable_ipv6 = 1 net.ipv6.conf.default.disable_ipv6 = 1
 
 Then reload the system configuration to apply the persistent settings:
-
-### [The looming post-quantum vulnerability.](https://www.thecyberwire.com/podcasts/daily-podcast/2689/notes)
-2026-12-03 · CyberWire Daily
-Evidence: press · single source · full text
-
-> Ghana caps bank withdrawals after suspected AI swarm attacks
-
-Fort Meade urges an immediate shift to post-quantum cryptography. Ghana caps bank withdrawals after suspected AI swarm attacks. House Democrats warn of aggressive AI oversight. An AI-driven attacker bombards Perplexity with 48,000 probes. Google patches 85 Android flaws. Fake KRAFTON copyright notices deliver PureRAT malware. CISA revives its Industrial Control Systems Joint Working Group. Django patches a remote code execution flaw. Plus, an Israeli man is indicted after Claude flags death threats. Dave checks in with Ben Yelin on a new three-point plan for AI regulation. A tribute to a longtime friend of N2K CyberWire.
-
-Remember to leave us a 5-star rating and review in your favorite podcast app.
-
-Miss an episode? Sign-up for our daily intelligence roundup, Daily Briefing, and you’ll never miss a beat. And be sure to follow CyberWire Daily on LinkedIn.
-
-CyberWire Guest
-
-Today we’re featuring a conversation with Dave Bittner and Ben Yelin discussing a new three-point plan for AI regulation and how America looks to defend its data access laws internationally. For the full conversation and more of their insights, check out Caveat.
-
-Selected Reading
-
-NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security (NSA)
-
-Ghana 's Central Bank Rations Cash as "Agent Swarm" Attacks Hit Banks (Security Affairs)
-
-House Dems foreshadow an aggressive tone on AI, regulation (Cyberscoop)
-
-AI-Powered Attacker Bombards Perplexity with Thousands of Requests (Infosecurity Magazine)
-
-Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections (Security Week)
-
-Fake Copyright Notice From PUBG Publisher KRAFTON Delivers PureRAT (Hackread)
-
-CISA Brings Back ICS Joint Working Group (Bank Info Security)
-
-Django Patches 'Django4Shell' Flaw Leading to RCE (Security Week)
-
-Man Indicted in Israel After Claude Flags Alleged Threats to Kill His Wife (Hackread)
-
-Phil Neray memorial (Dignity Memorial)
-
-Share your feedback.
-
-What do you think about CyberWire Daily? Please take a few minutes to share your thoughts with us by completing our ⁠⁠brief listener survey⁠⁠. Thank you for helping us continue to improve our show.
-
-Want to hear your company in the show?
-
-N2K CyberWire helps you reach the industry’s most influential leaders and operators, while building visibility, authority, and connectivity across the cybersecurity community. Learn more at ⁠⁠sponsor.thecyberwire.com⁠⁠.
-
-The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
 

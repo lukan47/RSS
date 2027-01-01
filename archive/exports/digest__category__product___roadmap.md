@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2027-01-01 21:18 PHT
-52 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-01 21:32 PHT
+51 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Product & Roadmap (52)
+## Product & Roadmap (51)
 ### [Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html)
 2026-12-31 · The Hacker News
 Evidence: press · single source · full text
@@ -899,24 +899,8 @@ Rashmi Thakkar
 
 Rashmi is a Sr. Technical Account Manager at AWS who specializes in Perimeter Protection, with a focus on AWS WAF and AWS Shield Advanced. She helps organizations design and strengthen their edge security, building protections that fit their applications, traffic patterns and threat landscape. She works closely with customers to help them get the most out of AWS, improving their security posture, resilience and operational efficiency.
 
-### [Introducing OpenAI Voyager](https://openai.com/index/voyager)
-2026-12-21 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> GPT-Ada is the first that’s made us more ambitious
-
-“GPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that, for us, have not been possible with previous models. This inflection point in AI-driven design has arrived faster than anticipated, and we look forward to seeing how this evolves.”
-
-“I’ve spent two weeks testing GPT-Ada on my toughest engineering problems, and it’s the biggest jump I’ve seen between generations of models. It got further in two hours than previous versions did in days.”
-
-“Until now, AI made us faster at what we already knew how to do. GPT-Ada is the first that’s made us more ambitious. A single filmmaker can now direct work that once took a team of specialists in 3D modeling, simulation, lighting, and compositing. We’re building entire stories around shots we once would have ruled out.”
-
-“Game development will never be the same. Working with GPT-Ada has been one of those ‘gradually, then all at once’ moments for us. The most exciting thing might be how many ideas we can now just try.”
-
-“GPT-Ada has unlocked new capabilities for us through its speed and token efficiency on our hardest engineering tasks. It demonstrates the skill and reasoning of an experienced PCB layout engineer, jointly optimizing placement and routing for demanding high-speed, mixed-signal boards and designs with tight power constraints. It does this at a pace we haven’t seen in traditional PCB design, allowing us to explore more design options, run far more iterations through simulation and DFM checks, and achieve better results in a fraction of the time.”
-
 ### [Introducing global rate limiting](https://blog.cloudflare.com/global-rate-limiting/)
-2026-12-21 · Cloudflare Security · Cloudflare
+2026-12-21 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > This capacity also allows us to absorb huge DDoS attacks without customers noticing
@@ -990,6 +974,22 @@ Global rate limiting is currently in early access. Longer term, we plan to make 
 Acknowledgments
 
 Bringing this project to where it is today has taken almost a year of effort from multiple highly talented people. We’d particularly like to acknowledge Aditi Paul, Brad Swenson, and Peter Sutherland for being heavily involved in the early stages and building out the initial version, Harsh Saxena for providing the product insight needed to guide this large project, Malcolm Roalson for building out the discovery service during his internship, Herman Sildnes for helping us integrate with FL2, and Luis Miglietti, Laurence Welch, and Fabienne Semeria for their continued leadership, support, and belief in the project.
+
+### [Introducing OpenAI Voyager](https://openai.com/index/voyager)
+2026-12-21 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> GPT-Ada is the first that’s made us more ambitious
+
+“GPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that, for us, have not been possible with previous models. This inflection point in AI-driven design has arrived faster than anticipated, and we look forward to seeing how this evolves.”
+
+“I’ve spent two weeks testing GPT-Ada on my toughest engineering problems, and it’s the biggest jump I’ve seen between generations of models. It got further in two hours than previous versions did in days.”
+
+“Until now, AI made us faster at what we already knew how to do. GPT-Ada is the first that’s made us more ambitious. A single filmmaker can now direct work that once took a team of specialists in 3D modeling, simulation, lighting, and compositing. We’re building entire stories around shots we once would have ruled out.”
+
+“Game development will never be the same. Working with GPT-Ada has been one of those ‘gradually, then all at once’ moments for us. The most exciting thing might be how many ideas we can now just try.”
+
+“GPT-Ada has unlocked new capabilities for us through its speed and token efficiency on our hardest engineering tasks. It demonstrates the skill and reasoning of an experienced PCB layout engineer, jointly optimizing placement and routing for demanding high-speed, mixed-signal boards and designs with tight power constraints. It does this at a pace we haven’t seen in traditional PCB design, allowing us to explore more design options, run far more iterations through simulation and DFM checks, and achieve better results in a fraction of the time.”
 
 ### [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 2026-12-21 · Anthropic News · Anthropic
@@ -3859,7 +3859,7 @@ A new certificate format that makes post-quantum certificates practical on the w
 
 The post Silverfort’s post-quantum readiness plan and roadmap: A letter from our CISO appeared first on Silverfort.
 
-### [Crogl Expands U.S. Military Cyber Defense Work Through Army’s Project Griffin](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZk84MzM4WnZIejdEU2hBM1hjRkc4SmdKQWh1WUhFYlp5N0lNenZSTlc0Q0Z4cmJldGdicjRDRHBaTGlPRnQ1cVE0d21lZTNnQlN2NTFjVGIweXJBR2JmeWljS0pneFVDTjZjb1otS2t0YmlZbGJBX013bzdzZnpBSGYwdDhSck9zQ3JSeGxTaUFhRzh3ay1rNFFhRlN6Nzk5R1Y0SGoxX28tZ0wtVTZDa2JHRmo3MjRERDBlTEQ5dzNEZkQ5emp2UWNEOTFYR0tDaXBJQUhhWmtRQUFoZ0FDa2V3?oc=5)
+### [Crogl Expands U.S. Military Cyber Defense Work Through Army’s Project Griffin](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYW8xdUh1dzkyRDBhc3VqSG1KV2l5MTMzY2UxUzdNaENleXEyOUpwYmt2amoweWd2SWJuRVFEbUJHc0MtdlBaOGZxeFhURk9LbHZsVUc2dlpNWTNDcnNmVUhYV2tQMVprS2VobHZydDJ1a2xNa1dBSmdlNzc0ZTNYRXptclU2YkpzTktoQlFlM1RZN1dBeklfSkRB?oc=5)
 2026-12-15 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
@@ -4936,10 +4936,6 @@ Shalini is a Compliance Program Manager at AWS. She has over 8 years of experien
 Chinmaee Parulekar
 
 Chinmaee is a Compliance Program Manager at AWS. She has 6 years of experience in information security. Chinmaee holds a Master of Science degree in Management Information Systems and professional certifications such as CISA, HITRUST CCSF.
-
-### [TerraFlow Energy Announces AI Infrastructure Center of Excellence in Collaboration with Dell Technologies, NVIDIA, WWT and DG Matrix](https://news.google.com/rss/articles/CBMilAJBVV95cUxNbF9BU1plbnpQOEtIaVk0c2dRUklHTTF0M2tSTU5ya0ZUNnA0Qk5NdHdFSTE1Y3FmOTF5cXpVQ1RtU3dsNVlpZmNRVlFJazBNaXN6cDI2Y29Oek5va0lkOW00eTlkMlptVVltc3p3a1hBd1M4akZybmNzYUdvM0tnZ3FoTndLVzdXeEtOSVViUEJPR0pqMjVwTXNiLTI1dXFlbEFDY1J2THZNVUIyZ3BEdTI0Z0lGNU5XY2tRVXpmSmVfeUNvLXpJQUhBVkpLbGROMlVQdXJfeFkwWVVqOS1IU2lXWlQ0dGFqei10WDdnNWhKMEJlSHRoZzJNMVoxcjlLc0Z1TzM0UVdteU1uWDhpVzB2bnk?oc=5)
-2026-12-08 · Google News: WWT · Secureworks
-Evidence: aggregator · aggregator only · no text
 
 ### [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access)
 2026-12-08 · OpenAI Blog

@@ -1,1 +1,67 @@
-[]
+[
+ {
+  "group": "SonicWall",
+  "current": 22,
+  "expected": 18.38,
+  "delta": 0.19727891156462585,
+  "z": 0.34,
+  "status": "Active",
+  "by": "vendor",
+  "from": "2026-12-26",
+  "anchor": "2027-01-01",
+  "window": 7,
+  "weeks": 8
+ },
+ {
+  "group": "Trellix",
+  "current": 16,
+  "expected": 13.0,
+  "delta": 0.23076923076923078,
+  "z": 0.47,
+  "status": "Active",
+  "by": "vendor",
+  "from": "2026-12-26",
+  "anchor": "2027-01-01",
+  "window": 7,
+  "weeks": 8
+ },
+ {
+  "group": "Anthropic",
+  "current": 11,
+  "expected": 18.88,
+  "delta": -0.41721854304635764,
+  "z": -1.13,
+  "status": "Active",
+  "by": "vendor",
+  "from": "2026-12-26",
+  "anchor": "2027-01-01",
+  "window": 7,
+  "weeks": 8
+ },
+ {
+  "group": "Microsoft Security",
+  "current": 8,
+  "expected": 21.12,
+  "delta": -0.621301775147929,
+  "z": -1.93,
+  "status": "Active",
+  "by": "vendor",
+  "from": "2026-12-26",
+  "anchor": "2027-01-01",
+  "window": 7,
+  "weeks": 8
+ },
+ {
+  "group": "Bitdefender",
+  "current": 5,
+  "expected": 9.88,
+  "delta": -0.4936708860759494,
+  "z": -0.96,
+  "status": "Active",
+  "by": "vendor",
+  "from": "2026-12-26",
+  "anchor": "2027-01-01",
+  "window": 7,
+  "weeks": 8
+ }
+]
