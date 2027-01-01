@@ -4140,6 +4140,8 @@ DASH_VIEW_CSS = r"""
   .mv:hover, .mv:focus-visible { border-color: #DA291C; outline: none; }
   .mv-spike { border-left-color: #DA291C; }
   .mv-new { border-left-color: #8e6bd6; }
+  .mv-active { border-left-color: #6b7088; }
+  .movers .mv-note { display: none; margin: 0 0 8px; font-size: 0.75rem; color: var(--th-7d8299-x); }
   .mv-by { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--th-6b7088-x); }
   .mv-name { font-weight: 600; }
   .mv b { color: var(--th-ff8a80-c); font-variant-numeric: tabular-nums; }
@@ -4378,6 +4380,17 @@ def build_movers(entries: list[dict]) -> list[dict]:
     return picks  # vendors first (what competitive intelligence follows), then modules, then categories
 
 
+def build_active_vendors(entries: list[dict], take: int = 5, min_articles: int = 3) -> list[dict]:
+    """Fallback for quiet weeks: the busiest vendors of the last 7 days, shown when nothing is spiking."""
+    res = compute_baseline(entries, "vendor")
+    if not res:
+        return []
+    rows = [r for r in res["rows"] if r["group"] not in (NO_VENDOR, FALLBACK_CATEGORY) and r["current"] >= min_articles]
+    rows.sort(key=lambda r: r["current"], reverse=True)
+    return [{**r, "status": "Active", "by": "vendor", "from": res["from"], "anchor": res["anchor"], "window": res["window"],
+             "weeks": res["weeks"]} for r in rows[:take]]
+
+
 def _movers_html(movers: list[dict]) -> str:
     """The 'Movers vs baseline' strip under the carousel; empty when nothing moved."""
     if not movers:
@@ -4392,11 +4405,15 @@ def _movers_html(movers: list[dict]) -> str:
                      f'<span class="mv-by">{esc(m["by"])}</span><span class="mv-name">{esc(m["group"])}</span>'
                      f'<b>{pct}</b><span class="mv-n">{m["current"]} vs {exp}</span></a>')
     first = movers[0]
+    quiet = all(m["status"] == "Active" for m in movers)
+    title = "Most active vendors" if quiet else "Movers vs baseline"
+    note = ('<p class="mv-note">Nothing is spiking against its baseline this week. The busiest vendors are shown instead.</p>'
+            if quiet else "")
     return ('<section class="movers" aria-label="Movers against the historical baseline">'
-            '<div class="mv-head"><h2>Movers vs baseline</h2>'
+            f'<div class="mv-head"><h2>{title}</h2>'
             f'<p>Last {first["window"]} days against the previous {first["weeks"]} weeks, as of {first["anchor"]}</p>'
             f'<a class="mv-all" href="{EXPLORER_URL}#view=baseline">Full baseline &rarr;</a></div>'
-            f'<div class="mv-list">{"".join(chips)}</div></section>')
+            f'{note}<div class="mv-list">{"".join(chips)}</div></section>')
 
 
 # ── Vendors to watch: companies the news names that are not in VENDORS yet ───────────────────────────────────────────
@@ -4703,7 +4720,7 @@ def main() -> None:
     write_source_health(entries)
     write_vendor_candidates(entries)
     write_vendors_page()
-    movers = build_movers(entries)
+    movers = build_movers(entries) or build_active_vendors(entries)
     with open(MOVERS_FILE, "w", encoding="utf-8") as f:
         json.dump(movers, f, ensure_ascii=False, indent=1)
     print(f"  Movers vs baseline: {len(movers)}", file=sys.stderr)

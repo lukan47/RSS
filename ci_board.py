@@ -512,6 +512,7 @@ BOARD_CSS = r"""
   .bd-allhidden { grid-column: 1 / -1; text-align: center; color: var(--th-888-x); padding: 40px 0; font-size: .9rem; }
   #w-movers .movers, #w-trending .trending { padding: 0; }
   #w-movers .mv-head, #w-trending .trending-head { display: none; }
+  #w-movers .mv-note { display: block; }
 
   .bd-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
   .bd-kpi { background: var(--th-1a1d27-bg); border: 1px solid var(--th-2a2d3e-b); border-radius: 10px; padding: 12px 16px; display: flex; flex-direction: column; gap: 2px; }
