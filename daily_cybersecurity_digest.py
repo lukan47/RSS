@@ -225,7 +225,7 @@ PHT          = timezone(timedelta(hours=8))
 
 # Topic categories answer "what is this article about?"; vendors (VENDORS below) answer "who is it about?".
 # The two are independent: an article has one of each. Priority order = insertion order, first match wins:
-# Vulnerabilities > Business > Policy > Product & Roadmap > Attacks > fallback.
+# Vulnerabilities > Pricing > Mergers & Acquisitions > Business > Policy > Product & Roadmap > Attacks > fallback.
 # A keyword starting with "~" only matches as a whole word ("~rce" does not match "source").
 
 MA_KEYWORDS = [
@@ -252,6 +252,10 @@ FUNDING_KEYWORDS = [
 ]
 
 ACQUISITION_KEYWORDS = MA_KEYWORDS + FUNDING_KEYWORDS
+# Extra deal phrasings for the Mergers & Acquisitions category only ("Palo Alto to acquire X", "agrees to buy X"). They get the same
+# false-positive guard as the keywords above but do not change the acquisition alert.
+MA_CATEGORY_EXTRA = ["~acquire", "agrees to buy", "set to buy", "plans to buy", "in talks to buy", "definitive agreement",
+                     "all-cash deal", "all-stock deal", "to merge"]
 
 # Generic announcement verbs: only trusted when the title has no threat vocabulary ("Mustang Panda Adds Rootkit" is an attack).
 PRODUCT_VERBS = [
@@ -294,13 +298,16 @@ CATEGORIES = {
     "Pricing & Licensing": [
         *PRICING_KEYWORDS, *PRICING_WEAK,
     ],
+    "Mergers & Acquisitions": [
+        *MA_KEYWORDS, *MA_CATEGORY_EXTRA, "deals announced",
+    ],
     "Business & Industry News": [
-        *ACQUISITION_KEYWORDS,
+        *FUNDING_KEYWORDS,
         "earnings", "quarterly results", "fiscal", "revenue", "layoffs", "lays off", "job cuts", "restructuring",
         "appoints", "names new", "new ceo", "new cto", "new ciso", "new chief", "steps down", "resigns", "joins as", "promoted to",
         "partnership", "partners with", "~teams up", "strategic alliance",
         "magic quadrant", "forrester wave", "named a leader", "named leader", "idc marketscape", "market share", "market guide",
-        "wins award", "awards", "exits stealth", "emerges from stealth", "out of stealth", "launches with $", "m&a", "deals announced",
+        "wins award", "awards", "exits stealth", "emerges from stealth", "out of stealth", "launches with $",
         "as chief", "as ciso", "as cto", "as ceo", "appointed", "~hires", "~hired",
     ],
     "Policy, Legal & Compliance": [
@@ -2150,7 +2157,7 @@ _PRICING_EXCLUSIONS = _THREAT_WORDS | {
     "ipo", "offering", "notes", "shares", "stock", "convertible", "senior", "debt", "bond", "bonds", "dividend", "dividends",
     "earnings", "revenue", "valuation",
 }
-_KEYWORD_GUARDS = [(set(ACQUISITION_KEYWORDS), _ACQ_EXCLUSIONS), (set(PRODUCT_VERBS), _THREAT_WORDS),
+_KEYWORD_GUARDS = [(set(ACQUISITION_KEYWORDS) | set(MA_CATEGORY_EXTRA), _ACQ_EXCLUSIONS), (set(PRODUCT_VERBS), _THREAT_WORDS),
                    (set(PRICING_KEYWORDS) | set(PRICING_WEAK), _PRICING_EXCLUSIONS)]
 
 # An article from a vendor's own blog or news feed that names no vendor in its title is filed under that vendor
@@ -2496,6 +2503,7 @@ def export_by_group(
 CATEGORY_COLORS = {
     "Vulnerabilities & Patching":          "#DA291C",  # red
     "Attacks, Breaches & Threat Intel":    "#e67e22",  # orange
+    "Mergers & Acquisitions":              "#d94f9a",  # pink
     "Business & Industry News":            "#3498db",  # blue
     "Policy, Legal & Compliance":          "#8e6bd6",  # violet
     "Product & Roadmap":                   "#1abc9c",  # teal

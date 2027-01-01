@@ -12,7 +12,8 @@ README = "README.md"
 CATEGORY_NOTES = {
     "Vulnerabilities & Patching": "Zero-days, CVEs, PoCs, Patch Tuesday, advisories and patches",
     "Pricing & Licensing": "Vendor pricing and packaging changes, price increases, licensing terms, and subscription, usage-based and free-tier models",
-    "Business & Industry News": "M&A, funding, earnings, executive changes, partnerships, analyst recognition (acquisition keywords have false-positive exclusions)",
+    "Mergers & Acquisitions": "Acquisitions, mergers, buyouts, divestitures, stakes and joint ventures (false-positive exclusions for scams and attacks)",
+    "Business & Industry News": "Funding and IPOs, earnings, executive changes, partnerships, analyst recognition",
     "Policy, Legal & Compliance": "Regulation, law enforcement, lawsuits and fines, privacy laws, standards and government guidance",
     "Product & Roadmap": "Vendor launches, new features, GA / preview / beta, integrations, roadmap and end-of-life announcements",
     "Attacks, Breaches & Threat Intel": "Ransomware, breaches and data leaks, cybercrime, malware analysis, threat actors and campaigns",
