@@ -1207,7 +1207,7 @@ Reverse shell helper
 
 powershell.exe -WindowStyle Hidden -EncodedCommand running as SYSTEM
 
-Command run through the reverse shell",first-party,5,full
+Command run through the reverse shell",first-party,6,full
 38dc5f6d1a64,38dc5f6d1a64,2026-12-23 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Network Security,Article,When the Plan Becomes Real: An MSP's Incident Response Playbook,https://www.huntress.com/blog/an-msp-incident-response-playbook,"Attackers know that offices run lean around the holidays and long weekends, which makes this stretch of the year a smart moment to dust off your plan","Most MSPs have an incident response plan somewhere, in a binder or a shared folder. Far fewer have put it to work at 2 a.m., when an alert lands and a client's business hangs on the next few decisions.
 
 The gap between having a plan and running one is where most damage gets done. Attackers know that offices run lean around the holidays and long weekends, which makes this stretch of the year a smart moment to dust off your plan. The same logic applies whenever your team is out of the office.

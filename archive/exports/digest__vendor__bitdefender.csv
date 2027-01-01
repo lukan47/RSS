@@ -1,92 +1,5 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 a9515680d994,d0edc00541d5,2026-12-31 21:00 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Databreaches.net,File Security,Article,"Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved/,ai recently confirmed what may have been its third security incident in 2026,"Mistral.ai recently confirmed what may have been its third security incident in 2026. Swati Khandelwal reports: An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and...",press,2,excerpt
-94100c629ae8,9c312808112f,2026-12-29 22:35 UTC,Vulnerabilities & Patching,Bitdefender,Orca Security Blog,Vulnerability Management; Email and Collaboration Security; Server & Workload Protection; Identity Security Posture Management,Article,Actively Exploited SOGo Flaw in mailcow Exposes Every Mailbox on the Server (CVE-2026-160795),https://orca.security/resources/blog/actively-exploited-sogo-flaw-in-mailcow-exposes-every-mailbox-on-the-server-cve-2026-160795/,"During this 19-day window, the vulnerability was effectively a zero-day with public fix details but no released patch","An unauthenticated arbitrary file-read vulnerability in the SOGo webmail component is being actively exploited in the wild, affecting all mailcow installations with SOGo enabled through version 2026-12a. The flaw, now tracked as CVE-2026-160795, allows attackers to read files inside the SOGo container without any authentication, exposing internal Dovecot master credentials that grant access to every mailbox on the server. Given the active exploitation and the severity of the impact, immediate patching is required.
-
-mailcow SOGo vulnerability at a glance
-
-CVE: CVE-2026-160795
-
-Severity: High (CVSS 4.0: 8.7, CVSS 3.1: 7.5)
-
-Type: Unauthenticated arbitrary file read (path traversal)
-
-Affected: All mailcow versions through 2026-12a with SOGo enabled, which is the default
-
-Fixed in: mailcow 2026-12b, released December 28, 2026
-
-Exploitation: Active, as reported by the mailcow maintainers
-
-Impact: Access to every mailbox on the server
-
-How does the SOGo flaw expose every mailcow mailbox?
-
-The flaw lets an unauthenticated attacker read files inside the SOGo container, including the Dovecot master password that SOGo uses to access the mail storage backend. With this credential, an attacker can authenticate as any mailbox on the server, effectively bypassing all email account authentication.
-
-The issue originates from SOPE, the framework underlying SOGo, where insufficient path and resource validation in URL decoding leads to arbitrary file reads within the container. Attackers exploit it by sending specially crafted HTTP requests to the publicly accessible web interface. Attack complexity is low.
-
-Successful exploitation can lead to complete email account compromise, data exposure, and potential further lateral movement within the organization’s infrastructure.
-
-Is CVE-2026-160795 being exploited, and how severe is it?
-
-Yes. The mailcow maintainers reported active exploitation in the 2026-12b release notes. CVE-2026-160795 is rated High, with a CVSS score of 8.7 under version 4.0 and 7.5 under version 3.1. The ease of exploitation makes it an urgent fix, especially for internet-facing mailcow deployments.
-
-The flaw was reported by a security researcher who also provided the nginx mitigation rules.
-
-Which mailcow versions and container images are affected?
-
-All mailcow versions through 2026-12a are affected when SOGo is active. SOGo is enabled by default, so any internet-facing mailcow deployment that has not turned it off is at risk.
-
-Both vulnerable and fixed builds report SOGo version 5.12.14, so version checks alone cannot distinguish patched from unpatched systems. Administrators must verify their container image tags:
-
-Component
-
-Vulnerable (through 2026-12a)
-
-Fixed (2026-12b)
-
-SOGo
-
-sogo:5.12.14-1
-
-sogo:5.12.14-2
-
-Dovecot
-
-dovecot:2.3.21.1-6
-
-dovecot:2.3.21.1-7
-
-How to patch mailcow against the SOGo vulnerability
-
-Upgrade immediately to mailcow 2026-12b:
-
-Run ./update.sh from the mailcow-dockerized directory.
-
-Confirm the running images are sogo:5.12.14-2 and dovecot:2.3.21.1-7.
-
-If DOVECOT_MASTER_PASS was set manually in mailcow.conf, rotate the master password after updating.
-
-Mitigations if you cannot update mailcow immediately
-
-Disable SOGo entirely: Set SKIP_SOGO=y in mailcow.conf. This disables webmail, CalDAV, CardDAV, and ActiveSync.
-
-Apply nginx rules: Block encoded path traversal patterns using the rules in the mailcow 2026-12b release notes.
-
-Restrict public access: Limiting access to the mail web interface is strongly recommended until patching is complete.
-
-SOPE and SOGo patch timeline
-
-December 9, 2026: The SOPE patches addressing path and resource validation were committed publicly.
-
-December 28, 2026: mailcow shipped the patches in release 2026-12b.
-
-During this 19-day window, the vulnerability was effectively a zero-day with public fix details but no released patch. SOGo upstream has still not shipped a release containing these fixes, leaving standalone SOGo deployments without an official patch.
-
-How can Orca help find vulnerable mailcow images?
-
-Orca enables customers to quickly identify assets running vulnerable mailcow container images and understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality. Teams can then prioritize the risks that matter most and remediate based on real risk.
-
-Since vulnerable and fixed builds report the same SOGo version, detection relies on identifying the vulnerable container image tags (sogo:5.12.14-1 and dovecot:2.3.21.1-6) versus the fixed versions. Orca’s platform highlights affected assets directly, helping security teams focus on the most critical remediation paths first.",first-party,2,full
 9c312808112f,9c312808112f,2026-12-29 08:31 UTC,Vulnerabilities & Patching,Bitdefender,The Hacker News,Email and Collaboration Security; Server & Workload Protection; Vulnerability Management; Identity Security Posture Management,Article,mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server,https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html,"Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after...","Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.
 
 The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server.
@@ -270,7 +183,7 @@ Staged PowerShell scripts used during the exploit
 
 Outbound Traffic: TCP Port 4444
 
-Default port often used for the reverse shell",first-party,5,full
+Default port often used for the reverse shell",first-party,6,full
 d0edc00541d5,d0edc00541d5,2026-12-28 10:04 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,The Hacker News,File Security; Identity Security Posture Management,Article,"Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html,"Only sandboxes created on November 3 and 4 and active during the attack could be reached, and nothing shared with Vibe after November 4 is affected","An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.
 
 The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe, and the content and history of their Vibe sessions.

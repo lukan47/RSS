@@ -14,10 +14,10 @@
  },
  {
   "group": "Trellix",
-  "current": 16,
+  "current": 17,
   "expected": 13.0,
-  "delta": 0.23076923076923078,
-  "z": 0.47,
+  "delta": 0.3076923076923077,
+  "z": 0.63,
   "status": "Active",
   "by": "vendor",
   "from": "2026-12-26",

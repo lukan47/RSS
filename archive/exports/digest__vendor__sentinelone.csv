@@ -81,43 +81,6 @@ Florida-based healthcare provider Orlando Health took several IT systems offline
 Anthropic confirms failed hacking attempts
 
 Anthropic CEO Dario Amodei has confirmed that the AI company thwarted cyberattacks around the time Google suffered a breach involving the theft of Gemini model code. Reuters reported that Anthropic found no evidence of data theft or compromise of its AI models, but a connection between the attacks has not been established. Amodei said Anthropic plans to bolster its security efforts in January and called for increased cybersecurity investment across the AI industry.",press,1,full
-c3d324e5e46f,c3d324e5e46f,2026-12-30 12:25 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Security Affairs,Vulnerability Management,Article,Two Students Hack Starlink Dishes Without Physical Access,https://securityaffairs.com/206902/hacking/two-students-hack-starlink-dishes-without-physical-access.html,"“A memory corruption vulnerability (CVE-2026-90478) in the Starlink User Terminal, commonly referred to as the Starlink dish, has been discovered which enables attackers with...","Two Austrian students remotely took full control of Starlink dishes by exploiting a flaw that earned them a $100,000 SpaceX bounty.
-
-Two students in Vienna have found a way to take control of SpaceX ‘s Starlink satellite dishes without physically touching them. Georg Felber and Johannes Berndorfer, working with the Gerfalk research group at TU Wien, presented their findings on December 28, 2026, at the Chaos Communication Congress in Hamburg.
-
-“A memory corruption vulnerability (CVE-2026-90478) in the Starlink User Terminal, commonly referred to as the Starlink dish, has been discovered which enables attackers with direct network access to the device to achieve remote code execution and privilege escalation on affected hardware.” reads the report published by the researchers.
-
-They say they have carried out the first successful takeover of a Starlink User Terminal using only a network connection.
-
-Starlink provides affordable satellite Internet access around the world, including in remote areas. Its growing use in military conflicts has also made it a target for advanced hackers. The researchers say this is why their discovery matters beyond academic research. A Starlink dish on a rooftop in a conflict zone is no longer just a piece of equipment. It could also become a target for attackers.
-
-SpaceX didn’t leave the dish wide open, to be fair.
-
-“The Starlink User Terminal, commonly referred to as the dish, acts as the entry point into the satellite constellation. To prevent unauthorized devices from connecting, SpaceX makes widespread use of mTLS with hardware-backed client credentials.” continues the report. “Deeper analysis of the software stack and internal services therefore requires control of a User Terminal, making the terminal itself a key security boundary.”
-
-Secure Boot, a locked-down set of exposed services, and AppArmor sandboxing rounded out the defenses. Every layer had to fall for this to work.
-
-To get past these protections, the researchers bought two used Starlink dishes in Austria, took them apart and copied the firmware directly from their eMMC storage chips. They found a stack overflow in a SpaceX process called sxtftpd. Tracked as CVE-2026-90478, the flaw allowed them to run their own code remotely. They achieved this using new techniques to exploit the device’s memory and the musl C library.
-
-They then used a previously known Linux kernel flaw, CVE-2025-40364, to bypass AppArmor’s security restrictions and gain full root access. What makes this research different from earlier Starlink studies is the way the researchers gained access to the dish.
-
-“Previous research bypassed Secure Boot through hardware-based attacks such as voltage glitching, requiring invasive physical access to the User Terminal.” continues the report. “To our knowledge, this research enabled the development of the first remote full-chain exploit against the Starlink User Terminal, requiring only direct network access to the target.”
-
-Back in 2022, KU Leuven researcher Lennert Wouters got into a dish by disassembling it and fitting a homemade chip. The TU Wien method skips the soldering iron and just needs an Ethernet cable, or the Starlink router switched into bypass mode.
-
-The students tested their exploit on three devices across two generations of Starlink chips, and they believe this is the first full software-only takeover of the dish. The project actually started as a satellite-hacking teaching exercise tied to a European Space Agency program, which is a fairly good return on a classroom assignment. Their brief doesn’t say whether they ever reached other customers’ terminals or the satellites themselves, and nothing suggests anyone exploited this before they reported it.
-
-SpaceX paid the researchers $100,000, reportedly its highest listed reward for a Starlink hardware flaw. The company fixed the problem on the same day it was reported. Berndorfer later said this was unusually fast, as colleagues who had reported flaws to other companies sometimes waited months for a fix. In August, SpaceX also invited the two researchers to its Redmond office to discuss their findings and gave them hardware for further research.
-
-“Our adherence to responsible disclosure enabled SpaceX to fix the vulnerability and deploy countermeasures to mitigate similar full-chain exploits in the future.” concludes the report.
-
-Firmware 2026.02.25, dated March 1, carries the fix, so anyone still running something older on a Starlink dish has had plenty of time to update.
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, Starlink)",press,1,full
 e4ea781c4c5c,e4ea781c4c5c,2026-12-29 15:00 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,LevelBlue Blog,Email and Collaboration Security; Identity Security Posture Management; Attack Surface Discovery,Article,LevelBlue Wrapped 2026: The Year Attackers Stopped Breaking In and Started Logging In,https://www.levelblue.com/blogs/levelblue-blog/levelblue-wrapped-2026-the-year-attackers-stopped-breaking-in-and-started-logging-in,"Attackers phished, called the help desk, reused tokens, and exploited internet-facing systems","The defining attacks of 2026 rarely needed a brand-new trick. Attackers phished, called the help desk, reused tokens, and exploited internet-facing systems. What changed was how quickly they moved, how much of their access looked legitimate, and what they did once they had it.
 
 Over the year, our incident response teams and LevelBlue SpiderLabs tracked those changes through quarterly threat briefings, business email compromise (BEC) research, and a study of cyberwarfare.
@@ -1476,6 +1439,7 @@ The acquisition, announced by Kamal Hathi, senior vice president and general man
 By integrating Crimson Ray with Cisco’s extensive network, cloud and identity telemetry, the company aims to improve human-governed agentic operations. Financial terms were not disclosed. This move follows a series of strategic acquisitions by Cisco this year, including Galileo Technologies, Astrix Security and WideField Security, all intended to strengthen its AI, security and observability portfolios. These investments reflect a broader industry push to address security risks associated with AI agents and complex enterprise environments.
 
 Cisco continues to prioritize the integration of intelligent, governed workflows to support the world’s largest security operations, leveraging the data gravity of the Splunk platform to provide comprehensive threat detection and identity governance.",first-party,1,full
+bfc43e755621,67c62d5f5145,2026-12-14 08:00 UTC,General Security News,SentinelOne,Google News: Optiv,N/A,Article,Optiv Wins Top Workplaces 2026 Award from the Kansas City Star,https://news.google.com/rss/articles/CBMilgFBVV95cUxORHpORGRHTGRkR1JRLWJqTFNtcFZHazR0cDZkblI3ald2cVBmU0xMZ080NWtkMEc2Q2dsZU9SNkFVVktveTUyQ2NPZTZCcy1PcXV5Nl9fczNqNFVUMC02R2NLdnFnR2tNdFdBeUdkVHZVVVE2eGRoRVJJREZWdU5JRUtVSHJTSEQ4OExueTF5Q3poT1l3akE?oc=5,,,aggregator,0,none
 75c80161ed4c,75c80161ed4c,2026-12-11 18:21 UTC,General Security News,SentinelOne,SentinelOne Blog,Threat Intelligence; Vulnerability Management; Data Security Posture Management; Identity Security Posture Management,Article,"The Good, the Bad and the Ugly in Cybersecurity - Week 50 (2026)",https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-50-8/,"The Ugly | Threat Actors Exploit NemesIIS Vulnerability Across Thousands of Servers On December 8, Microsoft patched a vulnerability rapidly affecting Internet Information...","The Good | EU Backs Sanctions on Refrigeration Hackers & Authorities Disrupt Chaos and LeakBase Operations
 
 EU ambassadors have agreed to sanction three members of Iran’s Islamic Revolutionary Guard Corps (IRGC), targeting those responsible for the string of cyberattacks on refrigeration units across France last month.

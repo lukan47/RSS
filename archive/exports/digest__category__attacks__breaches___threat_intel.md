@@ -1,11 +1,169 @@
-# CI Overwatch digest: 2027-01-01 22:50 PHT
-391 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-02 05:16 PHT
+366 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Attacks, Breaches & Threat Intel (391)
+## Attacks, Breaches & Threat Intel (366)
 ### [(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)
 2027-02-09 · Dark Reading
 Evidence: press · single source · no text
+
+### [Linux/VC2: A New IoT Botnet Combines DDoS Attacks, Proxy Abuse and Remote Control](https://securityaffairs.com/207026/malware/linux-vc2-a-new-iot-botnet-combines-ddos-attacks-proxy-abuse-and-remote-control.html)
+2027-01-01 · Security Affairs
+Evidence: press · single source · full text
+
+> The malware’s implementation tests whether a target is vulnerable, but the researchers found no evidence that this particular build goes beyond the detection stage
+
+Linux/VC2 is a stealthy IoT botnet combining DDoS attacks, proxy abuse and remote control to compromise Linux devices.
+
+A new Linux botnet called Linux/VC2 is targeting internet-connected devices, including routers, IP cameras, DVRs and small Linux servers. The malware combines DDoS capabilities, proxy services and remote system control, turning compromised devices into infrastructure that operators can use for several purposes, including attacks against third parties and the recruitment of additional victims.
+
+The findings come from a technical investigation published by MalwareMustDie. The researcher examined an ARM-based ELF binary recovered from a compromised device and found that its capabilities go well beyond those usually associated with traditional IoT botnets. Antivirus products initially classified the sample as Mirai or Hajime, but the analysis identified enough differences to justify a separate family name: Linux/VC2.
+
+“This case started from one ARM binary found on a victim node. Most antivirus names for it say Mirai or Hajime.” reads the report. “After reading the file I do not agree with either name, so I call it by the name its own certificate and settings carry: Linux/VC2.”
+
+Rather than relying on antivirus labels, MalwareMustDie examined the malware’s control architecture, persistence mechanisms, communication protocols and operational capabilities. Linux/VC2 uses encrypted relay servers and a blockchain-based name lookup mechanism to locate its command-and-control infrastructure. It also maintains several persistence mechanisms, including cron jobs, traditional init scripts, systemd services and router configuration settings.
+
+Linux/VC2 combines three main functions: distributed denial-of-service attacks, proxy traffic relaying and remote device administration.
+
+The DDoS component allows operators to use compromised devices to flood selected targets. However, the proxy functionality introduces a different and potentially more profitable use. Traffic from third parties can pass through infected devices, making it appear to originate from the victims’ public IP addresses.
+
+This creates a direct risk for device owners. Their internet connections may be associated with fraudulent activity, spam campaigns or malicious login attempts, even when they have no knowledge of the underlying operation. They may also receive abuse notifications from service providers or find their IP addresses on security blocklists.
+
+“The internet line is the real loot. The bot measures the speed of the network card and reports it when it registers.” continues the report. “Then the line can be used in three ways: to flood targets, to carry the traffic of strangers, and to search for more victims.”
+
+The third capability gives operators remote access to compromised systems. They can execute commands, read files and transfer additional data, effectively treating infected devices as remotely managed infrastructure. On routers and cameras, where the malware normally operates with root privileges, this represents a complete compromise.
+
+The bot also scans for additional vulnerable devices, allowing infected systems to contribute to the expansion of the operation.
+
+One of Linux/VC2’s most interesting characteristics is its approach to persistence and device control.
+
+The malware doesn’t rely on a single startup mechanism. It checks the available facilities on the compromised system and uses multiple options to ensure that it survives reboots. A helper script also checks for the malware every minute and restarts it if necessary.
+
+“The bot does not trust one method. It looks at what the system offers and uses every start-up place it finds: cron, the classic init scripts, systemd on servers, and the settings memory on some routers.” the report states. “A small helper script checks again every minute and starts the bot if it is missing.”
+
+This makes simple remediation measures ineffective. Rebooting an infected router or server won’t necessarily remove the malware, since its startup mechanisms can restore execution.
+
+Linux/VC2 also manipulates the system’s process visibility. It hides its own process through modifications involving the Linux /proc filesystem, making conventional tools such as ps and top less reliable when administrators investigate suspicious activity.
+
+The malware also stops competing malicious programs, cryptocurrency miners and common analysis tools, including packet capture and debugging utilities. This behavior helps it retain control over the compromised device while making local investigation harder.
+
+Its firewall manipulation adds another layer of control. Where iptables is available, Linux/VC2 modifies firewall rules to restrict access to Telnet and other service ports, allowing connections from trusted infrastructure while blocking competing attackers. SSH access may also be affected.
+
+The result is an unusual situation: the malware can make a compromised device appear more secure during external port scans. Device owners may lose remote access while the botnet operator retains a privileged communication channel.
+
+The investigation identified two domains used for command-and-control communication, together with a blockchain-based lookup mechanism that provides an alternative way to locate the infrastructure.
+
+This design complicates disruption efforts. Suspending a malicious domain through a registrar may not be sufficient if the malware can retrieve alternative server information through another mechanism.
+
+The report identifies this approach as consistent with techniques documented in other IoT botnets, including Jackskid, Kimwolf and Dysphoria. However, MalwareMustDie treats this as a broader technical trend rather than evidence of a direct relationship between these operations.
+
+The infrastructure also presents some interesting characteristics. Six of the eight IP addresses embedded in the malware’s trusted-host list belong to AS199457, a relatively small network registered in April 2026. The report notes that the autonomous system appears on the Spamhaus ASN-DROP list and that 62% of its addresses are listed by threat intelligence services.
+
+The researchers also identified additional Linux/VC2-related builds distributed through public malware feeds. One 64-bit ARM sample was delivered to a honeypot on December 27, while another host served a 64-bit x86 file two days later.
+
+The two primary command-and-control domains were registered just three seconds apart on December 19, 2026. The malware’s embedded certificate authority was created the following day.
+
+This timeline suggests a rapid deployment process. From domain registration to the delivery of a related build to a honeypot, less than nine days elapsed.
+
+Importantly, the researchers haven’t attributed the operation to a specific individual, organization or country. The use of passwords associated with products from China, Europe and the United States indicates the range of potential targets, not the operators’ geographical origin.
+
+Linux/VC2 incorporates its own scanning and exploitation capabilities. Compromised devices can search for additional victims without requiring a separate scanning tool.
+
+The embedded exploit collection targets several widely deployed products and technologies, including Dasan GPON routers, Hikvision cameras, ThinkPHP applications, Realtek SDK-based devices, Huawei HG532 routers and NETGEAR DGN1000 equipment.
+
+The malware also attempts to compromise devices through default or weak Telnet credentials. Its password list contains 71 username and password combinations, with the first 45 attempted during each connection.
+
+Most of the vulnerabilities involved are already known. However, one finding deserves particular attention.
+
+MalwareMustDie identified a probe targeting CVE-2026-128988, a PHP vulnerability with a CVSS score of 9.2. PHP developers fixed the flaw on December 17, 2026, just ten days before the build date identified in the Linux/VC2 sample.
+
+The vulnerability affects PHP applications using legacy East Asian character encodings, including GBK, GB18030, Big5 and Shift_JIS. The malware’s implementation tests whether a target is vulnerable, but the researchers found no evidence that this particular build goes beyond the detection stage.
+
+The timing is significant. The appearance of a vulnerability check in an IoT botnet shortly after a security fix highlights how quickly attackers can incorporate newly disclosed weaknesses into automated scanning operations.
+
+The researchers also stress that the presence of an exploit in the binary doesn’t mean it works against every device running the affected software. The actual impact depends on the target’s configuration and exposure.
+
+MalwareMustDie provides several indicators and detection mechanisms to help security teams identify Linux/VC2 infections.
+
+These include three domains associated with command-and-control and malware delivery, eight trusted IP addresses, the embedded certificate authority named VC2 Internal CA, and the outbound TCP port 9001 used for relay communications.
+
+At the host level, defenders should investigate suspicious directories such as /var/lib/.httpd_cache and hidden `.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, Linux/VC2 botnet)
+
+### [North Korea, Where Cybercrime Pays the State’s Bills](https://securityaffairs.com/207000/cyber-crime/north-korea-where-cybercrime-pays-the-states-bills.html)
+2027-01-01 · Security Affairs
+Evidence: press · single source · full text
+
+> North Korea uses crypto theft, cyberattacks and fake IT workers to generate billions in revenue and help fund its state programs
+
+North Korea uses crypto theft, cyberattacks and fake IT workers to generate billions in revenue and help fund its state programs.
+
+On October 29, 2026, about $6.4 billion left Binance‘s wallets, most of it in roughly 20 minutes. The largest crypto theft on record had started with a fake recruitment process, which persuaded an employee to download malicious code. According to investigators, the hackers had even set up a fictitious company, CITA Lab, to run job interviews and “code review tests.” Two days later the FBI blamed North Korea, pointing to the activity it tracks as TraderTraitor. The US Justice Department went further and described the thieves as members of the North Korean military. Pyongyang denied any involvement.
+
+From bank heists to crypto
+
+The regime has been robbing financial institutions for at least a decade. Most of its cyber operations are linked to the Reconnaissance General Bureau, the country’s military intelligence service, and to the cluster of hackers best known as the Lazarus Group. In February 2016 North Korean hackers broke into the systems of Bangladesh’s central bank and used the SWIFT network to request transfers worth nearly $1 billion. Most of the payments were stopped, but $81 million disappeared, routed through accounts in the Philippines.
+
+Cryptocurrency offered an easier target: large sums held in one place, and transfers that no bank can call back. In March 2022 about $620 million was stolen from the Ronin Network, the infrastructure behind the video game Axie Infinity. In February 2025 it was the turn of Bybit, which lost about $1.5 billion. The FBI attributed both thefts to North Korea. Binance, twenty months later, was more than four times bigger.
+
+The numbers
+
+Chainalysis estimates that North Korean hackers stole nearly $8 billion in 2026 through just 41 attacks. This represents about 86% of all money stolen in cryptocurrency attacks worldwide, up from 15% in 2021. TRM Labs, using a different method, estimates that North Korea has stolen $12.8 billion since 2017. Even without the Binance theft, North Korea would still account for 45% of all cryptocurrency stolen in 2026.
+
+Smaller campaigns also bring in large amounts of money. According to the US Justice Department, a separate North Korean operation called FaceStealer has made more than $400 million in 18 months. The campaign is increasingly targeting people who develop and maintain open-source software.
+
+Moving the money
+
+Stealing the funds is only half the job. They are split up, swapped, moved from one blockchain to another and passed through mixers, then cashed out with the help of foreign intermediaries, including Chinese brokers. Much of this is now automated. According to Chainalysis, stolen stablecoins used to sit in a wallet for more than a day before moving on. Today they stay there for 29 minutes. After the Binance theft, the FBI published 628 wallet addresses and asked exchanges and other crypto services to block any transaction connected to them.
+
+Investigators are getting faster too. By mid-November, the US government and private companies had frozen more than $2.7 billion of the Binance loot, and US courts had authorized the seizure or restraint of over $1.2 billion of it. Even so, more than half of the money was still out of reach.
+
+On the payroll
+
+A quieter source of income comes from the salaries paid by foreign companies. North Korean IT workers use false or stolen identities to land remote jobs, and send much of what they earn back home. They often rely on local accomplices. In July 2025 Christina Chapman, an Arizona woman, was sentenced to 102 months in prison for running a “laptop farm” from her home: company computers were shipped there so that the workers appeared to be in the United States. The scheme touched more than 300 US companies and generated over $17 million.
+
+The Multilateral Sanctions Monitoring Team (MSMT), set up by 11 countries to track sanctions violations, says IT workers based abroad make an average of $10,000 a month. They belong to a much larger workforce: between 35,600 and 101,280 North Koreans are employed overseas, in sectors that go well beyond technology. Together they generated between $450 million and $800 million for the government in 2025.
+
+For employers, the salary may be the smallest loss. Someone hired under a false name can also reach source code, customer data and internal systems.
+
+Why it matters
+
+The MSMT says this labor revenue helps pay for imports and for the country’s nuclear and ballistic missile programs. Monitoring has become harder since 2024, when a Russian veto ended the work of the UN panel of experts that had been documenting violations for years. The MSMT was created to fill that gap, but it operates outside the United Nations.
+
+For a heavily sanctioned economy, hard currency earned online is a lifeline. Other governments tolerate cybercriminals, or hire them when it suits their interests. North Korea has gone further and runs the business itself. A job offer that looks too good, or a candidate who never turns on the camera, may be where its next operation begins.
+
+These and other dynamics are explored in detail in my book, The Cybercrime Factory: The New Illegal Industry at the Crossroads of Cybercrime, Geopolitics and Artificial Intelligence. The book examines the business models, underground markets, geopolitical connections and emerging role of AI behind the global cybercrime industry, offering a closer look at the people and organizations driving this growing threat to our society.
+
+I recommend it to security professionals, and equally to enthusiasts, students and researchers who are approaching the subject for the first time.
+
+Available now on Amazon (paperback):
+
+https://www.amazon.com/dp/B0HX94GVF7/
+
+Available now on Amazon (Kindle):
+
+https://www.amazon.com/dp/B0HX9FLHWZ/
+
+Available now on Amazon (paperback) [Italian language]:
+
+https://www.amazon.it/dp/B0HXJ6SD8Y/?th=1
+
+Available now on Amazon (Kindle) [Italian language]:
+
+https://www.amazon.it/dp/B0HXC98D4Y/
+
+I hope you enjoy reading it as much as I enjoyed researching and writing it!
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, North Korea)
 
 ### [Info on thousands of Sotheby’s high-wealth bidders leaked after “nothing but silence and stalling”](https://databreaches.net/2027/01/01/info-on-thousands-of-sothebys-high-wealth-bidders-leaked-after-nothing-but-silence-and-stalling/)
 2027-01-01 · Databreaches.net
@@ -3019,7 +3177,7 @@ If the money has already been sent, contact your financial institution immediate
 
 ### [AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure](https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html)
 2026-12-31 · The Hacker News
-Evidence: press · 5 sources · full text
+Evidence: press · 6 sources · full text
 
 > 2), the critical vulnerability is a case of missing authorization that could be abused to perform privileged actions without authentication
 
@@ -3523,58 +3681,6 @@ Build job-ready Azure skills with 10 courses for $39.99
 
 G.SKILL website hacked to distribute malware in software downloads
 
-### [Cybercrime in 2026: An Industry That Keeps Breaking Records](https://securityaffairs.com/206911/cyber-crime/cybercrime-in-2026-an-industry-that-keeps-breaking-records.html)
-2026-12-30 · Security Affairs
-Evidence: press · single source · full text
-
-> The same report highlights another worrying development: attackers exploited 1,679 software vulnerabilities, almost seven times the 241 recorded in the previous reporting period
-
-Cybercrime hit new records in 2026, with rising losses, ransomware attacks and AI-powered fraud turning it into a global industry.
-
-Cybercrime in 2026: An Industry That Keeps Breaking Records
-
-Cybercrime continued to expand in 2026, becoming a more organized and profitable business. The numbers tell a story of industrial-scale attacks, growing financial losses and criminals increasingly using artificial intelligence to improve their operations. Ransomware, data theft, software vulnerabilities and online fraud remain central to an underground economy that operates across borders.
-
-The FBI reported that cybercrime cost victims $20.877 billion in 2025, a 26% increase over the previous year. Its Internet Crime Complaint Center (IC3) received more than 1 million complaints, with an average reported loss of $20,699 per complaint. These figures, published in 2026, cover reported cases in the United States. The actual damage is likely higher because many victims never report incidents.
-
-Ransomware remained one of the biggest threats. According to Cyble’s 2026 Annual Threat Landscape Report, extortion groups listed 10,387 victims between December 2025 and November 2026, a 64% increase year over year. This represents an average of almost 29 victims every day. The researchers also identified 95 new ransomware groups, while victims were reported in 152 countries. These figures reflect organizations named on criminal leak sites, rather than independently confirmed attacks.
-
-The same report highlights another worrying development: attackers exploited 1,679 software vulnerabilities, almost seven times the 241 recorded in the previous reporting period. Of these exploited flaws, 62% reportedly required no login, user interaction or particular technical skill. Criminals are increasingly turning vulnerability exploitation into a repeatable business process.
-
-The scale of the problem is also visible in Verizon’s 2026 Data Breach Investigations Report. Its researchers examined more than 31,000 security incidents and 22,000 confirmed breaches across 145 countries. Software vulnerabilities accounted for 31% of breaches, while ransomware appeared in 48%. Third-party involvement also increased significantly, reaching 48% of breaches, up from 30% in the previous report. The findings cover incidents between November 2024 and October 2025.
-
-AI is adding another dimension. INTERPOL reported that AI-enhanced financial fraud can be 4.5 times more profitable than traditional methods. Criminal networks use AI-generated content, automation and increasingly sophisticated impersonation techniques to scale scams and target victims. The organization also warns that agentic AI systems can autonomously plan and execute entire fraud campaigns.
-
-The ransomware trend reached another milestone in November. NCC Group recorded 1,319 attacks, its highest monthly figure ever, up 88% from November 2025. North America accounted for 55% of reported attacks, while Europe represented 19%.
-
-The message is clear: cybercrime is no longer a collection of isolated hacking operations. It is an international industry built around stolen access, extortion, fraud and increasingly automated attacks. Its growth is driven not only by new technologies but also by the ability of criminal groups to reuse tools, share expertise and operate through specialized underground services.
-
-Those who want to understand the forces behind these extraordinary financial figures, explore how the cybercrime industry works and discover the criminal groups and key players shaping today’s threat landscape can find a deeper analysis in my new book, The Cybercrime Factory: The New Illegal Industry at the Crossroads of Cybercrime, Geopolitics and Artificial Intelligence. The book examines the business models, underground markets, geopolitical connections and emerging role of AI behind the global cybercrime industry, offering a closer look at the people and organizations driving this growing threat to our society.
-
-Available now on Amazon (paperback):
-
-https://www.amazon.com/dp/B0HX94GVF7/
-
-Available now on Amazon (Kindle):
-
-https://www.amazon.com/dp/B0HX9FLHWZ/
-
-Available now on Amazon (paperback) [Italian language]:
-
-https://www.amazon.it/dp/B0HXJ6SD8Y/?th=1
-
-Available now on Amazon (Kindle) [Italian language]:
-
-https://www.amazon.it/dp/B0HXC98D4Y/
-
-I hope you enjoy reading it as much as I enjoyed researching and writing it!
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, THE CYBERCRIME FACTORY)
-
 ### [SYNLAB hacked: medical, banking data and Social Security numbers stolen](https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/)
 2026-12-30 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -3735,50 +3841,6 @@ See you in 2027. Stay safe out there.
 
 Let’s face it, an incognito window can only do so much. Breaches, dark web trading, credit fraud. Malwarebytes Identity Theft Protection monitors for all of it, alerts you fast, and comes with identity theft insurance.
 
-### [Two Students Hack Starlink Dishes Without Physical Access](https://securityaffairs.com/206902/hacking/two-students-hack-starlink-dishes-without-physical-access.html)
-2026-12-30 · Security Affairs · SentinelOne
-Evidence: press · single source · full text
-
-> “A memory corruption vulnerability (CVE-2026-90478) in the Starlink User Terminal, commonly referred to as the Starlink dish, has been discovered which enables attackers with...
-
-Two Austrian students remotely took full control of Starlink dishes by exploiting a flaw that earned them a $100,000 SpaceX bounty.
-
-Two students in Vienna have found a way to take control of SpaceX ‘s Starlink satellite dishes without physically touching them. Georg Felber and Johannes Berndorfer, working with the Gerfalk research group at TU Wien, presented their findings on December 28, 2026, at the Chaos Communication Congress in Hamburg.
-
-“A memory corruption vulnerability (CVE-2026-90478) in the Starlink User Terminal, commonly referred to as the Starlink dish, has been discovered which enables attackers with direct network access to the device to achieve remote code execution and privilege escalation on affected hardware.” reads the report published by the researchers.
-
-They say they have carried out the first successful takeover of a Starlink User Terminal using only a network connection.
-
-Starlink provides affordable satellite Internet access around the world, including in remote areas. Its growing use in military conflicts has also made it a target for advanced hackers. The researchers say this is why their discovery matters beyond academic research. A Starlink dish on a rooftop in a conflict zone is no longer just a piece of equipment. It could also become a target for attackers.
-
-SpaceX didn’t leave the dish wide open, to be fair.
-
-“The Starlink User Terminal, commonly referred to as the dish, acts as the entry point into the satellite constellation. To prevent unauthorized devices from connecting, SpaceX makes widespread use of mTLS with hardware-backed client credentials.” continues the report. “Deeper analysis of the software stack and internal services therefore requires control of a User Terminal, making the terminal itself a key security boundary.”
-
-Secure Boot, a locked-down set of exposed services, and AppArmor sandboxing rounded out the defenses. Every layer had to fall for this to work.
-
-To get past these protections, the researchers bought two used Starlink dishes in Austria, took them apart and copied the firmware directly from their eMMC storage chips. They found a stack overflow in a SpaceX process called sxtftpd. Tracked as CVE-2026-90478, the flaw allowed them to run their own code remotely. They achieved this using new techniques to exploit the device’s memory and the musl C library.
-
-They then used a previously known Linux kernel flaw, CVE-2025-40364, to bypass AppArmor’s security restrictions and gain full root access. What makes this research different from earlier Starlink studies is the way the researchers gained access to the dish.
-
-“Previous research bypassed Secure Boot through hardware-based attacks such as voltage glitching, requiring invasive physical access to the User Terminal.” continues the report. “To our knowledge, this research enabled the development of the first remote full-chain exploit against the Starlink User Terminal, requiring only direct network access to the target.”
-
-Back in 2022, KU Leuven researcher Lennert Wouters got into a dish by disassembling it and fitting a homemade chip. The TU Wien method skips the soldering iron and just needs an Ethernet cable, or the Starlink router switched into bypass mode.
-
-The students tested their exploit on three devices across two generations of Starlink chips, and they believe this is the first full software-only takeover of the dish. The project actually started as a satellite-hacking teaching exercise tied to a European Space Agency program, which is a fairly good return on a classroom assignment. Their brief doesn’t say whether they ever reached other customers’ terminals or the satellites themselves, and nothing suggests anyone exploited this before they reported it.
-
-SpaceX paid the researchers $100,000, reportedly its highest listed reward for a Starlink hardware flaw. The company fixed the problem on the same day it was reported. Berndorfer later said this was unusually fast, as colleagues who had reported flaws to other companies sometimes waited months for a fix. In August, SpaceX also invited the two researchers to its Redmond office to discuss their findings and gave them hardware for further research.
-
-“Our adherence to responsible disclosure enabled SpaceX to fix the vulnerability and deploy countermeasures to mitigate similar full-chain exploits in the future.” concludes the report.
-
-Firmware 2026.02.25, dated March 1, carries the fix, so anyone still running something older on a Starlink dish has had plenty of time to update.
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, Starlink)
-
 ### [New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html)
 2026-12-30 · The Hacker News
 Evidence: press · single source · full text
@@ -3864,56 +3926,6 @@ FTP credentials from FileZilla, WinSCP, and Total Commander
 "Its Python payload breaks Chrome's App-Bound Encryption (ABE) in five different ways," ThreatMon said. "The stealer gets past Chrome App-Bound Encryption through IElevator COM, DLL injection, lsass token theft, a SYSTEM scheduled task or CNG key storage."
 
 "It hijacks the Discord desktop client to capture password changes, MFA codes and backup codes. There is no C2 server. Data goes to a Discord webhook, and large archives go to file-sharing sites."
-
-### [P7 iPhone Stealer Hides C2 Servers Inside Nike, Facebook and Telegram Logos](https://securityaffairs.com/206879/malware/p7-iphone-stealer-hides-c2-servers-inside-nike-facebook-and-telegram-logos.html)
-2026-12-30 · Security Affairs
-Evidence: press · single source · full text
-
-> According to iVerify’s threat intelligence team, attackers are now sharing and reselling this technique to other cybercriminals, turning it into a tool for multiple operations
-
-iPhone stealer P7 hides command servers inside popular logos, stealing passwords, crypto wallets and private messages across 90+ countries.
-
-P7 is iPhone stealer that hides its command servers inside images of stolen Nike, Facebook and Telegram logos. According to iVerify’s threat intelligence team, attackers are now sharing and reselling this technique to other cybercriminals, turning it into a tool for multiple operations.
-
-“iVerify is tracking an active campaign that uses stolen images of well-known logos to hide the command-and-control (C2) servers of an iPhone data stealer.” reads the report published by iVerify.”The stealer, which we call P7, takes saved passwords, cryptocurrency wallet data and WeChat messages and sends them to those C2 servers. Earlier versions had the server address written into the code.”
-
-Earlier versions had the server address baked straight into the code, which made blocking them trivial. This version downloads a logo from public cloud storage first and only then figures out where to send your data.
-
-The technique is clever. The malware reads the least significant bit of every red, green and blue colour value in a 512-by-512 pixel PNG image and combines these bits to recover the hidden data. The changes are so small that the image looks completely normal.
-
-We decoded three of these images, a Nike swoosh, a Facebook logo and a Telegram logo. Each belongs to a different channel, or customer account, of the same DarkSword-derived exploit kit. Security firm Report URI went further, decoding another 33 channels hidden in the same 25 cloud storage buckets. This brings the known total to 36.
-
-The malware’s multi-customer setup makes detection harder. Each channel uses its own encryption key, so analysing one customer’s image won’t reveal the data hidden in another’s. Operators can also change their command servers simply by uploading a new image. This means security teams may have to update their blocklists every time the attackers replace a file.
-
-“We reported the buckets to all three providers on December 22, 2026. AWS disabled all six buckets on its platform.” continues the report. “At the time of publication, we had not received a response from Alibaba or Tencent about the other 19, and the stealer can still fall back to any bucket that remains online.”
-
-Alibaba and Tencent, hosting the other 19 buckets, hadn’t responded by publication time, and the stealer just falls back to whichever one still answers.
-
-What actually gets stolen is the usual nightmare list: the iPhone keychain with saved passwords and tokens, cryptocurrency wallet data checked against 62 different app identifiers, Apple Notes, WeChat message databases, and photo and chat data from WhatsApp and Telegram. A newer build adds a keystroke logger aimed specifically at wallet apps, though the copies iVerify examined had no server address configured for it yet, so for now that part just watches without reporting home.
-
-Older iPhones face a different but related threat. The same upload servers also collect data from a second stealer, one iVerify links with high confidence to Coruna, an iOS exploit kit Google first described back in March. That stealer targets phones running iOS 13 through 17, shares internal code names and an unusual HTTP header with Coruna’s known implant, and pulls WhatsApp account data and Telegram files on top of message attachments.
-
-The infrastructure has been active since June and targets victims in many countries.
-
-By late December, at least 107 active websites were distributing the largest customer’s malware kit. Most were fake websites offering short dramas or books. One campaign used Google display ads to direct victims to a fake streaming service.
-
-Other customers used phishing campaigns tailored to local audiences. These included fake Taiwanese financial personalities, websites impersonating the Bank of the Philippine Islands and messages posing as a Danish parcel delivery company. Despite these local themes, infections were reported in more than 90 countries and territories, with particularly high activity in Mexico, Egypt, Ghana, Vietnam and the Philippines.
-
-iVerify believes with moderate confidence that a single operator manages the operation and sells or rents the malware kit to multiple customers. The operator is likely based in mainland China and financially motivated. Researchers point to Chinese-language names used for the different channels and the malware’s focus on stealing cryptocurrency wallet data. However, they haven’t identified any specific cybercriminal group.
-
-The fix is straightforward even if the detection problem isn’t. Update to iOS 27.3.1, or iOS 18.7.13 if your phone can’t run iOS 27, and iOS 16.7.16 or 15.8.8 on older hardware that Apple no longer updates past that point. Security teams should hunt for the 25 bucket hostnames in DNS logs going back to June and watch for iPhones connecting on ports 20110 or 20120, since blocking the whole Amazon or Alibaba domain would just break a thousand legitimate apps along with this one.
-
-iVerify doesn’t expect this to stay rare.
-
-“We expect other mobile stealers to copy this method. It needs nothing more than public cloud storage, and it defeats the usual response of blocking a server and moving on.” concludes the report. “Blocking domains is still worth doing, but it is not enough on its own. The operator can put a new image in the same buckets, and stealers already in use will pick up new servers without a code change. The next build can carry new bucket names.”
-
-A phone quietly fetching a brand logo from a major cloud provider looks exactly like a phone doing something completely ordinary, which is precisely the point.
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, iPhone stealer)
 
 ### [Coinbase says Christmas Day hack didn't affect customer funds](https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/)
 2026-12-30 · Bleeping Computer
@@ -5051,8 +5063,8 @@ For enterprises, the immediate priority is determining which credentials were st
 
 The broader lesson is that a vulnerability in a single infrastructure component can expose authentication information used across multiple services, leaving organizations with significant remediation work even after the original entry point has been closed.
 
-### [Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data](https://feeds.fortinet.com/~/978196715/0/fortinet/blogs~Portuguese-PopUp-Campaign-Uses-Browser-Extensions-to-Steal-Financial-Data)
-2026-12-29 · Fortinet Blog · Fortinet
+### [Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data](https://feeds.fortinet.com/~/978196715/0/fortinet/blog/threat-research~Portuguese-PopUp-Campaign-Uses-Browser-Extensions-to-Steal-Financial-Data)
+2026-12-29 · Fortinet Threat Research · Fortinet
 Evidence: first-party · 2 sources · full text
 
 > FortiGuard IP Reputation and Anti-Botnet Security Service help block malware attacks by aggregating data on malicious source IPs from Fortinet’s distributed network of threat...
@@ -5087,8 +5099,8 @@ Files:
 
 00b0be8deed075f09f85b8e332a87f6a0198bef22f1befea8a2ed97330fe0481 8579c60643bcd73be3eaab3ae8413f013b234cdd5b641f7a03a0b406d78e8e96 74116835c2b69ba598f6008c968724950a5bb79e83293432ddc9176b2269f120 4715fa7403f4a51241e13b356ee014b22621bf734aed98a6d0412f664095ed9f 5ae40ee70bee501a46bcf0f5ed89f483e86caa9fe501182290360f44b0a0d2e1 151f1dc713682fe3c3f6afdee1b53443d3f09e47181a01be972a940e79369186
 
-### [Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data](https://feeds.fortinet.com/~/978196715/0/fortinet/blog/threat-research~Portuguese-PopUp-Campaign-Uses-Browser-Extensions-to-Steal-Financial-Data)
-2026-12-29 · Fortinet Threat Research · Fortinet
+### [Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data](https://feeds.fortinet.com/~/978196715/0/fortinet/blogs~Portuguese-PopUp-Campaign-Uses-Browser-Extensions-to-Steal-Financial-Data)
+2026-12-29 · Fortinet Blog · Fortinet
 Evidence: first-party · 2 sources · full text
 
 > FortiGuard IP Reputation and Anti-Botnet Security Service help block malware attacks by aggregating data on malicious source IPs from Fortinet’s distributed network of threat...
@@ -6333,7 +6345,7 @@ A vendor breach response playbook should include current vendor security contact
 
 ### [Halo2Shell: A New Threat to the Managed Service Supply Chain](https://businessinsights.bitdefender.com/halo2shell-managed-service-supply-chain-threat)
 2026-12-28 · Bitdefender Business Insights · Bitdefender
-Evidence: first-party · 5 sources · full text
+Evidence: first-party · 6 sources · full text
 
 > On December 27, 2026, the security community learned about a new Managed Service supply chain vulnerability the hard way when a critical zero-day vulnerability, dubbed...
 
@@ -12880,7 +12892,7 @@ The Harder You Try, The Harder You Fail: The KeyTrap Denial-of-Service Algorithm
 Downgrading DNSSEC: How to Exploit Crypto Agility for Hijacking Signed Zones – USENIX Security 2023
 
 ### [Introducing Autonomous WAF: The attack is in the pattern](https://blog.cloudflare.com/autonomous-waf/)
-2026-12-22 · Cloudflare Blog · Cloudflare
+2026-12-22 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > Today, we are announcing Autonomous WAF, a new capability of Cloudflare WAF that analyzes a zone's traffic over time to identify anomalies, stateful attacks, and agentic...
@@ -13222,7 +13234,7 @@ hxxps://kopiaiagent[.]com/kp/v1/provision
 hxxps://github[.]com/LINYIQ66/kopi-agent
 
 ### [Lessons from the front lines: Defending against AI-powered cyber attacks](https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/)
-2026-12-22 · Cloudflare Blog · Cloudflare
+2026-12-22 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > Another critical aspect to securing infrastructure from AI threats is ensuring all production and non-production domains are protected from web application, denial-of-service...
@@ -17339,6 +17351,36 @@ Scammers know more about you than you think.
 
 Malwarebytes Mobile Security protects you from phishing, scam texts, malicious sites, and more. With real-time AI-powered Scam Guard built right in.
 
+### [Eurostar Warns Travelers of Scams After Supplier App Incident](https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/)
+2026-12-21 · Infosecurity Magazine · SentinelOne
+Evidence: press · single source · full text
+
+> Eurostar has confirmed a security incident linked to a supplier app and warned passengers to watch for scam messages about their journeys
+
+Eurostar has confirmed a security incident linked to a supplier app and warned passengers to watch for scam messages about their journeys.
+
+The incident took place on December 17, and Eurostar disclosed it in a December 19 statement on its press site. The high-speed rail operator said customers' payment details, passport information and passwords had not been compromised.
+
+Eurostar did not say which supplier or app was involved, what other data was affected or how many people were told. In response to questions from Infosecurity, a Eurostar spokesperson repeated the company's statement without addressing those points.
+
+Read more on supplier breaches in travel: Iberia Airlines Notifies Customers of Supply Chain Data Breach
+
+Eurostar's Response and Advice to Passengers
+
+Eurostar said it moved at once to bring the incident under control and opened an investigation with its own cybersecurity team.
+
+It said those affected had been informed, though its statement referred to them as "clients" and gave no breakdown of who they were. When asked, the company did not clarify whether that covered business clients as well as individual passengers.
+
+In 2018, Eurostar forced a password reset after detecting an unauthorized automated attempt to log in to some customer accounts. On that occasion, the company also said that card and payment details were safe.
+
+Eurostar's advice centered on travel scams. It urged passengers to be wary of unexpected emails, texts or phone calls about their trip, especially any asking them to confirm payment details, passwords or personal information.
+
+It also told them to avoid links and attachments in messages that looked suspicious, to check bookings on its own website or app and, if they thought they had replied to a scam, to get in touch with their bank or service provider quickly.
+
+"Protecting our customers' personal data remains a top priority," the company said.
+
+Image credit: Sergii Figurnyi / Shutterstock.com
+
 ### [How AI Is Accelerating Cyberattacks](https://feeds.fortinet.com/~/977383694/0/fortinet/blogs~How-AI-Is-Accelerating-Cyberattacks)
 2026-12-21 · Fortinet Blog · Fortinet
 Evidence: first-party · single source · full text
@@ -17388,36 +17430,6 @@ MITRE ATT&CK provides a foundation for this approach, and MITRE ATLAS adds speci
 This is the practical value of threat-informed defense: using observed adversary behavior to guide security decisions. When combined with timely patching, layered prevention, and coordinated response, behavioral detection helps organizations reduce opportunities for increasingly automated attackers.
 
 To learn more, download Mastering Modern Threats with MITRE ATT&CK, ATLAS, and Fortinet. For additional context, explore the 2026 Fortinet Global Threat Landscape Report and FortiGuard Labs Cybersecurity Predictions for 2027 report.
-
-### [Eurostar Warns Travelers of Scams After Supplier App Incident](https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/)
-2026-12-21 · Infosecurity Magazine · SentinelOne
-Evidence: press · single source · full text
-
-> Eurostar has confirmed a security incident linked to a supplier app and warned passengers to watch for scam messages about their journeys
-
-Eurostar has confirmed a security incident linked to a supplier app and warned passengers to watch for scam messages about their journeys.
-
-The incident took place on December 17, and Eurostar disclosed it in a December 19 statement on its press site. The high-speed rail operator said customers' payment details, passport information and passwords had not been compromised.
-
-Eurostar did not say which supplier or app was involved, what other data was affected or how many people were told. In response to questions from Infosecurity, a Eurostar spokesperson repeated the company's statement without addressing those points.
-
-Read more on supplier breaches in travel: Iberia Airlines Notifies Customers of Supply Chain Data Breach
-
-Eurostar's Response and Advice to Passengers
-
-Eurostar said it moved at once to bring the incident under control and opened an investigation with its own cybersecurity team.
-
-It said those affected had been informed, though its statement referred to them as "clients" and gave no breakdown of who they were. When asked, the company did not clarify whether that covered business clients as well as individual passengers.
-
-In 2018, Eurostar forced a password reset after detecting an unauthorized automated attempt to log in to some customer accounts. On that occasion, the company also said that card and payment details were safe.
-
-Eurostar's advice centered on travel scams. It urged passengers to be wary of unexpected emails, texts or phone calls about their trip, especially any asking them to confirm payment details, passwords or personal information.
-
-It also told them to avoid links and attachments in messages that looked suspicious, to check bookings on its own website or app and, if they thought they had replied to a scam, to get in touch with their bank or service provider quickly.
-
-"Protecting our customers' personal data remains a top priority," the company said.
-
-Image credit: Sergii Figurnyi / Shutterstock.com
 
 ### [Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Follow-on Access](https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access)
 2026-12-21 · Rapid7 Blog · Rapid7
@@ -20341,6 +20353,10 @@ Dialing for Data: Inside The Com’s High-Profile Heists – Unit 42, Palo Alto 
 
 Out of the Crypt: The Evolving Cyber Extortion Economy – Unit 42, Palo Alto Networks
 
+### [Amid Increasing Attacks, Small Businesses Need More Government Support](https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support)
+2026-12-18 · Dark Reading
+Evidence: press · single source · no text
+
 ### [Rapid Response Rewind: 2026 Incident Recap | Huntress](https://www.huntress.com/blog/2026-rapid-response-rewind)
 2026-12-18 · Huntress Blog · Huntress
 Evidence: first-party · single source · full text
@@ -20458,10 +20474,6 @@ Identity attacks will continue to exploit legacy flows and trusted applications.
 Expect continued vulnerability research and both responsible and irresponsible disclosures.
 
 Like what you just read? Join us every month for Tradecraft Tuesday—our live webinar where we expose hacker techniques and talk nerdy with live demos. Snag your spot now!
-
-### [Amid Increasing Attacks, Small Businesses Need More Government Support](https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support)
-2026-12-18 · Dark Reading
-Evidence: press · single source · no text
 
 ### [TOAD Attacks: How Callback Phishing Weaponizes The Phone Number](https://blog.knowbe4.com/toad-attacks-callback-phishing-phone-number)
 2026-12-18 · KnowBe4 Blog
@@ -20588,156 +20600,6 @@ Detection is one layer. The other is people who notice something is wrong and sa
 Security Awareness Training
 
 Several of the habits that blunt TOAD are things users can learn. They include treating a surprise charge as a red flag, ignoring the number in the email and signing in to the account directly instead. KnowBe4 Security Awareness Training uses recurring simulated phishing and training to help users recognize urgent requests and unfamiliar contact details over time.
-
-### [How an attacker finds your organization’s vibe-coded apps before you do](https://orca.security/resources/blog/how-an-attacker-finds-your-organizations-vibe-coded-apps-before-you-do/)
-2026-12-18 · Orca Security Blog · Orca Security
-Evidence: first-party · single source · full text
-
-> An application discovered without its data store tells you almost nothing about your exposure, because the database is the thing an attacker is actually after
-
-Executive Summary: How attackers find vibe-coded apps through public certificate logs
-
-Vibe-coded apps are applications built by describing what you want to an AI app builder rather than writing code. These apps now ship from teams that have never filed a security review. For security teams, imagine someone in your organization built an application with an AI app builder and put it on one of your domains. You have no record of it. An attacker does not need one either, because the internet publishes the hostname for them.
-
-Every publicly trusted certificate is written to Certificate Transparency logs, by design, within seconds of being issued. That includes the certificate for the app your marketing team generated, for example. From there, working out which of those hostnames are AI-built applications is cheap enough that the Orca Research Pod built it and ran it continuously across four platforms.
-
-The uncomfortable part is the asymmetry vibe coding creates:
-
-You need your whole inventory. An incomplete list of AI-built apps in your estate is a list that misses the one that matters.
-
-An attacker needs one. Incomplete coverage costs them nothing, because they are not doing inventory. They are shopping.
-
-Every limitation we hit in this research, and there are several real ones, hurts the defender and leaves the attacker unaffected. That is the finding, and it is the honest argument for looking from inside your own estate rather than from outside it.
-
-To be clear about what we are claiming: we built the capability and measured it. We are not saying we observed anyone doing this. We are saying it costs almost nothing to build, so the absence of evidence should not be much comfort.
-
-How attackers build a target list from certificate transparency logs
-
-Step 1: Watch Certificate Transparency Logs
-
-Every certificate issued by a public CA is logged and the logs are streamable. You do not scan for these applications. You wait, and the hostnames arrive as they are created. A new app on a custom domain announces itself the moment its certificate is issued.
-
-Step 2: Filter hostnames with a cheap DNS gate
-
-CT emits an enormous volume of hostnames, and probing every one of them means a TLS handshake and a full page fetch each. That does not scale. So before spending anything, ask a much cheaper question: could this host even be one of these platforms? Each of these platforms serves custom domains from identifiable address space, or behind identifiable CNAME targets, so the question is answerable with a single UDP packet.
-
-That gate is the entire trick. It turns an unaffordable problem into an affordable one, and it is available to anyone with a small server and a local resolver.
-
-Step 3: fingerprint the AI app builder from the served page
-
-Whatever survives the gate gets fetched, and the page itself says who built it. A generator meta tag. A badge script, in one case carrying a per-project identifier as a parameter. A default social-preview image nobody replaced. An og:url still pointing at the builder’s own domain because it was never repointed at the custom domain.
-
-None of that is a vulnerability. It is all public information, served to anyone who asks for the page.
-
-From hostname to database: why the Supabase key in the browser matters
-
-A list of hostnames is not worth much on its own. What makes it worth building is that the next step is usually free.
-
-These applications ship their database credentials to the browser, and that is not a mistake. Supabase’s model is explicit about it: the publishable key, formerly the anon key, identifies the project and is meant to be public. It is safe on its own, because row-level security policies inside Postgres are what actually decide who may read which rows. So the frontend bundle of a generated app legitimately contains the project reference and a working key.
-
-Which means discovery does not end at a hostname. Fetch the page, read the bundle, and you have the address of the database and a credential to knock with. We proved that chain end to end against an application we built ourselves on one of these platforms, starting from nothing but its public URL.
-
-Whether the knock is answered is entirely down to configuration.
-
-Where row-level security is properly configured, the key is exactly as harmless as the documentation says. Where it is not, the same request returns rows. Part 4 of this series will measure what these generators actually produce, and close to half of the generated backend functions we surveyed hold an administrative service_role key with no authorization logic in them at all. That key bypasses row-level security entirely.
-
-There is also an escalation path that needs no vulnerability of any kind. Most of the platform-native databases we sampled had open signup with email auto-confirm enabled. An attacker holding the public key registers an account, has it confirmed automatically, and comes back holding the authenticated role rather than the anonymous one. Policies written to keep strangers out routinely grant everything to any logged-in user, because that is the role the app’s own customers hold.
-
-Why write access to an app’s database is worse than read access
-
-Read access gets the attention, because a data breach is easy to picture. Write access is worse and comes from the same misconfiguration, since a policy set is a per-operation thing and insert or update is frequently left open even where select was considered.
-
-Once an attacker can write rows, they are no longer reading your data. They are supplying it.
-
-Any table whose contents the application renders becomes a stored cross-site scripting sink. Write a row containing script, and the app serves it to every user who opens that view, including an administrator. At that point the exposure is not a database read, it is script execution in an authenticated session inside your own application, and the reach is whatever that session can do.
-
-The same primitive covers a lot of ground beyond that. Content on a public page can be defaced. Payment or contact details rendered from a table can be replaced with the attacker’s. Where the application has an AI feature reading from those tables, and on these platforms it very often does, written rows become prompt injection into the app’s own model calls.
-
-None of this requires a platform defect. It is one misconfigured policy set, reached with a key the application published itself.
-
-Research scope: what we tested and what we did not
-
-Everything above was proven against applications we built and own. We also identified live third-party applications carrying this pattern from public source and metadata alone, one of them handling patient data, and we sent no request to any of their databases. Their existence is the point: the chain from a certificate log entry to someone else’s data is short, cheap, and requires no privileged position anywhere.
-
-Separating ‘built by’ from ‘hosted on’ in AI app discovery
-
-Here is where this kind of research usually goes wrong, and the correction is worth more than the method.
-
-There are two entirely separate claims you can make about a hostname:
-
-Claim | What it means | Evidence
-
-Generated by a builder | the app was built by this platform | page content
-
-Running on a platform | this is where it is hosted | DNS, response headers
-
-They are not the same claim and one does not imply the other. We measured how weakly: across our own customer fleet, one platform’s hosting evidence appeared in hundreds of organizations while any tell of its AI builder appeared in a couple. Hosting implied the builder in roughly one percent of cases.
-
-So we store them in separate columns by construction, and hosting can never promote a row to an AI-built verdict. When the gate proves a platform is running something but nothing in the page proves the platform built it, the row is stored as hosting only, with the builder field left empty. That is the honest result.
-
-If you take one thing from this post as a practitioner, take that. Conflating those two columns is how a discovery dataset ends up confidently wrong.
-
-Why grepping response headers for builder names gives the wrong answer
-
-The obvious cheap approach is to grep response headers for builder names. No page fetch, no parsing, and header data is often already retained.
-
-Measured across our fleet, every single match was a Content Security Policy frame-ancestors entry. Every one. That header means the site permits itself to be embedded inside the builder’s interface, which is very nearly the reverse of what you were trying to establish. You get a list of companies that integrated with a builder, not companies that built something with one.
-
-We retired two header-based methods over this. Both proved hosting rather than authorship.
-
-What we got wrong about fingerprinting one AI app builder
-
-An earlier version of this research concluded that one of the four platforms could not be attributed from a served page at all. We were wrong.
-
-The mistake was reading the wrong artifact. We inspected index.html in two of that builder’s repositories, found a stock framework shell with nothing identifying, and concluded there was nothing to fingerprint. But that builder’s deploy pipeline injects a badge into the deployed page. The repository understates what actually ships.
-
-Checked properly, against several hundred live custom domains from our own corpus, ten carried a builder reference, and not one of them was a CSP frame-ancestors entry. Every single one was a genuine authorship artifact.
-
-Two lessons, and the second is the useful one. Inspect the artifact that reaches the browser, not the one in the repository. And be suspicious of your own negative results: “we could not find a fingerprint” is a claim about your method at least as much as about the target.
-
-Limits of external discovery, and why they only hurt defenders
-
-Now the limitations, which matter because of who they inconvenience.
-
-Anything behind a general-purpose CDN disappears. A site proxied through a CDN resolves to the CDN, so the DNS gate never sees the platform and the probe never happens. There is no cheap fix.
-
-Applications on the platform’s own domain never appear in CT at all. Every one of these platforms serves its native zone behind a wildcard certificate, so individual native subdomains are never logged. If your team never attached a custom domain, this entire method is blind to their app.
-
-Apps are not reliably hosted by the builder that made them. One application we studied runs on an unrelated hosting provider with nothing in its repository referencing that provider at all. The only trace is a deployment URL written into a repository metadata field. Any fingerprinting keyed on the builder’s own domain misses these completely.
-
-Some applications carry no marker. The gate proves a platform is running the app and the page proves nothing about who wrote it, so the honest verdict is hosting only.
-
-Read that list as a defender and it is disqualifying. You cannot build an asset inventory on a method that is blind to every app without a custom domain, every app behind a CDN, and every app whose marker was edited out.
-
-Read the same list as an attacker and none of it matters. They were never trying to enumerate your estate. They needed one exposed application, and the method that found some of your fleet found enough.
-
-How to secure vibe-coded apps and the databases behind them
-
-Assume the external list already exists. Your certificates are public and there is nothing to opt out of. Treat any AI-built app on a custom domain as discoverable.
-
-Do not use external discovery as your inventory. It is structurally incomplete in ways that are invisible from the outside, and the gaps are not random.
-
-Look from the inside instead. Package inventory, commit metadata, build artifacts and the cloud identities a builder provisions in your own account are all signals only you have. That is the subject of the previous post in this series.
-
-Pair every app with its database. An application discovered without its data store tells you almost nothing about your exposure, because the database is the thing an attacker is actually after.
-
-Assume the database key is already public. It ships in the browser bundle by design, so row-level security is not defence in depth. It is the only boundary there is, and it needs verifying per table rather than per project.
-
-Check your write policies, not just your read policies. Insert and update are separate operations, and are commonly left open on tables where select was locked down.
-
-Audit existing rows for injected content. If write access has been open, the payload is already in your database, and reading your policy settings will not surface it.
-
-Turn off open signup and email auto-confirm unless you genuinely need self-service registration. Together they hand an attacker the authenticated role for free.
-
-Watch your own CT logs. The same feed an attacker would use is an early warning system for you: a certificate on a hostname nobody filed a ticket for is worth a question.
-
-How Orca helps
-
-The research above comes down to one point: discovery from outside your estate finds some of your AI-built apps, and an attacker only needs one. The complete picture only exists from the inside.
-
-Orca AI AppGen Security extends the agentless discovery that already covers your cloud estate to the apps your teams build with tools like Claude, Replit, Lovable, Vercel and Bolt. Nobody has to report the app, attach a custom domain or point a scanner at a repository. Orca finds it, flags default misconfigurations such as public URLs and missing authentication, and then answers the question this post kept returning to: what is the app connected to?
-
-Findings land in the same risk model as the rest of your cloud, with no new console. An exposed app is weighed against the sensitive data it touches and the overly permissive cloud identities it runs under, so your team sees which AI-built app is one step from a breach, not just a longer inventory. It is part of a unified cloud security platform that covers cloud, code and AI in one place.
 
 ### [A new Rekoobe variant seen in the wild](https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/)
 2026-12-18 · Securelist (Kaspersky) · Kaspersky
@@ -21273,170 +21135,6 @@ ebb9f634ae7fec9b4627b7d33479ea802454e661
 2026-12-18 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
-### [In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTWxuYWRUR1dvRGh5cEpWSHctNlhiODdHak5tdG5XLVBDZFBEa2Q1VWtyNGI3QVR1T05oUmstN0ZUM1puXzEzazNmWS1QYW5ldXduTkY2NGc0c0ppMDJOM0ZzaERXMm0yTFlsR2haMHRfNFREeTBLbFRQTzVzWnZZMHp6T28zdXNXS3JfTGVzcnFXWUpyd05BbV84eDJsS1p3TktUdEN3QTdua0lWV1NTQ1hFNGpQWnPSAbwBQVVfeXFMTjBBa2s0cFlwTXRWTmVSUG8tOXRTWkV1dDJMRmY4Y1hZOHdqejl4X1FaQXFCZlBjZU1FVllRTlJ2aHJPRHdRTE1VVWJITTRLRGE3MDBrUFFkNlJzVEI0YS1EWnFrWHZOalBsV3RxNFEzZ2I4enpGc3BmcDQ3VWp0cTFPWGllMktSb1gtUzZmR0pTVDRjWXhWSG91dndJUksxa2x0OHZpcU9XTGNvc1pBVW41WHBKXzlUbDJpWmw?oc=5)
-2026-12-18 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
-### [Deloitte reveals hackers stole payroll data of nearly 390,000 employees](https://news.google.com/rss/articles/CBMivwFBVV95cUxNYmlkXzVvRkF1TEpaQjFyYzY4U3ZXUXY4bjNFT1Z2OUE4SlBpU3V2cmFGMlVZRFQ4UUVVWE9UOVdzM3lDNEdkXzBlRkdnMTBHMzh6OGZEc3lPRldyV2Q5OEcyTVV1Nm1iYlY1R3VhM0llaXhUV3paYW1HTHBjYzdxUjB0NEZxUERSUW4tREFtYWlnenUxY1pyQ1I0WmRCSVdaVXVwUzVySHh2Sk03V0lOTzkyS0M2dkp6Z1RDa0ZWMA?oc=5)
-2026-12-18 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
-### [How to Build a Threat Actor Profile for Your Organization](https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future)
-2026-12-18 · Recorded Future · Recorded Future
-Evidence: first-party · single source · full text
-
-> Turn each overlap into a detection, a hunt, or a patch priority, using exploitation data such as that from Vulnerability Prioritization to decide which patches come first
-
-Most security teams are not short on adversary information. Threat reports, indicator feeds, and alerts arrive every day. What they lack is clear answers to two simple questions: who is most likely to target us, and how?
-
-Threat actor profiling helps answer both. It pulls scattered evidence into a structured view of an adversary's motives, methods, infrastructure, and targets, and then measures that view against the organization's own industry, technology, and exposure.
-
-The result is a working reference that helps teams prioritize which alerts to escalate, which vulnerabilities to patch first, and where to hunt, all while using threat actor tracking to adjust those priorities as adversaries change.
-
-Key takeaways
-
-Threat actor profiling turns scattered indicators into an evidence-based picture of the adversaries most likely to target an organization.
-
-A useful profile covers who the actor is, how it operates, and whether it matters to the organization, with a confidence rating and source for each field.
-
-Profiles drive better prioritization and faster defense decisions, even when attribution remains uncertain.
-
-Threat actor tracking monitors each adversary after the profile is built, so the profile stays current as adversaries change tools, infrastructure, and targets.
-
-What threat actor profiling means and why it matters
-
-Threat actor profiling is the threat intelligence practice of building an evidence-based picture of a specific adversary: what they want, how they operate, and who they target.
-
-It sometimes gets confused with attribution and threat modeling because all three draw on similar evidence, yet each answers a different question:
-
-Practice
-
-Question it answers
-
-What it produces
-
-Attribution
-
-Who is behind this specific activity?
-
-A confidence-rated judgment linking activity to an actor
-
-Threat modeling
-
-How could our systems be attacked?
-
-A map of attack paths and controls for a system or asset
-
-Threat actor profiling
-
-How does this adversary operate, what do they want, and why does it matter to us?
-
-A living profile of motives, TTPs, infrastructure, and targets
-
-Many threat actors are active at any time, but only a small share are likely to target any one organization. A good profile uses evidence to separate those few from the noise, so the security operations center (SOC), threat hunters, and leadership can focus on the adversaries that matter most.
-
-That focus only holds if the profile stays current. Actors constantly swap tools, rotate infrastructure, and pick up new targets, so an unmaintained profile loses value fast.
-
-What to include in a threat actor profile
-
-An effective profile answers two questions: who is most likely to target the organization, and how. Building that picture requires gathering information across three areas.
-
-Who the actor is and what it wants
-
-Identity and aliases: the group’s primary name, the names other security vendors use for them, and suspected affiliations. BlueDelta, for example, is also known as APT28, Fancy Bear, and Forest Blizzard. Mapping aliases prevents missed or double-counted activity.
-
-Motivation: financial gain, espionage, disruption, or ideology. Motive predicts what the actor wants once inside, which suggests what to protect first.
-
-How the actor operates
-
-TTPs: initial access, persistence, lateral movement, and exfiltration methods, mapped to the MITRE ATT&CK framework. These deserve the most attention. An actor can swap an IP address in minutes, but changing how it operates takes real effort.
-
-Tooling and malware: malware families, loaders, abused legitimate tools, and exploited vulnerabilities, which link the actor to detection rules and patch priorities.
-
-Infrastructure: command-and-control (C2) servers, domains, hosting providers, and registration patterns, which support blocking and connect new activity to a known actor.
-
-Whether the actor matters to the organization
-
-Targeting: the sectors, regions, company sizes, technologies, and timing the actor favors.
-
-Organizational relevance: where that targeting overlaps with the organization's assets, technologies, suppliers, and exposed vulnerabilities, indicating whether the actor deserves priority.
-
-Every field also needs a confidence rating and a source. Separating observation from inference, and dating each update, keeps a hunch from being treated as fact.
-
-How to build a threat actor profile step by step
-
-Strong profiles come together from many sources over time. The five steps below work for a team’s first profile and scale as its threat intelligence program matures.
-
-Start with a trigger and a question. Profiling should serve a decision. Typical triggers include an intrusion, a campaign hitting peers in the same sector, a review of which actors matter most to the organization’s sector, or a recurring cluster of alerts. Write down the question the profile must answer, such as whether a group's favored exploits should top the patch queue.
-
-Collect evidence from multiple sources. Combine internal telemetry from the SIEM, EDR, and past incidents with external threat intelligence, malware analysis, and public reporting. Finished research, such as Insikt Group® reporting, can provide a head start, and dark web sources can surface credential sales or access listings tied to the actor.
-
-Cluster behavior, not single indicators. Group activity by overlapping TTPs, shared infrastructure, code similarities, and consistent targeting. One shared IP address is weak evidence, since attackers often reuse shared or commercially available infrastructure.
-
-Document assumptions, gaps, and confidence. Record what is known, what is suspected, and what is not yet visible. Each gap becomes a collection requirement.
-
-Map the profile to the environment, then act and review. Compare the actor's TTPs and exploits with the organization's assets and detection coverage. Turn each overlap into a detection, a hunt, or a patch priority, using exploitation data such as that from Vulnerability Prioritization to decide which patches come first. Then move ongoing monitoring to threat actor tracking, so the profile is revisited whenever the actor changes.
-
-How threat actor tracking strengthens the profile over time
-
-Profiling builds the picture of an adversary. Threat actor tracking keeps that picture current by monitoring changes in infrastructure, tooling, TTPs, and targeting. Tracking often feeds a profile from the start, and it continues for as long as the actor matters.
-
-Tracking watches for change in four areas:
-
-Infrastructure: new domains, C2 servers, or hosting providers
-
-Tooling: new malware versions, loaders, or newly exploited vulnerabilities
-
-TTPs: a shift from phishing to exploiting edge devices, or new evasion techniques
-
-Targeting: new sectors, new regions, or a sudden focus on the organization's suppliers
-
-Watching all four areas manually does not scale, so alerting, such as the threat actor alerts in Recorded Future Cyber Operations, can help flag these changes as they happen. Rebrands add a second challenge, especially for ransomware groups that dissolve and re-form. Behavior usually survives a rebrand, though, so tracking TTPs and infrastructure can link a renamed group back to its existing profile.
-
-In practice, threat actor tracking is what makes a profile operational. Alerts tied to a tracked actor can move up the triage queue, and a newly observed technique becomes the next hunt hypothesis, which is where threat hunting and threat intelligence work best together. Responders who know an actor's usual next move, such as data theft before encryption, can contain faster.
-
-Is threat actor profiling worth the effort for your organization?
-
-For most organizations that face targeted threats, yes, as long as the effort matches the decisions it supports.
-
-Profiling pays off most when an organization's sector is a frequent target, a campaign is hitting its peers, or the same activity keeps returning. In those situations, skipping it has a real cost. Without profiles, alerts are harder to rank by adversary relevance, patching leans heavily on severity scores, and responders may have to rediscover an actor's playbook mid-incident.
-
-Smaller teams do not need a full dossier on every group, though. Start with three to five actors most relevant to the organization's industry and region, whether state-sponsored groups or cybercriminals. A maintained one-page profile is enough to improve triage. Expand depth for actors that keep returning.
-
-How Recorded Future helps teams operationalize threat actor intelligence
-
-One profile is manageable by hand. Keeping dozens of them updated is where most teams run out of steam.
-
-Recorded Future Cyber Operations supports several stages of the work, from identifying relevant actors to putting profiles to use.
-
-Find the actors that matter. Threat Maps show which threat actors and malware may pose elevated risk to a specific organization.
-
-Build profiles from live intelligence. The Intelligence Graph® continuously indexes more than 1 million sources, from the open web and dark web to technical feeds, and links 4,000 tracked threat actors to their malware, infrastructure, and tactics. Insikt Group research adds expert analysis of actor activity.
-
-Put profiles to work. Integrations bring intelligence into SIEM, SOAR, EDR/XDR, and threat intelligence platform (TIP) tools, where internal telemetry can be enriched with associated threat actors and TTPs. Insikt Group hunting packages add pre-written YARA, Snort, and Sigma rules.
-
-Together, these capabilities support continuous threat actor tracking. As the Intelligence Graph picks up new activity, analysts have current intelligence on the actors they follow, and integrations carry that intelligence into the tools teams already use.
-
-To see how this works for the actors most likely to target your organization, schedule a personalized demo.
-
-Threat actor profiling FAQs
-
-How is threat actor profiling different from threat intelligence?
-
-Threat actor profiling is a focused practice within threat intelligence. Threat intelligence covers threats of all kinds, from vulnerabilities and malware to active campaigns, while profiling follows one adversary's motives, methods, and targets over time.
-
-What is threat actor and APT profiling?
-
-APT profiling is threat actor profiling focused on advanced persistent threats (APTs): well-resourced, often state-sponsored groups pursuing long-term goals such as espionage. Threat actor profiling is broader, also covering cybercriminals, ransomware groups, hacktivists, and insiders. The method is the same.
-
-How do teams keep threat actor profiles current?
-
-Through continuous threat actor tracking. Teams watch each actor's infrastructure, tooling, TTPs, and targeting, and revise the profile when evidence shifts. Many pair event-driven updates with scheduled reviews, such as quarterly for lower-priority actors, and log what changed and why.
-
-What tools are used in threat actor profiling?
-
-Many teams combine external threat intelligence, SIEM and EDR for internal telemetry, SOAR for automation, malware sandboxes, and open-source intelligence (OSINT). Many store profiles in a TIP and map TTPs to MITRE ATT&CK. Recorded Future integrates with these tools, including TIPs, to deliver real-time intelligence into existing workflows.
-
 ### [Why your coding agent looks like a C2 implant](https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant)
 2026-12-18 · Falco / Sysdig Blog · Falco / Sysdig
 Evidence: first-party · single source · full text
@@ -21650,6 +21348,162 @@ In all four findings, the credential store did what it promised, and the credent
 The same risk applies anywhere a system holds credentials on someone else’s behalf. Those credentials are only as safe as the most permissive thing the system will do with them when asked.
 
 Trust boundaries in modern data and AI infrastructure. This research follows trusted systems as they make one dangerous mistake: acting on untrusted input with more authority than the caller has.
+
+### [How to Build a Threat Actor Profile for Your Organization](https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future)
+2026-12-18 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
+
+> Turn each overlap into a detection, a hunt, or a patch priority, using exploitation data such as that from Vulnerability Prioritization to decide which patches come first
+
+Most security teams are not short on adversary information. Threat reports, indicator feeds, and alerts arrive every day. What they lack is clear answers to two simple questions: who is most likely to target us, and how?
+
+Threat actor profiling helps answer both. It pulls scattered evidence into a structured view of an adversary's motives, methods, infrastructure, and targets, and then measures that view against the organization's own industry, technology, and exposure.
+
+The result is a working reference that helps teams prioritize which alerts to escalate, which vulnerabilities to patch first, and where to hunt, all while using threat actor tracking to adjust those priorities as adversaries change.
+
+Key takeaways
+
+Threat actor profiling turns scattered indicators into an evidence-based picture of the adversaries most likely to target an organization.
+
+A useful profile covers who the actor is, how it operates, and whether it matters to the organization, with a confidence rating and source for each field.
+
+Profiles drive better prioritization and faster defense decisions, even when attribution remains uncertain.
+
+Threat actor tracking monitors each adversary after the profile is built, so the profile stays current as adversaries change tools, infrastructure, and targets.
+
+What threat actor profiling means and why it matters
+
+Threat actor profiling is the threat intelligence practice of building an evidence-based picture of a specific adversary: what they want, how they operate, and who they target.
+
+It sometimes gets confused with attribution and threat modeling because all three draw on similar evidence, yet each answers a different question:
+
+Practice
+
+Question it answers
+
+What it produces
+
+Attribution
+
+Who is behind this specific activity?
+
+A confidence-rated judgment linking activity to an actor
+
+Threat modeling
+
+How could our systems be attacked?
+
+A map of attack paths and controls for a system or asset
+
+Threat actor profiling
+
+How does this adversary operate, what do they want, and why does it matter to us?
+
+A living profile of motives, TTPs, infrastructure, and targets
+
+Many threat actors are active at any time, but only a small share are likely to target any one organization. A good profile uses evidence to separate those few from the noise, so the security operations center (SOC), threat hunters, and leadership can focus on the adversaries that matter most.
+
+That focus only holds if the profile stays current. Actors constantly swap tools, rotate infrastructure, and pick up new targets, so an unmaintained profile loses value fast.
+
+What to include in a threat actor profile
+
+An effective profile answers two questions: who is most likely to target the organization, and how. Building that picture requires gathering information across three areas.
+
+Who the actor is and what it wants
+
+Identity and aliases: the group’s primary name, the names other security vendors use for them, and suspected affiliations. BlueDelta, for example, is also known as APT28, Fancy Bear, and Forest Blizzard. Mapping aliases prevents missed or double-counted activity.
+
+Motivation: financial gain, espionage, disruption, or ideology. Motive predicts what the actor wants once inside, which suggests what to protect first.
+
+How the actor operates
+
+TTPs: initial access, persistence, lateral movement, and exfiltration methods, mapped to the MITRE ATT&CK framework. These deserve the most attention. An actor can swap an IP address in minutes, but changing how it operates takes real effort.
+
+Tooling and malware: malware families, loaders, abused legitimate tools, and exploited vulnerabilities, which link the actor to detection rules and patch priorities.
+
+Infrastructure: command-and-control (C2) servers, domains, hosting providers, and registration patterns, which support blocking and connect new activity to a known actor.
+
+Whether the actor matters to the organization
+
+Targeting: the sectors, regions, company sizes, technologies, and timing the actor favors.
+
+Organizational relevance: where that targeting overlaps with the organization's assets, technologies, suppliers, and exposed vulnerabilities, indicating whether the actor deserves priority.
+
+Every field also needs a confidence rating and a source. Separating observation from inference, and dating each update, keeps a hunch from being treated as fact.
+
+How to build a threat actor profile step by step
+
+Strong profiles come together from many sources over time. The five steps below work for a team’s first profile and scale as its threat intelligence program matures.
+
+Start with a trigger and a question. Profiling should serve a decision. Typical triggers include an intrusion, a campaign hitting peers in the same sector, a review of which actors matter most to the organization’s sector, or a recurring cluster of alerts. Write down the question the profile must answer, such as whether a group's favored exploits should top the patch queue.
+
+Collect evidence from multiple sources. Combine internal telemetry from the SIEM, EDR, and past incidents with external threat intelligence, malware analysis, and public reporting. Finished research, such as Insikt Group® reporting, can provide a head start, and dark web sources can surface credential sales or access listings tied to the actor.
+
+Cluster behavior, not single indicators. Group activity by overlapping TTPs, shared infrastructure, code similarities, and consistent targeting. One shared IP address is weak evidence, since attackers often reuse shared or commercially available infrastructure.
+
+Document assumptions, gaps, and confidence. Record what is known, what is suspected, and what is not yet visible. Each gap becomes a collection requirement.
+
+Map the profile to the environment, then act and review. Compare the actor's TTPs and exploits with the organization's assets and detection coverage. Turn each overlap into a detection, a hunt, or a patch priority, using exploitation data such as that from Vulnerability Prioritization to decide which patches come first. Then move ongoing monitoring to threat actor tracking, so the profile is revisited whenever the actor changes.
+
+How threat actor tracking strengthens the profile over time
+
+Profiling builds the picture of an adversary. Threat actor tracking keeps that picture current by monitoring changes in infrastructure, tooling, TTPs, and targeting. Tracking often feeds a profile from the start, and it continues for as long as the actor matters.
+
+Tracking watches for change in four areas:
+
+Infrastructure: new domains, C2 servers, or hosting providers
+
+Tooling: new malware versions, loaders, or newly exploited vulnerabilities
+
+TTPs: a shift from phishing to exploiting edge devices, or new evasion techniques
+
+Targeting: new sectors, new regions, or a sudden focus on the organization's suppliers
+
+Watching all four areas manually does not scale, so alerting, such as the threat actor alerts in Recorded Future Cyber Operations, can help flag these changes as they happen. Rebrands add a second challenge, especially for ransomware groups that dissolve and re-form. Behavior usually survives a rebrand, though, so tracking TTPs and infrastructure can link a renamed group back to its existing profile.
+
+In practice, threat actor tracking is what makes a profile operational. Alerts tied to a tracked actor can move up the triage queue, and a newly observed technique becomes the next hunt hypothesis, which is where threat hunting and threat intelligence work best together. Responders who know an actor's usual next move, such as data theft before encryption, can contain faster.
+
+Is threat actor profiling worth the effort for your organization?
+
+For most organizations that face targeted threats, yes, as long as the effort matches the decisions it supports.
+
+Profiling pays off most when an organization's sector is a frequent target, a campaign is hitting its peers, or the same activity keeps returning. In those situations, skipping it has a real cost. Without profiles, alerts are harder to rank by adversary relevance, patching leans heavily on severity scores, and responders may have to rediscover an actor's playbook mid-incident.
+
+Smaller teams do not need a full dossier on every group, though. Start with three to five actors most relevant to the organization's industry and region, whether state-sponsored groups or cybercriminals. A maintained one-page profile is enough to improve triage. Expand depth for actors that keep returning.
+
+How Recorded Future helps teams operationalize threat actor intelligence
+
+One profile is manageable by hand. Keeping dozens of them updated is where most teams run out of steam.
+
+Recorded Future Cyber Operations supports several stages of the work, from identifying relevant actors to putting profiles to use.
+
+Find the actors that matter. Threat Maps show which threat actors and malware may pose elevated risk to a specific organization.
+
+Build profiles from live intelligence. The Intelligence Graph® continuously indexes more than 1 million sources, from the open web and dark web to technical feeds, and links 4,000 tracked threat actors to their malware, infrastructure, and tactics. Insikt Group research adds expert analysis of actor activity.
+
+Put profiles to work. Integrations bring intelligence into SIEM, SOAR, EDR/XDR, and threat intelligence platform (TIP) tools, where internal telemetry can be enriched with associated threat actors and TTPs. Insikt Group hunting packages add pre-written YARA, Snort, and Sigma rules.
+
+Together, these capabilities support continuous threat actor tracking. As the Intelligence Graph picks up new activity, analysts have current intelligence on the actors they follow, and integrations carry that intelligence into the tools teams already use.
+
+To see how this works for the actors most likely to target your organization, schedule a personalized demo.
+
+Threat actor profiling FAQs
+
+How is threat actor profiling different from threat intelligence?
+
+Threat actor profiling is a focused practice within threat intelligence. Threat intelligence covers threats of all kinds, from vulnerabilities and malware to active campaigns, while profiling follows one adversary's motives, methods, and targets over time.
+
+What is threat actor and APT profiling?
+
+APT profiling is threat actor profiling focused on advanced persistent threats (APTs): well-resourced, often state-sponsored groups pursuing long-term goals such as espionage. Threat actor profiling is broader, also covering cybercriminals, ransomware groups, hacktivists, and insiders. The method is the same.
+
+How do teams keep threat actor profiles current?
+
+Through continuous threat actor tracking. Teams watch each actor's infrastructure, tooling, TTPs, and targeting, and revise the profile when evidence shifts. Many pair event-driven updates with scheduled reviews, such as quarterly for lower-priority actors, and log what changed and why.
+
+What tools are used in threat actor profiling?
+
+Many teams combine external threat intelligence, SIEM and EDR for internal telemetry, SOAR for automation, malware sandboxes, and open-source intelligence (OSINT). Many store profiles in a TIP and map TTPs to MITRE ATT&CK. Recorded Future integrates with these tools, including TIPs, to deliver real-time intelligence into existing workflows.
 
 ### [Abbott Suffers 14M+ Data Breach & Class 1 Device Recall](https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall)
 2026-12-17 · Dark Reading
@@ -22675,49 +22529,43 @@ Over the quarter, the percentage of ICS computers on which threats from network 
 
 For more information on industrial threats, see the full version of the report.
 
-### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blogs~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
-2026-12-17 · Fortinet Blog · Secureworks
-Evidence: first-party · 2 sources · full text
+### [Redis Swaps Signing Key After Attack on Its Build Systems](https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/)
+2026-12-17 · Infosecurity Magazine
+Evidence: press · single source · full text
 
-> FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities: CVE-2018-14558: 49352 Tenda
+> Redis has replaced its package signing key after an attacker ran unauthorized code on its build systems, leaked credentials and copied backups from 26 customer databases
 
-Conclusion
+Redis has replaced its package signing key after an attacker ran unauthorized code on its build systems, leaked credentials and copied backups from 26 customer databases.
 
-Unpatched edge hardware remains an easy foothold. A single script can install an implant designed for the correct CPU in memory-backed storage and schedule it to relaunch at every boot. Once active, it gives operators broad control over the host, while tampered pclntab metadata makes reverse engineering harder. Defenders should update or retire affected devices, keep administrative web panels off the internet, check /etc/rc.local for unexpected entries, and block the listed domains and IP addresses.
+Redis, the open source, in-memory, NoSQL data store, disclosed the breach in a statement on December 16, the same day Aikido Security spotted the activity and alerted the company.
 
-Fortinet Protections
+The intrusion began on December 13, when the attacker broke into a system Redis uses to track software test results and later read credentials stored there with a compromised key. The next day, compromised GitHub tokens let the attacker push malicious workflows into Redis repositories, public and internal.
 
-The malware described in this report is detected and blocked by FortiGuard Antivirus as:
+From Test Results to Build Systems
 
-ELF/VShell.A!tr ELF64/VShell.A!tr BASH/Vshell.B!tr.dldr
+Redis said the workflows were built to leak credentials into job logs or into files pushed to short-lived branches. It confirmed they ran inside its internal repositories, exposing a small number of credentials.
 
-The FortiGuard AntiVirus service engine is integrated into FortiGate, FortiMail, FortiClient, and FortiEDR. Customers running these products with up-to-date signatures are protected against the malware components described in this report.
+Aikido Security said the affected repositories included RediSearch, RedisJSON and RedisTimeSeries. Redis switched off GitHub Actions in the nine public repositories holding malicious workflows and, by December 15, across 208 repositories.
 
-The FortiGuard Web Filtering Service blocks the C2 server.
+The cybersecurity firm added that any CI/CD secret the workflows could reach may have been exposed, including AWS keys, private keys for GitHub Apps, a package publishing token and API keys for AI services. Redis said it had rotated at-risk credentials and issued new keys for three GitHub Apps used in releases.
 
-FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities:
+According to Redis, the attacker took 8.4 MB of backups belonging to 26 entry-level databases, no other tier was affected and every affected owner had been contacted. The attacker also read files in Redis's software distribution storage, though Redis's audit records showed nothing written or deleted.
 
-CVE-2018-14558: 49352 Tenda.AC15.AC1900.Authenticated.Remote.Command.Injection.Vulnerability CVE-2020-10987: 58921 Multiple.Vendor.Devices.goform.Name.Parameter.Command.Injection.Vulnerability CVE-2023-30135: 58921 Multiple.Vendor.Devices.goform.Name.Parameter.Command.Injection.Vulnerability CVE-2025-9387: 58784 DCN.DCME-720.ip_block.Command.Injection
+Read more on CI/CD attacks: HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault
 
-Organizations seeking to strengthen foundational security awareness may also consider completing Fortinet Certified Fundamentals (FCF) training in Cybersecurity. This module is designed to help end users learn how to identify and protect themselves from phishing attacks.
+New Keys and a Review of Releases
 
-The FortiGuard IP Reputation and Anti-Botnet Security Service proactively blocks infrastructure associated with this campaign by correlating malicious IP intelligence collected from Fortinet’s global sensor network, CERT collaborations, MITRE, trusted industry partners, and other intelligence sources.
+Redis replaced its old open-source signing key with separate APT and RPM keys and re-signed its current RPM packages and APT metadata.
 
-If you believe this or any other cybersecurity threat has impacted your organization, contact our Global FortiGuard Incident Response Team for assistance.
+The company said its review had so far found no confirmed tampering with any package or container image and was continuing. It added that its official client libraries were unaffected.
 
-IOCs
+The malicious workflow never reached Redis's Cloud Terraform provider repository, Redis said, but it was still verifying version 2.21.0, published on December 14.
 
-URLs
+It told package repository users to swap in the new signing key before their next upgrade and keep signature checks on.
 
-wss://snowgirl[.]zki[.]lol/ws
+Aikido Security advised pausing automatic Redis upgrades and staying on releases from before December 14 until Redis completed its release checks and APT key rotation.
 
-Hosts
-
-snowgirl[.]zki[.]lol ingest[.]zki[.]lol 5[.]161[.]217[.]124
-
-Files
-
-04b30666c874f522bd1af91deef2b19a4dba7f1ed55ae1a9546b6c2f2fdac7b3 937ad04de87892a1956cee1bb22beddb810740978308f8a1b7d8e5c2f810812c 8996ab82a143d5847bc314b602fe1b43017f292ff9e547e025758f2c99eec678 2a9b7177b71e68e0e37ab4b981844744e468a06c83e0112139207e112a89ef58 aef6249d5e30a2ecbac3ae595ad44f405d3ecafbbd2dd8683a5cbe69efc23fdd
+Redis was also moving signature generation into AWS Key Management Service, which it said "keeps the private signing keys out of GitHub Actions."
 
 ### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
 2026-12-17 · Fortinet Threat Research · Secureworks
@@ -22763,43 +22611,49 @@ Files
 
 04b30666c874f522bd1af91deef2b19a4dba7f1ed55ae1a9546b6c2f2fdac7b3 937ad04de87892a1956cee1bb22beddb810740978308f8a1b7d8e5c2f810812c 8996ab82a143d5847bc314b602fe1b43017f292ff9e547e025758f2c99eec678 2a9b7177b71e68e0e37ab4b981844744e468a06c83e0112139207e112a89ef58 aef6249d5e30a2ecbac3ae595ad44f405d3ecafbbd2dd8683a5cbe69efc23fdd
 
-### [Redis Swaps Signing Key After Attack on Its Build Systems](https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/)
-2026-12-17 · Infosecurity Magazine
-Evidence: press · single source · full text
+### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blogs~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
+2026-12-17 · Fortinet Blog · Secureworks
+Evidence: first-party · 2 sources · full text
 
-> Redis has replaced its package signing key after an attacker ran unauthorized code on its build systems, leaked credentials and copied backups from 26 customer databases
+> FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities: CVE-2018-14558: 49352 Tenda
 
-Redis has replaced its package signing key after an attacker ran unauthorized code on its build systems, leaked credentials and copied backups from 26 customer databases.
+Conclusion
 
-Redis, the open source, in-memory, NoSQL data store, disclosed the breach in a statement on December 16, the same day Aikido Security spotted the activity and alerted the company.
+Unpatched edge hardware remains an easy foothold. A single script can install an implant designed for the correct CPU in memory-backed storage and schedule it to relaunch at every boot. Once active, it gives operators broad control over the host, while tampered pclntab metadata makes reverse engineering harder. Defenders should update or retire affected devices, keep administrative web panels off the internet, check /etc/rc.local for unexpected entries, and block the listed domains and IP addresses.
 
-The intrusion began on December 13, when the attacker broke into a system Redis uses to track software test results and later read credentials stored there with a compromised key. The next day, compromised GitHub tokens let the attacker push malicious workflows into Redis repositories, public and internal.
+Fortinet Protections
 
-From Test Results to Build Systems
+The malware described in this report is detected and blocked by FortiGuard Antivirus as:
 
-Redis said the workflows were built to leak credentials into job logs or into files pushed to short-lived branches. It confirmed they ran inside its internal repositories, exposing a small number of credentials.
+ELF/VShell.A!tr ELF64/VShell.A!tr BASH/Vshell.B!tr.dldr
 
-Aikido Security said the affected repositories included RediSearch, RedisJSON and RedisTimeSeries. Redis switched off GitHub Actions in the nine public repositories holding malicious workflows and, by December 15, across 208 repositories.
+The FortiGuard AntiVirus service engine is integrated into FortiGate, FortiMail, FortiClient, and FortiEDR. Customers running these products with up-to-date signatures are protected against the malware components described in this report.
 
-The cybersecurity firm added that any CI/CD secret the workflows could reach may have been exposed, including AWS keys, private keys for GitHub Apps, a package publishing token and API keys for AI services. Redis said it had rotated at-risk credentials and issued new keys for three GitHub Apps used in releases.
+The FortiGuard Web Filtering Service blocks the C2 server.
 
-According to Redis, the attacker took 8.4 MB of backups belonging to 26 entry-level databases, no other tier was affected and every affected owner had been contacted. The attacker also read files in Redis's software distribution storage, though Redis's audit records showed nothing written or deleted.
+FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities:
 
-Read more on CI/CD attacks: HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault
+CVE-2018-14558: 49352 Tenda.AC15.AC1900.Authenticated.Remote.Command.Injection.Vulnerability CVE-2020-10987: 58921 Multiple.Vendor.Devices.goform.Name.Parameter.Command.Injection.Vulnerability CVE-2023-30135: 58921 Multiple.Vendor.Devices.goform.Name.Parameter.Command.Injection.Vulnerability CVE-2025-9387: 58784 DCN.DCME-720.ip_block.Command.Injection
 
-New Keys and a Review of Releases
+Organizations seeking to strengthen foundational security awareness may also consider completing Fortinet Certified Fundamentals (FCF) training in Cybersecurity. This module is designed to help end users learn how to identify and protect themselves from phishing attacks.
 
-Redis replaced its old open-source signing key with separate APT and RPM keys and re-signed its current RPM packages and APT metadata.
+The FortiGuard IP Reputation and Anti-Botnet Security Service proactively blocks infrastructure associated with this campaign by correlating malicious IP intelligence collected from Fortinet’s global sensor network, CERT collaborations, MITRE, trusted industry partners, and other intelligence sources.
 
-The company said its review had so far found no confirmed tampering with any package or container image and was continuing. It added that its official client libraries were unaffected.
+If you believe this or any other cybersecurity threat has impacted your organization, contact our Global FortiGuard Incident Response Team for assistance.
 
-The malicious workflow never reached Redis's Cloud Terraform provider repository, Redis said, but it was still verifying version 2.21.0, published on December 14.
+IOCs
 
-It told package repository users to swap in the new signing key before their next upgrade and keep signature checks on.
+URLs
 
-Aikido Security advised pausing automatic Redis upgrades and staying on releases from before December 14 until Redis completed its release checks and APT key rotation.
+wss://snowgirl[.]zki[.]lol/ws
 
-Redis was also moving signature generation into AWS Key Management Service, which it said "keeps the private signing keys out of GitHub Actions."
+Hosts
+
+snowgirl[.]zki[.]lol ingest[.]zki[.]lol 5[.]161[.]217[.]124
+
+Files
+
+04b30666c874f522bd1af91deef2b19a4dba7f1ed55ae1a9546b6c2f2fdac7b3 937ad04de87892a1956cee1bb22beddb810740978308f8a1b7d8e5c2f810812c 8996ab82a143d5847bc314b602fe1b43017f292ff9e547e025758f2c99eec678 2a9b7177b71e68e0e37ab4b981844744e468a06c83e0112139207e112a89ef58 aef6249d5e30a2ecbac3ae595ad44f405d3ecafbbd2dd8683a5cbe69efc23fdd
 
 ### [Holiday shopping? Don’t let scammers spoil the fun](https://www.malwarebytes.com/blog/product/2026/12/holiday-shopping-dont-let-scammers-spoil-the-fun)
 2026-12-17 · Malwarebytes Labs
@@ -25043,36 +24897,8 @@ StepSecurity's broader advice was to "treat logs of public repositories as publi
 2026-12-16 · Proofpoint Blog · Proofpoint
 Evidence: first-party · 2 sources · no text
 
-### [LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI](https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/)
-2026-12-16 · SentinelLabs · SentinelOne
-Evidence: first-party · single source · full text
-
-> Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach...
-
-In this LABScon 26 presentation, Dreadnode's Martin Wendiggensen asks what the AI threat to defenders realistically looks like. Lab announcements and benchmarks, he argues, measure what a model could do at its best, and treating that potential as the expected threat skews defenders' threat models.
-
-A threat actor running campaigns for volume has reasons to avoid frontier models altogether, since lab guardrails degrade the output and lab threat intelligence teams are watching. The more economical choice is the least capable open-weights model that still gets the job done.
-
-Using speed, scale and proliferation as his lens, Martin and his Dreadnode colleagues used leading open-weights models, including DeepSeek and Kimi, to drive agentic attackers against a simulated Windows enterprise network. He looks at which of the environment's vulnerabilities the models exploit and what their activity looks like from the defender's side.
-
-Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach costs in preparation and expertise.
-
-The talk closes on defence as Martin describes pitting attacking and defending models against each other in the same environment. With the ground truth from each side used to score the other, the simulation offers a way to produce hard-to-come-by blue team training data. Dreadnode has open-sourced the environment as DreadGOAD, a fork of the Game of Active Directory (GOAD) lab, alongside the Ares agent platform.
-
-This talk speaks to red and blue teamers, defenders preparing for AI-driven intrusions, and researchers tracking the proliferation of AI offensive capability. Interested viewers will come away with a clearer picture of what open-weights attackers do on an enterprise network, and the tools to test that against their own.
-
-About the Author
-
-Martin Wendiggensen is an AI Research Scientist at Dreadnode and PhD candidate at Johns Hopkins AIST. His research focuses on how AI is shifting the Cybersecurity Offensive-Defensive Balance. He has conducted research at NATO as well as the University of Mannheim and specialized in leveraging High Performance Computing for applied research on AI capabilities at Hopkins. Currently, he is a visiting researcher at ETH Zurich and writes a twice-monthly column explaining the technology of AI to a general audience for one of Europe’s largest newspapers.
-
-About LABScon
-
-This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
-
-Keep up with all the latest on LABScon here.
-
 ### [You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers](https://blog.cloudflare.com/oidc-workers-bindings/)
-2026-12-16 · Cloudflare Blog · Cloudflare
+2026-12-16 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > If either token leaks, an attacker may be able to use it before it expires
@@ -25232,6 +25058,34 @@ Get started
 The federated_credentials and oidc_tokens bindings are in open beta. The Cloudflare developer docs include step-by-step guides for configuring each provider — AWS IAM, Google Cloud, Anthropic, and OpenAI — with trust policy examples and SDK setup. Start with the federated credentials documentation to begin connecting to external services without static credentials.
 
 We’d love to hear which providers you want us to add built-in support for next. Tell us on X, and follow @cloudflaredev. We want to do everything possible to let developers building on Cloudflare replace the need for static API keys.
+
+### [LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI](https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/)
+2026-12-16 · SentinelLabs · SentinelOne
+Evidence: first-party · single source · full text
+
+> Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach...
+
+In this LABScon 26 presentation, Dreadnode's Martin Wendiggensen asks what the AI threat to defenders realistically looks like. Lab announcements and benchmarks, he argues, measure what a model could do at its best, and treating that potential as the expected threat skews defenders' threat models.
+
+A threat actor running campaigns for volume has reasons to avoid frontier models altogether, since lab guardrails degrade the output and lab threat intelligence teams are watching. The more economical choice is the least capable open-weights model that still gets the job done.
+
+Using speed, scale and proliferation as his lens, Martin and his Dreadnode colleagues used leading open-weights models, including DeepSeek and Kimi, to drive agentic attackers against a simulated Windows enterprise network. He looks at which of the environment's vulnerabilities the models exploit and what their activity looks like from the defender's side.
+
+Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach costs in preparation and expertise.
+
+The talk closes on defence as Martin describes pitting attacking and defending models against each other in the same environment. With the ground truth from each side used to score the other, the simulation offers a way to produce hard-to-come-by blue team training data. Dreadnode has open-sourced the environment as DreadGOAD, a fork of the Game of Active Directory (GOAD) lab, alongside the Ares agent platform.
+
+This talk speaks to red and blue teamers, defenders preparing for AI-driven intrusions, and researchers tracking the proliferation of AI offensive capability. Interested viewers will come away with a clearer picture of what open-weights attackers do on an enterprise network, and the tools to test that against their own.
+
+About the Author
+
+Martin Wendiggensen is an AI Research Scientist at Dreadnode and PhD candidate at Johns Hopkins AIST. His research focuses on how AI is shifting the Cybersecurity Offensive-Defensive Balance. He has conducted research at NATO as well as the University of Mannheim and specialized in leveraging High Performance Computing for applied research on AI capabilities at Hopkins. Currently, he is a visiting researcher at ETH Zurich and writes a twice-monthly column explaining the technology of AI to a general audience for one of Europe’s largest newspapers.
+
+About LABScon
+
+This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
+
+Keep up with all the latest on LABScon here.
 
 ### [UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas](https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/)
 2026-12-16 · Infosecurity Magazine
@@ -27590,10 +27444,6 @@ scripts/lib/public_log.py
 scripts/fetch-app-kubeconfig.sh (generation one, reverted)
 
 scripts/restore-keyvalue.sh (generation one, reverted)
-
-### [Accenture finds 90% of organizations lack cybersecurity maturity to secure AI deployments as attacks outpace defenses](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOWtiZE1sVV9NWEVnYzBVVnY5SnBHLU55N3BKOUpVVGl4S01ra1F3VjBLYUFRM0tSVjZGVk1YMkRVLV80OE9BOUV5TmtkUldsRnlXM3NxdHQ2blZ2SVJJUlJ4VUdnSkprZ29RREZXOEhfektDT1BMS08zVXIwLVZIQXFPcXZPa3kyYndrRkVEOXFzSHY4NW85RzlfQVVGdzMzUVZXS0VuRnYteHBSOE5UaHMtanlVTVVRRklRNDR2NmdmOHVxQXRvQ3dQRTFta2lJeHBpanJZOFJkSXA1aWJfeGtiMndIdkU?oc=5)
-2026-12-15 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
 
 ### [Machine Speed: AI-Assisted Attacks in the Wild](https://www.security.com/threat-intelligence/ai-assisted-attacks-machine-speed)
 2026-12-15 · Broadcom/Symantec Blog · Broadcom / Symantec
@@ -30485,18 +30335,6 @@ Review the HTTP.sys error logs as well as the site logs. Requests rejected by pa
 
 Search logs for the request and file indicators listed in “Appendix A”
 
-### [Deloitte discloses data breach affecting employee payroll info](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYkNaeklmbXRyemVCSTJ0VHJIZ0NGLWZmcUs5LUxBeWJCRThNREUwVGl5bXpvTkF2S1JJdEtuRGxPemNDcER5R2dQWGdQdlVJRTR3UXJBb09VUjVWWF9EbXVZMjBQcHB3Z2t2OWVrRnhoRTNRWVVnY2lkN3dWcEZaSVBFbHpkeFdLOWFpOUtQcmpidkdwSEFLR2VEb2NJVTBaZTIxcHdoSkl1QXVGcUFr0gG0AUFVX3lxTE1SSV9sVzhUdWpHUkVJQmgxSm1DVFYyWUlOcklYcWxMX1hzbEFENGxuQWlWOV9wT01xUk5rOUdIdWwzS2FmYi1Ob0lIRUNUOHVIMFd3MENhU3I2Z3k0V0d6NFFnMXN1X1RFMHp0MWFGdkhCRWVRdTlfdlUtYk1ZdVhvcWotYW5IcVNZNHNxamNob2hLTHdOLWJfb1BYZHpQWDVoaURmYUI2WTk0azF3b1Z0MTdZTw?oc=5)
-2026-12-14 · Google News: Deloitte · Deloitte
-Evidence: aggregator · single source · no text
-
-### [Deloitte reports cybersecurity breach affecting US employee payroll data](https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnlOU25leHc0V2N4c1RKOW0ydGtINmFtZEoxWlF4N3I5aUE2cEhZYWtFdTE4eWxUOVJNWUNyYXZiYlpBWUJmYk1oRVZYS09sM2sxZHJ0eTNubnVjcXdfVzVIVHEwRENGMWVDaTltZUZCR19zbWRRQTBWeFNlc1FfSTdyRmRzbXYyUklQUXhucE9sTEZjTndDOFhxcUJxM0hzb2Nhcl9TQzFaQjd4cUE?oc=5)
-2026-12-14 · Google News: Deloitte · Deloitte
-Evidence: aggregator · single source · no text
-
-### [Deloitte Suffers Cyberattack, Confirms Unauthorised Access to Employee Payroll Records](https://news.google.com/rss/articles/CBMivgFBVV95cUxNRGJTMGppblpnYm8zRzE3cDBNRGw4V3BQX0pJV01zVkEtcU14TldQd3B4ZUFPNzhsMmJ5d05TSW9rVU1pZkNKS0ljYTlibEhjakJ6V3Q1UEM4RVZDS2hPN2FndjlqUDNVX25RZWVuM3U0ME5WaDlqOG93ZGJJVFZUM2hCRXhfVVhwRV9JS3hmS1JlSm8xa2d5R01rNUQxQXJEUzFaa25XZmRyTF9DazRMNHF5M2xkWG5FLVZZNUpB?oc=5)
-2026-12-14 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
 ### [Risky Bulletin: Dutch ISP replaces 11,000 modems after hack](https://risky.biz/RBNEWS646/)
 2026-12-14 · Risky Business News
 Evidence: press · single source · full text
@@ -30549,45 +30387,9 @@ Our Security team has reviewed HashiCorp’s security bulletin (HCSEC-2026-64) a
 
 Okta and Auth0 production platforms and services do not rely on the affected HCP Terraform environment. HashiCorp has independently confirmed this assessment. We will continue to monitor HashiCorp’s ongoing investigation and provide updates if new material information is disclosed.
 
-### [Maryland cyber emergency as attacks on state systems spread, Deloitte reveals payroll breach](https://news.google.com/rss/articles/CBMi9AFBVV95cUxONGhSSzZEd0tTaF9TX2NtRVM5RDk3NzZ3NVRGNER0b2d5VkhKcXU3Z2prNjI5QzJMMmxuQ3kzRmJSc3NnOGJURnJKN3FucHRQYWVIbU9DMkc0MXA0LTJEYk14bllSaWpWWVZfSzE3OG5LeGNjNFJheElKUnJHTi1Gbm40d1R0VGZCRVpDVm52QkdhbGt1WXFmTGVDZXlMdWNpcEFqM0lCOHE0YkQxeVREU2NRZGpVQnVEcUp1bC1OaVZ0emVnZ2hiQ3ExcWZoenFnMi1VUEU1RWJLZXU4UW9CbHgxSGNheEFINWdDc3FpY0FVbV9O?oc=5)
-2026-12-13 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
 ### [Deloitte Discloses Cyberattack on US Employee Payroll Records](https://news.google.com/rss/articles/CBMiekFVX3lxTE13cThvMFJubUl2dlN4MDg4bnV2NkZTczFYNElQajNpZVpwbGNQUFpIZFN3YmZTVHl6RU9MZEs2NWFUNEpkM2hlblNibFR5V2xFR3F5UHJXWFFTM05zcnliQkxoNHBXdzFQRy1BR2thQWo0aE1FQTVqS3F3?oc=5)
 2026-12-12 · Google News: KPMG · Deloitte
 Evidence: aggregator · aggregator only · no text
-
-### [Deloitte Says US Employee Payroll Data Affected By Cybersecurity Incident](https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWRSNGd5V3hJMGJsNHBoVmthallYWnhsS1J4NHVjZThvZzVmREtIb0h2cFZaRTA2VnpfbFlWaFE3bVZnbzhPRTlGSURrZVlDWjZKakpfTkhNbS1oSm9ZdmJBZnpDdEFnTUpZRTNRd2VpVUFnLTByMUtDTXN0Q0VSdXljalNETllGemQwVWVSQk5TSzdUYmZNazRDZlRnNjl4T0ROVW43VjlKc3lEZUxZdnlzUlLSAbwBQVVfeXFMTmVmZXQxSUZXTmJzYkI4amgwell6Nnota3FSd0pwTnQycU8zeVBsMUN4Z3prMU9xaUYtZzRpbVoyQjJTbDBULXN6Y0xYTGxvUGhwUVZhLWhkVVpYcWVYZUxzZVJLSzhKcmc0eUx5OU5FUGU5Q0VweTVNV1U1U25DRS1BS0cwQXVmRFYzMkhYbHV4dWdhNXluWFlFTzBJQlBmbHczN0hwNzlfYmFyNmdoZkxQZ2g2MllEQ0IxbFc?oc=5)
-2026-12-12 · Google News: Deloitte · Deloitte
-Evidence: aggregator · single source · no text
-
-### [Deloitte sells cybersecurity advice, yet hackers got into its own payroll records. 5 questions every worke](https://news.google.com/rss/articles/CBMinwJBVV95cUxQLXpRMkFMY3hOYk1BbUc3a3JoNk4xQmpoQk5lb283ZTNEb2cxWDRFb01yRnNqa29teGg1MVVMZktDTWRuT2dLS2FzSng1Y05xcmtGVllEb2g3NTdTNHdwYk9jLVBVWms2aTZLaTc5c1pfX2hGR1IzWS1TUHlfVGlxbFVNc1g2d1p2MVFkNE12Rnp2UFpJZXNRX1ZIallMbEVNbUUza0tIMHRuMUZmU1BBRmIydk1iaThXejRENnVVbTFnVkNFbTRHMWxlWm5VVU40ODBWRFZ4dzRNMm4xU09NTUJaUjhqeVpSdXE2RW5ia2dzOHQzbEFYaGxPYTZLckFMMV80RlNLcDNtRU9kOXlaMnhuLWtXLVNZT1hOS3JHSdIBpAJBVV95cUxPcVcxcFRWczd6ajhEQlZrd3RTVjhDVVBmaU9DMkx6MHN6SGNEVFpIUlJUMVVuRmdLbzB3STlIM2h3RXpCbnhSZi1rU2lJMVcweW1ldWp3M3hSWmdmWllGbl9RWTF5UjVuMkdYbExoRzY2bVB1QmNuS3plY1lrQzhTZHI0ZnVrZ29NT0dBMHpiZnlRVUlfcTlSNGZ2YThBMHN3MlRGVlBtOFZOMmU1eUIwc19lSWRDNjQ3VzBPWHhBaWRWUVF0SHgtX2RUWFNQWjlNYXJUYURZMndIS1lOdHo2bEZrRUFuNWhraXVHR3VwUklWd1VmcGhBamZjU0lEVU5KdVBwN3E0MzBTcnZyZmptM040enBfRU9vUXhZQWljeWxPeDQ5?oc=5)
-2026-12-12 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
-### [Deloitte US tells staff about payroll breach 80 days after intrusion](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGhiSTRuaXBROEEySzNqdXBiX3F5VW9xUEpkeTlhOHZoWWpQTUlKQTZlckFEa2phQ1pvekt0SlZKQlpqckRQbmdoME1wOHpRNnlFSldxU1hvTTMxM3AzQ2ZFcnZWZGxLQXlEQ3B4MVhFYXlGeVdmSGMtSEZBNlBRakR3MVhuNW9KOFVXUDlvSl9za2hDT2k0Q3ZEa19GSUZIRXpJQ1YwOVc4ZFZkX2Q0?oc=5)
-2026-12-12 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
-### [Deloitte U.S. payroll data breach: employee records affected](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXFlTWd1TEx6Mld4RHZyT0g0b3lMNG00c3RFX3pab05vWG53RWNtR1Q5dWVYcXdwTUFzVFJVX0RDaW9fZkJqVUpJUldVTklESXdvS3d6Z3RTMVM5NHd3SUlHTndYVmdUdkV4cHNGVDlBOE1uNkZYektMNXdLMGhWQ1pJaHpaemIy?oc=5)
-2026-12-12 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
-### [Deloitte Confirms Data Breach Exposing US Employees](https://news.google.com/rss/articles/CBMikgFBVV95cUxNLU5TTDY3dXA2ZXJZUFdOMFdXSzJZenl2cVBLaHViM1VtMmpnZURoWlhrWWRHb3FmVkc3VF9KaS05N0FWamhkaFRuNG9sNDh3OW8xMlFsWFZzNWxhY1BaZm04UXoyVXRIZE1BczJ4THJsd1BJWkpWbDc2OTNGQ0J5OW1Ec0NaR1ZfY0d4MVhqT0Mwdw?oc=5)
-2026-12-12 · Google News: Deloitte · Deloitte
-Evidence: aggregator · single source · no text
-
-### [Deloitte US Payroll Data Hit By Cybersecurity Incident](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcG85Ty10SnpZNHM1OEhEc0tNZXQ1QXNrV292c0Q4bmtvOUVPVmVYcGFxZkZtd0VfQjBGUE5wdnVwa0tGcWU4dUlzTUkyc0c5V0lSaE1GNWo0eGRDdkNLMHgwTzJoNVRUQ3NlV3RsTG81MUUxZGxac2FaWVhSYUg5ZDlBeW9UMWtsaksxSmFYY3duOTRocXZmVw?oc=5)
-2026-12-12 · Google News: Deloitte · Deloitte
-Evidence: aggregator · single source · no text
-
-### [Deloitte Confirms Data Breach Exposing US Employee Payroll Records](https://news.google.com/rss/articles/CBMibEFVX3lxTE95RTh3WXJxLV9HWlktWDdOQ09qM3FTSTF5SzFLam5vaHFfUVpTbWI2MVMxWkQ3Xy1maWVtSE5BaWFJUE85RjJfME0zXzVzQkZ5b0p4TFFxRVByYjlzTWZCYlYxZXJtaGVOQ0tvLdIBckFVX3lxTFBuVjVGdW5zajd4MW9kNHJKaUdxR0QybGltdjFrSnQ4RFM3V0VTSGF4NzFFb2tFc1E0THBXZzB2ZmFsWVZHcDZ6ZGZNeENKZV9wTVFISElyVDZKQ211NXhYQW5aTG9qU2pHTUJaX0NOQ2FMdw?oc=5)
-2026-12-12 · Google News: Deloitte · Deloitte
-Evidence: aggregator · single source · no text
-
-### [Deloitte says US employee payroll data affected by cybersecurity incident](https://news.google.com/rss/articles/CBMiygFBVV95cUxQY1djajJmMmg3bG41NkUzUVd6bDdaT0tNOXQzbnpxeFRWYjFvYUZkZ0pZQWRjMENod3l6X01aQ1VIbzZWNDdkRXktLUd0bV9OM0FzYV9FYjhCTmgxWUhxOXZFaEJPZFY2ME1ITm5PZ096RnJSNGgyYVk1TXQwVTZkQzdqN3U2d3pwOG1XUDdqYXFlQVhaN2dhd1JiZkJKZ2w5elVqVjUtU0hhbFU2NmZDak1OSGwxRDdYektzdnBBamcyeUtRbHYyUzF30gHPAUFVX3lxTE1MWDU4Zl80OEYxdkc5d2FRbno5aTdlUklVcXptaEhDQklTQmEzNUoyTmIwTXoxaFZUanQ0bmQ2VXpHejc1T3JJaTRWTlFaMFcwcml0YjRHRVltckJjck1GY3NDUW8yaDRaZVUxV09vbEk5RW90RDZidXdqbXBYeXprbVlIbmg1VDBkWFZNTHpwcW1jV0Vla3Z2TVlzOFZhTDhZdHRtY2FZbGQ2ZzQ5SmdwbGwxaEp6TEhPWmpoeE1WZ3VHTjlXcEpyaUx6dFYwTQ?oc=5)
-2026-12-12 · Google News: Deloitte · Deloitte
-Evidence: aggregator · single source · no text
 
 ### [Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning](https://www.elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning)
 2026-12-11 · Elastic Security Labs · Elastic Security
@@ -31189,25 +30991,13 @@ Existing LLM-based higher-order detection rules offer another way to correlate a
 
 The detection rule is available in the Elastic detection rules repository, Multiple Elastic Defend Alerts from an Agentic Attack and the response workflow Isolate Host on Agentic Attack Alerts is in the Elastic workflows repository.
 
-### [Texas unemployment portal still down; experts discuss potential AI-assisted attacks](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzdxZW1fcmJwLW5Cdy1GVW1TSkx4ZWRlZTllbUllUWFrdmVtZENfS3Q5TU1fR3cxSkFCZlV2X2Y4NDY3TXF4ekFzYUkwUVBxSnFnR0ZYN2dhZjd2amp3NDNMQi02MW5sSWNaNG5JdnJPeElsTGFxQ2dtR05RRXBuWnZYM19VcVZ0ajFYVDdGVUZzSnVINkNiREY3T3NTT3haN2s3cks3Mm4yUzFsejM3aXhqckNhdw?oc=5)
+### [Texas unemployment portal still down; experts discuss potential AI-assisted attacks](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOHJ3eGNuQTc2alNFVWVHYjN1SDVDV1FZSGpSYWdRNVN6N1JHUXBKM2I0V1BONFc4OHFjQ2JCOHhVRXlxTUlaWHlTS3pkcy14MnRoLTk5aWFYSmpnb1ROWDNSWFY1eVZ2aEFpVUhGX3JJVHZMZFNBVlR2TnBwNlBoa0VFcVhIT2pLZlVNZWM0b2VZSVdSbnhQN2dVMXNmcWYydFhpSjAyUElENzN3ejlaWHdjejIyZmR5YjZ3?oc=5)
 2026-12-11 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [Deloitte says US employee payroll data affected by cybersecurity incident](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE82YlFQcXliNVZXMHZlSTZDZG4zdERfcWtjZ2JSbnE5WU9wU2taaENYTjdlVG9ES2tTdV95QnJxbGhnVnhXVHAtNjRBcmRvdVNFLWE0UFJpeVUxcElhQmhfT0JOUnAwTFRCZFFxLUw1eGhwZDJ6emQzVnlJOUFzSkNzb0xBLXRKNXRTTFB4UmNqMWtxaFFCcHoyMTBBbDBPY1VMWVB0RUtHVHhBRXo2UGRMZ0NDdGY2NnRaMw?oc=5)
-2026-12-11 · Google News: Deloitte · Deloitte
-Evidence: aggregator · single source · no text
-
-### [Deloitte US Payroll Data Hacked in September Cyber Incident](https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0Z6V3hpY0o0aHNQRDFueWZZNm5WelQ3U0szZ1NUdVRlcUE5VEFQcy1NNzNzZGF0ZFQ0QURaaFU2YmNPcDExYWdTMUExSmIyM3JqWjhUeHZyNXBtNHJhbUpfazl3UXd6R0lOdmo2TnJycEtMOWkwWUg3VktMN0xtU3FSVVpULUotSEJPQnVhSExGWWRBaHB1RFVoclhQUFJCczVGbm5GY1J3UEhmYUNz?oc=5)
-2026-12-11 · Google News: Deloitte · Deloitte
+### [Texas unemployment portal still down; experts discuss potential AI-assisted attacks](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzdxZW1fcmJwLW5Cdy1GVW1TSkx4ZWRlZTllbUllUWFrdmVtZENfS3Q5TU1fR3cxSkFCZlV2X2Y4NDY3TXF4ekFzYUkwUVBxSnFnR0ZYN2dhZjd2amp3NDNMQi02MW5sSWNaNG5JdnJPeElsTGFxQ2dtR05RRXBuWnZYM19VcVZ0ajFYVDdGVUZzSnVINkNiREY3T3NTT3haN2s3cks3Mm4yUzFsejM3aXhqckNhdw?oc=5)
+2026-12-11 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
-
-### [Deloitte says US employee payroll data affected by cybersecurity incident By Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUXlzQ2d1RmRodENKVEx1ZXJ5UV9ma3YybDhCTlVGVG9WYkh2RTBuRWk2MnREbTNvelVEYTg4WExQQTRsNVh4d1BFYW91UDFyci10UW12S3NKZ3FMaURwbmI1SEFydm5mSEpsRlJMcXdtUFJqY09HYlhOMUdZN0VCQ1JNem5nVDRmbElyQzN6Vjk3TVFEMlpTa21WNTRrS0NDU1J6Y0pYYWlZeTNyZC01MlhabF83NXZMbk96NDZGbkNldm5CYW1ib0N3?oc=5)
-2026-12-11 · Google News: Deloitte · Deloitte
-Evidence: aggregator · single source · no text
-
-### [Deloitte says US employee payroll data affected by cybersecurity incident](https://news.google.com/rss/articles/CBMixAFBVV95cUxPYUxxZmlPcUJvQzNqVHQ2cnZ3TTI4Wktqd1B3Skt3S09pY09fTURzUllERXEzQldYRUdMX0QtVG85d3pWQW5uYVVNNU55OGNFOTVvakRQWjIwd1pEQmNMcUdCbzgwR3hGdHZLX0pZVU9KeFh6TjRZTUlQaUlmQ3A0VTR6bjRCY2pTS3F5ZFhUZzdyVFYwVnpoU0MtTEpEOEhXOWhzblFpMmlKWTdFTzJ3NEh1bUJZVjFiXzBLZ2g4V1ZBQ2dQ?oc=5)
-2026-12-11 · Google News: Deloitte · Deloitte
-Evidence: aggregator · single source · no text
 
 ### [Emperador ransomware: What you need to know](https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know)
 2026-12-11 · Graham Cluley
@@ -39453,10 +39243,6 @@ TFG later revealed that customer data was breached in the incident.
 
 Image credit: mailcaroline / Shutterstock.com
 
-### [Accenture Investigates Ransomware Claims Amid Client Data Concerns](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYlZCUVhVdVQzSS1XWUdjam9JUklNSGI2aF94WGloYWF3YmhDMElqaVZrX0ZiaUFEVDlLZ0g3dDJGTTdSVUxvdWpuRFB5ZXdQRkZDVXRzQWdBZHR0QmRCUzZ1X1hONUljWVhPVVdSYjBGMlVlakNwWFppZHU3Wl9JallPdkx2LXVvSzR2ZXJZTlVOdHpN?oc=5)
-2026-12-04 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
 ### [Phishing Defense During Critical Service Outages](https://cofense.com/blog/phishing-defense-during-critical-service-outages)
 2026-12-04 · Cofense Blog
 Evidence: first-party · single source · full text
@@ -41577,14 +41363,6 @@ Social media companies earned nearly £3.8bn ($5.2bn) in revenue from malicious 
 2026-12-03 · Google News: Optiv · Optiv
 Evidence: aggregator · aggregator only · no text
 
-### [Accenture Responds to INC Ransomware Group’s Data Theft Claims](https://news.google.com/rss/articles/CBMilgFBVV95cUxQREdvR3hBX0xpZFQ3bFp4dVNEU2VoLUxHam5NVU1OejBJVndwSWl3c1dOTDdXUW40NU1UOU8yZ2JnMWR6VXNDSmJiTzBwdnZ1QVJkZ3cyam1tY0Q2V08yVmE0cDJZR1loc0VyX3ozSS1GeVJySTBwRWI2NEZPMW1FOWoycFZ3QzUtWEN6bF80QmhMMUpRYlHSAZsBQVVfeXFMT3FLMTYwOXJ4ZGJjbFBkMHlDdHh0RE8tLUhDaW1yNjV0eXc0dGZaYmNjYkVINm9vdkdqMGIwaGszZUM1WW9seEhzUmtwN1ZYNVBmTllCdXNiODl5eDdZNXlJYlotSmU2WHBZUU1HeHFvdkw3ODNkOWh1eDJxV2JyQklqblozUk02WkJXeXhnbGgwQlhmOHV1RTdtdEU?oc=5)
-2026-12-03 · Google News: Accenture · Accenture
-Evidence: aggregator · single source · no text
-
-### [Accenture and Foxconn hit by INC and WhiteArmor Ransomware Gangs in separate Cyberattacks](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnJBVG5PbllJTVpOWEpGX3NtcEllelQyQkpPeUpQT0hqZFV0dlhFOC1pS2lYOEgwell0YlhZY0ZyNmVjQlRoUUY2RGpybnMwMndTSmpEbHZuTFphd3paRGNlTlo4V1p2dU5BNTQxdkczVHpKcWFuaHVfOWpOcVp1NzNmdUFaWERLalBPZ1JOa0JOejJNb1poWV9wRjcwdGJxc0tNMXdoVExnbTRWTVRaR2l3cGZnOVY0ZDljWmpRM1lGM3hKdExvVQ?oc=5)
-2026-12-03 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
 ### [Quantum Risk: What Security Leaders Need to Know](https://www.recordedfuture.com/research/post-quantum-cryptography-migration)
 2026-12-03 · Recorded Future · Recorded Future
 Evidence: first-party · single source · full text
@@ -41798,72 +41576,6 @@ Want to hear your company in the show?
 N2K CyberWire helps you reach the industry’s most influential leaders and operators, while building visibility, authority, and connectivity across the cybersecurity community. Learn more at ⁠sponsor.thecyberwire.com⁠.
 
 The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
-
-### [DevGating PyPI Malware Hides Until it Reaches Developers](https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/)
-2026-12-02 · Infosecurity Magazine
-Evidence: press · single source · full text
-
-> A malware campaign on the Python Package Index (PyPI) keeps its payload locked until it reaches a real developer environment, evading scanners and sandboxes that check packages...
-
-A malware campaign on the Python Package Index (PyPI) keeps its payload locked until it reaches a real developer environment, evading scanners and sandboxes that check packages in isolation.
-
-Security firm Island detailed the software supply chain campaign in research published on December 2, calling the technique "DevGating".
-
-It said the activity had run since September 25 in four waves of eight packages, four of them previously unreported.
-
-How DevGating Slips Past Package Checks
-
-The malicious packages were working Python utilities, one of them a mail parser. Each wave divided the harmful code between two packages from separate accounts, so neither showed the full chain when checked alone.
-
-The payload was encrypted, and its key was a module name taken from the victim's running Python process. A sandbox importing the package by itself never had that module loaded and saw nothing, while a real project usually would.
-
-Island said keying malware to its environment was not new, but it had not seen the key drawn from code the victim had already loaded. It counted eight evasion layers, aimed at controls ranging from code review and functional testing to sandboxing, endpoint scanning and domain reputation.
-
-The operator published an updated version of one package on December 1, adding features but keeping the malicious chain. Each package had at most a few hundred downloads as of November 16, and Island said it did not know who installed the latest pair or whether any of those installs ran with the triggering module loaded.
-
-Read more on software supply chain attacks: New Supply Chain Attack Compromises Tens of Thousands of GitHub Repositories
-
-Persistence Survives Package Removal
-
-Once run, the chain planted a Python startup hook that survived uninstalling the package. On Linux it could run Python from memory, and it fetched later code from a developer web service the operator could edit at will.
-
-The current payload was a harmless placeholder, though an earlier wave delivered a remote access trojan (RAT). The firm said the hook could reach later processes using the same Python installation, including continuous integration jobs and other services with access to source code and cloud secrets.
-
-Island urged defenders to review new packages alongside the dependencies they pull in and to treat bundled pickle files and compiled modules in small utilities as code. It also advised watching for unexpected Python startup files and interpreters launched from memory.
-
-The firm warned that a package passing a test in isolation proved less than it seemed, and recommended running tests with common libraries already loaded.
-
-Island security researcher Ofek Ronen told Infosecurity on December 2 that the packages were still available on PyPI, and that Island had reported all those still listed the day before without hearing back.
-
-### [Canada Says Export Permit Breach Affected 125,000 Documents](https://www.infosecurity-magazine.com/news/canada-nexcol-breach-125000-docs/)
-2026-12-02 · Infosecurity Magazine
-Evidence: press · single source · full text
-
-> The update did not say what the documents contained, whether information had been copied out of NEXCOL, who was behind the breach or how the attackers got in
-
-About 125,000 documents and approximately 4600 individuals or organizations have been affected by a breach of Canada's export permit system.
-
-Foreign affairs minister Anita Anand gave the figures in a December 1 update on X, a day after confirming that Global Affairs Canada had suffered a breach involving its New Export Controls Online (NEXCOL) system.
-
-She said the department had directly contacted everyone identified as affected.
-
-Read more: Canada Detects Suspected AI-Enabled Intrusions in Government Networks
-
-NEXCOL Breach Affected 4,600 Parties
-
-Anand's November 30 statement had said only that she had told officials to contact affected users, while the chief information officer's office had promised that departments would notify anyone whose information was affected.
-
-Global Affairs learned of the breach on November 25, after the government detected weeks of unauthorized activity on its networks that officials said appeared to involve AI-enabled tools. NEXCOL was restored on November 28.
-
-Anand said she was taking the breach extremely seriously and recognized the concern it caused those affected. In the December 1 update, she added that Global Affairs was still working with the Canadian Centre for Cyber Security to protect government networks.
-
-The update did not say what the documents contained, whether information had been copied out of NEXCOL, who was behind the breach or how the attackers got in. Nor did it say whether systems outside Global Affairs had been hit. Infosecurity has asked Global Affairs Canada for further details.
-
-Anand also said she would raise how allies could respond together to cyber and hybrid threats when NATO foreign ministers met on December 2.
-
-"Cyber attacks are a global issue that will become more pervasive with new technologies and AI," Anand added.
-
-She said Canadians would be given more information as it became available.
 
 ### [Supply chain resilience in a semiconductor-powered world](https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world)
 n/d · McKinsey Insights · McKinsey
