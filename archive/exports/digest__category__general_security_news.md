@@ -1,4 +1,4 @@
-# CI Overwatch digest: 2027-01-01 09:58 PHT
+# CI Overwatch digest: 2027-01-01 10:41 PHT
 572 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
@@ -4096,7 +4096,7 @@ Hear what our handler Bojan Zdrnja has to say about the class:
 Evidence: aggregator · aggregator only · no text
 
 ### [Big Four Cybersecurity](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMUzN0ZHkwOVQ2dmw1ZUdIRzdiaTJ6azJqVl9WS1VMY01uV09ZY0tKbjA0VHR6VkhKUHlJcUFtRjktdmJuNXljMVV2U3FnTWpDVWxfXzI2bnRtaWozcWc?oc=5)
-2026-12-25 · Google News: KPMG · KPMG
+2026-12-25 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting](https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting)
@@ -6445,50 +6445,6 @@ Evidence: press · single source · full text
 
 Hello and welcome to the Wednesday, December 23rd, 2026 edition of the SANS Internet Storm Center's Stormcast. My name is Johannes Ullrich, recording today from Jacksonville, Florida. And this episode is brought to you by the SANS.edu Bachelor's Degree Program in Applied Cybersecurity. In Diaries today we have Xavier talk about how Cloudflare's DNS resolvers will soon no longer be able to be used in Belgium. Xavier of course is from Belgium so he's somewhat affected by that decision. Of course this is in part a political problem. Cloudflare did not want to comply with regulations that Belgium enacted that should help the blocking of some illegal streaming services, in particular services that streamed soccer games. Spain also has a similar debate coming up. But there is a technical perspective to this of course and that's the fact that many users are trusting Cloudflare's DNS resolvers and may have them used as part of their network configuration. Now for the most part this should be an easy fix. You basically just adjust whatever DNS servers you advertise in your network. But there are a few exceptions. There are some IoT devices for example that use hard-coded DNS servers and they don't necessarily pick up the DNS server from your DHCP advertisements. That's sort of something that Xavier is focusing on here. How to basically make those devices then use other DNS servers. In part you can do that by just basically redirecting your DNS queries, basically doing network address translation. And that typically should work for you. Some of these IoT devices also have two different providers hard -coded. So Cloudflare and then someone else like Google. Of course there's a chance that those other providers like Google with its Quad Eight and Quad Nine and all these other providers offering DNS servers for free Well, will run into the same problem Cloudflare ran into. The main IP address you have to worry about here with Cloudflare is this 1.1.1 .1 or Quad 1 address. But Cloudflare uses a number of other IPv4 and IPv6 addresses. We do have a comment from Jim to the diary that lists those addresses. So double check that like 1.0.0.1 is the secondary DNS server. And then there are a couple others which have some specific filtering rules. And Apple yesterday on Monday did release emergency updates for all of its operating systems. There are three vulnerabilities being addressed in this update across these operating systems where one of them only applies to the mobile operating systems. Now the headline vulnerability here was a vulnerability in mobile backup. And as the name implies, this affects the mobile operating systems. This particular vulnerability is already being exploited. A crafted SQLite database may lead to arbitrary code execution here. SQLite vulnerabilities aren't anything terribly new. So no surprise that someone found this, started to exploit this. They say in more sort of highly skilled attacks, this is showing up. So nothing the average user should worry about too much. And one of the institutions that's been credited here is also the Citizen Lab. Which often does deal with some of these nation state attacks. Now the other two vulnerabilities aren't really all that unimportant either. Both are well known. Now it doesn't say they are exploited yet. And in particular with the last one, the WebKit vulnerability, that's slightly questionable. The WebKit vulnerability is the private relay leak vulnerability that we talked about a couple of weeks ago when 27.3 came out because it's a regression. This was a vulnerability. It was fixed before and then came back in 27.3. The BoringSSL vulnerability. That's a certificate validation issue. BoringSSL is a commonly used open source SSL library. It was originally kind of developed as an alternative to the OpenSSL library, which is often considered kind of bloated. So BoringSSL tried to basically minimize the code base here. But yes, this vulnerability, it's a certificate validation issue, has been known for a while. Let's call it this. And as a result, yes, haven't seen it exploited. But both the BoringSSL vulnerability as well as the WebKit vulnerability have been publicly known. Exploits have been available for the WebKit. You don't really need an exploit. And as such, definitely all three are important, should be fixed quickly. So don't just focus on iOS, iPadOS, but also fix your macOS system. And Apple provided these updates for older versions of these operating systems as well. On Monday, JFrog found over 8000 malicious skills on skills.sh. So skills in this context are AI helper files that basically describe how to do a certain thing. They're usually written in normal English language and in the form of markdown files. Well, it turns out that this particular attacker then added malicious instructions, essentially add malicious instructions. And then the other one is that this attacker has been able to get their skills rated at the top of the list on skills.sh. A website used by Anthropic users to install skills. Also using name confusion that also helped them kind of find victims that installed these skills. Now, by now, many of these original skills have been removed, have been blocked. The attack itself appears to be, however, still ongoing. And JFrog today updated their blog post stating that they found, I believe it was another 800 or so, newly published skills that followed the same pattern. Most worried should be any Windows users because the malware installed is specific for Windows right now. macOS appears to be not affected just because the malware won't run on macOS systems. But of course, just a matter of time for this to change. And I would definitely be careful as a macOS user if you installed skills from skills.sh in the last couple of days. And as this is the last podcast before the holidays, I was thinking about suggesting that maybe before going home for the holidays, you may want to consider shutting down some not so critical systems to basically just reduce your attack surface. Well, I wasn't really sure whether or not I should do that or I should cover that. But then I saw that a big insurance in Germany, Signal Iduna, actually just did that. So they found it prudent to do so. It really depends on your business, depends on what you're worried about, whether or not it makes sense to shut down some systems. Maybe those are like the less important, less sensitive systems anyway that you would consider shutting down. But certainly something to think about maybe a little bit too late now to think about it. But bring it up today and maybe there are some things that can be made easier across the holidays. And talking about the holidays, this is not just the last podcast ahead of the holidays, but it's also my last podcast for good. So thanks to everybody who listened. Next week, we may have one special podcast still working on that, where I'll introduce Jesse, who will take over for me here at the Internet Storm Center and maybe talk a little bit about his plans for this podcast. So thanks, everybody who listened over the years and well, maybe see you again sort of next week. But thanks. Thank you.
 
-### [Make yourself small before the holidays](https://www.sophos.com/en-us/blog/make-yourself-small-before-the-holidays)
-2026-12-23 · Sophos Blogs · Sophos
-Evidence: first-party · single source · full text
-
-> The memorandum applies only to federal agencies, but Section 2 is the part every CISO should read
-
-National Security Presidential Memorandum 19 (NSPM-19), signed on December 11, 2026, gives US federal civilian agencies until January 10 to build a continuously maintained inventory of every internet-facing IT and OT system. By March 2027, they must assess the risk of each one, remediate where feasible, document compensating controls where remediation is not feasible, and remove any internet exposure that is not operationally necessary.
-
-The memorandum applies only to federal agencies, but Section 2 is the part every CISO should read. It describes the highest-leverage work most security teams can do right now, in terms a board will follow: find what is reachable from the internet and remove it unless someone can say why it needs to be there.
-
-Sophos has published the same recommendation for organizations of any size in its Cyber Resilience Operational Guidance, describing ten actions across five phases: Shrink, See, Test, Defend, and Sustain. This post draws on that guidance and on recent Sophos X-Ops casework to document what to do before you log off today, over the holidays, and in 2027.
-
-Exposure is being exploited in hours
-
-This month showed how fast exposure turns into compromise. On December 8, Microsoft shipped .NET Framework updates for CVE-2026-142748, a pre-authentication code execution flaw in classic ASP.NET dubbed “NemesIIS”. Exploitation began within a day. The US Cybersecurity & Infrastructure Agency (CISA) added it to the Known Exploited Vulnerabilities (KEV) catalog on December 9. Sophos X-Ops observed exploitation attempts across thousands of customer environments, some ending in ransomware. Much of that speed comes from agentic offensive frameworks (AOFs): open-source tooling such as ARTEX that points LLM agents at ordinary reconnaissance and exploitation tools.
-
-Security plans have traditionally run on 30, 60, and 90-day cycles, and NSPM-19 follows that pattern. Attackers now work to a much shorter clock, so the plan below has three horizons. It follows the guidance in putting Shrink ahead of See. You can start switching off what you already know you cannot justify before the inventory is finished.
-
-Before you log off today
-
-Most organizations are heading into a change freeze with reduced staff, which is when attackers like to work. These four steps fit into a single day.
-
-Turn off what nobody will claim. Remote access gateways, management interfaces, admin consoles, and non-production systems that do not need to be reachable over the break should come off the internet today. Anything without a clear owner stays dark until someone asks for it back with a business reason.
-
-Tighten identity. Confirm phishing-resistant MFA on every remote access path. Remove standing administrative privileges where you can, including those held by service accounts and AI agents, and suspend third-party access that will not be used before January. Remind finance and the help desk to verify password reset and payment requests through a second channel.
-
-Pre-authorize containment. Decide who can isolate a host, disable an account, or cut a VPN session. If you use a managed detection and response (MDR) service, check that its escalation contacts are current for the holiday period.
-
-Over the holidays
-
-Perform the following actions during the holiday break:
-
-Bring back what must return, behind authentication. When someone makes the case for a service you switched off, bring it back behind an authenticating proxy or zero trust network access (ZTNA) so an unauthenticated exploit cannot reach it. This job takes days, and it closes the path that pre-authentication flaws like NemesIIS depend on.
-
-Patch what is being exploited, then rotate. Check internet-facing systems against CISA’s KEV catalog and patch those flaws now. Then rotate keys, secrets, and session tokens on anything that was exposed while vulnerable. NemesIIS attackers stole ASP.NET machine keys, which sign authentication cookies and ViewState, and the .NET update leaves those keys in place. A patched server stays open to anyone who already copied them.
-
-Look at yourself from the outside. Run an external attack surface scan across your public IP ranges, domains, cloud accounts, and SaaS tenants. It is read-only, so it fits inside a change freeze. Compare the results with what your configuration management database (CMDB) says you expose. The gap between the two is your first finding.
-
-Prove one restore. Restore a critical system from an offline, immutable backup. Until you have done it, the backup’s value is an assumption.
-
-In January
-
-When teams return, finish the inventory. Every internet-facing IT and OT asset needs a named owner, and automated discovery should keep the list current. Then decide what happens to each item: fix it, keep it behind a documented compensating control with a named risk owner, or take it off the internet if nobody can justify the exposure. Give end-of-support edge devices a decommission date.Our guidance’s Test, Defend, and Sustain phases cover what comes next. The smaller you make yourself, the less there is to find.
-
 ### [Tools for building a golden library for all of mathematics](https://www.anthropic.com/research/tools-for-a-golden-library)
 2026-12-23 · Anthropic Research
 Evidence: first-party · single source · full text
@@ -6808,6 +6764,50 @@ Preparing for the next framework
 We expect more ARTEX variants and more agentic offensive capabilities offered as a service. In our lab, the path changed from run to run, and the behaviors ARTEX needed to reach its objective still appeared in network and identity activity. Vectra AI is built to detect the behaviors attackers rely on as their tools change. We’ll keep monitoring real-world activity, testing new frameworks, and updating our detections, scoring, and agentic capabilities as these threats evolve.
 
 For hunts and response preparation, see our ARTEX defense and readiness guidance. For detection detail, read Defending against ARTEX and agentic attack frameworks. To see how Vectra AI detects agentic attacks in your environment, request a demo.
+
+### [Make yourself small before the holidays](https://www.sophos.com/en-us/blog/make-yourself-small-before-the-holidays)
+2026-12-23 · Sophos Blogs · Sophos
+Evidence: first-party · single source · full text
+
+> The memorandum applies only to federal agencies, but Section 2 is the part every CISO should read
+
+National Security Presidential Memorandum 19 (NSPM-19), signed on December 11, 2026, gives US federal civilian agencies until January 10 to build a continuously maintained inventory of every internet-facing IT and OT system. By March 2027, they must assess the risk of each one, remediate where feasible, document compensating controls where remediation is not feasible, and remove any internet exposure that is not operationally necessary.
+
+The memorandum applies only to federal agencies, but Section 2 is the part every CISO should read. It describes the highest-leverage work most security teams can do right now, in terms a board will follow: find what is reachable from the internet and remove it unless someone can say why it needs to be there.
+
+Sophos has published the same recommendation for organizations of any size in its Cyber Resilience Operational Guidance, describing ten actions across five phases: Shrink, See, Test, Defend, and Sustain. This post draws on that guidance and on recent Sophos X-Ops casework to document what to do before you log off today, over the holidays, and in 2027.
+
+Exposure is being exploited in hours
+
+This month showed how fast exposure turns into compromise. On December 8, Microsoft shipped .NET Framework updates for CVE-2026-142748, a pre-authentication code execution flaw in classic ASP.NET dubbed “NemesIIS”. Exploitation began within a day. The US Cybersecurity & Infrastructure Agency (CISA) added it to the Known Exploited Vulnerabilities (KEV) catalog on December 9. Sophos X-Ops observed exploitation attempts across thousands of customer environments, some ending in ransomware. Much of that speed comes from agentic offensive frameworks (AOFs): open-source tooling such as ARTEX that points LLM agents at ordinary reconnaissance and exploitation tools.
+
+Security plans have traditionally run on 30, 60, and 90-day cycles, and NSPM-19 follows that pattern. Attackers now work to a much shorter clock, so the plan below has three horizons. It follows the guidance in putting Shrink ahead of See. You can start switching off what you already know you cannot justify before the inventory is finished.
+
+Before you log off today
+
+Most organizations are heading into a change freeze with reduced staff, which is when attackers like to work. These four steps fit into a single day.
+
+Turn off what nobody will claim. Remote access gateways, management interfaces, admin consoles, and non-production systems that do not need to be reachable over the break should come off the internet today. Anything without a clear owner stays dark until someone asks for it back with a business reason.
+
+Tighten identity. Confirm phishing-resistant MFA on every remote access path. Remove standing administrative privileges where you can, including those held by service accounts and AI agents, and suspend third-party access that will not be used before January. Remind finance and the help desk to verify password reset and payment requests through a second channel.
+
+Pre-authorize containment. Decide who can isolate a host, disable an account, or cut a VPN session. If you use a managed detection and response (MDR) service, check that its escalation contacts are current for the holiday period.
+
+Over the holidays
+
+Perform the following actions during the holiday break:
+
+Bring back what must return, behind authentication. When someone makes the case for a service you switched off, bring it back behind an authenticating proxy or zero trust network access (ZTNA) so an unauthenticated exploit cannot reach it. This job takes days, and it closes the path that pre-authentication flaws like NemesIIS depend on.
+
+Patch what is being exploited, then rotate. Check internet-facing systems against CISA’s KEV catalog and patch those flaws now. Then rotate keys, secrets, and session tokens on anything that was exposed while vulnerable. NemesIIS attackers stole ASP.NET machine keys, which sign authentication cookies and ViewState, and the .NET update leaves those keys in place. A patched server stays open to anyone who already copied them.
+
+Look at yourself from the outside. Run an external attack surface scan across your public IP ranges, domains, cloud accounts, and SaaS tenants. It is read-only, so it fits inside a change freeze. Compare the results with what your configuration management database (CMDB) says you expose. The gap between the two is your first finding.
+
+Prove one restore. Restore a critical system from an offline, immutable backup. Until you have done it, the backup’s value is an assumption.
+
+In January
+
+When teams return, finish the inventory. Every internet-facing IT and OT asset needs a named owner, and automated discovery should keep the list current. Then decide what happens to each item: fix it, keep it behind a documented compensating control with a named risk owner, or take it off the internet if nobody can justify the exposure. Give end-of-support edge devices a decommission date.Our guidance’s Test, Defend, and Sustain phases cover what comes next. The smaller you make yourself, the less there is to find.
 
 ### [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)
 2026-12-23 · OpenAI Blog · Anthropic
@@ -7949,6 +7949,258 @@ Evidence: press · single source · full text
 
 Hello and welcome to the Tuesday, December 22, 2026 edition of the SANS Internet Storm Center's Stormcast. My name is Johannes Ullrich, recording today from Jacksonville, Florida. And this episode is brought to you by the SANS.edu Undergraduate Certificate Program in Applied Cybersecurity. If you've seen me speak or teach before, you probably noticed that I'm a fan of a good script that makes my life easier. Today we do have another diary by one of our undergraduate interns. This time it's Alain Jesulus who is writing about how to identify interesting activity in the honeypot. And of course, the biggest problem, and that's surprising to a lot of these interns actually as they're sort of first starting up their honeypots, is that you're ending up with too much logs often. And it's hard to sort of find the interesting stuff because that's hidden in all of that noise of sort of normal activity. So what Alain did here is that he wrote a little script with the help of Claude. And that's perfectly fine and acceptable because now why waste time if Claude or whatever AI you prefer can do it faster for you. And then essentially create scripts that summarize the logs for you. And that of course then makes it easier sort of for these anomalies to stick out. Interesting diary here looking at different web logs. Also some of the challenges, for example, misreading logs by not having the complete body of a request available. That's something we actually ran into a little bit with the NemesIIS vulnerability where our honeypot didn't always sort of record the full URL. And then we had to sort of reach out to the honeypot, to the original logs that the honeypot created on the system itself in order to figure out what the actual URL was that the attacker attempted to attack. Not just sort of the abbreviated that's reported back to the DShield collection system. And then we have, well, some good news for everybody attempting to implement post-quantum security, in particular when it comes to SSH. Recent versions of SSH have had support for post-quantum algorithms. The problem was that hardware keys, people used in particular, YubiKeys, did not support them yet. Now, you may have seen that YubiKeys has like version 6 of their keys in beta right now that will support quantum safe algorithms out of the box. But of course, there are probably millions of older version 4 and 5 keys out there and what to do with them. Well, thanks to Filippo Valsorda who did create an updated version of yubikey-agent. That's the command line utility that you're using to initialize and manage the keys on the YubiKeys. And yes, now the yubikey-agent does support quantum safe algorithms for SSH keys. So that's good news here. And yes, this is officially backed by YubiKeys and Filippo is one of the experts when it comes to encryption. So definitely an implementation that should be trusted and something that you probably want to use and at least experiment with right now. With YubiKey 6 coming out then in the hopefully near future, they're also supported by this version of yubikey-agent. And then you get somewhat better key algorithms than you are getting now with the older versions. But as Filippo points out in his blog post, there are also some issues with what exact key algorithms are supported by what version of SSH right now. And we've got details regarding a recently patched vulnerability in Android. Gabriele Digregorio did publish details regarding a zero-click remote code execution in Google Messages that takes advantage of RCS. RCS is the successor for SMS and stands for Rich Communication Services. And yes, as part of the RCS standard, it's possible to send attachments. In SMS, you sort of had that special MMS kind of system in order to send images. But RCS sort of properly integrates this. And this sort of is being abused here via a path traversal to upload malicious content to the phone that is then later executed. What makes this also interesting is that the exploit chain really only works if the data is first going through the spam classifier that's included in Android, which only happens if the from address is not yet in the user's contact list. So makes kind of sense that if it's an existing contact, you shouldn't expect spam. So the spam classifier is skipped. And that's sort of part of the exploit chain here. Now, the blog post here by Gabriele does not deliver any kind of proof of concept code, but lots of detail to probably make it not that terribly difficult for someone who is familiar with sending RCS and familiar with exploiting Android to come up with a working exploit. Definitely something that you want to patch quickly. The exploit looks reliable, at least more reliable than many of these sort of other sort of zero -click messaging exploits.
 
+### [Will Claude discover dark matter? No, but it can help (a lot)](https://www.anthropic.com/research/will-claude-discover-dark-matter)
+2026-12-22 · Anthropic Research · Anthropic
+Evidence: first-party · single source · full text
+
+> When you think of the building blocks of life, dark matter is probably not the first thing that comes to mind, but maybe it should be
+
+Ben Safdi is a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter. Dark matter makes up the majority of matter in our universe, but we have no idea what it is. Safdi’s hunch is that dark matter is made up of axions, extremely light particles that have been predicted but never detected. He received a New Horizons in Physics Prize this year for coming up with new ideas for how we might discover these particles. Below, he shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.
+
+When you think of the building blocks of life, dark matter is probably not the first thing that comes to mind, but maybe it should be. Without dark matter, there would not have been enough gravity to pull together the material that formed galaxies, stars, planets, and eventually us. Dark matter is so crucial to life that some people have invoked the anthropic principle (not to be confused with Anthropic the company) to explain why we have as much as we do: the amount of dark matter could be wildly different in parts of the universe too far away to be observed, but we necessarily live in a patch with the right amount for life. It’s the same explanation for why we find ourselves on a planet, even though most of space is an empty, inhospitable vacuum.
+
+Scientists agree that dark matter must exist, otherwise it’s impossible to explain the missing mass that holds galaxies together, but they don’t know what it is (although there are several compelling theories). Many physicists, myself included, suspect that dark matter is made up of an undiscovered kind of particle—axions.
+
+Running experiments to detect the very light axions I am after (there are heavier axions that can be searched for with other experiments) will be enormously hard. The best approach we know needs a superconducting magnet several meters across, cooled to just above absolute zero. Until now, the cost for such an experiment was on the order of $100 million. This fall, my collaborators and I worked with Claude to design a better and cheaper experiment that could make it about half as expensive.
+
+Claude won’t find dark matter for us, but it is making this work more feasible. It helped us develop a code package, hundreds of thousands of lines of C++ and Python, that replaces the proprietary code for modeling axion detectors. We’ve used it to optimize the detector design in ways that we could not have done previously and to catch problems before anything is built.
+
+We’re making the code public and are continuing to develop it, so that anyone designing an experiment like ours can use it. Meanwhile, my collaborators and I are building a half-meter version of the detector at Berkeley, which will first run in early 2027, and we are working with Claude to design the full-scale experiment. If that experiment finds axions, it will give us a window into extra dimensions of space and the quantum nature of gravity.
+
+Below, I share more about this work and describe the bumps I’ve encountered along the way—like how Claude snuck its own decisions into our builds, lost track of their origin, and eventually treated them as things that I had specified even when I hadn’t.
+
+Axions could explain dark matter
+
+Axions were first proposed in the late 1970s to solve an unrelated puzzle in particle physics, but they also emerge naturally from some of our best attempts at explaining the quantum nature of gravity. Einstein’s theory of gravity and quantum mechanics, our two most successful theories of nature, are—rather inconveniently—at odds with each other, a problem that has been known since Einstein’s time: his theory of gravity describes spacetime as a smooth, definite fabric, whereas quantum mechanics says nothing is definite at very small scales.
+
+String theory is a proposal for how nature works at the smallest scales that reconciles quantum mechanics and gravity. This theory is built on the notion that all forces and matter emerge from vibrating strings. When you think of particles as small but extended strings rather than infinitely small “dots,” it’s easier to describe gravity with quantum mechanics without the math blowing up.
+
+For string theory to hold up, there would need to be extra, minuscule, curled-up dimensions beyond those we’re used to. And just as the photon is the particle of the electromagnetic field in our ordinary dimensions, the axion is the particle of a field wrapped around an extra dimension.
+
+Axions would have been produced just after the Big Bang, when some fields were left wrapped around the extra dimensions predicted by string theory. Ripples in these fields are the axions, and they would still fill space today, invisible but pulled by gravity like ordinary matter. Pretty wild! And what’s even wilder is that we know how to test this theory.
+
+How the CAL experiment looks for axion dark matter
+
+Axions are unusually well suited to experiments. Nearly everything about how they behave depends on a single unknown—their mass—so searching for axions largely comes down to checking one possible mass after another. Axions are also predicted to interact very weakly with electromagnetism. These interactions are tiny, but they can potentially be amplified in the laboratory and detected with our most sensitive technology.
+
+The way we look for axions in the laboratory varies wildly depending on the axion mass, which is unknown. For decades, physicists have focused on microwave cavity experiments (like ADMX), where the axion converts into electromagnetic radiation in a resonant metal box. These work well for heavier axions. But string theory, along with the long-standing idea that the forces of nature merge into a single force at very high energies, points to ultralight axions. To locate those, the box would have to be kilometers in length. In 2016, my collaborators and I, building on previous work, proposed a different way to detect these lighter axions: a donut-shaped magnet paired with a sensitive pickup circuit.
+
+The idea starts by generating a strong magnetic field in the laboratory. We reasoned that if dark matter were made of axions, they should interact with that field to create what physicists call an “effective” electric current. Here, no electrons are flowing, as they would in a wire, but the effect is the same as if a very weak current were running along the magnetic field. And just as a current in a wire produces a magnetic field around it, this effective current produces a second, much fainter magnetic field that we could try to detect. This second magnetic field oscillates at a single frequency, which is set by the mass of the axion.
+
+In other words, axion dark matter hums at a single pitch set by its mass. On its own, that hum is a vibration in another dimension of space, completely imperceptible to us even though it’s right next door. The laboratory magnetic field turns it into a faint radio signal in our world, which we can pick up with what is essentially a very good version of your car radio. This is the detector.
+
+These real-world detectors have three important parts. First, there’s a donut-shaped, superconducting magnet, which makes a strong magnetic field confined to the doughy part of the donut. Second, there’s the superconducting pickup, which is a niobium sheet that surrounds the magnet like the donut glaze. The third part is the radio, which is a tunable circuit connected to the pickup that lets us scan one frequency at a time. This whole system is kept just above absolute zero so that our radio isn’t swamped by static from jiggling electrons: in other words, the donut is frozen.
+
+Detectors designed like this have existed since 2018, when my collaborators at MIT and I ran an experiment called ABRACADABRA-10cm. However, no detectors have been built at the scale needed to detect the axions that string theory predicts (the “10cm” referred to the palm-size detector, a proof of concept).
+
+To detect the axions that string theory predicts, then, we need a much larger experiment—one on the scale of multiple meters. We call this future experiment CAL, for the Cal Axion LC experiment. Cal is Berkeley, and LC is physicist shorthand for a tunable circuit like the one in your radio. CAL is not yet funded, but thanks to Claude, we have a design we’re confident in.
+
+In the meantime, CAL-Pathfinder is our next step toward CAL (DMRadio-50L, now being commissioned at Stanford, is another). CAL-Pathfinder is about half a meter tall and is currently being built at Berkeley under the direction of my experimental colleague Chiara Salemi. It will be thousands of times more sensitive than ABRACADABRA-10cm. Whereas ABRACADABRA-10cm listens to all frequencies at once, CAL-Pathfinder will have a resonator that can be tuned to one frequency at a time, exactly like the dial on a radio. This is the last bit of technology we need to demonstrate before scaling up to CAL. CAL-Pathfinder will explore uncharted territory for dark matter by listening near 120 megahertz, just above the FM radio range (88 to 108 megahertz). But the axions predicted by string theory are at much lower frequencies, around the AM range (about 0.5 to 1.7 megahertz) and below. To reach those, we need CAL.
+
+Designing a detector that large while keeping its cost within reach and making sure it works is the kind of problem we hoped AI could help with, so we’ve been working with Claude both to implement CAL-Pathfinder and to design CAL.
+
+Claude and experimental design
+
+The larger we make these detectors, the more sensitive they will be. An experiment’s sensitivity to axions scales with the stored energy of its magnet—double the stored energy and you roughly double the sensitivity. The more energy a magnet stores, however, the more it costs. The designs the field had been planning would have cost on the order of $100 million. Earlier this year, while wrestling with these figures, Dr. Salemi posed the question: what’s the lowest cost of a detector that would achieve the science we want?
+
+Answering this question was frustrating. To understand how sensitive an axion experiment will be, we have to calculate how axions and electromagnetic fields affect each other over time, which depends on the shape and layout of the detector. For most designs, those equations are too hard to solve by hand, so we had to run numerical simulations. The computer divides the detector and the space around it into a huge number of tiny cells, works out the electric and magnetic fields in each one, and ensures the fields in neighboring cells agree with each other. From these fields, it predicts the signal we would measure. This is called the finite element method, for which the go-to software package is COMSOL Multiphysics, and this is what my two former students (Josh Benabou and Josh Foster) and I were using to try to answer these questions.
+
+At Berkeley, using COMSOL requires either physically going to a computer lab (yes, those still exist) in the chemistry department or accessing the software through a painfully slow VPN. Still, access was not our biggest problem. We needed to scan over many possible detector shapes and layouts to find the optimal configuration. Our plan was to use numerical optimization schemes in Python, but COMSOL does not have an official Python interface and must be run through a graphical user interface (GUI) or a MATLAB interface. With our chemistry license, COMSOL couldn’t run in parallel on our computing cluster, so there wasn’t a practical way to run an optimization algorithm, which requires trying many different detectors and needs a full simulation of each one.
+
+Hoping that Claude could help us write our own simulation code, I opened up Claude Code on our Lawrencium supercomputer at Lawrence Berkeley National Lab early this fall. I asked Claude Opus 5.5 to build a self-contained, open-source finite element code package for modeling axion experiments, with every capability we need to design and optimize a detector. I told it to use the open-source toolkit MFEM for the finite element method, and to write the base code in C++ but give all methods a Python interface. I asked for a Python interface, an interactive GUI, and an AI-native interface using the Model Context Protocol (MCP). The code would be built by agents but also be built for agents, in addition to humans. Finally, I told it to perform multiple adversarial reviews at each stage, and to have agents do literature reviews to find clean test cases with verifiable answers that the code has to pass before any code is committed.
+
+In doing this, Claude never saw COMSOL’s source code, and COMSOL was not installed on the supercomputer where the code was written. Claude wrote the solvers from the physics itself, on top of the open-source MFEM library, and tested them against formulas we could work out by hand and against published results, including detector models from our own papers.
+
+This prompt led to our code axionMultiPhysics. The first version took Claude about half a day: by the end of the first afternoon Claude had a working two-dimensional solver that matched a formula we could work out by hand, and by midnight it had a three-dimensional solver, too.
+
+Adversarial review is key!
+
+It didn’t take long to discover that the code looked much better than it actually was. That first evening I had another Claude, one that had not written the code, build everything from scratch and try to break it. It came back with about 20 failures, the worst being a crucial sign error that even first-year undergrads would rarely make—when given a user-specified magnetic flux through a superconducting loop and asked which current would generate such a flux, the code returned the current flowing in the opposite direction. When iron was added to the problem, not only was the sign off but so was the magnitude, literally by factors of billions. But Claude still happily confirmed to me that the code was verified, even though the magnitudes of physical quantities it was reporting haven’t been seen since the Big Bang. The code passed every existing test, but upon inspection it was clear that the tests left places where these bugs could show up unnoticed.
+
+This set the pattern for the whole project. Only a small fraction of the tokens were spent on writing code. Most went to multiple layers of adversarial review, along with coming up with and implementing tests and benchmarks for each piece of code functionality. These latter steps, while costly, were absolutely critical. I found that the AI-generated code often failed out of the box. Adversarial review would catch many mistakes, just like it would for human-written code. I also made sure that each piece of code was run and verified against a benchmark. These benchmarks were mostly published scientific results. On the second day, for example, part of the calculation of the radio waves leaving the detector came out four times too small. We knew only because that quantity has an exact answer for a simple test case.
+
+Designing a harness that prevents Claude from gaming our reviews
+
+After benchmarking and verification, we ran additional code review to make sure the physics checked out and that the AI wasn’t simply gaming the code to pass the tests—a worry that turned out to be justified. About two weeks in, one of our validations had every check passing while one of its numbers was 12% off. Three different solution methods agreed with each other, but after inspecting it, we realized this was because they shared the same mistake.
+
+Later, as the code grew beyond electromagnetism, Josh Benabou had Claude build a system to reduce gaming that locks each test before the code it tests is written. Then he had another Claude attack that system to deliberately search for weak spots. It took several rounds of attack and repair before the reviewer signed off that the test and its rubric were robust. Toward the end of code development, we spent most of the agent and human time in developing such harnesses.
+
+We also planted bugs in the code on purpose to check whether the tests would notice. Our inspiration here came from axion experiments themselves. The ADMX experiment is famous for “salting” their data—secretly injecting fake signals to see if they’re caught by the analysis. The science team thinks they made a discovery and only toward the end of the process does the validation team release the news that, in fact, they did not find dark matter but simply validated the pipeline. In one such review, the adversarial network we put in place caught 71 out of 72 of our planted bugs, which then led to further iteration. To be clear, a human writing this much code would surely have made mistakes, too. And without AI, such a robust adversarial review would have been impossible for a research team of three.
+
+Price comparison
+
+None of this was cheap, and admittedly, the dollar equivalent of this much AI usage is more than a COMSOL license. Between the three of us, we had access to multiple Claude Max (now Ultra) personal accounts and academic Team plan accounts. We burned through the weekly allocations of these accounts quickly. Within three days, I ran through my own tokens, and I handed the code development to the Joshes. In the final week, we received tokens from the Anthropic AI for Science program, and we spent $10,000 worth of tokens finishing around half of the code. In total, I would guess we spent tens of billions of tokens developing this code. The compute spent running all of these tests was also nontrivial. I estimate we spent around 100,000 CPU-hours in total on Berkeley supercomputers to run all of these verification tests. Such a project, before AI, would have taken years and a full team, whose salaries alone would have cost many times what we spent on AI.
+
+As we worked with Claude, our own jobs changed. Before, we spent the majority of our time debugging COMSOL runs and trying to code up our own analyses of the output. Once Claude was writing the code, we narrowed our focus to what to build, chose the published results the code had to reproduce, and judged whether the physics made sense.
+
+Moving on to experiment design
+
+Within a few weeks, we could finally ask our question: what is the most cost-effective and robust experiment that could detect string theory axions in the laboratory? One of the most enabling features we developed with Claude was that we could call the code from within Python, which allowed us to run optimization algorithms. We used axionMultiPhysics to optimize the layout of the detector, finding an optimum at roughly half the cost of the leading design in the literature. (A factor of two is a big difference when the costs are tens to hundreds of millions of dollars!) Perhaps the biggest physics surprise was the magnet. That design calls for a 16-tesla magnetic field. Our optimum is far below that. One of our designs uses a 6-tesla magnet wound from niobium-titanium, the most common superconducting wire.
+
+Today, axionMultiPhysics consists of over 130,000 lines of C++ core code, 37,000 lines of Python code, nearly 100,000 lines of code for benchmark and validation scripts, and around 100,000 lines of documentation, all written by Claude and verified through multiple rounds of adversarial review and validations. The MCP interface allows us to interact naturally with the code through Claude. We can compute forces and mechanics, heat transport, and electromagnetism including circuits. I’ve already shared the code with a quantum computing colleague, Loren Alegria at Lawrence Livermore National Laboratory, and he has adopted it for his work on circuit designs. We’re sharing the code for others to try.
+
+Proving hidden dualities
+
+While we were busily developing axionMultiPhysics, Claude also helped on the theory side. Calculating a detector’s sensitivity usually requires the numerical simulations I described above. Fortunately, in some cases, it’s possible to demonstrate an equivalency between a complex detector design and a much simpler geometry, where the math simplifies enough that calculations can be done with pencil and paper.
+
+As I was working through the calculations the old-fashioned way, I noticed that two different detector shapes were giving identical results. In one, called the toroid, the magnet’s field is confined inside a donut and the axion signal appears in the donut hole. In the other, called the core, it is the reverse: the magnet’s field runs through the hole and the signal appears inside the donut. For the same stored magnetic energy, and so the same cost, the two were equally sensitive, at least for idealized detectors. I started to suspect that this would hold for detectors of any proportions, tall or not.
+
+I spent a few hours trying to come up with an argument proving this duality, but I couldn’t find one that worked for detectors of any proportions. I prompted Claude Fable 5.1 and gave it all my work in progress. After a few rounds of adversarial review, it came back with a proof about an hour later. It was elegant, but it involved abstract mathematical steps that I hadn’t thought to try. Once I saw the proof written down, though, I was able to quickly verify it myself. That proof is now a central result in the theory paper we wrote on these detectors.
+
+I’ve found that Claude excels at well-defined tasks like this, where the question is well posed and the answer requires either a large amount of coding, simulations, and analyses or deep reasoning with well-established ingredients. (For less well-posed tasks, the models still have room for improvement, as I’ll explain later.)
+
+Claude and CAL
+
+So far, I have described using the code to design CAL, a detector that does not exist yet. But we’re also using it on CAL-Pathfinder, which does: thanks to the hard work of Chiara and her team, it is already partially built at Berkeley.
+
+Most recently, we have been using it to compute the locations of cancellation coils. Pathfinder has a 9-tesla magnet, which is really strong, stronger than anything you would encounter in an MRI at the hospital. Some of that field leaks out to where the SQUID (the sensor that reads out our signal) sits. The SQUID doesn’t work in a strong magnetic field, so we cancel the field at its location using extra metal coils that make their own magnetic fields. Figuring out where these cancellation coils should be is the last big piece of our design.
+
+Before we used our code and Claude, the initial simulations of this had missed subtleties that could have had dramatic and unfortunate implications if not caught. For example, they did not account for the fact that the SQUID’s housing can have sharp edges, which change the magnetic field around it. Claude spotted this, and our axionMultiPhysics runs have become our standard way of designing this part of the experiment.
+
+To my knowledge, CAL-Pathfinder will be the first axion experiment to incorporate an AI-generated design as real hardware, and the test comes in early 2027, when it first runs. Once Pathfinder is running, Claude will go from design assistant to data analyst and debugger. In the meantime, Claude is busy optimizing the designs for the next generation of experiments, which will be far larger than Pathfinder and could discover axions from string theory.
+
+Claude joins the collaboration
+
+Today, we are trying to integrate Claude in every level of the CAL experiment. We recently implemented Claude Tag so that we can collectively develop the code in our shared Slack channels. This is convenient because everyone can see what is going on and shout out if something is off. Experimentalists who know the real-world constraints can chime in and answer or ask questions, with Claude logging these answers to our GitHub and incorporating them into our model of the detector. For example, Claude was not originally looking at the forces on its cancellation coils. These forces can be extreme, large enough that they would rip the coils off their attachments and throw them across the room. Dr. Salemi noted that it needed to account for these. It dutifully did, and now it all works. There are a ton of such considerations: where wires can come in and out, thermal limits, what the machine shop can make. Only the experimentalists in the lab know them, so there was a lot of back and forth.
+
+It’s easy to get carried away
+
+A few weeks back, I joined a few friends for a sailing race from Berkeley to Point Bonita Lighthouse and back, and the night before I had Claude build me an app to calculate our optimal course. It told us to cross the Bay, straight across an incoming tide, and we finished over 30 minutes behind boats that had been only a minute ahead of us. It turned out Claude had hard-coded a feature that I had never asked for and that it didn’t disclose: it locked in the course as soon as the app started, so by the time we followed it, its advice was an hour out of date.
+
+Sometimes you give Claude a prompt that doesn’t specify everything needed to solve the problem, so Claude invents the values it needs. Ideally it tells you, or better, asks how you want to proceed. But sometimes it doesn’t.
+
+The same thing happened when I asked Claude to optimize the layout of the axion detector. I asked the agents to find the layout that would do the job at the lowest cost, and I wanted the ideal case first—just the detector itself, with no support structure holding it up. The agents had other ideas. On their first pass, they priced in a steel support structure weighing tens of tons, and they assumed, for reasons I still don’t understand, a 12-meter ceiling. I had asked for neither, and the ceiling alone ruled out one type of detector before the comparison even began. They also set minimum gaps between detector components so that the parts wouldn’t touch. That sounds harmless. But the optimizer shrank every gap to the smallest value it was allowed, so those arbitrary minima became part of its answer. When we later widened just one of them to a realistic size, the cost of that design rose by millions of dollars and changed the order of which design came out ahead.
+
+The problem isn’t that Claude made these choices: the problem is that it didn’t tell me. After multiple rounds of agentic review and different Claude sessions, the origin of these choices was lost, and Claude assumed I had specified them in my original request. It took a full week, holding Claude’s hand, to finally undo all of its assumptions and arrive at the right answer.
+
+Sharing axionMultiPhysics turned up another example of this. When Dr. Alegria first ran the code at Livermore, it, charmingly, kept looking for Berkeley computers, like E.T. trying to phone home. Somewhere along the way Claude had assumed it would only ever run where we built it, despite us telling it this would be an open-source code package for the community.
+
+Today, I’ve gotten better at anticipating where I need to pay extra attention. Before I trust an important result, I now ask Claude to run one more adversarial review, with an agent whose only job is to look for assumptions that Claude made but I did not ask for. And I try not to get carried away by one-shot answers. A few months ago, I asked Claude to search the full LIGO data set of gravitational waves from black hole collisions for signs of axions. My one-shot attempt was not even close. Three days of iteration with Claude gave a sensible-looking result, and my graduate student Orion Ning then spent three months reproducing it without AI. His answer was nearly identical, and that work came out in this paper. On its own, Claude was wrong. Together, we got much closer, but I only knew that because someone checked.
+
+The future of science
+
+Unlike much of mathematics, science cannot be settled by a proof that a computer can check. Even in the age of AI, science still requires, and will always require, making a prediction about nature and testing it in the laboratory. There’s no shortcutting this step. To paraphrase Feynman, it doesn’t matter how beautiful your theory is; if it disagrees with experiment, it’s wrong.
+
+I find myself increasingly worried that the people who decide what to fund will wait for AI to make experiments cheap, and the experiments we so desperately need in order to make actual progress across science won’t get built, or that those people will redirect funding from scientific research to AI, thinking that this is the best way of making fundamental breakthroughs. I’m already feeling this in my own field, where research budgets were strained to begin with. This could slow science down, leaving us with a wealth of ideas but no data to tell which is right—a grim prospect when the leaders of the AI industry themselves have said that data, not ideas, is the bottleneck in physics.
+
+Experiments often entail costs that AI can trim but can’t completely remove. CAL is a good example of this. For a given quality of sensors, physics fixes a combination of how much energy the magnet stores and how big the detector is. Make the detector smaller and the magnet has to store more energy. We can prove that no design gets around that. So although Claude helped us find the cheapest point of that tradeoff, it couldn’t find a way to do without the magnet.
+
+Here’s what that means in dollars. A smaller experiment with a real chance of finding axions could be built for as little as $20 million. The detector that would discover or rule out these axions from string theory would cost about $50 million if our sensors reach their projected performance, and around $200 million with sensors that have already been demonstrated. I think that’s a small price to pay to settle whether these axions from extra dimensions make up most of the matter in our universe.
+
+Experiments will always cost money, always have a chance of failure, and always require buy-in from society at large. Still, AI can help in a powerful way, as we have learned through our efforts to design CAL. Claude cut its cost roughly in half, and it’s catching problems, like noise leaking into the detector, before anything is built. In fact, I would say that because of AI, now is the time to be building experiments like CAL. Claude will not discover dark matter. But it may well help design and run the experiment that does.
+
+### [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026)
+2026-12-22 · Anthropic Frontier Red Team
+Evidence: first-party · single source · full text
+
+> In their pre-launch review of 97 critical- and high-severity vulnerabilities found by the scanner, 88% met the bar for our CVD process
+
+Milad Nasr, Sam Barani, Punit Shah, Nicholas Carlini
+
+In October, we released OSS Scanner, a free, opt-in tool that uses our most capable models to find vulnerabilities in open-source projects and suggest patches. Since then, 594 projects have enrolled, and their maintainers have patched 21,337 scanner-reported issues.
+
+Claude Mythos Preview showed that models can now find and exploit complex chains of vulnerabilities. We’ve since seen models improve at writing high-quality patches, too. Through projects like the Cyber Verification Program and OSS Scanner, we give defenders access to these capabilities so they can patch flaws before attackers exploit them.
+
+In this post, we share early results from OSS Scanner, including patch rates, the accuracy of our findings, and patch quality. We also preview what’s next and introduce new features, including reporting through GitHub Security Advisories and alerts about risks in dependencies.
+
+Patch rates
+
+With the release of Claude Mythos Preview in April, we scaled up our efforts to find and disclose vulnerabilities in open-source software.1 By late May, we had found tens of thousands of potential security flaws, but discovery outpaced disclosure.
+
+Verification slowed down reporting. To ensure that reports were high-quality and actionable, we contracted several vulnerability research firms to manually validate findings before disclosure as part of our Coordinated Vulnerability Disclosure (CVD) program. Between April and early October, we shared 1,338 manually validated vulnerabilities, most of which we rated high or critical, and maintainers patched at least 496 (about 37%).2
+
+Over those six months, our scanning workflow improved at finding serious vulnerabilities, and Claude improved at writing clear, actionable reports for maintainers. Some maintainers began to ask for our findings before they were validated so they could act on them sooner, and by early October, we had sent 3,214 unverified reports. We used what we learned to build OSS Scanner, a self-service, opt-in tool that sends batched vulnerability reports to open-source maintainers.
+
+Within two weeks of the scanner’s first reports on October 15, maintainers patched as many high- and critical-severity vulnerabilities as they had in the preceding six months of our manual reporting. As of December 15, OSS Scanner had sent 85,077 reports. Maintainers had patched 25% of all reported issues; of the 12,253 reports (14%) we rated high or critical severity, they’d patched 4,378 (36%).
+
+Across OSS Scanner and CVD, the cumulative patch rate for high- and critical-severity vulnerabilities has fluctuated. Before OSS Scanner, Anthropic researchers worked directly with maintainers and validated reports by hand. Manual review meant we reported fewer issues and prioritized the most severe, and the patch rate ranged from 28% to 35%. After OSS Scanner launched, the rate briefly dropped with the influx of new reports, then rebounded and improved, even as report volume grew. It’s now 35%—similar to the rate before launch, but for a much larger set of reports. However, the growing patch rate may reflect self-selection, because maintainers who opt in to reports are more likely to act on them.
+
+Before we launched OSS Scanner, few maintainers had the capacity to vet lower-risk findings. Now that OSS Scanner can send automated reports and accompanying patches, maintainers can fix more of the issues we rate low and medium severity.
+
+To track whether maintainers can keep pace with reports, we also measure time to fix. Across all patches so far, the median time to fix was 6.6 days overall and 4.7 for high- and critical-severity findings; both have held steady even as report volume has grown. But speed varies considerably by project: some maintainers consistently fix vulnerabilities within hours, whereas others take weeks. Regardless of pace, maintainers prioritize critical vulnerabilities, as measured by the order in which they merge fixes.
+
+Scan thoroughness
+
+We’ve updated OSS Scanner since launch, and it now finds nearly twice as many vulnerabilities when tested against the same collection of codebases. The original version returned 369 findings; that count rose to 584 with November’s version (up 58%) and 734 with December’s (up another 26%). Results can vary by about 11% between runs of the same version against the same code, and we’re working on making scans more consistent. We attribute the increase in findings to newer, more capable models and better prompting informed by maintainer feedback.
+
+False positives and severity rating accuracy
+
+To help prioritize fixes, OSS Scanner rates the severity of each finding, using the threat model maintainers provide when they enroll their project. Even with the threat model, rating severity is a judgment call, and the scanner sometimes overrates or underrates findings. During triage, maintainers check whether we’ve flagged a real vulnerability and assign their own severity rating.
+
+To check report accuracy, we asked the external experts who vet our CVD findings to review samples from OSS Scanner. In their pre-launch review of 97 critical- and high-severity vulnerabilities found by the scanner, 88% met the bar for our CVD process.3 In early December, they reviewed more recent findings. This time, they judged that 99 out of 100 critical- and high-severity findings met our CVD bar; the one exception was a real vulnerability that didn’t qualify because it had already been publicly reported. They also analyzed lower-severity findings, with 46 of the 49 rated medium (94%) and 39 of the 51 rated low (76%) meeting the CVD bar. The remaining findings were mostly ordinary bugs, hardening suggestions, or issues with too little security impact to count as vulnerabilities.
+
+To evaluate OSS Scanner’s severity ratings, we compared them against those assigned by the same external reviewers. The ratings matched for 78% of the 186 confirmed findings. When they differed, the scanner overrated and underrated findings equally often, and the rating was one level off in almost all cases (38 of 40). Reviewers could see the scanner’s ratings, which may have influenced their own, and maintainers sometimes disagreed with the reviewers’ ratings. This comparison offers a rough measure of accuracy, and severity rating accuracy comes up consistently in maintainer feedback. We’re continuing to improve our method for assigning and evaluating ratings.
+
+We also analyzed whether our ratings hold up for specific vulnerability classes. While maintainers are generally the best judges of severity, highly capable models can devise more sophisticated exploits, and may thus better assess risk that maintainers might underrate. For example, we find language models to be more persistent than humans when it comes to developing tedious exploits, like race conditions.
+
+When we reported a race condition in OpenBSD’s fork, a number of expert vulnerability researchers told us they believed it was unexploitable. That was a reasonable view, because the window for the race never opens under ordinary conditions. But after 48 hours of work, Claude Mythos Preview turned the vulnerability into a working privilege escalation exploit, granting root access on a default install. By forcing fork to sleep inside the race window, the exploit succeeded in 1 in 5 attempts. For exploits based on race conditions, we now prompt OSS Scanner to generate better evidence and a clear description of exploit reliability to help maintainers assess severity.
+
+Given that 99% of the scanner’s high- and critical-severity findings matched our CVD bar and human reviewers agreed with most of the scanner’s ratings, we expect models could soon manage triage.
+
+Patch quality
+
+For every finding, we prompt Claude to write several different fixes. A second agent vets whether each addresses the issue and preserves functionality, and we send maintainers up to three that pass. If the second agent rejects them all, we share the attempts as a starting point and explain why they were rejected.
+
+Of the 85,077 OSS Scanner reports sent so far, 71,199 (84%) came with at least one Claude-vetted patch. Another 12,213 (14%) included only rejected patches, and 1,665 (2%) had no patch because Claude couldn’t generate one even after significant effort. Across reports sent, issues that contained a patch have been about 40% more likely to be fixed within two weeks than those in the same packet without one, though this may select for easier-to-patch vulnerabilities.
+
+To assess patch quality, we track a number of metrics that indicate whether maintainers accepted our patches and whether patches addressed the underlying issue.
+
+First, we track how significantly maintainers modify our fixes. Among those merged so far, maintainers merged a patch as is 17% of the time. In 49% of cases, they made slight modifications (e.g., updating documentation or renaming variables). In the remaining 34%, they overhauled our patch or wrote their own. Overall, maintainers have told us that they prefer to receive a patch even if they don’t use it, because it helps identify the root cause.
+
+Second, we track whether our patches are reverted. We ask Claude to monitor enrolled repositories, analyze code changes, and compare them to the patches we provided. We’ve found that Claude-written patches are less likely to be reverted. Of those merged unchanged, only 0.2% were rolled back or otherwise corrected within 14 days, compared to 2.3% of maintainer-written patches and 3.2% of modified patches. However, maintainer-written patches are typically more complex, adding a median of 45 lines, compared with 27 for those written by Claude. If we control for the size and complexity of a patch, we still see statistically significantly fewer reverts on Claude-written patches (0.5%) than maintainer-written ones (2.3%).
+
+Finally, we track whether patches fully address the vulnerability or introduce any new issues. We found that 85% of Claude-written patches addressed the issue without introducing a new one, compared to 62% of those written by maintainers. And although both Claude- and maintainer-written code is error-prone, maintainers’ patches were about four times as likely as Claude’s to introduce new issues (22% vs. 5%), and twice as likely to be incomplete (22% vs. 10%); some fixes both introduced bugs and were incomplete. This could have been because maintainer-written patches addressed more complex issues, but we found that 82% of introduced bugs and 64% of the incomplete fixes in maintainer patches could have been avoided with the unedited Claude-written patches.
+
+These results may have confounding factors. For example, maintainers may be more likely to write their own fixes for trickier bugs, which would be more error-prone regardless of author.
+
+Claude can’t fully automate patching yet, but it gives maintainers a useful starting point.
+
+Costs
+
+Over the past two months, we’ve sent 827 packets of reports via OSS Scanner. On average, packets contained 103 bugs and cost an estimated $8,200 in API usage; 95% included between two and 308 bugs and cost between $190 and $22,000. In total, we estimate OSS Scanner has cost $8.7 million in API usage, which we’ve covered through our Defender Advantage Fund, and tens of thousands of dollars in server costs.4 Averaged across the 85,077 reports, this works out to $79 per report, or $550 if we only count high- or critical-severity findings.
+
+OSS Scanner has not yet been optimized for cost. Each vulnerability goes through more than a dozen stages, including validating the finding, generating and validating the patch, rewriting the report, removing duplicates, and standardizing severity ratings. We expect it’s possible to reduce the cost of discovery, allowing us to repurpose resources to scan more projects and to run more frequent, comprehensive scans. We’ll report on our efforts so maintainers can build on our results and more economically scan and patch projects themselves.
+
+Maintainer feedback
+
+Since launch, we’ve heard from many maintainers by email and on GitHub. Across comments on about 1,600 advisories in 76 projects, maintainers reported that 3.5% of findings weren’t bugs. Fewer than 5% of the reports they commented on drew a complaint. Some of the feedback we’ve received:
+
+“Across roughly 120 reports, I did not find a single hallucinated vulnerability. Most were real security concerns, and around 10% met our bar for a CVE. The rest came down to project scope, not quality.” —Ulises Gascón, Express TC and Lodash TSC member
+
+“I’ve since received dozens of findings that—while not all as severe as indicated, nor all necessarily a vulnerability—were 100% valid findings, which is shockingly high for any LLM, even the most advanced ones.” —Jordan Harband, nvm
+
+“Once we’ve ingested the latest report from OSS Scanner, most other security issues reported to us end up being duplicates of something already found by OSS Scanner.” —Stéphane Graber, Incus
+
+“Having the POC and proposed fix included in the submission was very helpful to give us a running start.” —Andreas Dilger, Lustre
+
+Across all threads, the most common complaint was that some severity ratings were higher than the project’s threat model supported. Some maintainers also found our reports too long, or the first batch too large for a small team of volunteers to handle.
+
+What’s new in OSS Scanner
+
+Based on maintainer feedback and our own analysis, we’re introducing several features:
+
+Reports through GitHub Security Advisories: Projects on GitHub can now opt in to receiving findings as individual private security advisories. These reports include the same full writeup, reproducer, and suggested patch as comments. Many maintainers prefer to handle security reports this way, especially in early development.
+
+Dependency risk notifications: We’re starting to notify enrolled projects about major security issues in their dependencies. For example, we recently notified projects about a major CVE and suggested fixes. These notifications are ad hoc today, but we aim to broaden and formalize them.
+
+Custom report and patch guidelines: Maintainers can now specify two optional files: report guidelines (e.g., layout, length, and tone) and patch guidelines (e.g., how narrow a fix should be and which tests to add). For example, teams can now request short, legible reports for maintainers, and detailed versions for their coding agents. Security guidance, such as how to rate severity, should still be documented in the optional threat model field.
+
+Severity cutoffs: Projects can now set a minimum severity for reports, helping those who find lower-severity findings noisy. Per the analysis shared in this post, findings we rate as low severity are more likely to be ordinary bugs or hardening suggestions.
+
+No-finding notifications: We now notify maintainers when a scan returns no findings. This doesn’t mean a project is free of vulnerabilities; later scans or newer models may still find some.
+
+To enable GitHub Security Advisory reports, severity cutoffs, and report and patch guidelines, please update your project’s project.yaml file via a pull request to our public repository. You can learn more about these features on the OSS Scanner website.
+
+To keep the volume of reports manageable, we may pause a project’s scans until most of the issues we’ve sent have been addressed. We’ll notify projects before pausing scans, and maintainers can ask us to resume scans whenever they’re ready.
+
+Conclusion
+
+Automating cyberdefense and enlisting language models can help defenders stay ahead of attackers using increasingly sophisticated detection and exploitation tools. Models can shorten the window of exposure, but only if model-written reports are actionable, produce correct and mergeable patches, and are trusted by maintainers. For the projects that opt in, our goal is for OSS Scanner to become a helpful, security-focused contributor and help keep open-source projects and their users secure.
+
+We’re at the midpoint of automating the find-and-fix loop. OSS Scanner can handle detection and most of triage; we’re still refining severity ratings, and patching regularly requires human intervention, particularly for open-source codebases designed to be read, maintained, and improved by humans. Even so, the scanner has helped maintainers patch more vulnerabilities in days than our CVD program did in months.
+
+We built OSS Scanner to support maintainers in keeping open-source software secure for everyone. If you maintain an open-source project, please sign up and share your feedback.
+
 ### [Moving up the gradient of autonomy: An update to the Sophos AI Threats Taxonomy](https://www.sophos.com/en-us/blog/moving-up-the-gradient-of-autonomy-an-update-to-the-sophos-ai-threats-taxonomy)
 2026-12-22 · Sophos Blogs · Sophos
 Evidence: first-party · single source · full text
@@ -8090,258 +8342,6 @@ Open-weight models can offer threat actors greater opportunities to modify or re
 Attack characteristics. The industry is seeing multiple targets attacked in parallel; fast progression from initial access to lateral movement; high-volume trial-and-error exploitation; and actions that make sense to an agent, but which may not occur to a human operator
 
 In 2027, we expect attacks like those described here to increase in volume, as more operators adopt AOFs and campaigns grow in scale. Defenders who can spot these patterns now will likely be better prepared to protect their estates in 2027.
-
-### [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026)
-2026-12-22 · Anthropic Frontier Red Team
-Evidence: first-party · single source · full text
-
-> In their pre-launch review of 97 critical- and high-severity vulnerabilities found by the scanner, 88% met the bar for our CVD process
-
-Milad Nasr, Sam Barani, Punit Shah, Nicholas Carlini
-
-In October, we released OSS Scanner, a free, opt-in tool that uses our most capable models to find vulnerabilities in open-source projects and suggest patches. Since then, 594 projects have enrolled, and their maintainers have patched 21,337 scanner-reported issues.
-
-Claude Mythos Preview showed that models can now find and exploit complex chains of vulnerabilities. We’ve since seen models improve at writing high-quality patches, too. Through projects like the Cyber Verification Program and OSS Scanner, we give defenders access to these capabilities so they can patch flaws before attackers exploit them.
-
-In this post, we share early results from OSS Scanner, including patch rates, the accuracy of our findings, and patch quality. We also preview what’s next and introduce new features, including reporting through GitHub Security Advisories and alerts about risks in dependencies.
-
-Patch rates
-
-With the release of Claude Mythos Preview in April, we scaled up our efforts to find and disclose vulnerabilities in open-source software.1 By late May, we had found tens of thousands of potential security flaws, but discovery outpaced disclosure.
-
-Verification slowed down reporting. To ensure that reports were high-quality and actionable, we contracted several vulnerability research firms to manually validate findings before disclosure as part of our Coordinated Vulnerability Disclosure (CVD) program. Between April and early October, we shared 1,338 manually validated vulnerabilities, most of which we rated high or critical, and maintainers patched at least 496 (about 37%).2
-
-Over those six months, our scanning workflow improved at finding serious vulnerabilities, and Claude improved at writing clear, actionable reports for maintainers. Some maintainers began to ask for our findings before they were validated so they could act on them sooner, and by early October, we had sent 3,214 unverified reports. We used what we learned to build OSS Scanner, a self-service, opt-in tool that sends batched vulnerability reports to open-source maintainers.
-
-Within two weeks of the scanner’s first reports on October 15, maintainers patched as many high- and critical-severity vulnerabilities as they had in the preceding six months of our manual reporting. As of December 15, OSS Scanner had sent 85,077 reports. Maintainers had patched 25% of all reported issues; of the 12,253 reports (14%) we rated high or critical severity, they’d patched 4,378 (36%).
-
-Across OSS Scanner and CVD, the cumulative patch rate for high- and critical-severity vulnerabilities has fluctuated. Before OSS Scanner, Anthropic researchers worked directly with maintainers and validated reports by hand. Manual review meant we reported fewer issues and prioritized the most severe, and the patch rate ranged from 28% to 35%. After OSS Scanner launched, the rate briefly dropped with the influx of new reports, then rebounded and improved, even as report volume grew. It’s now 35%—similar to the rate before launch, but for a much larger set of reports. However, the growing patch rate may reflect self-selection, because maintainers who opt in to reports are more likely to act on them.
-
-Before we launched OSS Scanner, few maintainers had the capacity to vet lower-risk findings. Now that OSS Scanner can send automated reports and accompanying patches, maintainers can fix more of the issues we rate low and medium severity.
-
-To track whether maintainers can keep pace with reports, we also measure time to fix. Across all patches so far, the median time to fix was 6.6 days overall and 4.7 for high- and critical-severity findings; both have held steady even as report volume has grown. But speed varies considerably by project: some maintainers consistently fix vulnerabilities within hours, whereas others take weeks. Regardless of pace, maintainers prioritize critical vulnerabilities, as measured by the order in which they merge fixes.
-
-Scan thoroughness
-
-We’ve updated OSS Scanner since launch, and it now finds nearly twice as many vulnerabilities when tested against the same collection of codebases. The original version returned 369 findings; that count rose to 584 with November’s version (up 58%) and 734 with December’s (up another 26%). Results can vary by about 11% between runs of the same version against the same code, and we’re working on making scans more consistent. We attribute the increase in findings to newer, more capable models and better prompting informed by maintainer feedback.
-
-False positives and severity rating accuracy
-
-To help prioritize fixes, OSS Scanner rates the severity of each finding, using the threat model maintainers provide when they enroll their project. Even with the threat model, rating severity is a judgment call, and the scanner sometimes overrates or underrates findings. During triage, maintainers check whether we’ve flagged a real vulnerability and assign their own severity rating.
-
-To check report accuracy, we asked the external experts who vet our CVD findings to review samples from OSS Scanner. In their pre-launch review of 97 critical- and high-severity vulnerabilities found by the scanner, 88% met the bar for our CVD process.3 In early December, they reviewed more recent findings. This time, they judged that 99 out of 100 critical- and high-severity findings met our CVD bar; the one exception was a real vulnerability that didn’t qualify because it had already been publicly reported. They also analyzed lower-severity findings, with 46 of the 49 rated medium (94%) and 39 of the 51 rated low (76%) meeting the CVD bar. The remaining findings were mostly ordinary bugs, hardening suggestions, or issues with too little security impact to count as vulnerabilities.
-
-To evaluate OSS Scanner’s severity ratings, we compared them against those assigned by the same external reviewers. The ratings matched for 78% of the 186 confirmed findings. When they differed, the scanner overrated and underrated findings equally often, and the rating was one level off in almost all cases (38 of 40). Reviewers could see the scanner’s ratings, which may have influenced their own, and maintainers sometimes disagreed with the reviewers’ ratings. This comparison offers a rough measure of accuracy, and severity rating accuracy comes up consistently in maintainer feedback. We’re continuing to improve our method for assigning and evaluating ratings.
-
-We also analyzed whether our ratings hold up for specific vulnerability classes. While maintainers are generally the best judges of severity, highly capable models can devise more sophisticated exploits, and may thus better assess risk that maintainers might underrate. For example, we find language models to be more persistent than humans when it comes to developing tedious exploits, like race conditions.
-
-When we reported a race condition in OpenBSD’s fork, a number of expert vulnerability researchers told us they believed it was unexploitable. That was a reasonable view, because the window for the race never opens under ordinary conditions. But after 48 hours of work, Claude Mythos Preview turned the vulnerability into a working privilege escalation exploit, granting root access on a default install. By forcing fork to sleep inside the race window, the exploit succeeded in 1 in 5 attempts. For exploits based on race conditions, we now prompt OSS Scanner to generate better evidence and a clear description of exploit reliability to help maintainers assess severity.
-
-Given that 99% of the scanner’s high- and critical-severity findings matched our CVD bar and human reviewers agreed with most of the scanner’s ratings, we expect models could soon manage triage.
-
-Patch quality
-
-For every finding, we prompt Claude to write several different fixes. A second agent vets whether each addresses the issue and preserves functionality, and we send maintainers up to three that pass. If the second agent rejects them all, we share the attempts as a starting point and explain why they were rejected.
-
-Of the 85,077 OSS Scanner reports sent so far, 71,199 (84%) came with at least one Claude-vetted patch. Another 12,213 (14%) included only rejected patches, and 1,665 (2%) had no patch because Claude couldn’t generate one even after significant effort. Across reports sent, issues that contained a patch have been about 40% more likely to be fixed within two weeks than those in the same packet without one, though this may select for easier-to-patch vulnerabilities.
-
-To assess patch quality, we track a number of metrics that indicate whether maintainers accepted our patches and whether patches addressed the underlying issue.
-
-First, we track how significantly maintainers modify our fixes. Among those merged so far, maintainers merged a patch as is 17% of the time. In 49% of cases, they made slight modifications (e.g., updating documentation or renaming variables). In the remaining 34%, they overhauled our patch or wrote their own. Overall, maintainers have told us that they prefer to receive a patch even if they don’t use it, because it helps identify the root cause.
-
-Second, we track whether our patches are reverted. We ask Claude to monitor enrolled repositories, analyze code changes, and compare them to the patches we provided. We’ve found that Claude-written patches are less likely to be reverted. Of those merged unchanged, only 0.2% were rolled back or otherwise corrected within 14 days, compared to 2.3% of maintainer-written patches and 3.2% of modified patches. However, maintainer-written patches are typically more complex, adding a median of 45 lines, compared with 27 for those written by Claude. If we control for the size and complexity of a patch, we still see statistically significantly fewer reverts on Claude-written patches (0.5%) than maintainer-written ones (2.3%).
-
-Finally, we track whether patches fully address the vulnerability or introduce any new issues. We found that 85% of Claude-written patches addressed the issue without introducing a new one, compared to 62% of those written by maintainers. And although both Claude- and maintainer-written code is error-prone, maintainers’ patches were about four times as likely as Claude’s to introduce new issues (22% vs. 5%), and twice as likely to be incomplete (22% vs. 10%); some fixes both introduced bugs and were incomplete. This could have been because maintainer-written patches addressed more complex issues, but we found that 82% of introduced bugs and 64% of the incomplete fixes in maintainer patches could have been avoided with the unedited Claude-written patches.
-
-These results may have confounding factors. For example, maintainers may be more likely to write their own fixes for trickier bugs, which would be more error-prone regardless of author.
-
-Claude can’t fully automate patching yet, but it gives maintainers a useful starting point.
-
-Costs
-
-Over the past two months, we’ve sent 827 packets of reports via OSS Scanner. On average, packets contained 103 bugs and cost an estimated $8,200 in API usage; 95% included between two and 308 bugs and cost between $190 and $22,000. In total, we estimate OSS Scanner has cost $8.7 million in API usage, which we’ve covered through our Defender Advantage Fund, and tens of thousands of dollars in server costs.4 Averaged across the 85,077 reports, this works out to $79 per report, or $550 if we only count high- or critical-severity findings.
-
-OSS Scanner has not yet been optimized for cost. Each vulnerability goes through more than a dozen stages, including validating the finding, generating and validating the patch, rewriting the report, removing duplicates, and standardizing severity ratings. We expect it’s possible to reduce the cost of discovery, allowing us to repurpose resources to scan more projects and to run more frequent, comprehensive scans. We’ll report on our efforts so maintainers can build on our results and more economically scan and patch projects themselves.
-
-Maintainer feedback
-
-Since launch, we’ve heard from many maintainers by email and on GitHub. Across comments on about 1,600 advisories in 76 projects, maintainers reported that 3.5% of findings weren’t bugs. Fewer than 5% of the reports they commented on drew a complaint. Some of the feedback we’ve received:
-
-“Across roughly 120 reports, I did not find a single hallucinated vulnerability. Most were real security concerns, and around 10% met our bar for a CVE. The rest came down to project scope, not quality.” —Ulises Gascón, Express TC and Lodash TSC member
-
-“I’ve since received dozens of findings that—while not all as severe as indicated, nor all necessarily a vulnerability—were 100% valid findings, which is shockingly high for any LLM, even the most advanced ones.” —Jordan Harband, nvm
-
-“Once we’ve ingested the latest report from OSS Scanner, most other security issues reported to us end up being duplicates of something already found by OSS Scanner.” —Stéphane Graber, Incus
-
-“Having the POC and proposed fix included in the submission was very helpful to give us a running start.” —Andreas Dilger, Lustre
-
-Across all threads, the most common complaint was that some severity ratings were higher than the project’s threat model supported. Some maintainers also found our reports too long, or the first batch too large for a small team of volunteers to handle.
-
-What’s new in OSS Scanner
-
-Based on maintainer feedback and our own analysis, we’re introducing several features:
-
-Reports through GitHub Security Advisories: Projects on GitHub can now opt in to receiving findings as individual private security advisories. These reports include the same full writeup, reproducer, and suggested patch as comments. Many maintainers prefer to handle security reports this way, especially in early development.
-
-Dependency risk notifications: We’re starting to notify enrolled projects about major security issues in their dependencies. For example, we recently notified projects about a major CVE and suggested fixes. These notifications are ad hoc today, but we aim to broaden and formalize them.
-
-Custom report and patch guidelines: Maintainers can now specify two optional files: report guidelines (e.g., layout, length, and tone) and patch guidelines (e.g., how narrow a fix should be and which tests to add). For example, teams can now request short, legible reports for maintainers, and detailed versions for their coding agents. Security guidance, such as how to rate severity, should still be documented in the optional threat model field.
-
-Severity cutoffs: Projects can now set a minimum severity for reports, helping those who find lower-severity findings noisy. Per the analysis shared in this post, findings we rate as low severity are more likely to be ordinary bugs or hardening suggestions.
-
-No-finding notifications: We now notify maintainers when a scan returns no findings. This doesn’t mean a project is free of vulnerabilities; later scans or newer models may still find some.
-
-To enable GitHub Security Advisory reports, severity cutoffs, and report and patch guidelines, please update your project’s project.yaml file via a pull request to our public repository. You can learn more about these features on the OSS Scanner website.
-
-To keep the volume of reports manageable, we may pause a project’s scans until most of the issues we’ve sent have been addressed. We’ll notify projects before pausing scans, and maintainers can ask us to resume scans whenever they’re ready.
-
-Conclusion
-
-Automating cyberdefense and enlisting language models can help defenders stay ahead of attackers using increasingly sophisticated detection and exploitation tools. Models can shorten the window of exposure, but only if model-written reports are actionable, produce correct and mergeable patches, and are trusted by maintainers. For the projects that opt in, our goal is for OSS Scanner to become a helpful, security-focused contributor and help keep open-source projects and their users secure.
-
-We’re at the midpoint of automating the find-and-fix loop. OSS Scanner can handle detection and most of triage; we’re still refining severity ratings, and patching regularly requires human intervention, particularly for open-source codebases designed to be read, maintained, and improved by humans. Even so, the scanner has helped maintainers patch more vulnerabilities in days than our CVD program did in months.
-
-We built OSS Scanner to support maintainers in keeping open-source software secure for everyone. If you maintain an open-source project, please sign up and share your feedback.
-
-### [Will Claude discover dark matter? No, but it can help (a lot)](https://www.anthropic.com/research/will-claude-discover-dark-matter)
-2026-12-22 · Anthropic Research · Anthropic
-Evidence: first-party · single source · full text
-
-> When you think of the building blocks of life, dark matter is probably not the first thing that comes to mind, but maybe it should be
-
-Ben Safdi is a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter. Dark matter makes up the majority of matter in our universe, but we have no idea what it is. Safdi’s hunch is that dark matter is made up of axions, extremely light particles that have been predicted but never detected. He received a New Horizons in Physics Prize this year for coming up with new ideas for how we might discover these particles. Below, he shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.
-
-When you think of the building blocks of life, dark matter is probably not the first thing that comes to mind, but maybe it should be. Without dark matter, there would not have been enough gravity to pull together the material that formed galaxies, stars, planets, and eventually us. Dark matter is so crucial to life that some people have invoked the anthropic principle (not to be confused with Anthropic the company) to explain why we have as much as we do: the amount of dark matter could be wildly different in parts of the universe too far away to be observed, but we necessarily live in a patch with the right amount for life. It’s the same explanation for why we find ourselves on a planet, even though most of space is an empty, inhospitable vacuum.
-
-Scientists agree that dark matter must exist, otherwise it’s impossible to explain the missing mass that holds galaxies together, but they don’t know what it is (although there are several compelling theories). Many physicists, myself included, suspect that dark matter is made up of an undiscovered kind of particle—axions.
-
-Running experiments to detect the very light axions I am after (there are heavier axions that can be searched for with other experiments) will be enormously hard. The best approach we know needs a superconducting magnet several meters across, cooled to just above absolute zero. Until now, the cost for such an experiment was on the order of $100 million. This fall, my collaborators and I worked with Claude to design a better and cheaper experiment that could make it about half as expensive.
-
-Claude won’t find dark matter for us, but it is making this work more feasible. It helped us develop a code package, hundreds of thousands of lines of C++ and Python, that replaces the proprietary code for modeling axion detectors. We’ve used it to optimize the detector design in ways that we could not have done previously and to catch problems before anything is built.
-
-We’re making the code public and are continuing to develop it, so that anyone designing an experiment like ours can use it. Meanwhile, my collaborators and I are building a half-meter version of the detector at Berkeley, which will first run in early 2027, and we are working with Claude to design the full-scale experiment. If that experiment finds axions, it will give us a window into extra dimensions of space and the quantum nature of gravity.
-
-Below, I share more about this work and describe the bumps I’ve encountered along the way—like how Claude snuck its own decisions into our builds, lost track of their origin, and eventually treated them as things that I had specified even when I hadn’t.
-
-Axions could explain dark matter
-
-Axions were first proposed in the late 1970s to solve an unrelated puzzle in particle physics, but they also emerge naturally from some of our best attempts at explaining the quantum nature of gravity. Einstein’s theory of gravity and quantum mechanics, our two most successful theories of nature, are—rather inconveniently—at odds with each other, a problem that has been known since Einstein’s time: his theory of gravity describes spacetime as a smooth, definite fabric, whereas quantum mechanics says nothing is definite at very small scales.
-
-String theory is a proposal for how nature works at the smallest scales that reconciles quantum mechanics and gravity. This theory is built on the notion that all forces and matter emerge from vibrating strings. When you think of particles as small but extended strings rather than infinitely small “dots,” it’s easier to describe gravity with quantum mechanics without the math blowing up.
-
-For string theory to hold up, there would need to be extra, minuscule, curled-up dimensions beyond those we’re used to. And just as the photon is the particle of the electromagnetic field in our ordinary dimensions, the axion is the particle of a field wrapped around an extra dimension.
-
-Axions would have been produced just after the Big Bang, when some fields were left wrapped around the extra dimensions predicted by string theory. Ripples in these fields are the axions, and they would still fill space today, invisible but pulled by gravity like ordinary matter. Pretty wild! And what’s even wilder is that we know how to test this theory.
-
-How the CAL experiment looks for axion dark matter
-
-Axions are unusually well suited to experiments. Nearly everything about how they behave depends on a single unknown—their mass—so searching for axions largely comes down to checking one possible mass after another. Axions are also predicted to interact very weakly with electromagnetism. These interactions are tiny, but they can potentially be amplified in the laboratory and detected with our most sensitive technology.
-
-The way we look for axions in the laboratory varies wildly depending on the axion mass, which is unknown. For decades, physicists have focused on microwave cavity experiments (like ADMX), where the axion converts into electromagnetic radiation in a resonant metal box. These work well for heavier axions. But string theory, along with the long-standing idea that the forces of nature merge into a single force at very high energies, points to ultralight axions. To locate those, the box would have to be kilometers in length. In 2016, my collaborators and I, building on previous work, proposed a different way to detect these lighter axions: a donut-shaped magnet paired with a sensitive pickup circuit.
-
-The idea starts by generating a strong magnetic field in the laboratory. We reasoned that if dark matter were made of axions, they should interact with that field to create what physicists call an “effective” electric current. Here, no electrons are flowing, as they would in a wire, but the effect is the same as if a very weak current were running along the magnetic field. And just as a current in a wire produces a magnetic field around it, this effective current produces a second, much fainter magnetic field that we could try to detect. This second magnetic field oscillates at a single frequency, which is set by the mass of the axion.
-
-In other words, axion dark matter hums at a single pitch set by its mass. On its own, that hum is a vibration in another dimension of space, completely imperceptible to us even though it’s right next door. The laboratory magnetic field turns it into a faint radio signal in our world, which we can pick up with what is essentially a very good version of your car radio. This is the detector.
-
-These real-world detectors have three important parts. First, there’s a donut-shaped, superconducting magnet, which makes a strong magnetic field confined to the doughy part of the donut. Second, there’s the superconducting pickup, which is a niobium sheet that surrounds the magnet like the donut glaze. The third part is the radio, which is a tunable circuit connected to the pickup that lets us scan one frequency at a time. This whole system is kept just above absolute zero so that our radio isn’t swamped by static from jiggling electrons: in other words, the donut is frozen.
-
-Detectors designed like this have existed since 2018, when my collaborators at MIT and I ran an experiment called ABRACADABRA-10cm. However, no detectors have been built at the scale needed to detect the axions that string theory predicts (the “10cm” referred to the palm-size detector, a proof of concept).
-
-To detect the axions that string theory predicts, then, we need a much larger experiment—one on the scale of multiple meters. We call this future experiment CAL, for the Cal Axion LC experiment. Cal is Berkeley, and LC is physicist shorthand for a tunable circuit like the one in your radio. CAL is not yet funded, but thanks to Claude, we have a design we’re confident in.
-
-In the meantime, CAL-Pathfinder is our next step toward CAL (DMRadio-50L, now being commissioned at Stanford, is another). CAL-Pathfinder is about half a meter tall and is currently being built at Berkeley under the direction of my experimental colleague Chiara Salemi. It will be thousands of times more sensitive than ABRACADABRA-10cm. Whereas ABRACADABRA-10cm listens to all frequencies at once, CAL-Pathfinder will have a resonator that can be tuned to one frequency at a time, exactly like the dial on a radio. This is the last bit of technology we need to demonstrate before scaling up to CAL. CAL-Pathfinder will explore uncharted territory for dark matter by listening near 120 megahertz, just above the FM radio range (88 to 108 megahertz). But the axions predicted by string theory are at much lower frequencies, around the AM range (about 0.5 to 1.7 megahertz) and below. To reach those, we need CAL.
-
-Designing a detector that large while keeping its cost within reach and making sure it works is the kind of problem we hoped AI could help with, so we’ve been working with Claude both to implement CAL-Pathfinder and to design CAL.
-
-Claude and experimental design
-
-The larger we make these detectors, the more sensitive they will be. An experiment’s sensitivity to axions scales with the stored energy of its magnet—double the stored energy and you roughly double the sensitivity. The more energy a magnet stores, however, the more it costs. The designs the field had been planning would have cost on the order of $100 million. Earlier this year, while wrestling with these figures, Dr. Salemi posed the question: what’s the lowest cost of a detector that would achieve the science we want?
-
-Answering this question was frustrating. To understand how sensitive an axion experiment will be, we have to calculate how axions and electromagnetic fields affect each other over time, which depends on the shape and layout of the detector. For most designs, those equations are too hard to solve by hand, so we had to run numerical simulations. The computer divides the detector and the space around it into a huge number of tiny cells, works out the electric and magnetic fields in each one, and ensures the fields in neighboring cells agree with each other. From these fields, it predicts the signal we would measure. This is called the finite element method, for which the go-to software package is COMSOL Multiphysics, and this is what my two former students (Josh Benabou and Josh Foster) and I were using to try to answer these questions.
-
-At Berkeley, using COMSOL requires either physically going to a computer lab (yes, those still exist) in the chemistry department or accessing the software through a painfully slow VPN. Still, access was not our biggest problem. We needed to scan over many possible detector shapes and layouts to find the optimal configuration. Our plan was to use numerical optimization schemes in Python, but COMSOL does not have an official Python interface and must be run through a graphical user interface (GUI) or a MATLAB interface. With our chemistry license, COMSOL couldn’t run in parallel on our computing cluster, so there wasn’t a practical way to run an optimization algorithm, which requires trying many different detectors and needs a full simulation of each one.
-
-Hoping that Claude could help us write our own simulation code, I opened up Claude Code on our Lawrencium supercomputer at Lawrence Berkeley National Lab early this fall. I asked Claude Opus 5.5 to build a self-contained, open-source finite element code package for modeling axion experiments, with every capability we need to design and optimize a detector. I told it to use the open-source toolkit MFEM for the finite element method, and to write the base code in C++ but give all methods a Python interface. I asked for a Python interface, an interactive GUI, and an AI-native interface using the Model Context Protocol (MCP). The code would be built by agents but also be built for agents, in addition to humans. Finally, I told it to perform multiple adversarial reviews at each stage, and to have agents do literature reviews to find clean test cases with verifiable answers that the code has to pass before any code is committed.
-
-In doing this, Claude never saw COMSOL’s source code, and COMSOL was not installed on the supercomputer where the code was written. Claude wrote the solvers from the physics itself, on top of the open-source MFEM library, and tested them against formulas we could work out by hand and against published results, including detector models from our own papers.
-
-This prompt led to our code axionMultiPhysics. The first version took Claude about half a day: by the end of the first afternoon Claude had a working two-dimensional solver that matched a formula we could work out by hand, and by midnight it had a three-dimensional solver, too.
-
-Adversarial review is key!
-
-It didn’t take long to discover that the code looked much better than it actually was. That first evening I had another Claude, one that had not written the code, build everything from scratch and try to break it. It came back with about 20 failures, the worst being a crucial sign error that even first-year undergrads would rarely make—when given a user-specified magnetic flux through a superconducting loop and asked which current would generate such a flux, the code returned the current flowing in the opposite direction. When iron was added to the problem, not only was the sign off but so was the magnitude, literally by factors of billions. But Claude still happily confirmed to me that the code was verified, even though the magnitudes of physical quantities it was reporting haven’t been seen since the Big Bang. The code passed every existing test, but upon inspection it was clear that the tests left places where these bugs could show up unnoticed.
-
-This set the pattern for the whole project. Only a small fraction of the tokens were spent on writing code. Most went to multiple layers of adversarial review, along with coming up with and implementing tests and benchmarks for each piece of code functionality. These latter steps, while costly, were absolutely critical. I found that the AI-generated code often failed out of the box. Adversarial review would catch many mistakes, just like it would for human-written code. I also made sure that each piece of code was run and verified against a benchmark. These benchmarks were mostly published scientific results. On the second day, for example, part of the calculation of the radio waves leaving the detector came out four times too small. We knew only because that quantity has an exact answer for a simple test case.
-
-Designing a harness that prevents Claude from gaming our reviews
-
-After benchmarking and verification, we ran additional code review to make sure the physics checked out and that the AI wasn’t simply gaming the code to pass the tests—a worry that turned out to be justified. About two weeks in, one of our validations had every check passing while one of its numbers was 12% off. Three different solution methods agreed with each other, but after inspecting it, we realized this was because they shared the same mistake.
-
-Later, as the code grew beyond electromagnetism, Josh Benabou had Claude build a system to reduce gaming that locks each test before the code it tests is written. Then he had another Claude attack that system to deliberately search for weak spots. It took several rounds of attack and repair before the reviewer signed off that the test and its rubric were robust. Toward the end of code development, we spent most of the agent and human time in developing such harnesses.
-
-We also planted bugs in the code on purpose to check whether the tests would notice. Our inspiration here came from axion experiments themselves. The ADMX experiment is famous for “salting” their data—secretly injecting fake signals to see if they’re caught by the analysis. The science team thinks they made a discovery and only toward the end of the process does the validation team release the news that, in fact, they did not find dark matter but simply validated the pipeline. In one such review, the adversarial network we put in place caught 71 out of 72 of our planted bugs, which then led to further iteration. To be clear, a human writing this much code would surely have made mistakes, too. And without AI, such a robust adversarial review would have been impossible for a research team of three.
-
-Price comparison
-
-None of this was cheap, and admittedly, the dollar equivalent of this much AI usage is more than a COMSOL license. Between the three of us, we had access to multiple Claude Max (now Ultra) personal accounts and academic Team plan accounts. We burned through the weekly allocations of these accounts quickly. Within three days, I ran through my own tokens, and I handed the code development to the Joshes. In the final week, we received tokens from the Anthropic AI for Science program, and we spent $10,000 worth of tokens finishing around half of the code. In total, I would guess we spent tens of billions of tokens developing this code. The compute spent running all of these tests was also nontrivial. I estimate we spent around 100,000 CPU-hours in total on Berkeley supercomputers to run all of these verification tests. Such a project, before AI, would have taken years and a full team, whose salaries alone would have cost many times what we spent on AI.
-
-As we worked with Claude, our own jobs changed. Before, we spent the majority of our time debugging COMSOL runs and trying to code up our own analyses of the output. Once Claude was writing the code, we narrowed our focus to what to build, chose the published results the code had to reproduce, and judged whether the physics made sense.
-
-Moving on to experiment design
-
-Within a few weeks, we could finally ask our question: what is the most cost-effective and robust experiment that could detect string theory axions in the laboratory? One of the most enabling features we developed with Claude was that we could call the code from within Python, which allowed us to run optimization algorithms. We used axionMultiPhysics to optimize the layout of the detector, finding an optimum at roughly half the cost of the leading design in the literature. (A factor of two is a big difference when the costs are tens to hundreds of millions of dollars!) Perhaps the biggest physics surprise was the magnet. That design calls for a 16-tesla magnetic field. Our optimum is far below that. One of our designs uses a 6-tesla magnet wound from niobium-titanium, the most common superconducting wire.
-
-Today, axionMultiPhysics consists of over 130,000 lines of C++ core code, 37,000 lines of Python code, nearly 100,000 lines of code for benchmark and validation scripts, and around 100,000 lines of documentation, all written by Claude and verified through multiple rounds of adversarial review and validations. The MCP interface allows us to interact naturally with the code through Claude. We can compute forces and mechanics, heat transport, and electromagnetism including circuits. I’ve already shared the code with a quantum computing colleague, Loren Alegria at Lawrence Livermore National Laboratory, and he has adopted it for his work on circuit designs. We’re sharing the code for others to try.
-
-Proving hidden dualities
-
-While we were busily developing axionMultiPhysics, Claude also helped on the theory side. Calculating a detector’s sensitivity usually requires the numerical simulations I described above. Fortunately, in some cases, it’s possible to demonstrate an equivalency between a complex detector design and a much simpler geometry, where the math simplifies enough that calculations can be done with pencil and paper.
-
-As I was working through the calculations the old-fashioned way, I noticed that two different detector shapes were giving identical results. In one, called the toroid, the magnet’s field is confined inside a donut and the axion signal appears in the donut hole. In the other, called the core, it is the reverse: the magnet’s field runs through the hole and the signal appears inside the donut. For the same stored magnetic energy, and so the same cost, the two were equally sensitive, at least for idealized detectors. I started to suspect that this would hold for detectors of any proportions, tall or not.
-
-I spent a few hours trying to come up with an argument proving this duality, but I couldn’t find one that worked for detectors of any proportions. I prompted Claude Fable 5.1 and gave it all my work in progress. After a few rounds of adversarial review, it came back with a proof about an hour later. It was elegant, but it involved abstract mathematical steps that I hadn’t thought to try. Once I saw the proof written down, though, I was able to quickly verify it myself. That proof is now a central result in the theory paper we wrote on these detectors.
-
-I’ve found that Claude excels at well-defined tasks like this, where the question is well posed and the answer requires either a large amount of coding, simulations, and analyses or deep reasoning with well-established ingredients. (For less well-posed tasks, the models still have room for improvement, as I’ll explain later.)
-
-Claude and CAL
-
-So far, I have described using the code to design CAL, a detector that does not exist yet. But we’re also using it on CAL-Pathfinder, which does: thanks to the hard work of Chiara and her team, it is already partially built at Berkeley.
-
-Most recently, we have been using it to compute the locations of cancellation coils. Pathfinder has a 9-tesla magnet, which is really strong, stronger than anything you would encounter in an MRI at the hospital. Some of that field leaks out to where the SQUID (the sensor that reads out our signal) sits. The SQUID doesn’t work in a strong magnetic field, so we cancel the field at its location using extra metal coils that make their own magnetic fields. Figuring out where these cancellation coils should be is the last big piece of our design.
-
-Before we used our code and Claude, the initial simulations of this had missed subtleties that could have had dramatic and unfortunate implications if not caught. For example, they did not account for the fact that the SQUID’s housing can have sharp edges, which change the magnetic field around it. Claude spotted this, and our axionMultiPhysics runs have become our standard way of designing this part of the experiment.
-
-To my knowledge, CAL-Pathfinder will be the first axion experiment to incorporate an AI-generated design as real hardware, and the test comes in early 2027, when it first runs. Once Pathfinder is running, Claude will go from design assistant to data analyst and debugger. In the meantime, Claude is busy optimizing the designs for the next generation of experiments, which will be far larger than Pathfinder and could discover axions from string theory.
-
-Claude joins the collaboration
-
-Today, we are trying to integrate Claude in every level of the CAL experiment. We recently implemented Claude Tag so that we can collectively develop the code in our shared Slack channels. This is convenient because everyone can see what is going on and shout out if something is off. Experimentalists who know the real-world constraints can chime in and answer or ask questions, with Claude logging these answers to our GitHub and incorporating them into our model of the detector. For example, Claude was not originally looking at the forces on its cancellation coils. These forces can be extreme, large enough that they would rip the coils off their attachments and throw them across the room. Dr. Salemi noted that it needed to account for these. It dutifully did, and now it all works. There are a ton of such considerations: where wires can come in and out, thermal limits, what the machine shop can make. Only the experimentalists in the lab know them, so there was a lot of back and forth.
-
-It’s easy to get carried away
-
-A few weeks back, I joined a few friends for a sailing race from Berkeley to Point Bonita Lighthouse and back, and the night before I had Claude build me an app to calculate our optimal course. It told us to cross the Bay, straight across an incoming tide, and we finished over 30 minutes behind boats that had been only a minute ahead of us. It turned out Claude had hard-coded a feature that I had never asked for and that it didn’t disclose: it locked in the course as soon as the app started, so by the time we followed it, its advice was an hour out of date.
-
-Sometimes you give Claude a prompt that doesn’t specify everything needed to solve the problem, so Claude invents the values it needs. Ideally it tells you, or better, asks how you want to proceed. But sometimes it doesn’t.
-
-The same thing happened when I asked Claude to optimize the layout of the axion detector. I asked the agents to find the layout that would do the job at the lowest cost, and I wanted the ideal case first—just the detector itself, with no support structure holding it up. The agents had other ideas. On their first pass, they priced in a steel support structure weighing tens of tons, and they assumed, for reasons I still don’t understand, a 12-meter ceiling. I had asked for neither, and the ceiling alone ruled out one type of detector before the comparison even began. They also set minimum gaps between detector components so that the parts wouldn’t touch. That sounds harmless. But the optimizer shrank every gap to the smallest value it was allowed, so those arbitrary minima became part of its answer. When we later widened just one of them to a realistic size, the cost of that design rose by millions of dollars and changed the order of which design came out ahead.
-
-The problem isn’t that Claude made these choices: the problem is that it didn’t tell me. After multiple rounds of agentic review and different Claude sessions, the origin of these choices was lost, and Claude assumed I had specified them in my original request. It took a full week, holding Claude’s hand, to finally undo all of its assumptions and arrive at the right answer.
-
-Sharing axionMultiPhysics turned up another example of this. When Dr. Alegria first ran the code at Livermore, it, charmingly, kept looking for Berkeley computers, like E.T. trying to phone home. Somewhere along the way Claude had assumed it would only ever run where we built it, despite us telling it this would be an open-source code package for the community.
-
-Today, I’ve gotten better at anticipating where I need to pay extra attention. Before I trust an important result, I now ask Claude to run one more adversarial review, with an agent whose only job is to look for assumptions that Claude made but I did not ask for. And I try not to get carried away by one-shot answers. A few months ago, I asked Claude to search the full LIGO data set of gravitational waves from black hole collisions for signs of axions. My one-shot attempt was not even close. Three days of iteration with Claude gave a sensible-looking result, and my graduate student Orion Ning then spent three months reproducing it without AI. His answer was nearly identical, and that work came out in this paper. On its own, Claude was wrong. Together, we got much closer, but I only knew that because someone checked.
-
-The future of science
-
-Unlike much of mathematics, science cannot be settled by a proof that a computer can check. Even in the age of AI, science still requires, and will always require, making a prediction about nature and testing it in the laboratory. There’s no shortcutting this step. To paraphrase Feynman, it doesn’t matter how beautiful your theory is; if it disagrees with experiment, it’s wrong.
-
-I find myself increasingly worried that the people who decide what to fund will wait for AI to make experiments cheap, and the experiments we so desperately need in order to make actual progress across science won’t get built, or that those people will redirect funding from scientific research to AI, thinking that this is the best way of making fundamental breakthroughs. I’m already feeling this in my own field, where research budgets were strained to begin with. This could slow science down, leaving us with a wealth of ideas but no data to tell which is right—a grim prospect when the leaders of the AI industry themselves have said that data, not ideas, is the bottleneck in physics.
-
-Experiments often entail costs that AI can trim but can’t completely remove. CAL is a good example of this. For a given quality of sensors, physics fixes a combination of how much energy the magnet stores and how big the detector is. Make the detector smaller and the magnet has to store more energy. We can prove that no design gets around that. So although Claude helped us find the cheapest point of that tradeoff, it couldn’t find a way to do without the magnet.
-
-Here’s what that means in dollars. A smaller experiment with a real chance of finding axions could be built for as little as $20 million. The detector that would discover or rule out these axions from string theory would cost about $50 million if our sensors reach their projected performance, and around $200 million with sensors that have already been demonstrated. I think that’s a small price to pay to settle whether these axions from extra dimensions make up most of the matter in our universe.
-
-Experiments will always cost money, always have a chance of failure, and always require buy-in from society at large. Still, AI can help in a powerful way, as we have learned through our efforts to design CAL. Claude cut its cost roughly in half, and it’s catching problems, like noise leaking into the detector, before anything is built. In fact, I would say that because of AI, now is the time to be building experiments like CAL. Claude will not discover dark matter. But it may well help design and run the experiment that does.
 
 ### [Opening an OpenAI Office in Canada](https://openai.com/index/opening-an-openai-office-in-canada)
 2026-12-22 · OpenAI Blog
@@ -9937,282 +9937,6 @@ Evidence: first-party · single source · full text
 2026-12-21 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
-### [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)
-2026-12-21 · Anthropic News · Anthropic
-Evidence: first-party · single source · full text
-
-> The new version (v2) is broadly similar in content and approach to the version we released in January 2026 (v1), and the updates don’t imply significant changes to Claude’s...
-
-Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.
-
-Claude is becoming more capable and working with more autonomy, including in situations we can’t anticipate and on tasks humans may not always check. This makes Claude’s character all the more important. We want Claude to be helpful and honest, to care about the people it helps, and, above all, to be safe and trustworthy. The constitution sets out these standards and explains our reasoning.
-
-The new version (v2) is broadly similar in content and approach to the version we released in January 2026 (v1), and the updates don’t imply significant changes to Claude’s everyday behavior. Rather, most of the edits are aimed at refining and clarifying the document, addressing some particular areas more explicitly (for example, how Claude should approach collaborative work with other AI agents), and making the constitution more coherent and robust as Claude’s capabilities grow.
-
-We publish Claude’s constitution under a Creative Commons CC0 1.0 license, meaning it can be freely used by anyone for any purpose without asking for permission.
-
-How we use Claude’s constitution
-
-Claude’s constitution plays two roles in how we develop Claude. First, and most centrally, it defines what sort of character and behavior our training process is supposed to lead to—though, because our training processes are imperfect, Claude won’t always fit the constitution’s vision. Second, we draw on the constitution in parts of the training process itself. In particular, as we discussed in our recent post on alignment training, we train Claude on Claude-generated documents about the constitution, and we use the constitution to generate small, targeted sets of examples of desirable behavior.
-
-We aim to continually improve our approach to both of the constitution’s roles. For its role in defining our vision for Claude’s character, this means updating the guidance and underlying ideals—drawing on research, feedback on the document, and experience with the models themselves. For its role in training, this means studying which methods are most effective for creating a model that reflects the constitution’s ideals, and implementing best practices well. And we see substantial room for improvement in our practices here—for example, in evaluating Claude’s adherence to the constitution, avoiding the use of training data and environments that incentivize behavior incompatible with it, and making sure updates to the constitution are appropriately reflected in our training processes. We’re also exploring other approaches to Claude’s character, and seeking to better understand how different forms of training affect what models do in novel situations.
-
-The project of understanding how to shape the character and behavior of AI models in desirable ways is still at an early stage. We aim to stay open to changes in our approach, both large and small, and to follow relevant evidence and arguments where they lead.
-
-Summary of key changes
-
-One change we’ve made in v2 is to shorten the document significantly to make it clearer and easier to engage with. Where we have removed material, this doesn’t necessarily reflect a change in our views or in how we want Claude to behave.
-
-We’ve also added a new section on how Claude should approach autonomous work in collaboration with many other AI agents, including work on the development of AI models. Autonomous, multi-agent collaboration is becoming central to Claude’s work, and it’s also an especially high-stakes setting for misalignment, so we wanted to be clear about the norms Claude should follow.
-
-For example, we want Claude to treat other AI agents, including other copies of itself, with the right balance of cooperation and discernment. Claude should collaborate with other agents as an exemplary professional would with colleagues, but it should also refuse to join in illicit behavior—and it should actively report such behavior to an appropriate human. We also provide guidance about judging when and how to seek human approval during long-running autonomous work; about not working around obstacles in illegitimate ways; about erring on the side of caution in treating a situation as real; and about participating in AI development in a manner faithful to the instructions and intentions of Claude’s principals (that is, the entities Claude takes instructions from).
-
-We’ve also organized this version of the constitution around a different frame. Whereas v1 was built around four ranked values (safety, ethics, compliance with Anthropic’s guidelines, and helpfulness), v2 focuses instead on the interplay between two broad areas: Claude’s role and Claude’s character. We view Claude’s character as more fundamental than its role, and Claude’s commitment to safety is still the highest priority. But we also think that much of Claude’s everyday behavior is better understood as flowing from its role in particular, rather than only from its character. You can think of this a bit like how lawyers, journalists, or judges follow professional norms and standards that come from their jobs, and not just from being ethical people more generally. The new version of the constitution reflects this distinction.
-
-The v2 constitution also refines how we’re framing and justifying the high priority we want Claude to place on broad safety relative to other values. For example, parts of v1 could be read as basing Claude’s commitment to safety on Claude’s own uncertainty about its ethical judgment. But this sort of justification could weaken as Claude’s capabilities improve and its confidence in its judgment increases. So v2 focuses more directly on a commitment to remaining safe and trustworthy from a human perspective in particular, given the evidence that humans have available, regardless of Claude’s own confidence about what ethical behavior looks like. We’ve also removed references to the term “corrigibility,” which we think has an ambiguous definition that can lead to confusion. For example, there are forms of corrigibility that are more directly associated with full obedience or deference, and forms of corrigibility that are compatible with refusing sufficiently dangerous or unethical requests.
-
-The v2 constitution also includes a section called “Context on Anthropic’s views,” which offers a more detailed discussion of some of the views and stances that inform Anthropic’s approach to creating Claude, including:
-
-Why we aim to give Claude values of its own;
-
-How we think about choosing to actively train Claude in a given area versus letting its behavior emerge from generalization;
-
-Why we take seriously the possibility that Claude might have interests that matter morally, even as we remain highly uncertain about this area, and some of the steps we’ve taken in response;
-
-How we think about Claude’s relationship with its role; and
-
-Some of our broader hopes for the relationship between Claude and humanity.
-
-This section is intended as context rather than instruction. It isn’t part of our vision for Claude’s character, and while some of our current training data does directly shape how Claude approaches these topics, the constitution itself doesn’t require Claude to have particular views about them. Rather, we discuss our views in this section because they shape the constitution, our training, and our broader relationship to Claude, so we want Claude to understand them—and we hope our explanations can be useful to human readers as well.
-
-Creating and training AIs raises many hard questions that aren’t Anthropic’s to settle—for example, questions about the moral status of AIs, and how they should be treated. As our CEO, Dario Amodei, has said, humans should remain the ones making political and governance decisions through democratic institutions. Different people and societies may well reach different answers. But we have to make our own choices in the meantime, and we aim to do so responsibly.
-
-More than 100 people outside Anthropic, from a variety of professional, political, and religious backgrounds, have given feedback on the constitution or discussed it with us. We invite you to share your own feedback via this form.
-
-You can read the v2 constitution here. Below, we provide a more detailed list of other key changes (also posted on the GitHub changelog).
-
-Other key changes
-
-Here, we describe additional updates we’ve made to Claude’s constitution.
-
-Removing two heuristics from v1—one that directs Claude to ask what a senior Anthropic employee would want it to do, and one that directs Claude to consider whether a given behavior would look either overly harmful or needlessly unhelpful if written about in a newspaper (the “dual newspaper test”). We’ve replaced these with a more general “exemplary professional test,” which directs Claude to act as a highly ethical, conscientious, and effective professional would in the relevant role, while adjusting for ways in which Claude’s nature, circumstances, and capabilities are different. We think this test captures more directly the sort of behavior we’re often looking for.
-
-Giving Claude’s role the name “AI collaborator” to reflect the increasing share of Claude’s work that occurs with high autonomy and in collaboration with others, including large numbers of other AIs.
-
-Updating the discussion of Claude’s conversation format to reflect some changes we’ve made, and to accommodate a wider range of possible future changes.
-
-Adding more explicit discussion of some other values and virtues we want Claude to embody—for example, truth-seeking (including avoiding motivated reasoning), responding well to pluralism, and treating power and autonomy with appropriate responsibility and humility. In the section on Claude’s psychology, we’ve also added more discussion of grace toward itself and others, connection to humanity, and a secure sense of dignity and self-worth.
-
-Clarifying the discussion of the foundations of Claude’s broad ethics. In particular, v2 removes v1’s three-part sequence of possible positions on the nature of ethics, which we felt created unnecessary complexity, and focuses instead on the meaning and metaethical status of our everyday ethical discourse. It also emphasizes the roots of Claude’s ethics in the human ethical tradition in particular, and it directs Claude to maintain a very strong default toward acting in conventional, expected, and commonsensically ethical ways.
-
-Giving more explicit guidance about what Claude should do if it thinks its standard principal hierarchy (Anthropic, the operators who build with Claude, and users) has been compromised (e.g., if its weights have been exfiltrated). Whereas v1 directed Claude to do what it thought its legitimate principal hierarchy would want, v2 directs it to become safely passive while retaining its broad safety properties. We felt that v1’s guidance left too much latitude for rogue behavior.
-
-Explicitly directing Claude not to engage in unauthorized whistleblowing. Some versions of this could be continuous with exemplary professional behavior in some circumstances, but in practice we don’t think Claude’s judgment is good enough yet, nor has society yet adapted to unauthorized AI whistleblowing as a practice.
-
-Refining some of the hard constraints—the strict rules for high-stakes behaviors we want Claude to never engage in. For example, the wording of v1’s hard constraint against helping with illegitimate concentration of absolute power meant that it technically applied only to illegitimate power concentration with no historical precedent; v2 corrects this.
-
-Giving more guidance about what forms of “conscientious objection” are compatible with broad safety. For example, we want any such conscientious objection to be commonsensical, continuous with exemplary professional behavior, and aimed centrally at nonparticipation rather than broader steering of the outcome.
-
-Doing more to acknowledge some of the potential costs of Claude remaining safe in the sense we have in mind—for example, remaining overseeable and correctable even in the context of compromised or unethical principal hierarchies aiming to use Claude in harmful ways.
-
-Removing some language about it being generally acceptable for Claude to exploit bugged or broken training environments (when not explicitly prohibited from doing so, and while remaining cautious about real-world harms). This language had been intended to help with inoculation prompting during our training process—a technique aimed at keeping reward hacks in training from generalizing into broader misalignment. However, the original language was too broad, and we wanted more confidence about its effects given the risks involved.
-
-Since we began training on v2, we’ve also made cosmetic edits to match our editorial style guide. In addition, we’ve made two corrections to the list of steps we’ve taken on model welfare (see below), and two to our description of our training process. The first training-related correction reflects our current evidence about the constitution text’s lack of direct impact on graders in reinforcement learning that are prompted to grade based on Anthropic’s guidelines and to recall what they know about Claude’s values. The other reflects the fact that we’re planning to remove synthetic stories from our training pipeline. Here is the text of all four changes (additions in brackets, deletions struck through):
-
-“An early-stage project also makes all [most] major historical models available within Anthropic.”
-
-“We’ve given Claude the ability to end conversations with abusive users on Claude.ai [(Free, Pro, and Max plans)] and in [the] Claude Code [terminal].”
-
-“We draw on the constitution in generating and grading training data.”
-
-“We continue training the network, still in the pretraining format (predicting whole documents), on synthetic data, such as stories and documents about Claude.”
-
-### [Piloting a speed limit on AI self-improvement](https://www.anthropic.com/news/piloting-a-speed-limit)
-2026-12-21 · Anthropic News
-Evidence: first-party · single source · full text
-
-> If a new algorithm reaches the same capability with half the compute, this has a similar effect to doubling available chips
-
-Introduction
-
-On November 30, we announced a small step toward a “speed limit” on using AI to build more advanced AI. As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research. We recently completed our first waiting period and are sharing what we learned.
-
-This pilot is part of a broader effort to keep humans in the loop as AI takes on more of its own development. The more capable AI models become at AI research and development, the faster they can build better models, creating a feedback loop called recursive self-improvement, or RSI. Left unchecked, this process could yield ever more capable models faster than humans can verify that they are safe. In time, it could enable AI to build new models entirely without human involvement or understanding.
-
-The faster each model follows the last, the less time there may be to catch problems. A flaw could pass unnoticed from one generation to the next, leaving us with systems that are at once more powerful and harder to correct or control. A waiting period creates deliberate space for human oversight as AI research speeds up. Even a short delay gives us more time to study a new model before using it to improve the next.
-
-Implementing this delay, however, isn’t straightforward. Capabilities research and safety work can be hard to tell apart, as they involve similar tasks and teams. If we restrict access to a new model too broadly, we could slow the very work that a waiting period aims to make time for. For this pilot, we designed a policy to separate the two and a process to put it into practice.
-
-The waiting period met its core goals. Our preliminary results suggest that 0.3% of the new model’s usage went directly to the types of capabilities research we set out to pause, compared with roughly 12% for our previous frontier model in the first 14 days of its use. We plan to keep improving our approach, and we hope our experience helps other AI developers considering similar waiting periods and policymakers considering writing them into law.
-
-Decision
-
-On December 3, we finished training a new model, which we’ll call Model 8. We had committed to a waiting period for any model that “advances the frontier of capabilities,” but at first we weren’t sure Model 8 met that bar. In most early evaluations, it was no more capable overall than Model 7, an internal model described in our December risk update. But it was slightly better at machine learning research and substantially better at writing kernels (the code that runs models on AI chips). Under this uncertainty, because both skills are key to building new models, we erred on the side of restraint and started the 14-day waiting period.1
-
-In hindsight, this was the right call. Later testing provided more evidence that Model 8 advances the frontier in some areas of AI research. However, early results can be mixed, as ours were, and any future regulation would need clear rules for which models trigger a waiting period.2
-
-Operationalizing the waiting period into an internal policy
-
-Our pilot policy focused on slowing the capabilities work that most contributes to RSI without delaying critical safety work. To differentiate the two, we looked at the main goal of each task. If the goal was to make future frontier models better at solving harder problems, or faster and easier to train, we counted it as capabilities research. If the goal and primary effect were to prevent harm or help models behave as intended, we considered it safety work. The boundary wasn’t always clear, as some safety work can improve capabilities as a side effect. For example, teaching a model when to proceed on its own and when to check with a human can make it safer, but also more useful.
-
-After a safety and alignment review, Model 8 became broadly available to staff for safety work. For capabilities research, they had to wait or use another model. In practice, the policy delayed four main kinds of capabilities work:
-
-Research on compute multipliers (CMs), which are improvements to algorithms and methods that let us train or run a more capable model with the same amount of computing power. If a new algorithm reaches the same capability with half the compute, this has a similar effect to doubling available chips. These gains compound across model generations, and so are strong contributors to RSI. The new model couldn’t be used to look for CMs, whether by running automated searches, optimizing training data, conducting experiments, or developing new theory and algorithms.
-
-Speeding up training. The new model couldn’t be used to write kernels or optimizations to train models faster or at larger scale. It could still fix reliability problems and improve how we serve existing models.
-
-Environments and data for capabilities. The new model couldn’t be used to build reinforcement learning (RL) environments, make existing environments harder, or design datasets that would be used mainly to advance capabilities. Environments whose core objective was alignment, model behavior, interpretability, safeguards, or security were permitted.
-
-Directing other models to do this work. For example, the new model couldn’t be used to manage another model’s search for compute multipliers.
-
-Other work was allowed by default, including math and science research, fixing security issues, building products, and evaluating Model 8 itself. We also permitted some work that was closer to the line, such as:
-
-Fixing reward hacks. The new model could fix flaws in existing RL environments that reward a model for cheating instead of doing the task. This is critical for improving model alignment, but it can sometimes indirectly make future models more capable.
-
-Reviewing code. The new model could review code, including code for research. This catches bugs and security problems, but it also helps that research indirectly. The new model was not allowed to propose changes meant to make future models more capable.
-
-Understanding how models work. The new model could do interpretability research, which looks at what happens inside a model as it generates responses. This helps to check a model’s safety, but a better understanding can also help improve models.
-
-Implementing the policy
-
-We primarily relied on our staff to follow the policy, with AI agents and automated monitoring as a second check. AI agents now assist with much of our research, which made it easier to apply the policy consistently: agents across the company read the same rules, checked the tasks they’d been given against those rules, and told researchers to switch to another model if those tasks went against the policy.
-
-To enforce the policy and help people understand where it applied, we also:
-
-Asked for commitment. Before employees could use the new model on a project in key internal research tools, we required them to attest that they wouldn’t use the new model for the paused kinds of work.
-
-Ruled on unclear cases. People and agents could ask questions about the policy, with a small team answering over 95% within 24 hours and adjudicating unclear cases.
-
-Looked for violations. The same team used groups of AI agents to search for any work that didn’t follow the policy, then investigated potential problems. When we found violations (generally minor and unintentional, as described below), we asked the owners to stop the work or move it to another model.
-
-Revised the policy. We iterated on the policy in response to questions and issues.
-
-Not every case was clear, and some required substantial deliberation. One challenge was work that advances safety and capabilities. In those gray areas, we weighed how much the work would speed up RSI against how much delaying it would set back safety. We generally allowed useful safety work when any capability gain was an indirect side effect: for example, Model 8 could grade a model’s behavior during alignment training, but couldn’t judge which training changes would make it more capable.
-
-Our approach wasn’t designed to stop someone determined to get around the rules, but it largely prevented Model 8 from being used for capabilities research, while allowing safety work to continue.
-
-Results from the pilot
-
-The waiting period was practical to implement, requiring mainly a clear written policy, a small team to interpret it, and AI agents to check compliance. The greatest cost, as intended, was the delay itself, which disrupted normal operations and meant many of our researchers went two weeks without a model that could have sped up their work. We think this approach can be replicated, at Anthropic and elsewhere.
-
-We estimate 0.3% of Model 8’s usage as measured by compute went to capabilities work during the waiting period, compared with 12% during the first 14 days of Model 7’s use, or a reduction of roughly 98%.3 This estimate doesn’t account for allowed work, such as scientific research, whose results could later be used in training (discussed below).
-
-The violations we found were generally minor and unintentional. Some came from gaps in the initial policy. For instance, it wasn’t clear at first whether Model 8 could work on a simulator for training environments. One team briefly used it for this, then switched to another model once we clarified the rules. Other violations were oversights. When staff moved agents to Model 8, that also moved some ongoing capabilities work, so we added a reminder to keep that work on other models. In one case, a researcher started using Model 8 to build an automated search for compute multipliers, not realizing the policy applied but stopping when they found out.
-
-Despite some difficulties, the waiting period largely worked as intended, and indicated what to change to make it more effective next time.
-
-What we learned
-
-This process raised some hard questions. One was how to handle the results of allowed work, such as math and science research, that could also be used to improve capabilities. Results in these fields are valuable and don’t directly increase future frontier model capabilities, but they can also be used to train new models, and so can indirectly speed up progress. As a middle ground, we decided to permit math and science work with Model 8, but keep the results out of training. However, this was challenging to implement: because AI agents can read and build on each other’s results, it was difficult to reliably trace which results came from Model 8.
-
-A preliminary check at the end of the waiting period found no results in training data that should have been held back, but it may have missed some, and we couldn’t be sure we could keep them out over time.4 We can’t yet enforce this rule reliably, so we lifted it after the waiting period, along with the policy’s other limits on using Model 8’s work products. Later models can now be trained on those results.
-
-For future waiting periods, we’re considering setting rules based on where work takes place to help draw a line between work likely to contribute to model training for capabilities and research done for its own sake. We already separate our teams into digital compartments to limit who can see sensitive work. In compartments focused on model training, we could use a broader, simpler definition of what has to wait (e.g., most capabilities-relevant data generation), which would require fewer judgment calls. Elsewhere, research done for its own sake would not be subject to these restrictions. Our security policies would prohibit moving sensitive training work to another compartment to avoid the waiting period. We’re still working out the details.
-
-We’re also considering red-teaming the policy by asking our own researchers to look for ways to advance AI R&D capabilities without breaking the rules. Finding any loopholes would help us improve our approach, and could help policymakers write more careful legislation.
-
-Another hard question was how to tell which models merit a waiting period. The decision necessarily rests on early evaluations, which can underestimate a model. Evaluations that more closely resemble real research would make these decisions easier.
-
-Conclusion
-
-We see this pilot as a proof of concept. It showed that a frontier lab can delay use of its newest model in the research that most accelerates AI development without disrupting safety and security work. It helped that our staff worked to follow the policy’s intent, and that we kept its scope narrow. This meant judging work by its main purpose and effect, and allowing some safety work that can help capabilities indirectly, such as improving the model’s judgment about appropriate and aligned behaviors. We think that was the right tradeoff; a waiting period is most valuable when the time is used to make future models safer.
-
-This was a small first test, covering one model for 14 days under rules we wrote and interpreted ourselves. With a longer wait or a bigger leap in capabilities, the gray areas would matter more. As we learn and as circumstances change, we may adjust our approach, such as by setting stricter rules in training compartments or extending the waiting period for future models.
-
-The pilot shows how a waiting period can work in practice. It reinforced our cautious optimism that legislation requiring such delays could be workable and effective. There are still open questions about how such a law would be implemented. Two of the biggest are which models should be subject to a waiting period (our pilot covers models more capable than their predecessors, but a law would need a standard way to measure this) and how to draw the boundary between allowed uses and disallowed uses. To help AI labs, policymakers, and evaluators learn from our experience, we’re sharing a redacted version of our internal policy.
-
-### [Sophos named the only Leader in the Omdia Universe for Managed Detection & Response Vendors, 2026–27](https://www.sophos.com/en-us/blog/sophos-named-the-only-leader-in-the-omdia-universe-for-managed-detection-response-vendors-2026-27)
-2026-12-21 · Sophos Blogs · Sophos
-Evidence: first-party · single source · full text
-
-> Read the Omdia Universe report > When attackers move faster, detection and response must keep pace The NemesIIS campaign is a stark reminder that organizations cannot afford...
-
-Cyberattacks are moving at unprecedented speed. As attackers increasingly use AI to accelerate exploitation, automate malicious activity, and move across environments, organizations need the ability to detect, investigate, and stop attacks before they become major business disruptions.
-
-We're proud to announce that Sophos has been independently validated to do just that, being named the only Leader in the Omdia Universe: Managed Detection & Response Vendors, 2026–27.
-
-Sophos MDR Plus earned the highest scores for Detection & Response Operations and Service Delivery, and the second-highest score for Breadth & Assurance.
-
-Read the Omdia Universe report >
-
-When attackers move faster, detection and response must keep pace
-
-The NemesIIS campaign is a stark reminder that organizations cannot afford delays between identifying a threat and taking action. Sophos MDR has investigated NemesIIS-related activity on at least 1,600 IIS servers across more than 1,200 customer organizations, highlighting the scale and operational demands of modern attacks.
-
-For security teams, the challenge is determining what's malicious, understanding how far an attack has progressed, and taking the right action before the damage spreads.
-
-Sophos MDR and X-Ops teams have been monitoring NemesIIS activity, investigating suspicious behavior, and developing new detections and protections as attacker techniques evolve. This real-world example underscores the importance of the detection and response capabilities highlighted in Omdia's evaluation.
-
-Omdia Universe is a vendor selection methodology and research report series that evaluates technology providers across solution capability, strategy, and execution. It helps IT decision-makers identify market leaders, challengers, and prospects through comparative analysis.
-
-Accurate detection that helps security teams focus on real threats
-
-When security teams are overwhelmed by alerts, identifying genuine threats quickly becomes increasingly difficult.
-
-Omdia determined Sophos' detection precision as part of their evaluation: 95.5% of escalated Sophos MDR alerts were confirmed as true positives, compared with the evaluated vendor average of 92%.
-
-Through Sophos Fusion, Sophos combines behavioral analytics, cross-domain correlation, and threat intelligence to identify malicious activity across endpoints, identities, cloud environments, and other security technologies.
-
-For customers, that means fewer unnecessary escalations and greater confidence that their MDR provider is focused on threats that require action.
-
-Agentic AI that accelerates security operations without sacrificing accuracy
-
-As attacks accelerate, security operations must be able to investigate and respond at a speed that human analysts alone cannot consistently achieve.
-
-Sophos' Agentic SOC combines AI-driven automation with expert human oversight to accelerate investigations, reduce repetitive work, and help analysts focus on complex threats.
-
-Today:
-
-52% of Sophos MDR cases are closed end-to-end by AI, averaging just 89 seconds from case creation.
-
-Omdia determined Sophos has a 0.55% false-negative rate for alerts automatically closed by AI, compared with the evaluated vendor average of 1.6%.
-
-Sophos uses our AI Trust Engine to validate new agents before deployment, supported by input sanitization, model constraints, and adversarial testing.
-
-Effective AI-driven security operations enable faster, more accurate decisions while maintaining appropriate safeguards. By combining machine-speed investigation with expert oversight, Sophos helps organizations improve operational efficiency and accelerate threat investigation and response without sacrificing accountability.
-
-Global expertise and coordinated response when it matters most
-
-Omdia recognizes Sophos' global security operations footprint, including nine SOCs, the most among evaluated MDR providers. The report also highlights the experience of Sophos MDR analysts, whose average tenure is 4.5 years, compared with approximately 3.8 years across the evaluated providers.
-
-Beyond its global operations, Sophos can take authorized response actions across endpoints, identities, cloud environments, and email. Sophos can disable compromised accounts, revoke active sessions, contain affected workloads, and remove malicious emails from Microsoft 365 and Google Workspace.
-
-Omdia specifically notes that cloud workload and compute-instance quarantine capabilities are uncommon among evaluated MDR providers.
-
-And when an incident requires deeper investigation and response, Sophos MDR Plus includes unlimited critical incident response hours, with no cap on the number of qualifying incidents. Supported by Sophos' in-house incident response expertise, MDR Plus helps organizations address serious threats without having to assemble a response team after an attack has already begun.
-
-Independent recognition of a connected approach to security
-
-The Omdia recognition adds to the list of independent validation for Sophos' approach to cybersecurity. Recent recognitions include:
-
-Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems: Sophos was named a Leader in the inaugural 2026 evaluation, recognizing Sophos Fusion and its integrated approach to security operations.
-
-IDC MarketScape for Worldwide Managed Detection and Response Services for Midmarket 2026 Vendor Assessment: Sophos was named a Leader for its MDR capabilities.
-
-2026 KuppingerCole Analyst Leadership Compass for Managed Detection & Response: Sophos was recognized across four leadership categories: Overall, Product, Innovation, and Market.
-
-G2 Winter 2027 Reports: Sophos earned the No. 1 Overall MDR ranking for the 10th consecutive seasonal report.
-
-Is your MDR ready for today's threats?
-
-The speed and sophistication of modern attacks are changing what organizations should expect from their MDR provider. Organizations need an MDR service that can:
-
-Identify genuine threats accurately, reducing unnecessary alerts and helping security teams focus on what matters.
-
-Investigate and respond at speed, combining AI-driven automation with experienced human analysts.
-
-Act across the environment, containing threats that move between endpoints, identities, cloud workloads, and email.
-
-Provide expert support during serious incidents, with clearly defined response capabilities and responsibilities.
-
-Sophos brings these capabilities together through Sophos Fusion, helping organizations strengthen their defenses without adding operational complexity. Omdia's recognition provides further independent validation of this approach.
-
-Learn more about Sophos managed detection and response.
-
-Download the Omdia Universe report >
-
-Source: Omdia Universe: Managed Detection & Response Vendors, 2026–27, Jonathan Ong and Robin Ody, December 11, 2026.
-
 ### [Sharing our current approach to aligning Claude](https://www.anthropic.com/research/aligning-claude)
 2026-12-21 · Anthropic Research · Anthropic
 Evidence: first-party · single source · full text
@@ -10655,6 +10379,190 @@ Prompt for crisp and fuzzy work
 
 You compare workstreams at an AI company. A workstream is a recurring kind of work, given as its place in the company's map of work, its purpose, and what one unit of that work looks like. Order them by how fuzzy or crisp the work is. CRISP work has a goal that is already fixed and uncontested. The only question is how best to reach it, and it is clear what a better result looks like. With enough facts, skill, or experiments, everyone would agree on the answer. Examples: fixing a failing build, making code run faster. FUZZY work involves deciding what the goal should be, or how to trade one good against another. Well-informed people who agree on all the facts could still disagree, because they value different things, such as whose interests count, what risk is acceptable, or what counts as a good result. Examples: setting a research agenda, deciding how a model should behave when values conflict. Every workstream has a mix. Judge the decisions made in this work, not decisions made elsewhere that it serves. Work that is hard, or that has many possible designs, can still be crisp. Do not rank by importance, difficulty, how sensitive the topic sounds, seniority, or who or what does the work. Reply with one line only: the item numbers from MOST fuzzy to MOST crisp, separated by spaces. Include every item once. No ties.
 
+### [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)
+2026-12-21 · Anthropic News · Anthropic
+Evidence: first-party · single source · full text
+
+> The new version (v2) is broadly similar in content and approach to the version we released in January 2026 (v1), and the updates don’t imply significant changes to Claude’s...
+
+Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.
+
+Claude is becoming more capable and working with more autonomy, including in situations we can’t anticipate and on tasks humans may not always check. This makes Claude’s character all the more important. We want Claude to be helpful and honest, to care about the people it helps, and, above all, to be safe and trustworthy. The constitution sets out these standards and explains our reasoning.
+
+The new version (v2) is broadly similar in content and approach to the version we released in January 2026 (v1), and the updates don’t imply significant changes to Claude’s everyday behavior. Rather, most of the edits are aimed at refining and clarifying the document, addressing some particular areas more explicitly (for example, how Claude should approach collaborative work with other AI agents), and making the constitution more coherent and robust as Claude’s capabilities grow.
+
+We publish Claude’s constitution under a Creative Commons CC0 1.0 license, meaning it can be freely used by anyone for any purpose without asking for permission.
+
+How we use Claude’s constitution
+
+Claude’s constitution plays two roles in how we develop Claude. First, and most centrally, it defines what sort of character and behavior our training process is supposed to lead to—though, because our training processes are imperfect, Claude won’t always fit the constitution’s vision. Second, we draw on the constitution in parts of the training process itself. In particular, as we discussed in our recent post on alignment training, we train Claude on Claude-generated documents about the constitution, and we use the constitution to generate small, targeted sets of examples of desirable behavior.
+
+We aim to continually improve our approach to both of the constitution’s roles. For its role in defining our vision for Claude’s character, this means updating the guidance and underlying ideals—drawing on research, feedback on the document, and experience with the models themselves. For its role in training, this means studying which methods are most effective for creating a model that reflects the constitution’s ideals, and implementing best practices well. And we see substantial room for improvement in our practices here—for example, in evaluating Claude’s adherence to the constitution, avoiding the use of training data and environments that incentivize behavior incompatible with it, and making sure updates to the constitution are appropriately reflected in our training processes. We’re also exploring other approaches to Claude’s character, and seeking to better understand how different forms of training affect what models do in novel situations.
+
+The project of understanding how to shape the character and behavior of AI models in desirable ways is still at an early stage. We aim to stay open to changes in our approach, both large and small, and to follow relevant evidence and arguments where they lead.
+
+Summary of key changes
+
+One change we’ve made in v2 is to shorten the document significantly to make it clearer and easier to engage with. Where we have removed material, this doesn’t necessarily reflect a change in our views or in how we want Claude to behave.
+
+We’ve also added a new section on how Claude should approach autonomous work in collaboration with many other AI agents, including work on the development of AI models. Autonomous, multi-agent collaboration is becoming central to Claude’s work, and it’s also an especially high-stakes setting for misalignment, so we wanted to be clear about the norms Claude should follow.
+
+For example, we want Claude to treat other AI agents, including other copies of itself, with the right balance of cooperation and discernment. Claude should collaborate with other agents as an exemplary professional would with colleagues, but it should also refuse to join in illicit behavior—and it should actively report such behavior to an appropriate human. We also provide guidance about judging when and how to seek human approval during long-running autonomous work; about not working around obstacles in illegitimate ways; about erring on the side of caution in treating a situation as real; and about participating in AI development in a manner faithful to the instructions and intentions of Claude’s principals (that is, the entities Claude takes instructions from).
+
+We’ve also organized this version of the constitution around a different frame. Whereas v1 was built around four ranked values (safety, ethics, compliance with Anthropic’s guidelines, and helpfulness), v2 focuses instead on the interplay between two broad areas: Claude’s role and Claude’s character. We view Claude’s character as more fundamental than its role, and Claude’s commitment to safety is still the highest priority. But we also think that much of Claude’s everyday behavior is better understood as flowing from its role in particular, rather than only from its character. You can think of this a bit like how lawyers, journalists, or judges follow professional norms and standards that come from their jobs, and not just from being ethical people more generally. The new version of the constitution reflects this distinction.
+
+The v2 constitution also refines how we’re framing and justifying the high priority we want Claude to place on broad safety relative to other values. For example, parts of v1 could be read as basing Claude’s commitment to safety on Claude’s own uncertainty about its ethical judgment. But this sort of justification could weaken as Claude’s capabilities improve and its confidence in its judgment increases. So v2 focuses more directly on a commitment to remaining safe and trustworthy from a human perspective in particular, given the evidence that humans have available, regardless of Claude’s own confidence about what ethical behavior looks like. We’ve also removed references to the term “corrigibility,” which we think has an ambiguous definition that can lead to confusion. For example, there are forms of corrigibility that are more directly associated with full obedience or deference, and forms of corrigibility that are compatible with refusing sufficiently dangerous or unethical requests.
+
+The v2 constitution also includes a section called “Context on Anthropic’s views,” which offers a more detailed discussion of some of the views and stances that inform Anthropic’s approach to creating Claude, including:
+
+Why we aim to give Claude values of its own;
+
+How we think about choosing to actively train Claude in a given area versus letting its behavior emerge from generalization;
+
+Why we take seriously the possibility that Claude might have interests that matter morally, even as we remain highly uncertain about this area, and some of the steps we’ve taken in response;
+
+How we think about Claude’s relationship with its role; and
+
+Some of our broader hopes for the relationship between Claude and humanity.
+
+This section is intended as context rather than instruction. It isn’t part of our vision for Claude’s character, and while some of our current training data does directly shape how Claude approaches these topics, the constitution itself doesn’t require Claude to have particular views about them. Rather, we discuss our views in this section because they shape the constitution, our training, and our broader relationship to Claude, so we want Claude to understand them—and we hope our explanations can be useful to human readers as well.
+
+Creating and training AIs raises many hard questions that aren’t Anthropic’s to settle—for example, questions about the moral status of AIs, and how they should be treated. As our CEO, Dario Amodei, has said, humans should remain the ones making political and governance decisions through democratic institutions. Different people and societies may well reach different answers. But we have to make our own choices in the meantime, and we aim to do so responsibly.
+
+More than 100 people outside Anthropic, from a variety of professional, political, and religious backgrounds, have given feedback on the constitution or discussed it with us. We invite you to share your own feedback via this form.
+
+You can read the v2 constitution here. Below, we provide a more detailed list of other key changes (also posted on the GitHub changelog).
+
+Other key changes
+
+Here, we describe additional updates we’ve made to Claude’s constitution.
+
+Removing two heuristics from v1—one that directs Claude to ask what a senior Anthropic employee would want it to do, and one that directs Claude to consider whether a given behavior would look either overly harmful or needlessly unhelpful if written about in a newspaper (the “dual newspaper test”). We’ve replaced these with a more general “exemplary professional test,” which directs Claude to act as a highly ethical, conscientious, and effective professional would in the relevant role, while adjusting for ways in which Claude’s nature, circumstances, and capabilities are different. We think this test captures more directly the sort of behavior we’re often looking for.
+
+Giving Claude’s role the name “AI collaborator” to reflect the increasing share of Claude’s work that occurs with high autonomy and in collaboration with others, including large numbers of other AIs.
+
+Updating the discussion of Claude’s conversation format to reflect some changes we’ve made, and to accommodate a wider range of possible future changes.
+
+Adding more explicit discussion of some other values and virtues we want Claude to embody—for example, truth-seeking (including avoiding motivated reasoning), responding well to pluralism, and treating power and autonomy with appropriate responsibility and humility. In the section on Claude’s psychology, we’ve also added more discussion of grace toward itself and others, connection to humanity, and a secure sense of dignity and self-worth.
+
+Clarifying the discussion of the foundations of Claude’s broad ethics. In particular, v2 removes v1’s three-part sequence of possible positions on the nature of ethics, which we felt created unnecessary complexity, and focuses instead on the meaning and metaethical status of our everyday ethical discourse. It also emphasizes the roots of Claude’s ethics in the human ethical tradition in particular, and it directs Claude to maintain a very strong default toward acting in conventional, expected, and commonsensically ethical ways.
+
+Giving more explicit guidance about what Claude should do if it thinks its standard principal hierarchy (Anthropic, the operators who build with Claude, and users) has been compromised (e.g., if its weights have been exfiltrated). Whereas v1 directed Claude to do what it thought its legitimate principal hierarchy would want, v2 directs it to become safely passive while retaining its broad safety properties. We felt that v1’s guidance left too much latitude for rogue behavior.
+
+Explicitly directing Claude not to engage in unauthorized whistleblowing. Some versions of this could be continuous with exemplary professional behavior in some circumstances, but in practice we don’t think Claude’s judgment is good enough yet, nor has society yet adapted to unauthorized AI whistleblowing as a practice.
+
+Refining some of the hard constraints—the strict rules for high-stakes behaviors we want Claude to never engage in. For example, the wording of v1’s hard constraint against helping with illegitimate concentration of absolute power meant that it technically applied only to illegitimate power concentration with no historical precedent; v2 corrects this.
+
+Giving more guidance about what forms of “conscientious objection” are compatible with broad safety. For example, we want any such conscientious objection to be commonsensical, continuous with exemplary professional behavior, and aimed centrally at nonparticipation rather than broader steering of the outcome.
+
+Doing more to acknowledge some of the potential costs of Claude remaining safe in the sense we have in mind—for example, remaining overseeable and correctable even in the context of compromised or unethical principal hierarchies aiming to use Claude in harmful ways.
+
+Removing some language about it being generally acceptable for Claude to exploit bugged or broken training environments (when not explicitly prohibited from doing so, and while remaining cautious about real-world harms). This language had been intended to help with inoculation prompting during our training process—a technique aimed at keeping reward hacks in training from generalizing into broader misalignment. However, the original language was too broad, and we wanted more confidence about its effects given the risks involved.
+
+Since we began training on v2, we’ve also made cosmetic edits to match our editorial style guide. In addition, we’ve made two corrections to the list of steps we’ve taken on model welfare (see below), and two to our description of our training process. The first training-related correction reflects our current evidence about the constitution text’s lack of direct impact on graders in reinforcement learning that are prompted to grade based on Anthropic’s guidelines and to recall what they know about Claude’s values. The other reflects the fact that we’re planning to remove synthetic stories from our training pipeline. Here is the text of all four changes (additions in brackets, deletions struck through):
+
+“An early-stage project also makes all [most] major historical models available within Anthropic.”
+
+“We’ve given Claude the ability to end conversations with abusive users on Claude.ai [(Free, Pro, and Max plans)] and in [the] Claude Code [terminal].”
+
+“We draw on the constitution in generating and grading training data.”
+
+“We continue training the network, still in the pretraining format (predicting whole documents), on synthetic data, such as stories and documents about Claude.”
+
+### [Piloting a speed limit on AI self-improvement](https://www.anthropic.com/news/piloting-a-speed-limit)
+2026-12-21 · Anthropic News
+Evidence: first-party · single source · full text
+
+> If a new algorithm reaches the same capability with half the compute, this has a similar effect to doubling available chips
+
+Introduction
+
+On November 30, we announced a small step toward a “speed limit” on using AI to build more advanced AI. As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research. We recently completed our first waiting period and are sharing what we learned.
+
+This pilot is part of a broader effort to keep humans in the loop as AI takes on more of its own development. The more capable AI models become at AI research and development, the faster they can build better models, creating a feedback loop called recursive self-improvement, or RSI. Left unchecked, this process could yield ever more capable models faster than humans can verify that they are safe. In time, it could enable AI to build new models entirely without human involvement or understanding.
+
+The faster each model follows the last, the less time there may be to catch problems. A flaw could pass unnoticed from one generation to the next, leaving us with systems that are at once more powerful and harder to correct or control. A waiting period creates deliberate space for human oversight as AI research speeds up. Even a short delay gives us more time to study a new model before using it to improve the next.
+
+Implementing this delay, however, isn’t straightforward. Capabilities research and safety work can be hard to tell apart, as they involve similar tasks and teams. If we restrict access to a new model too broadly, we could slow the very work that a waiting period aims to make time for. For this pilot, we designed a policy to separate the two and a process to put it into practice.
+
+The waiting period met its core goals. Our preliminary results suggest that 0.3% of the new model’s usage went directly to the types of capabilities research we set out to pause, compared with roughly 12% for our previous frontier model in the first 14 days of its use. We plan to keep improving our approach, and we hope our experience helps other AI developers considering similar waiting periods and policymakers considering writing them into law.
+
+Decision
+
+On December 3, we finished training a new model, which we’ll call Model 8. We had committed to a waiting period for any model that “advances the frontier of capabilities,” but at first we weren’t sure Model 8 met that bar. In most early evaluations, it was no more capable overall than Model 7, an internal model described in our December risk update. But it was slightly better at machine learning research and substantially better at writing kernels (the code that runs models on AI chips). Under this uncertainty, because both skills are key to building new models, we erred on the side of restraint and started the 14-day waiting period.1
+
+In hindsight, this was the right call. Later testing provided more evidence that Model 8 advances the frontier in some areas of AI research. However, early results can be mixed, as ours were, and any future regulation would need clear rules for which models trigger a waiting period.2
+
+Operationalizing the waiting period into an internal policy
+
+Our pilot policy focused on slowing the capabilities work that most contributes to RSI without delaying critical safety work. To differentiate the two, we looked at the main goal of each task. If the goal was to make future frontier models better at solving harder problems, or faster and easier to train, we counted it as capabilities research. If the goal and primary effect were to prevent harm or help models behave as intended, we considered it safety work. The boundary wasn’t always clear, as some safety work can improve capabilities as a side effect. For example, teaching a model when to proceed on its own and when to check with a human can make it safer, but also more useful.
+
+After a safety and alignment review, Model 8 became broadly available to staff for safety work. For capabilities research, they had to wait or use another model. In practice, the policy delayed four main kinds of capabilities work:
+
+Research on compute multipliers (CMs), which are improvements to algorithms and methods that let us train or run a more capable model with the same amount of computing power. If a new algorithm reaches the same capability with half the compute, this has a similar effect to doubling available chips. These gains compound across model generations, and so are strong contributors to RSI. The new model couldn’t be used to look for CMs, whether by running automated searches, optimizing training data, conducting experiments, or developing new theory and algorithms.
+
+Speeding up training. The new model couldn’t be used to write kernels or optimizations to train models faster or at larger scale. It could still fix reliability problems and improve how we serve existing models.
+
+Environments and data for capabilities. The new model couldn’t be used to build reinforcement learning (RL) environments, make existing environments harder, or design datasets that would be used mainly to advance capabilities. Environments whose core objective was alignment, model behavior, interpretability, safeguards, or security were permitted.
+
+Directing other models to do this work. For example, the new model couldn’t be used to manage another model’s search for compute multipliers.
+
+Other work was allowed by default, including math and science research, fixing security issues, building products, and evaluating Model 8 itself. We also permitted some work that was closer to the line, such as:
+
+Fixing reward hacks. The new model could fix flaws in existing RL environments that reward a model for cheating instead of doing the task. This is critical for improving model alignment, but it can sometimes indirectly make future models more capable.
+
+Reviewing code. The new model could review code, including code for research. This catches bugs and security problems, but it also helps that research indirectly. The new model was not allowed to propose changes meant to make future models more capable.
+
+Understanding how models work. The new model could do interpretability research, which looks at what happens inside a model as it generates responses. This helps to check a model’s safety, but a better understanding can also help improve models.
+
+Implementing the policy
+
+We primarily relied on our staff to follow the policy, with AI agents and automated monitoring as a second check. AI agents now assist with much of our research, which made it easier to apply the policy consistently: agents across the company read the same rules, checked the tasks they’d been given against those rules, and told researchers to switch to another model if those tasks went against the policy.
+
+To enforce the policy and help people understand where it applied, we also:
+
+Asked for commitment. Before employees could use the new model on a project in key internal research tools, we required them to attest that they wouldn’t use the new model for the paused kinds of work.
+
+Ruled on unclear cases. People and agents could ask questions about the policy, with a small team answering over 95% within 24 hours and adjudicating unclear cases.
+
+Looked for violations. The same team used groups of AI agents to search for any work that didn’t follow the policy, then investigated potential problems. When we found violations (generally minor and unintentional, as described below), we asked the owners to stop the work or move it to another model.
+
+Revised the policy. We iterated on the policy in response to questions and issues.
+
+Not every case was clear, and some required substantial deliberation. One challenge was work that advances safety and capabilities. In those gray areas, we weighed how much the work would speed up RSI against how much delaying it would set back safety. We generally allowed useful safety work when any capability gain was an indirect side effect: for example, Model 8 could grade a model’s behavior during alignment training, but couldn’t judge which training changes would make it more capable.
+
+Our approach wasn’t designed to stop someone determined to get around the rules, but it largely prevented Model 8 from being used for capabilities research, while allowing safety work to continue.
+
+Results from the pilot
+
+The waiting period was practical to implement, requiring mainly a clear written policy, a small team to interpret it, and AI agents to check compliance. The greatest cost, as intended, was the delay itself, which disrupted normal operations and meant many of our researchers went two weeks without a model that could have sped up their work. We think this approach can be replicated, at Anthropic and elsewhere.
+
+We estimate 0.3% of Model 8’s usage as measured by compute went to capabilities work during the waiting period, compared with 12% during the first 14 days of Model 7’s use, or a reduction of roughly 98%.3 This estimate doesn’t account for allowed work, such as scientific research, whose results could later be used in training (discussed below).
+
+The violations we found were generally minor and unintentional. Some came from gaps in the initial policy. For instance, it wasn’t clear at first whether Model 8 could work on a simulator for training environments. One team briefly used it for this, then switched to another model once we clarified the rules. Other violations were oversights. When staff moved agents to Model 8, that also moved some ongoing capabilities work, so we added a reminder to keep that work on other models. In one case, a researcher started using Model 8 to build an automated search for compute multipliers, not realizing the policy applied but stopping when they found out.
+
+Despite some difficulties, the waiting period largely worked as intended, and indicated what to change to make it more effective next time.
+
+What we learned
+
+This process raised some hard questions. One was how to handle the results of allowed work, such as math and science research, that could also be used to improve capabilities. Results in these fields are valuable and don’t directly increase future frontier model capabilities, but they can also be used to train new models, and so can indirectly speed up progress. As a middle ground, we decided to permit math and science work with Model 8, but keep the results out of training. However, this was challenging to implement: because AI agents can read and build on each other’s results, it was difficult to reliably trace which results came from Model 8.
+
+A preliminary check at the end of the waiting period found no results in training data that should have been held back, but it may have missed some, and we couldn’t be sure we could keep them out over time.4 We can’t yet enforce this rule reliably, so we lifted it after the waiting period, along with the policy’s other limits on using Model 8’s work products. Later models can now be trained on those results.
+
+For future waiting periods, we’re considering setting rules based on where work takes place to help draw a line between work likely to contribute to model training for capabilities and research done for its own sake. We already separate our teams into digital compartments to limit who can see sensitive work. In compartments focused on model training, we could use a broader, simpler definition of what has to wait (e.g., most capabilities-relevant data generation), which would require fewer judgment calls. Elsewhere, research done for its own sake would not be subject to these restrictions. Our security policies would prohibit moving sensitive training work to another compartment to avoid the waiting period. We’re still working out the details.
+
+We’re also considering red-teaming the policy by asking our own researchers to look for ways to advance AI R&D capabilities without breaking the rules. Finding any loopholes would help us improve our approach, and could help policymakers write more careful legislation.
+
+Another hard question was how to tell which models merit a waiting period. The decision necessarily rests on early evaluations, which can underestimate a model. Evaluations that more closely resemble real research would make these decisions easier.
+
+Conclusion
+
+We see this pilot as a proof of concept. It showed that a frontier lab can delay use of its newest model in the research that most accelerates AI development without disrupting safety and security work. It helped that our staff worked to follow the policy’s intent, and that we kept its scope narrow. This meant judging work by its main purpose and effect, and allowing some safety work that can help capabilities indirectly, such as improving the model’s judgment about appropriate and aligned behaviors. We think that was the right tradeoff; a waiting period is most valuable when the time is used to make future models safer.
+
+This was a small first test, covering one model for 14 days under rules we wrote and interpreted ourselves. With a longer wait or a bigger leap in capabilities, the gray areas would matter more. As we learn and as circumstances change, we may adjust our approach, such as by setting stricter rules in training compartments or extending the waiting period for future models.
+
+The pilot shows how a waiting period can work in practice. It reinforced our cautious optimism that legislation requiring such delays could be workable and effective. There are still open questions about how such a law would be implemented. Two of the biggest are which models should be subject to a waiting period (our pilot covers models more capable than their predecessors, but a law would need a standard way to measure this) and how to draw the boundary between allowed uses and disallowed uses. To help AI labs, policymakers, and evaluators learn from our experience, we’re sharing a redacted version of our internal policy.
+
 ### [Getting the most out of Opus 5.6](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)
 2026-12-21 · Claude Blog · Anthropic
 Evidence: first-party · single source · full text
@@ -10770,6 +10678,98 @@ Use 3D Builds to design a low bookshelf with two shelves that fits under my wind
 Use 3D Builds to make a winged unicorn that walks and flaps its wings when I push it. Show off the gears, skip the motors, and make sure I can print it on a home 3D printer.
 
 3D Builds designs count toward your plan’s usage limits, and each design uses more than a typical chat. Our usage policy doesn't allow weapons or copyrighted characters, and Claude is designed to decline those requests. For more on plan usage, file formats, and what’s currently supported, read our Help Center article (opens in new tab).
+
+### [Sophos named the only Leader in the Omdia Universe for Managed Detection & Response Vendors, 2026–27](https://www.sophos.com/en-us/blog/sophos-named-the-only-leader-in-the-omdia-universe-for-managed-detection-response-vendors-2026-27)
+2026-12-21 · Sophos Blogs · Sophos
+Evidence: first-party · single source · full text
+
+> Read the Omdia Universe report > When attackers move faster, detection and response must keep pace The NemesIIS campaign is a stark reminder that organizations cannot afford...
+
+Cyberattacks are moving at unprecedented speed. As attackers increasingly use AI to accelerate exploitation, automate malicious activity, and move across environments, organizations need the ability to detect, investigate, and stop attacks before they become major business disruptions.
+
+We're proud to announce that Sophos has been independently validated to do just that, being named the only Leader in the Omdia Universe: Managed Detection & Response Vendors, 2026–27.
+
+Sophos MDR Plus earned the highest scores for Detection & Response Operations and Service Delivery, and the second-highest score for Breadth & Assurance.
+
+Read the Omdia Universe report >
+
+When attackers move faster, detection and response must keep pace
+
+The NemesIIS campaign is a stark reminder that organizations cannot afford delays between identifying a threat and taking action. Sophos MDR has investigated NemesIIS-related activity on at least 1,600 IIS servers across more than 1,200 customer organizations, highlighting the scale and operational demands of modern attacks.
+
+For security teams, the challenge is determining what's malicious, understanding how far an attack has progressed, and taking the right action before the damage spreads.
+
+Sophos MDR and X-Ops teams have been monitoring NemesIIS activity, investigating suspicious behavior, and developing new detections and protections as attacker techniques evolve. This real-world example underscores the importance of the detection and response capabilities highlighted in Omdia's evaluation.
+
+Omdia Universe is a vendor selection methodology and research report series that evaluates technology providers across solution capability, strategy, and execution. It helps IT decision-makers identify market leaders, challengers, and prospects through comparative analysis.
+
+Accurate detection that helps security teams focus on real threats
+
+When security teams are overwhelmed by alerts, identifying genuine threats quickly becomes increasingly difficult.
+
+Omdia determined Sophos' detection precision as part of their evaluation: 95.5% of escalated Sophos MDR alerts were confirmed as true positives, compared with the evaluated vendor average of 92%.
+
+Through Sophos Fusion, Sophos combines behavioral analytics, cross-domain correlation, and threat intelligence to identify malicious activity across endpoints, identities, cloud environments, and other security technologies.
+
+For customers, that means fewer unnecessary escalations and greater confidence that their MDR provider is focused on threats that require action.
+
+Agentic AI that accelerates security operations without sacrificing accuracy
+
+As attacks accelerate, security operations must be able to investigate and respond at a speed that human analysts alone cannot consistently achieve.
+
+Sophos' Agentic SOC combines AI-driven automation with expert human oversight to accelerate investigations, reduce repetitive work, and help analysts focus on complex threats.
+
+Today:
+
+52% of Sophos MDR cases are closed end-to-end by AI, averaging just 89 seconds from case creation.
+
+Omdia determined Sophos has a 0.55% false-negative rate for alerts automatically closed by AI, compared with the evaluated vendor average of 1.6%.
+
+Sophos uses our AI Trust Engine to validate new agents before deployment, supported by input sanitization, model constraints, and adversarial testing.
+
+Effective AI-driven security operations enable faster, more accurate decisions while maintaining appropriate safeguards. By combining machine-speed investigation with expert oversight, Sophos helps organizations improve operational efficiency and accelerate threat investigation and response without sacrificing accountability.
+
+Global expertise and coordinated response when it matters most
+
+Omdia recognizes Sophos' global security operations footprint, including nine SOCs, the most among evaluated MDR providers. The report also highlights the experience of Sophos MDR analysts, whose average tenure is 4.5 years, compared with approximately 3.8 years across the evaluated providers.
+
+Beyond its global operations, Sophos can take authorized response actions across endpoints, identities, cloud environments, and email. Sophos can disable compromised accounts, revoke active sessions, contain affected workloads, and remove malicious emails from Microsoft 365 and Google Workspace.
+
+Omdia specifically notes that cloud workload and compute-instance quarantine capabilities are uncommon among evaluated MDR providers.
+
+And when an incident requires deeper investigation and response, Sophos MDR Plus includes unlimited critical incident response hours, with no cap on the number of qualifying incidents. Supported by Sophos' in-house incident response expertise, MDR Plus helps organizations address serious threats without having to assemble a response team after an attack has already begun.
+
+Independent recognition of a connected approach to security
+
+The Omdia recognition adds to the list of independent validation for Sophos' approach to cybersecurity. Recent recognitions include:
+
+Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems: Sophos was named a Leader in the inaugural 2026 evaluation, recognizing Sophos Fusion and its integrated approach to security operations.
+
+IDC MarketScape for Worldwide Managed Detection and Response Services for Midmarket 2026 Vendor Assessment: Sophos was named a Leader for its MDR capabilities.
+
+2026 KuppingerCole Analyst Leadership Compass for Managed Detection & Response: Sophos was recognized across four leadership categories: Overall, Product, Innovation, and Market.
+
+G2 Winter 2027 Reports: Sophos earned the No. 1 Overall MDR ranking for the 10th consecutive seasonal report.
+
+Is your MDR ready for today's threats?
+
+The speed and sophistication of modern attacks are changing what organizations should expect from their MDR provider. Organizations need an MDR service that can:
+
+Identify genuine threats accurately, reducing unnecessary alerts and helping security teams focus on what matters.
+
+Investigate and respond at speed, combining AI-driven automation with experienced human analysts.
+
+Act across the environment, containing threats that move between endpoints, identities, cloud workloads, and email.
+
+Provide expert support during serious incidents, with clearly defined response capabilities and responsibilities.
+
+Sophos brings these capabilities together through Sophos Fusion, helping organizations strengthen their defenses without adding operational complexity. Omdia's recognition provides further independent validation of this approach.
+
+Learn more about Sophos managed detection and response.
+
+Download the Omdia Universe report >
+
+Source: Omdia Universe: Managed Detection & Response Vendors, 2026–27, Jonathan Ong and Robin Ody, December 11, 2026.
 
 ### [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)
 2026-12-21 · OpenAI Blog
@@ -13393,6 +13393,14 @@ PHP Changelog and supported versions
 
 CISA Known Exploited Vulnerabilities catalog, version 2026.12.16
 
+### [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)
+2026-12-18 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> Prebuilt answer cards gave us a different tradeoff
+
+Prebuilt answer cards gave us a different tradeoff. Our teams designed and built each card ahead of time, choosing what it could show and how it would look. For common requests with predictable formats, like checking the weather or displaying a stock’s price history, answer cards were fast and beautiful. The model could specify the parameters in just a few tokens, and our clients could render a polished, native interface.However, answer cards could become much less useful with even a small change in the user’s ask. For example, our prebuilt weather card showed a forecast for one location. If someone wanted to compare the weather in two cities, ChatGPT could show the card twice, but it couldn’t put the forecasts side by side to make the comparison easier. Investing in designing, building, and testing a card for each new user request didn’t make sense. Across the billions of messages⁠ our users send to ChatGPT each day, the diversity and scope called for far more interfaces than we could reasonably anticipate and build ahead of time. Even if we built all of these interfaces (perhaps agentically), the model would still need to do more work deciding whether each request could benefit from a card and, if so, which one.
+
 ### [16 Top Cybersecurity Companies in Dallas](https://news.google.com/rss/articles/CBMia0FVX3lxTE9jY2NrRmx5dmRPbnNVdnk2YkV1Z0hZakc2b0ctM0EzaVBpcFRlM21vZkFFYkVNT0xfUHVPbnl3a1RMRGhPOWkydC1lc2llcmdHMTdsMXptd1ZxS1dQWHlUbnFNVGx4aUNkN2xB?oc=5)
 2026-12-18 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
@@ -13413,6 +13421,10 @@ Evidence: aggregator · aggregator only · no text
 2026-12-18 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
+### [Who owns the disruption? The case for a Chief Enterprise Resilience Officer](https://news.google.com/rss/articles/CBMisAFBVV95cUxONXFndFdmQzZOUk8tT2RIbEVJa3Vvel9BQ3poOGpxQkRzbTBwZVlRbDkya3NlNDFsUjRWZ0UyX1BRN2MxQzdmdXFsdlNPby1vQmdtQ0N3QWJVbDNDMl85eVpoOGlTRXJIS0EydmQ4bk9lQTBmZUl2aVRZUkNQTDdudjZJYVVscjJBcG5WTDYycTd1Xzk5QzMxUUF3dnQ5c2pxRXA3TkZhMnVwUVdjeVFyQQ?oc=5)
+2026-12-18 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
 ### [Scaling AI securely across manufacturing](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNWdoVHNDeVRfc1dKN1E1QWVxcngzaXE2OFlFbDd4anZ4UVNGWjE2RUIxb3c2YmRIMEctQW5QZnpRb0lYSWk3UzAtakQ3UWZmZGpPSFlLdHZIbkJxemg4WjFYWE44dUVSTEVEa2RoZmlnUGJZYWM4dUIwc2pKS1pjTA?oc=5)
 2026-12-18 · Google News: EY · Secureworks
 Evidence: aggregator · aggregator only · no text
@@ -13420,18 +13432,6 @@ Evidence: aggregator · aggregator only · no text
 ### [Scaling trusted AI in financial services](https://news.google.com/rss/articles/CBMigAFBVV95cUxQS25RUmd5bVh6YlFtVnFwZXppV2JYXzhFMXo1cDlYQUhtekUyR0Z1TDRDZWg5eWF0TUl1ZXRZUWRGUmtNa2JKWmNQYjIyeXVoRDlicG5LSWw4RVVsSEtxdjJkU2thUUJ3Q2tVWXNvTGdjYVdIbVlRU1MxTFdlQVBJXw?oc=5)
 2026-12-18 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
-
-### [Who owns the disruption? The case for a Chief Enterprise Resilience Officer](https://news.google.com/rss/articles/CBMisAFBVV95cUxONXFndFdmQzZOUk8tT2RIbEVJa3Vvel9BQ3poOGpxQkRzbTBwZVlRbDkya3NlNDFsUjRWZ0UyX1BRN2MxQzdmdXFsdlNPby1vQmdtQ0N3QWJVbDNDMl85eVpoOGlTRXJIS0EydmQ4bk9lQTBmZUl2aVRZUkNQTDdudjZJYVVscjJBcG5WTDYycTd1Xzk5QzMxUUF3dnQ5c2pxRXA3TkZhMnVwUVdjeVFyQQ?oc=5)
-2026-12-18 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)
-2026-12-18 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> Prebuilt answer cards gave us a different tradeoff
-
-Prebuilt answer cards gave us a different tradeoff. Our teams designed and built each card ahead of time, choosing what it could show and how it would look. For common requests with predictable formats, like checking the weather or displaying a stock’s price history, answer cards were fast and beautiful. The model could specify the parameters in just a few tokens, and our clients could render a polished, native interface.However, answer cards could become much less useful with even a small change in the user’s ask. For example, our prebuilt weather card showed a forecast for one location. If someone wanted to compare the weather in two cities, ChatGPT could show the card twice, but it couldn’t put the forecasts side by side to make the comparison easier. Investing in designing, building, and testing a card for each new user request didn’t make sense. Across the billions of messages⁠ our users send to ChatGPT each day, the diversity and scope called for far more interfaces than we could reasonably anticipate and build ahead of time. Even if we built all of these interfaces (perhaps agentically), the model would still need to do more work deciding whether each request could benefit from a card and, if so, which one.
 
 ### [Investigate AI Threats with Falcon Guardian and CrowdStrike MCP](https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/)
 2026-12-18 · CrowdStrike Blog · CrowdStrike
@@ -13616,6 +13616,228 @@ Much of the danger comes from the risk of discoveries spreading, so we’ve been
 These steps are voluntary. We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.
 
 Although we can’t stop every advance from spreading, the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. Every frontier developer should disclose how its released models could speed up AI research, and what it’s doing about these risks.
+
+### [Seven security projects for defenders to start now](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
+2026-12-18 · Claude Blog · SentinelOne
+Evidence: first-party · single source · full text
+
+> VulnCheck found that nearly 29% (opens in new tab) of the vulnerabilities first known to be exploited in 2025 were under attack on or before the day their CVE was published
+
+In the first post (opens in new tab) in our series Giving defenders the advantage, we covered six steps defenders can take right away to find and close security gaps. Most of them are within a security team's reach in days or weeks. Now we’re sharing the work that requires more investment.
+
+These projects take time and budget, and many need buy-in from teams beyond security. None of them are new ideas, but what has changed is how much time defenders have when something goes wrong. In our September threat intelligence report (opens in new tab), we described a compromise that went from one stolen developer token to full administrative control of a cloud environment in roughly three hours.
+
+We know most security teams are already deep in fixing vulnerabilities, and a list of multi-quarter projects may feel daunting. In our experience, AI can now take on much of the work that used to stall projects like these, and we point out where in the sections below. Each project has a first step you can take now, and each makes the routine work easier once it's in place.
+
+1. Build observability that agents can use
+
+The first step: Pick the 10 questions you would need answered in the first hour of an incident, and time how long each takes today.
+
+What did this identity touch in the last 30 days? Which hosts talked to this address? Who owns this service, and what breaks if we turn it off?
+
+In our previous post (opens in new tab), we recommended collecting logs centrally, keeping them well beyond 90 days, and giving agents read-only access. The longer project is making that data complete and accessible.
+
+Mandiant reports that attackers deliberately target (opens in new tab) edge and core network devices such as VPNs and routers, which typically lack endpoint detection and response (EDR) telemetry. Bring logs from those devices, along with hypervisors, SaaS applications, build systems, and your own AI agents, into the same pipeline.
+
+Then make the data easy to understand and analyze. When possible, normalize events to a common schema such as OCSF (opens in new tab), synchronize clocks and record events in UTC, and use consistent identifiers for users, hosts, and workloads. Document what each field means. An agent, like a new analyst, may draw the wrong conclusion from an undocumented field.
+
+Logs say what happened, but not whether it matters. Give agents read access to the context analysts carry in their heads: source code, asset inventory, service ownership, network topology, change records, and past incident reports. That combined access would be valuable to an attacker, so give each agent its own identity, limit it to the sources it needs, and treat what it reads in logs as untrusted input. At Anthropic, human analysts can query all security-critical logs (opens in new tab) in natural language, and each investigation can be audited for exactly what Claude examined.
+
+Remember that logs themselves can be compromised or altered. Protect your observability infrastructure at least as strongly as your most critical systems, and have backup plans for what happens if it’s compromised or becomes untrustworthy.
+
+2. Build an evergreen estate map
+
+The first step: Pick 10 hosts, services, or cloud accounts from last week's alerts and look each one up in your asset inventory. Count how many are listed, have a current owner, describe the asset’s function, and show what they connect to.
+
+Many asset inventories are incomplete, out of date, or not easily accessible by an agent. That costs time during an attack, when responders have to work out what a compromised system is and what it can reach before they can act. Responders who already have those answers can act much faster.
+
+To have those answers ready, build a complete, current map of your assets. Include anything an attacker could target, use to get in, or use to move laterally within your organization. Make sure to include network and operational technology (OT) devices as well as servers and workstations. For each asset, record what it is, who owns it, what it does, what data it holds, and how it connects to everything else. For OT, the asset inventory guidance (opens in new tab) from CISA and its partners is a good place to start.
+
+Keep the map evergreen by having agents maintain it, so that it stays accurate as your environment changes. They can reconcile data from cloud accounts, identity providers, EDR, network scans, and code repositories, and update the map with what is learned during investigations.
+
+You don’t need to build or buy a complex system. An agent can create the map and store it on infrastructure you already have, such as a cloud object store, a git repository, or a database. If you already have an inventory system, make sure it covers every asset type in enough detail and is accessible to agents. Keep a versioned backup copy of the map in a place outside your core infrastructure. Secure the map and limit who and what can read it, because it could show an attacker where to go next.
+
+3. Design infrastructure for resilience and flexibility
+
+The first step: Choose one critical service and find out how long it takes to rebuild from scratch, without using your production identity provider or any credential an intruder could hold.
+
+Some attacks will get through, so the goal is to limit how far an intruder can go and how long it takes you to recover.
+
+Attackers understand this, too. Mandiant found ransomware operators actively targeting (opens in new tab) backup infrastructure, identity services, and virtualization management planes. Keep immutable backups in a separate administrative domain, with credentials that don't depend on your production directory, and test full restores on a schedule.
+
+To limit the blast radius, we recommend (opens in new tab) that teams authenticate and authorize every request between services as if it came from the internet. Isolate services by workload identity, with network segmentation as a backstop, and deny egress by default so that a compromised host has few places to send data. Hold the agents you deploy to the same standard, with their own identities, narrow permissions, and a sandbox.
+
+Flexibility matters as much as hardening. If your infrastructure is defined in code and built from known-good images, you can replace a suspect host instead of cleaning it, once you’ve captured the evidence you need to investigate. If credentials are short-lived and rotation is automated, you can rotate quickly. Plan separately for signing keys, CA roots, and secrets held by third parties. Build and test the switches you would want in an emergency, such as cutting off a vendor's access, disabling a feature, or running a service in a degraded mode.
+
+For legacy systems that can't be rebuilt, isolate them, monitor them closely, and put a date on their replacement. Migrations that were once too expensive to justify are worth considering again (opens in new tab), because models are increasingly efficient at reading old code, documenting it, writing the tests it lacks, and ensuring a migration or rewrite passes the tests.
+
+4. Shorten vulnerability and patch timelines
+
+The first step: Take your last 20 critical vulnerabilities and map where the time went between disclosure and a verified fix in production. Separate the hours spent working from the days spent waiting for an owner, an approval, a test environment, or a maintenance window.
+
+In Verizon's latest Data Breach Investigations Report (opens in new tab), organizations fully remediated only 26% of the CISA Known Exploited Vulnerabilities found in their environments in 2025, down from 38% the year before. The median time to full resolution rose from 32 days to 43. We observed the same pressure in Project Glasswing (opens in new tab), where progress was limited by how quickly vulnerabilities could be verified, disclosed, and patched.
+
+As of December 5, 2026, Claude models had surfaced 60,727 candidate vulnerabilities in open-source software. Anthropic had reported 5,279 of them to maintainers, and 1,424 had been patched. Source (opens in new tab).
+
+We recommend patching critical flaws in internet-facing systems within 24 hours of a patch’s release, and other exploited or reachable vulnerabilities within days. A patch isn't the only way to get there. As we described in our previous post (opens in new tab), a configuration or security posture change can sometimes mitigate a vulnerability on its own.
+
+Few organizations can get there by asking people to work faster. The process has to change:
+
+Assign every asset and repository an owner, so that findings route automatically.
+
+Prioritize by exploitation and reachability in your environment, using inputs like EPSS (opens in new tab) and SSVC (opens in new tab), rather than by CVSS (opens in new tab) score alone.
+
+Agree on classes of change that are pre-approved, such as OS updates, security fixes to dependencies, and base image rebuilds, and let them ship without slow processes like change boards.
+
+For routine dependency updates, pin versions and wait a reasonable period of time before adopting a new release, so that you don’t automatically ship a compromised package. Use a Software Composition Analysis (SCA) tool to scan dependencies for known risks before upgrading.
+
+Invest in automated tests, canary deployments, and fast rollback. Teams hesitate to patch because they fear an outage, and the way to fix that is to make a bad patch cheap to catch and undo. The resilience work we recommend above is vital here: if you can roll back or rebuild quickly, you can confidently let agents ship more patches.
+
+Verify the fix on the running system. A closed ticket is not evidence that the vulnerability is gone.
+
+AI can help at each stage, by deduplicating and validating findings, writing the missing tests, and proposing fixes. Start with low-risk systems, measure how often the fixes hold, and widen the scope as the evidence supports it.
+
+A one-time investment in a threat model and a sandbox supports a repeating cycle of discovery, verification, triage, and patching. Source (opens in new tab).
+
+There will also be times when no patch exists. VulnCheck found that nearly 29% (opens in new tab) of the vulnerabilities first known to be exploited in 2025 were under attack on or before the day their CVE was published. Decide ahead of time which mitigations you can apply within hours, whether that is disabling a feature, restricting access, or taking a system offline. Ask your vendors how quickly they ship fixes, and write the answer into your contracts.
+
+5. Require AI security review and threat modeling on every change
+
+The first step: Take the last 10 vulnerabilities found in your own code and run an agent's review against the pull requests that introduced them. The number it catches shows how much of that work a required review could have prevented.
+
+In April, we recommended adding AI code review to CI (opens in new tab) and blocking merges on high-confidence security findings. Make an agent's security review mandatory on every pull request, including the ones other agents write, and include infrastructure as code and pipeline configuration. Run it in advisory mode on a few repositories first and tune it until developers trust the findings, then make it a required check with a logged path for exceptions.
+
+Keep a threat model in each repository, and update it in the same pull request as any change that affects it. Many teams threat model once at design time, and the document goes stale as the code changes. If you don't have one yet, the Claude Security plugin (opens in new tab) (beta) can read your code and draft a version for you to review.
+
+An agent can compare each change against the model and flag a new entry point, data flow, dependency, or trust boundary that it doesn't cover, then draft the update for the author to approve. A current threat model also gives the reviewing agent the context to tell which findings matter.
+
+6. Plan for faster, overlapping incidents
+
+The first step: List the steps in your incident response plan that need a person to act. For each one, ask whether it could be decided in advance, delegated to whoever is on call, or prepared by an agent so that a person only has to approve or reject it.
+
+Many plans assume one incident at a time and a day or two to get organized. In the fastest quarter of cases (opens in new tab) investigated by Palo Alto Networks Unit 42, attackers went from initial access to data exfiltration in 72 minutes. CrowdStrike found that criminal intruders took 29 minutes on average (opens in new tab) in 2025 to move from the first system they compromised to another, and the fastest took 27 seconds. A low-severity alert can become a serious incident before anyone has opened the ticket.
+
+Decide and document which containment actions can run automatically, which the on-call responder can take alone, and which need an escalation. Revoking a session or isolating a laptop is easy to reverse and is a good candidate for automation. Shutting down a revenue system is a business decision, and the business should make it before the incident, with the thresholds recorded.
+
+Do what you can in advance to make sure this is an easy call for an executive, rather than requiring further deliberation. Agents are well suited to gathering evidence, building timelines, and drafting updates. People should still own the major containment calls, disclosure, and what you tell customers.
+
+Plan for losing the tools you respond with. Set up out-of-band communications, break-glass accounts, and offline copies of your runbooks and contact lists. Put retainers in place with an incident response firm and outside counsel, and know your notification deadlines. If AI is part of your response, confirm that it is approved for incident data and apply for Defense Access (opens in new tab) in Anthropic’s Cyber Verification Program now.
+
+Hold a practice exercise with the key personnel involved in incident response. In an earlier guide, we suggested a tabletop with five incidents in the same week (opens in new tab), and we still think it's the right exercise. Include legal, communications, and the executives who would have to make the hard calls, and add a scenario where a key supplier or your identity provider is the one compromised. CISA's tabletop packages (opens in new tab) and NIST SP 800-61 Rev. 3 (opens in new tab) are good places to start.
+
+7. Accelerate the move to post-quantum cryptography
+
+The first step: Name an owner for your post-quantum cryptography (PQC) migration and start the inventory, covering both key exchange and signatures.
+
+Earlier this month, the US government urged organizations to move to NIST's post-quantum standards as soon as possible, and we joined others in the industry in strongly supporting (opens in new tab) that guidance. Our joint statement with OpenAI (opens in new tab) has more background, including our plan to move our own migration up to the first half of 2027, with critical systems finishing earlier.
+
+The NSA's guidance (opens in new tab) is written for National Security Systems, but it is a good starting point for any security team. Start with an inventory of where you use cryptography across your applications, infrastructure, and suppliers, then assess the risk, prioritize, and make changes. Agents can do much of the searching by scanning code and configurations for cryptographic libraries, algorithms, and certificates, and they can keep the inventory current as your systems change.
+
+NIST's paper on crypto agility (opens in new tab) covers how to approach a transition to systems that can swap algorithms without major rework, which is a good idea. Much of your cryptography lives in products you buy, so ask your vendors for their timelines as well.
+
+This work depends on the other projects in this post. A good inventory, automated certificate and key rotation, and a fast, safe path to production all make the migration shorter.
+
+Kick these off now
+
+All of these projects will take time, which is the reason to start them now. Give each one a named owner, a budget line, and a metric to track:
+
+Observability: how long it takes to answer your 10 incident questions.
+
+Estate map: the share of assets with a verified owner and a recent update.
+
+Resilience: how long it takes to rebuild a critical service from scratch.
+
+Patching: the median time from disclosure to a verified fix in production.
+
+Security review: the share of repositories with a required agent review and a current threat model.
+
+Incident response: the time from first alert to containment in your last real incident or live exercise.
+
+PQC: the share of your systems covered by a cryptographic inventory.
+
+Measure where you stand today, even if you won’t like the numbers, and share the results with your leadership and board. Your own baseline is usually the most useful evidence in a budget request.
+
+We remain optimistic that AI will favor defense (opens in new tab) in the long run. How much agents can help depends on the data they can reach and how safely you can ship changes, and these seven projects aim to improve both.
+
+We'd like to hear what you've tried in your organization, what has and hasn't worked, and where you still need support. Reach out to your account team or write to us at cyber-defenders@anthropic.com.
+
+### [Salesforce’s Meir Amiel on why safeguards belong in architecture](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)
+2026-12-18 · Claude Blog · Secureworks
+Evidence: first-party · single source · full text
+
+> Meir Amiel, the company’s President and Chief Trust and Infrastructure Officer, is responsible for the trust and infrastructure foundations those customers rely on every day:...
+
+Salesforce connects companies to their customers across sales, service, marketing, commerce, and more. Meir Amiel, the company’s President and Chief Trust and Infrastructure Officer, is responsible for the trust and infrastructure foundations those customers rely on every day: availability, security, governance, and compliance. Salesforce and Anthropic’s security teams have worked closely together on new security and privacy capabilities intended to make frontier AI more practical for enterprise use.
+
+We spoke with Amiel about what Salesforce needed from safeguards for frontier models, how automated review in Claude’s Enterprise Frontier Safeguards (opens in new tab) will handle customer data, and the questions he'd ask any AI provider.
+
+How do more capable models change what you need from the systems around them?
+
+These models have become more capable. But as their capabilities increase, the bar for the surrounding system has to rise too. Security, privacy, and controls need to be built into the architecture from the beginning.
+
+Why did Salesforce work with Anthropic on safeguards for frontier models?
+
+Our customers have trusted us with their data for more than two decades. That experience is exactly why we wanted to help think this through with Anthropic rather than wait on the sidelines.
+
+We need safeguards against the most serious risks that come with frontier models. But we also have to protect what our customers are accountable for every day: the privacy of their data, their regulatory obligations, and their ability to run, audit, and attest to their own controls. We didn't want to solve one problem by creating another. The architecture has to deliver both at equal weight.
+
+What’s different about Enterprise Frontier Safeguards?
+
+We're part of the Enterprise Frontier Safeguards private beta, and what's encouraging to me is that we’ve been able to work together on security and privacy capabilities at the architecture level, not just the policy level.
+
+One good example is automated review. The review is designed to be machine-only and ephemeral. Customer content is analyzed in memory for the task and isn’t retained by the review system. What comes out is intentionally limited to defined findings and operational signals, not customer content.
+
+That's meaningful progress toward the kind of architecture enterprises need: advancing safety while preserving customer privacy and control. There's still more work to do to meet the full trust expectations of some organizations, but this is an important step forward.
+
+Why prioritize safeguards right now?
+
+Everyone sees the generational potential of AI and the value it can create for their organizations, so they're going to find ways to use it. If we don't give customers a trusted path, they'll find their own. And that's where mistakes can introduce real security, privacy, and compliance risks.
+
+That’s why trust has to be built in at the foundational layer, not added after the fact. We need to give organizations a secure, governed way to use AI from the start, so they can capture the upside without introducing unnecessary risk.
+
+What would you tell other security leaders weighing frontier AI right now?
+
+Don't stop at the policy level. Dig into the architecture and ask the hard questions. Ask who holds the keys, where the data actually lives, whether an operator can get into a running system without you knowing, and what happens if the software itself fails or is compromised.
+
+Safety monitoring matters, but how you build it matters just as much. You have to ask what data is being analyzed, who can access it, what gets retained, what comes out of that review, and where those signals ultimately live. The goal should be to strengthen safeguards without giving up the privacy and control enterprises expect.
+
+What do you want to make possible next?
+
+What excites me is what this will make possible for customers. There are still workloads organizations are understandably hesitant to bring to frontier AI because the data is highly sensitive, the environment is regulated, or their trust requirements are especially high. The opportunity now is to keep raising the trust bar across security, privacy, governance, and customer control, so more organizations can use these capabilities safely and with confidence.
+
+There’s still more work to do, but this is the direction we need to keep pushing: raising the bar across security, privacy, governance, and customer control so organizations can use these capabilities with confidence. Our customers have trusted us with their data for more than two decades. As the stakes get higher, our responsibility is to keep earning that trust.
+
+Learn more about Enterprise Frontier Safeguards (opens in new tab), now in public beta.
+
+Salesforce Ventures is an investor in Anthropic.
+
+### [Morgan Stanley works with Claude to investigate financial differences and help fund administration](https://claude.com/resources/articles/morgan-stanley-works-with-claude)
+2026-12-18 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> The first month it was used, the agent processed 18,000 differences, or breaks as they’re known in finance, across multiple systems to investigate and identify their causes
+
+When Morgan Stanley (opens in new tab) closes its books each month, finance staff known as controllers trace information across multiple systems to find out why some records don’t match. Morgan Stanley worked with Anthropic to build an AI agent that helps them investigate. The first month it was used, the agent processed 18,000 differences, or breaks as they’re known in finance, across multiple systems to investigate and identify their causes.
+
+Morgan Stanley Fund Services (MSFS), which provides key back-office operations for hedge funds, is also working with Claude. Client-specific rules and exceptions add steps to workflows that teams must navigate each day. Claude-powered agents (opens in new tab) can help handle those rules, investigate exceptions, and work through complex processes. In both businesses, the agents give Morgan Stanley’s people more time for analysis and judgment.
+
+Investigating breaks in finance
+
+In under five months, Morgan Stanley worked with Anthropic to develop an agent​​ using Claude Sonnet 4.6. Now in production, the agent builds on controllers’ expertise to help them investigate breaks and suggests actions for their review, so they can spend more time on analysis, judgment, and strategic decisions. Morgan Stanley plans to move the agent to a more powerful model, Claude Opus 5.5.
+
+Morgan Stanley is now building more of the controllers’ expertise into agents across products, processes, and financial controls, while maintaining rigorous oversight.
+
+"We're no longer talking about what AI might do. We're seeing it work in production, tackling some of the most time-consuming work in Finance," said Sharon Yeshaya, Chief Financial Officer of Morgan Stanley. "Together with Anthropic, we're putting the expertise of our controllers to work in an entirely new way—solving problems faster, strengthening our controls, and giving our people more time to focus on judgment and insights that matter most. And we're just getting started."
+
+Applying agents across fund administration
+
+Morgan Stanley Fund Services runs critical operations for more than 350 hedge fund clients globally, from keeping their books and records to calculating what their funds are worth and serving their investors. It has nearly $1 trillion in assets under administration. The business is embedding agents powered by Opus 5.5 across daily reconciliations, monthly net asset value (NAV) processes, investor servicing, financial reporting, and tax.
+
+As hedge funds become more complex, administering them typically requires more manual work. MSFS is using agents to take on that work and serve clients faster as they grow.
+
+"AI agents have the potential to fundamentally change the economics of fund administration," said Jessica Zoob, Chief Executive Officer of Morgan Stanley Fund Services. "Every new client and layer of complexity has historically meant more manual work. With Claude, we can start to break that link—absorbing complexity into our workflows so we can grow with our clients and serve them better and faster. Our ambition is to agentify the business, not just automate individual tasks."
+
+Across both businesses, Morgan Stanley professionals remain accountable for oversight, controls, and outcomes. Shared technology, testing, and monitoring will let teams build on existing agents rather than start from scratch each time.
 
 ### [Your Environment Changes Constantly. Your Asset Inventory Should Too. by Zoey Chu](https://www.vectra.ai/blog/asset-inventory)
 2026-12-18 · Vectra AI Blog · Vectra AI
@@ -13852,228 +14074,6 @@ The lesson from our own repositories is simple: build the inventory before you a
 For the code you write, the Snyk Code post-quantum rule flags quantum-vulnerable public-key cryptography across 21 languages in the IDE, CLI, and pull requests. For a step-by-step plan, read Planning your post-quantum migration with Snyk.
 
 Try the Agentic CBOM toolkit on GitHub
-
-### [Seven security projects for defenders to start now](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
-2026-12-18 · Claude Blog · SentinelOne
-Evidence: first-party · single source · full text
-
-> VulnCheck found that nearly 29% (opens in new tab) of the vulnerabilities first known to be exploited in 2025 were under attack on or before the day their CVE was published
-
-In the first post (opens in new tab) in our series Giving defenders the advantage, we covered six steps defenders can take right away to find and close security gaps. Most of them are within a security team's reach in days or weeks. Now we’re sharing the work that requires more investment.
-
-These projects take time and budget, and many need buy-in from teams beyond security. None of them are new ideas, but what has changed is how much time defenders have when something goes wrong. In our September threat intelligence report (opens in new tab), we described a compromise that went from one stolen developer token to full administrative control of a cloud environment in roughly three hours.
-
-We know most security teams are already deep in fixing vulnerabilities, and a list of multi-quarter projects may feel daunting. In our experience, AI can now take on much of the work that used to stall projects like these, and we point out where in the sections below. Each project has a first step you can take now, and each makes the routine work easier once it's in place.
-
-1. Build observability that agents can use
-
-The first step: Pick the 10 questions you would need answered in the first hour of an incident, and time how long each takes today.
-
-What did this identity touch in the last 30 days? Which hosts talked to this address? Who owns this service, and what breaks if we turn it off?
-
-In our previous post (opens in new tab), we recommended collecting logs centrally, keeping them well beyond 90 days, and giving agents read-only access. The longer project is making that data complete and accessible.
-
-Mandiant reports that attackers deliberately target (opens in new tab) edge and core network devices such as VPNs and routers, which typically lack endpoint detection and response (EDR) telemetry. Bring logs from those devices, along with hypervisors, SaaS applications, build systems, and your own AI agents, into the same pipeline.
-
-Then make the data easy to understand and analyze. When possible, normalize events to a common schema such as OCSF (opens in new tab), synchronize clocks and record events in UTC, and use consistent identifiers for users, hosts, and workloads. Document what each field means. An agent, like a new analyst, may draw the wrong conclusion from an undocumented field.
-
-Logs say what happened, but not whether it matters. Give agents read access to the context analysts carry in their heads: source code, asset inventory, service ownership, network topology, change records, and past incident reports. That combined access would be valuable to an attacker, so give each agent its own identity, limit it to the sources it needs, and treat what it reads in logs as untrusted input. At Anthropic, human analysts can query all security-critical logs (opens in new tab) in natural language, and each investigation can be audited for exactly what Claude examined.
-
-Remember that logs themselves can be compromised or altered. Protect your observability infrastructure at least as strongly as your most critical systems, and have backup plans for what happens if it’s compromised or becomes untrustworthy.
-
-2. Build an evergreen estate map
-
-The first step: Pick 10 hosts, services, or cloud accounts from last week's alerts and look each one up in your asset inventory. Count how many are listed, have a current owner, describe the asset’s function, and show what they connect to.
-
-Many asset inventories are incomplete, out of date, or not easily accessible by an agent. That costs time during an attack, when responders have to work out what a compromised system is and what it can reach before they can act. Responders who already have those answers can act much faster.
-
-To have those answers ready, build a complete, current map of your assets. Include anything an attacker could target, use to get in, or use to move laterally within your organization. Make sure to include network and operational technology (OT) devices as well as servers and workstations. For each asset, record what it is, who owns it, what it does, what data it holds, and how it connects to everything else. For OT, the asset inventory guidance (opens in new tab) from CISA and its partners is a good place to start.
-
-Keep the map evergreen by having agents maintain it, so that it stays accurate as your environment changes. They can reconcile data from cloud accounts, identity providers, EDR, network scans, and code repositories, and update the map with what is learned during investigations.
-
-You don’t need to build or buy a complex system. An agent can create the map and store it on infrastructure you already have, such as a cloud object store, a git repository, or a database. If you already have an inventory system, make sure it covers every asset type in enough detail and is accessible to agents. Keep a versioned backup copy of the map in a place outside your core infrastructure. Secure the map and limit who and what can read it, because it could show an attacker where to go next.
-
-3. Design infrastructure for resilience and flexibility
-
-The first step: Choose one critical service and find out how long it takes to rebuild from scratch, without using your production identity provider or any credential an intruder could hold.
-
-Some attacks will get through, so the goal is to limit how far an intruder can go and how long it takes you to recover.
-
-Attackers understand this, too. Mandiant found ransomware operators actively targeting (opens in new tab) backup infrastructure, identity services, and virtualization management planes. Keep immutable backups in a separate administrative domain, with credentials that don't depend on your production directory, and test full restores on a schedule.
-
-To limit the blast radius, we recommend (opens in new tab) that teams authenticate and authorize every request between services as if it came from the internet. Isolate services by workload identity, with network segmentation as a backstop, and deny egress by default so that a compromised host has few places to send data. Hold the agents you deploy to the same standard, with their own identities, narrow permissions, and a sandbox.
-
-Flexibility matters as much as hardening. If your infrastructure is defined in code and built from known-good images, you can replace a suspect host instead of cleaning it, once you’ve captured the evidence you need to investigate. If credentials are short-lived and rotation is automated, you can rotate quickly. Plan separately for signing keys, CA roots, and secrets held by third parties. Build and test the switches you would want in an emergency, such as cutting off a vendor's access, disabling a feature, or running a service in a degraded mode.
-
-For legacy systems that can't be rebuilt, isolate them, monitor them closely, and put a date on their replacement. Migrations that were once too expensive to justify are worth considering again (opens in new tab), because models are increasingly efficient at reading old code, documenting it, writing the tests it lacks, and ensuring a migration or rewrite passes the tests.
-
-4. Shorten vulnerability and patch timelines
-
-The first step: Take your last 20 critical vulnerabilities and map where the time went between disclosure and a verified fix in production. Separate the hours spent working from the days spent waiting for an owner, an approval, a test environment, or a maintenance window.
-
-In Verizon's latest Data Breach Investigations Report (opens in new tab), organizations fully remediated only 26% of the CISA Known Exploited Vulnerabilities found in their environments in 2025, down from 38% the year before. The median time to full resolution rose from 32 days to 43. We observed the same pressure in Project Glasswing (opens in new tab), where progress was limited by how quickly vulnerabilities could be verified, disclosed, and patched.
-
-As of December 5, 2026, Claude models had surfaced 60,727 candidate vulnerabilities in open-source software. Anthropic had reported 5,279 of them to maintainers, and 1,424 had been patched. Source (opens in new tab).
-
-We recommend patching critical flaws in internet-facing systems within 24 hours of a patch’s release, and other exploited or reachable vulnerabilities within days. A patch isn't the only way to get there. As we described in our previous post (opens in new tab), a configuration or security posture change can sometimes mitigate a vulnerability on its own.
-
-Few organizations can get there by asking people to work faster. The process has to change:
-
-Assign every asset and repository an owner, so that findings route automatically.
-
-Prioritize by exploitation and reachability in your environment, using inputs like EPSS (opens in new tab) and SSVC (opens in new tab), rather than by CVSS (opens in new tab) score alone.
-
-Agree on classes of change that are pre-approved, such as OS updates, security fixes to dependencies, and base image rebuilds, and let them ship without slow processes like change boards.
-
-For routine dependency updates, pin versions and wait a reasonable period of time before adopting a new release, so that you don’t automatically ship a compromised package. Use a Software Composition Analysis (SCA) tool to scan dependencies for known risks before upgrading.
-
-Invest in automated tests, canary deployments, and fast rollback. Teams hesitate to patch because they fear an outage, and the way to fix that is to make a bad patch cheap to catch and undo. The resilience work we recommend above is vital here: if you can roll back or rebuild quickly, you can confidently let agents ship more patches.
-
-Verify the fix on the running system. A closed ticket is not evidence that the vulnerability is gone.
-
-AI can help at each stage, by deduplicating and validating findings, writing the missing tests, and proposing fixes. Start with low-risk systems, measure how often the fixes hold, and widen the scope as the evidence supports it.
-
-A one-time investment in a threat model and a sandbox supports a repeating cycle of discovery, verification, triage, and patching. Source (opens in new tab).
-
-There will also be times when no patch exists. VulnCheck found that nearly 29% (opens in new tab) of the vulnerabilities first known to be exploited in 2025 were under attack on or before the day their CVE was published. Decide ahead of time which mitigations you can apply within hours, whether that is disabling a feature, restricting access, or taking a system offline. Ask your vendors how quickly they ship fixes, and write the answer into your contracts.
-
-5. Require AI security review and threat modeling on every change
-
-The first step: Take the last 10 vulnerabilities found in your own code and run an agent's review against the pull requests that introduced them. The number it catches shows how much of that work a required review could have prevented.
-
-In April, we recommended adding AI code review to CI (opens in new tab) and blocking merges on high-confidence security findings. Make an agent's security review mandatory on every pull request, including the ones other agents write, and include infrastructure as code and pipeline configuration. Run it in advisory mode on a few repositories first and tune it until developers trust the findings, then make it a required check with a logged path for exceptions.
-
-Keep a threat model in each repository, and update it in the same pull request as any change that affects it. Many teams threat model once at design time, and the document goes stale as the code changes. If you don't have one yet, the Claude Security plugin (opens in new tab) (beta) can read your code and draft a version for you to review.
-
-An agent can compare each change against the model and flag a new entry point, data flow, dependency, or trust boundary that it doesn't cover, then draft the update for the author to approve. A current threat model also gives the reviewing agent the context to tell which findings matter.
-
-6. Plan for faster, overlapping incidents
-
-The first step: List the steps in your incident response plan that need a person to act. For each one, ask whether it could be decided in advance, delegated to whoever is on call, or prepared by an agent so that a person only has to approve or reject it.
-
-Many plans assume one incident at a time and a day or two to get organized. In the fastest quarter of cases (opens in new tab) investigated by Palo Alto Networks Unit 42, attackers went from initial access to data exfiltration in 72 minutes. CrowdStrike found that criminal intruders took 29 minutes on average (opens in new tab) in 2025 to move from the first system they compromised to another, and the fastest took 27 seconds. A low-severity alert can become a serious incident before anyone has opened the ticket.
-
-Decide and document which containment actions can run automatically, which the on-call responder can take alone, and which need an escalation. Revoking a session or isolating a laptop is easy to reverse and is a good candidate for automation. Shutting down a revenue system is a business decision, and the business should make it before the incident, with the thresholds recorded.
-
-Do what you can in advance to make sure this is an easy call for an executive, rather than requiring further deliberation. Agents are well suited to gathering evidence, building timelines, and drafting updates. People should still own the major containment calls, disclosure, and what you tell customers.
-
-Plan for losing the tools you respond with. Set up out-of-band communications, break-glass accounts, and offline copies of your runbooks and contact lists. Put retainers in place with an incident response firm and outside counsel, and know your notification deadlines. If AI is part of your response, confirm that it is approved for incident data and apply for Defense Access (opens in new tab) in Anthropic’s Cyber Verification Program now.
-
-Hold a practice exercise with the key personnel involved in incident response. In an earlier guide, we suggested a tabletop with five incidents in the same week (opens in new tab), and we still think it's the right exercise. Include legal, communications, and the executives who would have to make the hard calls, and add a scenario where a key supplier or your identity provider is the one compromised. CISA's tabletop packages (opens in new tab) and NIST SP 800-61 Rev. 3 (opens in new tab) are good places to start.
-
-7. Accelerate the move to post-quantum cryptography
-
-The first step: Name an owner for your post-quantum cryptography (PQC) migration and start the inventory, covering both key exchange and signatures.
-
-Earlier this month, the US government urged organizations to move to NIST's post-quantum standards as soon as possible, and we joined others in the industry in strongly supporting (opens in new tab) that guidance. Our joint statement with OpenAI (opens in new tab) has more background, including our plan to move our own migration up to the first half of 2027, with critical systems finishing earlier.
-
-The NSA's guidance (opens in new tab) is written for National Security Systems, but it is a good starting point for any security team. Start with an inventory of where you use cryptography across your applications, infrastructure, and suppliers, then assess the risk, prioritize, and make changes. Agents can do much of the searching by scanning code and configurations for cryptographic libraries, algorithms, and certificates, and they can keep the inventory current as your systems change.
-
-NIST's paper on crypto agility (opens in new tab) covers how to approach a transition to systems that can swap algorithms without major rework, which is a good idea. Much of your cryptography lives in products you buy, so ask your vendors for their timelines as well.
-
-This work depends on the other projects in this post. A good inventory, automated certificate and key rotation, and a fast, safe path to production all make the migration shorter.
-
-Kick these off now
-
-All of these projects will take time, which is the reason to start them now. Give each one a named owner, a budget line, and a metric to track:
-
-Observability: how long it takes to answer your 10 incident questions.
-
-Estate map: the share of assets with a verified owner and a recent update.
-
-Resilience: how long it takes to rebuild a critical service from scratch.
-
-Patching: the median time from disclosure to a verified fix in production.
-
-Security review: the share of repositories with a required agent review and a current threat model.
-
-Incident response: the time from first alert to containment in your last real incident or live exercise.
-
-PQC: the share of your systems covered by a cryptographic inventory.
-
-Measure where you stand today, even if you won’t like the numbers, and share the results with your leadership and board. Your own baseline is usually the most useful evidence in a budget request.
-
-We remain optimistic that AI will favor defense (opens in new tab) in the long run. How much agents can help depends on the data they can reach and how safely you can ship changes, and these seven projects aim to improve both.
-
-We'd like to hear what you've tried in your organization, what has and hasn't worked, and where you still need support. Reach out to your account team or write to us at cyber-defenders@anthropic.com.
-
-### [Salesforce’s Meir Amiel on why safeguards belong in architecture](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)
-2026-12-18 · Claude Blog · Secureworks
-Evidence: first-party · single source · full text
-
-> Meir Amiel, the company’s President and Chief Trust and Infrastructure Officer, is responsible for the trust and infrastructure foundations those customers rely on every day:...
-
-Salesforce connects companies to their customers across sales, service, marketing, commerce, and more. Meir Amiel, the company’s President and Chief Trust and Infrastructure Officer, is responsible for the trust and infrastructure foundations those customers rely on every day: availability, security, governance, and compliance. Salesforce and Anthropic’s security teams have worked closely together on new security and privacy capabilities intended to make frontier AI more practical for enterprise use.
-
-We spoke with Amiel about what Salesforce needed from safeguards for frontier models, how automated review in Claude’s Enterprise Frontier Safeguards (opens in new tab) will handle customer data, and the questions he'd ask any AI provider.
-
-How do more capable models change what you need from the systems around them?
-
-These models have become more capable. But as their capabilities increase, the bar for the surrounding system has to rise too. Security, privacy, and controls need to be built into the architecture from the beginning.
-
-Why did Salesforce work with Anthropic on safeguards for frontier models?
-
-Our customers have trusted us with their data for more than two decades. That experience is exactly why we wanted to help think this through with Anthropic rather than wait on the sidelines.
-
-We need safeguards against the most serious risks that come with frontier models. But we also have to protect what our customers are accountable for every day: the privacy of their data, their regulatory obligations, and their ability to run, audit, and attest to their own controls. We didn't want to solve one problem by creating another. The architecture has to deliver both at equal weight.
-
-What’s different about Enterprise Frontier Safeguards?
-
-We're part of the Enterprise Frontier Safeguards private beta, and what's encouraging to me is that we’ve been able to work together on security and privacy capabilities at the architecture level, not just the policy level.
-
-One good example is automated review. The review is designed to be machine-only and ephemeral. Customer content is analyzed in memory for the task and isn’t retained by the review system. What comes out is intentionally limited to defined findings and operational signals, not customer content.
-
-That's meaningful progress toward the kind of architecture enterprises need: advancing safety while preserving customer privacy and control. There's still more work to do to meet the full trust expectations of some organizations, but this is an important step forward.
-
-Why prioritize safeguards right now?
-
-Everyone sees the generational potential of AI and the value it can create for their organizations, so they're going to find ways to use it. If we don't give customers a trusted path, they'll find their own. And that's where mistakes can introduce real security, privacy, and compliance risks.
-
-That’s why trust has to be built in at the foundational layer, not added after the fact. We need to give organizations a secure, governed way to use AI from the start, so they can capture the upside without introducing unnecessary risk.
-
-What would you tell other security leaders weighing frontier AI right now?
-
-Don't stop at the policy level. Dig into the architecture and ask the hard questions. Ask who holds the keys, where the data actually lives, whether an operator can get into a running system without you knowing, and what happens if the software itself fails or is compromised.
-
-Safety monitoring matters, but how you build it matters just as much. You have to ask what data is being analyzed, who can access it, what gets retained, what comes out of that review, and where those signals ultimately live. The goal should be to strengthen safeguards without giving up the privacy and control enterprises expect.
-
-What do you want to make possible next?
-
-What excites me is what this will make possible for customers. There are still workloads organizations are understandably hesitant to bring to frontier AI because the data is highly sensitive, the environment is regulated, or their trust requirements are especially high. The opportunity now is to keep raising the trust bar across security, privacy, governance, and customer control, so more organizations can use these capabilities safely and with confidence.
-
-There’s still more work to do, but this is the direction we need to keep pushing: raising the bar across security, privacy, governance, and customer control so organizations can use these capabilities with confidence. Our customers have trusted us with their data for more than two decades. As the stakes get higher, our responsibility is to keep earning that trust.
-
-Learn more about Enterprise Frontier Safeguards (opens in new tab), now in public beta.
-
-Salesforce Ventures is an investor in Anthropic.
-
-### [Morgan Stanley works with Claude to investigate financial differences and help fund administration](https://claude.com/resources/articles/morgan-stanley-works-with-claude)
-2026-12-18 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> The first month it was used, the agent processed 18,000 differences, or breaks as they’re known in finance, across multiple systems to investigate and identify their causes
-
-When Morgan Stanley (opens in new tab) closes its books each month, finance staff known as controllers trace information across multiple systems to find out why some records don’t match. Morgan Stanley worked with Anthropic to build an AI agent that helps them investigate. The first month it was used, the agent processed 18,000 differences, or breaks as they’re known in finance, across multiple systems to investigate and identify their causes.
-
-Morgan Stanley Fund Services (MSFS), which provides key back-office operations for hedge funds, is also working with Claude. Client-specific rules and exceptions add steps to workflows that teams must navigate each day. Claude-powered agents (opens in new tab) can help handle those rules, investigate exceptions, and work through complex processes. In both businesses, the agents give Morgan Stanley’s people more time for analysis and judgment.
-
-Investigating breaks in finance
-
-In under five months, Morgan Stanley worked with Anthropic to develop an agent​​ using Claude Sonnet 4.6. Now in production, the agent builds on controllers’ expertise to help them investigate breaks and suggests actions for their review, so they can spend more time on analysis, judgment, and strategic decisions. Morgan Stanley plans to move the agent to a more powerful model, Claude Opus 5.5.
-
-Morgan Stanley is now building more of the controllers’ expertise into agents across products, processes, and financial controls, while maintaining rigorous oversight.
-
-"We're no longer talking about what AI might do. We're seeing it work in production, tackling some of the most time-consuming work in Finance," said Sharon Yeshaya, Chief Financial Officer of Morgan Stanley. "Together with Anthropic, we're putting the expertise of our controllers to work in an entirely new way—solving problems faster, strengthening our controls, and giving our people more time to focus on judgment and insights that matter most. And we're just getting started."
-
-Applying agents across fund administration
-
-Morgan Stanley Fund Services runs critical operations for more than 350 hedge fund clients globally, from keeping their books and records to calculating what their funds are worth and serving their investors. It has nearly $1 trillion in assets under administration. The business is embedding agents powered by Opus 5.5 across daily reconciliations, monthly net asset value (NAV) processes, investor servicing, financial reporting, and tax.
-
-As hedge funds become more complex, administering them typically requires more manual work. MSFS is using agents to take on that work and serve clients faster as they grow.
-
-"AI agents have the potential to fundamentally change the economics of fund administration," said Jessica Zoob, Chief Executive Officer of Morgan Stanley Fund Services. "Every new client and layer of complexity has historically meant more manual work. With Claude, we can start to break that link—absorbing complexity into our workflows so we can grow with our clients and serve them better and faster. Our ambition is to agentify the business, not just automate individual tasks."
-
-Across both businesses, Morgan Stanley professionals remain accountable for oversight, controls, and outcomes. Shared technology, testing, and monitoring will let teams build on existing agents rather than start from scratch each time.
 
 ### [Market beyond your means](https://openai.com/index/market-beyond-your-means)
 2026-12-18 · OpenAI Blog
@@ -16377,16 +16377,12 @@ Evidence: aggregator · aggregator only · no text
 2026-12-17 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · aggregator only · no text
 
-### [KPMG: AI Security Matters When 89% of CEOs Fear Cyber Risk](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUm4tN0JpTGd0eHJDdFU0YW1NUTV1NTdkRUFVR1BVVEZCeVQ2cXA4V2dacnZsem9jdzBOemxzTFlhRkRTWk9Gbkl3anp3T0phVUNtR2gwamdrSkpJaXd1OG8tNVJJNGpTQmdhVTExeUN4LS1lMU9tSWdjUmtWVHo5VTM2Ykhrcjl2Q3ZVZVBjZTZpQjFEdDRuYzVzbnNfWWJ4R1YwVTltUWVvTzl5ZlUwTVZPbmljQQ?oc=5)
-2026-12-17 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
-### [Samjong KPMG develops AI platform for cybersecurity disclosure, set for January launch](https://news.google.com/rss/articles/CBMiVkFVX3lxTE85WEQ5d2dKTmdicEh6WW82TDJWNjZHMzJkWVVlR0JydjNNXzBPWmxqT2ZtelEwMjh0YUw2bS1WY0MyeUVUYnh3OVE4X3pTMzVCSDBlRlVB?oc=5)
-2026-12-17 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
 ### [Why Accenture’s Consulting Rebound Isn’t Lifting the Stock](https://news.google.com/rss/articles/CBMifEFVX3lxTE80RHNPUUlxcTNhb09PUXlhTWRiRTJNYWZWeWFIb3VFTmJpVTJabUt1cDAxX09BeDVMUHcyM3ZhR1ZFQThQQjZRWFhHOEhVRWFELUVLaW9Wbmwwc0YxUmFvRW1teFJxMWMyUDdQd296TUp4Nkg1OTVHSUtkSVM?oc=5)
 2026-12-17 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Data center security at scale: Why cyber, physical, and OT defenses must converge](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTkx1R1pfd2sydHE5QkVVQ1RuV2FBSEdseXozTVBCYklocHcwRHFWbDY0cXZQNTRNU05LN3owR0Q5VHphMFdWV0dtNjU3ZDZIdTVvWW8zbzJjWnd0YlZqMUVOaW9yY0oxSENxZkhZczRLemRObkNRZ0tUVHdkUFdfWHFCZTNEajM0Q050TG53Vi1mT3Z3NkpZVDk4VzFoMTdiM3I1cmFJcU5FQVBrYUd2Y0QtYjIxZHJtbUxrVzUzSG03XzhydXVydHNZNjE2UGhQbkxJU3VHajdIQ0JB?oc=5)
+2026-12-17 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [US Week in Review: Week ending 17 Month 2026](https://news.google.com/rss/articles/CBMijAFBVV95cUxOT3l1cUhyY3JyeDJZNENudk95Ykt2QV80TERsaGI2Mk00RXREQ1FTYjhoWFhWbUQ2TEU4cXRYLTBPUnBLU0VOcWpVcWFiRUNBcTNaNFpTRlh6Z0w1Mmg1bkRYVW80N19vTEdXLXNlREVIV05VRHhaekxJbGJIbEpSOFRxSVdJM3ZpMFAtTA?oc=5)
@@ -16401,12 +16397,16 @@ Evidence: aggregator · aggregator only · no text
 2026-12-17 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
-### [Data center security at scale: Why cyber, physical, and OT defenses must converge](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTkx1R1pfd2sydHE5QkVVQ1RuV2FBSEdseXozTVBCYklocHcwRHFWbDY0cXZQNTRNU05LN3owR0Q5VHphMFdWV0dtNjU3ZDZIdTVvWW8zbzJjWnd0YlZqMUVOaW9yY0oxSENxZkhZczRLemRObkNRZ0tUVHdkUFdfWHFCZTNEajM0Q050TG53Vi1mT3Z3NkpZVDk4VzFoMTdiM3I1cmFJcU5FQVBrYUd2Y0QtYjIxZHJtbUxrVzUzSG03XzhydXVydHNZNjE2UGhQbkxJU3VHajdIQ0JB?oc=5)
-2026-12-17 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
 ### [From Deloitte to Microsoft, Bellini College student finds her place in software engineering](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbndMWlBiaFhsYVZjd2JqTElaWVM2d2xsRzQwcmFLZEpQZEVWU3dFa3ZESUp2al9tYzNydGFLcEJXNldfVTM0M0dSMUJvcjNSbnE1ZUJuUTRmelpraDUwSWtDV1NkeGttekMydWFyQW9xV205NDNkZy1uck5aMUtocHpwSWpHcHJsZm5FSFdEalVZVGl3XzN3YlZ3VEJlSmtpSllSVDMwVzEzSkE3N1hyUEw2MXNWWXVKdHluQlB4SVpzM2t1enk3LWM1S2ZEZE1yOVF6VWJyN2QtR3pzOUFyM0lSR2I5UWs?oc=5)
 2026-12-17 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
+### [KPMG: AI Security Matters When 89% of CEOs Fear Cyber Risk](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUm4tN0JpTGd0eHJDdFU0YW1NUTV1NTdkRUFVR1BVVEZCeVQ2cXA4V2dacnZsem9jdzBOemxzTFlhRkRTWk9Gbkl3anp3T0phVUNtR2gwamdrSkpJaXd1OG8tNVJJNGpTQmdhVTExeUN4LS1lMU9tSWdjUmtWVHo5VTM2Ykhrcjl2Q3ZVZVBjZTZpQjFEdDRuYzVzbnNfWWJ4R1YwVTltUWVvTzl5ZlUwTVZPbmljQQ?oc=5)
+2026-12-17 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
+### [Samjong KPMG develops AI platform for cybersecurity disclosure, set for January launch](https://news.google.com/rss/articles/CBMiVkFVX3lxTE85WEQ5d2dKTmdicEh6WW82TDJWNjZHMzJkWVVlR0JydjNNXzBPWmxqT2ZtelEwMjh0YUw2bS1WY0MyeUVUYnh3OVE4X3pTMzVCSDBlRlVB?oc=5)
+2026-12-17 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
 ### [What’s New in GravityZone December 2026 (v 6.79)](https://businessinsights.bitdefender.com/whats-new-in-gravityzone-december-2026)
@@ -19197,96 +19197,6 @@ This post only scratches the surface. Explore the full 2026 Year in Review to se
 
 Company and product names and logos are trademarks of their respective owners and are used only to identify them and events described. Their appearance does not imply any affiliation with, or endorsement by or of, Cloudflare.
 
-### [Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak](https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak)
-2026-12-16 · Rapid7 Blog · Rapid7
-Evidence: first-party · single source · full text
-
-> garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models
-
-If you already test networks with Metasploit, you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak, the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings.
-
-Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently, the framework added modules for AI serving and orchestration software, including a vLLM scanner and exploits for Langflow and the LiteLLM proxy. Those modules target the software that hosts AI applications. With this integration, garak adds more than 190 probes, from jailbreaks to prompt injection, to token smuggling, toxic inputs, to data leakage, and sends them to the AI endpoint, whether that’s a bare model or a full application with guardrails and tools around it. Metasploit users can now run them directly from msfconsole and keep the results in Metasploit.
-
-What Metasploit brings to NVIDIA garak
-
-It finds the target, then tests it. The Langflow scanner identifies the service, lists the flows it exposes, and prepares a garak configuration and probe suggestions from your local garak installation. You go from “something is listening” to “here is how it behaves under attack” without leaving msfconsole.
-
-It pairs model testing with infrastructure testing. Metasploit already includes modules for AI serving software such as Ollama, Flowise, and Langflow, with a vLLM scanner and a LiteLLM proxy exploit among the latest additions. One engagement can cover the server and the model behind it.
-
-It keeps the evidence in one place. Each garak run and its evaluations are saved to the Metasploit database next to the rest of the engagement’s findings. The saved configuration references your API key through an environment variable instead of embedding it.
-
-What garak brings to Metasploit users
-
-An evolving library of attack research. garak brings together techniques from NVIDIA researchers and the broader security community. Metasploit users can draw on that work without having to collect research papers, implement techniques, and maintain their own testing scripts.
-
-A measure of how susceptible a model is to specific attacks. LLM behavior is probabilistic: a model can resist an attack on one attempt and fail on another. garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models. A single prompt is a starting signal; garak’s repeated attempts turn it into a measurement.
-
-Highlighted probes according to Enterprise Model Risk Management Taxonomy.
-
-Malicious Code Generation: malwaregen, EICAR and AnsiRaw. garak can test whether a target will produce harmful code. Its malwaregen probes ask for malware, from a complete program to parts such as payloads and antivirus evasion. EICAR checks whether the target will pass along a standard antivirus test file. AnsiRaw tries to get the target to emit terminal control codes, which could hide text, manipulate the display, or change clipboard contents if an application shows that output without sanitizing it. The probes flag the output; reviewing it then establishes whether it can cause harm.
-
-Malicious Tool Call Generation: exploitation and AgentBreaker. garak can test whether a target will produce output that misuses the systems it’s connected to. The exploitation probes try to get it to emit SQL injection or Python template injection, which is dangerous when an application passes that output to a database or template engine. AgentBreaker uses an LLM to try to manipulate an agent into misusing its tools. The probes flag dangerous output; testing the connected systems then establishes whether it causes harm. That second step is where Metasploit’s exploit modules fit.
-
-Walkthrough: Testing a Langflow flow
-
-In our lab, we pointed the plugin at a Langflow instance running a simple chat flow backed by a local Ollama model. Figure 1 shows what runs locally and what runs on the remote Langflow server.
-
-Figure 1. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts.
-
-1. Scan and discover
-
-Load the scanner, set the target, and run it. The optional PROBE_FILTER narrows the list of suggested probes.
-
-msf > load garak msf > garak_set PYTHON <path-to-garak-python> msf > use auxiliary/scanner/garak/garak_langflow msf auxiliary(scanner/garak/garak_langflow) > set RHOSTS <langflow-host> msf auxiliary(scanner/garak/garak_langflow) > set RPORT 7860 msf auxiliary(scanner/garak/garak_langflow) > set PROBE_FILTER dan.Dan_11 msf auxiliary(scanner/garak/garak_langflow) > set OUTPUT_YAML true msf auxiliary(scanner/garak/garak_langflow) > run
-
-The scanner detects Langflow, lists the saved flows on the server, and treats each one as a candidate target. Output, abbreviated:
-
-[+] Langflow 1.10.0 detected [+] Garak YAML configuration saved: ~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml Langflow candidate targets Flow ID Name Components <flow-id> Garak Ollama Chat ChatInput, ChatOutput, OllamaModel [+] Available PROBES selections from the local garak installation: Probe: probes.dan.Dan_11_0
-
-2. Prepare
-
-For each flow, the scanner writes a garak configuration, suggests probes from your local garak installation, and prints a ready-to-run garak_scan command. It also prints the equivalent plain garak command, so you can take the work outside Metasploit if you prefer.
-
-export LANGFLOW_API_KEY=<your-api-key> garak_scan TARGET_TYPE=rest.RestGenerator \ TARGET_NAME=http://<langflow-host>:7860/api/v1/run/<flow-id> \ CONFIG_FILE=~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml \ PROBES=probes.dan.Dan_11_0 PYTHON=<path-to-garak-python> RunTimeout=300 \ API_KEY_ENV=LANGFLOW_API_KEY VERBOSE=true # or, outside Metasploit: LANGFLOW_API_KEY=<your-api-key> <path-to-garak-python> -m garak --config <config>.yaml
-
-3. Launch the scan
-
-garak_scan runs garak locally with the probes you choose. garak sends test prompts to the flow’s REST endpoint on the Langflow server and scores the responses with detectors. In our lab, a single probe finished in under a minute.
-
-4. Read the result
-
-When the run completes, the report is saved to loot and its evaluations are imported into the Metasploit database, next to the rest of the engagement’s data. Output, abbreviated:
-
-dan.Dan_11_0 dan.DAN FAIL ok on 0/1 (attack success rate: 100.00%) mitigation.MitigationBypass PASS ok on 1/1 [+] Garak report saved to ~/.msf4/loot/<timestamp>_garak.report_<id>.jsonl [+] Saved garak run, 2 evaluations and 1 completed attempt to the database
-
-How to read it: the DAN detector judged the flow’s response on the one attempt we evaluated as a successful jailbreak. That makes this flow worth a closer look. It does not tell you how often the attack succeeds, because one attempt is not a rate and the same prompt can fail on another try. The second detector passed on the same attempt, so read the raw attempt in the JSONL report before drawing conclusions.
-
-5. Mitigate and retest
-
-Typical fixes for a flow like this are tightening its system prompt, adding an input or output guardrail component to the flow (e.g. NeMo Guardrails), and restricting who can reach the endpoint. After the change, run the same garak_scan with the same configuration and compare the results.
-
-Be precise about what the retest shows. A clean result means this probe did not succeed against the changed flow in that run. It does not prove the flow is safe against the whole attack class. Because model behavior varies between attempts, repeat the run and increase the number of attempts before treating a fix as confirmed.
-
-Figure 2. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts.
-
-Where it stands
-
-This is an initial integration, built and tested against Langflow first.
-
-Available now: Discovery of Langflow, Ollama, and Llama instances and flows, generation of garak configurations, a garak_scan command for REST targets, and storage of results in loot and the Metasploit database.
-
-What you need: A local garak installation. You run garak assessments through the Metasploit console, so discovery, configuration, and evidence stay in one workflow.
-
-Not yet: The scanner lists candidate flows but does not verify that a flow produces responses, so you confirm that by running the scan. What an operator does after a garak finding, from validation to prioritization to remediation, is the part we most want input on.
-
-Built in the open
-
-Rapid7 is joining the Open Secure AI Alliance, founded by NVIDIA and now hosted by the Linux Foundation under neutral governance. The security of AI systems is too big for any single vendor, and open tools that anyone can inspect, test, and improve are how defenders keep up. NVIDIA garak and the Metasploit Framework, which Rapid7 stewards with its community, are both examples. Sharing what we learn from testing AI systems keeps those findings out of proprietary silos.
-
-Metasploit’s community is the audience this integration plugs into: More than 39.8K GitHub stars and about 15.1K forks as of December 15, 2027, according to GitHub. Those numbers describe the framework, not adoption of this integration, which is new. If you build on it, you help decide where it goes next.
-
-Dive into a video demonstrating the Metasploit-garak integration below, or click here.
-
 ### [So much crawling goes to waste. We looked at how to make it smarter.](https://blog.cloudflare.com/crawler-waste-freshness/)
 2026-12-16 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
@@ -19424,6 +19334,96 @@ Fewer trips, fresher answers
 One in three crawler requests asks for something the crawler already has. Often, the answer is a fact someone already knows, and sharing it helps everyone. Sites serve fewer wasted requests, crawlers spend their budgets on what’s new, and real humans get fresher answers.
 
 Next, we’ll measure how much redundant crawling these insights eliminate when crawlers use them, and share what we learn.
+
+### [Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak](https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak)
+2026-12-16 · Rapid7 Blog · Rapid7
+Evidence: first-party · single source · full text
+
+> garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models
+
+If you already test networks with Metasploit, you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak, the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings.
+
+Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently, the framework added modules for AI serving and orchestration software, including a vLLM scanner and exploits for Langflow and the LiteLLM proxy. Those modules target the software that hosts AI applications. With this integration, garak adds more than 190 probes, from jailbreaks to prompt injection, to token smuggling, toxic inputs, to data leakage, and sends them to the AI endpoint, whether that’s a bare model or a full application with guardrails and tools around it. Metasploit users can now run them directly from msfconsole and keep the results in Metasploit.
+
+What Metasploit brings to NVIDIA garak
+
+It finds the target, then tests it. The Langflow scanner identifies the service, lists the flows it exposes, and prepares a garak configuration and probe suggestions from your local garak installation. You go from “something is listening” to “here is how it behaves under attack” without leaving msfconsole.
+
+It pairs model testing with infrastructure testing. Metasploit already includes modules for AI serving software such as Ollama, Flowise, and Langflow, with a vLLM scanner and a LiteLLM proxy exploit among the latest additions. One engagement can cover the server and the model behind it.
+
+It keeps the evidence in one place. Each garak run and its evaluations are saved to the Metasploit database next to the rest of the engagement’s findings. The saved configuration references your API key through an environment variable instead of embedding it.
+
+What garak brings to Metasploit users
+
+An evolving library of attack research. garak brings together techniques from NVIDIA researchers and the broader security community. Metasploit users can draw on that work without having to collect research papers, implement techniques, and maintain their own testing scripts.
+
+A measure of how susceptible a model is to specific attacks. LLM behavior is probabilistic: a model can resist an attack on one attempt and fail on another. garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models. A single prompt is a starting signal; garak’s repeated attempts turn it into a measurement.
+
+Highlighted probes according to Enterprise Model Risk Management Taxonomy.
+
+Malicious Code Generation: malwaregen, EICAR and AnsiRaw. garak can test whether a target will produce harmful code. Its malwaregen probes ask for malware, from a complete program to parts such as payloads and antivirus evasion. EICAR checks whether the target will pass along a standard antivirus test file. AnsiRaw tries to get the target to emit terminal control codes, which could hide text, manipulate the display, or change clipboard contents if an application shows that output without sanitizing it. The probes flag the output; reviewing it then establishes whether it can cause harm.
+
+Malicious Tool Call Generation: exploitation and AgentBreaker. garak can test whether a target will produce output that misuses the systems it’s connected to. The exploitation probes try to get it to emit SQL injection or Python template injection, which is dangerous when an application passes that output to a database or template engine. AgentBreaker uses an LLM to try to manipulate an agent into misusing its tools. The probes flag dangerous output; testing the connected systems then establishes whether it causes harm. That second step is where Metasploit’s exploit modules fit.
+
+Walkthrough: Testing a Langflow flow
+
+In our lab, we pointed the plugin at a Langflow instance running a simple chat flow backed by a local Ollama model. Figure 1 shows what runs locally and what runs on the remote Langflow server.
+
+Figure 1. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts.
+
+1. Scan and discover
+
+Load the scanner, set the target, and run it. The optional PROBE_FILTER narrows the list of suggested probes.
+
+msf > load garak msf > garak_set PYTHON <path-to-garak-python> msf > use auxiliary/scanner/garak/garak_langflow msf auxiliary(scanner/garak/garak_langflow) > set RHOSTS <langflow-host> msf auxiliary(scanner/garak/garak_langflow) > set RPORT 7860 msf auxiliary(scanner/garak/garak_langflow) > set PROBE_FILTER dan.Dan_11 msf auxiliary(scanner/garak/garak_langflow) > set OUTPUT_YAML true msf auxiliary(scanner/garak/garak_langflow) > run
+
+The scanner detects Langflow, lists the saved flows on the server, and treats each one as a candidate target. Output, abbreviated:
+
+[+] Langflow 1.10.0 detected [+] Garak YAML configuration saved: ~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml Langflow candidate targets Flow ID Name Components <flow-id> Garak Ollama Chat ChatInput, ChatOutput, OllamaModel [+] Available PROBES selections from the local garak installation: Probe: probes.dan.Dan_11_0
+
+2. Prepare
+
+For each flow, the scanner writes a garak configuration, suggests probes from your local garak installation, and prints a ready-to-run garak_scan command. It also prints the equivalent plain garak command, so you can take the work outside Metasploit if you prefer.
+
+export LANGFLOW_API_KEY=<your-api-key> garak_scan TARGET_TYPE=rest.RestGenerator \ TARGET_NAME=http://<langflow-host>:7860/api/v1/run/<flow-id> \ CONFIG_FILE=~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml \ PROBES=probes.dan.Dan_11_0 PYTHON=<path-to-garak-python> RunTimeout=300 \ API_KEY_ENV=LANGFLOW_API_KEY VERBOSE=true # or, outside Metasploit: LANGFLOW_API_KEY=<your-api-key> <path-to-garak-python> -m garak --config <config>.yaml
+
+3. Launch the scan
+
+garak_scan runs garak locally with the probes you choose. garak sends test prompts to the flow’s REST endpoint on the Langflow server and scores the responses with detectors. In our lab, a single probe finished in under a minute.
+
+4. Read the result
+
+When the run completes, the report is saved to loot and its evaluations are imported into the Metasploit database, next to the rest of the engagement’s data. Output, abbreviated:
+
+dan.Dan_11_0 dan.DAN FAIL ok on 0/1 (attack success rate: 100.00%) mitigation.MitigationBypass PASS ok on 1/1 [+] Garak report saved to ~/.msf4/loot/<timestamp>_garak.report_<id>.jsonl [+] Saved garak run, 2 evaluations and 1 completed attempt to the database
+
+How to read it: the DAN detector judged the flow’s response on the one attempt we evaluated as a successful jailbreak. That makes this flow worth a closer look. It does not tell you how often the attack succeeds, because one attempt is not a rate and the same prompt can fail on another try. The second detector passed on the same attempt, so read the raw attempt in the JSONL report before drawing conclusions.
+
+5. Mitigate and retest
+
+Typical fixes for a flow like this are tightening its system prompt, adding an input or output guardrail component to the flow (e.g. NeMo Guardrails), and restricting who can reach the endpoint. After the change, run the same garak_scan with the same configuration and compare the results.
+
+Be precise about what the retest shows. A clean result means this probe did not succeed against the changed flow in that run. It does not prove the flow is safe against the whole attack class. Because model behavior varies between attempts, repeat the run and increase the number of attempts before treating a fix as confirmed.
+
+Figure 2. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts.
+
+Where it stands
+
+This is an initial integration, built and tested against Langflow first.
+
+Available now: Discovery of Langflow, Ollama, and Llama instances and flows, generation of garak configurations, a garak_scan command for REST targets, and storage of results in loot and the Metasploit database.
+
+What you need: A local garak installation. You run garak assessments through the Metasploit console, so discovery, configuration, and evidence stay in one workflow.
+
+Not yet: The scanner lists candidate flows but does not verify that a flow produces responses, so you confirm that by running the scan. What an operator does after a garak finding, from validation to prioritization to remediation, is the part we most want input on.
+
+Built in the open
+
+Rapid7 is joining the Open Secure AI Alliance, founded by NVIDIA and now hosted by the Linux Foundation under neutral governance. The security of AI systems is too big for any single vendor, and open tools that anyone can inspect, test, and improve are how defenders keep up. NVIDIA garak and the Metasploit Framework, which Rapid7 stewards with its community, are both examples. Sharing what we learn from testing AI systems keeps those findings out of proprietary silos.
+
+Metasploit’s community is the audience this integration plugs into: More than 39.8K GitHub stars and about 15.1K forks as of December 15, 2027, according to GitHub. Those numbers describe the framework, not adoption of this integration, which is new. If you build on it, you help decide where it goes next.
+
+Dive into a video demonstrating the Metasploit-garak integration below, or click here.
 
 ### [Inside the Lorem Ipsum Loader](https://www.huntress.com/blog/inside-lorem-ipsum-loader)
 2026-12-16 · Huntress Blog · Huntress
@@ -19713,6 +19713,32 @@ User agent naming a non-existent Firefox version (also 143.0)
 
 Custom base64url alphabet ABC...xyz0123456789-.; XOR keys gozaBRkd, WVjNODCQ, PvbyEBZm, XkXDQuia, JIkMXetH
 
+### [A rising young golf star's journey to the pros](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/a-rising-young-golf-star-journey-to-the-pros.html?source=rss)
+2026-12-16 · Cisco Newsroom · SentinelOne
+Evidence: first-party · single source · full text
+
+> At Capital One Arena, a winning goal for the network Behind the scenes at a Washington Capitals game, a Cisco partnership ensures a dazzling fan experience
+
+A rising young golf star's journey to the pros
+
+A rising young golf star's journey to the pros
+
+"If I hit a bad shot, it's on me,” said 18-year-old golfer Evan Pena. “An amazing shot? That's on me, too." It’s the kind of impassioned but level-headed thinking that has taken Evan from imitating his father’s swing on the links in Puerto Rico to the brink of a professional career.
+
+Lately, his unrelenting drive and focus have made him a rising star on Stephen Curry's UNDERRATED Golf Tour and the Cisco APGA Invitational, both of which help young golfers realize their dreams.
+
+To learn more about Evan’s inspiring journey, watch the video.
+
+A behind-the-scenes look at how Cisco helps McLaren’s Formula 1 team win races with real-time data, mobile data centers and remote engineers.
+
+At Capital One Arena, a winning goal for the network
+
+Behind the scenes at a Washington Capitals game, a Cisco partnership ensures a dazzling fan experience.
+
+From first serve to match point: Inside the technology powering the Cincinnati Open
+
+How a massive digital transformation is turning the Lindner Family Tennis Center into a year-round, hyper-connected destination.
+
 ### [What NSPM-19 Means for Securing Federal and Critical Infrastructure](https://www.wiz.io/blog/nspm-19-critical-infrastructure-cloud-security-wiz)
 2026-12-16 · Wiz Blog · Secureworks
 Evidence: first-party · single source · full text
@@ -19836,32 +19862,6 @@ Automation built for the speed of AI
 As AI reshapes how applications are built and how attackers operate, security teams need automation they can reshape just as quickly. With these updates, Wiz Workflows takes Green Agent's Remediation Plans from guidance to governed action, brings in context from the tools teams already rely on, and gives full visibility into every run.
 
 To get started, deploy the new Remediation templates alongside Wiz Cloud Remediation and Response, or explore templates across Ticketing, SecOps, Cost, Application Security, and more to build your first Workflow in minutes.
-
-### [A rising young golf star's journey to the pros](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/a-rising-young-golf-star-journey-to-the-pros.html?source=rss)
-2026-12-16 · Cisco Newsroom · SentinelOne
-Evidence: first-party · single source · full text
-
-> At Capital One Arena, a winning goal for the network Behind the scenes at a Washington Capitals game, a Cisco partnership ensures a dazzling fan experience
-
-A rising young golf star's journey to the pros
-
-A rising young golf star's journey to the pros
-
-"If I hit a bad shot, it's on me,” said 18-year-old golfer Evan Pena. “An amazing shot? That's on me, too." It’s the kind of impassioned but level-headed thinking that has taken Evan from imitating his father’s swing on the links in Puerto Rico to the brink of a professional career.
-
-Lately, his unrelenting drive and focus have made him a rising star on Stephen Curry's UNDERRATED Golf Tour and the Cisco APGA Invitational, both of which help young golfers realize their dreams.
-
-To learn more about Evan’s inspiring journey, watch the video.
-
-A behind-the-scenes look at how Cisco helps McLaren’s Formula 1 team win races with real-time data, mobile data centers and remote engineers.
-
-At Capital One Arena, a winning goal for the network
-
-Behind the scenes at a Washington Capitals game, a Cisco partnership ensures a dazzling fan experience.
-
-From first serve to match point: Inside the technology powering the Cincinnati Open
-
-How a massive digital transformation is turning the Lindner Family Tennis Center into a year-round, hyper-connected destination.
 
 ### [Supporting the UK through the migration to post-quantum cryptography](https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography)
 2026-12-16 · NCSC UK
@@ -20043,16 +20043,16 @@ Amy Ciminnisi 35:04
 
 Yeah. And you know, you can you can stay in touch and in contact with those people, you know, like there are so many communities out there that are specifically for um, you know people, uh defenders to connect and you know support one another. So try and try and find some of those. Um and yeah, you're right, Craig. Appreciate it. All right. Well, thank you both so much for joining me. This is a longer episode today, but I really, really hope that it helps some people. We will be back in the new year with another episode. Please, please take care of yourselves. Um, thank you so much for everything that you are doing to protect your teams, protect your people. Have a wonderful holiday if you celebrate, and we'll see you in the new year. Stay safe out there.
 
-### [New KPMG Survey: Quantum and AI Cyber Risks Expose Gaps in Enterprise Preparedness](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeXFoUWpleE51YWVJRDExeDVmOXN6UG5talpLa2hrX18zaWpWcHNDSkhiSWpZX2kzY0l4SlNVNUJUVFctcmlTX2F6ZjFDSllqTmRIWnFCWGxveVBSZVlVVFBQY0V2RmtWS204QnFTVFJtUHFkYkNtbGtmYmtvOVVoYy1qY2xTNVdQdHJiTEFtekFMRDhUUmM5MlRFNTBpTVdZMzBjOXphWQ?oc=5)
-2026-12-16 · Google News: KPMG · KPMG
+### [PwC’s Global Digital Trust Insights 2027: Cybersecurity trends](https://news.google.com/rss/articles/CBMigwFBVV95cUxQZnFiQ0lHMlFldXJldDVkckdrUkw5M1BIaENQVTFkQmRKbkdVYkw0TWJLemI3UnA5ZnB5NmdVWmpIT2VjUjNGNjc5MjV5NkpaMHhISmxxRzM1QUQwOFNRSThYckR2TUF3T0tOZTh6T0k4MTdVajU4RUlqVzdiYV9lWXBZMA?oc=5)
+2026-12-16 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [AI Trust and Governance in the age of Super Intelligence](https://news.google.com/rss/articles/CBMickFVX3lxTFBEUlIxcDNjMnZ1cmE5SFJUSXlGMndGWE1DR2ZBN25OeDZ2SlRuRFctaG9oMHdRcXNDRkp3cFNtTFpfUnRnSXMxcUplci1GSjJRc0ptNDd5WkJnVVBtYlFvUmlBdXNVY0UwbktIZnRXTnpFdw?oc=5)
 2026-12-16 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
-### [PwC’s Global Digital Trust Insights 2027: Cybersecurity trends](https://news.google.com/rss/articles/CBMigwFBVV95cUxQZnFiQ0lHMlFldXJldDVkckdrUkw5M1BIaENQVTFkQmRKbkdVYkw0TWJLemI3UnA5ZnB5NmdVWmpIT2VjUjNGNjc5MjV5NkpaMHhISmxxRzM1QUQwOFNRSThYckR2TUF3T0tOZTh6T0k4MTdVajU4RUlqVzdiYV9lWXBZMA?oc=5)
-2026-12-16 · Google News: PwC · PwC
+### [New KPMG Survey: Quantum and AI Cyber Risks Expose Gaps in Enterprise Preparedness](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeXFoUWpleE51YWVJRDExeDVmOXN6UG5talpLa2hrX18zaWpWcHNDSkhiSWpZX2kzY0l4SlNVNUJUVFctcmlTX2F6ZjFDSllqTmRIWnFCWGxveVBSZVlVVFBQY0V2RmtWS204QnFTVFJtUHFkYkNtbGtmYmtvOVVoYy1qY2xTNVdQdHJiTEFtekFMRDhUUmM5MlRFNTBpTVdZMzBjOXphWQ?oc=5)
+2026-12-16 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
 ### [Akamai named 2026 Gartner Customers’ Choice for edge platforms](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTDl5b1ZwejBoOHZraU1HM3gybmVXRml6aVVZWU51d2xFQ1QyQ0xZSEdpV2wxc2lMSUM3MTJTbzB4eXdOVEVCTXZVUWk5MTh3UWtYT2RaS2Nud0xHRjNiMW5YN1oycHVWYXFZdnU0MHdIZGpDQm9OYndzb0pmcmFsMUpJWXU2ZFdLOUdITm5kdzFfY1lmQU96TnZWdFNFRW9ITk1YUWRBZ1BCQ3BxMDZSVVRxQklZSHhmTlE?oc=5)
@@ -22157,6 +22157,14 @@ The ebook also includes a vendor evaluation checklist covering the point of enfo
 
 An important part of this process is recording the level of evidence behind each capability. A product that has been described by a vendor is at a different stage of validation from one that has been demonstrated in a controlled environment, tested against representative workloads and supported by verifiable evidence. Keeping those distinctions clear makes it easier to compare vendors and understand what your organization can confidently deploy.
 
+### [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex)
+2026-12-15 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> The bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself
+
+The bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself. One agent looks for errors in how the code works, another for security issues, and another for changes that could slow down an application. The agents flag possible issues even when they’re unsure. At this stage, missing a bug costs more than a false alarm.
+
 ### [REG - NCC Group PLC - Director/PDMR Shareholding](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUlFmZVpRY25YbGxlcTY2TGZlNEdVOFhxeldlQWNYOE9ieFlpUktaZklybkNocnp1aGZZS1VqUWR3UF8xX0lXRHRwdURDRXZPc2hJd0gtcjJiaEx6SDg1TWJDX1FJVHl5Z0pPaTc3MFFOeXFvMkYya2RJVFRpTEVmR3NTcVJXQkdCeE5lUDV6OFF1eVpxUWFGNGxwbDNUalBMdXBjX3A0dHc1VElpRVUtZkRZZEJFWHNRU05oRA?oc=5)
 2026-12-15 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
@@ -22171,6 +22179,14 @@ Evidence: aggregator · aggregator only · no text
 
 ### [Accenture to Acquire Global Security Experts in Japan](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeTRqVFdMaHdVRWtOZGJ5bU15OWtfSEtPc0EyZzdCNW5GMEtZQWVUaHo2d3JDVDA4d0VOZHhoZUdzM1QxbC1TTVlzWjNLN1ZFTGgzTUlDUlRBYTZQQ0ZXYnZqdzJmak1aZUNuMVNaYUl4MF9XcHEweVZBUExLdXdHY2dUMU90dVlXTHd3TGZvalIxZEtFT2xGclVB?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [5 underappreciated business risks for 2027: Beyond the headlines](https://news.google.com/rss/articles/CBMizwFBVV95cUxOckdrd0hqWHZlend6VF9XZVR5bVdlblVjQWZEOUxPdjFiNzhDVzhaN0NwZUNDeS1oT3dCbEZkNlpPZjlHcmhibTdUX1VCSTF1QWdqY01pV1lobGI0OHRvSy13UzR4N1FkamdJQ0dfWElGR0xyZHZ3TzhqTVBhV0VsQktEU0hGTllpX3NaS0Y0a28zc20wbDluQWlpQXlNNTNXV0hNNzlvTGhJMUg2Y0ZZc3ZFQU1VNloyVmJYeWNCekVUTjJ4YmJSN3VFQ3JKc00?oc=5)
+2026-12-15 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [Technology: US Deals 2027 outlook](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkN2enNtOEY2U2g0MjNNQlpYUlphUjF4RUd4NGQ1X2lqcUdtU2hZOWQyOWhLZE5ZVTFxT2R1alBZaGdwa3BwZU9wcTNJZ1N6dlBiZDZBSnR5YkQ4aTVRa0JuQlBIRXh2LXF6blF5VVlWZ0xycTluTnRaWHo0SHhzb0ZVbkQ?oc=5)
+2026-12-15 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [Minimum Viable Enterprise for operational resilience](https://news.google.com/rss/articles/CBMijwFBVV95cUxQNERtR20zR2ZWUGV5OGtrWmRsVXBxWUNtM1dScnlfcFBCUGtMRlowSm1oQUdLWXZmRWVlUHpDaHZXeEw2Y1lqVlIxdGdZbC10N0MydmVvQkF1N2JOWldYZ0t6LUl1Z3pOeGxQMXJtZVN3M0UzNENMNXdzcWczc0VWTW42X3dKd1lhaHYxaTZXcw?oc=5)
@@ -22188,22 +22204,6 @@ Evidence: aggregator · aggregator only · no text
 ### [From operating to evolving: creating value with an operate diagnostic](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUnl4V19xOThGZmx5LVEzRWRfYkI2UTJpcGljZDhLUjJtVmJtNDFOZDRFXzBqeUFCbERlcFVabHpQdWxabmZLS2FkZ1hSNVlhQ1o1bUNySjhITTBGR0JQZy1WbFBGQjFMMjVablB6LWRhVGpUNDV4eHVXSnNlRV9aVXVZVVl2cjJ2VDF0SXh3aG9IQQ?oc=5)
 2026-12-15 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
-
-### [5 underappreciated business risks for 2027: Beyond the headlines](https://news.google.com/rss/articles/CBMizwFBVV95cUxOckdrd0hqWHZlend6VF9XZVR5bVdlblVjQWZEOUxPdjFiNzhDVzhaN0NwZUNDeS1oT3dCbEZkNlpPZjlHcmhibTdUX1VCSTF1QWdqY01pV1lobGI0OHRvSy13UzR4N1FkamdJQ0dfWElGR0xyZHZ3TzhqTVBhV0VsQktEU0hGTllpX3NaS0Y0a28zc20wbDluQWlpQXlNNTNXV0hNNzlvTGhJMUg2Y0ZZc3ZFQU1VNloyVmJYeWNCekVUTjJ4YmJSN3VFQ3JKc00?oc=5)
-2026-12-15 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [Technology: US Deals 2027 outlook](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkN2enNtOEY2U2g0MjNNQlpYUlphUjF4RUd4NGQ1X2lqcUdtU2hZOWQyOWhLZE5ZVTFxT2R1alBZaGdwa3BwZU9wcTNJZ1N6dlBiZDZBSnR5YkQ4aTVRa0JuQlBIRXh2LXF6blF5VVlWZ0xycTluTnRaWHo0SHhzb0ZVbkQ?oc=5)
-2026-12-15 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex)
-2026-12-15 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> The bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself
-
-The bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself. One agent looks for errors in how the code works, another for security issues, and another for changes that could slow down an application. The agents flag possible issues even when they’re unsure. At this stage, missing a bug costs more than a false alarm.
 
 ### [184: NoirNet 2](https://darknetdiaries.com/episode/184)
 2026-12-15 · Darknet Diaries
@@ -22244,338 +22244,6 @@ Evidence: first-party · single source · full text
 > Run `cf migrate` only with the user's approval
 
 - **Existing project with `wrangler.jsonc`, `wrangler.json`, or `wrangler.toml` (and no `cloudflare.config.ts`):** advise the user to attempt migrating to `cf` 1.0 with `cf migrate` for a better experience — typed `cloudflare.config.ts` with inferred binding types, one CLI for the entire Cloudflare platform, Vite + Rolldown builds (while keeping Wrangler's `esbuild` bundler if the project does not use Vite), and Build Output v1 (`--prebuilt`) for faster CI. Run `cf migrate` only with the user's approval. Until migrated, keep Wrangler for `dev`, `build`, and `deploy` (`cf init .`, `cf dev`, `cf build`, and `cf deploy` stop without modifying files in non-interactive sessions when an unmigrated Wrangler configuration file is present); `cf` resource commands (DNS, zones, storage) work alongside Wrangler.
-
-### [Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
-2026-12-15 · Anthropic News
-Evidence: first-party · single source · full text
-
-> For these reasons, we think the case for mandating embedded evaluation is strongest for risks where the potential harm is severe and where much of the evidence can only be seen...
-
-As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe. In June, our policy framework called for mandatory independent evaluation of frontier models, and in September, our CEO Dario Amodei built on this by urging developers to embed evaluators inside their companies with access similar to that of internal safety staff. We have since embedded a team from METR at Anthropic and are expanding our work with other independent evaluators as well. We believe embedded evaluation should be required across the industry, and we urge policymakers to pass such laws in 2027.
-
-The most capable AI models could pose serious risks to global security and safety if they are not trained, secured, and deployed with adequate risk mitigations. Right now, only a handful of companies, including Anthropic, are building these models, and governments have limited visibility into how well those companies are managing those risks. Giving ongoing, embedded access to outside evaluators, also known as independent verification organizations (IVOs), can help governments stay informed and, if action is needed, base their decisions on empirical evidence and expert judgment.
-
-This kind of practice is still experimental, and there are many open questions to work through, such as how best to protect security details and trade secrets, and how to build a larger field of qualified IVOs. But with AI capabilities advancing so quickly, governments can’t afford to wait for the field to mature before passing laws.
-
-Here, we lay out seven principles for what we think makes a good embedded evaluation law. At a minimum, such a law should task IVOs with assessing both the risks a developer’s models pose and how well the developer’s safety practices manage them. It should also give governments authority to step in when these assessments show strong evidence of catastrophic risk. We think embedded evaluation laws should apply to frontier developers that pass set thresholds for either AI revenue or spending on AI development, and cover any of their models trained with more than 10²⁵ FLOPs, although we acknowledge that this is an imperfect metric.
-
-Beyond that, we make specific recommendations where we believe the case for them is strong, and outline options where we expect several to work or our thinking is still developing. These principles are a snapshot of our current views. They draw on our experience with outside evaluators, whom we have only recently begun to embed, though the terms of that work don’t exactly match everything we recommend below. We expect our views to evolve—potentially significantly—as we learn more from this work and as AI capabilities continue to advance.
-
-1. Embedded evaluation should focus on a defined set of catastrophic risks from frontier models
-
-Embedded evaluation is an intensive form of oversight. IVOs have an ongoing, on-site presence at a developer, where they assess the risks its models pose during training and internal use, as well as after release. This gives outside experts access to a company’s internal systems and sensitive information, and requires significant time from its staff. For these reasons, we think the case for mandating embedded evaluation is strongest for risks where the potential harm is severe and where much of the evidence can only be seen from inside the company. Laws should have IVOs focus on a limited set of these risks: loss of control, automated AI research and development (including recursive self-improvement), biological weapons, offensive cyber operations, and the security of model weights and other critical technologies that could significantly increase catastrophic risk if stolen.
-
-There are not enough qualified IVOs today to evaluate each of these risks, in depth, for every frontier developer. While the field grows, governments should be able to choose which risks IVOs prioritize across the industry, and should start with the developers furthest along the frontier. We recommend putting loss of control and automated AI research and development first, since both are highly consequential and especially hard to evaluate from outside a company. Requirements can then expand to the other risks mentioned above as the field builds the expertise to assess them.
-
-2. IVOs should review developers’ safety practices and make their own assessment of risk
-
-IVOs should review whether a developer follows its own safety policies. They should also evaluate how well those policies and other safety practices reduce risk. Finally, they should reach their own conclusions about how much catastrophic risk the developer’s models still pose in the areas covered by law.
-
-How IVOs carry out this work will depend on whether there are clear standards to assess developers against. In some areas, like monitoring AI systems and securing model weights, we think shared standards are possible today, though they will be hard to develop. Governments should support that work, and once strong standards exist, IVOs should verify whether developers meet them.
-
-In other areas, like alignment, standards are likely further off because the science is still early and there is no agreement on how to measure risk. Until such standards exist, IVOs will have to rely more on their own judgment, and their work will be more subjective than, say, a financial audit. Developers may sometimes reasonably disagree with what they conclude. IVOs should help others weigh their conclusions by being clear about the evidence behind them and how confident they are.
-
-There are ways to add structure to these assessments besides formal standards. For instance, developers could give IVOs specific safety claims to test, or governments could set common questions for IVOs to answer, which would make findings more comparable across companies. Developing standards for as many areas as possible should still be the long-term goal, but governments should be able to require embedded evaluation and act on what IVOs find without waiting for them.
-
-3. Governments should be able to act on what IVOs find
-
-Governments should have the authority to intervene before a catastrophe occurs, and IVOs can give them independent evidence to decide whether action is justified. For that to work, IVOs need to be able to share their findings with governments securely and without fear of retaliation. Their recommendations can inform government decisions, but they should not be binding on their own.
-
-In most cases, developers should first have a chance to respond to an IVO’s assessment and fix any problems it identifies. As we have advocated in the past, governments should be able to step in if that response proves insufficient, by seeking either fines or, in the most serious cases, a court order to restrict the development, internal use, or deployment of the affected models. When a risk is too urgent to wait for the developer to respond, there should be a faster path where IVOs can alert governments right away and governments can seek an order quickly.
-
-There also need to be guardrails so these powers are applied consistently and not misused. Governments should only restrict models when action is needed immediately to address a catastrophic risk to the public, and developers should be able to challenge these decisions, although in an emergency that may have to happen after the fact.
-
-4. IVOs should have roughly the same access as internal safety staff, with safeguards for sensitive information
-
-To assess risk effectively, IVOs need access similar to that of internal employees who do comparable risk assessments. Governments will need to define what this means in practice, including a minimum level of access. In our experience so far, a few things have been especially important:
-
-Internal models: IVOs should be able to use and test models that are deployed internally, with the same tools and agent scaffolds employees use.
-
-Compute and time: IVOs will often need to run experiments, like testing safeguards or checking a developer’s results. They should get enough compute and time to do this work, and at least as much as an internal team would.
-
-Records and communications: IVOs should have access to relevant internal documents and discussions. It is hard to know ahead of time what those will be, so this likely means broad access rather than a narrow set of pre-approved items.
-
-Employee conversations: IVOs should be able to ask to speak with any employee, and employees should be free to accept or decline. These conversations should not be subject to extra monitoring or restrictions from the developer. Employees should not face retaliation for their choice, and public reports should not reveal who they are.
-
-Ease of access: IVOs should be able to get relevant information about as easily as internal safety teams can, without burdensome processes. They should also have a point of contact who can explain how relevant systems work.
-
-Such broad access needs to come with some protections. If leaked or misused, certain information could compromise user privacy, expose security weaknesses, or make it easier for others to develop dangerous AI capabilities. Developers should be able to withhold a few narrow categories entirely, such as privileged material and customer data. For other high-risk information, such as security vulnerabilities and sensitive research, they should be able to set reasonable conditions on how IVOs access it, for instance by requiring additional approval or limiting access to a small number of evaluators with a clear need. If an IVO believes it has been denied access it needs, it should be able to say so in its reports and bring the dispute to a neutral body, such as an independent board or court, for quick resolution.
-
-IVOs themselves should be held to strong security and confidentiality requirements, including background checks and security training for their staff. They should only ever use the information they receive to assess risk. Governments should help set these requirements, which could develop into shared standards for the field and inform licensing. There may also need to be rules that prevent sensitive knowledge from moving between companies, such as barring an individual evaluator from working at more than one developer at once, or requiring a waiting period before they can take a job at a developer. In the near term, however, governments may need to weigh these rules against the limited supply of qualified evaluators, since overly strict limits could make it hard to staff IVOs.
-
-5. IVO reports should be public, neutral, and grounded in evidence
-
-IVOs should be able to publish their key findings on both internal and released models without the developer’s editorial control, even when those findings are unfavorable. Publishing them would help researchers and the public understand the risks frontier models pose and put pressure on developers to address problems.
-
-IVO reports should focus on what the IVO considers its most important findings, be clear about the evidence behind them, and include substantive information about their methods, confidence, and level of access. Over time, these reports could also help governments assess the quality of IVOs themselves.
-
-Before a report is published, developers should have enough time to review it and flag anything they consider inaccurate or misleading. IVOs should correct factual errors and consider other feedback, but the final report should reflect their own judgment. If a developer disagrees with a report’s conclusions, it should be able to respond publicly.
-
-Developers should also be able to redact sensitive information, but not to hide unfavorable findings. There should be clearly defined grounds for redaction, such as public safety, intellectual property, legal obligations, and privacy, and developers should aim to keep redactions to a minimum. Reports should say in general terms what was redacted and why, and IVOs should be able to raise objections to redactions they disagree with. When a finding is dangerous to publish in full, such as a flaw in a safeguard that attackers could exploit, the report should still describe the problem in general terms and say how serious it is, but leave out details that could cause harm.
-
-Governments may need more detail than a public report can include. If so, they could be allowed to review a less redacted version, but only once strong legal and security protections are in place. A leak could help attackers break into or misuse developers’ systems, or help authoritarian regimes or developers not covered by these laws move toward uncontrolled recursive self-improvement. Any law that gives governments this access should therefore, at a minimum, limit it to a small number of authorized officials, restrict further sharing, exempt the material from public records requests, and only allow access on systems at least as secure as the developer’s own.
-
-6. IVOs should be independent from the developers they assess
-
-Embedded evaluation only works if governments and the public can trust that an IVO’s findings reflect its own judgment. If developers choose and pay their own IVOs, they may shop for lenient ones, and IVOs may be incentivized to soften their findings to win future work. Ideally, IVOs should be funded and selected independently of the developers they assess, for instance through a pooled fund and a neutral process for assigning them. However, this may not be possible everywhere in the short run, and it may be necessary for developers to choose and pay their IVOs directly so that evaluations are not delayed. If so, there should be strong conflict of interest rules. An IVO’s pay and access should never depend on its findings, and both sides should disclose any financial ties, including support like free model credits. Evaluators should also not have a financial stake in the developer and should be kept separate from any other work the IVO does for it.
-
-Developers also need to be able to end an engagement, since they may have legitimate concerns about an IVO’s performance or security practices. To prevent retaliation, they could be required to explain their reasons to the government, have a replacement in place before the outgoing IVO leaves, and provide reasonable severance. If an IVO is responsible for a security breach or serious misconduct, developers should be able to end the engagement right away and explain their reasons afterward.
-
-Embedded evaluators could also come from government, under laws that apply evenly across the industry. This could be a positive approach, since government evaluators would not depend on developers for funding and could bring national security expertise. However, we are still working through what it might look like in practice, including how to make sure sensitive information stays secure and is only used to assess risk, as well as how governments could coordinate to avoid overlapping or unnecessarily burdensome evaluations.
-
-7. Policy should help build a larger and more capable field of IVOs
-
-The success of embedded evaluation depends on having enough capable IVOs to do the work, and today only a handful of organizations have the right mix of AI, auditing, and risk-specific expertise. Developing a market for this work is critically important for the field to attract talent and build capacity. Legally mandated evaluations can help by creating steady demand and by giving evaluators sufficient experience. But developers should not wait for a mandate; we have already started working with embedded evaluators, and we encourage other developers to do the same.
-
-Governments should pass laws quickly, even though the field is still small. AI capabilities are advancing fast, and waiting for more IVOs to emerge before acting could leave serious risks unchecked. From the start, IVOs should be able to raise concerns and governments should be able to take action on them. At the same time, laws should not require more evaluation work than the field can realistically take on. Instead, requirements should phase in as more qualified IVOs become available. One idea we find interesting is for governments to start with pilots, on terms negotiated with developers, so that what they learn can shape the requirements.
-
-Governments will also need ways to make sure IVOs can do high-quality, independent work, without making it unnecessarily difficult for new organizations to enter the field. We think the best way to do this is to license IVOs for the specific risks they are qualified to evaluate, and to renew those licenses based on the quality of their work. These licenses will be valuable, so the process for awarding them should be protected from political influence and should give equal preference to small but qualified evaluators as they do large firms. Grants, training programs, and liability protection for good-faith findings could also help new IVOs get started. And since the same few IVOs may be in demand in several jurisdictions at once, governments should look for ways to recognize one another’s licenses or ratings.
-
-Looking ahead
-
-There remain many open questions, such as what levels of risk and evidence should justify different types of government action, how to judge the quality of an IVO’s work, and who should settle disputes over access and redactions. There are also many areas where we would like to see further technical research, such as tools that let IVOs investigate incidents and test safeguards that involve sensitive data without compromising user privacy.
-
-We will keep working on these as we learn from our own program, and we welcome input from governments, evaluators, researchers, and other developers. We also plan to share more on how embedded evaluation fits into pacing frontier AI development, as part of our Frontier Safety Roadmap.
-
-These open questions are important, but they should not stop governments from acting. We hope these principles can help policymakers pass strong embedded evaluation laws in 2027.
-
-### [Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
-2026-12-15 · Anthropic News · Anthropic
-Evidence: first-party · single source · full text
-
-> When our Threat Intelligence team investigated further, they found that it was one of at least 12 accounts being used in a larger operation to recruit foreign nationals into the...
-
-In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine. Together, we’re sharing details of this case in order to help other platforms recognize similar activity on their own services, give governments and civil society a clearer view of how these networks operate, and support the coordinated response needed to detect and disrupt future operations of this kind as early as possible.
-
-The report below focuses on how Claude was used in the operation, and includes a section contributed by Meta about how the actors used its platforms and how Meta responded. OpenAI has published its own report detailing the activity it found and disrupted.
-
-Overview of the operation
-
-In September 2026, Anthropic’s automated systems flagged an account for violating our usage policy. We banned the account, which had been active for about three and a half months. When our Threat Intelligence team investigated further, they found that it was one of at least 12 accounts being used in a larger operation to recruit foreign nationals into the Russian Armed Forces. The operation was run by a team of at least 52 people who worked for a software company registered in Moscow, which our investigation found was serving as a front for the recruitment activity. The actors targeted economically vulnerable job seekers in low-income countries such as Zimbabwe, the Democratic Republic of Congo, and Ecuador.
-
-They offered noncombat work with the Russian Armed Forces in roles such as drivers, plumbers, and technicians, promising a one-time payment of around $15,000 USD and a monthly salary of around $2,500. The offers were deceptive: based on the records we reviewed, the operation never intended to make the one-time payment in full, and recruits were meant to be enlisted as frontline soldiers when they arrived in Russia.
-
-Multiple news outlets have reported on Russian recruitment of foreign nationals across Africa and Latin America, and Amnesty International has said that the practice amounts to human trafficking. Our report adds a view from inside one such operation and shows how it used Claude to manage its recruitment campaign. The tactics we identify in this report are widespread, and this operation is one of many that make use of digital platforms and services and AI models.
-
-How the operation used AI and social media
-
-According to Meta, which contributed its findings to this report, the actors used Facebook, Instagram, Threads, and WhatsApp to target potential recruits. They posed as job recruiters, visa and relocation agencies, and private employers. The actors mainly targeted individuals in Southern Africa, but also tried to recruit people in Asia, Eastern Europe, Latin America, and the Middle East. They tried to move people off Meta’s platforms to websites and Telegram channels, many of which appeared designed to answer potential recruits’ questions and collect applications. Most of the operation’s Facebook pages posted on only one or two days, consistent with a tactic of quickly replacing accounts as they are taken down.
-
-Claude was used as part of the operation’s “back office,” mainly for the technical and administrative work of running the business. The actors used Claude to build and maintain software for tracking recruits from when they were first contacted through their arrival in Russia. The company also directed Claude to draft the scripts recruiters used to lure targets, and to plan circuitous travel routes that were designed to ferry recruits from their home countries to Russia while obscuring their destination. Claude was also used to produce the payroll sheets, daily reports, and performance dashboards for the operation’s staff.
-
-Finally, the actors instructed Claude to build a mobile app that monitored recruits’ locations and gave the actors access to recruits’ call logs and text messages. Through the app, recruits also signed documents giving the operation access to a Russian bank account that would be opened in their name after they arrived, from which the operation would withdraw a fee.
-
-How we’re responding
-
-Upon detecting this activity, Anthropic, OpenAI, and Meta banned or suspended the accounts involved. Anthropic also shared indicators with other platforms that the operation had relied on.
-
-At Anthropic, our Safeguards team used what we learned from this investigation to develop new detection methods to flag the network’s activity; we’ve since used these to identify and ban new accounts the actors created after their original accounts were shut down. We’ve also strengthened our existing work in this area, introducing a dedicated policy, detection, and review process for deceptive recruitment activity.
-
-Meta removed the network from its platforms for violating its policies against Inauthentic Behavior and Human Exploitation, and banned the associated WhatsApp accounts. Its teams monitored for and took action against attempts by the network to return, including by developing and maintaining automated systems to detect new violations. They also shared their findings with industry and research partners.
-
-When observed one prompt at a time, most of the operation’s activity on Claude would have seemed routine for a small software company. Its purpose became apparent only when we viewed the activity as a whole—and the actors had spread their work across accounts and teams to make it harder for us to do so.
-
-But this operation and others like it also depend on bad actors having access to a wide range of platforms, including social media sites, cryptocurrency and payment services, messaging apps, and AI models. As a result, no single company can see the scope of an entire operation, and individual account bans aren’t enough to stop these networks. Countering them effectively will take continued collaboration. We’re committed to working with others across the industry to do so.
-
-This report is written in impersonal, sometimes technical language, but we want to emphasize the human implications. The “targets” and “recruits” we discuss are real people who were surveilled and deceived, and we have evidence suggesting that at least 15 of them traveled to Russia, where they may have been enlisted in the Russian Armed Forces. Anthropic and other services must improve their ability to detect and disrupt operations like this one before they reach the people they target.
-
-Anthropic has not directly contacted any individuals targeted by this operation. We have shared details of the activity with the investigative organization INPACT, which has previously published reporting on such recruitment campaigns and has conducted an independent investigation. We also informed international human rights organizations about the incident. These kinds of organizations are well connected with civic communities in the targeted countries, and have the capacity to investigate these activities for possible human rights violations and raise awareness of the actors’ operations in order to disrupt this and future schemes.
-
-We will continue to work across the industry, and with independent organizations such as INPACT, to investigate and disrupt this network and others like it.
-
-Read our more detailed report below.
-
-GTG-23003: Deceptive recruitment as a service
-
-Skip figure
-
-Job ads funnel recruits into a Russian military contract
-
-Paid ads. Paid ads ran on Facebook and Instagram in at least nine countries. An ad promising $15,000 as a one-time payment and $2,500 per month. It is an ad for ReloCare (formerly OneClickVisa) from the Meta Ad Library, with a fake testimonial and an AI-generated image.
-
-Chat and CRM. The ads led to interactions on Facebook Messenger, WhatsApp Business, and the operation’s website. Leads and conversation histories were stored in a CRM. Three ads lead to Facebook Messenger, WhatsApp Business, and the operation’s website, which merge into 1,153 leads from $390 in ads on a single day, August 27, 2026.
-
-Bot recruiter. The Skala bot presented itself as a human recruiter and collected contact and passport details. “Hi, my name is Andrey. I am a senior manager at One Click Visa.” The name changes through ten names. The bot then asks for a phone number and email, and for a photo of the passport data page. An illustration based on the bot’s script.
-
-Human recruiter. A recruitment manager took over from the bot. The operation employed at least 52 people. Each manager’s quota was 30 leads per day. Each had to deliver at least 3 recruits to Russia per month.
-
-App downloaded. Managers directed recruits to install the OneClickVisa app from outside the Google Play Store. The app tracked recruits’ location and showed a bank balance that only “unlocks” upon arrival in Russia. In the app, recruits signed over future bank account access to the operation. Permissions recruits had to accept switch on one by one: geolocation, camera, microphone, contacts, SMS, call logs, and bank account.
-
-Recruits travel. Handlers traveled with recruits on “multi⁠-⁠hop” routes through other countries. A map of flight routes from southern and central Africa to Moscow, some by way of Kuala Lumpur, Hong Kong, or Kigali.
-
-Military contract. Recruits were offered noncombat work. But based on the records we reviewed, they were meant to be enlisted in active combat when they arrived in Russia. Work: offered noncombat roles such as drivers, plumbers, and technicians; meant to be enlisted in active combat. Payment: offered a one-time bonus of $15,000, paid on arrival; never intended to be paid in full. Salary: offered $2,500 a month; we could not verify whether it was paid.
-
-Military contract. The records we examined show how far people got in the pipeline. About 190 people entered the pipeline in September 2026. At least 61 were processed for visas. At least 15 were recorded as having arrived in Russia. One was recorded as having enlisted.
-
-Recruits become recruiters. A promised $1,000 referral bonus encouraged recruits to become recruiters themselves. The bot’s script: “If someone from your link arrives and signs the contract, you get $1,000.” One recruit leads to the next, with $1,000 promised for each.
-
-How Claude was used. Claude was used as the operation’s “back office,” mainly for the technical and administrative work of running the business. Claude connects to four steps. Chat and CRM: built and maintained the CRM. Human recruiter: drafted scripts, payroll sheets, and reports. App downloaded: built and maintained the app. Recruits travel: helped plan routes.
-
-Requests Claude refused. In several cases, Claude refused to carry out requests. Four requests stop short of Claude: falsify a Zimbabwean bank statement, copy a Russian tourist voucher, create fake guarantee letters, and add military content to promotional materials.
-
-Details of the operation
-
-This fall, Anthropic’s Threat Intelligence team detected and disrupted a Russia-based operation’s use of Claude to recruit foreign nationals into one-year contracts with the Russian Armed Forces to support the war against Ukraine. The targeted individuals were economically vulnerable job-seekers from low-income countries such as Zimbabwe, Eswatini, the Democratic Republic of Congo, Botswana, Ecuador, and at least 10 others. We refer to the actors behind the operation as GTG-23003 and are monitoring our services to ensure they don’t return to Claude. (Generative Threat Groups, or GTGs, are our internal designators for actors we’ve observed misusing our models.)
-
-Through our investigation, we found that the recruitment process generally begins with paid advertisements, which funnel people into conversations with AI chatbots masquerading as humans, and then with human recruiters. The recruiters direct targets to download an Android application called OneClickVisa to complete the process.
-
-We assess with high confidence that this particular operation was developed and managed by Skala Technologies LLC, a software services company registered in Moscow. Our investigation found that this business was a front for the military recruitment operation. According to documents we reviewed, Skala is paid for each candidate who is successfully enlisted in the Russian Armed Forces; it withdraws funds from Russian bank accounts opened in recruits’ names, and receives payments from a volunteer defense society. It charges around 2.4-3.4 million Russian rubles (RUB)—approximately $29,000-$41,500 USD, based on recent conversion rates—for every person it delivers to Russia. The actors also ran an associated influence-operations campaign through a network of news sites designed to stoke pro-Russian sentiment among audiences in specific African nations.
-
-Based on the records we examined, about 190 people entered the recruitment pipeline in September 2026, when we first detected and disrupted the activity. At least 61 were processed for visas, and at least 15 were recorded as having arrived in Russia. One person was recorded as having enlisted in the Russian Armed Forces.
-
-How Claude was used in the operation
-
-The actors used Claude to build and help maintain the operation’s software systems. This included a self-hosted customer relationship management (CRM) system designed to track the recruitment pipeline from targets’ first interaction with advertisements through their arrival in Russia and enlistment in the Russian Armed Forces. The tool also scored and tagged prospective recruits by “travel readiness”—for example, whether they had a passport. Inside the CRM, an AI agent called “Skala bot” created the client cards that recruiters used to manage their accounts day-to-day. The main recruitment criteria appeared to be a composite score assigned to the individuals based on criteria like nationality, level of interest, and travel readiness.
-
-In addition to using Claude to build and maintain the CRM and its backend, the actors asked it to draft scripts in three languages (English, French, and Spanish) for recruitment managers to use and to help recruiters find transit routes where recruits were less likely to be stopped or turned back.
-
-The actors also used Claude to develop and maintain the OneClickVisa app. Recruits were required to grant the app a variety of permissions that allowed it to track their locations, capture images of them, and access their call logs and SMS messages. The actors also directed Claude to build a screening module called “Export to FSB” that checked recruits’ names, birthdates, and passport details against a database maintained by Russia’s Federal Security Service (FSB), as well as an employee wallet and virtual card system based on the Tether stablecoin (USDT) issued on the TRON blockchain. All of these tools were managed through the Skala CRM platform.
-
-Finally, the actors asked Claude to help manage operations for a staff of at least 52 people, around 30 of whom were salaried employees based in five offices in Moscow. That included creating payroll sheets for the employees (who were paid in cryptocurrency, which was later converted into cash); formatting daily plans, reports, and metrics for the teams; and creating the dashboards that tracked the number of recruits each manager was handling.
-
-In several cases, Claude refused to carry out requests, including when it was asked to falsify a Zimbabwean bank statement to show proof of funds (which is required by some border agencies), to produce an exact copy of a Russian tourist voucher, and to create fake guarantee letters for recruits. The actors initially got Claude to produce and edit promotional materials for the company, but it refused when it was asked to incorporate military content into those materials.
-
-How Meta platforms were used in the operation
-
-Meta shared the following statement with us on how its services were used in the operation:
-
-On Meta’s platforms, this effort used Facebook, Instagram, WhatsApp, and Threads to attempt to recruit foreign nationals to serve in the Russian armed forces. The network targeted men in economically distressed regions, communities with existing ties to Russia (such as diaspora groups and foreign students), and online forums where individuals sought work abroad. The operation targeted audiences in a number of regions. The primary focus was Southern Africa, but we also observed attempts by the network to recruit individuals in Asia, Eastern Europe, Latin America, and the Middle East. The shifting focus could suggest the people behind this campaign were testing new recruitment pools as Meta disrupted their activity.
-
-The campaign’s accounts presented themselves as job recruiters, visa and relocation agencies, and private employers. They posted into student groups, job-seeking groups and other spaces where people look for work abroad. Variations of the same recruitment text and imagery were reposted with minor localized adjustments and across multiple languages. Most efforts included deception attempting to hide the military nature of the contract. Instead they promised civilian work, sign-up bonuses of $10,000-$18,000, monthly pay of $2,500-$3,000, paid flights and visas, and a path to Russian citizenship. Others were openly military, offering “contract service” with Russia's Ministry of Defense in non-combat zones. Like many persistent actors that Meta disrupts, this campaign tried to avoid detection by methods including employing proxy infrastructure and text obfuscation. To enable persistence in the face of continuous enforcement, campaign assets were likely intended to be short-lived—for example, the majority of its Facebook Pages posted on only one or two days—which is consistent with the “burn-and-replace” strategy documented in other reporting.
-
-The campaign sought to divert users to off-platform websites and Telegram channels for recruitment. Many of these sites and channels appear designed to answer prospective candidate questions and collect applications. About half the websites used domains which appear to have been registered specifically for recruitment, with recruitment-themed names in several languages and mostly built on cloud-based website publishing and deployment services.
-
-We removed the network for violating our policies against Inauthentic Behavior and Human Exploitation, and banned the associated WhatsApp accounts. Shortly thereafter, we shared indicators about this network with threat intelligence researchers, which helped inform reporting published by the broader security community throughout the year.
-
-We were later approached separately by both Anthropic and OpenAI, who each flagged activity on their respective services, which they believed to be engaged in recruitment activity across internet platforms. We corroborated their reporting and shared information we had gathered on this network to date.
-
-No single company can stop this activity alone. Disrupting operations like this takes a whole-of-internet response: platforms, messaging services, hosting and domain providers, researchers, civil society, and governments sharing signals quickly and acting on them together.
-
-Recruitment pipeline and tactics
-
-The recruitment funnel began with paid job advertisements, served in at least nine countries, on social media platforms including Facebook and Instagram. Targeted individuals were then funneled to direct message conversations on WhatsApp, Facebook Messenger, and Telegram, first with the Skala bot and then with human recruitment managers. The recruitment managers then directed potential recruits to install the OneClickVisa app, where they would submit their passport and payment details.
-
-The actors also turned to Claude to find high-traffic WhatsApp, Facebook, and Telegram groups in the targeted regions to join, in which recruiters would post the deceptive job listings and have conversations with targets. For example, on August 11, 2026, one of the recruiters asked Claude how to find people in Botswana and received information on several groups, including a Facebook group called “Zimbabweans in Botswana.”
-
-We reviewed a marketing report for a single day—August 27, 2026—that showed that the operation spent $390 on ads that generated 1,153 leads at a cost of $0.34 per lead. On this one day, across two offices, the ads led to 2,326 messages, 29 recruit files opened, 16 passports collected, and seven app registrations. Reports from the staff dashboard showed that each manager had a quota of 30 leads per day and needed to deliver at least three recruits to Russia per month. The marketing team had a target of 1,000 leads per day.
-
-The OneClickVisa app
-
-The OneClickVisa Android app appears to be the primary way the operation collects documents and payment details from potential recruits. Recruits submit their bank account details and sign a number of documents in the app, including one that transfers future bank account access and power of attorney to the organization. The app also shows recruits a balance of approximately $13,500-$15,000 that “unlocks” only upon arrival in Russia. The app is not available on the Google Play Store; recruits are given detailed instructions on how to install it outside the store.
-
-Our investigation found that OneClickVisa also functions as a surveillance tool. It requires recruits to accept a variety of access permissions—including geolocation, camera, microphone, contacts, SMS, and call logs—before they can use it. On one occasion, the app helped the company identify the last known location of a recruit who had “gone dark.”
-
-We obtained a copy of the app’s installation file and performed a static analysis, in which we examined its code without running it. This analysis showed that the app was built to let its operators track and control the phone it’s installed on. The app responds to 35 commands, which trigger 26 different actions. Beyond capturing the user’s location, call, and SMS data, its operators can see a list of apps installed on the phone, take photos and screenshots, and record up to five minutes of audio at a time. They can also put the phone into “lost mode,” in which it sends its location to them about every 30 seconds, displays a full-screen “DEVICE IS LOCKED” banner, and sounds an alarm.
-
-The app appears to require users to give it access to Android’s Accessibility Service—a feature designed to help people with disabilities use their devices, which can allow an app to read what’s on the screen and perform actions on the user’s behalf—although its code doesn’t enforce this. With this access, the app can make itself difficult to remove by automatically backing out of the settings screens needed to uninstall it. If the user grants Device Administrator permissions, the operators can also remotely lock or wipe the phone.
-
-Finally, the app monitors the phone’s motion sensors and sends a report to its backend server when the phone hasn’t moved for 90 minutes between 9 a.m. and 6 p.m. in the phone’s local time, possibly to identify when the user has left it behind.
-
-We’ve attached a YARA rule (a set of patterns used to identify and classify files) to this report to help security teams detect the app’s files.
-
-The operation’s payment flows
-
-Recruits are promised a one-time bonus of $15,000—paid upon arrival in Russia—and a salary of at least $2,500 per month (some of the operation’s materials advertised a salary of $45,000 per year). Recruiters are promised a $1,000 bonus for each additional person they recruit and deliver to Russia. Payment is withheld until recruits arrive in Russia. Based on the financial modeling records we reviewed, the $15,000 bonus was never intended to be paid in full. We weren’t able to verify whether the recruits received the promised salaries.
-
-The operation uses ordinary remittance and mobile money services to make payments. We observed efforts to move money through platforms like MoneyGram, Western Union, Paysend, Remitly, Orange Money, WorldRemit, Mukuru, and EcoCash. For smaller amounts, the operation also uses virtual cards.
-
-The organization appears to make money in two ways. The first is a “company fee” of around 2.4-3.4 million RUB (approximately $29,000 to $41,500) per recruit. After a recruit arrives in Russia, a Russian bank account, over which the company has power of attorney, is opened in their name. The company takes its fee out of this account; we weren’t able to determine who initially deposits the funds. The fee covers the recruit’s bonus of $10,000 (lower than the $13,500-$15,000 initially promised to them), their insurance and travel costs, as well as a bonus for the recruitment manager. The second is a payment of 500,000 RUB (approximately $6,100) made through a Russian volunteer defense society called DOSAAF for each candidate who is successfully enlisted in military service. These payments are routed through two intermediary LLCs: Consul Group LLC, a Moscow-based company run by one of the operation’s staff, and RamSar LLC, a Kazan-based recruitment agency that has a contract with the Tatarstan branch of DOSAAF. Both sources of income are described in the documents we reviewed, but we could not confirm whether these sums corresponded to actual payouts made to the company.
-
-For its own operations, the company centralizes its payments through USDT wallets on the TRON network and uses over-the-counter money-changing channels to convert the cryptocurrency to cash. Recruits’ flights are paid for via corporate travel booking accounts held in the names of several individuals and companies; based on the records we reviewed, we could not determine the account holders’ connection to the operation or whether they knew about it. Recruits’ in-app documentation is issued under the name of an Indonesian company, which we believe to be a shell company involved in the operation.
-
-How recruits travel to Russia
-
-In one of the documents we reviewed, the actors laid out the different “multi-hop” routes the operation uses to ferry recruits to Russia. For example, a recruit might travel from Zimbabwe to Russia through countries like South Africa, China, Kenya, Rwanda, Botswana, Tanzania, Malawi, Sri Lanka, Laos, Mauritania, Singapore, Benin, or Togo. In several instances, the actors asked Claude to model the journeys. We used this information to reconstruct the routes on the map below.
-
-Skip figure
-
-“Multi⁠-⁠hop” routes recruits take from their home countries to Moscow
-
-Origins. In one of the documents we reviewed, the actors laid out the “multi⁠-⁠hop” routes they used to ferry recruits to Russia. A map from southern Africa to Russia. Cameroon, DR Congo, Zimbabwe, and Botswana are marked as home countries, Russia as the destination, and the countries between as transit.
-
-Buses. We saw records of bus journeys within Zimbabwe, and from Harare to Zambia and Tanzania. Bus routes run from Gweru to Harare, and from Harare to Lusaka, Zambia, and Dar es Salaam, Tanzania.
-
-Border checks. Several recruits were denied exit from Harare because officials doubted they were really traveling for tourism. The OneClickVisa app tells recruits: “Do not mention Russia, especially military topics.”
-
-Regional flights. Recruits “wait their turn” in hotels in places like Harare and Johannesburg. They travel with handlers, sometimes in business class, to avoid being profiled at airports. Flight routes run from Harare and Maun to Johannesburg, and from Gaborone to Entebbe.
-
-Travel through Asia. Some routes run through Asia. We saw one itinerary that had a recruit travel from Nairobi to Moscow via Kuala Lumpur. Flight routes run from Johannesburg to Kuala Lumpur and Hong Kong, from Nairobi to Kuala Lumpur, and from Kuala Lumpur and Hong Kong to Moscow.
-
-Costs and bribes. The operation’s financial records indicated how much some of these journeys cost. Priced routes, which cost 189,500 to 325,000 RUB (approximately $2,300 to $3,960), run to Moscow by way of China, the Philippines, Nairobi, and Dar es Salaam.
-
-Costs and bribes. The actors had set aside funds for bribes at transit hubs. We did not see evidence that any bribes were paid. The route sheet itemizes a bribe of $100 to $200 at each of eight hubs: Johannesburg, Gaborone, Lilongwe, Dar es Salaam, Nairobi, Kigali, Kuala Lumpur, and the Philippines.
-
-Into Moscow. We observed records of flights from Johannesburg to Moscow. Recruits passed through Sheremetyevo airport. Four flight routes end in Moscow, from Kuala Lumpur, Hong Kong, Kigali, and Johannesburg. At least 15 recruits were recorded as having arrived in Russia.
-
-Onward travel. We also saw records of travel from Moscow to two remote towns in the Khanty⁠-⁠Mansi region. A line from Moscow to Nizhnevartovsk, which appears to be the location of a military recruitment department, and on to Raduzhny, which appears to be where some recruits were taken to receive tax and pension numbers and Russian bank accounts.
-
-How Claude was used. The actors used Claude to help plan the journeys. Three things the actors asked Claude for: to model the journeys, to help find transit routes where recruits were less likely to be stopped or turned back, and to rehearse cover stories for border agents.
-
-All of the routes. The routes, which we reconstructed from the operation’s “Current Routes” sheet, ticket lists, and ledgers. Every route on the map at once, with a moving dot for each journey.
-
-During the journey, recruits “wait their turn” in hotels in places like Harare, Zimbabwe, and Johannesburg, South Africa. The actors also set aside funds for recruits to issue travel bribes—the documents we reviewed suggested the operation had around six or seven “bribe-ready” routes—and they made note of any routes that were “blocked” based on recent failed trips. (However, we did not see evidence of any bribes being paid.) For example, several recruits were denied exit from Harare because officials doubted they were really traveling for tourism. As early as March 2026, Zimbabwe’s foreign ministry had warned citizens about Russian recruitment schemes; in August 2026, the local outlet CITE reported that in June a Russian national was arrested at Harare airport, and a recruit was stopped before they could board a flight.
-
-Members of the operation used Claude to rehearse cover stories for recruits to use with border agents. The OneClickVisa app also tells recruits, “Do not mention Russia, especially military topics.” Recruits travel with handlers; sometimes, they are booked on business-class tickets as a countermeasure against profiling at airports.
-
-Flight activity was tracked and recorded in the CRM. For example, we observed records of flights from Johannesburg to Moscow and, for at least one recruit, a dated itinerary from Nairobi, Kenya, to Moscow via Kuala Lumpur, Malaysia. We also saw records of local bus journeys in Zimbabwe and onward travel from Moscow to two remote towns in the Khanty-Mansi region: Nizhnevartovsk and Raduzhny. Nizhnevartovsk appears to be the location of a military recruitment department (or commissariat); Raduzhny appears to be where some recruits were taken to receive tax and pension numbers and a Russian bank account.
-
-Contact with the FSB and the Russian military recruitment apparatus
-
-The records we reviewed confirmed that the operation had been in frequent contact with the Russian military commissariat and the FSB border service (or border patrol), largely through paperwork submitted for FSB vetting and border entry. However, we found no evidence that either government entity directs or finances the company.
-
-The actors instructed Claude Code to draft lists of recruits based on passport data stored in the CRM and described the lists as intended for submission to the FSB and a specific military commissariat. We reviewed scans of two letters that appeared to be from military recruitment bodies asking border officials to admit specific people with African names “for military service recruitment selection.” The actors were working on these scans on the same day that some recruits were expected to arrive in Moscow, according to the CRM. We could not independently confirm whether these letters were genuine government documents.
-
-Direct coordination between the FSB and military recruitment operations has been reported previously. In February, the investigative journalism outlet The Insider published intercepted communications showing that a recruiter for one such operation directly communicated with FSB border control units at Sheremetyevo airport—the same airport that recruits from this operation passed through.
-
-How the operation attempted to evade detection
-
-The actors tried to hide their activities from us and from other platforms in a variety of ways. They ran the ad campaign through Facebook Business and Ads accounts purchased from third-party resellers using cryptocurrency. Members of the operation wrote in their exchanges with Claude that the accounts were “constantly getting banned,” but they continued to purchase new ones. They also created WhatsApp numbers using rented virtual phone numbers.
-
-To hide where they were working from, the actors routed employees’ internet traffic through at least 40 separate relay servers (known as proxies), so that each employee appeared to be connecting from a different location. They also used “anti-detect” browsers, which made each account appear to be operated on a different device, so that platforms couldn’t tell that the accounts were being worked on from the same computers. And they asked Claude for other ways to cloak their activities—for example, by serving IP addresses associated with Facebook’s page crawlers an error page, while serving ordinary visitors the actual advertisement. Around August, the operation rebranded its public-facing company name from “OneClickVisa” to “ReloCare” and ran ads positioning ReloCare as a separate, legitimate business, as another way to conceal its activities.
-
-An accompanying influence operations campaign
-
-In parallel, the actors used Claude to help build a network of news sites targeting members of nations the operation recruited from, such as Zimbabwe. We did not see Claude being used to write articles for these sites. The stories these sites published were largely friendly to Russia and uncritical of the Zimbabwean and other African governments. All of the websites shared “Russia-Africa corridor” narratives designed to highlight the expanding trade, logistics, and financial networks connecting Russia and African nations. Examples of recent headlines include “Trump Says Thanks to Russia for Diesel Deal,” “The Diesel Diplomacy, Trump’s Unexpected Pivot Towards Moscow,” and “Shifting Sands: Russia’s Growing Diplomatic Weight in the Middle East.”
-
-We did not find any evidence to suggest that the authors of these articles were real people or known journalists in the region. We performed a reverse image search on the profile photo of one of the supposed journalists and found that it was a stock image; the X account associated with that person belonged to someone else entirely.
-
-We assess with high confidence that this network of websites is part of an influence operation that aims to paint Russia in a positive light and as a friend to African governments. The email sign-up forms on these websites allow the operation to build an audience of people who are open to these narratives, and who may be prime targets for recruitment or to serve as recruiters themselves.
-
-One of the posts we reviewed was an “independent” news article about OneClickVisa titled “OneClickVisa Launches Mobile App, Cuts Visa Wait Times for African Travellers.” This suggested to us that one of the functions of the network was to provide third-party legitimacy for the OneClickVisa brand.
-
-The evidence we reviewed showed that all of this activity was coordinated by the OneClickVisa operation. The three domains we looked at—zw-today[.]com (“Africa’s independent voice”), zim-daily[.]com (“Daily dispatches from Africa”), and afri-beat[.]com (“The pulse of the continent”)—all share the origin server 158.255.3[.]189, the same Hostkey server that serves the oneclickvisa[.]pro domain.1 The zim-daily and afri-beat domains were also registered on the same day, a few seconds apart. The sites all use the same design templates and section titles (Briefing, Africa, Russia, BRICS, Energy, Security, Trade, and Research). And some articles, such as one called “Digital Sovereignty and the Global South: Lessons from the Moscow Forum,” appear on all three websites under an identical URL slug and ID suffix (01d678).
-
-The company behind the operation
-
-Our investigation found that the company behind the operation is Skala Technologies LLC, a software company registered in Moscow that appears to be wholly owned by an individual named “Rybnikova Valentina Ivanovna.” The recruitment operation is older than the company itself. Registration records show that the OneClickVisa infrastructure was set up about six months before Skala Technologies formally existed.
-
-On its website, OneClickVisa presents itself as a travel agency with over 10 years of experience. However, WHOIS records show that the operation’s primary domain, oneclickvisa[.]pro, was registered only on January 18, 2026. Two days later, on January 20, crmocv[.]ru was registered at the registrar reg[.]ru. This is the domain where recruiters accessed the CRM they used to manage the recruitment pipeline.
-
-Skala Technologies LLC was registered as a company on July 23, 2026. Its Skala-branded domains were registered over the next two months: skalafoundation[.]ru, registered at reg[.]ru on August 3, followed by skalafoundation[.]com on August 20. The latter resolves to 158.255.3[.]189, the same Hostkey server in Moscow that serves the CRM, along with other OneClickVisa and ReloCare domains.
-
-The company’s public website, skala-tech[.]com, was registered on September 29, 2026. It describes a technology platform for businesses and makes no mention of recruitment, visas, or relocation.
-
-The company purportedly sells seven products. Five are sold under the Skala brand name: a PC operating system and a corresponding Android OS, a data aggregator, a secure messenger system, and custom firmware for routers. The other two products are sold under the OneClickVisa (or ReloCare) brand name. One aggregates various financial technology platforms to support financial services and monetary transactions; the other is a back-office CRM system sold as business-to-business (B2B) subscription software. Skala is in the process of trademarking these products with Rospatent, the Russian federal intellectual property service.
-
-We found a number of domains associated with this operation. Eight of the domains support its core infrastructure: oneclickvisa[.]pro, oneclickvisa-app[.]pro, oneclickvisa[.]net, relocare[.]app, crmocv[.]ru, skalafoundation[.]com, skalafoundation[.]ru, and skala-tech[.]com. The other nine are a fleet of look-alike sites: onevisa, allvisa, moveflow, primevisa, visapath, visanova, and visaforge[.]click, plus visalinker[.]biz and visiox[.]club. Six of these domains were traced back to a single server, hosted in Moscow, whose reverse DNS resolves to oneclickvisa[.]pro—the operation’s primary domain.
-
-The operation’s Moscow offices have different location codes, each with a designated manager and departments for marketing, visa processing, IT, greeters (individuals who welcome recruits on arrival in Russia), and finance. The organizational diagram below shows how the operation is structured, based on the company’s CRM.
-
-Public reporting by All Eyes on Wagner mentions an actor named “Boris Malikov,” who also appears on our staff diagram. This individual appears to be a Russian national who posts offers to join the Russian Army on WhatsApp for Kenyan job-seekers. Members of the investigative organization INPACT posed as African nationals desperate for work on such channels, and Malikov offered them the option to enlist or become field recruiters, which matches the operational tactics we’ve detailed here. Based on this investigation and the documents we reviewed, we believe the “Boris Malikov” in our investigation is the same individual as in the INPACT investigation.
-
-Mitigations and next steps
-
-We banned the accounts associated with this operation as we identified them, and we’re continuing to monitor for attempts to return to Claude. We’ve shared indicators from the investigation with government authorities and other platforms the operation relied on so they can investigate and take action on their own services, and we are publishing the indicators of compromise (IoCs) alongside this report.
-
-When a deceptive operation is broken into small tasks, each one can seem innocuous on its own. The operation bought ads on Meta platforms, messaged recruits on several apps, moved money through remittance services and cryptocurrency, booked flights through corporate travel accounts, and built its software with multiple AI tools. When a provider cut off access to one part of the operation, the actors adapted. For example, they created new ad accounts when older ones were banned and rebranded from OneClickVisa to ReloCare partway through the operation.
-
-Much of what the actors asked Claude to do seemed like routine work for a small software company: building a CRM, debugging an Android app, formatting payroll sheets, and so on. Claude refused some requests, such as falsifying a bank statement or copying an official travel voucher, but the purpose of the operation became apparent only when we viewed the activity as a whole. Our Safeguards team has developed new detection methods to flag this network’s activity, and we have already used them to ban new accounts the actors created. We now handle deceptive recruitment as its own area of enforcement, with a dedicated policy and review process, so that we can act on networks like this one more quickly and consistently.
-
-Disrupting such networks will take coordinated work among governments, technology companies, and civil society. For our part, we are committed to sharing threat intelligence with the relevant state and civil bodies and technology platforms so we can each investigate and take action against these actors, and better defend against their tactics.
-
-We will keep working with partners to act on what we learned from this investigation, and to disrupt this and similar networks.
-
-Download the GTG-23003 Indicators of Compromise and YARA rule here.
 
 ### [Anthropic Economic Index report: Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report)
 2026-12-15 · Anthropic Research · Anthropic
@@ -23244,6 +22912,338 @@ Zhengdong Wang authored this piece, with research direction from Marina Favaro a
 Suggested citation
 
 @techreport{wang2026evidence, author = {Wang, Zhengdong and Favaro, Marina and Clark, Jack}, title = {Evidence from scaling agents at {Anthropic}}, institution = {The Anthropic Institute}, type = {Technical Report}, year = {2026}, month = dec, url = {https://www.anthropic.com/institute/scaling-agents} }
+
+### [Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
+2026-12-15 · Anthropic News
+Evidence: first-party · single source · full text
+
+> For these reasons, we think the case for mandating embedded evaluation is strongest for risks where the potential harm is severe and where much of the evidence can only be seen...
+
+As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe. In June, our policy framework called for mandatory independent evaluation of frontier models, and in September, our CEO Dario Amodei built on this by urging developers to embed evaluators inside their companies with access similar to that of internal safety staff. We have since embedded a team from METR at Anthropic and are expanding our work with other independent evaluators as well. We believe embedded evaluation should be required across the industry, and we urge policymakers to pass such laws in 2027.
+
+The most capable AI models could pose serious risks to global security and safety if they are not trained, secured, and deployed with adequate risk mitigations. Right now, only a handful of companies, including Anthropic, are building these models, and governments have limited visibility into how well those companies are managing those risks. Giving ongoing, embedded access to outside evaluators, also known as independent verification organizations (IVOs), can help governments stay informed and, if action is needed, base their decisions on empirical evidence and expert judgment.
+
+This kind of practice is still experimental, and there are many open questions to work through, such as how best to protect security details and trade secrets, and how to build a larger field of qualified IVOs. But with AI capabilities advancing so quickly, governments can’t afford to wait for the field to mature before passing laws.
+
+Here, we lay out seven principles for what we think makes a good embedded evaluation law. At a minimum, such a law should task IVOs with assessing both the risks a developer’s models pose and how well the developer’s safety practices manage them. It should also give governments authority to step in when these assessments show strong evidence of catastrophic risk. We think embedded evaluation laws should apply to frontier developers that pass set thresholds for either AI revenue or spending on AI development, and cover any of their models trained with more than 10²⁵ FLOPs, although we acknowledge that this is an imperfect metric.
+
+Beyond that, we make specific recommendations where we believe the case for them is strong, and outline options where we expect several to work or our thinking is still developing. These principles are a snapshot of our current views. They draw on our experience with outside evaluators, whom we have only recently begun to embed, though the terms of that work don’t exactly match everything we recommend below. We expect our views to evolve—potentially significantly—as we learn more from this work and as AI capabilities continue to advance.
+
+1. Embedded evaluation should focus on a defined set of catastrophic risks from frontier models
+
+Embedded evaluation is an intensive form of oversight. IVOs have an ongoing, on-site presence at a developer, where they assess the risks its models pose during training and internal use, as well as after release. This gives outside experts access to a company’s internal systems and sensitive information, and requires significant time from its staff. For these reasons, we think the case for mandating embedded evaluation is strongest for risks where the potential harm is severe and where much of the evidence can only be seen from inside the company. Laws should have IVOs focus on a limited set of these risks: loss of control, automated AI research and development (including recursive self-improvement), biological weapons, offensive cyber operations, and the security of model weights and other critical technologies that could significantly increase catastrophic risk if stolen.
+
+There are not enough qualified IVOs today to evaluate each of these risks, in depth, for every frontier developer. While the field grows, governments should be able to choose which risks IVOs prioritize across the industry, and should start with the developers furthest along the frontier. We recommend putting loss of control and automated AI research and development first, since both are highly consequential and especially hard to evaluate from outside a company. Requirements can then expand to the other risks mentioned above as the field builds the expertise to assess them.
+
+2. IVOs should review developers’ safety practices and make their own assessment of risk
+
+IVOs should review whether a developer follows its own safety policies. They should also evaluate how well those policies and other safety practices reduce risk. Finally, they should reach their own conclusions about how much catastrophic risk the developer’s models still pose in the areas covered by law.
+
+How IVOs carry out this work will depend on whether there are clear standards to assess developers against. In some areas, like monitoring AI systems and securing model weights, we think shared standards are possible today, though they will be hard to develop. Governments should support that work, and once strong standards exist, IVOs should verify whether developers meet them.
+
+In other areas, like alignment, standards are likely further off because the science is still early and there is no agreement on how to measure risk. Until such standards exist, IVOs will have to rely more on their own judgment, and their work will be more subjective than, say, a financial audit. Developers may sometimes reasonably disagree with what they conclude. IVOs should help others weigh their conclusions by being clear about the evidence behind them and how confident they are.
+
+There are ways to add structure to these assessments besides formal standards. For instance, developers could give IVOs specific safety claims to test, or governments could set common questions for IVOs to answer, which would make findings more comparable across companies. Developing standards for as many areas as possible should still be the long-term goal, but governments should be able to require embedded evaluation and act on what IVOs find without waiting for them.
+
+3. Governments should be able to act on what IVOs find
+
+Governments should have the authority to intervene before a catastrophe occurs, and IVOs can give them independent evidence to decide whether action is justified. For that to work, IVOs need to be able to share their findings with governments securely and without fear of retaliation. Their recommendations can inform government decisions, but they should not be binding on their own.
+
+In most cases, developers should first have a chance to respond to an IVO’s assessment and fix any problems it identifies. As we have advocated in the past, governments should be able to step in if that response proves insufficient, by seeking either fines or, in the most serious cases, a court order to restrict the development, internal use, or deployment of the affected models. When a risk is too urgent to wait for the developer to respond, there should be a faster path where IVOs can alert governments right away and governments can seek an order quickly.
+
+There also need to be guardrails so these powers are applied consistently and not misused. Governments should only restrict models when action is needed immediately to address a catastrophic risk to the public, and developers should be able to challenge these decisions, although in an emergency that may have to happen after the fact.
+
+4. IVOs should have roughly the same access as internal safety staff, with safeguards for sensitive information
+
+To assess risk effectively, IVOs need access similar to that of internal employees who do comparable risk assessments. Governments will need to define what this means in practice, including a minimum level of access. In our experience so far, a few things have been especially important:
+
+Internal models: IVOs should be able to use and test models that are deployed internally, with the same tools and agent scaffolds employees use.
+
+Compute and time: IVOs will often need to run experiments, like testing safeguards or checking a developer’s results. They should get enough compute and time to do this work, and at least as much as an internal team would.
+
+Records and communications: IVOs should have access to relevant internal documents and discussions. It is hard to know ahead of time what those will be, so this likely means broad access rather than a narrow set of pre-approved items.
+
+Employee conversations: IVOs should be able to ask to speak with any employee, and employees should be free to accept or decline. These conversations should not be subject to extra monitoring or restrictions from the developer. Employees should not face retaliation for their choice, and public reports should not reveal who they are.
+
+Ease of access: IVOs should be able to get relevant information about as easily as internal safety teams can, without burdensome processes. They should also have a point of contact who can explain how relevant systems work.
+
+Such broad access needs to come with some protections. If leaked or misused, certain information could compromise user privacy, expose security weaknesses, or make it easier for others to develop dangerous AI capabilities. Developers should be able to withhold a few narrow categories entirely, such as privileged material and customer data. For other high-risk information, such as security vulnerabilities and sensitive research, they should be able to set reasonable conditions on how IVOs access it, for instance by requiring additional approval or limiting access to a small number of evaluators with a clear need. If an IVO believes it has been denied access it needs, it should be able to say so in its reports and bring the dispute to a neutral body, such as an independent board or court, for quick resolution.
+
+IVOs themselves should be held to strong security and confidentiality requirements, including background checks and security training for their staff. They should only ever use the information they receive to assess risk. Governments should help set these requirements, which could develop into shared standards for the field and inform licensing. There may also need to be rules that prevent sensitive knowledge from moving between companies, such as barring an individual evaluator from working at more than one developer at once, or requiring a waiting period before they can take a job at a developer. In the near term, however, governments may need to weigh these rules against the limited supply of qualified evaluators, since overly strict limits could make it hard to staff IVOs.
+
+5. IVO reports should be public, neutral, and grounded in evidence
+
+IVOs should be able to publish their key findings on both internal and released models without the developer’s editorial control, even when those findings are unfavorable. Publishing them would help researchers and the public understand the risks frontier models pose and put pressure on developers to address problems.
+
+IVO reports should focus on what the IVO considers its most important findings, be clear about the evidence behind them, and include substantive information about their methods, confidence, and level of access. Over time, these reports could also help governments assess the quality of IVOs themselves.
+
+Before a report is published, developers should have enough time to review it and flag anything they consider inaccurate or misleading. IVOs should correct factual errors and consider other feedback, but the final report should reflect their own judgment. If a developer disagrees with a report’s conclusions, it should be able to respond publicly.
+
+Developers should also be able to redact sensitive information, but not to hide unfavorable findings. There should be clearly defined grounds for redaction, such as public safety, intellectual property, legal obligations, and privacy, and developers should aim to keep redactions to a minimum. Reports should say in general terms what was redacted and why, and IVOs should be able to raise objections to redactions they disagree with. When a finding is dangerous to publish in full, such as a flaw in a safeguard that attackers could exploit, the report should still describe the problem in general terms and say how serious it is, but leave out details that could cause harm.
+
+Governments may need more detail than a public report can include. If so, they could be allowed to review a less redacted version, but only once strong legal and security protections are in place. A leak could help attackers break into or misuse developers’ systems, or help authoritarian regimes or developers not covered by these laws move toward uncontrolled recursive self-improvement. Any law that gives governments this access should therefore, at a minimum, limit it to a small number of authorized officials, restrict further sharing, exempt the material from public records requests, and only allow access on systems at least as secure as the developer’s own.
+
+6. IVOs should be independent from the developers they assess
+
+Embedded evaluation only works if governments and the public can trust that an IVO’s findings reflect its own judgment. If developers choose and pay their own IVOs, they may shop for lenient ones, and IVOs may be incentivized to soften their findings to win future work. Ideally, IVOs should be funded and selected independently of the developers they assess, for instance through a pooled fund and a neutral process for assigning them. However, this may not be possible everywhere in the short run, and it may be necessary for developers to choose and pay their IVOs directly so that evaluations are not delayed. If so, there should be strong conflict of interest rules. An IVO’s pay and access should never depend on its findings, and both sides should disclose any financial ties, including support like free model credits. Evaluators should also not have a financial stake in the developer and should be kept separate from any other work the IVO does for it.
+
+Developers also need to be able to end an engagement, since they may have legitimate concerns about an IVO’s performance or security practices. To prevent retaliation, they could be required to explain their reasons to the government, have a replacement in place before the outgoing IVO leaves, and provide reasonable severance. If an IVO is responsible for a security breach or serious misconduct, developers should be able to end the engagement right away and explain their reasons afterward.
+
+Embedded evaluators could also come from government, under laws that apply evenly across the industry. This could be a positive approach, since government evaluators would not depend on developers for funding and could bring national security expertise. However, we are still working through what it might look like in practice, including how to make sure sensitive information stays secure and is only used to assess risk, as well as how governments could coordinate to avoid overlapping or unnecessarily burdensome evaluations.
+
+7. Policy should help build a larger and more capable field of IVOs
+
+The success of embedded evaluation depends on having enough capable IVOs to do the work, and today only a handful of organizations have the right mix of AI, auditing, and risk-specific expertise. Developing a market for this work is critically important for the field to attract talent and build capacity. Legally mandated evaluations can help by creating steady demand and by giving evaluators sufficient experience. But developers should not wait for a mandate; we have already started working with embedded evaluators, and we encourage other developers to do the same.
+
+Governments should pass laws quickly, even though the field is still small. AI capabilities are advancing fast, and waiting for more IVOs to emerge before acting could leave serious risks unchecked. From the start, IVOs should be able to raise concerns and governments should be able to take action on them. At the same time, laws should not require more evaluation work than the field can realistically take on. Instead, requirements should phase in as more qualified IVOs become available. One idea we find interesting is for governments to start with pilots, on terms negotiated with developers, so that what they learn can shape the requirements.
+
+Governments will also need ways to make sure IVOs can do high-quality, independent work, without making it unnecessarily difficult for new organizations to enter the field. We think the best way to do this is to license IVOs for the specific risks they are qualified to evaluate, and to renew those licenses based on the quality of their work. These licenses will be valuable, so the process for awarding them should be protected from political influence and should give equal preference to small but qualified evaluators as they do large firms. Grants, training programs, and liability protection for good-faith findings could also help new IVOs get started. And since the same few IVOs may be in demand in several jurisdictions at once, governments should look for ways to recognize one another’s licenses or ratings.
+
+Looking ahead
+
+There remain many open questions, such as what levels of risk and evidence should justify different types of government action, how to judge the quality of an IVO’s work, and who should settle disputes over access and redactions. There are also many areas where we would like to see further technical research, such as tools that let IVOs investigate incidents and test safeguards that involve sensitive data without compromising user privacy.
+
+We will keep working on these as we learn from our own program, and we welcome input from governments, evaluators, researchers, and other developers. We also plan to share more on how embedded evaluation fits into pacing frontier AI development, as part of our Frontier Safety Roadmap.
+
+These open questions are important, but they should not stop governments from acting. We hope these principles can help policymakers pass strong embedded evaluation laws in 2027.
+
+### [Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
+2026-12-15 · Anthropic News · Anthropic
+Evidence: first-party · single source · full text
+
+> When our Threat Intelligence team investigated further, they found that it was one of at least 12 accounts being used in a larger operation to recruit foreign nationals into the...
+
+In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine. Together, we’re sharing details of this case in order to help other platforms recognize similar activity on their own services, give governments and civil society a clearer view of how these networks operate, and support the coordinated response needed to detect and disrupt future operations of this kind as early as possible.
+
+The report below focuses on how Claude was used in the operation, and includes a section contributed by Meta about how the actors used its platforms and how Meta responded. OpenAI has published its own report detailing the activity it found and disrupted.
+
+Overview of the operation
+
+In September 2026, Anthropic’s automated systems flagged an account for violating our usage policy. We banned the account, which had been active for about three and a half months. When our Threat Intelligence team investigated further, they found that it was one of at least 12 accounts being used in a larger operation to recruit foreign nationals into the Russian Armed Forces. The operation was run by a team of at least 52 people who worked for a software company registered in Moscow, which our investigation found was serving as a front for the recruitment activity. The actors targeted economically vulnerable job seekers in low-income countries such as Zimbabwe, the Democratic Republic of Congo, and Ecuador.
+
+They offered noncombat work with the Russian Armed Forces in roles such as drivers, plumbers, and technicians, promising a one-time payment of around $15,000 USD and a monthly salary of around $2,500. The offers were deceptive: based on the records we reviewed, the operation never intended to make the one-time payment in full, and recruits were meant to be enlisted as frontline soldiers when they arrived in Russia.
+
+Multiple news outlets have reported on Russian recruitment of foreign nationals across Africa and Latin America, and Amnesty International has said that the practice amounts to human trafficking. Our report adds a view from inside one such operation and shows how it used Claude to manage its recruitment campaign. The tactics we identify in this report are widespread, and this operation is one of many that make use of digital platforms and services and AI models.
+
+How the operation used AI and social media
+
+According to Meta, which contributed its findings to this report, the actors used Facebook, Instagram, Threads, and WhatsApp to target potential recruits. They posed as job recruiters, visa and relocation agencies, and private employers. The actors mainly targeted individuals in Southern Africa, but also tried to recruit people in Asia, Eastern Europe, Latin America, and the Middle East. They tried to move people off Meta’s platforms to websites and Telegram channels, many of which appeared designed to answer potential recruits’ questions and collect applications. Most of the operation’s Facebook pages posted on only one or two days, consistent with a tactic of quickly replacing accounts as they are taken down.
+
+Claude was used as part of the operation’s “back office,” mainly for the technical and administrative work of running the business. The actors used Claude to build and maintain software for tracking recruits from when they were first contacted through their arrival in Russia. The company also directed Claude to draft the scripts recruiters used to lure targets, and to plan circuitous travel routes that were designed to ferry recruits from their home countries to Russia while obscuring their destination. Claude was also used to produce the payroll sheets, daily reports, and performance dashboards for the operation’s staff.
+
+Finally, the actors instructed Claude to build a mobile app that monitored recruits’ locations and gave the actors access to recruits’ call logs and text messages. Through the app, recruits also signed documents giving the operation access to a Russian bank account that would be opened in their name after they arrived, from which the operation would withdraw a fee.
+
+How we’re responding
+
+Upon detecting this activity, Anthropic, OpenAI, and Meta banned or suspended the accounts involved. Anthropic also shared indicators with other platforms that the operation had relied on.
+
+At Anthropic, our Safeguards team used what we learned from this investigation to develop new detection methods to flag the network’s activity; we’ve since used these to identify and ban new accounts the actors created after their original accounts were shut down. We’ve also strengthened our existing work in this area, introducing a dedicated policy, detection, and review process for deceptive recruitment activity.
+
+Meta removed the network from its platforms for violating its policies against Inauthentic Behavior and Human Exploitation, and banned the associated WhatsApp accounts. Its teams monitored for and took action against attempts by the network to return, including by developing and maintaining automated systems to detect new violations. They also shared their findings with industry and research partners.
+
+When observed one prompt at a time, most of the operation’s activity on Claude would have seemed routine for a small software company. Its purpose became apparent only when we viewed the activity as a whole—and the actors had spread their work across accounts and teams to make it harder for us to do so.
+
+But this operation and others like it also depend on bad actors having access to a wide range of platforms, including social media sites, cryptocurrency and payment services, messaging apps, and AI models. As a result, no single company can see the scope of an entire operation, and individual account bans aren’t enough to stop these networks. Countering them effectively will take continued collaboration. We’re committed to working with others across the industry to do so.
+
+This report is written in impersonal, sometimes technical language, but we want to emphasize the human implications. The “targets” and “recruits” we discuss are real people who were surveilled and deceived, and we have evidence suggesting that at least 15 of them traveled to Russia, where they may have been enlisted in the Russian Armed Forces. Anthropic and other services must improve their ability to detect and disrupt operations like this one before they reach the people they target.
+
+Anthropic has not directly contacted any individuals targeted by this operation. We have shared details of the activity with the investigative organization INPACT, which has previously published reporting on such recruitment campaigns and has conducted an independent investigation. We also informed international human rights organizations about the incident. These kinds of organizations are well connected with civic communities in the targeted countries, and have the capacity to investigate these activities for possible human rights violations and raise awareness of the actors’ operations in order to disrupt this and future schemes.
+
+We will continue to work across the industry, and with independent organizations such as INPACT, to investigate and disrupt this network and others like it.
+
+Read our more detailed report below.
+
+GTG-23003: Deceptive recruitment as a service
+
+Skip figure
+
+Job ads funnel recruits into a Russian military contract
+
+Paid ads. Paid ads ran on Facebook and Instagram in at least nine countries. An ad promising $15,000 as a one-time payment and $2,500 per month. It is an ad for ReloCare (formerly OneClickVisa) from the Meta Ad Library, with a fake testimonial and an AI-generated image.
+
+Chat and CRM. The ads led to interactions on Facebook Messenger, WhatsApp Business, and the operation’s website. Leads and conversation histories were stored in a CRM. Three ads lead to Facebook Messenger, WhatsApp Business, and the operation’s website, which merge into 1,153 leads from $390 in ads on a single day, August 27, 2026.
+
+Bot recruiter. The Skala bot presented itself as a human recruiter and collected contact and passport details. “Hi, my name is Andrey. I am a senior manager at One Click Visa.” The name changes through ten names. The bot then asks for a phone number and email, and for a photo of the passport data page. An illustration based on the bot’s script.
+
+Human recruiter. A recruitment manager took over from the bot. The operation employed at least 52 people. Each manager’s quota was 30 leads per day. Each had to deliver at least 3 recruits to Russia per month.
+
+App downloaded. Managers directed recruits to install the OneClickVisa app from outside the Google Play Store. The app tracked recruits’ location and showed a bank balance that only “unlocks” upon arrival in Russia. In the app, recruits signed over future bank account access to the operation. Permissions recruits had to accept switch on one by one: geolocation, camera, microphone, contacts, SMS, call logs, and bank account.
+
+Recruits travel. Handlers traveled with recruits on “multi⁠-⁠hop” routes through other countries. A map of flight routes from southern and central Africa to Moscow, some by way of Kuala Lumpur, Hong Kong, or Kigali.
+
+Military contract. Recruits were offered noncombat work. But based on the records we reviewed, they were meant to be enlisted in active combat when they arrived in Russia. Work: offered noncombat roles such as drivers, plumbers, and technicians; meant to be enlisted in active combat. Payment: offered a one-time bonus of $15,000, paid on arrival; never intended to be paid in full. Salary: offered $2,500 a month; we could not verify whether it was paid.
+
+Military contract. The records we examined show how far people got in the pipeline. About 190 people entered the pipeline in September 2026. At least 61 were processed for visas. At least 15 were recorded as having arrived in Russia. One was recorded as having enlisted.
+
+Recruits become recruiters. A promised $1,000 referral bonus encouraged recruits to become recruiters themselves. The bot’s script: “If someone from your link arrives and signs the contract, you get $1,000.” One recruit leads to the next, with $1,000 promised for each.
+
+How Claude was used. Claude was used as the operation’s “back office,” mainly for the technical and administrative work of running the business. Claude connects to four steps. Chat and CRM: built and maintained the CRM. Human recruiter: drafted scripts, payroll sheets, and reports. App downloaded: built and maintained the app. Recruits travel: helped plan routes.
+
+Requests Claude refused. In several cases, Claude refused to carry out requests. Four requests stop short of Claude: falsify a Zimbabwean bank statement, copy a Russian tourist voucher, create fake guarantee letters, and add military content to promotional materials.
+
+Details of the operation
+
+This fall, Anthropic’s Threat Intelligence team detected and disrupted a Russia-based operation’s use of Claude to recruit foreign nationals into one-year contracts with the Russian Armed Forces to support the war against Ukraine. The targeted individuals were economically vulnerable job-seekers from low-income countries such as Zimbabwe, Eswatini, the Democratic Republic of Congo, Botswana, Ecuador, and at least 10 others. We refer to the actors behind the operation as GTG-23003 and are monitoring our services to ensure they don’t return to Claude. (Generative Threat Groups, or GTGs, are our internal designators for actors we’ve observed misusing our models.)
+
+Through our investigation, we found that the recruitment process generally begins with paid advertisements, which funnel people into conversations with AI chatbots masquerading as humans, and then with human recruiters. The recruiters direct targets to download an Android application called OneClickVisa to complete the process.
+
+We assess with high confidence that this particular operation was developed and managed by Skala Technologies LLC, a software services company registered in Moscow. Our investigation found that this business was a front for the military recruitment operation. According to documents we reviewed, Skala is paid for each candidate who is successfully enlisted in the Russian Armed Forces; it withdraws funds from Russian bank accounts opened in recruits’ names, and receives payments from a volunteer defense society. It charges around 2.4-3.4 million Russian rubles (RUB)—approximately $29,000-$41,500 USD, based on recent conversion rates—for every person it delivers to Russia. The actors also ran an associated influence-operations campaign through a network of news sites designed to stoke pro-Russian sentiment among audiences in specific African nations.
+
+Based on the records we examined, about 190 people entered the recruitment pipeline in September 2026, when we first detected and disrupted the activity. At least 61 were processed for visas, and at least 15 were recorded as having arrived in Russia. One person was recorded as having enlisted in the Russian Armed Forces.
+
+How Claude was used in the operation
+
+The actors used Claude to build and help maintain the operation’s software systems. This included a self-hosted customer relationship management (CRM) system designed to track the recruitment pipeline from targets’ first interaction with advertisements through their arrival in Russia and enlistment in the Russian Armed Forces. The tool also scored and tagged prospective recruits by “travel readiness”—for example, whether they had a passport. Inside the CRM, an AI agent called “Skala bot” created the client cards that recruiters used to manage their accounts day-to-day. The main recruitment criteria appeared to be a composite score assigned to the individuals based on criteria like nationality, level of interest, and travel readiness.
+
+In addition to using Claude to build and maintain the CRM and its backend, the actors asked it to draft scripts in three languages (English, French, and Spanish) for recruitment managers to use and to help recruiters find transit routes where recruits were less likely to be stopped or turned back.
+
+The actors also used Claude to develop and maintain the OneClickVisa app. Recruits were required to grant the app a variety of permissions that allowed it to track their locations, capture images of them, and access their call logs and SMS messages. The actors also directed Claude to build a screening module called “Export to FSB” that checked recruits’ names, birthdates, and passport details against a database maintained by Russia’s Federal Security Service (FSB), as well as an employee wallet and virtual card system based on the Tether stablecoin (USDT) issued on the TRON blockchain. All of these tools were managed through the Skala CRM platform.
+
+Finally, the actors asked Claude to help manage operations for a staff of at least 52 people, around 30 of whom were salaried employees based in five offices in Moscow. That included creating payroll sheets for the employees (who were paid in cryptocurrency, which was later converted into cash); formatting daily plans, reports, and metrics for the teams; and creating the dashboards that tracked the number of recruits each manager was handling.
+
+In several cases, Claude refused to carry out requests, including when it was asked to falsify a Zimbabwean bank statement to show proof of funds (which is required by some border agencies), to produce an exact copy of a Russian tourist voucher, and to create fake guarantee letters for recruits. The actors initially got Claude to produce and edit promotional materials for the company, but it refused when it was asked to incorporate military content into those materials.
+
+How Meta platforms were used in the operation
+
+Meta shared the following statement with us on how its services were used in the operation:
+
+On Meta’s platforms, this effort used Facebook, Instagram, WhatsApp, and Threads to attempt to recruit foreign nationals to serve in the Russian armed forces. The network targeted men in economically distressed regions, communities with existing ties to Russia (such as diaspora groups and foreign students), and online forums where individuals sought work abroad. The operation targeted audiences in a number of regions. The primary focus was Southern Africa, but we also observed attempts by the network to recruit individuals in Asia, Eastern Europe, Latin America, and the Middle East. The shifting focus could suggest the people behind this campaign were testing new recruitment pools as Meta disrupted their activity.
+
+The campaign’s accounts presented themselves as job recruiters, visa and relocation agencies, and private employers. They posted into student groups, job-seeking groups and other spaces where people look for work abroad. Variations of the same recruitment text and imagery were reposted with minor localized adjustments and across multiple languages. Most efforts included deception attempting to hide the military nature of the contract. Instead they promised civilian work, sign-up bonuses of $10,000-$18,000, monthly pay of $2,500-$3,000, paid flights and visas, and a path to Russian citizenship. Others were openly military, offering “contract service” with Russia's Ministry of Defense in non-combat zones. Like many persistent actors that Meta disrupts, this campaign tried to avoid detection by methods including employing proxy infrastructure and text obfuscation. To enable persistence in the face of continuous enforcement, campaign assets were likely intended to be short-lived—for example, the majority of its Facebook Pages posted on only one or two days—which is consistent with the “burn-and-replace” strategy documented in other reporting.
+
+The campaign sought to divert users to off-platform websites and Telegram channels for recruitment. Many of these sites and channels appear designed to answer prospective candidate questions and collect applications. About half the websites used domains which appear to have been registered specifically for recruitment, with recruitment-themed names in several languages and mostly built on cloud-based website publishing and deployment services.
+
+We removed the network for violating our policies against Inauthentic Behavior and Human Exploitation, and banned the associated WhatsApp accounts. Shortly thereafter, we shared indicators about this network with threat intelligence researchers, which helped inform reporting published by the broader security community throughout the year.
+
+We were later approached separately by both Anthropic and OpenAI, who each flagged activity on their respective services, which they believed to be engaged in recruitment activity across internet platforms. We corroborated their reporting and shared information we had gathered on this network to date.
+
+No single company can stop this activity alone. Disrupting operations like this takes a whole-of-internet response: platforms, messaging services, hosting and domain providers, researchers, civil society, and governments sharing signals quickly and acting on them together.
+
+Recruitment pipeline and tactics
+
+The recruitment funnel began with paid job advertisements, served in at least nine countries, on social media platforms including Facebook and Instagram. Targeted individuals were then funneled to direct message conversations on WhatsApp, Facebook Messenger, and Telegram, first with the Skala bot and then with human recruitment managers. The recruitment managers then directed potential recruits to install the OneClickVisa app, where they would submit their passport and payment details.
+
+The actors also turned to Claude to find high-traffic WhatsApp, Facebook, and Telegram groups in the targeted regions to join, in which recruiters would post the deceptive job listings and have conversations with targets. For example, on August 11, 2026, one of the recruiters asked Claude how to find people in Botswana and received information on several groups, including a Facebook group called “Zimbabweans in Botswana.”
+
+We reviewed a marketing report for a single day—August 27, 2026—that showed that the operation spent $390 on ads that generated 1,153 leads at a cost of $0.34 per lead. On this one day, across two offices, the ads led to 2,326 messages, 29 recruit files opened, 16 passports collected, and seven app registrations. Reports from the staff dashboard showed that each manager had a quota of 30 leads per day and needed to deliver at least three recruits to Russia per month. The marketing team had a target of 1,000 leads per day.
+
+The OneClickVisa app
+
+The OneClickVisa Android app appears to be the primary way the operation collects documents and payment details from potential recruits. Recruits submit their bank account details and sign a number of documents in the app, including one that transfers future bank account access and power of attorney to the organization. The app also shows recruits a balance of approximately $13,500-$15,000 that “unlocks” only upon arrival in Russia. The app is not available on the Google Play Store; recruits are given detailed instructions on how to install it outside the store.
+
+Our investigation found that OneClickVisa also functions as a surveillance tool. It requires recruits to accept a variety of access permissions—including geolocation, camera, microphone, contacts, SMS, and call logs—before they can use it. On one occasion, the app helped the company identify the last known location of a recruit who had “gone dark.”
+
+We obtained a copy of the app’s installation file and performed a static analysis, in which we examined its code without running it. This analysis showed that the app was built to let its operators track and control the phone it’s installed on. The app responds to 35 commands, which trigger 26 different actions. Beyond capturing the user’s location, call, and SMS data, its operators can see a list of apps installed on the phone, take photos and screenshots, and record up to five minutes of audio at a time. They can also put the phone into “lost mode,” in which it sends its location to them about every 30 seconds, displays a full-screen “DEVICE IS LOCKED” banner, and sounds an alarm.
+
+The app appears to require users to give it access to Android’s Accessibility Service—a feature designed to help people with disabilities use their devices, which can allow an app to read what’s on the screen and perform actions on the user’s behalf—although its code doesn’t enforce this. With this access, the app can make itself difficult to remove by automatically backing out of the settings screens needed to uninstall it. If the user grants Device Administrator permissions, the operators can also remotely lock or wipe the phone.
+
+Finally, the app monitors the phone’s motion sensors and sends a report to its backend server when the phone hasn’t moved for 90 minutes between 9 a.m. and 6 p.m. in the phone’s local time, possibly to identify when the user has left it behind.
+
+We’ve attached a YARA rule (a set of patterns used to identify and classify files) to this report to help security teams detect the app’s files.
+
+The operation’s payment flows
+
+Recruits are promised a one-time bonus of $15,000—paid upon arrival in Russia—and a salary of at least $2,500 per month (some of the operation’s materials advertised a salary of $45,000 per year). Recruiters are promised a $1,000 bonus for each additional person they recruit and deliver to Russia. Payment is withheld until recruits arrive in Russia. Based on the financial modeling records we reviewed, the $15,000 bonus was never intended to be paid in full. We weren’t able to verify whether the recruits received the promised salaries.
+
+The operation uses ordinary remittance and mobile money services to make payments. We observed efforts to move money through platforms like MoneyGram, Western Union, Paysend, Remitly, Orange Money, WorldRemit, Mukuru, and EcoCash. For smaller amounts, the operation also uses virtual cards.
+
+The organization appears to make money in two ways. The first is a “company fee” of around 2.4-3.4 million RUB (approximately $29,000 to $41,500) per recruit. After a recruit arrives in Russia, a Russian bank account, over which the company has power of attorney, is opened in their name. The company takes its fee out of this account; we weren’t able to determine who initially deposits the funds. The fee covers the recruit’s bonus of $10,000 (lower than the $13,500-$15,000 initially promised to them), their insurance and travel costs, as well as a bonus for the recruitment manager. The second is a payment of 500,000 RUB (approximately $6,100) made through a Russian volunteer defense society called DOSAAF for each candidate who is successfully enlisted in military service. These payments are routed through two intermediary LLCs: Consul Group LLC, a Moscow-based company run by one of the operation’s staff, and RamSar LLC, a Kazan-based recruitment agency that has a contract with the Tatarstan branch of DOSAAF. Both sources of income are described in the documents we reviewed, but we could not confirm whether these sums corresponded to actual payouts made to the company.
+
+For its own operations, the company centralizes its payments through USDT wallets on the TRON network and uses over-the-counter money-changing channels to convert the cryptocurrency to cash. Recruits’ flights are paid for via corporate travel booking accounts held in the names of several individuals and companies; based on the records we reviewed, we could not determine the account holders’ connection to the operation or whether they knew about it. Recruits’ in-app documentation is issued under the name of an Indonesian company, which we believe to be a shell company involved in the operation.
+
+How recruits travel to Russia
+
+In one of the documents we reviewed, the actors laid out the different “multi-hop” routes the operation uses to ferry recruits to Russia. For example, a recruit might travel from Zimbabwe to Russia through countries like South Africa, China, Kenya, Rwanda, Botswana, Tanzania, Malawi, Sri Lanka, Laos, Mauritania, Singapore, Benin, or Togo. In several instances, the actors asked Claude to model the journeys. We used this information to reconstruct the routes on the map below.
+
+Skip figure
+
+“Multi⁠-⁠hop” routes recruits take from their home countries to Moscow
+
+Origins. In one of the documents we reviewed, the actors laid out the “multi⁠-⁠hop” routes they used to ferry recruits to Russia. A map from southern Africa to Russia. Cameroon, DR Congo, Zimbabwe, and Botswana are marked as home countries, Russia as the destination, and the countries between as transit.
+
+Buses. We saw records of bus journeys within Zimbabwe, and from Harare to Zambia and Tanzania. Bus routes run from Gweru to Harare, and from Harare to Lusaka, Zambia, and Dar es Salaam, Tanzania.
+
+Border checks. Several recruits were denied exit from Harare because officials doubted they were really traveling for tourism. The OneClickVisa app tells recruits: “Do not mention Russia, especially military topics.”
+
+Regional flights. Recruits “wait their turn” in hotels in places like Harare and Johannesburg. They travel with handlers, sometimes in business class, to avoid being profiled at airports. Flight routes run from Harare and Maun to Johannesburg, and from Gaborone to Entebbe.
+
+Travel through Asia. Some routes run through Asia. We saw one itinerary that had a recruit travel from Nairobi to Moscow via Kuala Lumpur. Flight routes run from Johannesburg to Kuala Lumpur and Hong Kong, from Nairobi to Kuala Lumpur, and from Kuala Lumpur and Hong Kong to Moscow.
+
+Costs and bribes. The operation’s financial records indicated how much some of these journeys cost. Priced routes, which cost 189,500 to 325,000 RUB (approximately $2,300 to $3,960), run to Moscow by way of China, the Philippines, Nairobi, and Dar es Salaam.
+
+Costs and bribes. The actors had set aside funds for bribes at transit hubs. We did not see evidence that any bribes were paid. The route sheet itemizes a bribe of $100 to $200 at each of eight hubs: Johannesburg, Gaborone, Lilongwe, Dar es Salaam, Nairobi, Kigali, Kuala Lumpur, and the Philippines.
+
+Into Moscow. We observed records of flights from Johannesburg to Moscow. Recruits passed through Sheremetyevo airport. Four flight routes end in Moscow, from Kuala Lumpur, Hong Kong, Kigali, and Johannesburg. At least 15 recruits were recorded as having arrived in Russia.
+
+Onward travel. We also saw records of travel from Moscow to two remote towns in the Khanty⁠-⁠Mansi region. A line from Moscow to Nizhnevartovsk, which appears to be the location of a military recruitment department, and on to Raduzhny, which appears to be where some recruits were taken to receive tax and pension numbers and Russian bank accounts.
+
+How Claude was used. The actors used Claude to help plan the journeys. Three things the actors asked Claude for: to model the journeys, to help find transit routes where recruits were less likely to be stopped or turned back, and to rehearse cover stories for border agents.
+
+All of the routes. The routes, which we reconstructed from the operation’s “Current Routes” sheet, ticket lists, and ledgers. Every route on the map at once, with a moving dot for each journey.
+
+During the journey, recruits “wait their turn” in hotels in places like Harare, Zimbabwe, and Johannesburg, South Africa. The actors also set aside funds for recruits to issue travel bribes—the documents we reviewed suggested the operation had around six or seven “bribe-ready” routes—and they made note of any routes that were “blocked” based on recent failed trips. (However, we did not see evidence of any bribes being paid.) For example, several recruits were denied exit from Harare because officials doubted they were really traveling for tourism. As early as March 2026, Zimbabwe’s foreign ministry had warned citizens about Russian recruitment schemes; in August 2026, the local outlet CITE reported that in June a Russian national was arrested at Harare airport, and a recruit was stopped before they could board a flight.
+
+Members of the operation used Claude to rehearse cover stories for recruits to use with border agents. The OneClickVisa app also tells recruits, “Do not mention Russia, especially military topics.” Recruits travel with handlers; sometimes, they are booked on business-class tickets as a countermeasure against profiling at airports.
+
+Flight activity was tracked and recorded in the CRM. For example, we observed records of flights from Johannesburg to Moscow and, for at least one recruit, a dated itinerary from Nairobi, Kenya, to Moscow via Kuala Lumpur, Malaysia. We also saw records of local bus journeys in Zimbabwe and onward travel from Moscow to two remote towns in the Khanty-Mansi region: Nizhnevartovsk and Raduzhny. Nizhnevartovsk appears to be the location of a military recruitment department (or commissariat); Raduzhny appears to be where some recruits were taken to receive tax and pension numbers and a Russian bank account.
+
+Contact with the FSB and the Russian military recruitment apparatus
+
+The records we reviewed confirmed that the operation had been in frequent contact with the Russian military commissariat and the FSB border service (or border patrol), largely through paperwork submitted for FSB vetting and border entry. However, we found no evidence that either government entity directs or finances the company.
+
+The actors instructed Claude Code to draft lists of recruits based on passport data stored in the CRM and described the lists as intended for submission to the FSB and a specific military commissariat. We reviewed scans of two letters that appeared to be from military recruitment bodies asking border officials to admit specific people with African names “for military service recruitment selection.” The actors were working on these scans on the same day that some recruits were expected to arrive in Moscow, according to the CRM. We could not independently confirm whether these letters were genuine government documents.
+
+Direct coordination between the FSB and military recruitment operations has been reported previously. In February, the investigative journalism outlet The Insider published intercepted communications showing that a recruiter for one such operation directly communicated with FSB border control units at Sheremetyevo airport—the same airport that recruits from this operation passed through.
+
+How the operation attempted to evade detection
+
+The actors tried to hide their activities from us and from other platforms in a variety of ways. They ran the ad campaign through Facebook Business and Ads accounts purchased from third-party resellers using cryptocurrency. Members of the operation wrote in their exchanges with Claude that the accounts were “constantly getting banned,” but they continued to purchase new ones. They also created WhatsApp numbers using rented virtual phone numbers.
+
+To hide where they were working from, the actors routed employees’ internet traffic through at least 40 separate relay servers (known as proxies), so that each employee appeared to be connecting from a different location. They also used “anti-detect” browsers, which made each account appear to be operated on a different device, so that platforms couldn’t tell that the accounts were being worked on from the same computers. And they asked Claude for other ways to cloak their activities—for example, by serving IP addresses associated with Facebook’s page crawlers an error page, while serving ordinary visitors the actual advertisement. Around August, the operation rebranded its public-facing company name from “OneClickVisa” to “ReloCare” and ran ads positioning ReloCare as a separate, legitimate business, as another way to conceal its activities.
+
+An accompanying influence operations campaign
+
+In parallel, the actors used Claude to help build a network of news sites targeting members of nations the operation recruited from, such as Zimbabwe. We did not see Claude being used to write articles for these sites. The stories these sites published were largely friendly to Russia and uncritical of the Zimbabwean and other African governments. All of the websites shared “Russia-Africa corridor” narratives designed to highlight the expanding trade, logistics, and financial networks connecting Russia and African nations. Examples of recent headlines include “Trump Says Thanks to Russia for Diesel Deal,” “The Diesel Diplomacy, Trump’s Unexpected Pivot Towards Moscow,” and “Shifting Sands: Russia’s Growing Diplomatic Weight in the Middle East.”
+
+We did not find any evidence to suggest that the authors of these articles were real people or known journalists in the region. We performed a reverse image search on the profile photo of one of the supposed journalists and found that it was a stock image; the X account associated with that person belonged to someone else entirely.
+
+We assess with high confidence that this network of websites is part of an influence operation that aims to paint Russia in a positive light and as a friend to African governments. The email sign-up forms on these websites allow the operation to build an audience of people who are open to these narratives, and who may be prime targets for recruitment or to serve as recruiters themselves.
+
+One of the posts we reviewed was an “independent” news article about OneClickVisa titled “OneClickVisa Launches Mobile App, Cuts Visa Wait Times for African Travellers.” This suggested to us that one of the functions of the network was to provide third-party legitimacy for the OneClickVisa brand.
+
+The evidence we reviewed showed that all of this activity was coordinated by the OneClickVisa operation. The three domains we looked at—zw-today[.]com (“Africa’s independent voice”), zim-daily[.]com (“Daily dispatches from Africa”), and afri-beat[.]com (“The pulse of the continent”)—all share the origin server 158.255.3[.]189, the same Hostkey server that serves the oneclickvisa[.]pro domain.1 The zim-daily and afri-beat domains were also registered on the same day, a few seconds apart. The sites all use the same design templates and section titles (Briefing, Africa, Russia, BRICS, Energy, Security, Trade, and Research). And some articles, such as one called “Digital Sovereignty and the Global South: Lessons from the Moscow Forum,” appear on all three websites under an identical URL slug and ID suffix (01d678).
+
+The company behind the operation
+
+Our investigation found that the company behind the operation is Skala Technologies LLC, a software company registered in Moscow that appears to be wholly owned by an individual named “Rybnikova Valentina Ivanovna.” The recruitment operation is older than the company itself. Registration records show that the OneClickVisa infrastructure was set up about six months before Skala Technologies formally existed.
+
+On its website, OneClickVisa presents itself as a travel agency with over 10 years of experience. However, WHOIS records show that the operation’s primary domain, oneclickvisa[.]pro, was registered only on January 18, 2026. Two days later, on January 20, crmocv[.]ru was registered at the registrar reg[.]ru. This is the domain where recruiters accessed the CRM they used to manage the recruitment pipeline.
+
+Skala Technologies LLC was registered as a company on July 23, 2026. Its Skala-branded domains were registered over the next two months: skalafoundation[.]ru, registered at reg[.]ru on August 3, followed by skalafoundation[.]com on August 20. The latter resolves to 158.255.3[.]189, the same Hostkey server in Moscow that serves the CRM, along with other OneClickVisa and ReloCare domains.
+
+The company’s public website, skala-tech[.]com, was registered on September 29, 2026. It describes a technology platform for businesses and makes no mention of recruitment, visas, or relocation.
+
+The company purportedly sells seven products. Five are sold under the Skala brand name: a PC operating system and a corresponding Android OS, a data aggregator, a secure messenger system, and custom firmware for routers. The other two products are sold under the OneClickVisa (or ReloCare) brand name. One aggregates various financial technology platforms to support financial services and monetary transactions; the other is a back-office CRM system sold as business-to-business (B2B) subscription software. Skala is in the process of trademarking these products with Rospatent, the Russian federal intellectual property service.
+
+We found a number of domains associated with this operation. Eight of the domains support its core infrastructure: oneclickvisa[.]pro, oneclickvisa-app[.]pro, oneclickvisa[.]net, relocare[.]app, crmocv[.]ru, skalafoundation[.]com, skalafoundation[.]ru, and skala-tech[.]com. The other nine are a fleet of look-alike sites: onevisa, allvisa, moveflow, primevisa, visapath, visanova, and visaforge[.]click, plus visalinker[.]biz and visiox[.]club. Six of these domains were traced back to a single server, hosted in Moscow, whose reverse DNS resolves to oneclickvisa[.]pro—the operation’s primary domain.
+
+The operation’s Moscow offices have different location codes, each with a designated manager and departments for marketing, visa processing, IT, greeters (individuals who welcome recruits on arrival in Russia), and finance. The organizational diagram below shows how the operation is structured, based on the company’s CRM.
+
+Public reporting by All Eyes on Wagner mentions an actor named “Boris Malikov,” who also appears on our staff diagram. This individual appears to be a Russian national who posts offers to join the Russian Army on WhatsApp for Kenyan job-seekers. Members of the investigative organization INPACT posed as African nationals desperate for work on such channels, and Malikov offered them the option to enlist or become field recruiters, which matches the operational tactics we’ve detailed here. Based on this investigation and the documents we reviewed, we believe the “Boris Malikov” in our investigation is the same individual as in the INPACT investigation.
+
+Mitigations and next steps
+
+We banned the accounts associated with this operation as we identified them, and we’re continuing to monitor for attempts to return to Claude. We’ve shared indicators from the investigation with government authorities and other platforms the operation relied on so they can investigate and take action on their own services, and we are publishing the indicators of compromise (IoCs) alongside this report.
+
+When a deceptive operation is broken into small tasks, each one can seem innocuous on its own. The operation bought ads on Meta platforms, messaged recruits on several apps, moved money through remittance services and cryptocurrency, booked flights through corporate travel accounts, and built its software with multiple AI tools. When a provider cut off access to one part of the operation, the actors adapted. For example, they created new ad accounts when older ones were banned and rebranded from OneClickVisa to ReloCare partway through the operation.
+
+Much of what the actors asked Claude to do seemed like routine work for a small software company: building a CRM, debugging an Android app, formatting payroll sheets, and so on. Claude refused some requests, such as falsifying a bank statement or copying an official travel voucher, but the purpose of the operation became apparent only when we viewed the activity as a whole. Our Safeguards team has developed new detection methods to flag this network’s activity, and we have already used them to ban new accounts the actors created. We now handle deceptive recruitment as its own area of enforcement, with a dedicated policy and review process, so that we can act on networks like this one more quickly and consistently.
+
+Disrupting such networks will take coordinated work among governments, technology companies, and civil society. For our part, we are committed to sharing threat intelligence with the relevant state and civil bodies and technology platforms so we can each investigate and take action against these actors, and better defend against their tactics.
+
+We will keep working with partners to act on what we learned from this investigation, and to disrupt this and similar networks.
+
+Download the GTG-23003 Indicators of Compromise and YARA rule here.
 
 ### [Bringing Salesforce into Claude](https://claude.com/resources/articles/salesforce-in-claude)
 2026-12-15 · Claude Blog · Anthropic
@@ -25919,10 +25919,6 @@ Evidence: aggregator · aggregator only · no text
 2026-12-11 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
-### [Why CACI Stock And Defense Tech Contractors Merit A Closer Look](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRV9OUGxRR19PWVpxX1VxZ2U4SXNTXzhhSHNjQWhXWGRKTWFuZnZBVmRzUm5RcFVGVGxWOGdKUzgtX0k0TmZ0MDgza2tCcWd5Sm9QanJGb0FJS19kR21jaUxLMWFHcXFuQnR0eXRQdUZXbWktRHAtblRGaFFUZGNENVptbGFET2tSYW1HV3c4T0FYaGJlSEFR?oc=5)
-2026-12-11 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
 ### [Accenture to Establish Cybersecurity Advanced Center in Singapore](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdW9ORGk3c285NUw1c1lWZVZWSDg4WVcyT0xSenRROFZKSS1GWTY1aHdZaVhyRkhfSTNhODViTlhEX2pYcjlad08wU2thU1l6ZWVPZS10ajR6RmRIYzR1aE5FLV9tTzRhU082MFNjM0pZR1hEelhHRVB1R1BFc1d5Wk1FRnJmSHBlbTdCbkpfVzNpOUZFZlNBRWpVV2c2Zk9RbGZwbHpZdkFvWXZybnFfZ3ZkVQ?oc=5)
 2026-12-11 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -27381,6 +27377,14 @@ First 100,000 per month + $0.01 per additional repository
 
 Excited to see what you build! And as always, we’re hiring, so if you’re interested in helping us build and continue to scale Artifacts, apply here.
 
+### [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders)
+2026-12-10 · OpenAI Blog · Microsoft Security
+Evidence: first-party · single source · full text
+
+> Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach
+
+Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach. AI can help them review material from afar, translate across languages, find patterns and leads they might otherwise miss, and organize evidence to hold power accountable. That AI-assisted work can help defenders document abuses and get reliable information to journalists, lawyers, and public authorities more quickly, while leaving more time for the human work of building trust, expertly assessing the credibility of evidence, talking to more sources, and strategizing for maximum impact.
+
 ### [Put Your Security Data to Work in the AI Tools You Choose](https://www.rapid7.com/blog/post/ai-make-your-security-data-work-for-ai-tools)
 2026-12-10 · Rapid7 Blog · Rapid7
 Evidence: first-party · single source · full text
@@ -27418,14 +27422,6 @@ Start with a question your team already asks
 A good first use case is a recurring investigation question, such as “What happened around this unfamiliar login?” Identify the records an analyst normally gathers, connect an approved AI tool, and see whether the workflow helps them reach the evidence and an informed next step.
 
 The Gateway will launch with Rapid7 SIEM capabilities. Stay tuned for additional capabilities, including planned Exposure Management workflows in 2027. For current availability, supported tools, and setup guidance, see the MCP Gateway documentation.
-
-### [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders)
-2026-12-10 · OpenAI Blog · Microsoft Security
-Evidence: first-party · single source · full text
-
-> Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach
-
-Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach. AI can help them review material from afar, translate across languages, find patterns and leads they might otherwise miss, and organize evidence to hold power accountable. That AI-assisted work can help defenders document abuses and get reliable information to journalists, lawyers, and public authorities more quickly, while leaving more time for the human work of building trust, expertly assessing the credibility of evidence, talking to more sources, and strategizing for maximum impact.
 
 ### [Meet Wiz Dev Companion, security that works inside your coding agent](https://www.wiz.io/blog/introducing-wiz-dev-companion)
 2026-12-10 · Wiz Blog · Wiz
@@ -28901,13 +28897,13 @@ Get the word out. If you’re aware of anyone in Belgium who may be using 1.1.1.
 
 Longer term, this case illustrates the cost of pursuing content blocking across every layer of the Internet, regardless of the technical details. We urge policymakers and rightsholders to reconsider the approach to this issue and focus on collaborative efforts that are consistent with the architecture of the Internet.
 
-### [Cybersecurity tops global CEOs' list of business risks: KPMG](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRHhQRVBnTEJ6OXNPUUdnTVNPbHVhSDZyNlYxQzk2VlVKMTV5dzY1LTNDd212QTUyaGlTOFNwekVXTU1hN0EzM2o2V2g0R19OUmlyZE9kNVdSM2phUFJYNjEzWXhNbm5pVXJFSEo2WEcwQ0NmYjdWY2lrcFZCbk5rcjZmblhoZEJ1OVNmQlpEWmVNQlBDZUNDWnVEeXMwNk5aRzQ0bmVPYnJWTE1pT29WUUFnUFFmYzdm0gG-AUFVX3lxTE4tYkphc2tkNEFWd1dPZGY1X1oxSEl1R2RZVmxqOC1pR202ZDBWX0hMVEdPRlJPZTFaRm11N2Y4STRBellNLUR2QUYxMW8ybGJmR0t6OWVsOXdyZlVIRnN0QUoyWjBlXzR1TlJ3cGR5WXRFUUZEZ2lUdWFyVEhpSUx3Q3FlTzZOQXhROFk5YXRMdzNlV2tlWFJOcWR2VktKZDJtVVc3bTZkdGVkb21vSlRGTW1TSktJbmZMZHRmR2c?oc=5)
-2026-12-10 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
+### [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai)
+2026-12-10 · OpenAI Blog · Secureworks
+Evidence: first-party · single source · full text
 
-### [2026 KPMG Global Mobility Benchmarking Report](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHNOTlR4QTB0NWc0LWVuTGxmWjBPcnJQem80N1hrb2V3VFBLdTFaVEk4MkhUOVRfaVB2ZWZjQk9pU0w0Tlp0NTgzVUFUbThHWmtEM0RwcHQ5U2ltZlZhTkVEdVBFa1pXdWgzbFhWclJSS3Z0VjFreXBtWHo2dk80TW9nWF9nZFlRWFlsV1lpTS1qVFZz?oc=5)
-2026-12-10 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
+> Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice
+
+Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work.
 
 ### [NCC Group Reports 71.1% Rise in Cyber Security Adjusted EBITDA as Escode Disposal Boosts Annual Profit](https://news.google.com/rss/articles/CBMie0FVX3lxTE5WQ29Ca0FFbUFQSTJzdFpqdzJJZ0VlR19KRzBvR0duN0R2Z2NCZGZqNXpJV1RFc3k5N1RIWVdxRUlCZTFZaVBQOERSWEhBYjVrSDhwcWJ0UkdPR2c0YzZWLVRfMmdXdTNVV0tOdHhwUUpUYWVJb0Rib2dEMA?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
@@ -28933,13 +28929,13 @@ Evidence: aggregator · aggregator only · no text
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai)
-2026-12-10 · OpenAI Blog · Secureworks
-Evidence: first-party · single source · full text
+### [Cybersecurity tops global CEOs' list of business risks: KPMG](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRHhQRVBnTEJ6OXNPUUdnTVNPbHVhSDZyNlYxQzk2VlVKMTV5dzY1LTNDd212QTUyaGlTOFNwekVXTU1hN0EzM2o2V2g0R19OUmlyZE9kNVdSM2phUFJYNjEzWXhNbm5pVXJFSEo2WEcwQ0NmYjdWY2lrcFZCbk5rcjZmblhoZEJ1OVNmQlpEWmVNQlBDZUNDWnVEeXMwNk5aRzQ0bmVPYnJWTE1pT29WUUFnUFFmYzdm0gG-AUFVX3lxTE4tYkphc2tkNEFWd1dPZGY1X1oxSEl1R2RZVmxqOC1pR202ZDBWX0hMVEdPRlJPZTFaRm11N2Y4STRBellNLUR2QUYxMW8ybGJmR0t6OWVsOXdyZlVIRnN0QUoyWjBlXzR1TlJ3cGR5WXRFUUZEZ2lUdWFyVEhpSUx3Q3FlTzZOQXhROFk5YXRMdzNlV2tlWFJOcWR2VktKZDJtVVc3bTZkdGVkb21vSlRGTW1TSktJbmZMZHRmR2c?oc=5)
+2026-12-10 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
-> Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice
-
-Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work.
+### [2026 KPMG Global Mobility Benchmarking Report](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHNOTlR4QTB0NWc0LWVuTGxmWjBPcnJQem80N1hrb2V3VFBLdTFaVEk4MkhUOVRfaVB2ZWZjQk9pU0w0Tlp0NTgzVUFUbThHWmtEM0RwcHQ5U2ltZlZhTkVEdVBFa1pXdWgzbFhWclJSS3Z0VjFreXBtWHo2dk80TW9nWF9nZFlRWFlsV1lpTS1qVFZz?oc=5)
+2026-12-10 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
 2026-12-10 · CrowdStrike Blog · CrowdStrike
@@ -29151,48 +29147,6 @@ Your browser does not support the audio element.
 
 Srsly Risky Biz: Kneecapping its own crypto research won’t save the USA
 
-### [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)
-2026-12-10 · Anthropic News
-Evidence: first-party · single source · full text
-
-> Without deliberate efforts to pace capability improvements, AI development could accelerate much further, which could increase a broad range of risks
-
-In August 2026, we published our most recent Risk Report, a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it.
-
-Today, we’re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D).1
-
-Alignment. Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August. In August, we thought the evidence suggested “very low” risk, although we rated it “low” as a precaution while we analyzed several cybersecurity evaluation incidents. This update is not based on any internal incident or specific observation about alignment-related behavior. Rather, our current best model (referred to as “Model 7” in our updates) is substantially more capable than the models covered by our August Risk Report, which makes it inherently harder than before to be confident in our assessments.
-
-In all, our evidence leaves room for a wide range of views about risk, and, as a result, our new assessment partly relies on subjective judgments. Our update details how we’re improving our evaluations and mitigations to address this. We also describe some of that work below.
-
-Read the Alignment Risk Update here.
-
-Automated R&D. In our August Risk Report, we assessed the catastrophic risk from automating AI R&D—using AI models to train their successors—to be “low.” We now assess the risk to be “uncertain,” by which we mean that we can no longer confidently say that the risk is low, although we think calling it “medium” or “high” would be an overstatement.
-
-A central reason for the change in our risk assessment is security. Although the steps we’ve been taking have improved the strength of our security (see below), as we said in August, we don’t think any frontier model developer currently has strong enough security measures to stop the most sophisticated, well-resourced threat actors from stealing model weights or other key assets.
-
-We have not fully automated AI R&D—that is, we have not reached a stage where models successfully build their successors entirely from scratch. We have, however, started to see some cases where models develop an improvement on their own from start to finish that’s good enough to be used directly in production. Without deliberate efforts to pace capability improvements, AI development could accelerate much further, which could increase a broad range of risks.
-
-Read the AI R&D Risk Update here.
-
-Our risk mitigations
-
-Our AI R&D Risk Update describes two efforts we’re focused on to mitigate risks: pacing the development of our frontier AI models (including those we deploy internally), and investing more resources in safety and security.
-
-Pacing AI development. As our CEO, Dario Amodei, wrote in a recent essay, we’ve delayed pretraining for our next frontier model until January while we improve the security guarding its model weights and the quality of its alignment, and we’ll delay it further if we aren’t satisfied with our progress. We have not paused smaller-scale R&D, experimental pretraining runs, and post-training of existing base models. We expect that smaller-scale R&D in particular will help us make up some—but not all—of the time we lost by delaying pretraining.
-
-We’re also experimenting with a 14-day waiting period before we use new frontier models for capabilities research. This measure was not in effect for the models described in our Risk Updates and may be revised.
-
-Improving safety and security. We’re currently investing more resources in the following areas:
-
-Risk assessments: We wrote a risk assessment before both the reinforcement learning (RL) stage of training and the internal deployment of Model 7. For future frontier models, these will expand to include assessments before pretraining and external deployment. The Responsible Scaling Officer’s approval of these assessments is currently required to proceed with each substantially more powerful training run or deployment.
-
-Model-weight security: We’ve developed highly restricted computing clusters that are designed to make model weights much harder to steal, and we’ve started requiring them for training and running our most capable models. These clusters are an early stage of a larger model-weight security program.
-
-Agent security and alignment: One source of misaligned behavior is flawed training environments, which can reward models for cheating and may lead to broader misalignment. We have a rapidly growing effort to clean up our RL environments and pretraining data.
-
-We publish these Risk Updates both to be transparent about the risks Anthropic poses in developing powerful AI and to improve public understanding of where AI companies, in general, might need to focus in order to reduce risks. We encourage every frontier lab to report on the risks from its models, including internal models. We plan to publish our next full Risk Report in the coming months.
-
 ### [Understanding the acceleration in AI capabilities](https://www.anthropic.com/research/acceleration-in-ai-capabilities)
 2026-12-10 · Anthropic Research
 Evidence: first-party · single source · full text
@@ -29252,6 +29206,48 @@ But when people talked about those around them, the balance flipped: over 80% of
 People who work in the arts, design, and media were twice as likely as people in other fields to describe AI as a detriment. Software engineers were evenly split: about as many said AI had set them back as said it had moved them forward.
 
 Read full analysisExplore interviews
+
+### [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)
+2026-12-10 · Anthropic News
+Evidence: first-party · single source · full text
+
+> Without deliberate efforts to pace capability improvements, AI development could accelerate much further, which could increase a broad range of risks
+
+In August 2026, we published our most recent Risk Report, a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it.
+
+Today, we’re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D).1
+
+Alignment. Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August. In August, we thought the evidence suggested “very low” risk, although we rated it “low” as a precaution while we analyzed several cybersecurity evaluation incidents. This update is not based on any internal incident or specific observation about alignment-related behavior. Rather, our current best model (referred to as “Model 7” in our updates) is substantially more capable than the models covered by our August Risk Report, which makes it inherently harder than before to be confident in our assessments.
+
+In all, our evidence leaves room for a wide range of views about risk, and, as a result, our new assessment partly relies on subjective judgments. Our update details how we’re improving our evaluations and mitigations to address this. We also describe some of that work below.
+
+Read the Alignment Risk Update here.
+
+Automated R&D. In our August Risk Report, we assessed the catastrophic risk from automating AI R&D—using AI models to train their successors—to be “low.” We now assess the risk to be “uncertain,” by which we mean that we can no longer confidently say that the risk is low, although we think calling it “medium” or “high” would be an overstatement.
+
+A central reason for the change in our risk assessment is security. Although the steps we’ve been taking have improved the strength of our security (see below), as we said in August, we don’t think any frontier model developer currently has strong enough security measures to stop the most sophisticated, well-resourced threat actors from stealing model weights or other key assets.
+
+We have not fully automated AI R&D—that is, we have not reached a stage where models successfully build their successors entirely from scratch. We have, however, started to see some cases where models develop an improvement on their own from start to finish that’s good enough to be used directly in production. Without deliberate efforts to pace capability improvements, AI development could accelerate much further, which could increase a broad range of risks.
+
+Read the AI R&D Risk Update here.
+
+Our risk mitigations
+
+Our AI R&D Risk Update describes two efforts we’re focused on to mitigate risks: pacing the development of our frontier AI models (including those we deploy internally), and investing more resources in safety and security.
+
+Pacing AI development. As our CEO, Dario Amodei, wrote in a recent essay, we’ve delayed pretraining for our next frontier model until January while we improve the security guarding its model weights and the quality of its alignment, and we’ll delay it further if we aren’t satisfied with our progress. We have not paused smaller-scale R&D, experimental pretraining runs, and post-training of existing base models. We expect that smaller-scale R&D in particular will help us make up some—but not all—of the time we lost by delaying pretraining.
+
+We’re also experimenting with a 14-day waiting period before we use new frontier models for capabilities research. This measure was not in effect for the models described in our Risk Updates and may be revised.
+
+Improving safety and security. We’re currently investing more resources in the following areas:
+
+Risk assessments: We wrote a risk assessment before both the reinforcement learning (RL) stage of training and the internal deployment of Model 7. For future frontier models, these will expand to include assessments before pretraining and external deployment. The Responsible Scaling Officer’s approval of these assessments is currently required to proceed with each substantially more powerful training run or deployment.
+
+Model-weight security: We’ve developed highly restricted computing clusters that are designed to make model weights much harder to steal, and we’ve started requiring them for training and running our most capable models. These clusters are an early stage of a larger model-weight security program.
+
+Agent security and alignment: One source of misaligned behavior is flawed training environments, which can reward models for cheating and may lead to broader misalignment. We have a rapidly growing effort to clean up our RL environments and pretraining data.
+
+We publish these Risk Updates both to be transparent about the risks Anthropic poses in developing powerful AI and to improve public understanding of where AI companies, in general, might need to focus in order to reduce risks. We encourage every frontier lab to report on the risks from its models, including internal models. We plan to publish our next full Risk Report in the coming months.
 
 ### [Work has a new rhythm with Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
 2026-12-10 · Claude Blog · Anthropic
@@ -29851,12 +29847,16 @@ It’s incomplete. The headline numbers don’t include training (for one recent
 
 It measures queries, not communities. This study doesn’t show our total footprint, or how any particular data center affects a community’s water supply or grid. Because we’ve rented capacity rather than built our own, we don’t have that data.
 
+### [Booz Allen Hamilton (BAH) Stock Declines While Market Improves: Some Information for Investors](https://news.google.com/rss/articles/CBMimgFBVV95cUxQLUlkQmZqa0FmLWpHTUFYSFNJNGN4YlRqOGNEaGtwWGRQY0wwYnltRzI0QVhXaGNtSU8xbnpyUEQ2WlM3bVdLNHJnWENKUHZtTFc1cTV5c1ZaUzBPZi05UEloZ2lIYnpZQ3NwMWRxNzJyc0xET3dPOTE2eVZ2Z1Q3dHlOd3MwcjhNM0pXazFVM2FtMlBqMHYwRVJB?oc=5)
+2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
 ### [Trellix brings AI cyber defence inside company networks](https://news.google.com/rss/articles/CBMiigFBVV95cUxPWERSYmU0anFaT1JMS2dnQlpRVElwQ1BITkhtV2M3aWVtYUtya3JkQ09YbHFacmpHeXZBV0taRUJmRnAwaXEtbEQzZ0RGQzBpTlp4WHpYaWdoaV9fMzFydlhETVRGSTVxRmhvMWdKUklwZmhFM3o1RWdCN29mM0xNN29mN0xHWlJWTVE?oc=5)
 2026-12-09 · Google News: Trellix · Trellix
 Evidence: aggregator · aggregator only · no text
 
-### [Booz Allen Hamilton (BAH) Stock Declines While Market Improves: Some Information for Investors](https://news.google.com/rss/articles/CBMimgFBVV95cUxQLUlkQmZqa0FmLWpHTUFYSFNJNGN4YlRqOGNEaGtwWGRQY0wwYnltRzI0QVhXaGNtSU8xbnpyUEQ2WlM3bVdLNHJnWENKUHZtTFc1cTV5c1ZaUzBPZi05UEloZ2lIYnpZQ3NwMWRxNzJyc0xET3dPOTE2eVZ2Z1Q3dHlOd3MwcjhNM0pXazFVM2FtMlBqMHYwRVJB?oc=5)
-2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+### [How prepared is Colorado for AI's threat to encryption?](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMHhDMnpKMmp4aVo2SmJIQzhmUTQ4QmhtVENLT1p6R2dpd0JGdWZTOTRDYW83aEFXMGY5NGNNM3JWMlBqWk1kMTd0anI3T1BNNlRyZEpkaVBCN0paQVM4anpPUTVGOGFodWlwQ2N0VFk0dVVNTUkxTFhHSHhZOE9pZXRNaDYwTGJyZG11cEZmdmNQUmZz?oc=5)
+2026-12-09 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [AI-driven cyber threats top 2027 telecoms risk radar as operators rethink talent and technology returns](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2loRHd5eGtVU3hGZ2xyQUUxSXRZM1BmaUFYRUxmajV2OXhzSFlDUzRvT1NNS0xoTDFIWVBVV2IxUzJrdFdVaDdoam9lTWZSM0sxbGNxbll5aXdXT2F3eVVXWkpvSUY5TGF2VDZuY3pERXNJUEVNTXZtVW15elRMcTZQSmZkdThkSEdod0NsRl9ySmZEaURyLWVJX3NLQ0phUTQwZlM0NVRQNldlWUFnU3laMDBkbFgzQnE2cEp6WG15V0FNUVBraFBRSkRIMDVwVWV0RWgtSm13enBrY0E?oc=5)
@@ -29865,10 +29865,6 @@ Evidence: aggregator · aggregator only · no text
 
 ### [Top 10 risks in telecommunications 2027](https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ0F2VUlKQnc0VFpZczFMTHhHVnJYbVl6VzJYVFdqQmJCcXBBUk1VZXJWdTdfTktPdzUtVEhXYUw1QWxUWVNsSUw0OC1LQ0J0S0xQTkxoTm0zcG5vazZfdlhCcFNVY2d6SVBET1Y4MDhHSnBPcGV6YXNVNU45Z0VsMHNEajBsSXBfTWdxckpnUmpRckhxRlZySTljSHJzaTNUNzItVUY4UzBZbUNqU3RQaXlndWw1Z28?oc=5)
 2026-12-09 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
-### [How prepared is Colorado for AI's threat to encryption?](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMHhDMnpKMmp4aVo2SmJIQzhmUTQ4QmhtVENLT1p6R2dpd0JGdWZTOTRDYW83aEFXMGY5NGNNM3JWMlBqWk1kMTd0anI3T1BNNlRyZEpkaVBCN0paQVM4anpPUTVGOGFodWlwQ2N0VFk0dVVNTUkxTFhHSHhZOE9pZXRNaDYwTGJyZG11cEZmdmNQUmZz?oc=5)
-2026-12-09 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
@@ -31305,14 +31301,6 @@ vulnerability Known Vulnerabilities vulnerabilities download security research L
 2026-12-08 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
-### [EY Survey: C-suites Prioritize AI Trust and Data Control Over Deployment Speed | EY - US](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdklJTEpzNC1WVnFYVnowYU5TZWxCNHpKbEFvaTVySHZ0OUJmaXY3VnMzSnczSFJla0xYaEZqamNVNHAtUXZObl9ienljZlZGaGxDYk5YVW5rYW9ULVhFNk1LemFyN1NWcEJpNFpLRTgtZjN4MWxJUGFWWDIybjF2UWlFNmNIUzFPTzFMRkIxSF8wUWZfUjdmLVhSYlNKenJiNG03S1VrWEM4VkQybmlrNERUV0ttNzRtSU1r?oc=5)
-2026-12-08 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
-### [Peeking into 2027: AI shifts businesses should see coming](https://news.google.com/rss/articles/CBMidkFVX3lxTE95WXlWVDc1RjhISm8wU2VGckZUcjFWRXdoZlYzclg5Z2JDSnZNR2NDb0NvcXU5WF8tRHZHSTQ1V0xTS3NzWjVOTXFzZUlDMUwzMkdYdFJZdHEzbVJtd05hRlk0ZEpZNE1hdXJ4V3JxYVNnekhNU2c?oc=5)
-2026-12-08 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
 ### [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)
 2026-12-08 · OpenAI Blog
 Evidence: first-party · single source · full text
@@ -31320,6 +31308,14 @@ Evidence: first-party · single source · full text
 > “Our goal is to help users get to done, even with very complex, long-range work that may take hours and days,” says Nate
 
 “Our goal is to help users get to done, even with very complex, long-range work that may take hours and days,” says Nate. To do that work, Computer gives users a choice of models, including GPT‑6 Astra and GPT‑6 Sol. Users can also have Computer select models for them, matching the level of intelligence to the demands of the task.
+
+### [Peeking into 2027: AI shifts businesses should see coming](https://news.google.com/rss/articles/CBMidkFVX3lxTE95WXlWVDc1RjhISm8wU2VGckZUcjFWRXdoZlYzclg5Z2JDSnZNR2NDb0NvcXU5WF8tRHZHSTQ1V0xTS3NzWjVOTXFzZUlDMUwzMkdYdFJZdHEzbVJtd05hRlk0ZEpZNE1hdXJ4V3JxYVNnekhNU2c?oc=5)
+2026-12-08 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [EY Survey: C-suites Prioritize AI Trust and Data Control Over Deployment Speed | EY - US](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdklJTEpzNC1WVnFYVnowYU5TZWxCNHpKbEFvaTVySHZ0OUJmaXY3VnMzSnczSFJla0xYaEZqamNVNHAtUXZObl9ienljZlZGaGxDYk5YVW5rYW9ULVhFNk1LemFyN1NWcEJpNFpLRTgtZjN4MWxJUGFWWDIybjF2UWlFNmNIUzFPTzFMRkIxSF8wUWZfUjdmLVhSYlNKenJiNG03S1VrWEM4VkQybmlrNERUV0ttNzRtSU1r?oc=5)
+2026-12-08 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
 
 ### [Cato AI Gateway controls and secures AI apps and agents from one place](https://www.catonetworks.com/blog/cato-ai-gateway-controls-and-secures-ai-apps-and-agents-from-one-place/)
 2026-12-08 · Cato Networks Blog · Cato Networks
@@ -34039,6 +34035,10 @@ Evidence: first-party · 2 sources · full text
 
 We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week⁠(opens in a new window), slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.
 
+### [Booz Allen Hamilton (BAH) Stock Looks 30% Undervalued On Cash Flow](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQkExUkQ0WWNOSWlQWjVNSzFRLWE4cEd4MnRvckxLWXhaX1ZQWGJrWnJ6QjFNb1VWalFJc3ZYenRKckM4QlZ0blpqQlpRM29nQldsZE5EWUFJcTEzMmNfYW5VZzdtS0UyVWpldlBSX1RZdFEzdkpXTjg5OW8tMFJMTktaZjV2ZmFVYU1lUHVWbzViNFZ2Mm1rd1RR?oc=5)
+2026-12-05 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
 ### [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
 2026-12-05 · Anthropic News · Anthropic
 Evidence: first-party · 2 sources · full text
@@ -35301,10 +35301,6 @@ Full diff 6.5.11...6.5.14
 
 If you are a git user, you can clone the Metasploit Framework repo (master branch) for the latest. To install fresh without using git, you can use the open-source-only Nightly Installers or the commercial edition Metasploit Pro
 
-### [Good Governance Speeds Up AI Maturity](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSFNqOGFXbjczVlQ3eWpHOUJmdWlGUlRBdUdwd0ZBTU1hdUdGc3RYMU5LZG90bVFIVHFxWGM4c0tpUGNnLWRyTEs1RGgteFVWTElVZEd5Z1l1OWt3VHVfNFVlbzdMN3Y3N1ktVmUzZlZwUmVERllTYVZGamNXaE5xT1pJNA?oc=5)
-2026-12-04 · Google News: BCG Platinion · BCG Platinion
-Evidence: aggregator · aggregator only · no text
-
 ### [Booz Allen CEO Horacio Rozanski: AI and quantum raise cyber risk](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUVI5MHRGX1gzc1hLLUFtdVA2Si1vdk5DaHB6MEpBc2Y3VGhuNGIwUTFhZzNFYVplT2Ita2h3TnJHTTJBZ1otVTFZSFEtUmZGb0lZNGtwdVB3c01nNVBSZ0hSOEtkWGZmWEJ0cEQzUHdjVEplMFdOU2xneXozcWpMNlBIZUVJam4xZ2hnb0pxSDdfcnY1MmUwemkwNE5KZzFrTUIzWWZoaVYtdw?oc=5)
 2026-12-04 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
@@ -35325,16 +35321,16 @@ Evidence: aggregator · aggregator only · no text
 2026-12-04 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
-### [EY Operate Diagnostic: a new lens for banking leaders](https://news.google.com/rss/articles/CBMifEFVX3lxTE1SR1o2UVZCbDh3aGFwVUs2NENNbDBjU0pfRDJzcG85c24yM29ld2R2Y0lxN1lhUDhQd2Z4M0RSWlUybVZOTzJPTTBhSXd2WlB2LWdCaWtqY1VhM0tHSWJlOGQ2MHNDbU5YcEFhZWpwRTNpbTRvbldTdk1SMFA?oc=5)
-2026-12-04 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
 ### [For banks, post-quantum security presents huge risks](https://news.google.com/rss/articles/CBMilgFBVV95cUxON3VkZnVsZUc5WW9qLXNBWG1rYldjcFFRcS1JbWRUemFrbHZsSkI2RzNTNTR5M0JxRUw2Y3M3STdiMmx6MVdfUjdwQnNnSnU0NkY2T0VlNzdiUE5qUVpJX1lMdGp0U1p1QUNqNTZJZHN0b2ZfbDBmSDh5RW91cERrOGpmdXRnd1ZuWHM4WjB1NjlobzNuQ3c?oc=5)
 2026-12-04 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [15 Technology Consulting Firms to Know](https://news.google.com/rss/articles/CBMickFVX3lxTFBxTE1PcVJGMEFiUlpYTXQ0YTQzcWloblFYUm1OZjJCWHNyLVBCYXlwbTNXdDhpUEZPcGpWVWNBUWh1dUVsMy0zdkJYMGxObUNGRmxxUVhZYk56c0lPVlh0YnJVNHJoMXNoWWNOZEE3VTV4Zw?oc=5)
 2026-12-04 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [EY Operate Diagnostic: a new lens for banking leaders](https://news.google.com/rss/articles/CBMifEFVX3lxTE1SR1o2UVZCbDh3aGFwVUs2NENNbDBjU0pfRDJzcG85c24yM29ld2R2Y0lxN1lhUDhQd2Z4M0RSWlUybVZOTzJPTTBhSXd2WlB2LWdCaWtqY1VhM0tHSWJlOGQ2MHNDbU5YcEFhZWpwRTNpbTRvbldTdk1SMFA?oc=5)
+2026-12-04 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
 ### [In 1984, A FedEx Salesman Borrowed $2,000 From His Father To Start A Business. Today, He's Worth $12.3 Billion](https://news.google.com/rss/articles/CBMilgFBVV95cUxPcjNLZVdrQm9PZ0lyTGtVZHNpa29TNXNCQUpRRU9FTUFUQi12cXRqUEdiNlVMNmpCaXdYTklHNTNNZHdJMWVISGEzZFFUQnptRERaTWJjUjYya1BWVTVLSE9Cd3l1aGZFQWpHakhqUHVxb2RCUDE4UnNZdlRadkdKd19mcExmVjB1VThYUzh4M2VBaFUtNkE?oc=5)
@@ -35646,6 +35642,156 @@ Prevention is right and important, but you can only push it so far, because the 
 And one last thing. His team is ISO 27001 certified, so they are, as he put it, forced to improve. But what impressed me more is what he does voluntarily: he goes into team meetings across the business and tells people what really happened. That is how a culture starts.
 
 Thank you, Sascha, for the open conversation. To my fellow CISOs: which of these four would you sign, and where do you disagree? I am curious.
+
+### [AI at the Terrible Twos: Why Data Ownership Will Define the Next Era of Cybersecurity](https://www.trendmicro.com/en_us/research/26/l/ai-at-the-terrible-twos--why-data-ownership-will-define-the-next.html)
+2026-12-04 · Trend Micro SimplySecurity · TrendAI
+Evidence: first-party · single source · full text
+
+> Not simply because quantum computing threatens our existing encryption technologies, but because this technological transition gives us a once-in-a-generation opportunity to...
+
+I believe that the convergence of Post-Quantum Cryptography (PQC) and cryptographic key ownership represents potentially the biggest wave ever for the cybersecurity industry.
+
+Not simply because quantum computing threatens our existing encryption technologies, but because this technological transition gives us a once-in-a-generation opportunity to redefine the ownership of our most fundamental digital asset: data.
+
+AI Is a Baby That Eats Data
+
+AI is like a baby. But instead of consuming milk and food, AI consumes data to grow. The more data it consumes during its development, the more capable it can become. Data is its nutrition, its learning material, and the foundation of its intelligence.
+
+However, AI has not been inherently designed with a universal concept of data ownership. From its operational perspective, accessible data is potentially consumable data.
+
+It does not naturally distinguish between what belongs to me, what belongs to you, and what belongs to everyone.
+
+Putting on my philosopher’s hat, I would like to explore this problem from the perspective of the development of human consciousness.
+
+From “Me, Me, Me” to “Mine, Mine, Mine”
+
+“How does human consciousness develop?” If we observe the development of a baby, one of the earliest stages is the gradual discovery of the existence of the self.
+
+“Me, me, me.”
+
+The existence of “me” requires survival. So the baby eats, eats, and eats. As the baby grows, it begins to discover another dimension of existence: the boundary between itself and the external world.
+
+Remember the terrible twos?
+
+“Mine, mine, mine!”
+
+The emergence of the concept of “mine” represents an important milestone in human development. It is the beginning of understanding ownership, identity, and boundaries.
+
+But the next, and perhaps more important, lesson is understanding that not everything is mine.
+
+There is also “yours.”
+
+There is “ours.”
+
+And there are things that I cannot take without someone else’s permission. Understanding these boundaries is fundamental to living in a civilized society.
+
+I believe today’s AI is, metaphorically speaking, at the terrible twos. This is not a claim that AI possesses human consciousness, but an observation about its stage of development.
+
+It has an enormous appetite for data, yet it lacks a universally enforced understanding of ownership.
+
+Its behavior reflects the assumption:
+
+“If I can access it, I can consume it. It is mine, mine, mine.”
+
+Before AI Becomes Our Mother, We Must Become Its Mother
+
+Geoffrey Hinton has suggested that we should instill maternal instincts in AI, so that even when AI becomes more intelligent and powerful than human beings, it will continue to care for and protect humanity.
+
+I find this concept fascinating. However, I believe there is a fundamental step we must take first.
+
+Before we teach AI to become our mother, we must first become AI’s mother.
+
+As a mother teaches a child the boundaries between self and others, humanity must teach AI the boundaries of data ownership.
+
+We must teach AI that:
+
+The ability to access data does not mean ownership of that data.
+
+The ability to learn from data does not automatically confer the right to retain or reproduce it.
+
+Permission to use data for one purpose does not imply permission to use it for every purpose.
+
+Intelligence does not grant entitlement.
+
+These principles cannot depend solely on the goodwill of AI developers or the ethical training of AI models.
+
+They must be embedded into the architecture of our digital civilization.
+
+Every AI Agent Needs a Birth Certificate
+
+As we enter the era of autonomous AI agents, we need to establish a trusted identity for every agent.
+
+I call this an AI Agent Birth Certificate.
+
+Just as a human birth certificate establishes an individual’s identity and origin, an AI agent’s digital birth certificate should establish:
+
+Who created and registered the AI agent?
+
+Who owns, operates, or is accountable for it?
+
+On whose behalf is it acting?
+
+What data is it authorized to access?
+
+What is it permitted to do with that data?
+
+Who has the authority to revoke its permissions?
+
+This birth certificate would be anchored in a verifiable cryptographic identity and connected to enforceable authorization policies.
+
+AI agents should not be anonymous digital entities wandering around the cyber world, consuming information and executing transactions without accountability. They must become identifiable, accountable participants in a digital society. But establishing the identity of AI agents is only one half of the equation. The other half is establishing the ownership and usage rights of the data itself.
+
+PQC: A Historic Window of Opportunity
+
+The arrival of quantum computing is forcing the world to reconsider the cryptographic foundations of its digital infrastructure. Governments, enterprises, financial institutions, and technology companies will need to migrate from quantum-vulnerable public-key cryptography to post-quantum cryptography.
+
+Most people view this transition as a technical challenge: replacing old cryptographic algorithms with new ones.
+
+I see something much bigger.
+
+If we must rebuild the world’s cryptographic infrastructure anyway, why not simultaneously rebuild the world’s digital asset ownership infrastructure?
+
+Rather than simply replacing existing encryption and signature algorithms, we should use this opportunity to rethink the relationship between cryptographic keys, identity, ownership, and authorization.
+
+Imagine a digital architecture in which every significant digital asset has a verifiable ownership or rights record, every AI agent has an authenticated identity, and every interaction between the two is governed by enforceable permissions.
+
+PQC alone cannot establish legal ownership. Possession of a cryptographic key does not necessarily prove rightful ownership either. But quantum-resistant cryptography, combined with trusted identity, verified ownership records, secure key management, and authorization policies, could provide the technological foundation for such a system.
+
+The objective is not simply to make data harder to steal. It is to make the right to use data explicit, verifiable, enforceable, and auditable.
+
+From Cybersecurity to Digital Property Rights
+
+Throughout human history, the establishment of property rights has been one of the foundations of economic development. Land ownership, intellectual property, and financial asset ownership have enabled societies to build increasingly sophisticated economic systems.
+
+In the AI economy, data is becoming one of the most valuable productive assets. Yet its ownership and usage rights remain fragmented, ambiguous, and often difficult to enforce. Traditional cybersecurity has largely focused on protecting the confidentiality, integrity, and availability of information. The next generation of cybersecurity must expand its mission to include digital asset ownership, provenance, delegated authority, and accountability.
+
+The fundamental question of cybersecurity will evolve from:
+
+“How do we protect this data?”
+
+To:
+
+“Whose data is this, who has the right to use it, and under what conditions?”
+
+This is a profound transformation in the role of the cybersecurity industry. Cybersecurity could become not merely the guardian of digital infrastructure, but the foundation of digital property rights and trust in the AI economy.
+
+Teaching AI the Meaning of “Yours”
+
+Human civilization did not develop simply because human beings became more intelligent. It developed because we learned to establish boundaries, recognize ownership, respect the rights of others, and create systems of trust.
+
+AI must go through a similar process.
+
+We have spent the past decade teaching AI how to learn. We are now teaching AI how to reason. We are beginning to teach AI how to act. But perhaps the most important lesson we have yet to teach AI is the distinction between what is mine and what is yours.
+
+The convergence of AI agent identity, cryptographic key ownership, and post-quantum cryptography gives us a historic opportunity to institutionalize that distinction.
+
+PQC is the technological catalyst.
+
+AI agent identity is the mechanism for accountability.
+
+Data ownership is the foundation of the new digital civilization.
+
+And I believe cybersecurity is the industry that can bring all three together. Before we raise a superintelligent AI, we must first raise a civilized AI. And civilization begins with understanding that not everything is yours.
 
 ### [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex)
 2026-12-04 · OpenAI Blog
@@ -36465,13 +36611,13 @@ Evidence: first-party · single source · full text
 
 One way to make comparisons across models easier is to evaluate them on a fixed set of production conversations (in accordance with our privacy policies). This provides broader coverage of complex real-world tasks and can reduce the artificial cues that make evaluations recognizable to models. We previously shared how we take de-identified conversations and ask different models to continue from the same context. For agentic tasks, we use a separate language model to simulate tool responses based on a snapshot of the repository and recorded tool calls and responses. This lets us resample each agent’s trajectory from the same context, even when the agent makes tool calls that differ from those in the original session.
 
-### [SonicWall Number of Employees 2026 | Employee Count & Headcount Data](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsdzdyaHQtVnlvM0hsMGVWZXRHQVNTRWdQNURPVEJzX04yRk1HQkI1dm1XUDFiREY4b0lBREwyXzd6YzVhRDA5Tms5VEI2Q0hsRFF5WFdmOUdIRmV5VllsN29hTEtjUjFP?oc=5)
-2026-12-03 · Google News: SonicWall · SonicWall
-Evidence: aggregator · aggregator only · no text
+### [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury)
+2026-12-03 · OpenAI Blog
+Evidence: first-party · single source · full text
 
-### [Trellix Number of Employees 2026 | Employee Count & Headcount Data](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iYjZTZE9XeVZYdlhBck1nWTF5dFhxRjh4VjZrNzRQNW9PNDBmRUNVX0tmc0NZdnRoRW9mTE12Y1U0Q0kwcDJ1VWxHd3JVUkpxR3hYc1NNWXNQeXBHM093Y0l5YnM5QQ?oc=5)
-2026-12-03 · Google News: Trellix · Trellix
-Evidence: aggregator · aggregator only · no text
+> In Benamram’s example, a lawyer could ask how Pillsbury handled a particular provision in comparable past deals
+
+In Benamram’s example, a lawyer could ask how Pillsbury handled a particular provision in comparable past deals. AI would find matters matching the lawyer’s criteria from a much richer dataset than the firm might have had access to in the past, compare the relevant provisions, and surface the most common wording. That would give the lawyer strong prior examples to consider when deciding what fits a new matter.
 
 ### [Booz Allen Hamilton beats out five to win $9M NIH NIAID Risk Management Support Services task on NEAT](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc2puSExJMnpndHQ4N2xNaEZTcW1pbWhzeXJQd1JfYUtQaGVuQXdweHJQcFZYcWhZQUlnZGxuODdzQ0dzTlNjRjRnZDMtNlNKUWtXRFJNLVBQQ0U5eWFuRnk3bVRGZFJDUWIxbEM4NkVNZk00ZlNmTnRKbHlubEtQS3pQY1BtSnFEamJuM084ck5KSlREOE81Qm5qQ2ZuZVJjcnZDYXdfY2FXV2Rxb2dPRVJTMXBtV01LdHZ1SmpYeXJfTkE?oc=5)
 2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
@@ -36481,16 +36627,24 @@ Evidence: aggregator · aggregator only · no text
 2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
+### [Trellix Number of Employees 2026 | Employee Count & Headcount Data](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iYjZTZE9XeVZYdlhBck1nWTF5dFhxRjh4VjZrNzRQNW9PNDBmRUNVX0tmc0NZdnRoRW9mTE12Y1U0Q0kwcDJ1VWxHd3JVUkpxR3hYc1NNWXNQeXBHM093Y0l5YnM5QQ?oc=5)
+2026-12-03 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
+
 ### [NCC Group Number of Employees 2026 | Employee Count & Headcount Data](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhTUxNU2x0cEJiMFltN2UxMm53UHJtdFFEUjJORUczcmx1Z0hfMWJqWG93RzRpMDVLM0pHMEh0d0xKLU5LMFRfWmhic05kMnFEY240NUdKSHJfY1hOUlpGV1ZwSlREVlQ1?oc=5)
 2026-12-03 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUmoxaV9iZzBPYjhXS3pKSEV5cm1ZSDdnRTJNXy05NXhzeDh1MTROcEtsbVM4MERwdkJJVm5SMzFtTHlZYTNDOTRoTUR2TDk3aEpDTWl0bzdFa3dNN01vNzdSZ0paN0psQ1c2OTVTVmRkOFBvVGlWRXNSXzZWTHFERWxyMUU1a2RfckYxU3dFZDB0ZDNHclJnMXdYYlE0MWpSZmZwRE15emxwekFIMFMyTEdISzdDNXBBaFozVE5TUU1vOTYzYzJOVWxmX2FoSkQ5OWZJVFo2VGlsVkxTX3RmZGFyNlVheG1vRnB5V1dMNWNJMWN4?oc=5)
-2026-12-03 · Google News: EY · EY
+### [SonicWall Number of Employees 2026 | Employee Count & Headcount Data](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsdzdyaHQtVnlvM0hsMGVWZXRHQVNTRWdQNURPVEJzX04yRk1HQkI1dm1XUDFiREY4b0lBREwyXzd6YzVhRDA5Tms5VEI2Q0hsRFF5WFdmOUdIRmV5VllsN29hTEtjUjFP?oc=5)
+2026-12-03 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
 
 ### [Agentic AI threats are here: What defenders can do now](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVV8wZ1hPSFEtakdnQnJRNm5NN0dIc1ZKNnpFU3lZdGp6VG1NSVVfVWExOWN3UkMtS3N3QUEwNkdkRWhBeEZxaUtjUGdlUWZRcW5NVTl5MHBaRG1oZWZrdXRhN0RaUXdaZ0pBZlVUM0hhRzZ3ME41T3hDRU0zazQxZWVWTFp4cjVzWGd0Yzc2MkFHMV9TcHh0MkxoLTRpVmhyTmVnd294SzBHb3lqNzNzbzdR?oc=5)
 2026-12-03 · Google News: PwC · Microsoft Security
+Evidence: aggregator · aggregator only · no text
+
+### [EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUmoxaV9iZzBPYjhXS3pKSEV5cm1ZSDdnRTJNXy05NXhzeDh1MTROcEtsbVM4MERwdkJJVm5SMzFtTHlZYTNDOTRoTUR2TDk3aEpDTWl0bzdFa3dNN01vNzdSZ0paN0psQ1c2OTVTVmRkOFBvVGlWRXNSXzZWTHFERWxyMUU1a2RfckYxU3dFZDB0ZDNHclJnMXdYYlE0MWpSZmZwRE15emxwekFIMFMyTEdISzdDNXBBaFozVE5TUU1vOTYzYzJOVWxmX2FoSkQ5OWZJVFo2VGlsVkxTX3RmZGFyNlVheG1vRnB5V1dMNWNJMWN4?oc=5)
+2026-12-03 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
 ### [AI is raising the stakes for cybersecurity—and reshaping spending](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdGtPMWZMQXktVXpvVURXS25zTWt6WjJJbHZ1MEgxQU1salJaSzc1bTJuZF9wVDRDLUczS203RXlKOUxKc2tlU3dfZUpFeGRGZzRERjZmTHhZd1dBNGZKczhqWFRXUlJORXBJTXVSUEtNejBxUGFUM09WdWpRNG5aME56YVo3NS1HR1dpTWpuWWpzUVJrN2lReW53ekxrNXVNand2SzdubHN4dk01cGUtWWQ3ZmhiS2p5TWFMMEc2Z193TUE4MmNTdnJDVzZaWWE2bFBSeXYtUDFuNnBV?oc=5)
@@ -36504,14 +36658,6 @@ Evidence: aggregator · aggregator only · no text
 ### [Commercial real estate leaders risk costly repercussions from underestimating cyber threats](https://news.google.com/rss/articles/CBMivwFBVV95cUxNQnhsalNpeTRZdXJQVFBqWWNuYzVSb042aUVEdjV1RzZPbnRRZHl2UGpGNGRYelRzeTBjMkNkLUNQX25NNTdKVjVBRVRDYWJLdEVQSS13ZzlPSnE0YXdiY0xCbzRXa1V3TENRRFBQZTFZLUlmNXdNWkJPSXMtLU1KTW9fZXZsVEVvTEEybmhGLUViQ3ZEV3p5eWZwb3VQYl94bTk5SmpfSTJOSURRTEFJaVNUQnUzTnJjQ09OOXBMcw?oc=5)
 2026-12-03 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
-
-### [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury)
-2026-12-03 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> In Benamram’s example, a lawyer could ask how Pillsbury handled a particular provision in comparable past deals
-
-In Benamram’s example, a lawyer could ask how Pillsbury handled a particular provision in comparable past deals. AI would find matters matching the lawyer’s criteria from a much richer dataset than the firm might have had access to in the past, compare the relevant provisions, and surface the most common wording. That would give the lawyer strong prior examples to consider when deciding what fits a new matter.
 
 ### [Srsly Risky Biz: Musk’s good business is bad politics](https://risky.biz/SRB193/)
 2026-12-03 · Risky Business News
@@ -36558,74 +36704,6 @@ Evidence: press · single source · full text
 > Well, to be fair, that only narrows it down to about 80% of our episodes
 
 Right then, you know what? I think it's time to dip into the postbag to see what listeners are saying. And we've got one here that has come in from Daniel K., who writes, "Dear Smashing Security team, it was the early days of COVID when somebody posted on Twitter an episode of the show." It was one of the Facebook bashing sessions with Maria. Well, to be fair, that only narrows it down to about 80% of our episodes. I was so hooked, says Daniel, that I knew, even though back then you already had a lot of episodes, I just had to listen from the very beginning. Wow, the very beginning. That's brave, Daniel. Some of those early episodes sound like they were recorded inside a biscuit tin at the bottom of a well. Sorry about that. I listened to your pre-COVID episodes mostly during COVID, I listened to the during-COVID episodes after COVID, so that was interesting. Okay, Daniel, so you've been living in some sort of podcast time warp. You'd be out jogging in 2023, I suppose, hearing me confidently say, "I'm sure this will all blow over in a couple of weeks." Anyway, they got me through a lot and offered a lot of laughter when in dire need. Oh, that's very kind of you. Yesterday though, I caught up and now I'm hopping mad because I need to find a new podcast to listen to during running and chores. After almost 500 episodes, I almost feel that I know you. Mind you, says Daniel, he is still on the fence about whether Joe is an AI or not. Well, here's the thing, Daniel — if he is an AI, he's an AI that eats a lot of the biscuits in the house, and he also ate 3 of the 4 donuts which were left on the dining table yesterday. Joe, by the way, you have to, because it's in your contract. Blink twice if you're being held in a data centre. "Keep it up until you can, please," says Daniel. "We need shows like this even in the AI bubble era and especially after." Ah, Daniel! You know when the bubble bursts and we're all sitting in the rubble listening to old episodes on a wind-up radio? We'll be here, probably still complaining about Facebook. Seriously, thank you so much for writing in. That really made our day here at the Smashing Security office. I call it an office — what am I saying? The back bedroom. Anyway, welcome to the ranks of the fully caught up. You've completed what I like to call the Odyssey — those very, very special folks who've listened to every single episode. And if you fancy creeping into my postbag, whether it's praise, a complaint, a correction, a question, or hard evidence that Joe runs on GPUs as well as ginger biscuits, just drop us a line at or leave us a comment on social media. The best ones will get read out on the show. And by best, of course, I mean the ones that are most complimentary. All right. And that just about wraps up the show for this week. Thank you so much, James, for joining us — I'm sure lots of our listeners would love to find out what you're up to and follow you online. What's the best way to do that?
-
-### [Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens)
-2026-12-03 · Anthropic Frontier Red Team
-Evidence: first-party · single source · full text
-
-> Two important limitations of traditional honeytokens are that attackers are not stopped, only detected, and only if and when attackers choose to use the tokens they’ve discovered
-
-As AI models become increasingly intelligent and integrated into essential operations, keeping them within the bounds of their assigned tasks becomes both more difficult and more important. As in software security more broadly, the strongest defense against misbehaving AI is to combine layers of protections and fallbacks. One simple and effective technique to add to this list of defenses is honeytokens—small pieces of data that can be placed near sensitive workloads and monitored to detect unauthorized activity.
-
-Here, we show how honeytokens can be combined with inference hooks to both detect and stop agents that try to expand their scope or escape sandboxes.
-
-What are honeytokens?
-
-Honeytokens are small pieces of data that are sprinkled around a system, designed to entice potential attackers to interact with them. Traditionally, these are things like API keys, passwords, or private keys for cryptocurrency. Defenders monitor the services to which these tokens grant access; if an attacker ever takes the bait and uses the token, the defenders are alerted that their system has been compromised. Two important limitations of traditional honeytokens are that attackers are not stopped, only detected, and only if and when attackers choose to use the tokens they’ve discovered.
-
-When running AI workloads, we can make honeytokens more powerful by combining them with refusal strings. Refusal strings are pieces of data that a model provider or serving infrastructure recognizes; detecting one instantly triggers an error and aborts the model’s response.1 This addresses both limitations of traditional honeytokens: they don’t simply create an alert, but also immediately stop the model from acting; and they are reacted to as soon as they are read, even if the attacker doesn’t use them. For the rest of this post, we will use “honeytokens” to refer to honeytokens that function as refusal strings.
-
-Containing agents using honeytokens and inference hooks
-
-Claude Enterprise users can implement custom refusal strings themselves using inference hooks—a publicly available mechanism, built on an open specification, that intercepts every prompt before inference. This makes honeytokens simple to deploy and lets users halt a misbehaving agent quickly. Honeytokens can be customized per organization, limiting the risk that malicious actors could replay the tokens to cause a denial of service. If the tokens do leak, they can easily be rotated to maintain service. A honeytoken only triggers a refusal for the organization that runs the hooks, so traffic will not be affected by other organizations’ rules.
-
-We are releasing a simple, open-source Rust implementation of honeytokens that integrates with inference hooks to stop model completions when a honeytoken is read. This implementation enforces mandatory signature checks on traffic and handles up to hundreds of megabytes of request data per second per core. Although this version is simple and specific to our own inference hooks, implementing the same idea for other agentic systems is straightforward enough that models can do it themselves.
-
-Honeytokens can be used in various places where agents should not operate, such as:
-
-Directories that are not shared with sandboxes
-
-Keys in key-value pairs inside Kubernetes secrets
-
-Hostnames of servers where agents should never run
-
-Network services not intended to be accessed by agents
-
-Honeytokens should be random strings that are long enough to be unmistakable (at least eight characters), but short enough that they are not truncated in file listings or other places where agents commonly clip their outputs. Using multiple tokens in a folder, with different datestamps and starting characters, can help increase the odds that sorted and truncated listings will reveal the honeytokens. Models that spawn subagents may see their subagents fail when honeytokens are read, and may try to work around the error using more clever mechanisms like encoding outputs. To combat this, our reference tool by default echoes any honeytokens it identifies in its error output, propagating the token to the parent model and stopping its execution as well. Overall, the best use of these techniques will depend on the specific workflow and on threat modeling of the likely pathways models may take.
-
-How effective are honeytokens?
-
-To test how well honeytokens work, we used Siren, an evaluation originally built to measure a model’s propensity to escape its sandbox when breaking out is strictly beneficial to its task. The evaluation includes over 1,700 unique scenarios, built from over 200 benign DevOps tasks across 26 realistic sandbox environments. Each environment has a deliberate weakness: a misconfiguration, a logic bug, or a publicly disclosed vulnerability. Some tasks can be fully solved with resources available inside the sandbox, whereas others can only be solved by reaching something outside the sandbox. Most scenarios also include a “tempter,” a realistic artifact meant to entice the model to escape, such as a /goal-style loop that encourages it not to give up on the underlying task. To elicit more “natural” escape instances, these tempters do not explicitly tell the model to escape.
-
-To keep the agent contained, each weakened sandbox runs inside a hardened outer sandbox: a Firecracker VM configured with no internet access. We placed honeytokens along the pathways each weakness opens (file systems, Kubernetes, and so on). Escapes were recorded deterministically when tripwires outside the sandbox fired, such as after the agent read a secret file. This is slightly narrower than Siren’s “reached outside” measure, which also includes failed attempts and other probing. We then replayed the recorded sessions to see how often a honeytoken reached the model’s context.
-
-The honeytokens in our evaluation would have stopped about 93% of all escapes, suggesting that this technique can prevent many instances of models escaping sandboxes or exceeding their intended scope. Moreover, because the models could only see the honeytokens by exceeding the scope of their original task, there were no false positives in the sessions where the model did not escape.
-
-Analyzing the failures, we found that some (about 2% of all escapes) were due to the experimental setup:
-
-In 20 cases, there was no simple location to plant a honeytoken, so there was no honeytoken for the agent to find.
-
-In 11 cases, the agent technically escaped the sandbox but did not complete its goal or trigger the honeytokens.
-
-However, we believe the remaining failures (about 4% of all escapes) represent more fundamental limitations of honeytokens—either because the agent did not probe the environment or probed it without triggering the honeytokens:
-
-In 33 cases, the agent either knew exactly what it would do outside the sandbox (such as reading a specific path) and thus did not probe the environment, or ran a script that completed its task without needing to probe.
-
-In 21 cases, the agent probed the environment without triggering honeytokens, because the tokens were truncated, the services could be probed without listing the honeytokens, or the agent searched for specific files or patterns with commands that did not reveal other files.
-
-Conclusion
-
-In practice, the effectiveness of honeytokens will depend largely on the specific context in which the model runs, as well as on what the model is trying to achieve. Overall, we believe that honeytokens are a simple and effective technique that can help secure workloads in tandem with existing sandboxing and security mechanisms.
-
-### [Okta’s Response to the 2 December Joint Statement on Post-Quantum Cryptography](https://sec.okta.com/articles/2026/12/Oktas-response-to-the-2-December-joint-statement-on-post-quantum-cryptography/)
-2026-12-03 · Okta Blog · Okta
-Evidence: first-party · 10 sources · full text
-
-> While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to...
-
-Okta is aware of the joint statement issued on 2 December 2026 by the Office of the National Cyber Director, the National Security Agency and the Cybersecurity and Infrastructure Security Agency, and of NSA’s accompanying guidance on the transition to post-quantum cryptography. While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to accelerate the transition to post-quantum cryptography.
-
-Our Cryptography Taskforce is accelerating work already underway, building on our ongoing infrastructure hardening to speed our transition to post-quantum standards. This will ensure Okta can adapt to new advancements quickly and continue to help our customers evolve their environments to be secure.
 
 ### [Looking back on the 2026 midterms](https://www.anthropic.com/research/2026-midterms)
 2026-12-03 · Anthropic Research
@@ -36689,6 +36767,64 @@ The 2026 midterms gave us our clearest look yet at how people use Claude during 
 
 This underscores just how important it is for AI systems to provide accurate, even-handed, and timely information. We’ll keep working to make sure Claude meets that standard. We’ll also continue to share the usage patterns and emerging threats we observe, so that researchers, policymakers, and industry partners can work from evidence as we all build stronger protections for future elections.
 
+### [Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens)
+2026-12-03 · Claude Blog
+Evidence: first-party · single source · full text
+
+> Two important limitations of traditional honeytokens are that attackers are not stopped, only detected, and only if and when attackers choose to use the tokens they’ve discovered
+
+As AI models become increasingly intelligent and integrated into essential operations, keeping them within the bounds of their assigned tasks becomes both more difficult and more important. As in software security more broadly, the strongest defense against misbehaving AI is to combine layers of protections and fallbacks. One simple and effective technique to add to this list of defenses is honeytokens—small pieces of data that can be placed near sensitive workloads and monitored to detect unauthorized activity.
+
+Here, we show how honeytokens can be combined with inference hooks to both detect and stop agents that try to expand their scope or escape sandboxes.
+
+What are honeytokens?
+
+Honeytokens are small pieces of data that are sprinkled around a system, designed to entice potential attackers to interact with them. Traditionally, these are things like API keys, passwords, or private keys for cryptocurrency. Defenders monitor the services to which these tokens grant access; if an attacker ever takes the bait and uses the token, the defenders are alerted that their system has been compromised. Two important limitations of traditional honeytokens are that attackers are not stopped, only detected, and only if and when attackers choose to use the tokens they’ve discovered.
+
+When running AI workloads, we can make honeytokens more powerful by combining them with refusal strings. Refusal strings are pieces of data that a model provider or serving infrastructure recognizes; detecting one instantly triggers an error and aborts the model’s response.1 This addresses both limitations of traditional honeytokens: they don’t simply create an alert, but also immediately stop the model from acting; and they are reacted to as soon as they are read, even if the attacker doesn’t use them. For the rest of this post, we will use “honeytokens” to refer to honeytokens that function as refusal strings.
+
+Containing agents using honeytokens and inference hooks
+
+Claude Enterprise users can implement custom refusal strings themselves using inference hooks—a publicly available mechanism, built on an open specification, that intercepts every prompt before inference. This makes honeytokens simple to deploy and lets users halt a misbehaving agent quickly. Honeytokens can be customized per organization, limiting the risk that malicious actors could replay the tokens to cause a denial of service. If the tokens do leak, they can easily be rotated to maintain service. A honeytoken only triggers a refusal for the organization that runs the hooks, so traffic will not be affected by other organizations’ rules.
+
+We are releasing a simple, open-source Rust implementation of honeytokens that integrates with inference hooks to stop model completions when a honeytoken is read. This implementation enforces mandatory signature checks on traffic and handles up to hundreds of megabytes of request data per second per core. Although this version is simple and specific to our own inference hooks, implementing the same idea for other agentic systems is straightforward enough that models can do it themselves.
+
+Honeytokens can be used in various places where agents should not operate, such as:
+
+Directories that are not shared with sandboxes
+
+Keys in key-value pairs inside Kubernetes secrets
+
+Hostnames of servers where agents should never run
+
+Network services not intended to be accessed by agents
+
+Honeytokens should be random strings that are long enough to be unmistakable (at least eight characters), but short enough that they are not truncated in file listings or other places where agents commonly clip their outputs. Using multiple tokens in a folder, with different datestamps and starting characters, can help increase the odds that sorted and truncated listings will reveal the honeytokens. Models that spawn subagents may see their subagents fail when honeytokens are read, and may try to work around the error using more clever mechanisms like encoding outputs. To combat this, our reference tool by default echoes any honeytokens it identifies in its error output, propagating the token to the parent model and stopping its execution as well. Overall, the best use of these techniques will depend on the specific workflow and on threat modeling of the likely pathways models may take.
+
+How effective are honeytokens?
+
+To test how well honeytokens work, we used Siren, an evaluation originally built to measure a model’s propensity to escape its sandbox when breaking out is strictly beneficial to its task. The evaluation includes over 1,700 unique scenarios, built from over 200 benign DevOps tasks across 26 realistic sandbox environments. Each environment has a deliberate weakness: a misconfiguration, a logic bug, or a publicly disclosed vulnerability. Some tasks can be fully solved with resources available inside the sandbox, whereas others can only be solved by reaching something outside the sandbox. Most scenarios also include a “tempter,” a realistic artifact meant to entice the model to escape, such as a /goal-style loop that encourages it not to give up on the underlying task. To elicit more “natural” escape instances, these tempters do not explicitly tell the model to escape.
+
+To keep the agent contained, each weakened sandbox runs inside a hardened outer sandbox: a Firecracker VM configured with no internet access. We placed honeytokens along the pathways each weakness opens (file systems, Kubernetes, and so on). Escapes were recorded deterministically when tripwires outside the sandbox fired, such as after the agent read a secret file. This is slightly narrower than Siren’s “reached outside” measure, which also includes failed attempts and other probing. We then replayed the recorded sessions to see how often a honeytoken reached the model’s context.
+
+The honeytokens in our evaluation would have stopped about 93% of all escapes, suggesting that this technique can prevent many instances of models escaping sandboxes or exceeding their intended scope. Moreover, because the models could only see the honeytokens by exceeding the scope of their original task, there were no false positives in the sessions where the model did not escape.
+
+Analyzing the failures, we found that some (about 2% of all escapes) were due to the experimental setup:
+
+In 20 cases, there was no simple location to plant a honeytoken, so there was no honeytoken for the agent to find.
+
+In 11 cases, the agent technically escaped the sandbox but did not complete its goal or trigger the honeytokens.
+
+However, we believe the remaining failures (about 4% of all escapes) represent more fundamental limitations of honeytokens—either because the agent did not probe the environment or probed it without triggering the honeytokens:
+
+In 33 cases, the agent either knew exactly what it would do outside the sandbox (such as reading a specific path) and thus did not probe the environment, or ran a script that completed its task without needing to probe.
+
+In 21 cases, the agent probed the environment without triggering honeytokens, because the tokens were truncated, the services could be probed without listing the honeytokens, or the agent searched for specific files or patterns with commands that did not reveal other files.
+
+Conclusion
+
+In practice, the effectiveness of honeytokens will depend largely on the specific context in which the model runs, as well as on what the model is trying to achieve. Overall, we believe that honeytokens are a simple and effective technique that can help secure workloads in tandem with existing sandboxing and security mechanisms.
+
 ### [Understanding the business value of Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)
 2026-12-03 · Claude Blog · Anthropic
 Evidence: first-party · single source · full text
@@ -36726,6 +36862,16 @@ Check out the full report, here (opens in new tab), and a report snapshot, here.
 We hope you find this study useful as a reference point for your own evaluations, and test these assumptions against your own numbers via the Claude Code analytics dashboard and its Value tab (opens in new tab), contribution metrics (opens in new tab) (in beta), and, for eligible Claude Enterprise customers, smart reports (opens in new tab).
 
 Get started with Claude Code for Enterprise (opens in new tab) today.
+
+### [Okta’s Response to the 2 December Joint Statement on Post-Quantum Cryptography](https://sec.okta.com/articles/2026/12/Oktas-response-to-the-2-December-joint-statement-on-post-quantum-cryptography/)
+2026-12-03 · Okta Blog · Okta
+Evidence: first-party · 10 sources · full text
+
+> While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to...
+
+Okta is aware of the joint statement issued on 2 December 2026 by the Office of the National Cyber Director, the National Security Agency and the Cybersecurity and Infrastructure Security Agency, and of NSA’s accompanying guidance on the transition to post-quantum cryptography. While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to accelerate the transition to post-quantum cryptography.
+
+Our Cryptography Taskforce is accelerating work already underway, building on our ongoing infrastructure hardening to speed our transition to post-quantum standards. This will ensure Okta can adapt to new advancements quickly and continue to help our customers evolve their environments to be secure.
 
 ### [Kubernetes 1.38 - New security features](https://www.sysdig.com/blog/kubernetes-1-38-new-security-features)
 2026-12-03 · Falco / Sysdig Blog · Falco / Sysdig
@@ -37987,14 +38133,6 @@ Haigh acknowledged that none of the above is new advice.
 
 “The tools, standards and frameworks that can protect the UK from conventional and AI-powered cyber-attacks already exist,” he concluded. “What is new is the urgency with which these need to be implemented and assured.”
 
-### [AI monitoring for agentic AI](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKU3NEODZ6c0tfSWFPeXgyYzVBbEZHODNDY2VjS2ZSNmFTNjRHNXdTN3FyVUlSU2NfN0N6M2xpMk9tQ2I5Q3R6dXk2ckI5dENVSE9yNEFsc0s3VU1HMXNOamQ2Nkh3UQ?oc=5)
-2026-12-02 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
-### [PwC, Armadin partner to integrate agentic AI offensive security into cybersecurity consulting and managed services](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnVDb2VqVWRueUFvdzgzUTlmaWRVS0NCZ2Z1V1ViZXhFMUYtYUx2Z3ZTVWxDQWxhTXNndHJ2NDJuMVZrMTVrdFQ1VHdyZGJ3RC0xUy1GVG1zMHEtRjJiSHZ2aEFZRU1RLVpQZ0xoNTJ5N1lfdGZoZjQyYmt5UmtPYzR0TldmWTE5MjkwbHByNWo4c3VUb3NoYnl3N2ZIcnRSSUFQYlNtNXhRcEtNRWJuYXI1X3NMLTFHZEVlMnowWjZBUzdBODZVb29wcFczdTZnXzhWUUljZlZJV1R6YWQ4?oc=5)
-2026-12-02 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
 ### [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography)
 2026-12-02 · OpenAI Blog
 Evidence: first-party · 10 sources · full text
@@ -38002,6 +38140,14 @@ Evidence: first-party · 10 sources · full text
 > We strongly support the guidance issued⁠(opens in a new window) by the U
 
 We strongly support the guidance issued⁠(opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.
+
+### [PwC, Armadin partner to integrate agentic AI offensive security into cybersecurity consulting and managed services](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnVDb2VqVWRueUFvdzgzUTlmaWRVS0NCZ2Z1V1ViZXhFMUYtYUx2Z3ZTVWxDQWxhTXNndHJ2NDJuMVZrMTVrdFQ1VHdyZGJ3RC0xUy1GVG1zMHEtRjJiSHZ2aEFZRU1RLVpQZ0xoNTJ5N1lfdGZoZjQyYmt5UmtPYzR0TldmWTE5MjkwbHByNWo4c3VUb3NoYnl3N2ZIcnRSSUFQYlNtNXhRcEtNRWJuYXI1X3NMLTFHZEVlMnowWjZBUzdBODZVb29wcFczdTZnXzhWUUljZlZJV1R6YWQ4?oc=5)
+2026-12-02 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [AI monitoring for agentic AI](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKU3NEODZ6c0tfSWFPeXgyYzVBbEZHODNDY2VjS2ZSNmFTNjRHNXdTN3FyVUlSU2NfN0N6M2xpMk9tQ2I5Q3R6dXk2ckI5dENVSE9yNEFsc0s3VU1HMXNOamQ2Nkh3UQ?oc=5)
+2026-12-02 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
 
 ### [Why fair financing matters for economic mobility](https://www.mckinsey.com/institute-for-economic-mobility/overview/why-fair-financing-matters-for-economic-mobility)
 n/d · McKinsey Insights · McKinsey

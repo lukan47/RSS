@@ -1,8 +1,20 @@
-# CI Overwatch digest: 2027-01-01 09:58 PHT
-63 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-01 10:41 PHT
+64 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (63)
+## Policy, Legal & Compliance (64)
+### [ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
+2027-01-01 · The Hacker News
+Evidence: press · single source · full text
+
+> 7 OpenSSH has released OpenSSH version 10
+
+Unprecedented wave of bug fixes
+
+OpenSSH Releases OpenSSH 10.7
+
+OpenSSH has released OpenSSH version 10.7 with an "unprecedented number of bug fixes," including some with security impact. "To put this in perspective, in the 2.5 months between openssh-10.6 and 10.7, more changes were committed than in the entirety of 2025," OpenSSH said. "This volume is due to reports from a large number of community members and to Anthropic's OSS scanner. This release also constitutes the OpenSSH project's initial response to the growing uncertainty about classical cryptography, especially Finite Field cryptography and Elliptic Curve cryptography in 256-bit prime fields. Our focus is to facilitate the move to post-quantum cryptography as quickly as possible, to prefer interim classical algorithms with increased security margin for cases where this is not immediately practical, and to accelerate deprecation of classical algorithms, starting with those with the least security margin. This release contains a number of new features and other changes towards this goal; there will be more to come." OpenSSH said it will be making more frequent releases to patch vulnerabilities to counter the risk posed by AI-assisted vulnerability discovery. "We have seen a number of cases where a security bug identified by AI tools is subsequently independently discovered by a different researcher," the maintainers said. "This suggests that adversaries who do not report bugs to OSS projects are likely to be able to discover these bugs too."
+
 ### [NSA Cryptographic Update: Understanding the Cryptographic Risk Surface and Updating Your Security Posture to Combat New Threats](https://blog.checkpoint.com/security/nsa-cryptographic-update-understanding-the-cryptographic-risk-surface-and-updating-your-security-posture-to-combat-new-threats/)
 2026-12-31 · Check Point Blog · Check Point
 Evidence: first-party · single source · full text
