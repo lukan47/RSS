@@ -231,7 +231,7 @@ PHT          = timezone(timedelta(hours=8))
 MA_KEYWORDS = [
     "acquisition", "acquired", "acquires", "acquiring", "acqui-hire", "acquihire",
     "m&a", "merger", "merges with", "merged with", "has merged",
-    "buyout", "leveraged buyout", "lbo",
+    "buyout", "leveraged buyout", "~lbo",
     "hostile takeover", "corporate takeover", "takeover bid",
     "take-private", "taken private", "go private", "going private",
     "spin-off", "spinoff", "spun off", "divest", "divests", "divested", "divestiture",
@@ -2157,7 +2157,7 @@ _PRICING_EXCLUSIONS = _THREAT_WORDS | {
     "ipo", "offering", "notes", "shares", "stock", "convertible", "senior", "debt", "bond", "bonds", "dividend", "dividends",
     "earnings", "revenue", "valuation",
 }
-_KEYWORD_GUARDS = [(set(ACQUISITION_KEYWORDS) | set(MA_CATEGORY_EXTRA), _ACQ_EXCLUSIONS), (set(PRODUCT_VERBS), _THREAT_WORDS),
+_KEYWORD_GUARDS = [(set(ACQUISITION_KEYWORDS) | set(MA_CATEGORY_EXTRA), _ACQ_EXCLUSIONS | {"granted"}), (set(PRODUCT_VERBS), _THREAT_WORDS),
                    (set(PRICING_KEYWORDS) | set(PRICING_WEAK), _PRICING_EXCLUSIONS)]
 
 # An article from a vendor's own blog or news feed that names no vendor in its title is filed under that vendor
