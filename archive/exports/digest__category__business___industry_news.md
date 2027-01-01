@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2027-01-01 10:41 PHT
-47 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-01 10:56 PHT
+48 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (47)
+## Business & Industry News (48)
 ### [Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data; Settlement Requires Security Improvements](https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/)
 2026-12-29 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -136,6 +136,10 @@ Key Sources:
 Like what you heard? Be sure to subscribe to our free Signals and Space Briefing⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠, our Sunday newsletter covering the intersection of cybersecurity and space. Subscribe at: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://thecyberwire.com/newsletters/signals-and-space⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Is there a topic or person you’d like to hear on our show? You can send your questions and feedback to ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠space@n2k.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠. You can also fill our our audience survey: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://www.surveymonkey.com/r/NJYCN2P ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
 
 T-Minus: Space-Cyber Briefing is a production of N2K CyberWire. ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠N2K⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ is your nexus for discovery and connection for people, technology, and ideas shaping the future of secure innovation. Learn how at ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠n2k.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠.
+
+### [Cloudflare Tops Cybersecurity Valuation Rankings as AI Rally Sparks 2027 Investment Debate](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1I1OFpKZTFKLVVQNVVfdU82bDNxUFduVERBU21LNVlTakRlSEZIaTFDSHlpYUdjejZJb0J1djVXbURwX2U3SHdiRXZWcG9fTTR6Mm1HZU02WDE3UlR6bmYtdVRWQUl5YnZzeElsNnRqUE1QZkcyZjd4Y3Z5UUdFS1BSbW1sNVNqUlFQT3Y1OUJ3Ti0yZW45dUNfbTZkRjVibnJkX1I1bnNsUm8tME9FckJ0emR5Z1V1WmxlXy1WWG8?oc=5)
+2026-12-24 · Google News: NCC Group · Cloudflare
+Evidence: aggregator · aggregator only · no text
 
 ### [Acquisition Premiums Report: Q3 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVElQVDdjS1c0cGVMWmgtR2tKY0RsNHpFZFByVk55RVpFaDM2bWNfbG92Q1NNSlIyMkJyeEpqNGxNLTNQbGUzRDR2VmRINUpHM2RhVXJQMXlmTGlySTB6Wk9TMVNoZDBWRUxqS1d6cEwtclBLTWZqa2JSOHZpc3h0ODBualNZZG5XVlE?oc=5)
 2026-12-24 · Google News: EY · EY
@@ -973,6 +977,10 @@ Organizations interested in learning more about partnering with CyLab and the Cy
 2026-12-17 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
+### [Accenture Makes a $667 Million Cybersecurity Move in Japan — Now All Eyes Are on Earnings](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWjI2ZFlaQ0pFOHNMN3lGMDg1NDItS2ZlVkdPN0dJU2tON3I2TEVNYlphYlc5NXFiNWdjQ1lHaEdzYl9pYmdVbTU2YUc3THZwTXhMTUxFT19PYXpSZXkwZC1LaGF0anJaM0J6YnpVOHpxN3dFUTdJbEN5Z001aHlZSmZxNE9NOXhiMmt6XzZfdDlMbUllTWIwTkEtMGgyQ2JBSDZOalFHSmo3Sm1OY2tVNnBmTWF1bmtGdmhFNVIxb3V2cjRWMUVPay1JRXhILURURmZWLU1xSldCb0RKRkE?oc=5)
+2026-12-16 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
 ### [Fortinet 2026 Security Awareness Report Reveals AI Threats Are Rising Faster Than Workforce Readiness](https://investor.fortinet.com/news-releases/news-release-details/fortinet-2026-security-awareness-report-reveals-ai-threats-are)
 2026-12-16 · Fortinet IR News · Fortinet
 Evidence: first-party · single source · excerpt only
@@ -993,16 +1001,16 @@ Falcon extends industry-leading protection to autonomous AI agents directly with
 2026-12-16 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
+### [Bitsight Appoints Beth Cartier as Chief Information Security Officer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdG5wRElDWGxpQWtiX001bTN2ZktJRjZLNnZJZTREZHFzRm8xYU5qV3N6LTZ2c2tub291d3U1aTFkWlpoZGtaX2RiQ2djSWw5MklrdV9ENVhhdlR2WVhlSkRrT2ZQZG1WRmVkYUZuNDY2eXBUeHB3T1NQd1hzaUlwenR6X29pZE8zRTBkQm1PQjJJMXZWZW1yZnpIS2EtN3dQN1g1MUxxR2pkYjg?oc=5)
+2026-12-15 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
 ### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [Accenture acquires Indigo Consulting to expand identity cybersecurity services](https://news.google.com/rss/articles/CBMicEFVX3lxTFBwVEpiNVk0cEowWUpkbG84WGhXb2VTUXI0a1ZRNTk0UUxEd3RuZHZ0bDdUSTl3amZRdS1kSU9OTEdwbEt3ZFBYVjhKUWF1WDctWUYtalUzbm9qRVFLN1c0bHFlMlNhN1BVeXVHUlctY0M?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
-### [Bitsight Appoints Beth Cartier as Chief Information Security Officer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdG5wRElDWGxpQWtiX001bTN2ZktJRjZLNnZJZTREZHFzRm8xYU5qV3N6LTZ2c2tub291d3U1aTFkWlpoZGtaX2RiQ2djSWw5MklrdV9ENVhhdlR2WVhlSkRrT2ZQZG1WRmVkYUZuNDY2eXBUeHB3T1NQd1hzaUlwenR6X29pZE8zRTBkQm1PQjJJMXZWZW1yZnpIS2EtN3dQN1g1MUxxR2pkYjg?oc=5)
-2026-12-15 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [AI hacking agents can be derailed by a game of Tetris, researchers find](https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris)
@@ -1150,10 +1158,6 @@ While AI is speeding up many security tasks, it is also creating new demands on 
 Less than half (47%) said they have questioned whether the data behind AI outputs is trustworthy or uncompromised, while 44% have run into outputs that are inaccurate, incomplete or in need of too much correction.
 
 Commenting on the findings, Scott Beale, CEO at ISC2, said: “Organizations of every kind are still trying to figure out the best ways to adopt, deploy, govern and secure AI. Cybersecurity professionals sit at a unique spot of knowing both the potential and risk this technology offers.”
-
-### [NCC Group appoints Serena Lang as Chair Designate](https://news.google.com/rss/articles/CBMiygFBVV95cUxNLUlBeGE4S0ZySVVnY0NVYzRDUnozSW8waGF5SzQ2R1h4R0ZEdFlIRlRyYUR2T0o2aVNyMnV4Wnd2NklmRGNEemRqYklES1NFZXpWUEpIV2R3X1lJVTFyQWQwcHlPWWx3NndFaThGdldiZXdpWkFhQWxxTmJ3aUlkR2xBUWUxd3hoaUl0Ni1jSFk1YUZVRi0xRWlGN0JjdV8xbXgtMW5fRmZGNFB6V01DMWRqdkhfclJpMi04U3lOUVZWSmVQTU9kcV9n?oc=5)
-2026-12-11 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group sees cybersecurity revenue growth and cyber EBITDA boost in FY26](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHNVQXlsbk1DWkMwRWZjSnNUeVk1bnR6cThIMGhjQ1VSMVAzTXFTeGZRZjkzOXNKRXd3d1Y0SVZGcllBUzN3UnZETnBUS3JIVTZiWXRnZ2tQUEU0VzJMVUtBdlQzSTNaUVdveDg1TEFoNVd2T0V5MzZVV1BuSzE1dDBsZmlNV2ZablZFTndjWFZyVUxY?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
