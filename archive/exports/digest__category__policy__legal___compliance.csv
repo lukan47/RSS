@@ -74,6 +74,7 @@ Internet-facing systems handling sensitive data belong at the top of the queue, 
 
 By pairing disciplined risk prioritization with crypto-agile, preemptive security architectures, organizations can navigate 2027’s transition with confidence and resilience and be on firm footing for whatever cryptographic shift comes next.",first-party,1,full
 9d55a8d37e6e,9d55a8d37e6e,2026-12-31 19:32 UTC,"Policy, Legal & Compliance",,Databreaches.net,Other/General,Article,France prosecutors say suspect same hacker behind holiday cyberattacks,https://databreaches.net/2026/12/31/france-prosecutors-say-suspect-same-hacker-behind-holiday-cyberattacks/,Clara Wright and Kilian Fichou report: French prosecutors said Thursday they suspected the “same malicous actor” was behind four cyberattacks that could have stolen the data of...,Clara Wright and Kilian Fichou report: French prosecutors said Thursday they suspected the “same malicous actor” was behind four cyberattacks that could have stolen the data of millions of people during the year-end holidays. Paris prosecutor Laure Beccuau’s office said that it suspected the same hacker “OxRuby” was responsible for cyberattacks on the parliament and...,press,1,excerpt
+c5e5442e2e37,c5e5442e2e37,2026-12-31 18:17 UTC,"Policy, Legal & Compliance",,The Register Security,AI Security; Compliance Management,Article,"NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764,"Casting a pall over New Year's Eve festivities, the National Security Agency has decided to specify which cryptographic algorithms have been threatened by AI advancements,...","Casting a pall over New Year's Eve festivities, the National Security Agency has decided to specify which cryptographic algorithms have been threatened by AI advancements, leaving defenders with plenty of work to do. A December 30 announcement from the NSA, CISA, NIST, the Office of the Director of National Intelligence, and the Office of the National Cyber Director highlights four categories of cryptography that it says should be replaced by post-quantum cryptography “on an accelerated timeline” due to looming AI threats. The announcement follows up on an alert published in early December warning that some algorithms were at risk due to AI advancements, but without specifying which ones. The Digital Signature Algorithm (DSA), certain deprecated Diffie-Hellman groups (like IKE groups 22, 23, and 24), elliptic curve pairing-based cryptography, and cryptography based on prime field elliptic curves other than P-384 and P-521 were identified in the announcement as being at risk due to AI advancements. In its own statement, NIST said that it’s accelerating the transition away from quantum-vulnerable public-key algorithms in response to recent AI advances and progress in quantum computing. The NSA says DSA, the deprecated Diffie-Hellman groups, and pairing-based cryptography are the most vulnerable and that organizations should mitigate the risks immediately. NIST has deprecated elliptic curve cryptography (ECC) on curves smaller than 384 bits, including the widely used P-256, and recommends migrating off them now. NIST said that the aforementioned curves will be disallowed after December 31, 2027, with limited exceptions for legacy uses. The agency intends to deprecate other quantum-vulnerable public-key algorithms, like RSA and ECC on P-384 and larger curves, after December 31, 2028. After December 31, 2032, all quantum-vulnerable public-key algos “are planned to be generally disallowed.” The confirmation of weaknesses in specific algorithms is nice to finally have, says Chris Hickman, chief security officer of Ohio-based cybersecurity firm Keyfactor. “Until now, security teams have been following breadcrumbs, trying to understand which cryptographic algorithms were at risk,” Hickman told The Register in a statement. “Now we know where to start.” As far as Hickman is concerned, that starting point is making clear the massive scale of the problem that security professionals have ahead of them. “My research has identified more than 10 billion digital certificates using the identified elliptical curve cryptography algorithms that now warrant scrutiny,” Hickman explained. That doesn’t account for all the consumer devices, passkeys, and other systems that now need to be shored up to keep not only company secrets, but also people safe. “For consumers, the advice is to follow manufacturer guidance and keep devices updated through trusted channels,” Hickman added. “For businesses, the priority is identifying where the affected cryptography is used, understanding which systems depend on it, and determining how to replace it without disrupting operations.” In other words, don't drain the champagne glasses too aggressively tonight, infosec pros – there's a security project with your name on it and “URGENT: 2027” stamped all over it.®",press,1,full
 6920f0a258ef,9dbf95acd7cb,2026-12-31 17:03 UTC,"Policy, Legal & Compliance",,Schneier on Security,N/A,Article,Dutch Court Bans Meta Smart Glasses,https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html,,,press,3,none
 8da88807c62f,8da88807c62f,2026-12-31 07:47 UTC,"Policy, Legal & Compliance",,The Hacker News,Compliance Management,Article,"NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html,"The revised transition schedule, announced yesterday, applies to every elliptic curve smaller than 384 bits","The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27.
 
@@ -394,6 +395,7 @@ Other countries across Europe have accused Russia of similar actions seemingly d
 
 On this front, especially, governments are bracing for an onslaught as artificial intelligence enables attackers to find vulnerabilities more easily. “With new technologies, with AI coming, I would say probably the attackers have new capabilities that have to be fended off each time, so we have to be alert all the time,” Michal says. However, at the same time as these technologies help attackers like Russia, Iran, and North Korea, they’re also helping defenders spot vulnerabilities first, he adds.",press,1,full
 05fddf69310f,9667f3a5dd7a,2026-12-22 22:27 UTC,"Policy, Legal & Compliance",,Dark Reading,N/A,Article,"Alleged ShinyHunters Members, BreachForums Founders Indicted",https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted,,,press,3,none
+b847df2ae85c,b847df2ae85c,2026-12-22 08:00 UTC,"Policy, Legal & Compliance",EY,Google News: EY,Compliance Management,Article,SOC 2 Trust Services Criteria: 2027 updates,https://news.google.com/rss/articles/CBMilwFBVV95cUxOclpiQU1KNU5lSl9TTjlyTkplcEg4aDVmeVAtampLYnlENU5Ed3BFZm5SZUdWZ2ZWdk5WMll0cDB0eGhmVGtVbDVJSjd1eGdBRGktTnNKU3QzM0JSQm8xY3hTWmpkd0xqZ0JyT29BdVVUVThud0NlTUdLSFJGbjRzNXlieDM5Mm5tazRqQUg3NUR4SzhHdkRv?oc=5,,,aggregator,0,none
 076a98967ce2,076a98967ce2,2026-12-22 07:38 UTC,"Policy, Legal & Compliance",KPMG,Google News: KPMG,Compliance Management,Article,Chief Ethics and Compliance Officer Survey 2026,https://news.google.com/rss/articles/CBMigAFBVV95cUxOeU8wWmNMcElybGV6M2FlNk0wWFQxclh6WTNYMmZtNS1HWXBLckxKOEN2SkFrTkRpWmxQekFVa3V6RFp6MlM5QTdHeDF4cGVJZzk4eG91WVlPV1JUZHR5NXhxa29uc3Rfa21kd0NUMFd6cnBwVXRXeGZ6OXhDdno2RA?oc=5,,,aggregator,0,none
 ea63873aaddf,ea63873aaddf,2026-12-21 23:05 UTC,"Policy, Legal & Compliance",,Krebs on Security,Data Security Posture Management; Threat Intelligence,Article,Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge,https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/,"First emerging in 2020, ShinyHunters has taken credit for hundreds of data breaches that followed a tried-and-true playbook: Gain access to protected databases and threaten to...","The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.
 
@@ -512,6 +514,7 @@ Cyber Essentials certification
 Last week the ICO fined NHS Dumfries and Galloway after a series of serious security failings led to the compromise of data on nearly half a million people.
 
 The trust had failed to put in place adequate password security or MFA, accounts had unnecessary access rights, and insufficient monitoring left anomalous activity to continue unchecked for days.",press,1,full
+4a57e27512ce,4a57e27512ce,2026-12-18 19:06 UTC,"Policy, Legal & Compliance",,The Register Security,Other/General,Article,"Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773,"Casselle was allegedly the ringleader of the scheme, earning an estimated $675,000, while Brown only took around $13,000","Five people in the US face criminal charges over an alleged scheme to sell security clearance sponsorships to jobseekers hoping to land government work. At the center of the alleged operation were William Scurlock Casselle, Jr., 36, and Mia Charity Brown, 34, who both worked as security specialists at the Naval Facilities Engineering Systems Command Washington. Announcing the charges on Thursday, prosecutors said the pair abused their positions of trust by “fraudulently sponsoring individuals for security-clearance eligibility despite those individuals lacking any legitimate basis to enter the clearance process.” Sponsoring jobseekers for security-clearance eligibility does not mean handing over credentials to access classified files. However, candidates holding security clearances are often seen as more attractive when applying for higher-paying US government work, as the clearance process for box-fresh applicants can take months. Casselle was allegedly the ringleader of the scheme, earning an estimated $675,000, while Brown only took around $13,000. Despite working in the same role as Casselle, Brown appears to have played a supporting role in this alleged operation. As described in the affidavit [PDF], Brown allegedly took instructions from Casselle, including sending out key forms to customers he or others had recruited and initiating security clearance applications on their behalf. Officials said they have identified at least 20 people suspected of working for him as “money bundlers,” although only three were charged this week, all of whom were US government contractors. Mohammad Usman Pirzada, 28, is a US citizen born in Pakistan who worked as a US Army contractor and had held Top Secret clearance since February 2025. Kwame Korankye Tsiboe, 29, is a US citizen born in Ghana who held Secret clearance as a US Air Force contractor. US citizen Monty Terraze Capri Fenner, 31, held Top Secret/Sensitive Compartmented Information (TS/SCI) clearance as a contractor with the National Geospatial-Intelligence Agency (NGA). Prosecutors claim all three worked as recruiters in Casselle’s scheme, taking a cut of the sales before sending the rest to Casselle. Of the three, only Fenner’s alleged receipts from buyers were disclosed, with prosecutors estimating that he took in at least $260,000. According to the affidavit, the scheme ran from at least May 2024 through September 2026 and involved selling security clearance sponsorships at varying prices. The sponsorships on offer included Secret and Top Secret clearances, the latter also available with SCI access. While the Justice Department said buyers paid up to $3,000, its own court filings detail payments of as much as $3,500. A strong social media presence Much of the evidence in the affidavit related to Fenner, who was far from shy when it came to his role as a recruiter, acting somewhat like a social media influencer to attract buyers. Fenner allegedly made various social media posts advertising his offerings, with varying degrees of opacity, mentioning the need to get clearances as well as technical certifications in order to have the best chance of securing “govtech” roles. One post shared in the court documents appeared to show a chat with a happy customer, which Fenner captioned with the words “money well spent.” In another, he boasted about his “$29,556.26 total net income this month in Gov Tech.” He also encouraged viewers to book a call with him via a link in his profile’s bio. However, social media wasn’t the only recruitment tool that the alleged schemers used. One buyer told investigators their hairdresser had referred them to Casselle, while another said they obtained his contact details from an acquaintance at the gym. The investigation began after the Justice Department’s Corporate Whistleblower Awards Program received a tip alleging that Casselle had offered to help someone obtain a security clearance in exchange for money. Court documents included images of SMS and iMessage exchanges obtained during the investigation, showing buyers discussing payments of varying amounts. Investigators identified nearly 60 buyers who paid Casselle directly. Messages and financial records revealed payments made using Apple Pay, Cash App, Navy Federal Credit Union transfers, and Zelle, with some buyers revealing the reason for their payments in the transaction references. One buyer set their reference as “Secret Clearance [their name],” while another set theirs as “for clear TS and SCI.” Investigators identified around 16,000 iMessages and records of approximately 450 calls between Casselle and Fenner, as well as some 5,149 iMessages between Casselle and Brown. In total, investigators identified more than 1,000 individuals allegedly processed for security clearances through the scheme, around 240 of whom were using those clearances in government or contracting jobs, including approximately 180 working for the Department of Defense. Other affected federal agencies include the Department of Justice, the Department of the Interior, the Treasury, the Food and Drug Administration, the Social Security Administration, and the Federal Reserve Board. The Justice Department’s press release ended with a message to anyone who paid for access to a security clearance to self-report to the FBI by January 17, 2027, if they want to be considered for a non-prosecution agreement. “These defendants put a price tag on access to America’s most sensitive, closely held, and classified information,” said US Attorney Jeanine Pirro. “When trusted insiders conspire with outsiders to offer pay-to-play access to America’s national-security clearance system, criminals profit while our national security pays the price. Security clearances are meant to be earned through trust and vetting, not sold to the highest bidder. The charges brought today by my Office and our law enforcement partners should send a message nationwide and beyond: America’s security is not for sale.” ®",press,1,full
 5c8e0b25a9e8,5c8e0b25a9e8,2026-12-18 12:05 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Endpoint Security; Threat Intelligence,Article,North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI,https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/,"North Korean threat actor TraderTraitor operated a fictitious company to socially engineer DevOps employees of cryptocurrency firms to steal virtual currencies, the FBI has...","North Korean threat actor TraderTraitor operated a fictitious company to socially engineer DevOps employees of cryptocurrency firms to steal virtual currencies, the FBI has revealed.
 
 The agency said that TraderTraitor (aka Jade Sleet, UNC4899, Slow Pisces) listed job postings for a fake blockchain infrastructure provider called CITA Lab on a website it had set up as well as on professional networking and employment platforms, including LinkedIn.
@@ -564,6 +567,7 @@ Deploy endpoint detection and response (EDR) solutions on all devices that acces
 
 Establish and enforce protocols prohibiting the download and execution of code on company devices and personal devices (if permitted for company use) as part of external hiring processes",press,1,full
 7d45ceac042b,7d45ceac042b,2026-12-18 08:00 UTC,"Policy, Legal & Compliance",Deloitte,Google News: KPMG,Data Security Posture Management,Article,Deloitte faces class-action lawsuit over US payroll data breach,https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5,,,aggregator,0,none
+ea9f402c2daf,747ae08aa600,2026-12-17 16:34 UTC,"Policy, Legal & Compliance",,The Register Security,AI Security; Vulnerability Management,Article,US Justice Department caught up in AI-powered NemesIIS hacking spree,https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290,"The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP","The US Department of Justice is investigating a cyberattack on an emergency notification system after researchers reported that hackers using AI tools had breached it. The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP.NET applications running on Microsoft's Internet Information Services (IIS) web server that has been giving sysadmins headaches since its disclosure last week. Researchers at Israeli cybersecurity outfit Gambit Security, whose findings Forbes first reported, discovered the intrusion after the hackers inadvertently left their own attack logs exposed online. The logs were found on a server running Artex, an offensive security framework that harnesses multiple AI models. According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to the researchers, the attackers' logs showed files being copied from the emergency communications system on December 10, including from databases believed to contain government employees' phone numbers and text communications. A source familiar with the incident told Forbes there was evidence that data belonging to federal law enforcement personnel had been stolen. The DOJ subsequently confirmed the incident in a statement to Politico on Wednesday. ""The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time,"" the department said. The DOJ has yet to confirm what, if any, data was stolen or whether it has found evidence that the attackers used AI, but a department spokesperson told The Register: ""The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time."" Microsoft told Forbes it had seen attackers using publicly available agentic AI tools such as Artex to hunt for unpatched systems en masse. ""The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity,"" a Microsoft spokesperson said. NemesIIS has made for a particularly miserable December for Uncle Sam. British cyber intelligence firm Infrawatch said last week that Chinese-speaking hackers had exploited the bug to compromise websites belonging to at least seven federal agencies, while dozens of state and municipal government organizations and several federal courts were also targeted. Whether the crooks behind the DoJ intrusion are actually the same bunch remains unclear. Microsoft issued a fix for NemesIIS last week, but attackers were already exploiting the flaw on a large scale within hours of its public disclosure. Ransomware operators have also joined in. Researchers at Palo Alto Networks' Unit 42 observed attackers exploiting the vulnerability to deploy Sorry ransomware, with file encryption beginning within seconds. The US Cybersecurity and Infrastructure Security Agency (CISA) gave federal civilian executive branch agencies until last Saturday to patch the bug. As the DOJ incident illustrates, however, getting the patch installed is only part of the cleanup for organizations that have already been compromised. ®",press,36,full
 1b870eeda77b,1b870eeda77b,2026-12-17 08:23 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Data Security Posture Management; Identity Security Posture Management; Threat Intelligence; Network Security,Article,ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft,https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/,"The first occurred on February 19 that year, when NHSDG was told by the National Crime Agency (NCA) that its network was under attack","The UK’s data protection regulator has fined a Scottish NHS Trust £102,900 after serious security failings led to the theft of data on nearly half a million patients and staff.
 
 The Information Commission’s Office (ICO) said in a December 16 statement that NHS Dumfries & Galloway (NHSDG) infringed Article 5(1)(f) and Article 32(1)(b) of the UK GDPR, leading to two serious security incidents in 2024.
@@ -880,6 +884,129 @@ Christine is a Principal Technical Product Manager at AWS, where she specializes
 Bhavish Khatri
 
 Bhavish is a Senior Delivery Engineer at AWS, where he builds enterprise-scale solutions to help large organizations achieve their compliance goals. Bhavish started at AWS in 2018, specializing in multi-account AWS deployments and focusing on LZA and the Universal Configuration solution. He helps organizations build secure, scalable cloud environments that align with global compliance frameworks and regulatory requirements across diverse sectors.",first-party,1,full
+0196b99f5734,0196b99f5734,2026-12-15 17:46 UTC,"Policy, Legal & Compliance",Microsoft Security,Orca Security Blog,AI Security; Cloud Risk Management; Data Security Posture Management; Threat Intelligence,Article,What CISA’s Agentic Attack Alert Means for Cloud Defenders,https://orca.security/resources/blog/cisa-agentic-offensive-frameworks-cloud-defenders/,"Each critical attack path should come with a clear owner and a clear remediation, so the time from detection to closed risk is measured in hours, not sprints","On November 30, CISA confirmed what researchers have been tracking for months: AI attack tools are now part of real intrusions against US networks. The agency said it has “observed and responded to numerous incidents” involving agentic offensive frameworks, AI-driven tools that plan and run intrusions with little human help, across federal, state and critical infrastructure organizations. These attacks are no longer research demos or vendor predictions.
+
+The speed is what should worry cloud teams. Canada’s Cyber Centre and the FBI have both described ARTEX-driven attacks that went from picking a target to holding privileged access to cloud systems in less than three hours.
+
+That leaves one question for every cloud security team, and it’s one we ask customers all the time: if an attacker can obtain privileged access, how long does it take you to know what they could reach?
+
+What CISA said
+
+CISA’s alert describes agentic offensive frameworks as tools that use AI to “increase the speed and scale of intrusions relative to traditional offensive cyber campaigns.” It names five: ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI. It says there are others.
+
+The incidents span federal civilian agencies, state, local, tribal and territorial governments, and critical infrastructure. Other reporting in recent weeks fills in the picture:
+
+The FBI says ARTEX “enables threat actors with minimal technical expertise to conduct complex, multi-target operations.”
+
+Amazon reported that attackers used Cairn to discover an apparent zero-day while breaching universities in Asia.
+
+The most important line: no new tactics
+
+The most instructive sentence in CISA’s assessment is also the least dramatic, “AOFs do not change the tactics, techniques, and procedures (TTPs) cyber threat actors use or the vulnerabilities they target.” While the tactics are the same, they let attackers operate at greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths.
+
+That should reshape how security teams respond. An AI attack agent mostly walks the same paths human attackers have always walked:
+
+an internet-exposed workload nobody remembers deploying
+
+a long-lived access key sitting in an environment variable or a forgotten repository
+
+an identity with far more permission than its job needs
+
+a known, unpatched vulnerability on a machine that can reach sensitive data
+
+Even when agents running on the Cairn framework found a new lock, a zero-day in a medical imaging application, they found it on a system the attacker could already reach.
+
+The difference is that the agent tries all of them, everywhere, at once, and does not get tired. Gaps that were tolerable when exploiting them took a skilled operator days of work become fatal when a tool can chain them in an afternoon.
+
+So the answer is to combine AI and Cloud security, ideally on the same platform. It’s about closing the gaps, faster than an agent can find them.
+
+Posture management is the precondition
+
+You cannot defend an asset you do not know exists, and an attack agent will find it before your next quarterly review does. Strong posture management starts with complete coverage: every account, workload, data store, identity and AI service across every cloud, including the ones nobody owns anymore.
+
+Coverage alone is not enough. Attack agents do not care about individual findings; they care about paths. A medium-severity misconfiguration on an isolated test box is noise. The same misconfiguration on an internet-facing VM that holds a key to a production database is a breach that turns into a major problem. Posture management has to connect those dots:
+
+Exposure: what can an attacker reach from the internet?
+
+Identity: what can each human and non-human identity actually do?
+
+Secrets: where are credentials stored, and what do they unlock?
+
+Vulnerabilities: which flaws sit on assets that are both reachable and close to sensitive data?
+
+Data: where does sensitive data live, and what can reach it?
+
+When those signals are read together, a long list of findings becomes a short list of attack paths. That short list is what an AI attacker is looking for, so it is what defenders need to see first.
+
+That’s the picture we want every security team to have before an attacker’s agent builds it for them.
+
+Machine speed is the requirement
+
+Good posture that is only checked weekly is a snapshot of a cloud that has already changed. New workloads spin up, permissions drift, a developer pastes a key into a config file. If an attacker needs under three hours, a defender who sees that change tomorrow morning has already lost the race.
+
+Moving at machine speed means three things:
+
+See changes as they happen. New assets and new exposures should appear in your inventory continuously.
+
+Prioritize automatically. No human team can triage thousands of findings against a three-hour clock. Risk has to be ranked by context (reachability, privilege, data sensitivity) before a person ever looks at it.
+
+Shorten the path to a fix. Each critical attack path should come with a clear owner and a clear remediation, so the time from detection to closed risk is measured in hours, not sprints.
+
+AI belongs on your side of the race too. The same speed that helps attackers can help your team investigate, explain and fix risk faster. But a defender’s AI is only as good as the complete, contextual picture underneath it.
+
+Runtime is the backstop
+
+Runtime security watches what is actually happening in your environment as it happens: processes running on workloads, network connections, and API calls against your cloud accounts. Posture work cuts down the paths an agent can find, but it never gets them to zero, and a zero-day like the one found with Cairn won’t show up in any scan. When prevention misses, runtime is how you catch the agent at work.
+
+Agents are easy to spot if you’re watching. They pack days of human work into minutes, and it shows up in three places:
+
+Workloads: unexpected processes, shells spawned by web services, connections to unfamiliar hosts.
+
+Cloud control plane: bursts of API calls, rapid permission enumeration, keys used from new locations.
+
+AI workloads: agents calling tools, endpoints or data they have never touched before.
+
+Runtime alerts are best when they come with posture context. Runtime tells you a suspicious process is running on a VM. Posture tells you that VM is internet-facing and two steps from customer data. Together, they tell you to start containment right away.
+
+What to do this week
+
+None of these steps require new tools. They require knowing your estate as well as an attack agent will.
+
+Inventory what is exposed. List every internet-reachable asset across all cloud accounts, and confirm each one has an owner.
+
+Hunt long-lived credentials. Find access keys in code, CI/CD variables, environment variables and third-party integrations. Rotate anything old or unused.
+
+Require MFA wherever a person signs in. Attack agents guess passwords at machine speed, and MFA makes a correct guess worthless on its own. Start with cloud consoles, SSO, VPN and admin access, and use phishing-resistant methods where you can.
+
+Cut standing privilege including third party apps. Look for identities, especially service accounts and AI agents, with admin or wildcard permissions they do not use. Review which third-party apps and integrations have access to your cloud and SaaS accounts and what they can do. Remove any that nobody owns.
+
+Map paths to your crown jewels. For your most sensitive data stores, ask what can reach them and through how many steps.
+
+Patch by reachability, not by score. Fix exploitable vulnerabilities on exposed assets near sensitive data first, whatever their CVSS number.
+
+Alert on runtime and noise. For now, attack agents are loud. Make sure the detections you already have flag bursts of failed logins, rapid permission enumeration and scanner-like traffic. Decide in advance which alerts start containment, because there won’t be time to decide during an incident.
+
+Time your response. Measure how long it takes from a risky change appearing in your cloud to someone knowing about it. Compare that number to three hours.
+
+Where Orca fits into all of this
+
+That checklist is hard to run by hand across hundreds of accounts, and harder to keep current. It’s the work we built the Orca Cloud Security Platform to do continuously.
+
+Coverage that starts working in hours. Orca’s SideScanning technology reads workloads from the cloud provider’s side, so we see every asset, including the forgotten ones, without deploying anything to them. The Orca Sensor and Cloud Detection and Response (CDR) add runtime detection across workloads and cloud logs, and every alert shows the asset’s exposure and its path to sensitive data. Together, they give you both what could happen and what is happening, in one view.
+
+Attack paths, not alert lists. Orca combines exposure, identity, secrets, vulnerability and data context to show which findings chain into a real path to your crown jewels.
+
+Code, cloud and AI in one place. One platform covers the code that builds your cloud, the cloud itself, and the AI services and agents running in it, including the permissions they hold.
+
+AI working for defenders. Orca’s AI Agent Red Pod attacks and validates your infrastructure continuously to identify weak spots. The Blue and Green Pods help your team investigate and remediate risk at the pace these attacks demand.
+
+The time to act is now
+
+For years, cloud security teams have been told attackers are getting faster. CISA’s advisory and the reports on Agentic Offensive Frameworks show the pace has changed. Attack agents are not inventing new ways in. They are finding the ways in that were always there, faster than any manual process can match.
+
+The defenders who win will be the ones who see their whole estate, understand which gaps form real attack paths, and close them before an agent finds them.
+
+Interested in learning more about the Orca Platform? Schedule a personalized 1:1 demo.",first-party,1,full
 1def5ee40107,1def5ee40107,2026-12-15 17:24 UTC,"Policy, Legal & Compliance",,Wired Security,Other/General,Article,Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying,https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/,"The House last voted to keep the program running for three more years in April only because 42 Democrats voted for it, making up for 22 Republicans who voted against it","The US House of Representatives is set to vote Tuesday on a bill that would renew Section 702 of the Foreign Intelligence Surveillance Act (FISA) through September 2027. The program lets federal agents read Americans’ communications without a warrant. The renewal would leave that power with FBI director Kash Patel.
 
 Under Patel, the bureau took away the independence and the leader of the office it had created to audit its surveillance compliance. This year his agents also searched federal databases for material on a New York Times reporter after she wrote about his girlfriend.
@@ -1840,137 +1967,3 @@ Nicholas DiCola, chief AI security and customers officer at Zero Networks, warne
 The timeline for PQC migration from the National Cyber Security Centre (NCSC) urges large organizations to have a migration plan ready by 2028 and to complete migration by 2035.",press,10,full
 7c010c474556,6bfd921baa47,2026-12-03 08:00 UTC,"Policy, Legal & Compliance",Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,Booz Allen Soars 12% as SAIC Raises Guidance and NSA Urges Post-Quantum Encryption Push,https://news.google.com/rss/articles/CBMisgFBVV95cUxQSGtQSzBJOHR5X3VZTnVGSDFPdGZqMHJmSk9nVklfeUNrZk1USWdPU1Q4WFZ6NmJMRUk0eU9MMUdGQkNDUlBpanJsRjZhcDRMbzBsTEJ3Y2JoRDlyRXYzVXpJTDRRMmZXVWRlQVdvTW11WEhlTl9obTBxa1dBRnMxRUt3UVNKYzJwZEZNUFZOV0FKZkQxOWpnYkhhWHo0VlBCSWZWdE1EelEzRE5pYU11TlRR?oc=5,,,aggregator,0,none
 c49e1e652aad,7dbf4c61b442,2026-12-03 08:00 UTC,"Policy, Legal & Compliance",Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,Booz Allen Hamilton (NYSE:BAH) Jumps 12% as NSA Urges Swift Move to Post-Quantum Cryptography,https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0c4TXhVbDBFNjBNT1Exd21PY0NIclVTcm9YZWNnSlR4TXdqR0tNU3NuZU52WEN1UllzX3V3eld2OGlLVURDQjZsbm1CUU5XN0REMkhycXM2b2wxRy12RExOSS0wMTd3Z18wT2w5ZjQzaGExYlcwaGVzUk9WQmNqYkVFV3dwSDl4NE9UYUVBNEh6TFZ3d3lGTDN3OUJuX04zZ2haak5WVWlvUXdGa0FpNGhHYm4taWUwdkJlbzVSU0tJM2s?oc=5,,,aggregator,10,none
-656fad5b7ea2,656fad5b7ea2,2026-12-03 08:00 UTC,"Policy, Legal & Compliance",Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,Changes in the White House and throughout the sector: November in the tech C-suite,https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG4ydVU0R3JPTk9BOFNPd3JLVmtGa0JiVTZjOEVIUzRaVVRRS3JrVmNMRGNWZDYzTXBMWlpvdTQzd3gyQUl3XzRPVjVHQS1nNDlTTS1Tb1IzZTk4cnhoaFFRRW02NGxjYkVUVXNFeTRGakhTbGwtNTZUZi1pNVlBZi1JYUk3aF9vVE0tQVNEUDRLZVE2MURHRWFLVFQ4Mmk4Y2ZPcFl5cDRxTmlqeTVxclR3?oc=5,,,aggregator,0,none
-430ee737375d,430ee737375d,2026-12-03 00:21 UTC,"Policy, Legal & Compliance",,Silverfort Blog,Identity Security Posture Management; Vulnerability Management,Article,ARTEX is being used by attackers: What the FBI alert means for your Identity Security,https://www.silverfort.com/blog/artex-is-being-used-by-attackers-what-the-fbi-alert-means-for-your-identity-security/,"Identity is an attacker’s golden ticket (pun intended), here’s why Typically, an established security stack includes vulnerability management with a patching cadence, AppSec, a...","On November 13, the FBI issued a FLASH alert on ARTEX, an open-source, AI-driven penetration testing framework that attackers have turned into an intrusion engine. And this week, they launched Countershift, a campaign to raise awareness and guide people on what to do to stop AI attacks—which includes a ton on identity security, but more on that later. The biggest takeaway from the alert: in some cases, attackers went from picking a target to privileged access in under three hours.
-
-We’ve heard anecdotally throughout our network that many people are being attacked by ARTEX, even smaller companies that are typically less likely to be targeted. And the FBI says in one campaign, attackers abused a ConnectWise supply chain compromise to try their luck against more than 2,250 downstream Microsoft 365 tenants. Microsoft says they’ve also stolen AI model keys and fed them right back into the framework to hunt for more keys.
-
-All of this makes ARTEX incredibly noisy, throwing off a lot of traffic that can set off alerts, which makes it hard to tell what matters. And the tool moves so fast that by the time a human looks at the alert, the attacker may already own the domain. Detection tells you the attacker is in. It doesn’t stop them from going deeper.
-
-So the question isn’t whether you can spot an attacker using ARTEX. It’s how fast you can stop one.
-
-Identity is an attacker’s golden ticket (pun intended), here’s why
-
-Typically, an established security stack includes vulnerability management with a patching cadence, AppSec, a firewall, endpoint protection, data security, a SOC to process threat intel, and more. It’s the minimum for a viable security program, yet historically Identity Security hasn’t been on that list. Not because it doesn’t matter, but because identity has mostly been treated as a business enabler.
-
-IT provisions access so people can do their jobs, and the original intent behind an identity program is to connect people to systems, and systems to systems, not a security control. Attackers know this, and they exploit it. Once they have legitimate credentials, they can navigate throughout an organization without triggering any alerts.
-
-We’ve said it before (and we’ll say it again): most of these attacks move through identity. It’s the easiest path to their success. ARTEX and tools like it go after Active Directory (AD) misconfigurations, sloppy account hygiene, tokens, API keys, and any number of identity gaps. Attackers don’t need a zero-day when an orphaned service account with excessive privilege will work just fine. AI just finds that account faster than any human. Securing identity should be treated like any other part of your infrastructure, but it isn’t. With AI attacks, that has to change.
-
-AI attacks are forcing us to rethink identity: how do we turn identity from a security liability into a security asset?
-
-Why you can’t see the identity problem in front of you
-
-Most organizations have an incomplete view of their identity risk, even when they go looking. Let’s take Active Directory, for example, since ~90% of enterprises worldwide use it. AD tells you what’s configured, but it doesn’t tell you what’s happening. It was never built to track it as it happens.
-
-So you’re left guessing. Most orgs have had multiple generations of AD admins, and each one inherited it from the last. By definition, no one owns it. Who has access to what? Which accounts are stale? Which service accounts are safe to touch? Is this a legitimate authentication request, or not?
-
-The authentication data is fragmented and logons are scattered across domain controllers, and nothing stitches it into one story per identity. Query Active Directory and you’ll see who’s in the privileged groups. To find the rest, you have to dig into the rights users were assigned directly in Group Policy. Multiply that across every domain, every legacy system, and every service account created by a developer who left two roles ago. You get a category of risk that’s structurally invisible to the tools most companies already run. Visibility into what you’ve got is priority number one, but most tools can’t give it to you. Silverfort can (shocking, we know).
-
-Active Directory Security Readiness Assessment
-
-Take the free, 4-minute assessment to find out where attackers see opportunity.
-
-Get started
-
-Beyond AD, NHIs across the board are hard to track: API keys, machine identities, tokens, secrets, and more. Ownership is unclear and it’s anyone’s bag on who’s watching them. And when one shows up somewhere it shouldn’t, the honest answer is usually that something got messed up along the way and nobody caught it.
-
-Why faster patching and detection won’t cut it in the AI era
-
-Patching isn’t going away. It will keep mattering, and faster patching is a good thing. But it’s a treadmill: find a vuln, patch a vuln, find a vuln, patch a vuln. AI speeds up the finding, and your team can only run so fast, and faster patching can be the culprit for outages because not enough regression testing.
-
-And, it gets harder the older your environment is. With legacy systems, you never know what the ripple effect of patching will be. Last month, the NSA’s classified internal network went down after the agency applied a patch for major vulnerabilities. The Director of National Intelligence said the patching left some systems unable to come back up.
-
-These threats move so fast that detection is too slow. They just need to move on to the next system before anyone responds. Under three hours from target to privileged access leaves very little room for an analyst to triage, escalate, and act.
-
-That’s why security controls have to shift to runtime and real time. You may not beat the model, but you can make it work a lot harder by blocking lateral movement and privilege escalation as they happen.
-
-How Silverfort can be your Identity Security control, and stop ARTEX from moving deeper
-
-ARTEX mostly gets as far as the stolen credentials let it. Every hop to a new system, every privilege jump, every move toward your crown jewels requires authentication. Silverfort can put a control in the path each jump.
-
-Identity Security controls such as JIT access stop AI attack tools like ARTEX from being able to succeed
-
-Identity firewall: A decision on every login
-
-Silverfort’s Authentication Firewall sits in the path of authentication across your environment. On-prem, cloud, and hybrid. That includes the legacy systems and protocols that were never built for modern controls. Every access request gets evaluated in real time: who is asking, from where, to what, and how risky it looks. Then the firewall makes a call. Allow it, block it, or challenge it.
-
-That matters here because ARTEX leans on valid credentials to move laterally and escalate. A stolen or guessed credential gets an attacker in the door. The authentication firewall decides whether it gets them any further.
-
-Virtual fencing for service accounts
-
-Attackers love service accounts. AI enabled agents find them fast. They’re often over-privileged, rarely monitored, and they can’t do MFA, so they’ve been the soft spot in most identity programs.
-
-Silverfort learns how each service account normally behaves: which systems it talks to, from which machines, over which protocols. Then it builds a virtual fence around that behavior. Inside the fence, business runs as usual. Step outside it, and the request is blocked. A hijacked service account stops being a master key and becomes a dead end. You get the protection without touching the application or breaking the process it supports.
-
-Just-in-time (JIT) access: Zero standing privilege until required
-
-AI attacks like ARTEX go straight for standing admin rights. With JIT, those rights are off by default, so a stolen admin credential is worth far less. With Silverfort’s Privileged Access Security, an attacker has to ask for access in the moment, and that request can be verified, challenged, or denied.
-
-Step-up authentication as the last layer of defense
-
-When an account tries to do something sensitive, such as reaching a domain controller, touching a crown jewel system, or acting out of character, Silverfort can require step-up authentication in that moment.
-
-A real admin clears it in seconds. An automated agent holding a stolen credential doesn’t have the second factor. The attack chain breaks right at the point where it would have escalated.
-
-And it works across human accounts and, through the controls above, the non-human ones that can’t do MFA on their own. It’s a preventative control that doesn’t depend on someone seeing an alert in time.
-
-How all four Identity Security capabilities come together
-
-Using ARTEX as an example:
-
-ARTEX lands with a valid credential. The authentication firewall evaluates the next request and challenges or blocks anything out of pattern.
-
-ARTEX goes after a service account. The virtual fence blocks every move outside its normal behavior.
-
-ARTEX goes after a human account with admin rights. JIT will prevent its use because its disabled by default.
-
-ARTEX tries to reach privileged systems. Step-up authentication stops it cold, because a machine can’t pass it.
-
-AI attackers like a weaponized version of ARTEX try to abuse identities to infiltrate an environment, but inline Identity Security controls stop the attack at runtime
-
-Detection still matters. But prevention at the identity layer is what decides whether this is a noisy alert or a full-blown breach.
-
-RESEARCH BLOG
-
-Understand the ARTEX AI attack framework: Digging into the source code
-
-Read now
-
-Six things to do now to shore up identity against AI attacks
-
-If you don’t have Silverfort (yet), there’s a few things you can do right now to shore up your defenses.
-
-1. Treat identity as your biggest attack surface, because it is. Attackers take the path of least resistance. Map how one could move through your organization. Identify your crown jewels and the access paths that lead to them. Figure out how NHIs connect to human users, or use human credentials, and lock those down. Limit the number of admins who can reach your crown jewels.
-
-2. Understand every asset and identity, human and non-human. Companies with a good picture of their assets and identities fare better in an incident. That’s what Chris Linklater of Mandiant said on a recent Identity Decoded podcast. You can’t protect what you can’t see, and you can’t see it by querying the domain alone. Start with what you have: run AD visibility and Group Policy tools to get the full picture, then act. Communicate and coordinate disablement to get to least privilege.
-
-3. Enforce inline access controls. Look for a solution (ahem, Silverfort) that lets you control access across every identity type: human, non-human, service account, AI agent. Seek out JIT access for privileged accounts, step-up authentication, and virtual fencing of service accounts. Use conditional access and step-up to harden the path to your sensitive assets.
-
-4. Invest in identity segmentation. Pair network segmentation with identity segmentation. More often than not, identity is what lets an attacker cross the boundary. Together, they give you a stronger defense in depth strategy. Put an identity block between two data centers, for example. And protect your domain controller. Plenty of teams are scared to lock down their DC because it might break access. But once your DC is pwned, everything is owned. Take the time to put controls on it while keeping access flowing.
-
-5. Run an AI-powered red team against yourself. Why wait for an AI-powered attack? Use a frontier model to find your weak spots. Prompt it to run an engagement against you and see where a real attacker would go. Take the results and work backwards to harden your systems.
-
-6. Create some identity decoys. Design a service account honeypot: a decoy that looks like a real service account, complete with a believable name, a registered SPN, and a lived-in description, but has no privileges and no legitimate use. Because nothing real should ever request its Kerberos ticket or try to log in with it, any activity (like a Kerberoasting attempt) is a near-zero-false-positive signal that someone is already inside. It tells you an attacker is poking around, but it can’t show you which real accounts are exposed or stop the next authentication, which is why it works best alongside visibility and enforcement at the identity layer.
-
-The uncomfortable truth: Identity Security isn’t optional anymore
-
-Identity is the attack plane of choice for hackers, human and AI. Frontier models can now do in minutes what used to take a skilled attacker days: find the misconfigured account, the excess privilege, the odd token, the stale credential nobody remembered to revoke.
-
-ARTEX is the proof that this isn’t theoretical. It’s open source, it keeps spreading through forks and copies, and it’s cheap to run. Safeguards on one model don’t slow down attackers using another.
-
-The fundamentals don’t change. Get visibility. Assign ownership. Secure administrative access. Tier your protection. Clean up the account mess. And put controls at the identity layer that stop an attacker in the moment, not after the alert.
-
-AI ATTACK LAB
-
-Don't just read about AI attacks. See how they really work.
-
-Watch an AI attacker find and pursue multiple paths at once
-
-See identity weaknesses chain into environment compromise
-
-Witness inline, runtime controls end the attack
-
-Enter the AI Attack Lab
-
-The post ARTEX is being used by attackers: What the FBI alert means for your Identity Security appeared first on Silverfort.",first-party,1,full

@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2027-01-02 05:16 PHT
-33 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-02 10:39 PHT
+35 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (33)
+## Business & Industry News (35)
 ### [Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data; Settlement Requires Security Improvements](https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/)
 2026-12-29 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -407,6 +407,10 @@ Evidence: first-party · single source · excerpt only
 
 Falcon extends industry-leading protection to autonomous AI agents directly within Perplexity Computer’s execution environments; Perplexity Computer is now available through the CrowdStrike Marketplace AUSTIN, Texas --(BUSINESS WIRE)--Dec. 16, 2026-- CrowdStrike (NASDAQ: CRWD) today announced it is
 
+### [Accenture Makes a $667 Million Cybersecurity Move in Japan — Now All Eyes Are on Earnings](https://news.google.com/rss/articles/CBMiygFBVV95cUxPbm1YcEd5dWtXWXg3NDlfbUlwNDE4TU12aTZlRERXQnNQQThoaEp3UEExcGlWLXlhZFNSbFJseDJxX0x4NW5zTW5MZVo2MHpNSndPZDhySFBGYVNBZTRkWWVZcFloUTdOdU5mRDNWUWFxR3BYNFdnV1dIUjl5RVY3Tl9VVG90RHRzNTcyblVjQ0kwSVJDc1QxYVVnTEN2OFJON0FDWjFLUjZ3T2VzR0J6cFZ3bjc5RUc5NS02bkh1d0M4LWM1RlJEU21R?oc=5)
+2026-12-16 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
 ### [Bitsight Appoints Beth Cartier as Chief Information Security Officer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdG5wRElDWGxpQWtiX001bTN2ZktJRjZLNnZJZTREZHFzRm8xYU5qV3N6LTZ2c2tub291d3U1aTFkWlpoZGtaX2RiQ2djSWw5MklrdV9ENVhhdlR2WVhlSkRrT2ZQZG1WRmVkYUZuNDY2eXBUeHB3T1NQd1hzaUlwenR6X29pZE8zRTBkQm1PQjJJMXZWZW1yZnpIS2EtN3dQN1g1MUxxR2pkYjg?oc=5)
 2026-12-15 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
@@ -551,11 +555,11 @@ Evidence: aggregator · aggregator only · no text
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [NCC Group plc 2026 Q4 - Results - Earnings Call Presentation (NCCGF) 2026-12-10](https://news.google.com/rss/articles/CBMingFBVV95cUxQYkN5SWxLa0hKV0FVSXJBNnduRzZydUgxRGdiWTlHYm5jbXVoak90b3hhR2xwWU9SMFhwLURJbnNISGFmM3FPWEQyM1V2M0tOWExTNkhTeDFTM2RueE5adDZReVpJR0t2d3pGR3k2dl9yNjU4ZXlEZlNUSnNlTjM3U3FocU03S1kxSGRjME91U0laRlU4SzEtSWtiMWlUUQ?oc=5)
+### [NCC Group shares slump as revenue falls and dividend set to decline](https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2lHZHl2a29VS3VCREJpZ0RTcEljVkQ5R2NEY2dkc0JlMy11RzdFVzcxSnEtM3dYVjFEZTcxczJ1WWFZTXFRUnlmaUdNeXZITXpJd3h3dFBTaUMxcVBKWFNNUWJuWHBreWhaT1FPVjJxQTdzM182WV9NR2dINGw0NkZYTk9QcmZMc1YtOExTbjlRN3ZBUzcwYllfanByYjhPRGJzbzdUTFhTcHduQUdZQ3J2alJwUzFHdVB1Zg?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [NCC Group shares slump as revenue falls and dividend set to decline](https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2lHZHl2a29VS3VCREJpZ0RTcEljVkQ5R2NEY2dkc0JlMy11RzdFVzcxSnEtM3dYVjFEZTcxczJ1WWFZTXFRUnlmaUdNeXZITXpJd3h3dFBTaUMxcVBKWFNNUWJuWHBreWhaT1FPVjJxQTdzM182WV9NR2dINGw0NkZYTk9QcmZMc1YtOExTbjlRN3ZBUzcwYllfanByYjhPRGJzbzdUTFhTcHduQUdZQ3J2alJwUzFHdVB1Zg?oc=5)
+### [NCC Group plc 2026 Q4 - Results - Earnings Call Presentation (NCCGF) 2026-12-10](https://news.google.com/rss/articles/CBMingFBVV95cUxQYkN5SWxLa0hKV0FVSXJBNnduRzZydUgxRGdiWTlHYm5jbXVoak90b3hhR2xwWU9SMFhwLURJbnNISGFmM3FPWEQyM1V2M0tOWExTNkhTeDFTM2RueE5adDZReVpJR0t2d3pGR3k2dl9yNjU4ZXlEZlNUSnNlTjM3U3FocU03S1kxSGRjME91U0laRlU4SzEtSWtiMWlUUQ?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
@@ -563,7 +567,7 @@ Evidence: aggregator · aggregator only · no text
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [NCC Group PLC (NZB.SG) H2 FY2026 earnings call transcript](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTWpIOHFnNWxSVzE0MHo4NmdmQldFenZDb3k5VldGc3F4MEVHcW1QeTQzRFBkeDNCNzFyTVlQMDNUTHR2dWZsRW1EbnhxNkM5eGNIbnN2d25EWFVRWWl5d3pTZWZwMWVYb3lDQzZuYzhBRlRiUTkya3R3cGg2RFhiQ1lBSktwek5tOGlkWGZJLXVfdw?oc=5)
+### [Earnings call transcript: NCC Group posts FY 2026 turnaround as shares sink 18.8%](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYVhSWEVscFBLTzJPSXVSMjhzVFBIbm01M21lbTdtUHlNcVB5ZXFWQUVla1c2VGF4R1I3VjVINk9sOFlKWVlGcWo0Y2cySGxRR1RVWFc1Z2lnT2hGX01MSTVZOUU3aUE2TXR6SzFYWnlVUzNHSVN3Q1MtM1dvOVN2QWVqVGhteTU4TzVRWHVJZnd1NkFMWE9kVnY1SUFSanVhNDRaUWJjME5qOGY3UEZRYnRpQ21wWS1TZ18wbWl1d0V0dThfakE0Z2N2Yzh5R3R0Q3BtMVdn?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
@@ -629,6 +633,10 @@ Read More HERE.
 
 ### [PwC partners with agentic cybersecurity provider Armadin](https://news.google.com/rss/articles/CBMingFBVV95cUxOTHlGaFFzZmIzQ3dSbjdoZkNYZUFVT1RzVnNxeVozbjlTMnU4UVA0ZEZDdzNxWDRyMC14dXhUaTVqUGxlZFJhejFrV1FSMmpFNjhRcVlxT3NLb3BqYXQ2TGdjRXJnV21qMl9aNWRuVlpqRmF4ZVY1X1NQVE5nMGNkNWVfV3BnREt6R0VteDcxZ056Z1E5X3E0R1cydFI2Zw?oc=5)
 2026-12-04 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [PwC appoints Zia Paton as Workforce Transformation leader for South East Asia](https://news.google.com/rss/articles/CBMitwFBVV95cUxPQjd1SW54YmNXSTY5NXN5TTNKXzZkaHJpWmxXbGItdkdDMmlzNmRNdGNRRU83V1IxU0dYQ3RKakRROTg5QjJqYnl3MEppY25SLTZxUTZadmVoRmUyemdPSGMxVkRTaks4amFxZmFFa3pDWkVrX1J5aW1Dc3N5UFhZR3gxelNuLVZQa1BRN1VPLWNJQ1BFTUFLLTczSHF4NHJhZHZld3NpU2hpQ1c0aUV1RVBiYUdESVHSAbwBQVVfeXFMUGFSYzZ6MU9kU080cnV4bkE5TEdkcVBGcUpjY3lVNXY0MGplbDhuaGJkbXZlTElkdzhLU00tTFBtWkxkMThrWmJEWHpuU2w4LXU5TG0yazcyM1J0TlVrcVMydzRfWllSVzdoLW1Sek12eThhc3VaVU1ad3VlemItYl80dkQ3OURfbGJRekxyTWE3MkUyalBCNlY5UVVaNnBPWEhpTHVIN2RqX08zUjE0WjJGR2V6anZwekpUUDk?oc=5)
+2026-12-04 · Google News: PwC · Zscaler
 Evidence: aggregator · aggregator only · no text
 
 ### [Tech Giants Back Push To ‘Accelerate’ Post-Quantum Encryption Shift: ‘This Is Coming’](https://www.guidepointsecurity.com/newsroom/tech-giants-back-push-to-accelerate-post-quantum-encryption-shift-this-is-coming/)

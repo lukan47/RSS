@@ -1,0 +1,817 @@
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+616cfe570e91,2d751821f20d,2026-12-29 22:35 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Server & Workload Protection,Article,CVE-2026-149118: Critical Unauthenticated RCE in Apache ActiveMQ via WebSocket Connector,https://orca.security/resources/blog/cve-2026-149118-critical-unauthenticated-rce-in-apache-activemq-via-websocket-connector/,"A critical vulnerability (CVE-2026-149118) was disclosed affecting Apache ActiveMQ Classic, allowing attackers to achieve unauthenticated remote code execution via the WebSocket...","A critical vulnerability (CVE-2026-149118) was disclosed affecting Apache ActiveMQ Classic, allowing attackers to achieve unauthenticated remote code execution via the WebSocket transport connector. Due to the potential for full broker compromise without any credentials, immediate patching is required.
+
+CVE-2026-149118 at a glance
+
+Affected product: Apache ActiveMQ Classic
+
+Affected versions: 5.14.0 through 5.19.12 and 6.0.0 through 6.4.0
+
+Fixed versions: 5.19.13 and 6.4.1
+
+Severity: Critical
+
+Vulnerability type: Unauthenticated remote code execution (CWE-470)
+
+Exploitable when: A WS (ws://) or WSS (wss://) transport connector is enabled and network-reachable
+
+Exploitation in the wild: None reported as of December 28, 2026
+
+How does the ActiveMQ WebSocket vulnerability work?
+
+The issue originates from the WebSocket subprotocol negotiation logic in the broker’s WSServlet component, where improper handling of the Sec-WebSocket-Protocol header leads to externally controlled class/code selection (CWE-470). When the header value does not match recognized protocols like MQTT or STOMP, the broker treats it as a transport URI.
+
+By sending a specially crafted WebSocket handshake containing a vm:// URI with a brokerConfig parameter, attackers can force the broker to:
+
+Load attacker-controlled configuration from a remote properties file.
+
+Start a nested broker under the attacker’s settings.
+
+Execute arbitrary code with the broker process’s privileges.
+
+No authentication is required to exploit this issue, as the malicious input is processed before any authentication or authorization checks take place.
+
+Which Apache ActiveMQ versions are affected by CVE-2026-149118?
+
+CVE-2026-149118 affects versions 5.14.0 through 5.19.12 and 6.0.0 through 6.4.0 of the following components:
+
+Apache ActiveMQ Classic core distribution
+
+activemq-http
+
+activemq-osgi
+
+These components are widely used in enterprise messaging architectures across cloud workloads, microservices deployments, and hybrid environments.
+
+Is the ActiveMQ WebSocket connector enabled by default?
+
+The vulnerability is exploitable when a WS (ws://) or WSS (wss://) transport connector is enabled and network-reachable. While WebSocket transport is disabled in the standard default configuration, versions in the 5.19.x and 6.2.x ranges shipped with the connector enabled on port 61614 by default, and administrators who carried older configuration files through upgrades may still have it active.
+
+Is CVE-2026-149118 being exploited in the wild?
+
+At the time of writing, no public proof-of-concept code has been released, and no in-the-wild exploitation has been reported. The CVE is not listed in CISA‘s Known Exploited Vulnerabilities catalog as of December 28, 2026. Regardless, the severity and ease of exploitation make this vulnerability high risk, especially in internet-facing deployments where the WebSocket port is exposed.
+
+What is the impact of CVE-2026-149118?
+
+Successful exploitation could allow attackers to execute arbitrary code on the broker host, pivot laterally within the network, and potentially exfiltrate sensitive message data or compromise downstream systems, leading to service disruption, data exposure, or full infrastructure compromise.
+
+How to fix CVE-2026-149118 in Apache ActiveMQ
+
+Users should upgrade to Apache ActiveMQ Classic 5.19.13 or 6.4.1 immediately.
+
+What to do if you can’t upgrade ActiveMQ right away
+
+Disable the connectors: Disable WS and WSS transport connectors in the broker configuration (activemq.xml).
+
+Restrict access if you need WebSocket: If WebSocket connectors are operationally required, restrict network access to trusted clients only through firewall rules and network segmentation. This reduces exposure but is not a complete fix.
+
+How to check for exposed ActiveMQ WebSocket connectors
+
+Audit broker configurations: Organizations should also audit their broker configurations for enabled WebSocket connectors, especially on systems upgraded from versions that may have carried forward older defaults.
+
+Rebuild container images: Container-based deployments should rebuild images once a fixed official ActiveMQ Docker image is available.
+
+How can Orca help with CVE-2026-149118?
+
+Orca enables customers to quickly identify assets running vulnerable versions of Apache ActiveMQ, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the vulnerabilities that pose real risk rather than relying on CVSS alone.
+
+Orca’s platform highlights affected assets directly in the newItem view, helping security teams focus on the most critical remediation paths first.",first-party,2,full
+e7f676078caa,8b21538c5001,2026-12-18 23:35 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management,Article,Critical Node.js 26 JSON.parse vulnerability (CVE-2026-143945) enables unauthenticated remote code execution,https://orca.security/resources/blog/critical-node-js-26-json-parse-vulnerability-cve-2026-143945-enables-unauthenticated-remote-code-execution/,"1 released with the backported fix December 17, 2026: Critical security advisory published Is CVE-2026-143945 being exploited in the wild","A critical vulnerability (CVE-2026-143945, CVSS 9.8) was disclosed affecting Node.js 26.x, allowing attackers to achieve remote code execution or crash processes via specially crafted JSON input. Due to the widespread use of Node.js in web services, serverless functions, and containerized workloads, immediate patching is required. The fix is in Node.js 26.15.1.
+
+CVE-2026-143945 at a glance
+
+CVE: CVE-2026-143945
+
+Severity: Critical, CVSS score 9.8
+
+Weakness: Use-after-free (CWE-416) in V8’s iterative JSON parser (V8 14.6)
+
+Affected: Node.js 26.x through 26.15.0, and Node.js 27 alpha through 27.0.0-alpha.0.3.0
+
+Not affected: Node.js 20, 22 and 24
+
+Fixed in: Node.js 26.15.1 and 27.0.0-alpha.0.4.0
+
+Authentication required: None
+
+Exploitation status: Proof-of-concept reproduced by the Node.js project under controlled conditions; no evidence of in-the-wild exploitation; not in the CISA KEV catalog
+
+Security advisory published: December 17, 2026
+
+What causes the Node.js JSON.parse vulnerability?
+
+The issue originates from V8’s iterative JSON parser (V8 14.6), bundled with Node.js 26. When JSON.parse() processes deeply nested, malformed JSON documents (roughly 10,000 levels of nesting, approximately 10 KB of input), the parser’s error-handling paths exit without properly cleaning up internal state. Specifically, handle scopes in ParseJsonValue() are unwound in the wrong order, causing a use-after-free condition (CWE-416).
+
+The call still throws a SyntaxError and the process continues running, but the underlying memory is now corrupted. Wrapping JSON.parse() in try/catch does not prevent the damage, and standard framework JSON body parsers do not block the malformed payload either.
+
+How attackers can exploit CVE-2026-143945
+
+By sending a crafted JSON payload to any endpoint that parses JSON, attackers can corrupt process memory, potentially achieving remote code execution. No authentication is required to exploit this issue.
+
+The Node.js project confirmed that a privately reported exploit successfully achieved code execution against an official 26.15.0 binary running a minimal HTTP application. The exploit required an endpoint that echoes parsed data, the exact target binary, and a direct connection without a reverse proxy. However, denial-of-service through process crashes remains achievable more broadly, including behind reverse proxies, and the project cautions that other exploitation paths may exist.
+
+The malformed payload is approximately 10 KB in size, well below the default body-size limits of common Node.js frameworks, making it trivially easy to deliver to any JSON-accepting endpoint.
+
+Which Node.js versions are affected?
+
+The following components are affected:
+
+Node.js 26.x: all versions through 26.15.0 (the current LTS line)
+
+Node.js 27 alpha: through 27.0.0-alpha.0.3.0
+
+Node.js 22 (V8 12.4), Node.js 24 (V8 13.6), and Node.js 20 (V8 11.3) are confirmed unaffected, as the vulnerable code path was introduced in V8 14.6.
+
+Any application, service, serverless function, or container running an affected Node.js version that processes JSON input is potentially vulnerable. This includes services using Express, Fastify, Koa, Hapi, or any other framework with built-in JSON body parsing. The vulnerability is particularly dangerous in internet-facing deployments where untrusted JSON input is accepted before authentication.
+
+How to fix CVE-2026-143945
+
+There is no workaround: try/catch does not help, proxy configurations reduce but do not eliminate risk, and no depth-checking workaround has been endorsed by the project. Upgrading is the only fix.
+
+Upgrade: Move to Node.js 26.15.1 immediately. Alpha users should update to 27.0.0-alpha.0.4.0.
+
+Restart every Node.js process: This includes long-running services, background workers, and CI runners.
+
+Rebuild containers: Containers built on older base images (e.g., Dockerfiles pinned to node:26.15.0 or earlier) must be rebuilt.
+
+Prioritize exposed services: Upgrade internet-facing HTTP services that parse JSON before authentication first.
+
+Disclosure timeline
+
+October 1, 2026: Upstream V8 fix committed
+
+November 6, 2026: Originally reported as a correctness bug, after a developer noticed that following a failed JSON.parse() on deeply nested input, subsequent string operations returned incorrect results and the process aborted
+
+December 12, 2026: Node.js 26.15.1 released with the backported fix
+
+December 17, 2026: Critical security advisory published
+
+Is CVE-2026-143945 being exploited in the wild?
+
+At the time of writing, while a proof-of-concept exploit has been reproduced by the Node.js project under controlled conditions, there is no evidence of in-the-wild exploitation, and CVE-2026-143945 is not listed in the CISA KEV catalog. Regardless, the critical severity (CVSS 9.8), the small payload size, the lack of authentication requirements, and the ubiquity of Node.js in cloud infrastructure make this vulnerability high risk, especially in internet-facing deployments.
+
+Successful exploitation could allow attackers to execute arbitrary code on the server, crash Node.js processes to cause service disruption, and potentially pivot within the environment, leading to data exposure or full infrastructure compromise.
+
+How can Orca help?
+
+Orca enables customers to quickly identify assets running vulnerable Node.js 26.x versions across cloud workloads, containers, and serverless functions. Security teams can understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the vulnerability view, helping teams focus on the most critical remediation paths first.",first-party,5,full
+ef961a454bdd,ef961a454bdd,2026-12-18 13:00 UTC,"Attacks, Breaches & Threat Intel",Orca Security,Orca Security Blog,Mobile Security,Article,How an attacker finds your organization’s vibe-coded apps before you do,https://orca.security/resources/blog/how-an-attacker-finds-your-organizations-vibe-coded-apps-before-you-do/,"An application discovered without its data store tells you almost nothing about your exposure, because the database is the thing an attacker is actually after","Executive Summary: How attackers find vibe-coded apps through public certificate logs
+
+Vibe-coded apps are applications built by describing what you want to an AI app builder rather than writing code. These apps now ship from teams that have never filed a security review. For security teams, imagine someone in your organization built an application with an AI app builder and put it on one of your domains. You have no record of it. An attacker does not need one either, because the internet publishes the hostname for them.
+
+Every publicly trusted certificate is written to Certificate Transparency logs, by design, within seconds of being issued. That includes the certificate for the app your marketing team generated, for example. From there, working out which of those hostnames are AI-built applications is cheap enough that the Orca Research Pod built it and ran it continuously across four platforms.
+
+The uncomfortable part is the asymmetry vibe coding creates:
+
+You need your whole inventory. An incomplete list of AI-built apps in your estate is a list that misses the one that matters.
+
+An attacker needs one. Incomplete coverage costs them nothing, because they are not doing inventory. They are shopping.
+
+Every limitation we hit in this research, and there are several real ones, hurts the defender and leaves the attacker unaffected. That is the finding, and it is the honest argument for looking from inside your own estate rather than from outside it.
+
+To be clear about what we are claiming: we built the capability and measured it. We are not saying we observed anyone doing this. We are saying it costs almost nothing to build, so the absence of evidence should not be much comfort.
+
+How attackers build a target list from certificate transparency logs
+
+Step 1: Watch Certificate Transparency Logs
+
+Every certificate issued by a public CA is logged and the logs are streamable. You do not scan for these applications. You wait, and the hostnames arrive as they are created. A new app on a custom domain announces itself the moment its certificate is issued.
+
+Step 2: Filter hostnames with a cheap DNS gate
+
+CT emits an enormous volume of hostnames, and probing every one of them means a TLS handshake and a full page fetch each. That does not scale. So before spending anything, ask a much cheaper question: could this host even be one of these platforms? Each of these platforms serves custom domains from identifiable address space, or behind identifiable CNAME targets, so the question is answerable with a single UDP packet.
+
+That gate is the entire trick. It turns an unaffordable problem into an affordable one, and it is available to anyone with a small server and a local resolver.
+
+Step 3: fingerprint the AI app builder from the served page
+
+Whatever survives the gate gets fetched, and the page itself says who built it. A generator meta tag. A badge script, in one case carrying a per-project identifier as a parameter. A default social-preview image nobody replaced. An og:url still pointing at the builder’s own domain because it was never repointed at the custom domain.
+
+None of that is a vulnerability. It is all public information, served to anyone who asks for the page.
+
+From hostname to database: why the Supabase key in the browser matters
+
+A list of hostnames is not worth much on its own. What makes it worth building is that the next step is usually free.
+
+These applications ship their database credentials to the browser, and that is not a mistake. Supabase’s model is explicit about it: the publishable key, formerly the anon key, identifies the project and is meant to be public. It is safe on its own, because row-level security policies inside Postgres are what actually decide who may read which rows. So the frontend bundle of a generated app legitimately contains the project reference and a working key.
+
+Which means discovery does not end at a hostname. Fetch the page, read the bundle, and you have the address of the database and a credential to knock with. We proved that chain end to end against an application we built ourselves on one of these platforms, starting from nothing but its public URL.
+
+Whether the knock is answered is entirely down to configuration.
+
+Where row-level security is properly configured, the key is exactly as harmless as the documentation says. Where it is not, the same request returns rows. Part 4 of this series will measure what these generators actually produce, and close to half of the generated backend functions we surveyed hold an administrative service_role key with no authorization logic in them at all. That key bypasses row-level security entirely.
+
+There is also an escalation path that needs no vulnerability of any kind. Most of the platform-native databases we sampled had open signup with email auto-confirm enabled. An attacker holding the public key registers an account, has it confirmed automatically, and comes back holding the authenticated role rather than the anonymous one. Policies written to keep strangers out routinely grant everything to any logged-in user, because that is the role the app’s own customers hold.
+
+Why write access to an app’s database is worse than read access
+
+Read access gets the attention, because a data breach is easy to picture. Write access is worse and comes from the same misconfiguration, since a policy set is a per-operation thing and insert or update is frequently left open even where select was considered.
+
+Once an attacker can write rows, they are no longer reading your data. They are supplying it.
+
+Any table whose contents the application renders becomes a stored cross-site scripting sink. Write a row containing script, and the app serves it to every user who opens that view, including an administrator. At that point the exposure is not a database read, it is script execution in an authenticated session inside your own application, and the reach is whatever that session can do.
+
+The same primitive covers a lot of ground beyond that. Content on a public page can be defaced. Payment or contact details rendered from a table can be replaced with the attacker’s. Where the application has an AI feature reading from those tables, and on these platforms it very often does, written rows become prompt injection into the app’s own model calls.
+
+None of this requires a platform defect. It is one misconfigured policy set, reached with a key the application published itself.
+
+Research scope: what we tested and what we did not
+
+Everything above was proven against applications we built and own. We also identified live third-party applications carrying this pattern from public source and metadata alone, one of them handling patient data, and we sent no request to any of their databases. Their existence is the point: the chain from a certificate log entry to someone else’s data is short, cheap, and requires no privileged position anywhere.
+
+Separating ‘built by’ from ‘hosted on’ in AI app discovery
+
+Here is where this kind of research usually goes wrong, and the correction is worth more than the method.
+
+There are two entirely separate claims you can make about a hostname:
+
+Claim | What it means | Evidence
+
+Generated by a builder | the app was built by this platform | page content
+
+Running on a platform | this is where it is hosted | DNS, response headers
+
+They are not the same claim and one does not imply the other. We measured how weakly: across our own customer fleet, one platform’s hosting evidence appeared in hundreds of organizations while any tell of its AI builder appeared in a couple. Hosting implied the builder in roughly one percent of cases.
+
+So we store them in separate columns by construction, and hosting can never promote a row to an AI-built verdict. When the gate proves a platform is running something but nothing in the page proves the platform built it, the row is stored as hosting only, with the builder field left empty. That is the honest result.
+
+If you take one thing from this post as a practitioner, take that. Conflating those two columns is how a discovery dataset ends up confidently wrong.
+
+Why grepping response headers for builder names gives the wrong answer
+
+The obvious cheap approach is to grep response headers for builder names. No page fetch, no parsing, and header data is often already retained.
+
+Measured across our fleet, every single match was a Content Security Policy frame-ancestors entry. Every one. That header means the site permits itself to be embedded inside the builder’s interface, which is very nearly the reverse of what you were trying to establish. You get a list of companies that integrated with a builder, not companies that built something with one.
+
+We retired two header-based methods over this. Both proved hosting rather than authorship.
+
+What we got wrong about fingerprinting one AI app builder
+
+An earlier version of this research concluded that one of the four platforms could not be attributed from a served page at all. We were wrong.
+
+The mistake was reading the wrong artifact. We inspected index.html in two of that builder’s repositories, found a stock framework shell with nothing identifying, and concluded there was nothing to fingerprint. But that builder’s deploy pipeline injects a badge into the deployed page. The repository understates what actually ships.
+
+Checked properly, against several hundred live custom domains from our own corpus, ten carried a builder reference, and not one of them was a CSP frame-ancestors entry. Every single one was a genuine authorship artifact.
+
+Two lessons, and the second is the useful one. Inspect the artifact that reaches the browser, not the one in the repository. And be suspicious of your own negative results: “we could not find a fingerprint” is a claim about your method at least as much as about the target.
+
+Limits of external discovery, and why they only hurt defenders
+
+Now the limitations, which matter because of who they inconvenience.
+
+Anything behind a general-purpose CDN disappears. A site proxied through a CDN resolves to the CDN, so the DNS gate never sees the platform and the probe never happens. There is no cheap fix.
+
+Applications on the platform’s own domain never appear in CT at all. Every one of these platforms serves its native zone behind a wildcard certificate, so individual native subdomains are never logged. If your team never attached a custom domain, this entire method is blind to their app.
+
+Apps are not reliably hosted by the builder that made them. One application we studied runs on an unrelated hosting provider with nothing in its repository referencing that provider at all. The only trace is a deployment URL written into a repository metadata field. Any fingerprinting keyed on the builder’s own domain misses these completely.
+
+Some applications carry no marker. The gate proves a platform is running the app and the page proves nothing about who wrote it, so the honest verdict is hosting only.
+
+Read that list as a defender and it is disqualifying. You cannot build an asset inventory on a method that is blind to every app without a custom domain, every app behind a CDN, and every app whose marker was edited out.
+
+Read the same list as an attacker and none of it matters. They were never trying to enumerate your estate. They needed one exposed application, and the method that found some of your fleet found enough.
+
+How to secure vibe-coded apps and the databases behind them
+
+Assume the external list already exists. Your certificates are public and there is nothing to opt out of. Treat any AI-built app on a custom domain as discoverable.
+
+Do not use external discovery as your inventory. It is structurally incomplete in ways that are invisible from the outside, and the gaps are not random.
+
+Look from the inside instead. Package inventory, commit metadata, build artifacts and the cloud identities a builder provisions in your own account are all signals only you have. That is the subject of the previous post in this series.
+
+Pair every app with its database. An application discovered without its data store tells you almost nothing about your exposure, because the database is the thing an attacker is actually after.
+
+Assume the database key is already public. It ships in the browser bundle by design, so row-level security is not defence in depth. It is the only boundary there is, and it needs verifying per table rather than per project.
+
+Check your write policies, not just your read policies. Insert and update are separate operations, and are commonly left open on tables where select was locked down.
+
+Audit existing rows for injected content. If write access has been open, the payload is already in your database, and reading your policy settings will not surface it.
+
+Turn off open signup and email auto-confirm unless you genuinely need self-service registration. Together they hand an attacker the authenticated role for free.
+
+Watch your own CT logs. The same feed an attacker would use is an early warning system for you: a certificate on a hostname nobody filed a ticket for is worth a question.
+
+How Orca helps
+
+The research above comes down to one point: discovery from outside your estate finds some of your AI-built apps, and an attacker only needs one. The complete picture only exists from the inside.
+
+Orca AI AppGen Security extends the agentless discovery that already covers your cloud estate to the apps your teams build with tools like Claude, Replit, Lovable, Vercel and Bolt. Nobody has to report the app, attach a custom domain or point a scanner at a repository. Orca finds it, flags default misconfigurations such as public URLs and missing authentication, and then answers the question this post kept returning to: what is the app connected to?
+
+Findings land in the same risk model as the rest of your cloud, with no new console. An exposed app is weighed against the sensitive data it touches and the overly permissive cloud identities it runs under, so your team sees which AI-built app is one step from a breach, not just a longer inventory. It is part of a unified cloud security platform that covers cloud, code and AI in one place.",first-party,1,full
+26a7188650d0,a1e249615693,2026-12-16 17:35 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Data Security Posture Management,Article,CVE-2026-127507 (Oracle24Shell): 24-year-old Oracle Database flaw enables pre-auth remote code execution,https://orca.security/resources/blog/cve-2026-127507-oracle24shell-24-year-old-oracle-database-flaw-enables-pre-auth-remote-code-execution/,"A critical vulnerability in Oracle Database’s XML DB component, CVE-2026-127507 (CVSS 9","A critical vulnerability in Oracle Database’s XML DB component, CVE-2026-127507 (CVSS 9.8), lets attackers execute operating system commands as the oracle service account by sending malformed HTTP authorization headers. No authentication is required. Because exploitation can lead to full database compromise, data exfiltration, and lateral movement, immediate patching is required.
+
+CVE-2026-127507 at a glance
+
+CVE: CVE-2026-127507 (“Oracle24Shell”)
+
+Severity: Critical, CVSS 9.8
+
+Affected component: Oracle Database XML DB (HTTP Authorization header parser, qmhParseAuth)
+
+Authentication required: None
+
+Attack vector: The TNS listener on TCP 1521 (via PRESENTATION=HTTP) and the XDB HTTP/WebDAV interface (historically TCP 8080)
+
+Impact: OS-level command execution as the oracle user
+
+Vulnerable since: Oracle Database 9.2.0.1 (2002)
+
+Exploitation status: Technical write-up and demonstration published; no weaponized exploit code, no confirmed in-the-wild exploitation, not on CISA’s KEV catalog
+
+Fix: Oracle Database 19.33 or later, 23.26.4 or later, or the December 2026 Critical Security Patch Update (CPU465) for 21c
+
+How does the Oracle24Shell vulnerability work?
+
+The issue originates in the HTTP Authorization header parser (qmhParseAuth) in Oracle Database’s XML DB. A specially crafted credential string triggers an integer underflow, which leads to a one-byte out-of-bounds write.
+
+By sending a malformed authorization header in a specific format through the TNS listener (TCP 1521) or the XDB HTTP/WebDAV interface, attackers can achieve full OS-level command execution as the oracle user. That can compromise the entire database server and any data it holds.
+
+The vulnerable code has existed since Oracle Database 9.2.0.1, released in 2002, making this a 24-year latent vulnerability. Security researchers who discovered the flaw dubbed it “Oracle24Shell” and published a technical write-up and demonstration of the exploitation chain.
+
+Which Oracle Database versions are affected by CVE-2026-127507?
+
+The following Oracle Database XML DB versions are affected:
+
+19.3 through 19.32
+
+21.3 through 21.24
+
+23.4.0 through 23.26.3
+
+These versions are widely deployed across on-premises data centers and cloud-hosted IaaS environments. The vulnerability is reachable through the standard TNS listener on TCP 1521 (via PRESENTATION=HTTP) and through the XDB HTTP/WebDAV interface (historically on TCP 8080).
+
+Exploitation requires only network access and knowledge of a database service name. Service names follow a predictable format and default to FREEXDB on Oracle Database Free.
+
+Is CVE-2026-127507 being exploited in the wild?
+
+At the time of writing, security researchers have published a technical write-up and demonstration but no weaponized exploit code, and no in-the-wild exploitation has been confirmed. The vulnerability is not currently listed on CISA’s Known Exploited Vulnerabilities (KEV) catalog.
+
+Regardless, the severity and ease of exploitation make this vulnerability high risk, especially for internet-facing Oracle Database deployments. For vulnerability management teams, that means treating exposed instances as a priority rather than waiting for a KEV listing.
+
+What can attackers do with Oracle24Shell?
+
+Successful exploitation could allow attackers to:
+
+Execute arbitrary commands on the database server
+
+Exfiltrate sensitive data from the database
+
+Move laterally within the network
+
+The result can be service disruption, data exposure, or full infrastructure compromise.
+
+How to fix CVE-2026-127507
+
+Upgrade to a patched Oracle Database version
+
+19c: Upgrade to 19.33 or later
+
+23: Upgrade to 23.26.4 or later
+
+21c: Apply the December 2026 Critical Security Patch Update (CPU465)
+
+Versions prior to 19c are unsupported and do not receive fixes. Upgrading to a supported release is essential.
+
+Apply the fix for CVE-2026-127506 too
+
+A separate critical flaw in Oracle Text (CVE-2026-127506, CVSS 9.9) is addressed in the same patch update. It requires authentication and is not resolved by patching CVE-2026-127507 alone, so organizations should make sure both fixes are applied.
+
+Interim mitigations until you can patch
+
+Restrict TCP 1521 listener access to trusted clients only, using network segmentation or firewall rules
+
+Disable or block XML DB HTTP/WebDAV endpoints if no application depends on them
+
+Don’t rely on a WAF: WAFs may not inspect TNS listener traffic and are not a substitute for patching
+
+How to detect Oracle24Shell exploitation attempts
+
+Because the vulnerable code executes before authentication, database audit logs will not record exploitation attempts. Organizations should monitor listener connection logs and host-level process creation logs to detect potential exploitation activity. On cloud-hosted database servers, runtime detection for critical workloads can surface unexpected processes spawned by the oracle user.
+
+How can Orca help?
+
+Orca enables customers to quickly identify assets running vulnerable Oracle Database versions and understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality. That lets teams prioritize remediation based on real risk rather than CVSS alone.
+
+Orca’s platform highlights affected assets directly in the news view, helping security teams focus on the most critical remediation paths first.",first-party,6,full
+982a8b5a3847,982a8b5a3847,2026-12-15 17:04 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Cloud Risk Management; Attack Surface Discovery; Vulnerability Management,Article,NSPM-19: What the 30-Day Inventory Deadline Means for Federal Cloud Security,https://orca.security/resources/blog/nspm-19-what-the-30-day-inventory-deadline-means-for-federal-cloud-security/,"Section 4 launches an interagency process to update incident response playbooks for SI-enabled threats, and Section 5 directs agencies to protect good-faith vulnerability...","Key takeaways
+
+On December 11, 2026, the President signed NSPM-19, “Strengthening American Cybersecurity in the Era of Super Intelligence,” directing federal civilian agencies to use AI (which the memo calls “Super Intelligence,” or SI) to find and close cyber gaps.
+
+Agencies have 30 days to build a dynamically maintained inventory of internet-facing IT and OT systems, and 90 days to assess the risk of every system on it.
+
+Internet exposure that is not operationally necessary has to go, and end-of-life systems need a replacement roadmap within 12 months.
+
+The memo also reaches critical infrastructure, including a review of whether federal grants should require minimum, risk-based cybersecurity practices.
+
+What NSPM-19 requires
+
+NSPM-19 builds on Executive Order 14409 and NSPM-12, which already covers national security systems. Its premise is that AI is accelerating productivity for defenders and attackers alike, while much of the federal footprint runs on aging, internet-reachable systems that were never built for that pace. The memo tells agencies to use SI models and SI-enabled tools to inventory, assess, and fix those systems where doing so is authorized, appropriate, and effective.
+
+The core of the memo is Section 2, a sequence of tasks for every federal civilian agency:
+
+Deadline
+
+Date
+
+Requirement
+
+15 days
+
+Dec 26, 2026
+
+Name a senior Action Officer to own implementation
+
+30 days
+
+Jan 10, 2027
+
+Build a dynamically maintained inventory of internet-facing IT and OT systems
+
+60 days
+
+Feb 9, 2027
+
+Identify high-impact systems under FIPS 200 and set parameters for deeper vulnerability scanning with risk-based validation
+
+90 days
+
+Mar 11, 2027
+
+Assess risk for every inventoried system: remediate where feasible, document controls where not, and remove unnecessary internet exposure
+
+180 days
+
+Jun 9, 2027
+
+Extend the vulnerability analysis to non-high-impact systems
+
+12 months
+
+Dec 11, 2027
+
+Deliver a roadmap to remove or replace end-of-life systems
+
+The rest of the memo widens the lens. Section 3 asks for outreach on secure test environments where SI can probe for vulnerabilities before deployment, a review of whether preparedness and cyber grants should carry minimum security conditions, and a prioritized plan to replace or secure, through Zero Trust architecture, IT and OT systems that conventional patching cannot protect. Section 4 launches an interagency process to update incident response playbooks for SI-enabled threats, and Section 5 directs agencies to protect good-faith vulnerability reporting and offer short remediation windows with conditional relief from civil penalties.
+
+What NSPM-19 means for security teams
+
+The message behind the deadlines is that AI has shrunk the time between a weakness existing and someone exploiting it. Attackers already use automation to enumerate internet-facing assets and test them at scale. NSPM-19 asks defenders to do the same thing first, and faster.
+
+Two phrases in the memo deserve attention. “Dynamically maintained” rules out the annual static spreadsheet update approach. In cloud environments, internet-facing assets appear and disappear by the hour, so an inventory that is a week old is already wrong. And “operationally necessary” puts the burden on teams to justify every exposed service, not just patch it.
+
+The memo is directed at federal civilian agencies, but its effects will not stop there. Contractors and SaaS providers that serve agencies should expect questions about their own exposure and inventories. Critical infrastructure operators may see grant conditions tied to baseline practices. And as with past federal directives, the private sector tends to adopt these timelines as a benchmark for what “reasonable” security looks like.
+
+For any team, the practical playbook looks like this:
+
+Inventory continuously. Discover every internet-facing asset across every account, region, and environment, including the ones nobody remembers deploying.
+
+Prioritize by real risk. Combine exposure, exploitability, and business impact so the systems most likely to be attacked get fixed first.
+
+Cut what is not needed. Close exposure that has no business justification instead of defending it.
+
+Flag end-of-life systems. Unsupported operating systems and software cannot be patched, so they need a replacement or compensating-control plan.
+
+Document and report. Keep evidence of findings, fixes, and controls mapped to the frameworks your auditors use.
+
+How Orca can help
+
+For the cloud portion of an NSPM-19 inventory, Orca gives security teams the continuous, complete visibility the memo calls for. Orca’s agentless SideScanning™ technology builds a full inventory of assets across AWS, Azure, Google Cloud, Oracle Cloud, and Kubernetes in minutes without deploying agents, and keeps it current as environments change. The External Exposure Dashboard shows exactly which assets make up your external attack surface, while Orca’s External Scanner and AI-driven Attack Surface red agent test internet-reachable domains and IPs from the outside in, surfacing endpoints that fall outside your known inventory. Orca covers cloud environments, so on-premises OT systems in the inventory will need to be covered separately.
+
+From there, Orca’s attack path analysis and risk scoring show which exposed assets actually lead to sensitive data or crown jewels, so teams can prioritize the 90-day risk assessments around real exploitability. Neglected Assets detection flags systems running unsupported, end-of-life operating systems or missing critical patches, giving teams a head start on the 12-month replacement roadmap. Built-in compliance frameworks including NIST 800-53 and NIST CSF map findings to the controls agencies already report against, making it easier to document remediation and compensating controls.
+
+NSPM-19 requirement
+
+How Orca helps
+
+30-day internet-facing inventory
+
+Agentless SideScanning and external exposure mapping
+
+60-day high-impact systems and deeper scanning
+
+Crown jewel tagging plus disk-level vulnerability, malware, and secrets scanning
+
+90-day risk assessment and exposure removal
+
+Attack path analysis, exploitability-based risk scoring, and remediation tracking
+
+12-month end-of-life roadmap
+
+End-of-life operating system and runtime detection
+
+Reporting and documentation
+
+NIST 800-53 and NIST CSF compliance mapping
+
+NSPM-19 also directs agencies to use SI models and SI-enabled tools where authorized, appropriate, and effective. Orca’s Discovery AI lets teams ask plain-language questions across their entire cloud inventory, such as which internet-facing assets have exploitable vulnerabilities, and Orca’s AI agents and MCP server help security teams investigate and act on findings faster.
+
+Orca is FedRAMP Moderate authorized, so agencies can run NSPM-19 inventories and assessments, which the memo requires be protected as controlled unclassified information where appropriate, in an environment built for federal data.
+
+About the Orca Cloud Security Platform
+
+Orca offers comprehensive cloud security coverage in a single platform, covering workloads, configurations, identities, data, AI, and applications across AWS, Azure, Google Cloud, Oracle Cloud, Alibaba Cloud, and Kubernetes. Orca’s agentless-first approach delivers full visibility within minutes and prioritizes risk based on context, so teams can focus on what matters most. Request an NSPM-19 exposure assessment to see your internet-facing cloud inventory, exploitable risks, and end-of-life systems mapped to the memo’s deadlines.",first-party,1,full
+9d426b8de241,2c68ade194f5,2026-12-14 19:16 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Server & Workload Protection,Article,Critical Vite dev server flaw CVE-2026-140097 exploited to deploy Havoc C2 implant,https://orca.security/resources/blog/critical-vite-dev-server-flaw-cve-2026-140097-exploited-to-deploy-havoc-c2-implant/,"How attackers are exploiting the Vite vulnerability Security researchers observed active exploitation on December 10, 2026","A critical vulnerability (CVE-2026-140097, CVSS 9.1) was disclosed affecting the Vite JavaScript build tool’s development server, allowing attackers to read arbitrary files and achieve remote code execution via crafted HTTP requests to network-exposed dev servers. Attackers began exploiting it on December 10, 2026, and it is now in CISA’s Known Exploited Vulnerabilities catalog. Due to the potential for full system compromise, immediate patching is required.
+
+CVE-2026-140097 at a glance
+
+Affected software: Vite dev server (versions 4.0.0 through 8.3.6) and vite-plus before 1.5.1
+
+Severity: CVSS 9.1 (critical)
+
+Impact: arbitrary file read and remote code execution
+
+Authentication required: none, when the dev server is exposed to the network
+
+Exploitation status: exploited in the wild since December 10, 2026; public proof of concept available
+
+CISA KEV: added December 11, 2026, with a December 14 federal deadline
+
+Fixed versions: 6.4.6, 7.3.8, 8.1.7, 8.2.5, 8.3.7, and vite-plus 1.5.1
+
+What is CVE-2026-140097?
+
+The issue originates from Vite’s resolver plugin, where request-derived module identifiers are inserted into generated JavaScript without proper escaping, leading to code injection. By sending specially crafted HTTP requests targeting two virtual module types (__vite-browser-external: and __vite-optional-peer-dep:), attackers can inject malicious code that extends the server filesystem allow list and reaches eval paths via import.meta.glob and new Worker evaluation. No authentication is required to exploit this issue when the dev server is exposed to the network.
+
+How attackers are exploiting the Vite vulnerability
+
+Security researchers observed active exploitation on December 10, 2026. The attack chain observed so far follows these stages:
+
+Initial access: threat actors gain code execution on a vulnerable, network-exposed Vite dev server.
+
+Reconnaissance: they perform system reconnaissance and test outbound connectivity.
+
+Loader delivery: they download and execute a Rust-compiled loader named cellbudget.exe. This binary masquerades as a battery utility and hides encrypted shellcode within embedded battery-chemistry data tables using steganography.
+
+Command and control: the decoded payload launches a customized Havoc Demon implant in memory, which beacons every 30 seconds over HTTPS to a command-and-control domain (verify.windows-upgrade[.]app), disguising its traffic as Kubernetes API calls to /api/v1/pods.
+
+Next stage: the implant prepares process hollowing into dllhost.exe for a third-stage payload.
+
+The staging infrastructure also hosted a kernel-mode driver dropper and obfuscated local privilege escalation binaries.
+
+What can attackers do after exploiting CVE-2026-140097?
+
+Successful exploitation could allow attackers to read sensitive files including environment variables, SSH keys, and cloud credentials, execute arbitrary code as the Vite process user, and potentially achieve full system compromise through C2 implantation and privilege escalation, leading to service disruption, data exposure, or full infrastructure compromise.
+
+At the time of writing, a public proof of concept exists, and CISA has added CVE-2026-140097 to the Known Exploited Vulnerabilities catalog on December 11, 2026, with a December 14 federal deadline. Together, the severity and ease of exploitation make this vulnerability high risk, especially in internet-facing deployments.
+
+Which Vite versions are affected?
+
+The following components are affected:
+
+Vite 4.0.0 through 6.4.5
+
+Vite 7.0.0 through 7.3.7
+
+Vite 8.0.0 through 8.1.6
+
+Vite 8.2.0 through 8.2.4
+
+Vite 8.3.0 through 8.3.6
+
+vite-plus before 1.5.1
+
+These components are used widely across the JavaScript ecosystem.
+
+Who is at risk?
+
+Developers, CI/CD environments, and shared development servers running Vite with network-exposed dev servers (via –host, server.host, or a proxy) are at risk. Vite binds to localhost by default, so only servers deliberately exposed to a network are vulnerable. Production builds are not affected.
+
+How to fix CVE-2026-140097
+
+Users should upgrade Vite immediately to the fixed version for their branch:
+
+Vite 6.x: upgrade to 6.4.6
+
+Vite 7.x: upgrade to 7.3.8
+
+Vite 8.1.x: upgrade to 8.1.7
+
+Vite 8.2.x: upgrade to 8.2.5
+
+Vite 8.3.x: upgrade to 8.3.7
+
+vite-plus: upgrade to 1.5.1
+
+Vite 4 and 5 have no standalone patch and must move to a fixed branch. For Vite 8.1.7+, verify Rolldown is also updated (1.1.7 for 8.1.7, or 1.2.17 for 8.2.5/8.3.7).
+
+Mitigations if you can’t patch immediately
+
+Remove –host from dev server commands.
+
+Bind the dev server to 127.0.0.1/localhost.
+
+Place an authenticating proxy in front of shared instances.
+
+Indicators of compromise for CVE-2026-140097
+
+Organizations should hunt for the following indicators of compromise.
+
+Exploitation attempts in access logs
+
+Requests to __vite-browser-external or __vite-optional-peer-dep with encoded payload characters
+
+/@fs/ requests to paths outside the project root
+
+Post-exploitation indicators
+
+cellbudget.exe downloads
+
+Connections to verify.windows-upgrade[.]app
+
+Outbound traffic to 167.254.242[.]39
+
+dllhost.exe process hollowing
+
+GodPotato binaries
+
+shell.dll
+
+80.exe
+
+Rotate exposed secrets
+
+Rotate secrets on any machine that had an exposed dev server: environment files, tokens, SSH keys, and cloud credentials.
+
+How can Orca help?
+
+Orca enables customers to quickly identify assets running vulnerable Vite versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the vulnerabilities that pose real risk rather than relying on CVSS alone. Orca’s platform highlights affected assets directly in the news view, helping security teams focus on the most critical remediation paths first.
+
+With agentless scanning, coverage extends to the developer and CI/CD workloads where exposed dev servers tend to run. Attack path analysis shows whether a vulnerable Vite instance is reachable from the internet and what it can reach, while cloud detection and response helps teams spot post-exploitation activity such as unexpected outbound C2 traffic. To find vulnerabilities earlier in development, Orca also connects code-level findings to the workloads they run on.",first-party,5,full
+9e92940b5d9d,747ae08aa600,2026-12-11 17:15 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Identity Security Posture Management; Endpoint Security; Server & Workload Protection,Article,CVE-2026-105519: Critical Microsoft IIS authentication bypass actively exploited,https://orca.security/resources/blog/cve-2026-105519-critical-microsoft-iis-authentication-bypass-actively-exploited/,"A critical vulnerability (CVE-2026-105519, CVSS 8","A critical vulnerability (CVE-2026-105519, CVSS 8.1) was disclosed affecting Microsoft Internet Information Services (IIS), allowing attackers to bypass application access restrictions via path equivalence manipulation. Due to the potential for unauthorized access, data exposure, and remote code execution on internet-facing servers, immediate patching is required.
+
+CVE-2026-105519 at a glance
+
+CVE: CVE-2026-105519
+
+CVSS score: 8.1
+
+Weakness: Improper resolution of path equivalence (CWE-41)
+
+Affected product: Microsoft IIS on supported Windows Server and Windows client versions
+
+Exploitable configuration: ASP.NET Forms authentication with configuration-based access restrictions on protected endpoints
+
+Authentication required: None
+
+Exploitation status: Confirmed exploited in the wild; listed in CISA’s Known Exploited Vulnerabilities (KEV) catalog
+
+Federal remediation deadline: December 13, 2026
+
+Fix: Microsoft out-of-band updates for each affected Windows version
+
+What is CVE-2026-105519?
+
+The issue originates from improper resolution of path equivalence (CWE-41) in IIS when processing requests to endpoints protected by ASP.NET Forms authentication with configuration-based access restrictions. By sending specially crafted requests that exploit path equivalence, attackers can bypass authentication controls and access restricted application endpoints, potentially achieving remote code execution depending on the application’s configuration. No authentication is required to exploit this issue.
+
+Which IIS versions and configurations are affected?
+
+Microsoft IIS is affected on all supported Windows Server and client versions, including:
+
+Windows Server 2016, 2019, 2022, and 2025
+
+Windows 10 (1607, 1809, 21H2, 22H2)
+
+Windows 11 (24H2, 25H2, 26H1, 26H2)
+
+Specifically, only deployments using ASP.NET Forms authentication with configuration-based access restrictions on protected endpoints are exploitable. Internet scanning data shows approximately 2 million hosts running IIS with roughly 17.8 million IIS-backed web properties. About 72,000 hosts and 520,000 web properties show login behavior consistent with the exploitable configuration.
+
+How is CVE-2026-105519 related to NemesIIS (CVE-2026-142748)?
+
+This vulnerability was discovered during the investigation of CVE-2026-142748 (dubbed “NemesIIS”), a separate CVSS 9.8 pre-authentication remote code execution vulnerability in ASP.NET on .NET Framework that was patched on December 8, 2026. Both flaws are confirmed exploited in the wild and have been added to CISA’s Known Exploited Vulnerabilities (KEV) catalog, with a federal remediation deadline of December 13, 2026.
+
+Is CVE-2026-105519 being exploited in the wild?
+
+Yes. At the time of writing, Microsoft rates exploit maturity as “functional,” and both CISA and Microsoft confirm active exploitation in the wild. The severity and ease of exploitation make this vulnerability high risk, especially in internet-facing deployments.
+
+Successful exploitation could allow attackers to bypass authentication on protected endpoints, access sensitive application functionality and data, and potentially achieve full remote code execution, leading to service disruption, data exposure, or full infrastructure compromise.
+
+How to patch CVE-2026-105519
+
+Users should install the out-of-band update immediately for each affected Windows version:
+
+Windows Server 2025: KB5143580
+
+Windows Server 2022: KB5143584
+
+Windows Server 2019 and Windows 10 1809: KB5143582
+
+Windows Server 2016 and Windows 10 1607: KB5143581
+
+Windows 10 21H2/22H2: KB5143583
+
+Windows 11 24H2/25H2/26H2: KB5143579
+
+Windows 11 26H1: KB5143578
+
+Hotpatch versions are available for Server 2025 and Windows 11 that do not require a restart. The latest .NET Framework security updates should also be installed to address the related NemesIIS vulnerability.
+
+Remediation priorities after patching
+
+Prioritize internet-facing IIS servers and those hosting sensitive or business-critical applications.
+
+Rotate ASP.NET machine keys. Microsoft warns that threat actors may retain access via stolen machine keys even after patching.
+
+Continue monitoring affected servers for signs of persistent access.
+
+How can Orca help?
+
+With Orca, you can quickly identify assets running vulnerable IIS versions using agentless scanning. From there, you can understand your true cloud exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the risks that matter most based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the newItem view, helping security teams focus on the most critical remediation paths first.
+
+Patching alone does not remove an attacker who has already stolen machine keys. Those keys let them keep forging valid requests after the update. To fully remediate, teams should rotate the ASP.NET machine keys on every affected server after patching. Orca helps by showing exactly which workloads run vulnerable IIS versions, so no server gets missed during rotation. It also detects and responds to cloud threats so you can spot signs of post-compromise activity on those workloads.",first-party,36,full
+deb1a9af8903,392e37ef1c22,2026-12-11 17:10 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Identity Security Posture Management; Network Security; Vulnerability Management; Server & Workload Protection,Article,Six critical Citrix NetScaler vulnerabilities enable unauthenticated RCE and authentication bypass,https://orca.security/resources/blog/six-critical-citrix-netscaler-vulnerabilities-enable-unauthenticated-rce-and-authentication-bypass/,"Citrix (Cloud Software Group) released two security bulletins (CTX697390 and CTX697402) addressing a total of 14 vulnerabilities, six of which are rated Critical and eight rated...","Six critical vulnerabilities (CVSS v4.0 9.3 to 9.4) were disclosed on December 10, 2026 affecting Citrix NetScaler ADC, Gateway, SVM, Console, and Console Agent, allowing attackers to bypass authentication, execute arbitrary code remotely, and escalate privileges to root. Due to the potential for full infrastructure compromise across internet-facing deployments, immediate patching is required.
+
+Citrix (Cloud Software Group) released two security bulletins (CTX697390 and CTX697402) addressing a total of 14 vulnerabilities, six of which are rated Critical and eight rated High. The company credited AI-assisted code analysis for discovering several of these issues.
+
+Citrix NetScaler vulnerabilities at a glance
+
+Disclosed: December 10, 2026
+
+Security bulletins: CTX697390 and CTX697402
+
+Total vulnerabilities: 14 (6 Critical, 8 High)
+
+Critical CVSS v4.0 range: 9.3 to 9.4
+
+Affected products: NetScaler ADC, Gateway, SVM, Console, and Console Agent
+
+Impact: Authentication bypass, remote code execution, and privilege escalation to root
+
+Exploitation status: No public proof-of-concept, no confirmed in-the-wild exploitation, and not listed in CISA KEV at the time of writing
+
+Workarounds: None published. Patching is the only remediation.
+
+What are the six critical NetScaler CVEs?
+
+The critical vulnerabilities span multiple attack surfaces.
+
+CVE-2026-141110: NetScaler SVM authentication bypass (CVSS 9.4)
+
+CVE-2026-141110 is an authentication bypass in NetScaler SVM that allows an unauthenticated attacker to reach restricted resources via the SVM Management IP. SDX appliance operators must upgrade the SVM separately, as upgrading ADC instances alone does not address this flaw.
+
+CVE-2026-141111 and CVE-2026-141112: Gateway and virtual server memory overflows (CVSS 9.3)
+
+CVE-2026-141111 and CVE-2026-141112 are memory overflow vulnerabilities affecting Gateway, AAA virtual servers, Load Balancing, and Content Switching virtual servers. These can lead to denial of service or potential remote code execution without authentication.
+
+CVE-2026-141113: Out-of-bounds write in feature datapaths (CVSS 9.3)
+
+CVE-2026-141113 is an out-of-bounds write affecting multiple feature datapaths including CGNAT, NAT64, GRE/VXLAN/Geneve tunnels, DHCP, HA, and cluster netprofile configurations.
+
+CVE-2026-141122: NetScaler Console memory overflows (CVSS 9.4)
+
+CVE-2026-141122 consists of memory overflows in NetScaler Console and Console Agent that can result in denial of service or potential RCE. No authentication is required to exploit this issue.
+
+CVE-2026-141123: NetScaler Console privilege escalation to root (CVSS 9.4)
+
+CVE-2026-141123 involves injection flaws in NetScaler Console and Console Agent that allow a low-privileged user to escalate privileges to root.
+
+What about the eight High-severity vulnerabilities?
+
+Eight High-severity vulnerabilities (CVSS 7.7 to 8.8) were patched in the same advisory, covering SSL/TLS processing, routing daemons, HTTP request smuggling, and core packet processing. CISA SSVC analysis marks at least 8 of the 14 CVEs as automatable, meaning exploitation could be weaponized at scale.
+
+Which NetScaler versions are affected?
+
+NetScaler ADC and Gateway 14.1 (before 14.1-73.64) and 13.1 (before 13.1-64.43)
+
+NetScaler ADC FIPS 14.1 (before 14.1-73.64 FIPS) and 13.1-FIPS/NDcPP (before 13.1-37.296)
+
+NetScaler SVM 14.1 (before 14.1-73.64) and 13.1 (before 13.1-64.43)
+
+NetScaler Console and Console Agent (before 14.1-74.36)
+
+These components are widely deployed in enterprise environments as application delivery controllers, VPN gateways, and load balancers, particularly in organizations with hybrid cloud architectures. Devices running version 13.0 or earlier are end-of-life and will not receive patches; those organizations must migrate to 13.1 or 14.1 immediately. Citrix-managed cloud services are not affected, as Citrix updates those directly.
+
+Are the Citrix NetScaler vulnerabilities being exploited?
+
+At the time of writing, no public proof-of-concept code is available, and no in-the-wild exploitation has been confirmed. The vulnerabilities are not yet listed in CISA’s Known Exploited Vulnerabilities catalog. However, security researchers note that multiple flaws appear to be exploitable under default or common configurations. NetScaler devices are historically high-value targets for threat actors, as demonstrated by previous campaigns exploiting Citrix vulnerabilities.
+
+The severity and ease of exploitation make these vulnerabilities high risk, especially in internet-facing deployments. Successful exploitation could allow attackers to bypass authentication to access restricted management resources, execute arbitrary code remotely on critical network infrastructure, and escalate privileges to root on management consoles, leading to service disruption, data exposure, or full infrastructure compromise.
+
+How to patch the Citrix NetScaler vulnerabilities
+
+Users should upgrade to the following patched versions immediately:
+
+NetScaler ADC and Gateway: 14.1-73.64 or later, 13.1-64.43 or later
+
+NetScaler ADC FIPS: 14.1-73.64 FIPS or later
+
+NetScaler ADC 13.1-FIPS/NDcPP: 13.1-37.296 or later
+
+NetScaler SVM: 14.1-73.64 or later, 13.1-64.43 or later (must be upgraded separately from ADC instances)
+
+NetScaler Console and Agent: 14.1-74.36 or later
+
+No workarounds are published. Patching is the only remediation.
+
+Which NetScaler systems should you patch first?
+
+Patch internet-facing Gateway and AAA virtual servers first.
+
+Restrict management interface access (SVM, Console) to trusted networks until patched.
+
+Inspect /netscaler/nsstart.sh and /netscaler/nsstartpe.sh for persistence artifacts post-patch.
+
+How can Orca help?
+
+With Orca, you can quickly identify assets running vulnerable NetScaler versions using agentless scanning. From there, you can understand your true cloud exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the risks that matter most based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the newItem view, helping security teams focus on the most critical remediation paths first.
+
+While patches roll out, Orca can also help you find and fix misconfigurations across your cloud, such as management interfaces exposed beyond trusted networks, and supports vulnerability management across hybrid environments.",first-party,2,full

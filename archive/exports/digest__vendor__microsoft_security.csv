@@ -1851,6 +1851,129 @@ The installation of applications that require justified Full Disk Access permiss
 
 As macOS 27.3 will retain all Full Disk Access and Device Control and Data Access configurations, this may be a good time to revisit any applied Privacy & Security permission choices that exist on your system.",first-party,1,full
 50b2dd0cf199,50b2dd0cf199,2026-12-16 14:46 UTC,"Policy, Legal & Compliance",Microsoft Security,Dark Reading,Compliance Management,Article,Privacy Is Hard. NIST Updates Framework to Make It Easier,https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help,,,press,1,none
+0196b99f5734,0196b99f5734,2026-12-15 17:46 UTC,"Policy, Legal & Compliance",Microsoft Security,Orca Security Blog,AI Security; Cloud Risk Management; Data Security Posture Management; Threat Intelligence,Article,What CISA’s Agentic Attack Alert Means for Cloud Defenders,https://orca.security/resources/blog/cisa-agentic-offensive-frameworks-cloud-defenders/,"Each critical attack path should come with a clear owner and a clear remediation, so the time from detection to closed risk is measured in hours, not sprints","On November 30, CISA confirmed what researchers have been tracking for months: AI attack tools are now part of real intrusions against US networks. The agency said it has “observed and responded to numerous incidents” involving agentic offensive frameworks, AI-driven tools that plan and run intrusions with little human help, across federal, state and critical infrastructure organizations. These attacks are no longer research demos or vendor predictions.
+
+The speed is what should worry cloud teams. Canada’s Cyber Centre and the FBI have both described ARTEX-driven attacks that went from picking a target to holding privileged access to cloud systems in less than three hours.
+
+That leaves one question for every cloud security team, and it’s one we ask customers all the time: if an attacker can obtain privileged access, how long does it take you to know what they could reach?
+
+What CISA said
+
+CISA’s alert describes agentic offensive frameworks as tools that use AI to “increase the speed and scale of intrusions relative to traditional offensive cyber campaigns.” It names five: ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI. It says there are others.
+
+The incidents span federal civilian agencies, state, local, tribal and territorial governments, and critical infrastructure. Other reporting in recent weeks fills in the picture:
+
+The FBI says ARTEX “enables threat actors with minimal technical expertise to conduct complex, multi-target operations.”
+
+Amazon reported that attackers used Cairn to discover an apparent zero-day while breaching universities in Asia.
+
+The most important line: no new tactics
+
+The most instructive sentence in CISA’s assessment is also the least dramatic, “AOFs do not change the tactics, techniques, and procedures (TTPs) cyber threat actors use or the vulnerabilities they target.” While the tactics are the same, they let attackers operate at greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths.
+
+That should reshape how security teams respond. An AI attack agent mostly walks the same paths human attackers have always walked:
+
+an internet-exposed workload nobody remembers deploying
+
+a long-lived access key sitting in an environment variable or a forgotten repository
+
+an identity with far more permission than its job needs
+
+a known, unpatched vulnerability on a machine that can reach sensitive data
+
+Even when agents running on the Cairn framework found a new lock, a zero-day in a medical imaging application, they found it on a system the attacker could already reach.
+
+The difference is that the agent tries all of them, everywhere, at once, and does not get tired. Gaps that were tolerable when exploiting them took a skilled operator days of work become fatal when a tool can chain them in an afternoon.
+
+So the answer is to combine AI and Cloud security, ideally on the same platform. It’s about closing the gaps, faster than an agent can find them.
+
+Posture management is the precondition
+
+You cannot defend an asset you do not know exists, and an attack agent will find it before your next quarterly review does. Strong posture management starts with complete coverage: every account, workload, data store, identity and AI service across every cloud, including the ones nobody owns anymore.
+
+Coverage alone is not enough. Attack agents do not care about individual findings; they care about paths. A medium-severity misconfiguration on an isolated test box is noise. The same misconfiguration on an internet-facing VM that holds a key to a production database is a breach that turns into a major problem. Posture management has to connect those dots:
+
+Exposure: what can an attacker reach from the internet?
+
+Identity: what can each human and non-human identity actually do?
+
+Secrets: where are credentials stored, and what do they unlock?
+
+Vulnerabilities: which flaws sit on assets that are both reachable and close to sensitive data?
+
+Data: where does sensitive data live, and what can reach it?
+
+When those signals are read together, a long list of findings becomes a short list of attack paths. That short list is what an AI attacker is looking for, so it is what defenders need to see first.
+
+That’s the picture we want every security team to have before an attacker’s agent builds it for them.
+
+Machine speed is the requirement
+
+Good posture that is only checked weekly is a snapshot of a cloud that has already changed. New workloads spin up, permissions drift, a developer pastes a key into a config file. If an attacker needs under three hours, a defender who sees that change tomorrow morning has already lost the race.
+
+Moving at machine speed means three things:
+
+See changes as they happen. New assets and new exposures should appear in your inventory continuously.
+
+Prioritize automatically. No human team can triage thousands of findings against a three-hour clock. Risk has to be ranked by context (reachability, privilege, data sensitivity) before a person ever looks at it.
+
+Shorten the path to a fix. Each critical attack path should come with a clear owner and a clear remediation, so the time from detection to closed risk is measured in hours, not sprints.
+
+AI belongs on your side of the race too. The same speed that helps attackers can help your team investigate, explain and fix risk faster. But a defender’s AI is only as good as the complete, contextual picture underneath it.
+
+Runtime is the backstop
+
+Runtime security watches what is actually happening in your environment as it happens: processes running on workloads, network connections, and API calls against your cloud accounts. Posture work cuts down the paths an agent can find, but it never gets them to zero, and a zero-day like the one found with Cairn won’t show up in any scan. When prevention misses, runtime is how you catch the agent at work.
+
+Agents are easy to spot if you’re watching. They pack days of human work into minutes, and it shows up in three places:
+
+Workloads: unexpected processes, shells spawned by web services, connections to unfamiliar hosts.
+
+Cloud control plane: bursts of API calls, rapid permission enumeration, keys used from new locations.
+
+AI workloads: agents calling tools, endpoints or data they have never touched before.
+
+Runtime alerts are best when they come with posture context. Runtime tells you a suspicious process is running on a VM. Posture tells you that VM is internet-facing and two steps from customer data. Together, they tell you to start containment right away.
+
+What to do this week
+
+None of these steps require new tools. They require knowing your estate as well as an attack agent will.
+
+Inventory what is exposed. List every internet-reachable asset across all cloud accounts, and confirm each one has an owner.
+
+Hunt long-lived credentials. Find access keys in code, CI/CD variables, environment variables and third-party integrations. Rotate anything old or unused.
+
+Require MFA wherever a person signs in. Attack agents guess passwords at machine speed, and MFA makes a correct guess worthless on its own. Start with cloud consoles, SSO, VPN and admin access, and use phishing-resistant methods where you can.
+
+Cut standing privilege including third party apps. Look for identities, especially service accounts and AI agents, with admin or wildcard permissions they do not use. Review which third-party apps and integrations have access to your cloud and SaaS accounts and what they can do. Remove any that nobody owns.
+
+Map paths to your crown jewels. For your most sensitive data stores, ask what can reach them and through how many steps.
+
+Patch by reachability, not by score. Fix exploitable vulnerabilities on exposed assets near sensitive data first, whatever their CVSS number.
+
+Alert on runtime and noise. For now, attack agents are loud. Make sure the detections you already have flag bursts of failed logins, rapid permission enumeration and scanner-like traffic. Decide in advance which alerts start containment, because there won’t be time to decide during an incident.
+
+Time your response. Measure how long it takes from a risky change appearing in your cloud to someone knowing about it. Compare that number to three hours.
+
+Where Orca fits into all of this
+
+That checklist is hard to run by hand across hundreds of accounts, and harder to keep current. It’s the work we built the Orca Cloud Security Platform to do continuously.
+
+Coverage that starts working in hours. Orca’s SideScanning technology reads workloads from the cloud provider’s side, so we see every asset, including the forgotten ones, without deploying anything to them. The Orca Sensor and Cloud Detection and Response (CDR) add runtime detection across workloads and cloud logs, and every alert shows the asset’s exposure and its path to sensitive data. Together, they give you both what could happen and what is happening, in one view.
+
+Attack paths, not alert lists. Orca combines exposure, identity, secrets, vulnerability and data context to show which findings chain into a real path to your crown jewels.
+
+Code, cloud and AI in one place. One platform covers the code that builds your cloud, the cloud itself, and the AI services and agents running in it, including the permissions they hold.
+
+AI working for defenders. Orca’s AI Agent Red Pod attacks and validates your infrastructure continuously to identify weak spots. The Blue and Green Pods help your team investigate and remediate risk at the pace these attacks demand.
+
+The time to act is now
+
+For years, cloud security teams have been told attackers are getting faster. CISA’s advisory and the reports on Agentic Offensive Frameworks show the pace has changed. Attack agents are not inventing new ways in. They are finding the ways in that were always there, faster than any manual process can match.
+
+The defenders who win will be the ones who see their whole estate, understand which gaps form real attack paths, and close them before an agent finds them.
+
+Interested in learning more about the Orca Platform? Schedule a personalized 1:1 demo.",first-party,1,full
 92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Security,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
 
 Our legal terms should reflect this new era and the way our customers increasingly use our services. So today we are publishing updates to our Enterprise Subscription Agreement (ESA), Self-Serve Subscription Agreement (SSA), and Privacy Policy to help us more clearly describe how we handle data, including to support our customers with solutions that react to threats in real time. For customers on our standard terms, the updates will take effect on January 15, 2027.

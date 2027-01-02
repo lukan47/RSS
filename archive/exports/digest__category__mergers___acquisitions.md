@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2027-01-02 05:16 PHT
-4 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-02 10:39 PHT
+10 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Mergers & Acquisitions (4)
+## Mergers & Acquisitions (10)
 ### [Proofpoint Completes Acquisition of Varonis](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis)
 2026-12-28 · Proofpoint Blog · Proofpoint
 Evidence: first-party · single source · full text
@@ -49,6 +49,10 @@ For VaronisMediaFGS GlobalVaronis@fgsglobal.com
 
 InvestorsTim Perz+1 646-640-2112investors@varonis.com
 
+### [Acquisition Premiums Report: Q3 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVElQVDdjS1c0cGVMWmgtR2tKY0RsNHpFZFByVk55RVpFaDM2bWNfbG92Q1NNSlIyMkJyeEpqNGxNLTNQbGUzRDR2VmRINUpHM2RhVXJQMXlmTGlySTB6Wk9TMVNoZDBWRUxqS1d6cEwtclBLTWZqa2JSOHZpc3h0ODBualNZZG5XVlE?oc=5)
+2026-12-24 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
 ### [Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-terra-security-bringing-agentic)
 2026-12-23 · Palo Alto IR News · Palo Alto Networks
 Evidence: first-party · single source · excerpt only
@@ -64,6 +68,26 @@ Evidence: first-party · single source · excerpt only
 > Native integration into Prisma AIRS™ will uncover shadow AI, map the intersection of agents and non-human identities and enable real-time protection SANTA CLARA, Calif
 
 Native integration into Prisma AIRS™ will uncover shadow AI, map the intersection of agents and non-human identities and enable real-time protection SANTA CLARA, Calif., Dec. 17, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ: PANW), the global AI cybersecurity leader, announced today its
+
+### [Accenture (ACN) Completes Tokyo Cybersecurity Acquisition](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNjlPVFRQT2RGeTJEWjUxa3lBVkp5YVdFVEZCRWZYRGV1cWRiUXZvdWNRTjItMFpXbzJNRXJUelRQQnpsaUFUZVBCSjRWVVFMM1R1SWpJakcwemV5ajFzZVlpUXpnNkhwWnhGOVFFLV90Qk5MZ0h2Z3I4alh2SmgxVl9CYVh0TGNyTkRmX2ZTN1BHOE5DZ3FfOWdscElwVk1fb00xeFJhaWp5cEE?oc=5)
+2026-12-17 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture acquires Japanese cybersecurity player](https://news.google.com/rss/articles/CBMixAFBVV95cUxPYUlEY2hfMTAzRHZTSDdVRFM1Mlh5akljay1wM0xpaVMyQnNodGlQWU5zRGFWbUwzdjRMQVhvYTZzLVVZZHhDU0xReEVEalB5dTZMeTd1Wm55SHlNRE1zbUgyOUxkRE92dWV5SDdya21mbk9fQWRjb0hhWTlOR3E5UUFBcHE3WVpWWFNHZ055VDVxUVphb29YeVkwcG1UYmY5bEJuUkxpM3gtUWpRbk5NLXBHRUR6bDhhQ2N4d3g1Y0lZSUFP?oc=5)
+2026-12-16 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5)
+2026-12-15 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture acquires Indigo Consulting to expand identity cybersecurity services](https://news.google.com/rss/articles/CBMicEFVX3lxTFBwVEpiNVk0cEowWUpkbG84WGhXb2VTUXI0a1ZRNTk0UUxEd3RuZHZ0bDdUSTl3amZRdS1kSU9OTEdwbEt3ZFBYVjhKUWF1WDctWUYtalUzbm9qRVFLN1c0bHFlMlNhN1BVeXVHUlctY0M?oc=5)
+2026-12-15 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture to Acquire Global Security Experts in Japan](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeTRqVFdMaHdVRWtOZGJ5bU15OWtfSEtPc0EyZzdCNW5GMEtZQWVUaHo2d3JDVDA4d0VOZHhoZUdzM1QxbC1TTVlzWjNLN1ZFTGgzTUlDUlRBYTZQQ0ZXYnZqdzJmak1aZUNuMVNaYUl4MF9XcHEweVZBUExLdXdHY2dUMU90dVlXTHd3TGZvalIxZEtFT2xGclVB?oc=5)
+2026-12-15 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
 
 ### [Cisco acquires startup Crimson Ray](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-acquires-startup-crimson-ray.html?source=rss)
 2026-12-14 · Cisco Newsroom · SentinelOne
