@@ -1,11 +1,197 @@
-# CI Overwatch digest: 2027-01-02 10:39 PHT
-1398 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-02 21:28 PHT
+1390 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Vulnerabilities & Patching (280)
+## Vulnerabilities & Patching (283)
+### [Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software](https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html)
+2027-01-02 · The Hacker News
+Evidence: press · single source · full text
+
+> AlmaLinux has privately reported the flaw to MantisBT's team and believes the attackers used it as a zero-day, meaning a flaw that was exploited before the software's...
+
+AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said yesterday.
+
+Those users must set a new password before they can sign in to their central AlmaLinux account again.
+
+None of the tracker's user accounts show signs of compromise, and the attackers do not appear to have moved beyond that server, according to the project. The reset still reaches each affected user's accounts.almalinux.org password, the credential for their account across the project's whole infrastructure.
+
+The warning came from AI company Anthropic, which contacted the project's security team yesterday with evidence of the breach. "Their analysis included significant detail of a systematic attempt to compromise more systems from that server," the project said.
+
+It responded by temporarily blocking public access to four systems, including the tracker's server, while it reviewed them. The security update posted yesterday does not say when the attack took place, or whether the attackers viewed or copied anything on the tracker.
+
+AlmaLinux has privately reported the flaw to MantisBT's team and believes the attackers used it as a zero-day, meaning a flaw that was exploited before the software's maintainers knew it existed. "At this time, we believe that it has not yet been reported to them and therefore couldn't have been patched," the update reads.
+
+The project will not describe how the attack worked until a patch for the flaw is released. It has not specified the MantisBT versions involved, and the flaw has no CVE identifier yet.
+
+That leaves administrators of other MantisBT installations with little to go on. Nothing matching the flaw appeared in the maintainers' advisory index as of today, and the newest entries there date from November 22, 2026.
+
+Under MantisBT's security policy, only the latest stable 2.x release receives security fixes, so that is where a fix would land.
+
+Where the four blocked systems stand, according to the update:
+
+bugs.almalinux.org, the tracker itself: offline until the system is rebuilt next week
+
+git.almalinux.org: cleared of potential compromise and back online
+
+build.almalinux.org: cleared, but offline while the team patches known weaknesses in it, with a final review planned for Monday
+
+openqa.almalinux.org: appears clear, and stays offline until next week because it is not needed
+
+The breach concerns the project's infrastructure, not the AlmaLinux operating system. The update identifies no OS release or distributed package as affected, and calls for no action from users who never signed in to the tracker.
+
+Anyone who has signed in to the tracker can set a new password through the accounts portal. The project has emailed every affected user directly, though the update does not say how many accounts were reset.
+
+While the tracker is down, bug reports go to the development channel on the project's community chat.
+
+### [One in Three iPhones Exposed as d0wnp0ur Exploit Kit Goes Live](https://securityaffairs.com/207043/security/one-in-three-iphones-exposed-as-d0wnp0ur-exploit-kit-goes-live.html)
+2027-01-02 · Security Affairs
+Evidence: press · 3 sources · full text
+
+> The attack also uses a second vulnerability, CVE-2026-113897 (CVSS score of 10
+
+An iOS 27 exploit kit called d0wnp0ur went live on real websites just 14 hours after the flaw’s exploit code was published.
+
+Exploit code went public on December 27. Fourteen hours later, it was already running on real websites against real iPhones. That’s the gap iVerify and Report URI just documented with an attacker group they’re calling d0wnp0ur, and it’s short enough to make patch Tuesday feel like ancient history.
+
+“On December 27, 2026, a researcher published exploit code for a Safari flaw in iOS 27.” reads the report published by iVerify. “About 14 hours later, attackers were using it on live websites against the people who visited them.”
+
+The main vulnerability, CVE-2026-132519 (CVSS score of 8.8), affects WebKit and allows attackers to write data outside the memory area assigned to them. Apple had already fixed it two weeks earlier with the release of iOS 27.3. The attack also uses a second vulnerability, CVE-2026-113897 (CVSS score of 10.0), which allows attackers to escape the Web Content sandbox.
+
+However, a security update only protects devices on which it is installed. In November, many iPhones were still running vulnerable versions of iOS. Versions 27.0 through 27.2.1 were affected, covering about one in three active iPhones worldwide. According to iVerify, this meant several hundred million potentially vulnerable devices.
+
+The attack requires very little from victims. They only need to open a normal webpage. They do not have to download anything or click a button to approve the attack.
+
+What makes this case different is not the vulnerabilities themselves, but how openly the attackers built their operation around them.
+
+“The attackers did not wait for a finished exploit. They are building it on live infrastructure, testing unfinished code on real visitors and using reports from their phones to learn what works.” continues the report. “By the evening of December 30, they had changed the kit at least 449 times, including 40 times in a single hour.”
+
+Report URI caught 449 separate changes to the kit by the evening of December 30, including 40 in a single hour, essentially watching an exploit get built in public, in real time, against live traffic.
+
+The kit itself is a patchwork rather than something written from scratch. About 95% of its loader code matches an existing DarkSword kit seen elsewhere days earlier, one file of the Safari exploit is identical to the published research code, and a second public iOS 27 project supplied the code needed to reach past Safari’s sandbox into the rest of the phone.
+
+Report URI first detected the attack on December 28. One of the websites involved delivered malicious code to a crawler pretending to be an iPhone.
+
+The researchers tested the attack overnight. The attackers had even reused tests published by WebKit itself. Apple normally provides these tests to check that security bugs remain fixed after updates. The attackers changed them to find iPhones that had not installed the latest updates.
+
+For almost 11 hours, hidden test pages checked visitors using different iOS versions. Each visitor was tested once per hour, and the results were sent back to the attackers to show which attacks worked.
+
+So far, the results have been mixed. On a virtual iPhone running iOS 27.0.1, the attack managed to read and upload a harmless system file in only 3 out of 21 attempts. On newer iOS versions, it gained access to Safari’s memory just once in every six attempts.
+
+However, researchers also managed to run code on a real iPhone 17 Pro during testing. This shows that the attack can work on physical devices, not just virtual ones.
+
+“Stolen cookies would matter most. A valid session cookie can let an attacker into an account without a password or a second factor. We have not seen d0wnp0ur take cookies, messages or passwords from any device.” iVerify states. “In our own tests, a slightly modified version could read Safari cookies, so the attackers are close.”
+
+Researchers haven’t seen the kit actually pull off cookie theft in the wild, but in their own lab, a slightly modified version of the same code did exactly that. The attackers, in other words, are close.
+
+iVerify assesses with moderate confidence that whoever’s behind this speaks Turkish, pointing to Turkish-language code comments and a debug console, plus the Turkish streaming sites serving the kit. The same domain sold Gmail session cookies back in October, which lines up neatly with a kit built around stealing exactly that. Nobody’s tying this to a spyware vendor or a state actor, at least not yet.
+
+This isn’t an isolated incident either. A supply-chain compromise at vendor Optimizely back in November exposed visitors on 178 organizations’ websites to older iPhone exploit kits in a single day, and similar kits have since turned up on nine news sites across six countries, still compromising thousands of iPhones daily using bugs that are years old. A reliable iOS 27 exploit, delivered through a channel like that, could reach millions of phones within hours rather than days.
+
+“For mobile devices, the time between a public exploit and a live attack can now be less than a day. We assess that AI tools likely helped the attackers move this quickly, and we expect more attacks like this one.” the report concludes. “We expect the attackers to keep working on this kit, and we expect others to try the same approach. The pieces are public, and existing kits already provide the delivery.”
+
+Update to iOS or iPadOS 27.3.1 now if you’re on version 27, or iPadOS 26.7.4 if you’ve stayed on 26. Two weeks used to feel like a reasonable update window. It isn’t anymore.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, d0wnp0ur Exploit)
+
+### [New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction](https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html)
+2027-01-02 · The Hacker News
+Evidence: press · 3 sources · full text
+
+> The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings...
+
+The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI.
+
+The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based.
+
+Specifically, it leverages a working exploit for CVE-2026-132519 that was published on December 27, 2026. The vulnerability relates to an out-of-bounds write flaw in WebKit that could result in memory corruption when processing maliciously crafted web content. It was patched by Apple in iOS 27.3 and iPadOS 27.3 last month.
+
+About 14 hours after the public release, threat actors are said to have weaponized it in real-world attacks and tweaked it at least 449 times over the next two days. That said, the exploit is unreliable in its current form, although it's unlikely to stay that way for long.
+
+"The attackers did not wait for a finished exploit," iVerify said. "They are building it on live infrastructure, testing unfinished code on real visitors and using reports from their phones to learn what works."
+
+Attacks like this play out when unsuspecting users visit a normal-but-hacked website from a device running a vulnerable version of iOS or iPadOS, triggering the exploit depending on the version of the operating system without the need for downloading a payload or interacting with it.
+
+While prior exploit kits like Coruna and DarkSword rely on older flaws (and yet manage to infect thousands of devices), the latest findings suggest threat actors' attempts to target iPhones running iOS 27.0, 27.0.1, 27.2, and 27.2.1, and try to steal data.
+
+In the attack chain documented by Report URI, the kit is served from a domain registered on September 1, 2026, that uses Cloudflare. Some of the sites that serve the kit include Turkish-language streaming sites and a popular Arabic-language adult video site, with some of them suspected to be compromised.
+
+"We're only seeing a handful of compromised websites at the moment but we think that's on purpose because they are still in the testing phase," Austin Larsen, head of threat intelligence at iVerify, told The Hacker News.
+
+d0wnp0ur Exploit Kit
+
+"We anticipate they have hundreds they'll bring into play once development concludes and they're ready to deploy at scale. They probably won't do this with social engineering, we'll likely see an Optimizely-style incident with enormous impact."
+
+Once users land on one of these sites, a script fetches the d0wnp0ur kit from attacker-controlled infrastructure and checks the iOS version to determine the next course of action. What makes the exploit kit notable is that it stitches together three different components -
+
+An existing DarkSword kit
+
+The public exploit for CVE-2026-132519
+
+A second public iOS 27 project that has been adapted to call iOS functions and ask for access to files outside Safari's sandbox
+
+In particular, the exploit has been found to chain two security flaws, namely, CVE-2026-132519 and CVE-2026-113897, to break into Safari and read files outside it. The latter, patched by Apple in October 2026 with iOS 27.2 and iPadOS 27.2, is a vulnerability in the WebKit Process Model that could enable a remote attacker to escape the Web Content sandbox.
+
+Separate entry paths for Server #1 and Server #2, the shared sl0pra1n runtime, and Server #1's independent WebSocket shell on January 1, 2027
+
+"First CVE is a code execution bug in JavaScriptCore (JavaScript engine for WebKit). It allows the attacker to obtain an arbitrary memory read and write primitive in the Web Content process," Larsen explained.
+
+"Attackers then use PAC bypass. With limited arbitrary function calls in the Web Content process, attackers target CoreIPC (one of the processes outside of webcontent sandbox) and PropagateDragAndDrop to read data outside of the Web Content sandbox (second CVE)."
+
+The end goal of these attacks is to facilitate data theft, as different versions try to read Safari cookies and browsing history, query the iCloud Keychain, read copied text, record the screen, and list the contents of folders that contain messages, contacts, mail, and notes.
+
+While the infection does not quite succeed, iVerify said it was able to make a minor modification to the code to obtain Safari cookies from a virtual iPhone, suggesting that the attackers are close to attaining that goal.
+
+The activity has been attributed with moderate confidence to Turkish-speaking attackers based on Turkish language comments and the websites used to load the kit.
+
+"One period of testing that began on 29 December was particularly noteworthy," security researcher Scott Helme said. "For nearly 11 hours, experimental code was being delivered in hidden frames, with results reported back to the attackers. The evidence suggests that the attackers were using traffic to compromised websites to test their work on real devices."
+
+The findings once again demonstrate how capabilities that used to be previously confined to nation-state threat actors are becoming increasingly democratized, while significantly narrowing the window between public disclosure and getting users to adopt fixes.
+
+Daily host additions for iOS exploit kits versus ClickFix from 16 to 29 December 2026
+
+"Developing these kits used to take real time and expertise," Larsen said. "Now, exploits for these bugs coming from knowledgeable researchers are becoming publicly available so less skilled developers already have a starting point vs. having to come up with everything on their own. Combined with AI advancements, the barrier to entry for exploit development is much lower."
+
+To counter the threat, iPhone and iPad users are advised to update to the latest version. Organizations are recommended to use mobile device management to list devices on iOS 27.0 through 27.2.1, and restrict their access until they update.
+
+Website owners are advised to enforce a Content Security Policy (CSP), review third-party scripts on their sites, and check for any unrecognized scripts or iframe elements.
+
+From d0wnp0ur to QuietFrame
+
+The development comes as Ohey's Matt Kirkland revealed that d0wnp0ur is one of the two distinct iOS 27 exploit kits that are live on the web. The second kit, referred to as QuietFrame, also leverages a separate sl0pra1n-based exploit chain that servers iOS 27.0 and 27.0.1 stages from a withheld server ("contextworld[.]net").
+
+Also delivered via compromised sites, QuietFrame chains three different late-October 2026 vulnerabilities -
+
+CVE-2026-112615, a WebKit use-after-free flaw fixed in Safari 27.2, iOS 26.7.2, and iOS 27.2
+
+CVE-2026-111497, a Google Brotli decoder buffer overflow flaw in versions 1.0.3 through 1.2.0
+
+CVE-2026-113897, a WebKit Web Content sandbox escape fixed in Safari 27.2 and iOS 27.2 (same as d0wnp0ur)
+
+"The two kits use different ways into Safari: d0wnp0ur targets iOS 27.0 to 27.2.1 through CVE-2026-132519 (a WebKit JIT out-of-bounds write bug triggered through WebAssembly global aliasing and fixed in Safari 27.3, iOS 27.3, iPadOS 27.3, and iPadOS 26.7.4), aiming at Safari's Cookies.binarycookies store while reusing some shared files and the CVE-2026-113897 file-access path from sl0pra1n," Kirkland said.
+
+"QuietFrame chains sl0pra1n's CVE-2026-112615 use-after-free. Captured multi-chain servers can host both kits beside DarkSword and GhostWave."
+
+Like in the case of d0wnp0ur, these attacks are also designed to deliver a custom file-collection wrapper capable of harvesting the iCloud Keychain, photos, and app containers. However, implementation flaws identified in the kit prevent the harvester from realizing its goals.
+
+The same server has been found to distribute a live iOS 18.x exploit chain alongside post-stage modules responsible for forensics file retrieval, iCloud Drive dumping, keychain and keybag copying, and Wi-Fi password extraction.
+
+According to data shared by Ohey, iOS exploit kits are closing the gap with ClickFix as the initial access vector. As of December 30, 2025, 54,088 active ClickFix hosts and 50,139 active iOS exploit hosts have been identified, with the latter adding 3.25 times as many hosts a day as ClickFix. In comparison, only 27 iOS exploit hosts were recorded in August 2026.
+
+"Entering 2027, operators have two separate live iOS 27 kits on the web: d0wnp0ur exploiting the CVE-2026-132519 JIT flaw and QuietFrame wrapping the public sl0pra1n chain across iOS 27.0 and 27.0.1," Kirkland said.
+
+"Turning a deployed browser exploit stack into an active harvester is a far shorter jump than finding new browser zero-days, and QuietFrame's same-day move to iOS 27.0.1 shows how quickly these builds adapt."
+
+### [Emergency Cyber Threat Brief: Active Exploitation Hits HaloPSA, vCenter, Trellix HX, and PaperCut as New Year Incidents Escalate + Video](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBnUHdtVERZUnFwXzFVeXBZOWZvMUpqOEVNVnZMOFhKVndBU19PRGdKaDBHTzl5QmNhNUk0?oc=5)
+2027-01-02 · Google News: Trellix · Trellix
+Evidence: aggregator · 8 sources · no text
+
 ### [U.S. CISA adds Halo Service Solutions HaloPSA flaw to its Known Exploited Vulnerabilities catalog](https://securityaffairs.com/207013/security/u-s-cisa-adds-halo-service-solutions-halopsa-flaw-to-its-known-exploited-vulnerabilities-catalog.html)
 2027-01-01 · Security Affairs
-Evidence: press · 6 sources · full text
+Evidence: press · 8 sources · full text
 
 > Halo Service Solutions confirmed successful attacks against unpatched, self-hosted installations, and public proof-of-concept exploit code has been released
 
@@ -43,7 +229,7 @@ Pierluigi Paganini
 
 ### [New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies](https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/)
 2027-01-01 · Bleeping Computer
-Evidence: press · 2 sources · full text
+Evidence: press · 3 sources · full text
 
 > On December 27, a security researcher published working exploit code for the vulnerability, which the attackers added to their exploit kit within approximately 14 hours
 
@@ -205,7 +391,7 @@ With exploitation now outpacing patch cycles, the organizations that set this op
 
 ### [CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html)
 2027-01-01 · The Hacker News
-Evidence: press · 6 sources · full text
+Evidence: press · 8 sources · full text
 
 > Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform
 
@@ -269,7 +455,7 @@ Evidence: first-party · single source · full text
 
 ### [CISA flags actively exploited VMware vCenter and Trellix flaws, sets January patch deadline](https://news.google.com/rss/articles/CBMiowFBVV95cUxPWlFBcm95Z1d6UDBiaWYzRjhWMzVLSEIyTXlqdUZyLWxFUG51ZVNJcmZfejJWTWJpN05ldUVtWW10YkhDY2RINjZvNjV3VHRMMzQ1aVNXVGdFeWRBYmpIY1hFWmo4VnV3QU5zczhTdGV5WWJGYnpSWXJoZGZTN0twazkwZU1Kcl9ZdDNhZjF2bjA2bWZFNDRRRnUyUUNHLXctNG84?oc=5)
 2026-12-31 · Google News: Trellix · Trellix
-Evidence: aggregator · 6 sources · no text
+Evidence: aggregator · 8 sources · no text
 
 ### [Attackers Are Exploiting a Maximum-Severity Flaw in Trellix HX Console](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdmpmczVBeWJ3VWlFQVppSi1Ld1ctRmdvZWxCTTRvVkR3aWRwMGtmTE9VclhDdXNaUWR3S1Z5WkdNcFJobjJ5X0JYYU9nYXRfMnh5bm9lYmJTUFF1WVhlWE1QU0tNRDc4MXk1TmVPSUFwSGF1Tlprbmo5SF9pZHNuVnpOUnhvdG00bHluR1B3Z2UySE9lZGRIOFRHOVZMdHM?oc=5)
 2026-12-31 · Google News: Trellix · Trellix
@@ -277,7 +463,7 @@ Evidence: aggregator · aggregator only · no text
 
 ### [U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYjllVFJ0c1EtV1ptd3daSHhSUFFEYW1xSVp6NGY1anBPcWtZMmFIU2xYWXdNb0VlaW9aRjNjQlNyS0dKZXBlSWhERFp6cDNJYnQ1MTVnNmRJZmtXaFZ0YkFrWk81aEdfM0hXRl9DU0xpVXltYWxDN3NQR0FlVWJIelVmd3l5aW9iTFdDa3FpMzJ4aDZjU3VFRVgwemFBZThWelpjbHh4MDl5RXpsVlEzTUVtWmVrYl9Wc3Q5cDhHdnRKYnZNY3Q5R1l0T24zcHpTWG1zbjRzS2E4amx0V1RNWVlma1VEd9IB6wFBVV95cUxOMmFHcHZaYVFQMlMwQk9LeXBZdGs5R3F2cEhsRTFSLWM5NTZlZlk1Q01ERUtFOW1EVVd5Zk55LVdRdVhSbXJ5eFNQNmoxNVp0WmlvcW13czRLSkRoeVkzdnVPS2dfYklwUG5qWUV1ZkpzQWswMlhRaXNYbG9PV3JjbEM2VWVETFk5N0Y5M1M2MkZHYVhMOFlLaHBLWm9vdzVyQUFOUlZ3dzZOdXJ2Y1dEM3dFbjk3cGtRZUJSdWZIUWtBRTRhWUdubGYtbkNnRVJxOGJ1ejk5bFUtTGsxZGxFWHY0djI5Y1VtQVdr?oc=5)
 2026-12-31 · Google News: Trellix · Trellix
-Evidence: aggregator · 6 sources · no text
+Evidence: aggregator · 8 sources · no text
 
 ### [ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
 2026-12-31 · The Hacker News
@@ -319,7 +505,7 @@ Monitor accounts for unexpected activity and audit for unrecognized devices, adm
 
 ### [U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog](https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
 2026-12-31 · Security Affairs · Trellix
-Evidence: press · 6 sources · full text
+Evidence: press · 8 sources · full text
 
 > Trellix confirmed that attackers exploited this zero-day vulnerability before a patch was available
 
@@ -381,15 +567,15 @@ Pierluigi Paganini
 
 ### [CISA Warns of 8 Actively Exploited Vulnerabilities in VMware, Trellix, and PaperCut](https://news.google.com/rss/articles/CBMihwFBVV95cUxPczhaSHJUZHdOODZjY3hyVEhqV0JQVjZNZEN0N0FJTC1kWk9xSzROWTFNQWZORWtNbGR3YjltUlFGdE12aEdYYmJSMk1yMEhlUnZTal8zcEMyTU11elVUZFBsUm1GbmpIQVlIUFI5RlFuU3JoVUV5ZmRFWFZ6TEI1aDBvOEh3VHfSAYwBQVVfeXFMTmMzN3VjdGh2MVZELWRxaWVqb1VpV2tqUHlQSTFJRFdYOVdpRTVLSEhseVJnSDRmMEx3S1FDLS1LUTFLa2o2Mk9lYVlSc0NKX1FHZEhVdi1TWVRad0dhZnpxY0NSb25xTUV5Tm5HQVZfMWlZRFM4TkFEb2tIZUxQeWxjSVQ5a21ZWG9ycmc?oc=5)
 2026-12-31 · Google News: Trellix · Trellix
-Evidence: aggregator · 6 sources · no text
+Evidence: aggregator · 8 sources · no text
 
 ### [CISA orders 3-day patch for 8 VMware vCenter, Trellix and PaperCut bugs](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWDRxWUZJbDgyLW9oRllQWmN2bDROdTBiclpPWUNOeFBnX1hiTjRSczNsMXR1emVaSWZiUi11ZDhqUldTTWhYbGZOcmlmY3IybTBsX2d5UmpKdjZBbnE4RTBfWWZRU3NibDN1eDhNdXB0VGlNSkNaVGxKeUZaOU44MFVjRzZ5cldTc29YMDJoSTAxd2tFQVE?oc=5)
 2026-12-31 · Google News: Trellix · Trellix
-Evidence: aggregator · 6 sources · no text
+Evidence: aggregator · 8 sources · no text
 
 ### [Trellix HX and vCenter Flaws Exploited: What to Patch](https://news.google.com/rss/articles/CBMiggFBVV95cUxNY1NqVGhiS3N6RFlMXzdtRXN1OEhuVlhTZktrNmIydVV3b2FBdHk0cndTRFFtMm9TeXBBczFzZklYS1JfYURxd2FOcTJac216UjNlclMxay1NSzgtaW9lRGV5TmJScHlzbDZ5ekUxdi1nZTBBTGUtc0t0STVTOF9rZTFB?oc=5)
 2026-12-31 · Google News: Trellix · Trellix
-Evidence: aggregator · 6 sources · no text
+Evidence: aggregator · 8 sources · no text
 
 ### [Trellix HX under attack, CISA orders patch by January 2](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEYxdEJPWnFvTEZid2tjTFVhX09TU2JCRGV0UFlkNmw4RVFJOW81SXJvcDVUT2llZ3F6MGlNbHJkNkFZVGdNMWxLc1o1MlpoVnFxaFl2VmZHV2ZvNDN1c3Z3Z2ROR1I5VGlIVGUyWXhsaDNvR1ZlMkx4MzZ5SHduVzU3cFR6b183LXNpMnF3?oc=5)
 2026-12-31 · Google News: Trellix · Trellix
@@ -397,7 +583,7 @@ Evidence: aggregator · aggregator only · no text
 
 ### [CISA Warns of 8 Actively Exploited Flaws in Trellix, PaperCut and VMware vCenter](https://news.google.com/rss/articles/CBMibkFVX3lxTE83NVJjVjFkLWtSUl9WbTBJU1RSSG5TOExvMk9SdzdINzRTeFNQNnFXMlNFeHJZN2tJYllVcGNwMGhkZFZ6UXExU3c5cy1yTWhpa05QbU5aczZaYW1FMDdlNUFQak90b2xBbmxrQV9n0gFuQVVfeXFMTzc1UmNWMWQta1JSX1ZtMElTVFJIblM4TG8yT1J3N0g3NFN4U1A2cVcyU0V4clk3a0liWVVwY3AwaGRkVnpRcTFTdzlzLXJNaGlrTlBtTlpzNlphbUUwN2U1QVBqT3RvbEFubGtBX2c?oc=5)
 2026-12-31 · Google News: Trellix · Trellix
-Evidence: aggregator · 6 sources · no text
+Evidence: aggregator · 8 sources · no text
 
 ### [CISA Adds One Known Exploited Vulnerability to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog)
 2026-12-31 · CISA Advisories
@@ -445,7 +631,7 @@ Fedorov also said GitHub plans to publish a detailed report about the issue at a
 
 ### [CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix](https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbHk0Qm5Md25hMXNwUURLempSNVVOVDN1VmNzbDN4X2F1bnRnTUQ1Y19pVTZIUXBvUXB2UHF3RHJxTEJtdkxqTnpJTHJnVHo5UmhWUW5fRmhRNUhUX2NoeVJ6bzZmTXVSY0hxN2pNWVdjMWt4SGN2ckdB0gF_QVVfeXFMUGhJRmcySGFlbkdnQXNnZkZRX3luMHZ3VklmcTNrZENYTWtJSVhWSjFpanQzRS11N3BHQXFfVHJsWlZRMHJNSkZsM0w2ZGxZM3VLV1M1OXZOUjFOZHpqNFZ2M204ajdBLURaTHJXSUJiNFF2XzJjSm94VGJkVktnVQ?oc=5)
 2026-12-31 · Google News: Trellix · Trellix
-Evidence: aggregator · 6 sources · no text
+Evidence: aggregator · 8 sources · no text
 
 ### [(Previdian) CVE-2026-159932 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-159932)
 2026-12-31 · CIRCL KEV (exploited CVEs)
@@ -457,7 +643,7 @@ Evidence: first-party · single source · full text
 
 ### [Third VMware vCenter Flaw Flagged as Exploited in Two Months](https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/)
 2026-12-31 · SecurityWeek
-Evidence: press · 6 sources · full text
+Evidence: press · 8 sources · full text
 
 > The former was linked to attacks attributed to Chinese threat actor Armory Castle (also known as UNC5221 and Warp Panda), while the latter was exploited in an AI-assisted attack...
 
@@ -487,11 +673,11 @@ On Wednesday, CISA also expanded its KEV catalog with three Trellix vulnerabilit
 
 ### [CISA adds eight actively exploited flaws in Trellix HX, VMware vCenter and PaperCut to KEV catalog](https://news.google.com/rss/articles/CBMidEFVX3lxTE5TVVoyd0NHMlVDZFlGczY1SjV6eklfOG8zbUJzb29vWllDaFVDMzlYc2p2OENoTzJqWVJsbkdVUjJQY0NvZTVMYklaRU5tcWpxUGs0MW5nMnFoVnl6andnSFdCaHJ3dzA4NHdCd3VsVGxPYjJW?oc=5)
 2026-12-31 · Google News: Trellix · Trellix
-Evidence: aggregator · 6 sources · no text
+Evidence: aggregator · 8 sources · no text
 
 ### [CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)
 2026-12-31 · The Hacker News · Trellix
-Evidence: press · 6 sources · full text
+Evidence: press · 8 sources · full text
 
 > Earlier this month, Trellix said the vulnerabilities have been exploited as zero-days in attacks targeting a "small number of HX customers
 
@@ -553,7 +739,7 @@ Federal Civilian Executive Branch (FCEB) agencies have been urged to apply fixes
 
 ### [CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut](https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmpBdUxfYUpRYjdLeG5kdWk1cFBOd1I1QmEwNzg1ZkJ5bE9TVDlTR2NUdHJqT1l0NG1HbnNxaTFZdUJYOWE2SmU3NHRJMVhPV0xLaW9yOEJ2MUd4QVB0TDVTdURnZW8tb3VRZ2dKajdSVVI4YWxsTDNyM0VjX3A0TUVB?oc=5)
 2026-12-31 · Google News: Trellix · Trellix
-Evidence: aggregator · 6 sources · no text
+Evidence: aggregator · 8 sources · no text
 
 ### [New Vim flaw allows Linux, macOS command execution when opening files](https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/)
 2026-12-31 · Bleeping Computer
@@ -607,7 +793,7 @@ Register and ask your question
 
 ### [CISA KEV Adds 8 Flaws: Trellix, PaperCut, vCenter](https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkxrVWhrVGJUd2tHd2lXeEtDMHVqTUVUMnVHT1FTOWF2cDN2SnlKcG8taVpLbXRYR3JTeWdiVHE3S09ZLWpPX1J6QlV4QWY1WWJ2djdtVFU5MDZ3b1FKbFZ5Tmt5NUZuUHlnTkRBRlU2Q09EdWdFdzZsc0xSbGRFNHV2RHBERHY2Mmt2cGg1cFc1bVEzWkpndVMwRmNHNFFYM3J6aA?oc=5)
 2026-12-31 · Google News: Trellix · Trellix
-Evidence: aggregator · 6 sources · no text
+Evidence: aggregator · 8 sources · no text
 
 ### [glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities](https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux)
 2026-12-30 · Tenable Blog · Tenable
@@ -905,6 +1091,22 @@ Evidence: first-party · single source · full text
 
 { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-05T03:14:16.884Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "name": "1040345", "tags": [ "vdb-entry", "x_refsource_SECTRACK", "x_transferred" ], "url": "http://www.securitytracker.com/id/1040345" }, { "name": "102969", "tags": [ "vdb-entry", "x_refsource_BID", "x_transferred" ], "url": "http://www.securityfocus.com/bid/102969" }, { "tags": [ "x_refsource_CONFIRM", "x_transferred" ], "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180207-rv13x_2" } ], "title": "CVE Program Container" }, { "metrics": [ { "other": { "content": { "id": "CVE-2018-0127", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2024-12-02T19:24:13.700218Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2024-12-02T21:10:21.596Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "Cisco RV132W and RV134W Wireless VPN Routers", "vendor": "n/a", "versions": [ { "status": "affected", "version": "Cisco RV132W and RV134W Wireless VPN Routers" } ] } ], "datePublic": "2018-02-08T00:00:00.000Z", "descriptions": [ { "lang": "en", "value": "A vulnerability in the web interface of Cisco RV132W ADSL2+ Wireless-N VPN Routers and Cisco RV134W VDSL2 Wireless-AC VPN Routers could allow an unauthenticated, remote attacker to view configuration parameters for an affected device, which could lead to the disclosure of confidential information. The vulnerability is due to the absence of user authentication requirements for certain pages that are part of the web interface and contain confidential information for an affected device. An attacker could exploit this vulnerability by sending a crafted HTTP request to an affected device and examining the HTTP response to the request. A successful exploit could allow the attacker to view configuration parameters, including the administrator password, for the affected device. Cisco Bug IDs: CSCvg92739, CSCvh60172." } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-200", "description": "CWE-200", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2018-02-10T10:57:01.000Z", "orgId": "d1c1063e-7a18-46af-9102-31f8928bc633", "shortName": "cisco" }, "references": [ { "name": "1040345", "tags": [ "vdb-entry", "x_refsource_SECTRACK" ], "url": "http://www.securitytracker.com/id/1040345" }, { "name": "102969", "tags": [ "vdb-entry", "x_refsource_BID" ], "url": "http://www.securityfocus.com/bid/102969" }, { "tags": [ "x_refsource_CONFIRM" ], "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180207-rv13x_2" } ], "x_legacyV4Record": { "CVE_data_meta": { "ASSIGNER": "psirt@cisco.com", "ID": "CVE-2018-0127", "STATE": "PUBLIC" }, "affects": { "vendor": { "vendor_data": [ { "product": { "product_data": [ { "product_name": "Cisco RV132W and RV134W Wireless VPN Routers", "version": { "version_data": [ { "version_value": "Cisco RV132W and RV134W Wireless VPN Routers" } ] } } ] }, "vendor_name": "n/a" } ] } }, "data_format": "MITRE", "data_type": "CVE", "data_version": "4.0", "description": { "description_data": [ { "lang": "eng", "value": "A vulnerability in the web interface of Cisco RV132W ADSL2+ Wireless-N VPN Routers and Cisco RV134W VDSL2 Wireless-AC VPN Routers could allow an unauthenticated, remote attacker to view configuration parameters for an affected device, which could lead to the disclosure of confidential information. The vulnerability is due to the absence of user authentication requirements for certain pages that are part of the web interface and contain confidential information for an affected device. An attacker could exploit this vulnerability by sending a crafted HTTP request to an affected device and examining the HTTP response to the request. A successful exploit could allow the attacker to view configuration parameters, including the administrator password, for the affected device. Cisco Bug IDs: CSCvg92739, CSCvh60172." } ] }, "problemtype": { "problemtype_data": [ { "description": [ { "lang": "eng", "value": "CWE-200" } ] } ] }, "references": { "reference_data": [ { "name": "1040345", "refsource": "SECTRACK", "url": "http://www.securitytracker.com/id/1040345" }, { "name": "102969", "refsource": "BID", "url": "http://www.securityfocus.com/bid/102969" }, { "name": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180207-rv13x_2", "refsource": "CONFIRM", "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180207-rv13x_2" } ] } } } }, "cveMetadata": { "assignerOrgId": "d1c1063e-7a18-46af-9102-31f8928bc633", "assignerShortName": "cisco", "cveId": "CVE-2018-0127", "datePublished": "2018-02-08T07:00:00.000Z", "dateReserved": "2017-11-27T00:00:00.000Z", "dateUpdated": "2024-12-02T21:10:21.596Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2018-0127", "date": "2027-01-01", "epss": "0.77726", "percentile": "0.99585" }, "fkie_nvd": { "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:o:cisco:rv132w_firmware:1.0.0.1:*:*:*:*:*:*:*", "matchCriteriaId": "07D40C93-6B28-48B2-9F2D-77C7D5077BF1", "vulnerable": true }, { "criteria": "cpe:2.3:o:cisco:rv132w_firmware:1.0.1.8:*:*:*:*:*:*:*", "matchCriteriaId": "294C72EE-9F7C-4D90-905F-49ABED3D5FA5", "vulnerable": true } ], "negate": false, "operator": "OR" }, { "cpeMatch": [ { "criteria": "cpe:2.3:h:cisco:rv132w:-:*:*:*:*:*:*:*", "matchCriteriaId": "8511C48D-9EA6-4521-988C-61E1035BEFA1", "vulnerable": false } ], "negate": false, "operator": "OR" } ], "operator": "AND" }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:o:cisco:rv134w_firmware:1.0.0.1:*:*:*:*:*:*:*", "matchCriteriaId": "7DE6C70D-FF9E-485A-914A-7DF7837F6B8D", "vulnerable": true }, { "criteria": "cpe:2.3:o:cisco:rv134w_firmware:1.0.1.8:*:*:*:*:*:*:*", "matchCriteriaId": "2763AE8D-723E-4ACC-BA0C-61D1850EC769", "vulnerable": true } ], "negate": false, "operator": "OR" }, { "cpeMatch": [ { "criteria": "cpe:2.3:h:cisco:rv134w:-:*:*:*:*:*:*:*", "matchCriteriaId": "39710CC4-1891-4E4B-AF65-AC2577CC8FFC", "vulnerable": false } ], "negate": false, "operator": "OR" } ], "operator": "AND" } ], "descriptions": [ { "lang": "en", "value": "A vulnerability in the web interface of Cisco RV132W ADSL2+ Wireless-N VPN Routers and Cisco RV134W VDSL2 Wireless-AC VPN Routers could allow an unauthenticated, remote attacker to view configuration parameters for an affected device, which could lead to the disclosure of confidential information. The vulnerability is due to the absence of user authentication requirements for certain pages that are part of the web interface and contain confidential information for an affected device. An attacker could exploit this vulnerability by sending a crafted HTTP request to an affected device and examining the HTTP response to the request. A successful exploit could allow the attacker to view configuration parameters, including the administrator password, for the affected device. Cisco Bug IDs: CSCvg92739, CSCvh60172." }, { "lang": "es", "value": "Una vulnerabilidad en la interfaz web de routers Cisco RV132W ADSL2+ Wireless-N VPN Routers y Cisco RV134W VDSL2 Wireless-AC VPN podr\u00eda permitir que un atacante remoto no autenticado vea par\u00e1metros de configuraci\u00f3n para un dispositivo afectado, lo que podr\u00eda desembocar en la revelaci\u00f3n de informaci\u00f3n confidencial. La vulnerabilidad se debe a la falta de requisitos para la autenticaci\u00f3n de usuarios en ciertas p\u00e1ginas que forman parte de la interfaz web y contienen informaci\u00f3n confidencial para un dispositivo afectado. Un atacante podr\u00eda explotar esta vulnerabilidad enviando una petici\u00f3n HTTP manipulada a un dispositivo afectado y examinando su respuesta HTTP. Un exploit con \u00e9xito podr\u00eda permitir que el atacante vea par\u00e1metros de configuraci\u00f3n, incluyendo la contrase\u00f1a de administrador, en el dispositivo afectado. Cisco Bug IDs: CSCvg92739, CSCvh60172." } ], "id": "CVE-2018-0127", "lastModified": "2024-11-21T03:37:34.500", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "MEDIUM", "cvssData": { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "NONE", "baseScore": 5.0, "confidentialityImpact": "PARTIAL", "integrityImpact": "NONE", "vectorString": "AV:N/AC:L/Au:N/C:P/I:N/A:N", "version": "2.0" }, "exploitabilityScore": 10.0, "impactScore": 2.9, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" } ] }, "published": "2018-02-08T07:29:00.633", "references": [ { "source": "ykramarz@cisco.com", "tags": [ "Third Party Advisory", "VDB Entry" ], "url": "http://www.securityfocus.com/bid/102969" }, { "source": "ykramarz@cisco.com", "tags": [ "Third Party Advisory", "VDB Entry" ], "url": "http://www.securitytracker.com/id/1040345" }, { "source": "ykramarz@cisco.com", "tags": [ "Vendor Advisory" ], "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180207-rv13x_2" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory", "VDB Entry" ], "url": "http://www.securityfocus.com/bid/102969" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory", "VDB Entry" ], "url": "http://www.securitytracker.com/id/1040345" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Vendor Advisory" ], "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180207-rv13x_2" } ], "sourceIdentifier": "ykramarz@cisco.com", "vulnStatus": "Modified", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-200" } ], "source": "ykramarz@cisco.com", "type": "Secondary" }, { "description": [ { "lang": "en", "value": "CWE-306" } ], "source": "nvd@nist.gov", "type": "Primary" } ] }, "nvd": { "cve": { "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:o:cisco:rv132w_firmware:1.0.0.1:*:*:*:*:*:*:*", "matchCriteriaId": "07D40C93-6B28-48B2-9F2D-77C7D5077BF1", "vulnerable": true }, { "criteria": "cpe:2.3:o:cisco:rv132w_firmware:1.0.1.8:*:*:*:*:*:*:*", "matchCriteriaId": "294C72EE-9F7C-4D90-905F-49ABED3D5FA5", "vulnerable": true } ], "negate": false, "operator": "OR" }, { "cpeMatch": [ { "criteria": "cpe:2.3:h:cisco:rv132w:-:*:*:*:*:*:*:*", "matchCriteriaId": "8511C48D-9EA6-4521-988C-61E1035BEFA1", "vulnerable": false } ], "negate": false, "operator": "OR" } ], "operator": "AND" }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:o:cisco:rv134w_firmware:1.0.0.1:*:*:*:*:*:*:*", "matchCriteriaId": "7DE6C70D-FF9E-485A-914A-7DF7837F6B8D", "vulnerable": true }, { "criteria": "cpe:2.3:o:cisco:rv134w_firmware:1.0.1.8:*:*:*:*:*:*:*", "matchCriteriaId": "2763AE8D-723E-4ACC-BA0C-61D1850EC769", "vulnerable": true } ], "negate": false, "operator": "OR" }, { "cpeMatch": [ { "criteria": "cpe:2.3:h:cisco:rv134w:-:*:*:*:*:*:*:*", "matchCriteriaId": "39710CC4-1891-4E4B-AF65-AC2577CC8FFC", "vulnerable": false } ], "negate": false, "operator": "OR" } ], "operator": "AND" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "A vulnerability in the web interface of Cisco RV132W ADSL2+ Wireless-N VPN Routers and Cisco RV134W VDSL2 Wireless-AC VPN Routers could allow an unauthenticated, remote attacker to view configuration parameters for an affected device, which could lead to the disclosure of confidential information. The vulnerability is due to the absence of user authentication requirements for certain pages that are part of the web interface and contain confidential information for an affected device. An attacker could exploit this vulnerability by sending a crafted HTTP request to an affected device and examining the HTTP response to the request. A successful exploit could allow the attacker to view configuration parameters, including the administrator password, for the affected device. Cisco Bug IDs: CSCvg92739, CSCvh60172." }, { "lang": "es", "value": "Una vulnerabilidad en la interfaz web de routers Cisco RV132W ADSL2+ Wireless-N VPN Routers y Cisco RV134W VDSL2 Wireless-AC VPN podr\u00eda permitir que un atacante remoto no autenticado vea par\u00e1metros de configuraci\u00f3n para un dispositivo afectado, lo que podr\u00eda desembocar en la revelaci\u00f3n de informaci\u00f3n confidencial. La vulnerabilidad se debe a la falta de requisitos para la autenticaci\u00f3n de usuarios en ciertas p\u00e1ginas que forman parte de la interfaz web y contienen informaci\u00f3n confidencial para un dispositivo afectado. Un atacante podr\u00eda explotar esta vulnerabilidad enviando una petici\u00f3n HTTP manipulada a un dispositivo afectado y examinando su respuesta HTTP. Un exploit con \u00e9xito podr\u00eda permitir que el atacante vea par\u00e1metros de configuraci\u00f3n, incluyendo la contrase\u00f1a de administrador, en el dispositivo afectado. Cisco Bug IDs: CSCvg92739, CSCvh60172." } ], "id": "CVE-2018-0127", "lastModified": "2024-11-21T03:37:34.500", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "MEDIUM", "cvssData": { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "NONE", "baseScore": 5.0, "confidentialityImpact": "PARTIAL", "integrityImpact": "NONE", "vectorString": "AV:N/AC:L/Au:N/C:P/I:N/A:N", "version": "2.0" }, "exploitabilityScore": 10.0, "impactScore": 2.9, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" } ] }, "published": "2018-02-08T07:29:00.633", "references": [ { "source": "psirt@cisco.com", "tags": [ "Third Party Advisory", "VDB Entry" ], "url": "http://www.securityfocus.com/bid/102969" }, { "source": "psirt@cisco.com", "tags": [ "Third Party Advisory", "VDB Entry" ], "url": "http://www.securitytracker.com/id/1040345" }, { "source": "psirt@cisco.com", "tags": [ "Vendor Advisory" ], "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180207-rv13x_2" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory", "VDB Entry" ], "url": "http://www.securityfocus.com/bid/102969" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory", "VDB Entry" ], "url": "http://www.securitytracker.com/id/1040345" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Vendor Advisory" ], "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180207-rv13x_2" } ], "sourceIdentifier": "psirt@cisco.com", "vulnStatus": "Modified", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-200" } ], "source": "psirt@cisco.com", "type": "Secondary" }, { "description": [ { "lang": "en", "value": "CWE-306" } ], "source": "nvd@nist.gov", "type": "Primary" } ] } }, "vulnrichment": { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-05T03:14:16.884Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "name": "1040345", "tags": [ "vdb-entry", "x_refsource_SECTRACK", "x_transferred" ], "url": "http://www.securitytracker.com/id/1040345" }, { "name": "102969", "tags": [ "vdb-entry", "x_refsource_BID", "x_transferred" ], "url": "http://www.securityfocus.com/bid/102969" }, { "tags": [ "x_refsource_CONFIRM", "x_transferred" ], "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180207-rv13x_2" } ], "title": "CVE Program Container" }, { "metrics": [ { "other": { "content": { "id": "CVE-2018-0127", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2024-12-02T19:24:13.700218Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2024-12-02T19:26:33.407Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "Cisco RV132W and RV134W Wireless VPN Routers", "vendor": "n/a", "versions": [ { "status": "affected", "version": "Cisco RV132W and RV134W Wireless VPN Routers" } ] } ], "datePublic": "2018-02-08T00:00:00.000Z", "descriptions": [ { "lang": "en", "value": "A vulnerability in the web interface of Cisco RV132W ADSL2+ Wireless-N VPN Routers and Cisco RV134W VDSL2 Wireless-AC VPN Routers could allow an unauthenticated, remote attacker to view configuration parameters for an affected device, which could lead to the disclosure of confidential information. The vulnerability is due to the absence of user authentication requirements for certain pages that are part of the web interface and contain confidential information for an affected device. An attacker could exploit this vulnerability by sending a crafted HTTP request to an affected device and examining the HTTP response to the request. A successful exploit could allow the attacker to view configuration parameters, including the administrator password, for the affected device. Cisco Bug IDs: CSCvg92739, CSCvh60172." } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-200", "description": "CWE-200", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2018-02-10T10:57:01.000Z", "orgId": "d1c1063e-7a18-46af-9102-31f8928bc633", "shortName": "cisco" }, "references": [ { "name": "1040345", "tags": [ "vdb-entry", "x_refsource_SECTRACK" ], "url": "http://www.securitytracker.com/id/1040345" }, { "name": "102969", "tags": [ "vdb-entry", "x_refsource_BID" ], "url": "http://www.securityfocus.com/bid/102969" }, { "tags": [ "x_refsource_CONFIRM" ], "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180207-rv13x_2" } ], "x_legacyV4Record": { "CVE_data_meta": { "ASSIGNER": "psirt@cisco.com", "ID": "CVE-2018-0127", "STATE": "PUBLIC" }, "affects": { "vendor": { "vendor_data": [ { "product": { "product_data": [ { "product_name": "Cisco RV132W and RV134W Wireless VPN Routers", "version": { "version_data": [ { "version_value": "Cisco RV132W and RV134W Wireless VPN Routers" } ] } } ] }, "vendor_name": "n/a" } ] } }, "data_format": "MITRE", "data_type": "CVE", "data_version": "4.0", "description": { "description_data": [ { "lang": "eng", "value": "A vulnerability in the web interface of Cisco RV132W ADSL2+ Wireless-N VPN Routers and Cisco RV134W VDSL2 Wireless-AC VPN Routers could allow an unauthenticated, remote attacker to view configuration parameters for an affected device, which could lead to the disclosure of confidential information. The vulnerability is due to the absence of user authentication requirements for certain pages that are part of the web interface and contain confidential information for an affected device. An attacker could exploit this vulnerability by sending a crafted HTTP request to an affected device and examining the HTTP response to the request. A successful exploit could allow the attacker to view configuration parameters, including the administrator password, for the affected device. Cisco Bug IDs: CSCvg92739, CSCvh60172." } ] }, "problemtype": { "problemtype_data": [ { "description": [ { "lang": "eng", "value": "CWE-200" } ] } ] }, "references": { "reference_data": [ { "name": "1040345", "refsource": "SECTRACK", "url": "http://www.securitytracker.com/id/1040345" }, { "name": "102969", "refsource": "BID", "url": "http://www.securityfocus.com/bid/102969" }, { "name": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180207-rv13x_2", "refsource": "CONFIRM", "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180207-rv13x_2" } ] } } } }, "cveMetadata": { "assignerOrgId": "d1c1063e-7a18-46af-9102-31f8928bc633", "assignerShortName": "cisco", "cveId": "CVE-2018-0127", "datePublished": "2018-02-08T07:00:00.000Z", "dateReserved": "2017-11-27T00:00:00.000Z", "dateUpdated": "2024-12-02T21:10:21.596Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1" } } }
 
+### [(Shadowserver) CVE-2021-32030 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2021-32030)
+2026-12-31 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
+
+> Note: All versions of Lyra Mini and earlier which are unsupported (End-of-Life, EOL) are also affected by this vulnerability, Consumers can mitigate this vulnerability by...
+
+{ "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-03T23:17:28.509Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md" } ], "title": "CVE Program Container" }, { "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" } }, { "other": { "content": { "id": "CVE-2021-32030", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-06-06T03:55:25.546985Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2025-06-02", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-32030" }, "type": "kev" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-287", "description": "CWE-287 Improper Authentication", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-10-21T23:25:47.016Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-32030" } ], "timeline": [ { "lang": "en", "time": "2025-06-02T00:00:00.000Z", "value": "CVE-2021-32030 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "descriptions": [ { "lang": "en", "value": "The administrator application on ASUS GT-AC2900 devices before 3.0.0.4.386.42643 and Lyra Mini before 3.0.0.4_384_46630 allows authentication bypass when processing remote input from an unauthenticated user, leading to unauthorized access to the administrator interface. This relates to handle_request in router/httpd/httpd.c and auth_check in web_hook.o. An attacker-supplied value of \u0027\\0\u0027 matches the device\u0027s default value of \u0027\\0\u0027 in some situations. Note: All versions of Lyra Mini and earlier which are unsupported (End-of-Life, EOL) are also affected by this vulnerability, Consumers can mitigate this vulnerability by disabling the remote access features from WAN." } ], "problemTypes": [ { "descriptions": [ { "description": "n/a", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2025-02-06T13:42:24.620Z", "orgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "shortName": "mitre" }, "references": [ { "url": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/" }, { "url": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md" }, { "url": "https://www.atredis.com/blog/2021/4/30/asus-authentication-bypass" }, { "url": "https://www.asus.com/us/supportonly/lyra%20mini/helpdesk_bios/" } ], "x_legacyV4Record": { "CVE_data_meta": { "ASSIGNER": "cve@mitre.org", "ID": "CVE-2021-32030", "STATE": "PUBLIC" }, "affects": { "vendor": { "vendor_data": [ { "product": { "product_data": [ { "product_name": "n/a", "version": { "version_data": [ { "version_value": "n/a" } ] } } ] }, "vendor_name": "n/a" } ] } }, "data_format": "MITRE", "data_type": "CVE", "data_version": "4.0", "description": { "description_data": [ { "lang": "eng", "value": "The administrator application on ASUS GT-AC2900 devices before 3.0.0.4.386.42643 allows authentication bypass when processing remote input from an unauthenticated user, leading to unauthorized access to the administrator interface. This relates to handle_request in router/httpd/httpd.c and auth_check in web_hook.o. An attacker-supplied value of \u0027\\0\u0027 matches the device\u0027s default value of \u0027\\0\u0027 in some situations." } ] }, "problemtype": { "problemtype_data": [ { "description": [ { "lang": "eng", "value": "n/a" } ] } ] }, "references": { "reference_data": [ { "name": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/", "refsource": "MISC", "url": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/" }, { "name": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md", "refsource": "MISC", "url": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md" } ] } } } }, "cveMetadata": { "assignerOrgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "assignerShortName": "mitre", "cveId": "CVE-2021-32030", "datePublished": "2021-05-06T14:54:31.000Z", "dateReserved": "2021-05-05T00:00:00.000Z", "dateUpdated": "2025-10-21T23:25:47.016Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2021-32030", "cwes": [ "CWE-287" ], "dateAdded": "2025-06-02", "dueDate": "2025-06-23", "forensicTriage": "No", "knownRansomwareCampaignUse": "Unknown", "notes": "https://www.asus.com/us/supportonly/lyra%20mini/helpdesk_bios/ ; https://www.asus.com/us/supportonly/rog%20rapture%20gt-ac2900/helpdesk_bios/; https://nvd.nist.gov/vuln/detail/CVE-2021-32030", "product": "Routers", "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.", "shortDescription": "ASUS Lyra Mini and ASUS GT-AC2900 devices contain an improper authentication vulnerability that allows an attacker to gain unauthorized access to the administrative interface. The impacted products could be end-of-life (EoL) and/or end-of-service (EoS). Users should discontinue product utilization.", "vendorProject": "ASUS", "vulnerabilityName": "ASUS Routers Improper Authentication Vulnerability" }, "epss": { "cve": "CVE-2021-32030", "date": "2027-01-01", "epss": "0.99393", "percentile": "0.99941" }, "fkie_nvd": { "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:o:asus:gt-ac2900_firmware:*:*:*:*:*:*:*:*", "matchCriteriaId": "5B364172-2986-4983-91BF-047F59D140DF", "versionEndExcluding": "3.0.0.4.386.42643", "vulnerable": true } ], "negate": false, "operator": "OR" }, { "cpeMatch": [ { "criteria": "cpe:2.3:h:asus:gt-ac2900:-:*:*:*:*:*:*:*", "matchCriteriaId": "B581C286-7C47-42BF-8876-243285409374", "vulnerable": false } ], "negate": false, "operator": "OR" } ], "operator": "AND" } ], "descriptions": [ { "lang": "en", "value": "The administrator application on ASUS GT-AC2900 devices before 3.0.0.4.386.42643 allows authentication bypass when processing remote input from an unauthenticated user, leading to unauthorized access to the administrator interface. This relates to handle_request in router/httpd/httpd.c and auth_check in web_hook.o. An attacker-supplied value of \u0027\\0\u0027 matches the device\u0027s default value of \u0027\\0\u0027 in some situations." }, { "lang": "es", "value": "La aplicaci\u00f3n de administrador en los dispositivos ASUS GT-AC2900 versiones anteriores a 3.0.0.4.386.42643, permite una omisi\u00f3n de autenticaci\u00f3n cuando es procesada la entrada remota de un usuario no autenticado, conllevando a un acceso no autorizado a la interfaz de administrador.\u0026#xa0;Esto se relaciona con la funci\u00f3n handle_request en el archivo router/httpd/httpd.c y auth_check en web_hook.o.\u0026#xa0;Un valor proporcionado por el atacante de \"\\0\" coincide con el valor predeterminado del dispositivo de \"\\0\" en algunas situaciones" } ], "id": "CVE-2021-32030", "lastModified": "2024-11-21T06:06:44.840", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "HIGH", "cvssData": { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "PARTIAL", "baseScore": 7.5, "confidentialityImpact": "PARTIAL", "integrityImpact": "PARTIAL", "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P", "version": "2.0" }, "exploitabilityScore": 10.0, "impactScore": 6.4, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" } ] }, "published": "2021-05-06T15:15:07.973", "references": [ { "source": "cve@mitre.org", "tags": [ "Third Party Advisory" ], "url": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md" }, { "source": "cve@mitre.org", "tags": [ "Product", "Vendor Advisory" ], "url": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Product", "Vendor Advisory" ], "url": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/" } ], "sourceIdentifier": "cve@mitre.org", "vulnStatus": "Modified", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-287" } ], "source": "nvd@nist.gov", "type": "Primary" } ] }, "nvd": { "cve": { "cisaActionDue": "2025-06-23", "cisaExploitAdd": "2025-06-02", "cisaRequiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.", "cisaVulnerabilityName": "ASUS Routers Improper Authentication Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:o:asus:lyra_mini_firmware:*:*:*:*:*:*:*:*", "matchCriteriaId": "EDC24A96-81AB-4F93-951F-4BE291CF4817", "versionEndExcluding": "3.0.0.4.384.46630", "vulnerable": true } ], "negate": false, "operator": "OR" }, { "cpeMatch": [ { "criteria": "cpe:2.3:h:asus:lyra_mini:-:*:*:*:*:*:*:*", "matchCriteriaId": "16CD4EE9-D898-47E2-8A86-A0716CDB03A3", "vulnerable": false } ], "negate": false, "operator": "OR" } ], "operator": "AND" }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:o:asus:gt-ac2900_firmware:*:*:*:*:*:*:*:*", "matchCriteriaId": "5B364172-2986-4983-91BF-047F59D140DF", "versionEndExcluding": "3.0.0.4.386.42643", "vulnerable": true } ], "negate": false, "operator": "OR" }, { "cpeMatch": [ { "criteria": "cpe:2.3:h:asus:gt-ac2900:-:*:*:*:*:*:*:*", "matchCriteriaId": "B581C286-7C47-42BF-8876-243285409374", "vulnerable": false } ], "negate": false, "operator": "OR" } ], "operator": "AND" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "The administrator application on ASUS GT-AC2900 devices before 3.0.0.4.386.42643 and Lyra Mini before 3.0.0.4_384_46630 allows authentication bypass when processing remote input from an unauthenticated user, leading to unauthorized access to the administrator interface. This relates to handle_request in router/httpd/httpd.c and auth_check in web_hook.o. An attacker-supplied value of \u0027\\0\u0027 matches the device\u0027s default value of \u0027\\0\u0027 in some situations. Note: All versions of Lyra Mini and earlier which are unsupported (End-of-Life, EOL) are also affected by this vulnerability, Consumers can mitigate this vulnerability by disabling the remote access features from WAN." }, { "lang": "es", "value": "La aplicaci\u00f3n de administrador en los dispositivos ASUS GT-AC2900 versiones anteriores a 3.0.0.4.386.42643, permite una omisi\u00f3n de autenticaci\u00f3n cuando es procesada la entrada remota de un usuario no autenticado, conllevando a un acceso no autorizado a la interfaz de administrador.\u0026#xa0;Esto se relaciona con la funci\u00f3n handle_request en el archivo router/httpd/httpd.c y auth_check en web_hook.o.\u0026#xa0;Un valor proporcionado por el atacante de \"\\0\" coincide con el valor predeterminado del dispositivo de \"\\0\" en algunas situaciones" } ], "id": "CVE-2021-32030", "lastModified": "2025-11-10T14:41:07.340", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "HIGH", "cvssData": { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "PARTIAL", "baseScore": 7.5, "confidentialityImpact": "PARTIAL", "integrityImpact": "PARTIAL", "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P", "version": "2.0" }, "exploitabilityScore": 10.0, "impactScore": 6.4, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" }, { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ] }, "published": "2021-05-06T15:15:07.973", "references": [ { "source": "cve@mitre.org", "tags": [ "Exploit", "Third Party Advisory", "Broken Link" ], "url": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md" }, { "source": "cve@mitre.org", "tags": [ "Product" ], "url": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/" }, { "source": "cve@mitre.org", "tags": [ "Product" ], "url": "https://www.asus.com/us/supportonly/lyra%20mini/helpdesk_bios/" }, { "source": "cve@mitre.org", "tags": [ "Exploit" ], "url": "https://www.atredis.com/blog/2021/4/30/asus-authentication-bypass" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "Broken Link" ], "url": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Product" ], "url": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "tags": [ "US Government Resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-32030" } ], "sourceIdentifier": "cve@mitre.org", "vulnStatus": "Analyzed", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-287" } ], "source": "nvd@nist.gov", "type": "Primary" }, { "description": [ { "lang": "en", "value": "CWE-287" } ], "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ] } }, "redhat_vex": { "current_release_date": "2026-03-27T14:04:55+00:00", "cve": "CVE-2021-32030", "id": "CVE-2021-32030", "initial_release_date": "2021-01-01T00:00:00+00:00", "product_status:known_not_affected": "1", "source": "Red Hat CSAF VEX", "status": "final", "title": "CVE-2021-32030", "url": "https://security.access.redhat.com/data/csaf/v2/vex/2021/cve-2021-32030.json", "version": "3" }, "vulnrichment": { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-03T23:17:28.509Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md" } ], "title": "CVE Program Container" }, { "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" } }, { "other": { "content": { "id": "CVE-2021-32030", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-06-06T03:55:25.546985Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2025-06-02", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-32030" }, "type": "kev" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-287", "description": "CWE-287 Improper Authentication", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-06-02T17:44:47.081Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-32030" } ], "timeline": [ { "lang": "en", "time": "2025-06-02T00:00:00.000Z", "value": "CVE-2021-32030 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "descriptions": [ { "lang": "en", "value": "The administrator application on ASUS GT-AC2900 devices before 3.0.0.4.386.42643 and Lyra Mini before 3.0.0.4_384_46630 allows authentication bypass when processing remote input from an unauthenticated user, leading to unauthorized access to the administrator interface. This relates to handle_request in router/httpd/httpd.c and auth_check in web_hook.o. An attacker-supplied value of \u0027\\0\u0027 matches the device\u0027s default value of \u0027\\0\u0027 in some situations. Note: All versions of Lyra Mini and earlier which are unsupported (End-of-Life, EOL) are also affected by this vulnerability, Consumers can mitigate this vulnerability by disabling the remote access features from WAN." } ], "problemTypes": [ { "descriptions": [ { "description": "n/a", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2025-02-06T13:42:24.620Z", "orgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "shortName": "mitre" }, "references": [ { "url": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/" }, { "url": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md" }, { "url": "https://www.atredis.com/blog/2021/4/30/asus-authentication-bypass" }, { "url": "https://www.asus.com/us/supportonly/lyra%20mini/helpdesk_bios/" } ], "x_legacyV4Record": { "CVE_data_meta": { "ASSIGNER": "cve@mitre.org", "ID": "CVE-2021-32030", "STATE": "PUBLIC" }, "affects": { "vendor": { "vendor_data": [ { "product": { "product_data": [ { "product_name": "n/a", "version": { "version_data": [ { "version_value": "n/a" } ] } } ] }, "vendor_name": "n/a" } ] } }, "data_format": "MITRE", "data_type": "CVE", "data_version": "4.0", "description": { "description_data": [ { "lang": "eng", "value": "The administrator application on ASUS GT-AC2900 devices before 3.0.0.4.386.42643 allows authentication bypass when processing remote input from an unauthenticated user, leading to unauthorized access to the administrator interface. This relates to handle_request in router/httpd/httpd.c and auth_check in web_hook.o. An attacker-supplied value of \u0027\\0\u0027 matches the device\u0027s default value of \u0027\\0\u0027 in some situations." } ] }, "problemtype": { "problemtype_data": [ { "description": [ { "lang": "eng", "value": "n/a" } ] } ] }, "references": { "reference_data": [ { "name": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/", "refsource": "MISC", "url": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/" }, { "name": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md", "refsource": "MISC", "url": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md" } ] } } } }, "cveMetadata": { "assignerOrgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "assignerShortName": "mitre", "cveId": "CVE-2021-32030", "datePublished": "2021-05-06T14:54:31.000Z", "dateReserved": "2021-05-05T00:00:00.000Z", "dateUpdated": "2025-10-21T23:25:47.016Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1" } } }
+
+### [(Shadowserver) CVE-2018-16670 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2018-16670)
+2026-12-31 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
+
+> pl/ref/description/" }, "exploit_availability": { "@id": "https://www
+
+{ "@context": { "@vocab": "https://www.variotdbs.pl/ref/VARIoTentry#", "affected_products": { "@id": "https://www.variotdbs.pl/ref/affected_products" }, "configurations": { "@id": "https://www.variotdbs.pl/ref/configurations" }, "credits": { "@id": "https://www.variotdbs.pl/ref/credits" }, "cvss": { "@id": "https://www.variotdbs.pl/ref/cvss/" }, "description": { "@id": "https://www.variotdbs.pl/ref/description/" }, "exploit_availability": { "@id": "https://www.variotdbs.pl/ref/exploit_availability/" }, "external_ids": { "@id": "https://www.variotdbs.pl/ref/external_ids/" }, "iot": { "@id": "https://www.variotdbs.pl/ref/iot/" }, "iot_taxonomy": { "@id": "https://www.variotdbs.pl/ref/iot_taxonomy/" }, "patch": { "@id": "https://www.variotdbs.pl/ref/patch/" }, "problemtype_data": { "@id": "https://www.variotdbs.pl/ref/problemtype_data/" }, "references": { "@id": "https://www.variotdbs.pl/ref/references/" }, "sources": { "@id": "https://www.variotdbs.pl/ref/sources/" }, "sources_release_date": { "@id": "https://www.variotdbs.pl/ref/sources_release_date/" }, "sources_update_date": { "@id": "https://www.variotdbs.pl/ref/sources_update_date/" }, "threat_type": { "@id": "https://www.variotdbs.pl/ref/threat_type/" }, "title": { "@id": "https://www.variotdbs.pl/ref/title/" }, "type": { "@id": "https://www.variotdbs.pl/ref/type/" } }, "@id": "https://www.variotdbs.pl/vuln/VAR-201809-0546", "affected_products": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/affected_products#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" }, "@id": "https://www.variotdbs.pl/ref/sources" } }, "data": [ { "model": "circarlife scada", "scope": "lt", "trust": 1.6, "vendor": "circontrol", "version": "4.3" }, { "model": "circarlife scada", "scope": "lt", "trust": 0.8, "vendor": "circontrol s a", "version": "4.3" }, { "model": null, "scope": "eq", "trust": 0.2, "vendor": "circarlife scada", "version": "*" } ], "sources": [ { "db": "IVD", "id": "e2fc09b0-39ab-11e9-8fa9-000c29342cb1" }, { "db": "CNVD", "id": "CNVD-2018-19569" }, { "db": "JVNDB", "id": "JVNDB-2018-009950" }, { "db": "NVD", "id": "CVE-2018-16670" } ] }, "configurations": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/configurations#", "children": { "@container": "@list" }, "cpe_match": { "@container": "@list" }, "data": { "@container": "@list" }, "nodes": { "@container": "@list" } }, "data": [ { "CVE_data_version": "4.0", "nodes": [ { "children": [], "cpe_match": [ { "cpe23Uri": "cpe:2.3:a:circontrol:circarlife_scada:*:*:*:*:*:*:*:*", "cpe_name": [], "versionEndExcluding": "4.3", "vulnerable": true } ], "operator": "OR" } ] } ], "sources": [ { "db": "NVD", "id": "CVE-2018-16670" } ] }, "cve": "CVE-2018-16670", "cvss": { "@context": { "cvssV2": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/cvss/cvssV2#" }, "@id": "https://www.variotdbs.pl/ref/cvss/cvssV2" }, "cvssV3": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/cvss/cvssV3#" }, "@id": "https://www.variotdbs.pl/ref/cvss/cvssV3/" }, "severity": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/cvss/severity#" }, "@id": "https://www.variotdbs.pl/ref/cvss/severity" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" }, "@id": "https://www.variotdbs.pl/ref/sources" } }, "data": [ { "cvssV2": [ { "acInsufInfo": false, "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "author": "NVD", "availabilityImpact": "NONE", "baseScore": 5.0, "confidentialityImpact": "PARTIAL", "exploitabilityScore": 10.0, "impactScore": 2.9, "integrityImpact": "NONE", "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "severity": "MEDIUM", "trust": 1.0, "userInteractionRequired": false, "vectorString": "AV:N/AC:L/Au:N/C:P/I:N/A:N", "version": "2.0" }, { "acInsufInfo": null, "accessComplexity": "Low", "accessVector": "Network", "authentication": "None", "author": "NVD", "availabilityImpact": "None", "baseScore": 5.0, "confidentialityImpact": "Partial", "exploitabilityScore": null, "id": "CVE-2018-16670", "impactScore": null, "integrityImpact": "None", "obtainAllPrivilege": null, "obtainOtherPrivilege": null, "obtainUserPrivilege": null, "severity": "Medium", "trust": 0.9, "userInteractionRequired": null, "vectorString": "AV:N/AC:L/Au:N/C:P/I:N/A:N", "version": "2.0" }, { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "author": "CNVD", "availabilityImpact": "NONE", "baseScore": 5.0, "confidentialityImpact": "PARTIAL", "exploitabilityScore": 10.0, "id": "CNVD-2018-19569", "impactScore": 2.9, "integrityImpact": "NONE", "severity": "MEDIUM", "trust": 0.6, "vectorString": "AV:N/AC:L/Au:N/C:P/I:N/A:N", "version": "2.0" }, { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "author": "IVD", "availabilityImpact": "NONE", "baseScore": 5.0, "confidentialityImpact": "PARTIAL", "exploitabilityScore": 10.0, "id": "e2fc09b0-39ab-11e9-8fa9-000c29342cb1", "impactScore": 2.9, "integrityImpact": "NONE", "severity": "MEDIUM", "trust": 0.2, "vectorString": "AV:N/AC:L/Au:N/C:P/I:N/A:N", "version": "2.9 [IVD]" } ], "cvssV3": [ { "attackComplexity": "LOW", "attackVector": "NETWORK", "author": "NVD", "availabilityImpact": "NONE", "baseScore": 5.3, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "exploitabilityScore": 3.9, "impactScore": 1.4, "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "trust": 1.0, "userInteraction": "NONE", "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N", "version": "3.0" }, { "attackComplexity": "Low", "attackVector": "Network", "author": "NVD", "availabilityImpact": "None", "baseScore": 5.3, "baseSeverity": "Medium", "confidentialityImpact": "Low", "exploitabilityScore": null, "id": "CVE-2018-16670", "impactScore": null, "integrityImpact": "None", "privilegesRequired": "None", "scope": "Unchanged", "trust": 0.8, "userInteraction": "None", "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N", "version": "3.0" } ], "severity": [ { "author": "NVD", "id": "CVE-2018-16670", "trust": 1.8, "value": "MEDIUM" }, { "author": "CNVD", "id": "CNVD-2018-19569", "trust": 0.6, "value": "MEDIUM" }, { "author": "CNNVD", "id": "CNNVD-201809-802", "trust": 0.6, "value": "MEDIUM" }, { "author": "IVD", "id": "e2fc09b0-39ab-11e9-8fa9-000c29342cb1", "trust": 0.2, "value": "MEDIUM" }, { "author": "VULMON", "id": "CVE-2018-16670", "trust": 0.1, "value": "MEDIUM" } ] } ], "sources": [ { "db": "IVD", "id": "e2fc09b0-39ab-11e9-8fa9-000c29342cb1" }, { "db": "CNVD", "id": "CNVD-2018-19569" }, { "db": "VULMON", "id": "CVE-2018-16670" }, { "db": "JVNDB", "id": "JVNDB-2018-009950" }, { "db": "CNNVD", "id": "CNNVD-201809-802" }, { "db": "NVD", "id": "CVE-2018-16670" } ] }, "description": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/description#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "An issue was discovered in CIRCONTROL CirCarLife before 4.3. There is PLC status disclosure due to lack of authentication for /html/devstat.html. CIRCONTROL CirCarLife Contains an authentication vulnerability.Information may be obtained. CIRCONTROL CirCarLife is a parking lot automation management system from Circontrol, Spain. A security vulnerability exists in CIRCONTROL CirCarLife prior to 4.3, which was caused by a lack of authentication for the /html/devstat.html file. This vulnerability can be exploited by a remote attacker to obtain status information about the PLC used at the charging station", "sources": [ { "db": "NVD", "id": "CVE-2018-16670" }, { "db": "JVNDB", "id": "JVNDB-2018-009950" }, { "db": "CNVD", "id": "CNVD-2018-19569" }, { "db": "IVD", "id": "e2fc09b0-39ab-11e9-8fa9-000c29342cb1" }, { "db": "VULMON", "id": "CVE-2018-16670" } ], "trust": 2.43 }, "external_ids": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/external_ids#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "db": "NVD", "id": "CVE-2018-16670", "trust": 3.3 }, { "db": "EXPLOIT-DB", "id": "45384", "trust": 1.9 }, { "db": "CNVD", "id": "CNVD-2018-19569", "trust": 0.8 }, { "db": "CNNVD", "id": "CNNVD-201809-802", "trust": 0.8 }, { "db": "JVNDB", "id": "JVNDB-2018-009950", "trust": 0.8 }, { "db": "IVD", "id": "E2FC09B0-39AB-11E9-8FA9-000C29342CB1", "trust": 0.2 }, { "db": "VULMON", "id": "CVE-2018-16670", "trust": 0.1 } ], "sources": [ { "db": "IVD", "id": "e2fc09b0-39ab-11e9-8fa9-000c29342cb1" }, { "db": "CNVD", "id": "CNVD-2018-19569" }, { "db": "VULMON", "id": "CVE-2018-16670" }, { "db": "JVNDB", "id": "JVNDB-2018-009950" }, { "db": "CNNVD", "id": "CNNVD-201809-802" }, { "db": "NVD", "id": "CVE-2018-16670" } ] }, "id": "VAR-201809-0546", "iot": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/iot#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": true, "sources": [ { "db": "IVD", "id": "e2fc09b0-39ab-11e9-8fa9-000c29342cb1" }, { "db": "CNVD", "id": "CNVD-2018-19569" } ], "trust": 1.37051283 }, "iot_taxonomy": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/iot_taxonomy#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "category": [ "ICS" ], "sub_category": null, "trust": 0.8 } ], "sources": [ { "db": "IVD", "id": "e2fc09b0-39ab-11e9-8fa9-000c29342cb1" }, { "db": "CNVD", "id": "CNVD-2018-19569" } ] }, "last_update_date": "2024-02-13T22:34:34.752000Z", "patch": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/patch#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "title": "Top Page", "trust": 0.8, "url": "http://circontrol.com/" }, { "title": "Exploits", "trust": 0.1, "url": "https://github.com/sadfud/exploits " }, { "title": "Kenzer Templates [5170] [DEPRECATED]", "trust": 0.1, "url": "https://github.com/arpsyndicate/kenzer-templates " } ], "sources": [ { "db": "VULMON", "id": "CVE-2018-16670" }, { "db": "JVNDB", "id": "JVNDB-2018-009950" } ] }, "problemtype_data": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/problemtype_data#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "problemtype": "CWE-287", "trust": 1.8 } ], "sources": [ { "db": "JVNDB", "id": "JVNDB-2018-009950" }, { "db": "NVD", "id": "CVE-2018-16670" } ] }, "references": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/references#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "trust": 1.9, "url": "https://www.exploit-db.com/exploits/45384/" }, { "trust": 1.7, "url": "https://github.com/sadfud/exploits/tree/master/real%20world/suites/cir-pwn-life" }, { "trust": 1.4, "url": "https://nvd.nist.gov/vuln/detail/cve-2018-16670" }, { "trust": 0.8, "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=cve-2018-16670" }, { "trust": 0.1, "url": "https://cwe.mitre.org/data/definitions/287.html" }, { "trust": 0.1, "url": "https://nvd.nist.gov" }, { "trust": 0.1, "url": "https://github.com/sadfud/exploits" } ], "sources": [ { "db": "CNVD", "id": "CNVD-2018-19569" }, { "db": "VULMON", "id": "CVE-2018-16670" }, { "db": "JVNDB", "id": "JVNDB-2018-009950" }, { "db": "CNNVD", "id": "CNNVD-201809-802" }, { "db": "NVD", "id": "CVE-2018-16670" } ] }, "sources": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#", "data": { "@container": "@list" } }, "data": [ { "db": "IVD", "id": "e2fc09b0-39ab-11e9-8fa9-000c29342cb1" }, { "db": "CNVD", "id": "CNVD-2018-19569" }, { "db": "VULMON", "id": "CVE-2018-16670" }, { "db": "JVNDB", "id": "JVNDB-2018-009950" }, { "db": "CNNVD", "id": "CNNVD-201809-802" }, { "db": "NVD", "id": "CVE-2018-16670" } ] }, "sources_release_date": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources_release_date#", "data": { "@container": "@list" } }, "data": [ { "date": "2018-09-21T00:00:00", "db": "IVD", "id": "e2fc09b0-39ab-11e9-8fa9-000c29342cb1" }, { "date": "2018-09-20T00:00:00", "db": "CNVD", "id": "CNVD-2018-19569" }, { "date": "2018-09-18T00:00:00", "db": "VULMON", "id": "CVE-2018-16670" }, { "date": "2018-11-30T00:00:00", "db": "JVNDB", "id": "JVNDB-2018-009950" }, { "date": "2018-09-19T00:00:00", "db": "CNNVD", "id": "CNNVD-201809-802" }, { "date": "2018-09-18T20:29:01.123000", "db": "NVD", "id": "CVE-2018-16670" } ] }, "sources_update_date": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources_update_date#", "data": { "@container": "@list" } }, "data": [ { "date": "2018-09-21T00:00:00", "db": "CNVD", "id": "CNVD-2018-19569" }, { "date": "2018-11-07T00:00:00", "db": "VULMON", "id": "CVE-2018-16670" }, { "date": "2018-11-30T00:00:00", "db": "JVNDB", "id": "JVNDB-2018-009950" }, { "date": "2018-09-19T00:00:00", "db": "CNNVD", "id": "CNNVD-201809-802" }, { "date": "2018-11-07T18:05:23.490000", "db": "NVD", "id": "CVE-2018-16670" } ] }, "threat_type": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/threat_type#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "remote", "sources": [ { "db": "CNNVD", "id": "CNNVD-201809-802" } ], "trust": 0.6 }, "title": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/title#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "CIRCONTROL CirCarLife Authentication vulnerability", "sources": [ { "db": "JVNDB", "id": "JVNDB-2018-009950" } ], "trust": 0.8 }, "type": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/type#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "authorization issue", "sources": [ { "db": "CNNVD", "id": "CNNVD-201809-802" } ], "trust": 0.6 } }
+
 ### [(Shadowserver) CVE-2023-36845 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2023-36845)
 2026-12-31 · CIRCL KEV (exploited CVEs)
 Evidence: first-party · single source · full text
@@ -912,22 +1114,6 @@ Evidence: first-party · single source · full text
 > \u003c/li\u003e\u003c/ul\u003e\u003cp\u003e\u003c/p\u003e" } ), "value": "A PHP External Variable Modification vulnerability in J-Web of Juniper Networks Junos OS on EX Series...
 
 { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-02T17:01:09.559Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "vendor-advisory", "mitigation", "x_transferred" ], "url": "https://supportportal.juniper.net/JSA72300" }, { "tags": [ "x_transferred" ], "url": "http://packetstormsecurity.com/files/174865/Juniper-SRX-Firewall-EX-Switch-Remote-Code-Execution.html" }, { "tags": [ "x_transferred" ], "url": "http://packetstormsecurity.com/files/176969/Juniper-SRX-Firewall-EX-Switch-Remote-Code-Execution.html" } ], "title": "CVE Program Container" }, { "metrics": [ { "other": { "content": { "id": "CVE-2023-36845", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2023-11-15T16:40:40.516848Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2023-11-13", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-36845" }, "type": "kev" } } ], "providerMetadata": { "dateUpdated": "2025-10-21T23:05:40.639Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-36845" } ], "timeline": [ { "lang": "en", "time": "2023-11-13T00:00:00.000Z", "value": "CVE-2023-36845 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "defaultStatus": "unaffected", "platforms": [ "EX Series", "SRX Series" ], "product": "Junos OS", "vendor": "Juniper Networks", "versions": [ { "lessThan": "20.4R3-S9", "status": "affected", "version": "0", "versionType": "semver" }, { "lessThan": "21.1*", "status": "affected", "version": "21.1", "versionType": "semver" }, { "lessThan": "21.2R3-S7", "status": "affected", "version": "21.2", "versionType": "semver" }, { "lessThan": "21.3R3-S5", "status": "affected", "version": "21.3", "versionType": "semver" }, { "lessThan": "21.4R3-S5", "status": "affected", "version": "21.4", "versionType": "semver" }, { "lessThan": "22.1R3-S4", "status": "affected", "version": "22.1", "versionType": "semver" }, { "lessThan": "22.2R3-S2", "status": "affected", "version": "22.2", "versionType": "semver" }, { "lessThan": "22.3R2-S2, 22.3R3-S1", "status": "affected", "version": "22.3", "versionType": "semver" }, { "lessThan": "22.4R2-S1, 22.4R3", "status": "affected", "version": "22.4", "versionType": "semver" }, { "lessThan": "23.2R1-S1, 23.2R2", "status": "affected", "version": "23,2", "versionType": "semver" } ] } ], "configurations": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "\u003cp\u003eThe following minimal configuration is necessary:\u003c/p\u003e\u003ccode\u003e\u0026nbsp; [system services web-management http]\u003c/code\u003e\u003cp\u003eor\u003c/p\u003e\u003ccode\u003e\u0026nbsp; [system services web-management https]\u003c/code\u003e\u003cbr\u003e" } ], "value": "The following minimal configuration is necessary:\n\n\u00a0 [system services web-management http]or\n\n\u00a0 [system services web-management https]" } ], "credits": [ { "lang": "en", "type": "finder", "value": "LYS, working with DEVCORE Internship Program" } ], "datePublic": "2023-08-17T16:00:00.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "A PHP External Variable Modification vulnerability in J-Web of Juniper Networks Junos OS on EX Series \n\n\u003cspan style=\"background-color: rgb(255, 255, 255);\"\u003eand SRX Series \u003c/span\u003e\n\nallows an unauthenticated, network-based attacker to remotely execute code.\u003cbr\u003e\u003cbr\u003eUsing a crafted request which sets the variable PHPRC an attacker is able to modify the PHP execution environment allowing the injection und execution of code\u003cspan style=\"background-color: rgb(255, 255, 255);\"\u003e.\u003c/span\u003e\n\n\u003cbr\u003e\u003cp\u003eThis issue affects Juniper Networks Junos OS on \u003cspan style=\"background-color: rgb(255, 255, 255);\"\u003eEX Series\u003c/span\u003e\n\n\n\u003cspan style=\"background-color: rgb(255, 255, 255);\"\u003eand \u003c/span\u003e\n\n\nSRX Series:\u003c/p\u003e\u003cp\u003e\u003c/p\u003e\u003cul\u003e\u003cli\u003eAll versions prior to \n\n\u003cspan style=\"background-color: rgb(255, 255, 255);\"\u003e20.4R3-S9;\u003c/span\u003e\u003c/li\u003e\u003cli\u003e\u003cspan style=\"background-color: rgb(255, 255, 255);\"\u003e21.1 versions 21.1R1 and later;\u003c/span\u003e\u003c/li\u003e\u003cli\u003e\u003cspan style=\"background-color: rgb(255, 255, 255);\"\u003e21.2 versions prior to\u0026nbsp;\u003cspan style=\"background-color: rgb(255, 255, 255);\"\u003e21.2R3-S7;\u003c/span\u003e\u003c/span\u003e\u003c/li\u003e\u003cli\u003e\u003cspan style=\"background-color: rgb(255, 255, 255);\"\u003e\u003cspan style=\"background-color: rgb(255, 255, 255);\"\u003e21.3 versions prior to\u0026nbsp;\u003cspan style=\"background-color: rgb(255, 255, 255);\"\u003e21.3R3-S5;\u003c/span\u003e\u003c/span\u003e\u003c/span\u003e\u003c/li\u003e\u003cli\u003e21.4 versions prior to 21.4R3-S5;\u003c/li\u003e\u003cli\u003e22.1 versions \n\nprior to \n\n22.1R3-S4;\u003c/li\u003e\u003cli\u003e22.2 versions \n\nprior to \n\n22.2R3-S2;\u003c/li\u003e\u003cli\u003e22.3 versions \n\nprior to \n\n22.3R2-S2, 22.3R3-S1;\u003c/li\u003e\u003cli\u003e22.4 versions \n\nprior to \n\n22.4R2-S1, 22.4R3;\u003c/li\u003e\u003cli\u003e23.2 versions prior to 23.2R1-S1, 23.2R2.\u003c/li\u003e\u003c/ul\u003e\u003cp\u003e\u003c/p\u003e" } ], "value": "A PHP External Variable Modification vulnerability in J-Web of Juniper Networks Junos OS on EX Series \n\nand SRX Series \n\nallows an unauthenticated, network-based attacker to remotely execute code.\n\nUsing a crafted request which sets the variable PHPRC an attacker is able to modify the PHP execution environment allowing the injection und execution of code.\n\n\nThis issue affects Juniper Networks Junos OS on EX Series\n\n\nand \n\n\nSRX Series:\n\n\n\n * All versions prior to \n\n20.4R3-S9;\n * 21.1 versions 21.1R1 and later;\n * 21.2 versions prior to\u00a021.2R3-S7;\n * 21.3 versions prior to\u00a021.3R3-S5;\n * 21.4 versions prior to 21.4R3-S5;\n * 22.1 versions \n\nprior to \n\n22.1R3-S4;\n * 22.2 versions \n\nprior to \n\n22.2R3-S2;\n * 22.3 versions \n\nprior to \n\n22.3R2-S2, 22.3R3-S1;\n * 22.4 versions \n\nprior to \n\n22.4R2-S1, 22.4R3;\n * 23.2 versions prior to 23.2R1-S1, 23.2R2." } ], "exploits": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Juniper SIRT is not aware of any malicious exploitation of this vulnerability.\u003cbr\u003e" } ], "value": "Juniper SIRT is not aware of any malicious exploitation of this vulnerability." } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-473", "description": "CWE-473 PHP External Variable Modification", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2024-02-02T17:06:19.472Z", "orgId": "8cbe9d5a-a066-4c94-8978-4b15efeae968", "shortName": "juniper" }, "references": [ { "tags": [ "vendor-advisory", "mitigation" ], "url": "https://supportportal.juniper.net/JSA72300" }, { "url": "http://packetstormsecurity.com/files/174865/Juniper-SRX-Firewall-EX-Switch-Remote-Code-Execution.html" }, { "url": "http://packetstormsecurity.com/files/176969/Juniper-SRX-Firewall-EX-Switch-Remote-Code-Execution.html" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "The following software releases have been updated to resolve this specific issue: \n\n\u003cspan style=\"background-color: rgb(255, 255, 255);\"\u003e20.4R3-S9*,\u0026nbsp;\u003c/span\u003e21.2R3-S7*,\u0026nbsp;21.3R3-S5,\u0026nbsp;21.4R3-S5*, 22.1R3-S4*, 22.2R3-S2, 22.3R2-S2, 22.3R3-S1*, 22.4R2-S1, 22.4R3*, 23.2R1-S1, 23.2R2*,\u0026nbsp;23.4R1*\u003cspan style=\"background-color: var(--wht);\"\u003e, and all subsequent releases.\u003c/span\u003e\u003cspan style=\"background-color: rgb(255, 255, 255);\"\u003e\u003cbr\u003e\u003c/span\u003e\n\n*Pending Publication\n\n\n\n\u003cbr\u003e" } ], "value": "The following software releases have been updated to resolve this specific issue: \n\n20.4R3-S9*,\u00a021.2R3-S7*,\u00a021.3R3-S5,\u00a021.4R3-S5*, 22.1R3-S4*, 22.2R3-S2, 22.3R2-S2, 22.3R3-S1*, 22.4R2-S1, 22.4R3*, 23.2R1-S1, 23.2R2*,\u00a023.4R1*, and all subsequent releases.\n\n\n*Pending Publication" } ], "source": { "defect": [ "1736942" ], "discovery": "EXTERNAL" }, "title": "Junos OS: EX and SRX Series: A PHP vulnerability in J-Web allows an unauthenticated to control an important environment variable", "workarounds": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Disable J-Web, or limit access to only trusted hosts.\u003cbr\u003e" } ], "value": "Disable J-Web, or limit access to only trusted hosts." } ], "x_generator": { "engine": "Vulnogram 0.1.0-dev" } } }, "cveMetadata": { "assignerOrgId": "8cbe9d5a-a066-4c94-8978-4b15efeae968", "assignerShortName": "juniper", "cveId": "CVE-2023-36845", "datePublished": "2023-08-17T19:17:57.183Z", "dateReserved": "2023-06-27T16:17:25.277Z", "dateUpdated": "2025-10-21T23:05:40.639Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2023-36845", "cwes": [ "CWE-473" ], "dateAdded": "2023-11-13", "dueDate": "2023-11-17", "forensicTriage": "No", "knownRansomwareCampaignUse": "Unknown", "notes": "https://supportportal.juniper.net/s/article/2023-08-Out-of-Cycle-Security-Bulletin-Junos-OS-SRX-Series-and-EX-Series-Multiple-vulnerabilities-in-J-Web-can-be-combined-to-allow-a-preAuth-Remote-Code-Execution?language=en_US ; https://nvd.nist.gov/vuln/detail/CVE-2023-36845", "product": "Junos OS", "requiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.", "shortDescription": "Juniper Junos OS on EX Series and SRX Series contains a PHP external variable modification vulnerability that allows an unauthenticated, network-based attacker to control an important environment variable. Using a crafted request, which sets the variable PHPRC, an attacker is able to modify the PHP execution environment allowing the injection und execution of code.", "vendorProject": "Juniper", "vulnerabilityName": "Juniper Junos OS EX Series and SRX Series PHP External Variable Modification Vulnerability" }, "epss": { "cve": "CVE-2023-36845", "date": "2026-12-25", "epss": "0.98672", "percentile": "0.99925" }, "fkie_nvd": { "cisaActionDue": "2023-11-17", "cisaExploitAdd": "2023-11-13", "cisaRequiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.", "cisaVulnerabilityName": "Juniper Junos OS EX Series and SRX Series PHP External Variable Modification Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:o:juniper:junos:*:*:*:*:*:*:*:*", "matchCriteriaId": "E3A96966-5060-4139-A124-D4E2C879FD6C", "versionEndExcluding": "20.4", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:-:*:*:*:*:*:*", "matchCriteriaId": "3D361B23-A3C2-444B-BEB8-E231DA950567", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r1:*:*:*:*:*:*", "matchCriteriaId": "20DDC6B7-BFC4-4F0B-8E68-442C23765BF2", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r1-s1:*:*:*:*:*:*", "matchCriteriaId": "037BA01C-3F5C-4503-A633-71765E9EF774", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r2:*:*:*:*:*:*", "matchCriteriaId": "C54B047C-4B38-40C0-9855-067DCF7E48BD", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r2-s1:*:*:*:*:*:*", "matchCriteriaId": "38984199-E332-4A9C-A4C0-78083D052E15", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r2-s2:*:*:*:*:*:*", "matchCriteriaId": "AA6526FB-2941-4D18-9B2E-472AD5A62A53", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3:*:*:*:*:*:*", "matchCriteriaId": "09876787-A40A-4340-9C12-8628C325353B", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s1:*:*:*:*:*:*", "matchCriteriaId": "41615104-C17E-44DA-AB0D-6E2053BD4EF4", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s2:*:*:*:*:*:*", "matchCriteriaId": "1981DE38-36B5-469D-917E-92717EE3ED53", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s3:*:*:*:*:*:*", "matchCriteriaId": "AFA68ACD-AAE5-4577-B734-23AAF77BC85A", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s4:*:*:*:*:*:*", "matchCriteriaId": "65948ABC-22BB-46D5-8545-0806EDB4B86E", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s5:*:*:*:*:*:*", "matchCriteriaId": "283E41CB-9A90-4521-96DC-F31AA592CFD8", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s6:*:*:*:*:*:*", "matchCriteriaId": "14EEA504-CBC5-4F6F-889A-D505EC4BB5B1", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s7:*:*:*:*:*:*", "matchCriteriaId": "977DEF80-0DB5-4828-97AC-09BB3111D585", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s8:*:*:*:*:*:*", "matchCriteriaId": "C445622E-8E57-4990-A71A-E1993BFCB91A", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r1:*:*:*:*:*:*", "matchCriteriaId": "625BA7E6-D2AD-4A48-9B94-24328BE5B06A", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r1-s1:*:*:*:*:*:*", "matchCriteriaId": "F462F4E3-762C-429F-8D25-5521100DD37C", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r2:*:*:*:*:*:*", "matchCriteriaId": "C0BC9DAC-D6B5-4C5E-8C73-6E550D9A30F5", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r2-s1:*:*:*:*:*:*", "matchCriteriaId": "689FE1AE-7A85-4FB6-AB02-E732F23581B6", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r2-s2:*:*:*:*:*:*", "matchCriteriaId": "79E56DAC-75AD-4C81-9835-634B40C15DA6", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r3:*:*:*:*:*:*", "matchCriteriaId": "A0040FE2-7ECD-4755-96CE-E899BA298E0C", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r3-s1:*:*:*:*:*:*", "matchCriteriaId": "076AB086-BB79-4583-AAF7-A5233DFB2F95", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r3-s2:*:*:*:*:*:*", "matchCriteriaId": "72E2DDF6-01DF-4880-AB60-B3DA3281E88D", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r3-s3:*:*:*:*:*:*", "matchCriteriaId": "54010163-0810-4CF5-95FE-7E62BC6CA4F9", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r3-s4:*:*:*:*:*:*", "matchCriteriaId": "5C1C3B09-3800-493E-A319-57648305FE6E", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r3-s5:*:*:*:*:*:*", "matchCriteriaId": "4BFDCC2B-FAB5-4164-8D70-28E4DFF052AD", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:-:*:*:*:*:*:*", "matchCriteriaId": "216E7DDE-453D-481F-92E2-9F8466CDDA3F", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r1:*:*:*:*:*:*", "matchCriteriaId": "A52AF794-B36B-43A6-82E9-628658624B0A", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r1-s1:*:*:*:*:*:*", "matchCriteriaId": "3998DC76-F72F-4452-9150-652140B113EB", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r1-s2:*:*:*:*:*:*", "matchCriteriaId": "36ED4552-2420-45F9-B6E4-6DA2B2B12870", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r2:*:*:*:*:*:*", "matchCriteriaId": "C28A14E7-7EA0-4757-9764-E39A27CFDFA5", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r2-s1:*:*:*:*:*:*", "matchCriteriaId": "4A43752D-A4AF-4B4E-B95B-192E42883A5B", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r2-s2:*:*:*:*:*:*", "matchCriteriaId": "42986538-E9D0-4C2E-B1C4-A763A4EE451B", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r3:*:*:*:*:*:*", "matchCriteriaId": "DE22CA01-EA7E-4EE5-B59F-EE100688C1DA", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r3-s1:*:*:*:*:*:*", "matchCriteriaId": "E596ABD9-6ECD-48DC-B770-87B7E62EA345", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r3-s2:*:*:*:*:*:*", "matchCriteriaId": "71745D02-D226-44DC-91AD-678C85F5E6FC", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r3-s3:*:*:*:*:*:*", "matchCriteriaId": "39E44B09-7310-428C-8144-AE9DB0484D1F", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r3-s4:*:*:*:*:*:*", "matchCriteriaId": "53938295-8999-4316-9DED-88E24D037852", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r3-s5:*:*:*:*:*:*", "matchCriteriaId": "2307BF56-640F-49A8-B060-6ACB0F653A61", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r3-s6:*:*:*:*:*:*", "matchCriteriaId": "737DDF96-7B1D-44E2-AD0F-E2F50858B2A3", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:-:*:*:*:*:*:*", "matchCriteriaId": "2E7D597D-F6B6-44C3-9EBC-4FA0686ACB5C", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r1:*:*:*:*:*:*", "matchCriteriaId": "CC78A4CB-D617-43FC-BB51-287D2D0C44ED", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r1-s1:*:*:*:*:*:*", "matchCriteriaId": "30FF67F8-1E3C-47A8-8859-709B3614BA6E", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r1-s2:*:*:*:*:*:*", "matchCriteriaId": "0C7C507E-C85E-4BC6-A3B0-549516BAB524", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r2:*:*:*:*:*:*", "matchCriteriaId": "6514CDE8-35DC-469F-89A3-078684D18F7A", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r2-s1:*:*:*:*:*:*", "matchCriteriaId": "4624565D-8F59-44A8-B7A8-01AD579745E7", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r2-s2:*:*:*:*:*:*", "matchCriteriaId": "4BF8CD82-C338-4D9A-8C98-FCB3CEAA9227", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r3:*:*:*:*:*:*", "matchCriteriaId": "57E08E70-1AF3-4BA5-9A09-06DFE9663ADE", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r3-s1:*:*:*:*:*:*", "matchCriteriaId": "255B6F20-D32F-42C1-829C-AE9C7923558A", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r3-s2:*:*:*:*:*:*", "matchCriteriaId": "90AE30DB-C448-4FE9-AC11-FF0F27CDA227", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r3-s3:*:*:*:*:*:*", "matchCriteriaId": "93F324AE-65D3-4CFC-AEAB-898CE1BD05CD", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r3-s4:*:*:*:*:*:*", "matchCriteriaId": "3CCBB2F4-F05B-4CC5-9B1B-ECCB798D0483", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:-:*:*:*:*:*:*", "matchCriteriaId": "79ED3CE8-CC57-43AB-9A26-BBC87816062D", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r1:*:*:*:*:*:*", "matchCriteriaId": "4310D2D9-A8A6-48F8-9384-0A0692A1E1C3", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r1-s1:*:*:*:*:*:*", "matchCriteriaId": "9962B01C-C57C-4359-9532-676AB81CE8B0", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r1-s2:*:*:*:*:*:*", "matchCriteriaId": "62178549-B679-4902-BFDB-2993803B7FCE", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r2:*:*:*:*:*:*", "matchCriteriaId": "9AD697DF-9738-4276-94ED-7B9380CD09F5", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r2-s1:*:*:*:*:*:*", "matchCriteriaId": "09FF5818-0803-4646-A386-D7C645EE58A3", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r2-s2:*:*:*:*:*:*", "matchCriteriaId": "2229FA59-EB24-49A2-85CE-F529A8DE6BA7", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r3:*:*:*:*:*:*", "matchCriteriaId": "0CB280D8-C5D8-4B51-A879-496ACCDE4538", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r3-s1:*:*:*:*:*:*", "matchCriteriaId": "5F3F54F1-75B3-400D-A735-2C27C8CEBE79", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r3-s2:*:*:*:*:*:*", "matchCriteriaId": "476A49E7-37E9-40F9-BF2D-9BBFFAA1DFFC", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r3-s3:*:*:*:*:*:*", "matchCriteriaId": "0A5B196A-2AF1-4AE5-9148-A75A572807BC", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r3-s4:*:*:*:*:*:*", "matchCriteriaId": "3B457616-2D91-4913-9A7D-038BBF8F1F66", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.1:r1:*:*:*:*:*:*", "matchCriteriaId": "3F96EBE9-2532-4E35-ABA5-CA68830476A4", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.1:r1-s1:*:*:*:*:*:*", "matchCriteriaId": "B4D936AE-FD74-4823-A824-2D9F24C25BFB", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.1:r1-s2:*:*:*:*:*:*", "matchCriteriaId": "E117E493-F4E1-4568-88E3-F243C74A2662", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.1:r2:*:*:*:*:*:*", "matchCriteriaId": "01E3E308-FD9C-4686-8C35-8472A0E99F0D", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.1:r2-s1:*:*:*:*:*:*", "matchCriteriaId": "3683A8F5-EE0E-4936-A005-DF7F6B75DED3", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.1:r2-s2:*:*:*:*:*:*", "matchCriteriaId": "1B615DBA-8C53-41D4-B264-D3EED8578471", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.1:r3:*:*:*:*:*:*", "matchCriteriaId": "B3124DD0-9E42-4896-9060-CB7DD07FC342", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.1:r3-s1:*:*:*:*:*:*", "matchCriteriaId": "44F6FD6C-03AF-4D2C-B411-A753DE12A2DA", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.1:r3-s2:*:*:*:*:*:*", "matchCriteriaId": "D49FFB60-BA71-4902-9404-E67162919ADC", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.1:r3-s3:*:*:*:*:*:*", "matchCriteriaId": "EFF72FCA-C440-4D43-9BDB-F712DB413717", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.2:r1:*:*:*:*:*:*", "matchCriteriaId": "E949B21B-AD62-4022-9088-06313277479E", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.2:r1-s1:*:*:*:*:*:*", "matchCriteriaId": "8D862E6F-0D01-4B25-8340-888C30F75A2F", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.2:r1-s2:*:*:*:*:*:*", "matchCriteriaId": "2F28F73E-8563-41B9-A313-BBAAD5B57A67", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.2:r2:*:*:*:*:*:*", "matchCriteriaId": "E37D4694-C80B-475E-AB5B-BB431F59C5E1", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.2:r2-s1:*:*:*:*:*:*", "matchCriteriaId": "5EC0D2D2-4922-4675-8A2C-57A08D7BE334", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.2:r2-s2:*:*:*:*:*:*", "matchCriteriaId": "9EC91F9D-DEDA-46B4-A39F-59A2CDB86C2E", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.2:r3:*:*:*:*:*:*", "matchCriteriaId": "591AA3E6-62A2-4A1A-A04C-E808F71D8B6E", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.2:r3-s1:*:*:*:*:*:*", "matchCriteriaId": "786F993E-32CB-492A-A7CC-A7E4F48EA8B9", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.3:r1:*:*:*:*:*:*", "matchCriteriaId": "19519212-51DD-4448-B115-8A20A40192CC", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.3:r1-s1:*:*:*:*:*:*", "matchCriteriaId": "5CC9909E-AE9F-414D-99B1-83AA04D5297B", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.3:r1-s2:*:*:*:*:*:*", "matchCriteriaId": "FDE9E767-4713-4EA2-8D00-1382975A4A15", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.3:r2:*:*:*:*:*:*", "matchCriteriaId": "59DDA54E-6845-47EB-AE3C-5EC6BD33DFA7", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.3:r2-s1:*:*:*:*:*:*", "matchCriteriaId": "574730B0-56C8-4A03-867B-1737148ED9B1", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.4:r1:*:*:*:*:*:*", "matchCriteriaId": "28E42A41-7965-456B-B0AF-9D3229CE4D4C", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.4:r1-s1:*:*:*:*:*:*", "matchCriteriaId": "CB1A77D6-D3AD-481B-979C-8F778530B175", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.4:r1-s2:*:*:*:*:*:*", "matchCriteriaId": "3A064B6B-A99B-4D8D-A62D-B00C7870BC30", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.4:r2:*:*:*:*:*:*", "matchCriteriaId": "40813417-A938-4F74-A419-8C5188A35486", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:23.2:r1:*:*:*:*:*:*", "matchCriteriaId": "4B3B2FE1-C228-46BE-AC76-70C2687050AE", "vulnerable": true } ], "negate": false, "operator": "OR" }, { "cpeMatch": [ { "criteria": "cpe:2.3:h:juniper:srx100:-:*:*:*:*:*:*:*", "matchCriteriaId": "561C1113-3D59-4DD9-ADA7-3C9ECC4632EC", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx110:-:*:*:*:*:*:*:*", "matchCriteriaId": "78C6D8A0-92D3-4FD3-BCC1-CC7C87B76317", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx1400:-:*:*:*:*:*:*:*", "matchCriteriaId": "927EAB8B-EC3B-4B12-85B9-5517EBA49A30", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx1500:-:*:*:*:*:*:*:*", "matchCriteriaId": "2CEBF85C-736A-4E7D-956A-3E8210D4F70B", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx210:-:*:*:*:*:*:*:*", "matchCriteriaId": "CD647C15-A686-4C8F-A766-BC29404C0FED", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx220:-:*:*:*:*:*:*:*", "matchCriteriaId": "45AB1622-1AED-4CD7-98F1-67779CDFC321", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx240:-:*:*:*:*:*:*:*", "matchCriteriaId": "89276D88-3B8D-4168-A2CD-0920297485F2", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx240h2:-:*:*:*:*:*:*:*", "matchCriteriaId": "E020556B-693F-4963-BA43-3164AB50FA49", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx240m:-:*:*:*:*:*:*:*", "matchCriteriaId": "AB0D31FF-0812-42B8-B25E-03C35EC1B021", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx300:-:*:*:*:*:*:*:*", "matchCriteriaId": "BB5AB24B-2B43-43DD-AE10-F758B4B19F2A", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx320:-:*:*:*:*:*:*:*", "matchCriteriaId": "80F9DC32-5ADF-4430-B1A6-357D0B29DB78", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx340:-:*:*:*:*:*:*:*", "matchCriteriaId": "8B82D4C4-7A65-409A-926F-33C054DCBFBA", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx3400:-:*:*:*:*:*:*:*", "matchCriteriaId": "746C3882-2A5B-4215-B259-EB1FD60C513D", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx345:-:*:*:*:*:*:*:*", "matchCriteriaId": "CE535749-F4CE-4FFA-B23D-BF09C92481E5", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx3600:-:*:*:*:*:*:*:*", "matchCriteriaId": "DDE64EC0-7E42-43AF-A8FA-1A233BD3E3BC", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx380:-:*:*:*:*:*:*:*", "matchCriteriaId": "2305DA9D-E6BA-48F4-80CF-9E2DE7661B2F", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx4000:-:*:*:*:*:*:*:*", "matchCriteriaId": "06A03463-6B1D-4DBA-9E89-CAD5E899B98B", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx4100:-:*:*:*:*:*:*:*", "matchCriteriaId": "3AA8999C-8AE4-416F-BA2A-B1A21F33B4D7", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx4200:-:*:*:*:*:*:*:*", "matchCriteriaId": "CCC5F6F5-4347-49D3-909A-27A3A96D36C9", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx4600:-:*:*:*:*:*:*:*", "matchCriteriaId": "56BA6B86-D3F4-4496-AE46-AC513C6560FA", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx5000:-:*:*:*:*:*:*:*", "matchCriteriaId": "5ABA347C-3EF3-4F75-B4D1-54590A57C2BC", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx5400:-:*:*:*:*:*:*:*", "matchCriteriaId": "2FDDC897-747F-44DD-9599-7266F9B5B7B1", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx550:-:*:*:*:*:*:*:*", "matchCriteriaId": "62FC145A-D477-4C86-89E7-F70F52773801", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx550_hm:-:*:*:*:*:*:*:*", "matchCriteriaId": "06685D0E-A075-49A5-9EF4-34F0F795C8C6", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx550m:-:*:*:*:*:*:*:*", "matchCriteriaId": "52F0B735-8C49-4B08-950A-296C9CDE43CA", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx5600:-:*:*:*:*:*:*:*", "matchCriteriaId": "68CA098D-CBE4-4E62-9EC0-43E1B6098710", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx5800:-:*:*:*:*:*:*:*", "matchCriteriaId": "66F474D4-79B6-4525-983C-9A9011BD958B", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:srx650:-:*:*:*:*:*:*:*", "matchCriteriaId": "8AA424D4-4DBF-4E8C-96B8-E37741B5403E", "vulnerable": false } ], "negate": false, "operator": "OR" } ], "operator": "AND" }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:o:juniper:junos:*:*:*:*:*:*:*:*", "matchCriteriaId": "E3A96966-5060-4139-A124-D4E2C879FD6C", "versionEndExcluding": "20.4", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:-:*:*:*:*:*:*", "matchCriteriaId": "3D361B23-A3C2-444B-BEB8-E231DA950567", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r1:*:*:*:*:*:*", "matchCriteriaId": "20DDC6B7-BFC4-4F0B-8E68-442C23765BF2", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r1-s1:*:*:*:*:*:*", "matchCriteriaId": "037BA01C-3F5C-4503-A633-71765E9EF774", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r2:*:*:*:*:*:*", "matchCriteriaId": "C54B047C-4B38-40C0-9855-067DCF7E48BD", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r2-s1:*:*:*:*:*:*", "matchCriteriaId": "38984199-E332-4A9C-A4C0-78083D052E15", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r2-s2:*:*:*:*:*:*", "matchCriteriaId": "AA6526FB-2941-4D18-9B2E-472AD5A62A53", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3:*:*:*:*:*:*", "matchCriteriaId": "09876787-A40A-4340-9C12-8628C325353B", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s1:*:*:*:*:*:*", "matchCriteriaId": "41615104-C17E-44DA-AB0D-6E2053BD4EF4", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s2:*:*:*:*:*:*", "matchCriteriaId": "1981DE38-36B5-469D-917E-92717EE3ED53", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s3:*:*:*:*:*:*", "matchCriteriaId": "AFA68ACD-AAE5-4577-B734-23AAF77BC85A", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s4:*:*:*:*:*:*", "matchCriteriaId": "65948ABC-22BB-46D5-8545-0806EDB4B86E", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s5:*:*:*:*:*:*", "matchCriteriaId": "283E41CB-9A90-4521-96DC-F31AA592CFD8", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s6:*:*:*:*:*:*", "matchCriteriaId": "14EEA504-CBC5-4F6F-889A-D505EC4BB5B1", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s7:*:*:*:*:*:*", "matchCriteriaId": "977DEF80-0DB5-4828-97AC-09BB3111D585", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s8:*:*:*:*:*:*", "matchCriteriaId": "C445622E-8E57-4990-A71A-E1993BFCB91A", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r1:*:*:*:*:*:*", "matchCriteriaId": "625BA7E6-D2AD-4A48-9B94-24328BE5B06A", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r1-s1:*:*:*:*:*:*", "matchCriteriaId": "F462F4E3-762C-429F-8D25-5521100DD37C", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r2:*:*:*:*:*:*", "matchCriteriaId": "C0BC9DAC-D6B5-4C5E-8C73-6E550D9A30F5", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r2-s1:*:*:*:*:*:*", "matchCriteriaId": "689FE1AE-7A85-4FB6-AB02-E732F23581B6", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r2-s2:*:*:*:*:*:*", "matchCriteriaId": "79E56DAC-75AD-4C81-9835-634B40C15DA6", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r3:*:*:*:*:*:*", "matchCriteriaId": "A0040FE2-7ECD-4755-96CE-E899BA298E0C", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r3-s1:*:*:*:*:*:*", "matchCriteriaId": "076AB086-BB79-4583-AAF7-A5233DFB2F95", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r3-s2:*:*:*:*:*:*", "matchCriteriaId": "72E2DDF6-01DF-4880-AB60-B3DA3281E88D", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r3-s3:*:*:*:*:*:*", "matchCriteriaId": "54010163-0810-4CF5-95FE-7E62BC6CA4F9", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r3-s4:*:*:*:*:*:*", "matchCriteriaId": "5C1C3B09-3800-493E-A319-57648305FE6E", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r3-s5:*:*:*:*:*:*", "matchCriteriaId": "4BFDCC2B-FAB5-4164-8D70-28E4DFF052AD", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:-:*:*:*:*:*:*", "matchCriteriaId": "216E7DDE-453D-481F-92E2-9F8466CDDA3F", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r1:*:*:*:*:*:*", "matchCriteriaId": "A52AF794-B36B-43A6-82E9-628658624B0A", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r1-s1:*:*:*:*:*:*", "matchCriteriaId": "3998DC76-F72F-4452-9150-652140B113EB", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r1-s2:*:*:*:*:*:*", "matchCriteriaId": "36ED4552-2420-45F9-B6E4-6DA2B2B12870", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r2:*:*:*:*:*:*", "matchCriteriaId": "C28A14E7-7EA0-4757-9764-E39A27CFDFA5", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r2-s1:*:*:*:*:*:*", "matchCriteriaId": "4A43752D-A4AF-4B4E-B95B-192E42883A5B", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r2-s2:*:*:*:*:*:*", "matchCriteriaId": "42986538-E9D0-4C2E-B1C4-A763A4EE451B", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r3:*:*:*:*:*:*", "matchCriteriaId": "DE22CA01-EA7E-4EE5-B59F-EE100688C1DA", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r3-s1:*:*:*:*:*:*", "matchCriteriaId": "E596ABD9-6ECD-48DC-B770-87B7E62EA345", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r3-s2:*:*:*:*:*:*", "matchCriteriaId": "71745D02-D226-44DC-91AD-678C85F5E6FC", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r3-s3:*:*:*:*:*:*", "matchCriteriaId": "39E44B09-7310-428C-8144-AE9DB0484D1F", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r3-s4:*:*:*:*:*:*", "matchCriteriaId": "53938295-8999-4316-9DED-88E24D037852", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r3-s5:*:*:*:*:*:*", "matchCriteriaId": "2307BF56-640F-49A8-B060-6ACB0F653A61", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.2:r3-s6:*:*:*:*:*:*", "matchCriteriaId": "737DDF96-7B1D-44E2-AD0F-E2F50858B2A3", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:-:*:*:*:*:*:*", "matchCriteriaId": "2E7D597D-F6B6-44C3-9EBC-4FA0686ACB5C", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r1:*:*:*:*:*:*", "matchCriteriaId": "CC78A4CB-D617-43FC-BB51-287D2D0C44ED", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r1-s1:*:*:*:*:*:*", "matchCriteriaId": "30FF67F8-1E3C-47A8-8859-709B3614BA6E", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r1-s2:*:*:*:*:*:*", "matchCriteriaId": "0C7C507E-C85E-4BC6-A3B0-549516BAB524", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r2:*:*:*:*:*:*", "matchCriteriaId": "6514CDE8-35DC-469F-89A3-078684D18F7A", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r2-s1:*:*:*:*:*:*", "matchCriteriaId": "4624565D-8F59-44A8-B7A8-01AD579745E7", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r2-s2:*:*:*:*:*:*", "matchCriteriaId": "4BF8CD82-C338-4D9A-8C98-FCB3CEAA9227", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r3:*:*:*:*:*:*", "matchCriteriaId": "57E08E70-1AF3-4BA5-9A09-06DFE9663ADE", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r3-s1:*:*:*:*:*:*", "matchCriteriaId": "255B6F20-D32F-42C1-829C-AE9C7923558A", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r3-s2:*:*:*:*:*:*", "matchCriteriaId": "90AE30DB-C448-4FE9-AC11-FF0F27CDA227", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r3-s3:*:*:*:*:*:*", "matchCriteriaId": "93F324AE-65D3-4CFC-AEAB-898CE1BD05CD", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.3:r3-s4:*:*:*:*:*:*", "matchCriteriaId": "3CCBB2F4-F05B-4CC5-9B1B-ECCB798D0483", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:-:*:*:*:*:*:*", "matchCriteriaId": "79ED3CE8-CC57-43AB-9A26-BBC87816062D", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r1:*:*:*:*:*:*", "matchCriteriaId": "4310D2D9-A8A6-48F8-9384-0A0692A1E1C3", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r1-s1:*:*:*:*:*:*", "matchCriteriaId": "9962B01C-C57C-4359-9532-676AB81CE8B0", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r1-s2:*:*:*:*:*:*", "matchCriteriaId": "62178549-B679-4902-BFDB-2993803B7FCE", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r2:*:*:*:*:*:*", "matchCriteriaId": "9AD697DF-9738-4276-94ED-7B9380CD09F5", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r2-s1:*:*:*:*:*:*", "matchCriteriaId": "09FF5818-0803-4646-A386-D7C645EE58A3", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r2-s2:*:*:*:*:*:*", "matchCriteriaId": "2229FA59-EB24-49A2-85CE-F529A8DE6BA7", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r3:*:*:*:*:*:*", "matchCriteriaId": "0CB280D8-C5D8-4B51-A879-496ACCDE4538", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r3-s1:*:*:*:*:*:*", "matchCriteriaId": "5F3F54F1-75B3-400D-A735-2C27C8CEBE79", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r3-s2:*:*:*:*:*:*", "matchCriteriaId": "476A49E7-37E9-40F9-BF2D-9BBFFAA1DFFC", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r3-s3:*:*:*:*:*:*", "matchCriteriaId": "0A5B196A-2AF1-4AE5-9148-A75A572807BC", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.4:r3-s4:*:*:*:*:*:*", "matchCriteriaId": "3B457616-2D91-4913-9A7D-038BBF8F1F66", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.1:r1:*:*:*:*:*:*", "matchCriteriaId": "3F96EBE9-2532-4E35-ABA5-CA68830476A4", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.1:r1-s1:*:*:*:*:*:*", "matchCriteriaId": "B4D936AE-FD74-4823-A824-2D9F24C25BFB", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.1:r1-s2:*:*:*:*:*:*", "matchCriteriaId": "E117E493-F4E1-4568-88E3-F243C74A2662", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.1:r2:*:*:*:*:*:*", "matchCriteriaId": "01E3E308-FD9C-4686-8C35-8472A0E99F0D", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.1:r2-s1:*:*:*:*:*:*", "matchCriteriaId": "3683A8F5-EE0E-4936-A005-DF7F6B75DED3", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.1:r2-s2:*:*:*:*:*:*", "matchCriteriaId": "1B615DBA-8C53-41D4-B264-D3EED8578471", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.1:r3:*:*:*:*:*:*", "matchCriteriaId": "B3124DD0-9E42-4896-9060-CB7DD07FC342", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.1:r3-s1:*:*:*:*:*:*", "matchCriteriaId": "44F6FD6C-03AF-4D2C-B411-A753DE12A2DA", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.1:r3-s2:*:*:*:*:*:*", "matchCriteriaId": "D49FFB60-BA71-4902-9404-E67162919ADC", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.1:r3-s3:*:*:*:*:*:*", "matchCriteriaId": "EFF72FCA-C440-4D43-9BDB-F712DB413717", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.2:r1:*:*:*:*:*:*", "matchCriteriaId": "E949B21B-AD62-4022-9088-06313277479E", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.2:r1-s1:*:*:*:*:*:*", "matchCriteriaId": "8D862E6F-0D01-4B25-8340-888C30F75A2F", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.2:r1-s2:*:*:*:*:*:*", "matchCriteriaId": "2F28F73E-8563-41B9-A313-BBAAD5B57A67", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.2:r2:*:*:*:*:*:*", "matchCriteriaId": "E37D4694-C80B-475E-AB5B-BB431F59C5E1", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.2:r2-s1:*:*:*:*:*:*", "matchCriteriaId": "5EC0D2D2-4922-4675-8A2C-57A08D7BE334", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.2:r2-s2:*:*:*:*:*:*", "matchCriteriaId": "9EC91F9D-DEDA-46B4-A39F-59A2CDB86C2E", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.2:r3:*:*:*:*:*:*", "matchCriteriaId": "591AA3E6-62A2-4A1A-A04C-E808F71D8B6E", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.2:r3-s1:*:*:*:*:*:*", "matchCriteriaId": "786F993E-32CB-492A-A7CC-A7E4F48EA8B9", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.3:r1:*:*:*:*:*:*", "matchCriteriaId": "19519212-51DD-4448-B115-8A20A40192CC", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.3:r1-s1:*:*:*:*:*:*", "matchCriteriaId": "5CC9909E-AE9F-414D-99B1-83AA04D5297B", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.3:r1-s2:*:*:*:*:*:*", "matchCriteriaId": "FDE9E767-4713-4EA2-8D00-1382975A4A15", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.3:r2:*:*:*:*:*:*", "matchCriteriaId": "59DDA54E-6845-47EB-AE3C-5EC6BD33DFA7", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.3:r2-s1:*:*:*:*:*:*", "matchCriteriaId": "574730B0-56C8-4A03-867B-1737148ED9B1", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.4:r1:*:*:*:*:*:*", "matchCriteriaId": "28E42A41-7965-456B-B0AF-9D3229CE4D4C", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.4:r1-s1:*:*:*:*:*:*", "matchCriteriaId": "CB1A77D6-D3AD-481B-979C-8F778530B175", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.4:r1-s2:*:*:*:*:*:*", "matchCriteriaId": "3A064B6B-A99B-4D8D-A62D-B00C7870BC30", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:22.4:r2:*:*:*:*:*:*", "matchCriteriaId": "40813417-A938-4F74-A419-8C5188A35486", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:23.2:r1:*:*:*:*:*:*", "matchCriteriaId": "4B3B2FE1-C228-46BE-AC76-70C2687050AE", "vulnerable": true } ], "negate": false, "operator": "OR" }, { "cpeMatch": [ { "criteria": "cpe:2.3:h:juniper:ex2200:-:*:*:*:*:*:*:*", "matchCriteriaId": "AE3D4F71-8476-4F0D-A976-A308D6483D6D", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex2200-c:-:*:*:*:*:*:*:*", "matchCriteriaId": "F7BD5636-93D5-4C06-964F-00055DF6B2B8", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex2200-vc:-:*:*:*:*:*:*:*", "matchCriteriaId": "D066A90D-F7F2-4EA5-8F0C-D0E189DDB05D", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex2300:-:*:*:*:*:*:*:*", "matchCriteriaId": "3B3302CB-457F-4BD2-B80B-F70FB4C4542E", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex2300-24mp:-:*:*:*:*:*:*:*", "matchCriteriaId": "B3A0D9C0-34D3-430F-ABFA-B68010A8825D", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex2300-24p:-:*:*:*:*:*:*:*", "matchCriteriaId": "5E04B126-F290-4242-BB80-5F573D623E6E", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex2300-24t:-:*:*:*:*:*:*:*", "matchCriteriaId": "671D9977-7657-48C7-A07C-4AED54380A86", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex2300-48mp:-:*:*:*:*:*:*:*", "matchCriteriaId": "0E100C3C-070D-4132-927F-756538B91491", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex2300-48p:-:*:*:*:*:*:*:*", "matchCriteriaId": "2032E7DD-96FD-48B7-922C-5FE04675796C", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex2300-48t:-:*:*:*:*:*:*:*", "matchCriteriaId": "2D907D6A-B7C4-4A10-AA58-0F908575A435", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex2300-c:-:*:*:*:*:*:*:*", "matchCriteriaId": "979C3597-C53B-4F4B-9EA7-126DA036C86D", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex2300m:-:*:*:*:*:*:*:*", "matchCriteriaId": "62A536DA-5A57-4255-AB22-F99F8B7FF62A", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex3200:-:*:*:*:*:*:*:*", "matchCriteriaId": "4C7A20FC-A19F-4881-A0E8-C440E9FE60D0", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex3300:-:*:*:*:*:*:*:*", "matchCriteriaId": "FC326549-217D-4194-8310-AB398D6FF3F0", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex3300-vc:-:*:*:*:*:*:*:*", "matchCriteriaId": "D32B9B26-8BF0-4C56-A9BF-D9BBAEA50506", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex3400:-:*:*:*:*:*:*:*", "matchCriteriaId": "47DAF5E7-E610-4D74-8573-41C16D642837", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4200:-:*:*:*:*:*:*:*", "matchCriteriaId": "53269C69-3D1E-4F05-8EF6-81743D7A699E", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4200-vc:-:*:*:*:*:*:*:*", "matchCriteriaId": "E0F54ADF-7C13-4AA6-B61E-627D4DBB1CF3", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300:-:*:*:*:*:*:*:*", "matchCriteriaId": "E594D6DC-87F6-40D2-8268-ED6021462168", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-24p:-:*:*:*:*:*:*:*", "matchCriteriaId": "7BEA4BC3-093F-4DE6-BED1-2C7D2FC2C8A5", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-24p-s:-:*:*:*:*:*:*:*", "matchCriteriaId": "592377CC-4044-4FDD-A3DF-CBF25754EE4D", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-24t:-:*:*:*:*:*:*:*", "matchCriteriaId": "D12E8275-EF6B-44F9-A7D8-A769CDB5EED5", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-24t-s:-:*:*:*:*:*:*:*", "matchCriteriaId": "D3E63215-246E-49F3-A537-8A90D512DAB0", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-32f:-:*:*:*:*:*:*:*", "matchCriteriaId": "AD1A5E69-928A-41A0-8B9B-91F307D99854", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-32f-dc:-:*:*:*:*:*:*:*", "matchCriteriaId": "2B71953D-016D-4E72-B598-55667A507681", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-32f-s:-:*:*:*:*:*:*:*", "matchCriteriaId": "CABBC37B-EB93-424D-A1E7-4686039C0955", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-48mp:-:*:*:*:*:*:*:*", "matchCriteriaId": "24526B69-E3E3-4249-80A4-A886BED5C07E", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-48mp-s:-:*:*:*:*:*:*:*", "matchCriteriaId": "B2209605-65B6-44B3-9700-9EC543BF2408", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-48p:-:*:*:*:*:*:*:*", "matchCriteriaId": "C3C348CF-65C1-4A53-8F4F-99B5A4113679", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-48p-s:-:*:*:*:*:*:*:*", "matchCriteriaId": "60CB5F91-DC40-4D09-BB93-4539B8581877", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-48t:-:*:*:*:*:*:*:*", "matchCriteriaId": "ADE8EB69-95DD-44E9-80A6-F2B5E34BBD5B", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-48t-afi:-:*:*:*:*:*:*:*", "matchCriteriaId": "EEEDB14F-E74A-4C48-A969-1D22D7F7C7C8", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-48t-dc:-:*:*:*:*:*:*:*", "matchCriteriaId": "CBE3866E-109E-479F-9FFE-3F6E81C0DE7C", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-48t-dc-afi:-:*:*:*:*:*:*:*", "matchCriteriaId": "8A17D793-5F01-4818-956D-D6BC5A6C4CEE", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-48t-s:-:*:*:*:*:*:*:*", "matchCriteriaId": "EF4C3E8E-C8B4-42A5-8DB6-7E8114FCC030", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-48tafi:-:*:*:*:*:*:*:*", "matchCriteriaId": "77AF34EC-A154-4042-BE0B-B2BA9EEDEE93", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-48tdc:-:*:*:*:*:*:*:*", "matchCriteriaId": "E9FD3D9F-B49C-48EC-8AE1-FE3B399809DE", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-48tdc-afi:-:*:*:*:*:*:*:*", "matchCriteriaId": "10DC1840-7409-4BD0-9522-B55B1166CF9C", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-mp:-:*:*:*:*:*:*:*", "matchCriteriaId": "F9EECCB3-37B3-4146-8F8C-4BBFF84499E9", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300-vc:-:*:*:*:*:*:*:*", "matchCriteriaId": "303ADB06-5CB5-44DA-8387-39FACC539EF0", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4300m:-:*:*:*:*:*:*:*", "matchCriteriaId": "F07B0E0B-D2F2-4CF1-A8EA-A1E8DE83BBB4", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4400:-:*:*:*:*:*:*:*", "matchCriteriaId": "4B43F6CB-0595-4957-8B3B-ADD4EA84D8C2", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4500:-:*:*:*:*:*:*:*", "matchCriteriaId": "DDEE8AE4-B393-442C-AD68-4AC43E76A8F3", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4500-vc:-:*:*:*:*:*:*:*", "matchCriteriaId": "9D842407-7A13-47C7-BBC9-FB0E978221CB", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4550:-:*:*:*:*:*:*:*", "matchCriteriaId": "D7E98077-92AF-4E3E-96F0-2E6F9D6343D9", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4550-vc:-:*:*:*:*:*:*:*", "matchCriteriaId": "0B84C72A-C314-46FB-8DD8-1DF29C6C4B0D", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4550\\/vc:-:*:*:*:*:*:*:*", "matchCriteriaId": "3612D798-7A5F-4068-A5A2-92173893450E", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4600:-:*:*:*:*:*:*:*", "matchCriteriaId": "D1BB20B5-EA30-4E8E-9055-2E629648436A", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4600-vc:-:*:*:*:*:*:*:*", "matchCriteriaId": "A3ECB975-D1A0-4318-9C5E-752A3C98F76F", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex4650:-:*:*:*:*:*:*:*", "matchCriteriaId": "2B425BB1-3C78-42B1-A6C1-216E514191F0", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex6200:-:*:*:*:*:*:*:*", "matchCriteriaId": "F6CC1C89-B37F-4C5F-9F79-12997C79711D", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex6210:-:*:*:*:*:*:*:*", "matchCriteriaId": "71FF88C7-89CB-4E04-BADA-AD64F8060C6C", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex8200:-:*:*:*:*:*:*:*", "matchCriteriaId": "4AFE829C-325D-4E66-A6A2-A81BE8BCAB72", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex8200-vc:-:*:*:*:*:*:*:*", "matchCriteriaId": "B74B12A6-1CE2-4293-ABA5-E3F23E15485C", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex8208:-:*:*:*:*:*:*:*", "matchCriteriaId": "72E67A5A-0DFF-42D9-81A7-570E9BCA463D", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex8216:-:*:*:*:*:*:*:*", "matchCriteriaId": "B51C5371-51E9-40AE-8619-BC1267DD1D08", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex9200:-:*:*:*:*:*:*:*", "matchCriteriaId": "D08A8D94-134A-41E7-8396-70D8B0735E9C", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex9204:-:*:*:*:*:*:*:*", "matchCriteriaId": "86E82CE3-F43D-4B29-A64D-B14ADB6CC357", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex9208:-:*:*:*:*:*:*:*", "matchCriteriaId": "13C0199E-B9F0-41D3-B625-083990517CDF", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex9214:-:*:*:*:*:*:*:*", "matchCriteriaId": "8790B456-DFC7-4E82-9A0C-C89787139B79", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex9250:-:*:*:*:*:*:*:*", "matchCriteriaId": "1CCB1E61-07A1-40B0-B616-F1A6E06D11C4", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex9251:-:*:*:*:*:*:*:*", "matchCriteriaId": "079290E9-DCC5-43F7-9480-64874DBF2696", "vulnerable": false }, { "criteria": "cpe:2.3:h:juniper:ex9253:-:*:*:*:*:*:*:*", "matchCriteriaId": "2EA71434-CCBF-4A55-8B30-D213A43E8641", "vulnerable": false } ], "negate": false, "operator": "OR" } ], "operator": "AND" } ], "descriptions": [ { "lang": "en", "value": "A PHP External Variable Modification vulnerability in J-Web of Juniper Networks Junos OS on EX Series \n\nand SRX Series \n\nallows an unauthenticated, network-based attacker to remotely execute code.\n\nUsing a crafted request which sets the variable PHPRC an attacker is able to modify the PHP execution environment allowing the injection und execution of code.\n\n\nThis issue affects Juniper Networks Junos OS on EX Series\n\n\nand \n\n\nSRX Series:\n\n\n\n * All versions prior to \n\n20.4R3-S9;\n * 21.1 versions 21.1R1 and later;\n * 21.2 versions prior to\u00a021.2R3-S7;\n * 21.3 versions prior to\u00a021.3R3-S5;\n * 21.4 versions prior to 21.4R3-S5;\n * 22.1 versions \n\nprior to \n\n22.1R3-S4;\n * 22.2 versions \n\nprior to \n\n22.2R3-S2;\n * 22.3 versions \n\nprior to \n\n22.3R2-S2, 22.3R3-S1;\n * 22.4 versions \n\nprior to \n\n22.4R2-S1, 22.4R3;\n * 23.2 versions prior to 23.2R1-S1, 23.2R2.\n\n\n\n\n" }, { "lang": "es", "value": "Una vulnerabilidad de modificaci\u00f3n de variable externa PHP en J-Web de Juniper Networks Junos OS en las series EX y SRX permite a un atacante no autenticado basado en red ejecutar c\u00f3digo de forma remota. Mediante una solicitud manipulada que establece la variable PHPRC, un atacante puede modificar el entorno de ejecuci\u00f3n de PHP, lo que permite la inyecci\u00f3n y ejecuci\u00f3n de c\u00f3digo. Este problema afecta al sistema operativo Junos de Juniper Networks en las series EX y SRX: \n* Todas las versiones anteriores a 20.4R3-S9; \n* 21.1: versiones 21.1R1 y posteriores; \n* 21.2: versiones anteriores a 21.2R3-S7; \n* 21.3: versiones anteriores a 21.3R3-S5; \n* 21.4: versiones anteriores a 21.4R3-S5; \n* 22.1: versiones anteriores a 22.1R3-S4; \n* 22.2: versiones anteriores a 22.2R3-S2; \n* 22.3: versiones anteriores a 22.3R2-S2, 22.3R3-S1; \n* 22.4: versiones anteriores a 22.4R2-S1, 22.4R3; \n* 23.2: versiones anteriores a 23.2R1-S1, 23.2R2." } ], "id": "CVE-2023-36845", "lastModified": "2024-11-21T08:10:44.177", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "sirt@juniper.net", "type": "Primary" } ] }, "published": "2023-08-17T20:15:10.360", "references": [ { "source": "sirt@juniper.net", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/174865/Juniper-SRX-Firewall-EX-Switch-Remote-Code-Execution.html" }, { "source": "sirt@juniper.net", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/176969/Juniper-SRX-Firewall-EX-Switch-Remote-Code-Execution.html" }, { "source": "sirt@juniper.net", "tags": [ "Mitigation", "Vendor Advisory" ], "url": "https://supportportal.juniper.net/JSA72300" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/174865/Juniper-SRX-Firewall-EX-Switch-Remote-Code-Execution.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/176969/Juniper-SRX-Firewall-EX-Switch-Remote-Code-Execution.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mitigation", "Vendor Advisory" ], "url": "https://supportportal.juniper.net/JSA72300" } ], "sourceIdentifier": "sirt@juniper.net", "vulnStatus": "Undergoing Analysis", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-473" } ], "source": "sirt@juniper.net", "type": "Secondary" }, { "description": [ { "lang": "en", "value": "NVD-CWE-Other" } ], "source": "nvd@nist.gov", "type": "Primary" } ] }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "defaultStatus": "unaffected", "platforms": [ "EX Series", "SRX Series" ], "product": "Junos OS", "vendor": "Juniper Networks", "versions": [ { "lessThan": "20.4R3-S9", "status": "affected", "version": "0", "versionType": "semver" }, { "lessThan": "21.1*", "status": "affected", "version": "21.1", "versionType": "semver" }, { "lessThan": "21.2R3-S7", "status": "affected", "version": "21.2", "versionType": "semver" }, { "lessThan": "21.3R3-S5", "status": "affected", "version": "21.3", "versionType": "semver" }, { "lessThan": "21.4R3-S5", "status": "affected", "version": "21.4", "versionType": "semver" }, { "lessThan": "22.1R3-S4", "status": "affected", "version": "22.1", "versionType": "semver" }, { "lessThan": "22.2R3-S2", "status": "affected", "version": "22.2", "versionType": "semver" }, { "lessThan": "22.3R2-S2, 22.3R3-S1", "status": "affected", "version": "22.3", "versionType": "semver" }, { "lessThan": "22.4R2-S1, 22.4R3", "status": "affected", "version": "22.4", "versionType": "semver" }, { "lessThan": "23.2R1-S1, 23.2R2", "status": "affected", "version": "23,2", "versionType": "semver" } ] } ], "source": "sirt@juniper.net" } ], "cisaActionDue": "2023-11-17", "cisaExploitAdd": "2023-11-13", "cisaRequiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.", "cisaVulnerabilityName": "Juniper Junos OS EX Series and SRX Series PHP External Variable Modification Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:o:juniper:junos:*:*:*:*:*:*:*:*", "matchCriteriaId": "E3A96966-5060-4139-A124-D4E2C879FD6C", "versionEndExcluding": "20.4", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:-:*:*:*:*:*:*", "matchCriteriaId": "3D361B23-A3C2-444B-BEB8-E231DA950567", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r1:*:*:*:*:*:*", "matchCriteriaId": "20DDC6B7-BFC4-4F0B-8E68-442C23765BF2", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r1-s1:*:*:*:*:*:*", "matchCriteriaId": "037BA01C-3F5C-4503-A633-71765E9EF774", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r2:*:*:*:*:*:*", "matchCriteriaId": "C54B047C-4B38-40C0-9855-067DCF7E48BD", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r2-s1:*:*:*:*:*:*", "matchCriteriaId": "38984199-E332-4A9C-A4C0-78083D052E15", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r2-s2:*:*:*:*:*:*", "matchCriteriaId": "AA6526FB-2941-4D18-9B2E-472AD5A62A53", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3:*:*:*:*:*:*", "matchCriteriaId": "09876787-A40A-4340-9C12-8628C325353B", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s1:*:*:*:*:*:*", "matchCriteriaId": "41615104-C17E-44DA-AB0D-6E2053BD4EF4", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s2:*:*:*:*:*:*", "matchCriteriaId": "1981DE38-36B5-469D-917E-92717EE3ED53", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s3:*:*:*:*:*:*", "matchCriteriaId": "AFA68ACD-AAE5-4577-B734-23AAF77BC85A", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s4:*:*:*:*:*:*", "matchCriteriaId": "65948ABC-22BB-46D5-8545-0806EDB4B86E", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s5:*:*:*:*:*:*", "matchCriteriaId": "283E41CB-9A90-4521-96DC-F31AA592CFD8", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s6:*:*:*:*:*:*", "matchCriteriaId": "14EEA504-CBC5-4F6F-889A-D505EC4BB5B1", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s7:*:*:*:*:*:*", "matchCriteriaId": "977DEF80-0DB5-4828-97AC-09BB3111D585", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:20.4:r3-s8:*:*:*:*:*:*", "matchCriteriaId": "C445622E-8E57-4990-A71A-E1993BFCB91A", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r1:*:*:*:*:*:*", "matchCriteriaId": "625BA7E6-D2AD-4A48-9B94-24328BE5B06A", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r1-s1:*:*:*:*:*:*", "matchCriteriaId": "F462F4E3-762C-429F-8D25-5521100DD37C", "vulnerable": true }, { "criteria": "cpe:2.3:o:juniper:junos:21.1:r2:*:*:*:*:*:*", "matchCriteriaId": "C0BC9DAC-D6B5-4C5E-8C73-6E550D9A30F5", "vulnerable": true
-
-### [(Shadowserver) CVE-2022-25438 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2022-25438)
-2026-12-31 · CIRCL KEV (exploited CVEs)
-Evidence: first-party · single source · full text
-
-> 8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "exploitabilityScore": 3
-
-{ "@context": { "@vocab": "https://www.variotdbs.pl/ref/VARIoTentry#", "affected_products": { "@id": "https://www.variotdbs.pl/ref/affected_products" }, "configurations": { "@id": "https://www.variotdbs.pl/ref/configurations" }, "credits": { "@id": "https://www.variotdbs.pl/ref/credits" }, "cvss": { "@id": "https://www.variotdbs.pl/ref/cvss/" }, "description": { "@id": "https://www.variotdbs.pl/ref/description/" }, "exploit_availability": { "@id": "https://www.variotdbs.pl/ref/exploit_availability/" }, "external_ids": { "@id": "https://www.variotdbs.pl/ref/external_ids/" }, "iot": { "@id": "https://www.variotdbs.pl/ref/iot/" }, "iot_taxonomy": { "@id": "https://www.variotdbs.pl/ref/iot_taxonomy/" }, "patch": { "@id": "https://www.variotdbs.pl/ref/patch/" }, "problemtype_data": { "@id": "https://www.variotdbs.pl/ref/problemtype_data/" }, "references": { "@id": "https://www.variotdbs.pl/ref/references/" }, "sources": { "@id": "https://www.variotdbs.pl/ref/sources/" }, "sources_release_date": { "@id": "https://www.variotdbs.pl/ref/sources_release_date/" }, "sources_update_date": { "@id": "https://www.variotdbs.pl/ref/sources_update_date/" }, "threat_type": { "@id": "https://www.variotdbs.pl/ref/threat_type/" }, "title": { "@id": "https://www.variotdbs.pl/ref/title/" }, "type": { "@id": "https://www.variotdbs.pl/ref/type/" } }, "@id": "https://www.variotdbs.pl/vuln/VAR-202203-0588", "affected_products": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/affected_products#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" }, "@id": "https://www.variotdbs.pl/ref/sources" } }, "data": [ { "model": "ac9", "scope": "eq", "trust": 1.0, "vendor": "tenda", "version": "15.03.2.21" }, { "model": "ac9", "scope": "eq", "trust": 0.6, "vendor": "tenda", "version": "v15.03.2.21" } ], "sources": [ { "db": "CNVD", "id": "CNVD-2022-26241" }, { "db": "NVD", "id": "CVE-2022-25438" } ] }, "configurations": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/configurations#", "children": { "@container": "@list" }, "cpe_match": { "@container": "@list" }, "data": { "@container": "@list" }, "nodes": { "@container": "@list" } }, "data": [ { "CVE_data_version": "4.0", "nodes": [ { "children": [ { "children": [], "cpe_match": [ { "cpe23Uri": "cpe:2.3:o:tenda:ac9_firmware:15.03.2.21:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true } ], "operator": "OR" }, { "children": [], "cpe_match": [ { "cpe23Uri": "cpe:2.3:h:tenda:ac9:-:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": false } ], "operator": "OR" } ], "cpe_match": [], "operator": "AND" } ] } ], "sources": [ { "db": "NVD", "id": "CVE-2022-25438" } ] }, "cve": "CVE-2022-25438", "cvss": { "@context": { "cvssV2": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/cvss/cvssV2#" }, "@id": "https://www.variotdbs.pl/ref/cvss/cvssV2" }, "cvssV3": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/cvss/cvssV3#" }, "@id": "https://www.variotdbs.pl/ref/cvss/cvssV3/" }, "severity": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/cvss/severity#" }, "@id": "https://www.variotdbs.pl/ref/cvss/severity" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" }, "@id": "https://www.variotdbs.pl/ref/sources" } }, "data": [ { "cvssV2": [ { "acInsufInfo": false, "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "author": "NVD", "availabilityImpact": "COMPLETE", "baseScore": 10.0, "confidentialityImpact": "COMPLETE", "exploitabilityScore": 10.0, "impactScore": 10.0, "integrityImpact": "COMPLETE", "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "severity": "HIGH", "trust": 1.0, "userInteractionRequired": false, "vectorString": "AV:N/AC:L/Au:N/C:C/I:C/A:C", "version": "2.0" }, { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "author": "CNVD", "availabilityImpact": "COMPLETE", "baseScore": 10.0, "confidentialityImpact": "COMPLETE", "exploitabilityScore": 10.0, "id": "CNVD-2022-26241", "impactScore": 10.0, "integrityImpact": "COMPLETE", "severity": "HIGH", "trust": 0.6, "vectorString": "AV:N/AC:L/Au:N/C:C/I:C/A:C", "version": "2.0" } ], "cvssV3": [ { "attackComplexity": "LOW", "attackVector": "NETWORK", "author": "NVD", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "exploitabilityScore": 3.9, "impactScore": 5.9, "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "trust": 1.0, "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" } ], "severity": [ { "author": "NVD", "id": "CVE-2022-25438", "trust": 1.0, "value": "CRITICAL" }, { "author": "CNVD", "id": "CNVD-2022-26241", "trust": 0.6, "value": "HIGH" }, { "author": "CNNVD", "id": "CNNVD-202203-1850", "trust": 0.6, "value": "CRITICAL" } ] } ], "sources": [ { "db": "CNVD", "id": "CNVD-2022-26241" }, { "db": "NVD", "id": "CVE-2022-25438" }, { "db": "CNNVD", "id": "CNNVD-202203-1850" } ] }, "description": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/description#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "Tenda AC9 v15.03.2.21 was discovered to contain a remote command execution (RCE) vulnerability via the SetIPTVCfg function. The Tenda AC9 is a wireless router from the Chinese company Tenda. The vulnerability stems from the fact that the dosystemcmd parameter in the sub_a3550 function fails to properly filter the special elements that construct the code segment", "sources": [ { "db": "NVD", "id": "CVE-2022-25438" }, { "db": "CNVD", "id": "CNVD-2022-26241" } ], "trust": 1.44 }, "external_ids": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/external_ids#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "db": "NVD", "id": "CVE-2022-25438", "trust": 2.2 }, { "db": "CNVD", "id": "CNVD-2022-26241", "trust": 0.6 }, { "db": "CNNVD", "id": "CNNVD-202203-1850", "trust": 0.6 } ], "sources": [ { "db": "CNVD", "id": "CNVD-2022-26241" }, { "db": "NVD", "id": "CVE-2022-25438" }, { "db": "CNNVD", "id": "CNNVD-202203-1850" } ] }, "id": "VAR-202203-0588", "iot": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/iot#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": true, "sources": [ { "db": "CNVD", "id": "CNVD-2022-26241" } ], "trust": 1.04830826 }, "iot_taxonomy": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/iot_taxonomy#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "category": [ "Network device" ], "sub_category": null, "trust": 0.6 } ], "sources": [ { "db": "CNVD", "id": "CNVD-2022-26241" } ] }, "last_update_date": "2023-12-18T13:46:45.294000Z", "patch": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/patch#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "title": "Patch for Tenda AC9 Command Injection Vulnerability (CNVD-2022-26241)", "trust": 0.6, "url": "https://www.cnvd.org.cn/patchinfo/show/328736" }, { "title": "Tenda AC9 Fixes for command injection vulnerabilities", "trust": 0.6, "url": "http://www.cnnvd.org.cn/web/xxk/bdxqbyid.tag?id=186931" } ], "sources": [ { "db": "CNVD", "id": "CNVD-2022-26241" }, { "db": "CNNVD", "id": "CNNVD-202203-1850" } ] }, "problemtype_data": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/problemtype_data#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "problemtype": "CWE-78", "trust": 1.0 } ], "sources": [ { "db": "NVD", "id": "CVE-2022-25438" } ] }, "references": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/references#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "trust": 2.2, "url": "https://github.com/ephaha/iot_vuln/tree/main/tenda/ac9/11" }, { "trust": 0.6, "url": "https://cxsecurity.com/cveshow/cve-2022-25438/" } ], "sources": [ { "db": "CNVD", "id": "CNVD-2022-26241" }, { "db": "NVD", "id": "CVE-2022-25438" }, { "db": "CNNVD", "id": "CNNVD-202203-1850" } ] }, "sources": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#", "data": { "@container": "@list" } }, "data": [ { "db": "CNVD", "id": "CNVD-2022-26241" }, { "db": "NVD", "id": "CVE-2022-25438" }, { "db": "CNNVD", "id": "CNNVD-202203-1850" } ] }, "sources_release_date": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources_release_date#", "data": { "@container": "@list" } }, "data": [ { "date": "2022-04-06T00:00:00", "db": "CNVD", "id": "CNVD-2022-26241" }, { "date": "2022-03-18T21:15:08.210000", "db": "NVD", "id": "CVE-2022-25438" }, { "date": "2022-03-18T00:00:00", "db": "CNNVD", "id": "CNNVD-202203-1850" } ] }, "sources_update_date": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources_update_date#", "data": { "@container": "@list" } }, "data": [ { "date": "2022-04-06T00:00:00", "db": "CNVD", "id": "CNVD-2022-26241" }, { "date": "2023-08-08T14:21:49.707000", "db": "NVD", "id": "CVE-2022-25438" }, { "date": "2022-03-28T00:00:00", "db": "CNNVD", "id": "CNNVD-202203-1850" } ] }, "threat_type": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/threat_type#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "remote", "sources": [ { "db": "CNNVD", "id": "CNNVD-202203-1850" } ], "trust": 0.6 }, "title": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/title#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "Tenda AC9 Command Injection Vulnerability (CNVD-2022-26241)", "sources": [ { "db": "CNVD", "id": "CNVD-2022-26241" } ], "trust": 0.6 }, "type": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/type#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "command injection", "sources": [ { "db": "CNNVD", "id": "CNNVD-202203-1850" } ], "trust": 0.6 } }
-
-### [(Shadowserver) CVE-2024-54763 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2024-54763)
-2026-12-31 · CIRCL KEV (exploited CVEs)
-Evidence: first-party · single source · full text
-
-> com/Shuanunio/CVE_Requests/blob/main/ipTIME/A2004/ipTIME_A2004_unauthorized_access_vulnerability_first
-
-{ "containers": { "adp": [ { "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 6.5, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "LOW", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N", "version": "3.1" } }, { "other": { "content": { "id": "CVE-2024-54763", "options": [ { "Exploitation": "poc" }, { "Automatable": "no" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2025-01-07T21:32:06.829463Z", "version": "2.0.3" }, "type": "ssvc" } } ], "problemTypes": [ { "descriptions": [ { "description": "CWE-noinfo Not enough information", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-01-07T21:34:32.942Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "exploit" ], "url": "https://github.com/Shuanunio/CVE_Requests/blob/main/ipTIME/A2004/ipTIME_A2004_unauthorized_access_vulnerability_first.md" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "descriptions": [ { "lang": "en", "value": "An access control issue in the component /login/hostinfo.cgi of ipTIME A2004 v12.17.0 allows attackers to obtain sensitive information without authentication." } ], "problemTypes": [ { "descriptions": [ { "description": "n/a", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2025-01-06T22:07:19.297Z", "orgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "shortName": "mitre" }, "references": [ { "url": "https://github.com/Shuanunio/CVE_Requests/blob/main/ipTIME/A2004/ipTIME_A2004_unauthorized_access_vulnerability_first.md" } ] } }, "cveMetadata": { "assignerOrgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "assignerShortName": "mitre", "cveId": "CVE-2024-54763", "datePublished": "2025-01-06T00:00:00.000Z", "dateReserved": "2024-12-06T00:00:00.000Z", "dateUpdated": "2025-01-07T21:34:32.942Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2024-54763", "date": "2027-01-01", "epss": "0.00847", "percentile": "0.60049" }, "fkie_nvd": { "descriptions": [ { "lang": "en", "value": "An access control issue in the component /login/hostinfo.cgi of ipTIME A2004 v12.17.0 allows attackers to obtain sensitive information without authentication." }, { "lang": "es", "value": "Un problema de control de acceso en el componente /login/hostinfo.cgi de ipTIME A2004 v12.17.0 permite a los atacantes obtener informaci\u00f3n confidencial sin autenticaci\u00f3n." } ], "id": "CVE-2024-54763", "lastModified": "2025-01-07T22:15:30.950", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 6.5, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "LOW", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 2.5, "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ] }, "published": "2025-01-06T22:15:10.737", "references": [ { "source": "cve@mitre.org", "url": "https://github.com/Shuanunio/CVE_Requests/blob/main/ipTIME/A2004/ipTIME_A2004_unauthorized_access_vulnerability_first.md" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "url": "https://github.com/Shuanunio/CVE_Requests/blob/main/ipTIME/A2004/ipTIME_A2004_unauthorized_access_vulnerability_first.md" } ], "sourceIdentifier": "cve@mitre.org", "vulnStatus": "Awaiting Analysis" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "source": "cve@mitre.org" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "An access control issue in the component /login/hostinfo.cgi of ipTIME A2004 v12.17.0 allows attackers to obtain sensitive information without authentication." }, { "lang": "es", "value": "Un problema de control de acceso en el componente /login/hostinfo.cgi de ipTIME A2004 v12.17.0 permite a los atacantes obtener informaci\u00f3n confidencial sin autenticaci\u00f3n." } ], "id": "CVE-2024-54763", "lastModified": "2026-06-17T08:10:40.387", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 6.5, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "LOW", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 2.5, "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2024-54763", "options": [ { "exploitation": "poc" }, { "automatable": "no" }, { "technicalImpact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2025-01-07T21:32:06.829463Z", "version": "2.0.3" } } ] }, "published": "2025-01-06T22:15:10.737", "references": [ { "source": "cve@mitre.org", "url": "https://github.com/Shuanunio/CVE_Requests/blob/main/ipTIME/A2004/ipTIME_A2004_unauthorized_access_vulnerability_first.md" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "url": "https://github.com/Shuanunio/CVE_Requests/blob/main/ipTIME/A2004/ipTIME_A2004_unauthorized_access_vulnerability_first.md" } ], "sourceIdentifier": "cve@mitre.org", "vulnStatus": "Deferred" } }, "redhat_vex": { "current_release_date": "2026-03-27T09:33:58+00:00", "cve": "CVE-2024-54763", "id": "CVE-2024-54763", "initial_release_date": "2024-01-01T00:00:00+00:00", "product_status:known_not_affected": "1", "source": "Red Hat CSAF VEX", "status": "final", "title": "CVE-2024-54763", "url": "https://security.access.redhat.com/data/csaf/v2/vex/2024/cve-2024-54763.json", "version": "3" }, "vulnrichment": { "containers": { "adp": [ { "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 6.5, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "LOW", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N", "version": "3.1" } }, { "other": { "content": { "id": "CVE-2024-54763", "options": [ { "Exploitation": "poc" }, { "Automatable": "no" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2025-01-07T21:32:06.829463Z", "version": "2.0.3" }, "type": "ssvc" } } ], "problemTypes": [ { "descriptions": [ { "description": "CWE-noinfo Not enough information", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-01-07T21:34:18.082Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "exploit" ], "url": "https://github.com/Shuanunio/CVE_Requests/blob/main/ipTIME/A2004/ipTIME_A2004_unauthorized_access_vulnerability_first.md" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "descriptions": [ { "lang": "en", "value": "An access control issue in the component /login/hostinfo.cgi of ipTIME A2004 v12.17.0 allows attackers to obtain sensitive information without authentication." } ], "problemTypes": [ { "descriptions": [ { "description": "n/a", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2025-01-06T22:07:19.297024", "orgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "shortName": "mitre" }, "references": [ { "url": "https://github.com/Shuanunio/CVE_Requests/blob/main/ipTIME/A2004/ipTIME_A2004_unauthorized_access_vulnerability_first.md" } ] } }, "cveMetadata": { "assignerOrgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "assignerShortName": "mitre", "cveId": "CVE-2024-54763", "datePublished": "2025-01-06T00:00:00", "dateReserved": "2024-12-06T00:00:00", "dateUpdated": "2025-01-07T21:34:32.942Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1" } } }
 
 ### [(Shadowserver) CVE-2023-41266 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2023-41266)
 2026-12-31 · CIRCL KEV (exploited CVEs)
@@ -937,13 +1123,13 @@ Evidence: first-party · single source · full text
 
 { "containers": { "adp": [ { "affected": [ { "cpes": [ "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_12:*:*:enterprise:windows:*:*" ], "defaultStatus": "unknown", "product": "qlik_sense", "vendor": "qlik", "versions": [ { "lessThanOrEqual": "august_2022", "status": "affected", "version": "0", "versionType": "custom" } ] }, { "cpes": [ "cpe:2.3:a:qlik:qlik_sense:may_2023:patch3:*:*:enterprise:windows:*:*" ], "defaultStatus": "unknown", "product": "qlik_sense", "vendor": "qlik", "versions": [ { "lessThanOrEqual": "may_2023", "status": "affected", "version": "0", "versionType": "custom" } ] }, { "cpes": [ "cpe:2.3:a:qlik:qlik_sense:february_2023:patch_7:*:*:enterprise:windows:*:*" ], "defaultStatus": "unknown", "product": "qlik_sense", "vendor": "qlik", "versions": [ { "lessThanOrEqual": "february_2023", "status": "affected", "version": "0", "versionType": "custom" } ] }, { "cpes": [ "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_10:*:*:enterprise:windows:*:*" ], "defaultStatus": "unknown", "product": "qlik_sense", "vendor": "qlik", "versions": [ { "lessThanOrEqual": "november_2022", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "metrics": [ { "other": { "content": { "id": "CVE-2023-41266", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2023-11-29T00:00:00+00:00", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2023-12-07", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-41266" }, "type": "kev" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-22", "description": "CWE-22 Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-08-05T03:55:57.555Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-41266" } ], "title": "CISA ADP Vulnrichment" }, { "providerMetadata": { "dateUpdated": "2024-08-02T18:54:04.991Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "x_transferred" ], "url": "https://community.qlik.com/t5/Release-Notes/tkb-p/ReleaseNotes" }, { "tags": [ "x_transferred" ], "url": "https://community.qlik.com/t5/Official-Support-Articles/Critical-Security-fixes-for-Qlik-Sense-Enterprise-for-Windows/ta-p/2110801" } ], "title": "CVE Program Container" } ], "cna": { "affected": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "descriptions": [ { "lang": "en", "value": "A path traversal vulnerability found in Qlik Sense Enterprise for Windows for versions May 2023 Patch 3 and earlier, February 2023 Patch 7 and earlier, November 2022 Patch 10 and earlier, and August 2022 Patch 12 and earlier allows an unauthenticated remote attacker to generate an anonymous session. This allows them to transmit HTTP requests to unauthorized endpoints. This is fixed in August 2023 IR, May 2023 Patch 4, February 2023 Patch 8, November 2022 Patch 11, and August 2022 Patch 13." } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 8.2, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "LOW", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AC:L/AV:N/A:N/C:H/I:L/PR:N/S:U/UI:N", "version": "3.1" } } ], "problemTypes": [ { "descriptions": [ { "description": "n/a", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2023-08-29T22:34:56.594Z", "orgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "shortName": "mitre" }, "references": [ { "url": "https://community.qlik.com/t5/Release-Notes/tkb-p/ReleaseNotes" }, { "url": "https://community.qlik.com/t5/Official-Support-Articles/Critical-Security-fixes-for-Qlik-Sense-Enterprise-for-Windows/ta-p/2110801" } ] } }, "cveMetadata": { "assignerOrgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "assignerShortName": "mitre", "cveId": "CVE-2023-41266", "datePublished": "2023-08-29T00:00:00.000Z", "dateReserved": "2023-08-25T00:00:00.000Z", "dateUpdated": "2026-08-05T03:55:57.555Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2023-41266", "cwes": [ "CWE-20" ], "dateAdded": "2023-12-07", "dueDate": "2023-12-28", "forensicTriage": "No", "knownRansomwareCampaignUse": "Known", "notes": "https://community.qlik.com/t5/Official-Support-Articles/Critical-Security-fixes-for-Qlik-Sense-Enterprise-for-Windows/ta-p/2110801 ; https://nvd.nist.gov/vuln/detail/CVE-2023-41266", "product": "Sense", "requiredAction": "Apply remediations or mitigations per vendor instructions or discontinue use of the product if remediation or mitigations are unavailable.", "shortDescription": "Qlik Sense contains a path traversal vulnerability that allows a remote, unauthenticated attacker to create an anonymous session by sending maliciously crafted HTTP requests. This anonymous session could allow the attacker to send further requests to unauthorized endpoints.", "vendorProject": "Qlik", "vulnerabilityName": "Qlik Sense Path Traversal Vulnerability" }, "epss": { "cve": "CVE-2023-41266", "date": "2026-12-03", "epss": "0.84491", "percentile": "0.99702" }, "fkie_nvd": { "cisaActionDue": "2023-12-28", "cisaExploitAdd": "2023-12-07", "cisaRequiredAction": "Apply remediations or mitigations per vendor instructions or discontinue use of the product if remediation or mitigations are unavailable.", "cisaVulnerabilityName": "Qlik Sense Path Traversal Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:-:*:*:enterprise:windows:*:*", "matchCriteriaId": "41AEA1CA-D344-48DB-92D8-05D0EDC8487D", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_1:*:*:enterprise:windows:*:*", "matchCriteriaId": "FC12BB7A-366F-4EE2-AABF-19E83B5B9EC7", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_10:*:*:enterprise:windows:*:*", "matchCriteriaId": "5F601CFC-70D0-450B-AE49-058E6B887E15", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_11:*:*:enterprise:windows:*:*", "matchCriteriaId": "17E7F947-3322-46BB-9B89-689F1B792D89", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_12:*:*:enterprise:windows:*:*", "matchCriteriaId": "37AF6E89-73F0-49E8-82F4-08084A5EBE2A", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_2:*:*:enterprise:windows:*:*", "matchCriteriaId": "E4C7CBBB-C6A0-460E-95DC-C1855826C7F8", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_3:*:*:enterprise:windows:*:*", "matchCriteriaId": "BD491E32-270C-452B-AC1E-FB8F509B916E", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_4:*:*:enterprise:windows:*:*", "matchCriteriaId": "EDE2809B-4234-443E-9E6A-6B402D258617", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_5:*:*:enterprise:windows:*:*", "matchCriteriaId": "155F0D6F-2E4A-40E7-9145-7D130334466B", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_6:*:*:enterprise:windows:*:*", "matchCriteriaId": "D733F495-E0EF-4F25-8532-2773415EFB8B", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_7:*:*:enterprise:windows:*:*", "matchCriteriaId": "578092D7-0F52-45C1-B7E2-FC5AF86AB8ED", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_8:*:*:enterprise:windows:*:*", "matchCriteriaId": "1B3164BA-0BDB-41F9-B51C-4FB0489A125A", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_9:*:*:enterprise:windows:*:*", "matchCriteriaId": "E0D31C35-50DC-4CDF-AFD4-311EAF5BBBD0", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:february_2023:-:*:*:enterprise:windows:*:*", "matchCriteriaId": "95BBBA68-269F-4385-9D14-A736F2CD707E", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:february_2023:patch_1:*:*:enterprise:windows:*:*", "matchCriteriaId": "E6E1046C-35F4-451A-BFF1-2FC6EB01B547", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:february_2023:patch_2:*:*:enterprise:windows:*:*", "matchCriteriaId": "D9AB037B-EE88-47CD-B387-42651CBAAFF9", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:february_2023:patch_3:*:*:enterprise:windows:*:*", "matchCriteriaId": "3D28B87A-B36A-428E-A93B-255CFD62036F", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:february_2023:patch_4:*:*:enterprise:windows:*:*", "matchCriteriaId": "9AD961D6-A315-493C-926F-1441E51C1742", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:february_2023:patch_5:*:*:enterprise:windows:*:*", "matchCriteriaId": "1EFEBD77-7968-4649-8E9B-DAB24DC36E64", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:february_2023:patch_6:*:*:enterprise:windows:*:*", "matchCriteriaId": "E6D033E6-C022-4C6B-9EAC-95ABF6CA9BA6", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:february_2023:patch_7:*:*:enterprise:windows:*:*", "matchCriteriaId": "761B402F-4E98-46A4-A8E3-87F167CF01D0", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:may_2023:-:*:*:enterprise:windows:*:*", "matchCriteriaId": "9E7034FB-5E64-47AD-B4A4-8428474C48C4", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:may_2023:patch_1:*:*:enterprise:windows:*:*", "matchCriteriaId": "29158A06-3DE9-487B-9BC5-B4A690864F4F", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:may_2023:patch_2:*:*:enterprise:windows:*:*", "matchCriteriaId": "272C2CFE-0D8E-46CE-92B6-2BA8658C951B", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:may_2023:patch3:*:*:enterprise:windows:*:*", "matchCriteriaId": "039E4C03-89CA-4E77-8D79-39D22E85A299", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:-:*:*:enterprise:windows:*:*", "matchCriteriaId": "72D56C24-9CEF-486B-8E46-6111D7B1676A", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_1:*:*:enterprise:windows:*:*", "matchCriteriaId": "338E52B2-AD7D-43F3-B707-E0E5976B269E", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_10:*:*:enterprise:windows:*:*", "matchCriteriaId": "D216C67A-F124-49F0-90EA-B0C8B663D760", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_2:*:*:enterprise:windows:*:*", "matchCriteriaId": "FA68ADC7-9E20-4BD3-9235-6D76D4519512", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_3:*:*:enterprise:windows:*:*", "matchCriteriaId": "B41A9B8C-FAD3-46F1-8973-DF1FA408064B", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_4:*:*:enterprise:windows:*:*", "matchCriteriaId": "EE23F5BD-579C-488D-965A-AE916C32976A", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_5:*:*:enterprise:windows:*:*", "matchCriteriaId": "E9C90120-93D1-43B0-B541-F07EB8FD44EB", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_6:*:*:enterprise:windows:*:*", "matchCriteriaId": "450F236B-4673-403C-9E23-736C0ED92F6E", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_7:*:*:enterprise:windows:*:*", "matchCriteriaId": "D5E431DE-26E2-4DA2-AD0B-1479D0C95B98", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_8:*:*:enterprise:windows:*:*", "matchCriteriaId": "0D6F6570-970B-4E49-9D92-65FAFCC71360", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_9:*:*:enterprise:windows:*:*", "matchCriteriaId": "38116465-3485-44D3-9097-F2C821D8278F", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "descriptions": [ { "lang": "en", "value": "A path traversal vulnerability found in Qlik Sense Enterprise for Windows for versions May 2023 Patch 3 and earlier, February 2023 Patch 7 and earlier, November 2022 Patch 10 and earlier, and August 2022 Patch 12 and earlier allows an unauthenticated remote attacker to generate an anonymous session. This allows them to transmit HTTP requests to unauthorized endpoints. This is fixed in August 2023 IR, May 2023 Patch 4, February 2023 Patch 8, November 2022 Patch 11, and August 2022 Patch 13." }, { "lang": "es", "value": "Una vulnerabilidad de limitaci\u00f3n incorrecta de una ruta a un directorio restringido (path traversal) detectada en Qlik Sense Enterprise para Windows, para las versiones Mayo 2023 Parche 3 y anteriores, Febrero 2023 Parche 7 y anteriores, Noviembre 2022 Parche 10 y anteriores, y Agosto 2022 Parche 12 y anteriores, permite a un atacante remoto no autenticado generar una sesi\u00f3n an\u00f3nima. Esto le permite transmitir peticiones HTTP a endpoints no autorizados. Esto se ha corregido en la IR de Agosto de 2023, el Parche 4 de Mayo de 2023, el Parche 8 de febrero de 2023, el Parche 11 de Noviembre de 2022 y el Parche 13 de Agosto de 2022." } ], "id": "CVE-2023-41266", "lastModified": "2024-11-29T14:36:05.433", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 8.2, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "LOW", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 4.2, "source": "cve@mitre.org", "type": "Secondary" }, { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 6.5, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "LOW", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 2.5, "source": "nvd@nist.gov", "type": "Primary" } ] }, "published": "2023-08-29T23:15:09.380", "references": [ { "source": "cve@mitre.org", "tags": [ "Vendor Advisory" ], "url": "https://community.qlik.com/t5/Official-Support-Articles/Critical-Security-fixes-for-Qlik-Sense-Enterprise-for-Windows/ta-p/2110801" }, { "source": "cve@mitre.org", "tags": [ "Release Notes" ], "url": "https://community.qlik.com/t5/Release-Notes/tkb-p/ReleaseNotes" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Vendor Advisory" ], "url": "https://community.qlik.com/t5/Official-Support-Articles/Critical-Security-fixes-for-Qlik-Sense-Enterprise-for-Windows/ta-p/2110801" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Release Notes" ], "url": "https://community.qlik.com/t5/Release-Notes/tkb-p/ReleaseNotes" } ], "sourceIdentifier": "cve@mitre.org", "vulnStatus": "Analyzed", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-22" } ], "source": "nvd@nist.gov", "type": "Primary" } ] }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "source": "cve@mitre.org" }, { "affectedData": [ { "cpes": [ "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_12:*:*:enterprise:windows:*:*" ], "defaultStatus": "unknown", "product": "qlik_sense", "vendor": "qlik", "versions": [ { "lessThanOrEqual": "august_2022", "status": "affected", "version": "0", "versionType": "custom" } ] }, { "cpes": [ "cpe:2.3:a:qlik:qlik_sense:may_2023:patch3:*:*:enterprise:windows:*:*" ], "defaultStatus": "unknown", "product": "qlik_sense", "vendor": "qlik", "versions": [ { "lessThanOrEqual": "may_2023", "status": "affected", "version": "0", "versionType": "custom" } ] }, { "cpes": [ "cpe:2.3:a:qlik:qlik_sense:february_2023:patch_7:*:*:enterprise:windows:*:*" ], "defaultStatus": "unknown", "product": "qlik_sense", "vendor": "qlik", "versions": [ { "lessThanOrEqual": "february_2023", "status": "affected", "version": "0", "versionType": "custom" } ] }, { "cpes": [ "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_10:*:*:enterprise:windows:*:*" ], "defaultStatus": "unknown", "product": "qlik_sense", "vendor": "qlik", "versions": [ { "lessThanOrEqual": "november_2022", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0" } ], "cisaActionDue": "2023-12-28", "cisaExploitAdd": "2023-12-07", "cisaRequiredAction": "Apply remediations or mitigations per vendor instructions or discontinue use of the product if remediation or mitigations are unavailable.", "cisaVulnerabilityName": "Qlik Sense Path Traversal Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:-:*:*:enterprise:windows:*:*", "matchCriteriaId": "41AEA1CA-D344-48DB-92D8-05D0EDC8487D", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_1:*:*:enterprise:windows:*:*", "matchCriteriaId": "FC12BB7A-366F-4EE2-AABF-19E83B5B9EC7", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_10:*:*:enterprise:windows:*:*", "matchCriteriaId": "5F601CFC-70D0-450B-AE49-058E6B887E15", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_11:*:*:enterprise:windows:*:*", "matchCriteriaId": "17E7F947-3322-46BB-9B89-689F1B792D89", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_12:*:*:enterprise:windows:*:*", "matchCriteriaId": "37AF6E89-73F0-49E8-82F4-08084A5EBE2A", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_2:*:*:enterprise:windows:*:*", "matchCriteriaId": "E4C7CBBB-C6A0-460E-95DC-C1855826C7F8", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_3:*:*:enterprise:windows:*:*", "matchCriteriaId": "BD491E32-270C-452B-AC1E-FB8F509B916E", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_4:*:*:enterprise:windows:*:*", "matchCriteriaId": "EDE2809B-4234-443E-9E6A-6B402D258617", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_5:*:*:enterprise:windows:*:*", "matchCriteriaId": "155F0D6F-2E4A-40E7-9145-7D130334466B", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_6:*:*:enterprise:windows:*:*", "matchCriteriaId": "D733F495-E0EF-4F25-8532-2773415EFB8B", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_7:*:*:enterprise:windows:*:*", "matchCriteriaId": "578092D7-0F52-45C1-B7E2-FC5AF86AB8ED", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_8:*:*:enterprise:windows:*:*", "matchCriteriaId": "1B3164BA-0BDB-41F9-B51C-4FB0489A125A", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_9:*:*:enterprise:windows:*:*", "matchCriteriaId": "E0D31C35-50DC-4CDF-AFD4-311EAF5BBBD0", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:february_2023:-:*:*:enterprise:windows:*:*", "matchCriteriaId": "95BBBA68-269F-4385-9D14-A736F2CD707E", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:february_2023:patch_1:*:*:enterprise:windows:*:*", "matchCriteriaId": "E6E1046C-35F4-451A-BFF1-2FC6EB01B547", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:february_2023:patch_2:*:*:enterprise:windows:*:*", "matchCriteriaId": "D9AB037B-EE88-47CD-B387-42651CBAAFF9", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:february_2023:patch_3:*:*:enterprise:windows:*:*", "matchCriteriaId": "3D28B87A-B36A-428E-A93B-255CFD62036F", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:february_2023:patch_4:*:*:enterprise:windows:*:*", "matchCriteriaId": "9AD961D6-A315-493C-926F-1441E51C1742", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:february_2023:patch_5:*:*:enterprise:windows:*:*", "matchCriteriaId": "1EFEBD77-7968-4649-8E9B-DAB24DC36E64", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:february_2023:patch_6:*:*:enterprise:windows:*:*", "matchCriteriaId": "E6D033E6-C022-4C6B-9EAC-95ABF6CA9BA6", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:february_2023:patch_7:*:*:enterprise:windows:*:*", "matchCriteriaId": "761B402F-4E98-46A4-A8E3-87F167CF01D0", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:may_2023:-:*:*:enterprise:windows:*:*", "matchCriteriaId": "9E7034FB-5E64-47AD-B4A4-8428474C48C4", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:may_2023:patch_1:*:*:enterprise:windows:*:*", "matchCriteriaId": "29158A06-3DE9-487B-9BC5-B4A690864F4F", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:may_2023:patch_2:*:*:enterprise:windows:*:*", "matchCriteriaId": "272C2CFE-0D8E-46CE-92B6-2BA8658C951B", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:may_2023:patch3:*:*:enterprise:windows:*:*", "matchCriteriaId": "039E4C03-89CA-4E77-8D79-39D22E85A299", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:-:*:*:enterprise:windows:*:*", "matchCriteriaId": "72D56C24-9CEF-486B-8E46-6111D7B1676A", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_1:*:*:enterprise:windows:*:*", "matchCriteriaId": "338E52B2-AD7D-43F3-B707-E0E5976B269E", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_10:*:*:enterprise:windows:*:*", "matchCriteriaId": "D216C67A-F124-49F0-90EA-B0C8B663D760", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_2:*:*:enterprise:windows:*:*", "matchCriteriaId": "FA68ADC7-9E20-4BD3-9235-6D76D4519512", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_3:*:*:enterprise:windows:*:*", "matchCriteriaId": "B41A9B8C-FAD3-46F1-8973-DF1FA408064B", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_4:*:*:enterprise:windows:*:*", "matchCriteriaId": "EE23F5BD-579C-488D-965A-AE916C32976A", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_5:*:*:enterprise:windows:*:*", "matchCriteriaId": "E9C90120-93D1-43B0-B541-F07EB8FD44EB", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_6:*:*:enterprise:windows:*:*", "matchCriteriaId": "450F236B-4673-403C-9E23-736C0ED92F6E", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_7:*:*:enterprise:windows:*:*", "matchCriteriaId": "D5E431DE-26E2-4DA2-AD0B-1479D0C95B98", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_8:*:*:enterprise:windows:*:*", "matchCriteriaId": "0D6F6570-970B-4E49-9D92-65FAFCC71360", "vulnerable": true }, { "criteria": "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_9:*:*:enterprise:windows:*:*", "matchCriteriaId": "38116465-3485-44D3-9097-F2C821D8278F", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "A path traversal vulnerability found in Qlik Sense Enterprise for Windows for versions May 2023 Patch 3 and earlier, February 2023 Patch 7 and earlier, November 2022 Patch 10 and earlier, and August 2022 Patch 12 and earlier allows an unauthenticated remote attacker to generate an anonymous session. This allows them to transmit HTTP requests to unauthorized endpoints. This is fixed in August 2023 IR, May 2023 Patch 4, February 2023 Patch 8, November 2022 Patch 11, and August 2022 Patch 13." }, { "lang": "es", "value": "Una vulnerabilidad de limitaci\u00f3n incorrecta de una ruta a un directorio restringido (path traversal) detectada en Qlik Sense Enterprise para Windows, para las versiones Mayo 2023 Parche 3 y anteriores, Febrero 2023 Parche 7 y anteriores, Noviembre 2022 Parche 10 y anteriores, y Agosto 2022 Parche 12 y anteriores, permite a un atacante remoto no autenticado generar una sesi\u00f3n an\u00f3nima. Esto le permite transmitir peticiones HTTP a endpoints no autorizados. Esto se ha corregido en la IR de Agosto de 2023, el Parche 4 de Mayo de 2023, el Parche 8 de febrero de 2023, el Parche 11 de Noviembre de 2022 y el Parche 13 de Agosto de 2022." } ], "id": "CVE-2023-41266", "lastModified": "2026-08-05T05:16:40.290", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 8.2, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "LOW", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 4.2, "source": "cve@mitre.org", "type": "Secondary" }, { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 6.5, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "LOW", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 2.5, "source": "nvd@nist.gov", "type": "Primary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2023-41266", "options": [ { "exploitation": "active" }, { "automatable": "yes" }, { "technicalImpact": "total" } ], "role": "CISA Coordinator", "timestamp": "2023-11-29T00:00:00+00:00", "version": "2.0.3" } } ] }, "published": "2023-08-29T23:15:09.380", "references": [ { "source": "cve@mitre.org", "tags": [ "Vendor Advisory" ], "url": "https://community.qlik.com/t5/Official-Support-Articles/Critical-Security-fixes-for-Qlik-Sense-Enterprise-for-Windows/ta-p/2110801" }, { "source": "cve@mitre.org", "tags": [ "Release Notes" ], "url": "https://community.qlik.com/t5/Release-Notes/tkb-p/ReleaseNotes" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Vendor Advisory" ], "url": "https://community.qlik.com/t5/Official-Support-Articles/Critical-Security-fixes-for-Qlik-Sense-Enterprise-for-Windows/ta-p/2110801" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Release Notes" ], "url": "https://community.qlik.com/t5/Release-Notes/tkb-p/ReleaseNotes" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "tags": [ "US Government Resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-41266" } ], "sourceIdentifier": "cve@mitre.org", "vulnStatus": "Analyzed", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-22" } ], "source": "nvd@nist.gov", "type": "Primary" }, { "description": [ { "lang": "en", "value": "CWE-22" } ], "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ] } }, "redhat_vex": { "current_release_date": "2025-05-28T22:55:45+00:00", "cve": "CVE-2023-41266", "id": "CVE-2023-41266", "initial_release_date": "2023-01-01T00:00:00+00:00", "product_status:known_not_affected": "1", "source": "Red Hat CSAF VEX", "status": "final", "title": "CVE-2023-41266", "url": "https://security.access.redhat.com/data/csaf/v2/vex/2023/cve-2023-41266.json", "version": "3" }, "vulnrichment": { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-02T18:54:04.991Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "x_transferred" ], "url": "https://community.qlik.com/t5/Release-Notes/tkb-p/ReleaseNotes" }, { "tags": [ "x_transferred" ], "url": "https://community.qlik.com/t5/Official-Support-Articles/Critical-Security-fixes-for-Qlik-Sense-Enterprise-for-Windows/ta-p/2110801" } ], "title": "CVE Program Container" }, { "affected": [ { "cpes": [ "cpe:2.3:a:qlik:qlik_sense:august_2022:patch_12:*:*:enterprise:windows:*:*" ], "defaultStatus": "unknown", "product": "qlik_sense", "vendor": "qlik", "versions": [ { "lessThanOrEqual": "august_2022", "status": "affected", "version": "0", "versionType": "custom" } ] }, { "cpes": [ "cpe:2.3:a:qlik:qlik_sense:may_2023:patch3:*:*:enterprise:windows:*:*" ], "defaultStatus": "unknown", "product": "qlik_sense", "vendor": "qlik", "versions": [ { "lessThanOrEqual": "may_2023", "status": "affected", "version": "0", "versionType": "custom" } ] }, { "cpes": [ "cpe:2.3:a:qlik:qlik_sense:february_2023:patch_7:*:*:enterprise:windows:*:*" ], "defaultStatus": "unknown", "product": "qlik_sense", "vendor": "qlik", "versions": [ { "lessThanOrEqual": "february_2023", "status": "affected", "version": "0", "versionType": "custom" } ] }, { "cpes": [ "cpe:2.3:a:qlik:qlik_sense:november_2022:patch_10:*:*:enterprise:windows:*:*" ], "defaultStatus": "unknown", "product": "qlik_sense", "vendor": "qlik", "versions": [ { "lessThanOrEqual": "november_2022", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "metrics": [ { "other": { "content": { "id": "CVE-2023-41266", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2024-04-23T04:01:03.822744Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2023-12-07", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-41266" }, "type": "kev" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-22", "description": "CWE-22 Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2024-04-25T19:03:10.297Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-41266" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "descriptions": [ { "lang": "en", "value": "A path traversal vulnerability found in Qlik Sense Enterprise for Windows for versions May 2023 Patch 3 and earlier, February 2023 Patch 7 and earlier, November 2022 Patch 10 and earlier, and August 2022 Patch 12 and earlier allows an unauthenticated remote attacker to generate an anonymous session. This allows them to transmit HTTP requests to unauthorized endpoints. This is fixed in August 2023 IR, May 2023 Patch 4, February 2023 Patch 8, November 2022 Patch 11, and August 2022 Patch 13." } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 8.2, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "LOW", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AC:L/AV:N/A:N/C:H/I:L/PR:N/S:U/UI:N", "version": "3.1" } } ], "problemTypes": [ { "descriptions": [ { "description": "n/a", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2023-08-29T22:34:56.594Z", "orgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "shortName": "mitre" }, "references": [ { "url": "https://community.qlik.com/t5/Release-Notes/tkb-p/ReleaseNotes" }, { "url": "https://community.qlik.com/t5/Official-Support-Articles/Critical-Security-fixes-for-Qlik-Sense-Enterprise-for-Windows/ta-p/2110801" } ] } }, "cveMetadata": { "assignerOrgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "assignerShortName": "mitre", "cveId": "CVE-2023-41266", "datePublished": "2023-08-29T00:00:00.000Z", "dateReserved": "2023-08-25T00:00:00.000Z", "dateUpdated": "2026-08-05T03:55:57.555Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2" } } }
 
-### [(Shadowserver) CVE-2021-32030 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2021-32030)
+### [(Shadowserver) CVE-2024-54763 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2024-54763)
 2026-12-31 · CIRCL KEV (exploited CVEs)
 Evidence: first-party · single source · full text
 
-> Note: All versions of Lyra Mini and earlier which are unsupported (End-of-Life, EOL) are also affected by this vulnerability, Consumers can mitigate this vulnerability by...
+> com/Shuanunio/CVE_Requests/blob/main/ipTIME/A2004/ipTIME_A2004_unauthorized_access_vulnerability_first
 
-{ "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-03T23:17:28.509Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md" } ], "title": "CVE Program Container" }, { "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" } }, { "other": { "content": { "id": "CVE-2021-32030", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-06-06T03:55:25.546985Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2025-06-02", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-32030" }, "type": "kev" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-287", "description": "CWE-287 Improper Authentication", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-10-21T23:25:47.016Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-32030" } ], "timeline": [ { "lang": "en", "time": "2025-06-02T00:00:00.000Z", "value": "CVE-2021-32030 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "descriptions": [ { "lang": "en", "value": "The administrator application on ASUS GT-AC2900 devices before 3.0.0.4.386.42643 and Lyra Mini before 3.0.0.4_384_46630 allows authentication bypass when processing remote input from an unauthenticated user, leading to unauthorized access to the administrator interface. This relates to handle_request in router/httpd/httpd.c and auth_check in web_hook.o. An attacker-supplied value of \u0027\\0\u0027 matches the device\u0027s default value of \u0027\\0\u0027 in some situations. Note: All versions of Lyra Mini and earlier which are unsupported (End-of-Life, EOL) are also affected by this vulnerability, Consumers can mitigate this vulnerability by disabling the remote access features from WAN." } ], "problemTypes": [ { "descriptions": [ { "description": "n/a", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2025-02-06T13:42:24.620Z", "orgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "shortName": "mitre" }, "references": [ { "url": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/" }, { "url": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md" }, { "url": "https://www.atredis.com/blog/2021/4/30/asus-authentication-bypass" }, { "url": "https://www.asus.com/us/supportonly/lyra%20mini/helpdesk_bios/" } ], "x_legacyV4Record": { "CVE_data_meta": { "ASSIGNER": "cve@mitre.org", "ID": "CVE-2021-32030", "STATE": "PUBLIC" }, "affects": { "vendor": { "vendor_data": [ { "product": { "product_data": [ { "product_name": "n/a", "version": { "version_data": [ { "version_value": "n/a" } ] } } ] }, "vendor_name": "n/a" } ] } }, "data_format": "MITRE", "data_type": "CVE", "data_version": "4.0", "description": { "description_data": [ { "lang": "eng", "value": "The administrator application on ASUS GT-AC2900 devices before 3.0.0.4.386.42643 allows authentication bypass when processing remote input from an unauthenticated user, leading to unauthorized access to the administrator interface. This relates to handle_request in router/httpd/httpd.c and auth_check in web_hook.o. An attacker-supplied value of \u0027\\0\u0027 matches the device\u0027s default value of \u0027\\0\u0027 in some situations." } ] }, "problemtype": { "problemtype_data": [ { "description": [ { "lang": "eng", "value": "n/a" } ] } ] }, "references": { "reference_data": [ { "name": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/", "refsource": "MISC", "url": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/" }, { "name": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md", "refsource": "MISC", "url": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md" } ] } } } }, "cveMetadata": { "assignerOrgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "assignerShortName": "mitre", "cveId": "CVE-2021-32030", "datePublished": "2021-05-06T14:54:31.000Z", "dateReserved": "2021-05-05T00:00:00.000Z", "dateUpdated": "2025-10-21T23:25:47.016Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2021-32030", "cwes": [ "CWE-287" ], "dateAdded": "2025-06-02", "dueDate": "2025-06-23", "forensicTriage": "No", "knownRansomwareCampaignUse": "Unknown", "notes": "https://www.asus.com/us/supportonly/lyra%20mini/helpdesk_bios/ ; https://www.asus.com/us/supportonly/rog%20rapture%20gt-ac2900/helpdesk_bios/; https://nvd.nist.gov/vuln/detail/CVE-2021-32030", "product": "Routers", "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.", "shortDescription": "ASUS Lyra Mini and ASUS GT-AC2900 devices contain an improper authentication vulnerability that allows an attacker to gain unauthorized access to the administrative interface. The impacted products could be end-of-life (EoL) and/or end-of-service (EoS). Users should discontinue product utilization.", "vendorProject": "ASUS", "vulnerabilityName": "ASUS Routers Improper Authentication Vulnerability" }, "epss": { "cve": "CVE-2021-32030", "date": "2027-01-01", "epss": "0.99393", "percentile": "0.99941" }, "fkie_nvd": { "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:o:asus:gt-ac2900_firmware:*:*:*:*:*:*:*:*", "matchCriteriaId": "5B364172-2986-4983-91BF-047F59D140DF", "versionEndExcluding": "3.0.0.4.386.42643", "vulnerable": true } ], "negate": false, "operator": "OR" }, { "cpeMatch": [ { "criteria": "cpe:2.3:h:asus:gt-ac2900:-:*:*:*:*:*:*:*", "matchCriteriaId": "B581C286-7C47-42BF-8876-243285409374", "vulnerable": false } ], "negate": false, "operator": "OR" } ], "operator": "AND" } ], "descriptions": [ { "lang": "en", "value": "The administrator application on ASUS GT-AC2900 devices before 3.0.0.4.386.42643 allows authentication bypass when processing remote input from an unauthenticated user, leading to unauthorized access to the administrator interface. This relates to handle_request in router/httpd/httpd.c and auth_check in web_hook.o. An attacker-supplied value of \u0027\\0\u0027 matches the device\u0027s default value of \u0027\\0\u0027 in some situations." }, { "lang": "es", "value": "La aplicaci\u00f3n de administrador en los dispositivos ASUS GT-AC2900 versiones anteriores a 3.0.0.4.386.42643, permite una omisi\u00f3n de autenticaci\u00f3n cuando es procesada la entrada remota de un usuario no autenticado, conllevando a un acceso no autorizado a la interfaz de administrador.\u0026#xa0;Esto se relaciona con la funci\u00f3n handle_request en el archivo router/httpd/httpd.c y auth_check en web_hook.o.\u0026#xa0;Un valor proporcionado por el atacante de \"\\0\" coincide con el valor predeterminado del dispositivo de \"\\0\" en algunas situaciones" } ], "id": "CVE-2021-32030", "lastModified": "2024-11-21T06:06:44.840", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "HIGH", "cvssData": { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "PARTIAL", "baseScore": 7.5, "confidentialityImpact": "PARTIAL", "integrityImpact": "PARTIAL", "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P", "version": "2.0" }, "exploitabilityScore": 10.0, "impactScore": 6.4, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" } ] }, "published": "2021-05-06T15:15:07.973", "references": [ { "source": "cve@mitre.org", "tags": [ "Third Party Advisory" ], "url": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md" }, { "source": "cve@mitre.org", "tags": [ "Product", "Vendor Advisory" ], "url": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Product", "Vendor Advisory" ], "url": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/" } ], "sourceIdentifier": "cve@mitre.org", "vulnStatus": "Modified", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-287" } ], "source": "nvd@nist.gov", "type": "Primary" } ] }, "nvd": { "cve": { "cisaActionDue": "2025-06-23", "cisaExploitAdd": "2025-06-02", "cisaRequiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.", "cisaVulnerabilityName": "ASUS Routers Improper Authentication Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:o:asus:lyra_mini_firmware:*:*:*:*:*:*:*:*", "matchCriteriaId": "EDC24A96-81AB-4F93-951F-4BE291CF4817", "versionEndExcluding": "3.0.0.4.384.46630", "vulnerable": true } ], "negate": false, "operator": "OR" }, { "cpeMatch": [ { "criteria": "cpe:2.3:h:asus:lyra_mini:-:*:*:*:*:*:*:*", "matchCriteriaId": "16CD4EE9-D898-47E2-8A86-A0716CDB03A3", "vulnerable": false } ], "negate": false, "operator": "OR" } ], "operator": "AND" }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:o:asus:gt-ac2900_firmware:*:*:*:*:*:*:*:*", "matchCriteriaId": "5B364172-2986-4983-91BF-047F59D140DF", "versionEndExcluding": "3.0.0.4.386.42643", "vulnerable": true } ], "negate": false, "operator": "OR" }, { "cpeMatch": [ { "criteria": "cpe:2.3:h:asus:gt-ac2900:-:*:*:*:*:*:*:*", "matchCriteriaId": "B581C286-7C47-42BF-8876-243285409374", "vulnerable": false } ], "negate": false, "operator": "OR" } ], "operator": "AND" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "The administrator application on ASUS GT-AC2900 devices before 3.0.0.4.386.42643 and Lyra Mini before 3.0.0.4_384_46630 allows authentication bypass when processing remote input from an unauthenticated user, leading to unauthorized access to the administrator interface. This relates to handle_request in router/httpd/httpd.c and auth_check in web_hook.o. An attacker-supplied value of \u0027\\0\u0027 matches the device\u0027s default value of \u0027\\0\u0027 in some situations. Note: All versions of Lyra Mini and earlier which are unsupported (End-of-Life, EOL) are also affected by this vulnerability, Consumers can mitigate this vulnerability by disabling the remote access features from WAN." }, { "lang": "es", "value": "La aplicaci\u00f3n de administrador en los dispositivos ASUS GT-AC2900 versiones anteriores a 3.0.0.4.386.42643, permite una omisi\u00f3n de autenticaci\u00f3n cuando es procesada la entrada remota de un usuario no autenticado, conllevando a un acceso no autorizado a la interfaz de administrador.\u0026#xa0;Esto se relaciona con la funci\u00f3n handle_request en el archivo router/httpd/httpd.c y auth_check en web_hook.o.\u0026#xa0;Un valor proporcionado por el atacante de \"\\0\" coincide con el valor predeterminado del dispositivo de \"\\0\" en algunas situaciones" } ], "id": "CVE-2021-32030", "lastModified": "2025-11-10T14:41:07.340", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "HIGH", "cvssData": { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "PARTIAL", "baseScore": 7.5, "confidentialityImpact": "PARTIAL", "integrityImpact": "PARTIAL", "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P", "version": "2.0" }, "exploitabilityScore": 10.0, "impactScore": 6.4, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" }, { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ] }, "published": "2021-05-06T15:15:07.973", "references": [ { "source": "cve@mitre.org", "tags": [ "Exploit", "Third Party Advisory", "Broken Link" ], "url": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md" }, { "source": "cve@mitre.org", "tags": [ "Product" ], "url": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/" }, { "source": "cve@mitre.org", "tags": [ "Product" ], "url": "https://www.asus.com/us/supportonly/lyra%20mini/helpdesk_bios/" }, { "source": "cve@mitre.org", "tags": [ "Exploit" ], "url": "https://www.atredis.com/blog/2021/4/30/asus-authentication-bypass" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "Broken Link" ], "url": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Product" ], "url": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "tags": [ "US Government Resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-32030" } ], "sourceIdentifier": "cve@mitre.org", "vulnStatus": "Analyzed", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-287" } ], "source": "nvd@nist.gov", "type": "Primary" }, { "description": [ { "lang": "en", "value": "CWE-287" } ], "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ] } }, "redhat_vex": { "current_release_date": "2026-03-27T14:04:55+00:00", "cve": "CVE-2021-32030", "id": "CVE-2021-32030", "initial_release_date": "2021-01-01T00:00:00+00:00", "product_status:known_not_affected": "1", "source": "Red Hat CSAF VEX", "status": "final", "title": "CVE-2021-32030", "url": "https://security.access.redhat.com/data/csaf/v2/vex/2021/cve-2021-32030.json", "version": "3" }, "vulnrichment": { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-03T23:17:28.509Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md" } ], "title": "CVE Program Container" }, { "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" } }, { "other": { "content": { "id": "CVE-2021-32030", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-06-06T03:55:25.546985Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2025-06-02", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-32030" }, "type": "kev" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-287", "description": "CWE-287 Improper Authentication", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-06-02T17:44:47.081Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-32030" } ], "timeline": [ { "lang": "en", "time": "2025-06-02T00:00:00.000Z", "value": "CVE-2021-32030 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "descriptions": [ { "lang": "en", "value": "The administrator application on ASUS GT-AC2900 devices before 3.0.0.4.386.42643 and Lyra Mini before 3.0.0.4_384_46630 allows authentication bypass when processing remote input from an unauthenticated user, leading to unauthorized access to the administrator interface. This relates to handle_request in router/httpd/httpd.c and auth_check in web_hook.o. An attacker-supplied value of \u0027\\0\u0027 matches the device\u0027s default value of \u0027\\0\u0027 in some situations. Note: All versions of Lyra Mini and earlier which are unsupported (End-of-Life, EOL) are also affected by this vulnerability, Consumers can mitigate this vulnerability by disabling the remote access features from WAN." } ], "problemTypes": [ { "descriptions": [ { "description": "n/a", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2025-02-06T13:42:24.620Z", "orgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "shortName": "mitre" }, "references": [ { "url": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/" }, { "url": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md" }, { "url": "https://www.atredis.com/blog/2021/4/30/asus-authentication-bypass" }, { "url": "https://www.asus.com/us/supportonly/lyra%20mini/helpdesk_bios/" } ], "x_legacyV4Record": { "CVE_data_meta": { "ASSIGNER": "cve@mitre.org", "ID": "CVE-2021-32030", "STATE": "PUBLIC" }, "affects": { "vendor": { "vendor_data": [ { "product": { "product_data": [ { "product_name": "n/a", "version": { "version_data": [ { "version_value": "n/a" } ] } } ] }, "vendor_name": "n/a" } ] } }, "data_format": "MITRE", "data_type": "CVE", "data_version": "4.0", "description": { "description_data": [ { "lang": "eng", "value": "The administrator application on ASUS GT-AC2900 devices before 3.0.0.4.386.42643 allows authentication bypass when processing remote input from an unauthenticated user, leading to unauthorized access to the administrator interface. This relates to handle_request in router/httpd/httpd.c and auth_check in web_hook.o. An attacker-supplied value of \u0027\\0\u0027 matches the device\u0027s default value of \u0027\\0\u0027 in some situations." } ] }, "problemtype": { "problemtype_data": [ { "description": [ { "lang": "eng", "value": "n/a" } ] } ] }, "references": { "reference_data": [ { "name": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/", "refsource": "MISC", "url": "https://www.asus.com/Networking-IoT-Servers/WiFi-Routers/ASUS-Gaming-Routers/RT-AC2900/HelpDesk_BIOS/" }, { "name": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md", "refsource": "MISC", "url": "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md" } ] } } } }, "cveMetadata": { "assignerOrgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "assignerShortName": "mitre", "cveId": "CVE-2021-32030", "datePublished": "2021-05-06T14:54:31.000Z", "dateReserved": "2021-05-05T00:00:00.000Z", "dateUpdated": "2025-10-21T23:25:47.016Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1" } } }
+{ "containers": { "adp": [ { "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 6.5, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "LOW", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N", "version": "3.1" } }, { "other": { "content": { "id": "CVE-2024-54763", "options": [ { "Exploitation": "poc" }, { "Automatable": "no" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2025-01-07T21:32:06.829463Z", "version": "2.0.3" }, "type": "ssvc" } } ], "problemTypes": [ { "descriptions": [ { "description": "CWE-noinfo Not enough information", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-01-07T21:34:32.942Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "exploit" ], "url": "https://github.com/Shuanunio/CVE_Requests/blob/main/ipTIME/A2004/ipTIME_A2004_unauthorized_access_vulnerability_first.md" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "descriptions": [ { "lang": "en", "value": "An access control issue in the component /login/hostinfo.cgi of ipTIME A2004 v12.17.0 allows attackers to obtain sensitive information without authentication." } ], "problemTypes": [ { "descriptions": [ { "description": "n/a", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2025-01-06T22:07:19.297Z", "orgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "shortName": "mitre" }, "references": [ { "url": "https://github.com/Shuanunio/CVE_Requests/blob/main/ipTIME/A2004/ipTIME_A2004_unauthorized_access_vulnerability_first.md" } ] } }, "cveMetadata": { "assignerOrgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "assignerShortName": "mitre", "cveId": "CVE-2024-54763", "datePublished": "2025-01-06T00:00:00.000Z", "dateReserved": "2024-12-06T00:00:00.000Z", "dateUpdated": "2025-01-07T21:34:32.942Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2024-54763", "date": "2027-01-01", "epss": "0.00847", "percentile": "0.60049" }, "fkie_nvd": { "descriptions": [ { "lang": "en", "value": "An access control issue in the component /login/hostinfo.cgi of ipTIME A2004 v12.17.0 allows attackers to obtain sensitive information without authentication." }, { "lang": "es", "value": "Un problema de control de acceso en el componente /login/hostinfo.cgi de ipTIME A2004 v12.17.0 permite a los atacantes obtener informaci\u00f3n confidencial sin autenticaci\u00f3n." } ], "id": "CVE-2024-54763", "lastModified": "2025-01-07T22:15:30.950", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 6.5, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "LOW", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 2.5, "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ] }, "published": "2025-01-06T22:15:10.737", "references": [ { "source": "cve@mitre.org", "url": "https://github.com/Shuanunio/CVE_Requests/blob/main/ipTIME/A2004/ipTIME_A2004_unauthorized_access_vulnerability_first.md" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "url": "https://github.com/Shuanunio/CVE_Requests/blob/main/ipTIME/A2004/ipTIME_A2004_unauthorized_access_vulnerability_first.md" } ], "sourceIdentifier": "cve@mitre.org", "vulnStatus": "Awaiting Analysis" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "source": "cve@mitre.org" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "An access control issue in the component /login/hostinfo.cgi of ipTIME A2004 v12.17.0 allows attackers to obtain sensitive information without authentication." }, { "lang": "es", "value": "Un problema de control de acceso en el componente /login/hostinfo.cgi de ipTIME A2004 v12.17.0 permite a los atacantes obtener informaci\u00f3n confidencial sin autenticaci\u00f3n." } ], "id": "CVE-2024-54763", "lastModified": "2026-06-17T08:10:40.387", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 6.5, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "LOW", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 2.5, "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2024-54763", "options": [ { "exploitation": "poc" }, { "automatable": "no" }, { "technicalImpact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2025-01-07T21:32:06.829463Z", "version": "2.0.3" } } ] }, "published": "2025-01-06T22:15:10.737", "references": [ { "source": "cve@mitre.org", "url": "https://github.com/Shuanunio/CVE_Requests/blob/main/ipTIME/A2004/ipTIME_A2004_unauthorized_access_vulnerability_first.md" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "url": "https://github.com/Shuanunio/CVE_Requests/blob/main/ipTIME/A2004/ipTIME_A2004_unauthorized_access_vulnerability_first.md" } ], "sourceIdentifier": "cve@mitre.org", "vulnStatus": "Deferred" } }, "redhat_vex": { "current_release_date": "2026-03-27T09:33:58+00:00", "cve": "CVE-2024-54763", "id": "CVE-2024-54763", "initial_release_date": "2024-01-01T00:00:00+00:00", "product_status:known_not_affected": "1", "source": "Red Hat CSAF VEX", "status": "final", "title": "CVE-2024-54763", "url": "https://security.access.redhat.com/data/csaf/v2/vex/2024/cve-2024-54763.json", "version": "3" }, "vulnrichment": { "containers": { "adp": [ { "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 6.5, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "LOW", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N", "version": "3.1" } }, { "other": { "content": { "id": "CVE-2024-54763", "options": [ { "Exploitation": "poc" }, { "Automatable": "no" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2025-01-07T21:32:06.829463Z", "version": "2.0.3" }, "type": "ssvc" } } ], "problemTypes": [ { "descriptions": [ { "description": "CWE-noinfo Not enough information", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-01-07T21:34:18.082Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "exploit" ], "url": "https://github.com/Shuanunio/CVE_Requests/blob/main/ipTIME/A2004/ipTIME_A2004_unauthorized_access_vulnerability_first.md" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "descriptions": [ { "lang": "en", "value": "An access control issue in the component /login/hostinfo.cgi of ipTIME A2004 v12.17.0 allows attackers to obtain sensitive information without authentication." } ], "problemTypes": [ { "descriptions": [ { "description": "n/a", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2025-01-06T22:07:19.297024", "orgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "shortName": "mitre" }, "references": [ { "url": "https://github.com/Shuanunio/CVE_Requests/blob/main/ipTIME/A2004/ipTIME_A2004_unauthorized_access_vulnerability_first.md" } ] } }, "cveMetadata": { "assignerOrgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "assignerShortName": "mitre", "cveId": "CVE-2024-54763", "datePublished": "2025-01-06T00:00:00", "dateReserved": "2024-12-06T00:00:00", "dateUpdated": "2025-01-07T21:34:32.942Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1" } } }
 
 ### [(Shadowserver) CVE-2020-11738 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2020-11738)
 2026-12-31 · CIRCL KEV (exploited CVEs)
@@ -961,13 +1147,13 @@ Evidence: first-party · single source · full text
 
 { "containers": { "adp": [ { "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" } }, { "other": { "content": { "dateAdded": "2024-05-20", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-43208" }, "type": "kev" } }, { "other": { "content": { "id": "CVE-2023-43208", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2024-05-21T13:34:10.874721Z", "version": "2.0.3" }, "type": "ssvc" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-78", "description": "CWE-78 Improper Neutralization of Special Elements used in an OS Command (\u0027OS Command Injection\u0027)", "lang": "en", "type": "CWE" } ] }, { "descriptions": [ { "cweId": "CWE-502", "description": "CWE-502 Deserialization of Untrusted Data", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-10-21T23:05:33.594Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-43208" } ], "timeline": [ { "lang": "en", "time": "2024-05-20T00:00:00.000Z", "value": "CVE-2023-43208 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" }, { "providerMetadata": { "dateUpdated": "2024-08-02T19:37:23.378Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "x_transferred" ], "url": "https://www.horizon3.ai/nextgen-mirth-connect-remote-code-execution-vulnerability-cve-2023-43208/" }, { "tags": [ "x_transferred" ], "url": "http://packetstormsecurity.com/files/176920/Mirth-Connect-4.4.0-Remote-Command-Execution.html" } ], "title": "CVE Program Container" } ], "cna": { "affected": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "descriptions": [ { "lang": "en", "value": "NextGen Healthcare Mirth Connect before version 4.4.1 is vulnerable to unauthenticated remote code execution. Note that this vulnerability is caused by the incomplete patch of CVE-2023-37679." } ], "problemTypes": [ { "descriptions": [ { "description": "n/a", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2024-01-31T18:06:27.355Z", "orgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "shortName": "mitre" }, "references": [ { "url": "https://www.horizon3.ai/nextgen-mirth-connect-remote-code-execution-vulnerability-cve-2023-43208/" }, { "url": "http://packetstormsecurity.com/files/176920/Mirth-Connect-4.4.0-Remote-Command-Execution.html" } ] } }, "cveMetadata": { "assignerOrgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "assignerShortName": "mitre", "cveId": "CVE-2023-43208", "datePublished": "2023-10-26T00:00:00.000Z", "dateReserved": "2023-09-18T00:00:00.000Z", "dateUpdated": "2025-10-21T23:05:33.594Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2023-43208", "cwes": [ "CWE-502" ], "dateAdded": "2024-05-20", "dueDate": "2024-06-10", "forensicTriage": "No", "knownRansomwareCampaignUse": "Known", "notes": "This vulnerability affects a common open-source component, third-party library, or a protocol used by different products. Please check with specific vendors for information on patching status. For more information, please see: https://github.com/nextgenhealthcare/connect/wiki/4.4.1---What%27s-New ; https://nvd.nist.gov/vuln/detail/CVE-2023-43208", "product": "Mirth Connect", "requiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.", "shortDescription": "NextGen Healthcare Mirth Connect contains a deserialization of untrusted data vulnerability that allows for unauthenticated remote code execution via a specially crafted request.", "vendorProject": "NextGen Healthcare", "vulnerabilityName": "NextGen Healthcare Mirth Connect Deserialization of Untrusted Data Vulnerability" }, "epss": { "cve": "CVE-2023-43208", "date": "2027-01-01", "epss": "0.87281", "percentile": "0.9976" }, "fkie_nvd": { "cisaActionDue": "2024-06-10", "cisaExploitAdd": "2024-05-20", "cisaRequiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.", "cisaVulnerabilityName": "NextGen Healthcare Mirth Connect Deserialization of Untrusted Data Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:nextgen:mirth_connect:*:*:*:*:*:*:*:*", "matchCriteriaId": "6AB6111D-C715-4ECB-84A9-F74035F9B3B0", "versionEndExcluding": "4.4.1", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "descriptions": [ { "lang": "en", "value": "NextGen Healthcare Mirth Connect before version 4.4.1 is vulnerable to unauthenticated remote code execution. Note that this vulnerability is caused by the incomplete patch of CVE-2023-37679." }, { "lang": "es", "value": "NextGen Healthcare Mirth Connect anterior a la versi\u00f3n 4.4.1 es vulnerable a la ejecuci\u00f3n remota de c\u00f3digo no autenticado. Tenga en cuenta que esta vulnerabilidad se debe al parche incompleto de CVE-2023-37679." } ], "id": "CVE-2023-43208", "lastModified": "2024-12-20T17:41:47.143", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" }, { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ] }, "published": "2023-10-26T17:15:09.033", "references": [ { "source": "cve@mitre.org", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/176920/Mirth-Connect-4.4.0-Remote-Command-Execution.html" }, { "source": "cve@mitre.org", "tags": [ "Exploit", "Third Party Advisory" ], "url": "https://www.horizon3.ai/nextgen-mirth-connect-remote-code-execution-vulnerability-cve-2023-43208/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/176920/Mirth-Connect-4.4.0-Remote-Command-Execution.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory" ], "url": "https://www.horizon3.ai/nextgen-mirth-connect-remote-code-execution-vulnerability-cve-2023-43208/" } ], "sourceIdentifier": "cve@mitre.org", "vulnStatus": "Analyzed", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-78" } ], "source": "nvd@nist.gov", "type": "Primary" }, { "description": [ { "lang": "en", "value": "CWE-502" } ], "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ] }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "source": "cve@mitre.org" } ], "cisaActionDue": "2024-06-10", "cisaExploitAdd": "2024-05-20", "cisaRequiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.", "cisaVulnerabilityName": "NextGen Healthcare Mirth Connect Deserialization of Untrusted Data Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:nextgen:mirth_connect:*:*:*:*:*:*:*:*", "matchCriteriaId": "6AB6111D-C715-4ECB-84A9-F74035F9B3B0", "versionEndExcluding": "4.4.1", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "NextGen Healthcare Mirth Connect before version 4.4.1 is vulnerable to unauthenticated remote code execution. Note that this vulnerability is caused by the incomplete patch of CVE-2023-37679." }, { "lang": "es", "value": "NextGen Healthcare Mirth Connect anterior a la versi\u00f3n 4.4.1 es vulnerable a la ejecuci\u00f3n remota de c\u00f3digo no autenticado. Tenga en cuenta que esta vulnerabilidad se debe al parche incompleto de CVE-2023-37679." } ], "id": "CVE-2023-43208", "lastModified": "2026-06-17T06:25:15.113", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" }, { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2023-43208", "options": [ { "exploitation": "active" }, { "automatable": "yes" }, { "technicalImpact": "total" } ], "role": "CISA Coordinator", "timestamp": "2024-05-21T13:34:10.874721Z", "version": "2.0.3" } } ] }, "published": "2023-10-26T17:15:09.033", "references": [ { "source": "cve@mitre.org", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/176920/Mirth-Connect-4.4.0-Remote-Command-Execution.html" }, { "source": "cve@mitre.org", "tags": [ "Exploit", "Third Party Advisory" ], "url": "https://www.horizon3.ai/nextgen-mirth-connect-remote-code-execution-vulnerability-cve-2023-43208/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/176920/Mirth-Connect-4.4.0-Remote-Command-Execution.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory" ], "url": "https://www.horizon3.ai/nextgen-mirth-connect-remote-code-execution-vulnerability-cve-2023-43208/" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "tags": [ "US Government Resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-43208" } ], "sourceIdentifier": "cve@mitre.org", "vulnStatus": "Analyzed", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-78" } ], "source": "nvd@nist.gov", "type": "Primary" }, { "description": [ { "lang": "en", "value": "CWE-78" }, { "lang": "en", "value": "CWE-502" } ], "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ] } }, "redhat_vex": { "current_release_date": "2026-03-27T11:13:07+00:00", "cve": "CVE-2023-43208", "id": "CVE-2023-43208", "initial_release_date": "2023-01-01T00:00:00+00:00", "product_status:known_not_affected": "1", "source": "Red Hat CSAF VEX", "status": "final", "title": "CVE-2023-43208", "url": "https://security.access.redhat.com/data/csaf/v2/vex/2023/cve-2023-43208.json", "version": "3" }, "vulnrichment": { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-02T19:37:23.378Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "x_transferred" ], "url": "https://www.horizon3.ai/nextgen-mirth-connect-remote-code-execution-vulnerability-cve-2023-43208/" }, { "tags": [ "x_transferred" ], "url": "http://packetstormsecurity.com/files/176920/Mirth-Connect-4.4.0-Remote-Command-Execution.html" } ], "title": "CVE Program Container" }, { "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" } }, { "other": { "content": { "dateAdded": "2024-05-20", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-43208" }, "type": "kev" } }, { "other": { "content": { "id": "CVE-2023-43208", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2024-05-21T13:34:10.874721Z", "version": "2.0.3" }, "type": "ssvc" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-78", "description": "CWE-78 Improper Neutralization of Special Elements used in an OS Command (\u0027OS Command Injection\u0027)", "lang": "en", "type": "CWE" } ] }, { "descriptions": [ { "cweId": "CWE-502", "description": "CWE-502 Deserialization of Untrusted Data", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2024-05-21T13:30:00.625Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-43208" } ], "timeline": [ { "lang": "en", "time": "2024-05-20T00:00:00+00:00", "value": "CVE-2023-43208 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "descriptions": [ { "lang": "en", "value": "NextGen Healthcare Mirth Connect before version 4.4.1 is vulnerable to unauthenticated remote code execution. Note that this vulnerability is caused by the incomplete patch of CVE-2023-37679." } ], "problemTypes": [ { "descriptions": [ { "description": "n/a", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2024-01-31T18:06:27.355Z", "orgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "shortName": "mitre" }, "references": [ { "url": "https://www.horizon3.ai/nextgen-mirth-connect-remote-code-execution-vulnerability-cve-2023-43208/" }, { "url": "http://packetstormsecurity.com/files/176920/Mirth-Connect-4.4.0-Remote-Command-Execution.html" } ] } }, "cveMetadata": { "assignerOrgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "assignerShortName": "mitre", "cveId": "CVE-2023-43208", "datePublished": "2023-10-26T00:00:00.000Z", "dateReserved": "2023-09-18T00:00:00.000Z", "dateUpdated": "2025-10-21T23:05:33.594Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1" } } }
 
-### [(Shadowserver) CVE-2020-26073 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2020-26073)
+### [(Shadowserver) CVE-2026-29059 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-29059)
 2026-12-31 · CIRCL KEV (exploited CVEs)
 Evidence: first-party · single source · full text
 
-> An attacker could exploit this vulnerability by sending malicious requests to an API within the affected application
+> { "containers": { "adp": ( { "metrics": ( { "other": { "content": { "id": "CVE-2026-29059", "options": ( { "Exploitation": "poc" }, { "Automatable": "yes" }, { "Technical...
 
-{ "containers": { "adp": [ { "affected": [ { "cpes": [ "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.12:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.4:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.5:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.1.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.3.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.2:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.099:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.6:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.7:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.8:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.0.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.1.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.302:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.303:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.097:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.098:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.10:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.6.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.0.1a:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.2.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.3:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.8:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.3.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.6:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.9:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.4:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.5:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.1.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.5:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.0.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.3:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.7:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.4:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.3:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.501_es:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.3.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.2:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.929:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.31:*:*:*:*:*:*:*" ], "defaultStatus": "unknown", "product": "catalyst_sd-wan_manager", "vendor": "cisco", "versions": [ { "status": "affected", "version": "20.1.12" }, { "status": "affected", "version": "19.2.1" }, { "status": "affected", "version": "18.4.4" }, { "status": "affected", "version": "18.4.5" }, { "status": "affected", "version": "20.1.1.1" }, { "status": "affected", "version": "20.1.1" }, { "status": "affected", "version": "19.3.0" }, { "status": "affected", "version": "19.2.2" }, { "status": "affected", "version": "19.2.099" }, { "status": "affected", "version": "18.3.6" }, { "status": "affected", "version": "18.3.7" }, { "status": "affected", "version": "19.2.0" }, { "status": "affected", "version": "18.3.8" }, { "status": "affected", "version": "19.0.0" }, { "status": "affected", "version": "19.1.0" }, { "status": "affected", "version": "18.4.302" }, { "status": "affected", "version": "18.4.303" }, { "status": "affected", "version": "19.2.097" }, { "status": "affected", "version": "19.2.098" }, { "status": "affected", "version": "17.2.10" }, { "status": "affected", "version": "18.3.6.1" }, { "status": "affected", "version": "19.0.1a" }, { "status": "affected", "version": "18.2.0" }, { "status": "affected", "version": "18.4.3" }, { "status": "affected", "version": "18.4.1" }, { "status": "affected", "version": "17.2.8" }, { "status": "affected", "version": "18.3.3.1" }, { "status": "affected", "version": "18.4.0" }, { "status": "affected", "version": "18.3.1" }, { "status": "affected", "version": "17.2.6" }, { "status": "affected", "version": "17.2.9" }, { "status": "affected", "version": "18.3.4" }, { "status": "affected", "version": "17.2.5" }, { "status": "affected", "version": "18.3.1.1" }, { "status": "affected", "version": "18.3.5" }, { "status": "affected", "version": "18.4.0.1" }, { "status": "affected", "version": "18.3.3" }, { "status": "affected", "version": "17.2.7" }, { "status": "affected", "version": "17.2.4" }, { "status": "affected", "version": "18.3.0" }, { "status": "affected", "version": "19.2.3" }, { "status": "affected", "version": "18.4.501_es" }, { "status": "affected", "version": "20.3.1" }, { "status": "affected", "version": "20.1.2" }, { "status": "affected", "version": "19.2.929" }, { "status": "affected", "version": "19.2.31" } ] } ], "metrics": [ { "other": { "content": { "id": "CVE-2020-26073", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2024-11-18T16:46:16.696945Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2024-11-18T16:52:48.583Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "defaultStatus": "unknown", "product": "Cisco Catalyst SD-WAN Manager", "vendor": "Cisco", "versions": [ { "status": "affected", "version": "20.1.12" }, { "status": "affected", "version": "19.2.1" }, { "status": "affected", "version": "18.4.4" }, { "status": "affected", "version": "18.4.5" }, { "status": "affected", "version": "20.1.1.1" }, { "status": "affected", "version": "20.1.1" }, { "status": "affected", "version": "19.3.0" }, { "status": "affected", "version": "19.2.2" }, { "status": "affected", "version": "19.2.099" }, { "status": "affected", "version": "18.3.6" }, { "status": "affected", "version": "18.3.7" }, { "status": "affected", "version": "19.2.0" }, { "status": "affected", "version": "18.3.8" }, { "status": "affected", "version": "19.0.0" }, { "status": "affected", "version": "19.1.0" }, { "status": "affected", "version": "18.4.302" }, { "status": "affected", "version": "18.4.303" }, { "status": "affected", "version": "19.2.097" }, { "status": "affected", "version": "19.2.098" }, { "status": "affected", "version": "17.2.10" }, { "status": "affected", "version": "18.3.6.1" }, { "status": "affected", "version": "19.0.1a" }, { "status": "affected", "version": "18.2.0" }, { "status": "affected", "version": "18.4.3" }, { "status": "affected", "version": "18.4.1" }, { "status": "affected", "version": "17.2.8" }, { "status": "affected", "version": "18.3.3.1" }, { "status": "affected", "version": "18.4.0" }, { "status": "affected", "version": "18.3.1" }, { "status": "affected", "version": "17.2.6" }, { "status": "affected", "version": "17.2.9" }, { "status": "affected", "version": "18.3.4" }, { "status": "affected", "version": "17.2.5" }, { "status": "affected", "version": "18.3.1.1" }, { "status": "affected", "version": "18.3.5" }, { "status": "affected", "version": "18.4.0.1" }, { "status": "affected", "version": "18.3.3" }, { "status": "affected", "version": "17.2.7" }, { "status": "affected", "version": "17.2.4" }, { "status": "affected", "version": "18.3.0" }, { "status": "affected", "version": "19.2.3" }, { "status": "affected", "version": "18.4.501_ES" }, { "status": "affected", "version": "20.3.1" }, { "status": "affected", "version": "20.1.2" }, { "status": "affected", "version": "19.2.929" }, { "status": "affected", "version": "19.2.31" } ] } ], "descriptions": [ { "lang": "en", "value": "A vulnerability in the application data endpoints of Cisco\u0026nbsp;SD-WAN vManage Software could allow an unauthenticated, remote attacker to gain access to sensitive information.\r\nThe vulnerability is due to improper validation of directory traversal character sequences within requests to application programmatic interfaces (APIs). An attacker could exploit this vulnerability by sending malicious requests to an API within the affected application. A successful exploit could allow the attacker to conduct directory traversal attacks and gain access to sensitive information including credentials or user tokens.Cisco\u0026nbsp;has released software updates that address this vulnerability. There are no workarounds that address this vulnerability." } ], "exploits": [ { "lang": "en", "value": "The Cisco\u00a0Product Security Incident Response Team (PSIRT) is not aware of any public announcements or malicious use of the vulnerability that is described in this advisory." } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 7.5, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/RL:X/RC:X/E:X", "version": "3.1" }, "format": "cvssV3_1" } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-35", "description": "Path Traversal: \u0027.../...//\u0027", "lang": "en", "type": "cwe" } ] } ], "providerMetadata": { "dateUpdated": "2024-11-18T15:57:25.059Z", "orgId": "d1c1063e-7a18-46af-9102-31f8928bc633", "shortName": "cisco" }, "references": [ { "name": "cisco-sa-vman-traversal-hQh24tmk", "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vman-traversal-hQh24tmk" }, { "name": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asa-ssl-dos-7uZWwSEy", "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asa-ssl-dos-7uZWwSEy" }, { "name": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vmanage-escalation-Jhqs5Skf", "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vmanage-escalation-Jhqs5Skf" } ], "source": { "advisory": "cisco-sa-vman-traversal-hQh24tmk", "defects": [ "CSCvv21754" ], "discovery": "EXTERNAL" }, "title": "Cisco SD-WAN vManage Directory Traversal Vulnerability" } }, "cveMetadata": { "assignerOrgId": "d1c1063e-7a18-46af-9102-31f8928bc633", "assignerShortName": "cisco", "cveId": "CVE-2020-26073", "datePublished": "2024-11-18T15:57:25.059Z", "dateReserved": "2020-09-24T00:00:00.000Z", "dateUpdated": "2024-11-18T16:52:48.583Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2020-26073", "date": "2027-01-01", "epss": "0.12583", "percentile": "0.96491" }, "fkie_nvd": { "descriptions": [ { "lang": "en", "value": "A vulnerability in the application data endpoints of Cisco\u0026nbsp;SD-WAN vManage Software could allow an unauthenticated, remote attacker to gain access to sensitive information.\r\nThe vulnerability is due to improper validation of directory traversal character sequences within requests to application programmatic interfaces (APIs). An attacker could exploit this vulnerability by sending malicious requests to an API within the affected application. A successful exploit could allow the attacker to conduct directory traversal attacks and gain access to sensitive information including credentials or user tokens.Cisco\u0026nbsp;has released software updates that address this vulnerability. There are no workarounds that address this vulnerability." }, { "lang": "es", "value": "Una vulnerabilidad en los puntos finales de datos de la aplicaci\u00f3n de Cisco SD-WAN vManage Software podr\u00eda permitir que un atacante remoto no autenticado obtenga acceso a informaci\u00f3n confidencial. La vulnerabilidad se debe a una validaci\u00f3n incorrecta de las secuencias de caracteres de directory traversal dentro de las solicitudes a las interfaces program\u00e1ticas de aplicaciones (API). Un atacante podr\u00eda aprovechar esta vulnerabilidad enviando solicitudes maliciosas a una API dentro de la aplicaci\u00f3n afectada. Una explotaci\u00f3n exitosa podr\u00eda permitir al atacante realizar ataques de directory traversal y obtener acceso a informaci\u00f3n confidencial, incluidas las credenciales o los tokens de usuario. Cisco ha publicado actualizaciones de software que solucionan esta vulnerabilidad. No existen workarounds que solucionen esta vulnerabilidad." } ], "id": "CVE-2020-26073", "lastModified": "2024-11-18T17:11:17.393", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 7.5, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 3.6, "source": "ykramarz@cisco.com", "type": "Secondary" } ] }, "published": "2024-11-18T16:15:05.947", "references": [ { "source": "ykramarz@cisco.com", "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asa-ssl-dos-7uZWwSEy" }, { "source": "ykramarz@cisco.com", "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vman-traversal-hQh24tmk" }, { "source": "ykramarz@cisco.com", "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vmanage-escalation-Jhqs5Skf" } ], "sourceIdentifier": "ykramarz@cisco.com", "vulnStatus": "Awaiting Analysis", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-35" } ], "source": "ykramarz@cisco.com", "type": "Secondary" } ] }, "nvd": { "cve": { "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.4:*:*:*:*:*:*:*", "matchCriteriaId": "A0D5F32C-BFC1-49CC-BE96-920FCBE567B0", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.5:*:*:*:*:*:*:*", "matchCriteriaId": "F621202C-3851-4D7E-BFA2-DABB08E73DB6", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.6:*:*:*:*:*:*:*", "matchCriteriaId": "38132BE5-528B-472E-9249-B226C0DE1C80", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.7:*:*:*:*:*:*:*", "matchCriteriaId": "37C817B2-DDB9-4CAF-96C9-776482A8597D", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.8:*:*:*:*:*:*:*", "matchCriteriaId": "AC5D29FD-0917-4C1F-AE75-2D63F5C9C58D", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.9:*:*:*:*:*:*:*", "matchCriteriaId": "1E3090C4-15E6-4746-B0D2-27665AB91B08", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.10:*:*:*:*:*:*:*", "matchCriteriaId": "04E924CC-3161-436D-93F0-066F76172F55", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.2.0:*:*:*:*:*:*:*", "matchCriteriaId": "7ED059CD-AD0A-4748-8390-8CDCF4C4D1CC", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.0:*:*:*:*:*:*:*", "matchCriteriaId": "6990E97D-30E9-42A9-AE6A-CC597DF75B0B", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.1:*:*:*:*:*:*:*", "matchCriteriaId": "15B60BA4-EA02-4D0D-82C3-1B08016EF5AE", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.1.1:*:*:*:*:*:*:*", "matchCriteriaId": "E9DC51F7-72D4-4593-8DDE-8AA3955BB826", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.3:*:*:*:*:*:*:*", "matchCriteriaId": "B047A011-1C27-4D86-99C1-BFCDC7F04A9B", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.3.1:*:*:*:*:*:*:*", "matchCriteriaId": "DADEA8FB-3298-4534-B65E-81060E3DB45A", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.4:*:*:*:*:*:*:*", "matchCriteriaId": "F4C6DF1F-4995-4486-8F90-9EFD6417ABA6", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.5:*:*:*:*:*:*:*", "matchCriteriaId": "6D249954-93E0-4124-B9BA-84B9F34D7CB1", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.6:*:*:*:*:*:*:*", "matchCriteriaId": "5B24396C-3732-4CF8-B01A-62C77D20E7FC", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.6.1:*:*:*:*:*:*:*", "matchCriteriaId": "B7F20EBE-DFDF-4996-93D1-28EE776BC777", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.7:*:*:*:*:*:*:*", "matchCriteriaId": "3DF09CAB-CA1B-428E-9A0B-AADACE9201A0", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.8:*:*:*:*:*:*:*", "matchCriteriaId": "D99ED480-C206-48DD-9DF3-FC60D91B98A3", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.0:*:*:*:*:*:*:*", "matchCriteriaId": "4DC515B6-27A3-4723-9792-2BA42EF63E44", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.0.1:*:*:*:*:*:*:*", "matchCriteriaId": "DEC0BBDA-FAE5-4AF7-81C8-83041A58E8E7", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.1:*:*:*:*:*:*:*", "matchCriteriaId": "7A066E28-31B0-46C7-ABB8-F5D1F3A303C9", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.3:*:*:*:*:*:*:*", "matchCriteriaId": "C8F536CC-29D6-401E-92C5-964FDBDCCE65", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.4:*:*:*:*:*:*:*", "matchCriteriaId": "9139593A-9414-488D-AA3A-5560C643587D", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.5:*:*:*:*:*:*:*", "matchCriteriaId": "07BFB47E-F456-4782-98D7-68D02500FDD3", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.302:*:*:*:*:*:*:*", "matchCriteriaId": "33BEBE47-AF47-4994-871D-5969270EE5AD", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.303:*:*:*:*:*:*:*", "matchCriteriaId": "A27094E7-E6F3-47CA-A90A-86FEA2F1BE33", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.501_es:*:*:*:*:*:*:*", "matchCriteriaId": "9B8958D8-389F-4FB6-8F29-621608FB2B32", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.0.0:*:*:*:*:*:*:*", "matchCriteriaId": "37B66141-99E6-4D7D-8D11-18E9B34B002D", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.0.1a:*:*:*:*:*:*:*", "matchCriteriaId": "40177056-0438-4BFF-ABD3-2328FE585800", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.1.0:*:*:*:*:*:*:*", "matchCriteriaId": "6D6D47A0-43A2-4F9F-830B-B2FB79E779A5", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.0:*:*:*:*:*:*:*", "matchCriteriaId": "87E7B932-950A-4573-832F-8477FABA5929", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.1:*:*:*:*:*:*:*", "matchCriteriaId": "A1711A70-5931-4C1F-B522-46AD2E5D7C51", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.2:*:*:*:*:*:*:*", "matchCriteriaId": "FE41B8AE-8F1E-4116-BDDC-65B913AD448E", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.3:*:*:*:*:*:*:*", "matchCriteriaId": "7EC80219-C760-4CA8-B360-7B6545F502C2", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.31:*:*:*:*:*:*:*", "matchCriteriaId": "F9E425CF-5773-4C17-B284-588DDCE8DE43", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.097:*:*:*:*:*:*:*", "matchCriteriaId": "34886EDF-1C10-4F57-A82D-FF1AF668E2C1", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.098:*:*:*:*:*:*:*", "matchCriteriaId": "B8EE5ECA-5D13-4C29-9396-95FFBEC4236A", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.099:*:*:*:*:*:*:*", "matchCriteriaId": "1D7B3B10-6936-4352-9EE7-561BB1918769", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.929:*:*:*:*:*:*:*", "matchCriteriaId": "1EB69F8B-67CB-4296-893A-7A35B155EBEA", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.3.0:*:*:*:*:*:*:*", "matchCriteriaId": "491BD04C-85BE-4766-9965-59744D2639CE", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.1:*:*:*:*:*:*:*", "matchCriteriaId": "545F75A3-451C-4993-98AE-51C23EF49927", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.1.1:*:*:*:*:*:*:*", "matchCriteriaId": "1BB0DD6B-6C4D-4FF4-97AB-815A4566320F", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.2:*:*:*:*:*:*:*", "matchCriteriaId": "5D144CB1-0AD1-4C8A-A709-52C26965675F", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.12:*:*:*:*:*:*:*", "matchCriteriaId": "482DC851-7E33-4487-8219-6675091FD7C7", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.3.1:*:*:*:*:*:*:*", "matchCriteriaId": "BAFBFE36-6913-4122-A537-F2AA1562FE69", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "A vulnerability in the application data endpoints of Cisco\u0026nbsp;SD-WAN vManage Software could allow an unauthenticated, remote attacker to gain access to sensitive information.\r\nThe vulnerability is due to improper validation of directory traversal character sequences within requests to application programmatic interfaces (APIs). An attacker could exploit this vulnerability by sending malicious requests to an API within the affected application. A successful exploit could allow the attacker to conduct directory traversal attacks and gain access to sensitive information including credentials or user tokens.Cisco\u0026nbsp;has released software updates that address this vulnerability. There are no workarounds that address this vulnerability." }, { "lang": "es", "value": "Una vulnerabilidad en los puntos finales de datos de la aplicaci\u00f3n de Cisco SD-WAN vManage Software podr\u00eda permitir que un atacante remoto no autenticado obtenga acceso a informaci\u00f3n confidencial. La vulnerabilidad se debe a una validaci\u00f3n incorrecta de las secuencias de caracteres de directory traversal dentro de las solicitudes a las interfaces program\u00e1ticas de aplicaciones (API). Un atacante podr\u00eda aprovechar esta vulnerabilidad enviando solicitudes maliciosas a una API dentro de la aplicaci\u00f3n afectada. Una explotaci\u00f3n exitosa podr\u00eda permitir al atacante realizar ataques de directory traversal y obtener acceso a informaci\u00f3n confidencial, incluidas las credenciales o los tokens de usuario. Cisco ha publicado actualizaciones de software que solucionan esta vulnerabilidad. No existen workarounds que solucionen esta vulnerabilidad." } ], "id": "CVE-2020-26073", "lastModified": "2025-08-04T14:30:40.200", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 7.5, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 3.6, "source": "psirt@cisco.com", "type": "Secondary" } ] }, "published": "2024-11-18T16:15:05.947", "references": [ { "source": "psirt@cisco.com", "tags": [ "Not Applicable" ], "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asa-ssl-dos-7uZWwSEy" }, { "source": "psirt@cisco.com", "tags": [ "Vendor Advisory" ], "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vman-traversal-hQh24tmk" }, { "source": "psirt@cisco.com", "tags": [ "Not Applicable" ], "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vmanage-escalation-Jhqs5Skf" } ], "sourceIdentifier": "psirt@cisco.com", "vulnStatus": "Analyzed", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-35" } ], "source": "psirt@cisco.com", "type": "Secondary" } ] } }, "vulnrichment": { "containers": { "adp": [ { "affected": [ { "cpes": [ "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.12:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.4:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.5:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.1.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.3.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.2:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.099:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.6:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.7:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.8:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.0.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.1.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.302:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.303:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.097:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.098:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.10:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.6.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.0.1a:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.2.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.3:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.8:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.3.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.6:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.9:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.4:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.5:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.1.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.5:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.0.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.3:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.7:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.4:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.3:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.501_es:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.3.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.2:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.929:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.31:*:*:*:*:*:*:*" ], "defaultStatus": "unknown", "product": "catalyst_sd-wan_manager", "vendor": "cisco", "versions": [ { "status": "affected", "version": "20.1.12" }, { "status": "affected", "version": "19.2.1" }, { "status": "affected", "version": "18.4.4" }, { "status": "affected", "version": "18.4.5" }, { "status": "affected", "version": "20.1.1.1" }, { "status": "affected", "version": "20.1.1" }, { "status": "affected", "version": "19.3.0" }, { "status": "affected", "version": "19.2.2" }, { "status": "affected", "version": "19.2.099" }, { "status": "affected", "version": "18.3.6" }, { "status": "affected", "version": "18.3.7" }, { "status": "affected", "version": "19.2.0" }, { "status": "affected", "version": "18.3.8" }, { "status": "affected", "version": "19.0.0" }, { "status": "affected", "version": "19.1.0" }, { "status": "affected", "version": "18.4.302" }, { "status": "affected", "version": "18.4.303" }, { "status": "affected", "version": "19.2.097" }, { "status": "affected", "version": "19.2.098" }, { "status": "affected", "version": "17.2.10" }, { "status": "affected", "version": "18.3.6.1" }, { "status": "affected", "version": "19.0.1a" }, { "status": "affected", "version": "18.2.0" }, { "status": "affected", "version": "18.4.3" }, { "status": "affected", "version": "18.4.1" }, { "status": "affected", "version": "17.2.8" }, { "status": "affected", "version": "18.3.3.1" }, { "status": "affected", "version": "18.4.0" }, { "status": "affected", "version": "18.3.1" }, { "status": "affected", "version": "17.2.6" }, { "status": "affected", "version": "17.2.9" }, { "status": "affected", "version": "18.3.4" }, { "status": "affected", "version": "17.2.5" }, { "status": "affected", "version": "18.3.1.1" }, { "status": "affected", "version": "18.3.5" }, { "status": "affected", "version": "18.4.0.1" }, { "status": "affected", "version": "18.3.3" }, { "status": "affected", "version": "17.2.7" }, { "status": "affected", "version": "17.2.4" }, { "status": "affected", "version": "18.3.0" }, { "status": "affected", "version": "19.2.3" }, { "status": "affected", "version": "18.4.501_es" }, { "status": "affected", "version": "20.3.1" }, { "status": "affected", "version": "20.1.2" }, { "status": "affected", "version": "19.2.929" }, { "status": "affected", "version": "19.2.31" } ] } ], "metrics": [ { "other": { "content": { "id": "CVE-2020-26073", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2024-11-18T16:46:16.696945Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2024-11-18T16:51:54.511Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "defaultStatus": "unknown", "product": "Cisco Catalyst SD-WAN Manager", "vendor": "Cisco", "versions": [ { "status": "affected", "version": "20.1.12" }, { "status": "affected", "version": "19.2.1" }, { "status": "affected", "version": "18.4.4" }, { "status": "affected", "version": "18.4.5" }, { "status": "affected", "version": "20.1.1.1" }, { "status": "affected", "version": "20.1.1" }, { "status": "affected", "version": "19.3.0" }, { "status": "affected", "version": "19.2.2" }, { "status": "affected", "version": "19.2.099" }, { "status": "affected", "version": "18.3.6" }, { "status": "affected", "version": "18.3.7" }, { "status": "affected", "version": "19.2.0" }, { "status": "affected", "version": "18.3.8" }, { "status": "affected", "version": "19.0.0" }, { "status": "affected", "version": "19.1.0" }, { "status": "affected", "version": "18.4.302" }, { "status": "affected", "version": "18.4.303" }, { "status": "affected", "version": "19.2.097" }, { "status": "affected", "version": "19.2.098" }, { "status": "affected", "version": "17.2.10" }, { "status": "affected", "version": "18.3.6.1" }, { "status": "affected", "version": "19.0.1a" }, { "status": "affected", "version": "18.2.0" }, { "status": "affected", "version": "18.4.3" }, { "status": "affected", "version": "18.4.1" }, { "status": "affected", "version": "17.2.8" }, { "status": "affected", "version": "18.3.3.1" }, { "status": "affected", "version": "18.4.0" }, { "status": "affected", "version": "18.3.1" }, { "status": "affected", "version": "17.2.6" }, { "status": "affected", "version": "17.2.9" }, { "status": "affected", "version": "18.3.4" }, { "status": "affected", "version": "17.2.5" }, { "status": "affected", "version": "18.3.1.1" }, { "status": "affected", "version": "18.3.5" }, { "status": "affected", "version": "18.4.0.1" }, { "status": "affected", "version": "18.3.3" }, { "status": "affected", "version": "17.2.7" }, { "status": "affected", "version": "17.2.4" }, { "status": "affected", "version": "18.3.0" }, { "status": "affected", "version": "19.2.3" }, { "status": "affected", "version": "18.4.501_ES" }, { "status": "affected", "version": "20.3.1" }, { "status": "affected", "version": "20.1.2" }, { "status": "affected", "version": "19.2.929" }, { "status": "affected", "version": "19.2.31" } ] } ], "descriptions": [ { "lang": "en", "value": "A vulnerability in the application data endpoints of Cisco\u0026nbsp;SD-WAN vManage Software could allow an unauthenticated, remote attacker to gain access to sensitive information.\r\nThe vulnerability is due to improper validation of directory traversal character sequences within requests to application programmatic interfaces (APIs). An attacker could exploit this vulnerability by sending malicious requests to an API within the affected application. A successful exploit could allow the attacker to conduct directory traversal attacks and gain access to sensitive information including credentials or user tokens.Cisco\u0026nbsp;has released software updates that address this vulnerability. There are no workarounds that address this vulnerability." } ], "exploits": [ { "lang": "en", "value": "The Cisco\u00a0Product Security Incident Response Team (PSIRT) is not aware of any public announcements or malicious use of the vulnerability that is described in this advisory." } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 7.5, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/RL:X/RC:X/E:X", "version": "3.1" }, "format": "cvssV3_1" } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-35", "description": "Path Traversal: \u0027.../...//\u0027", "lang": "en", "type": "cwe" } ] } ], "providerMetadata": { "dateUpdated": "2024-11-18T15:57:25.059Z", "orgId": "d1c1063e-7a18-46af-9102-31f8928bc633", "shortName": "cisco" }, "references": [ { "name": "cisco-sa-vman-traversal-hQh24tmk", "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vman-traversal-hQh24tmk" }, { "name": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asa-ssl-dos-7uZWwSEy", "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asa-ssl-dos-7uZWwSEy" }, { "name": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vmanage-escalation-Jhqs5Skf", "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vmanage-escalation-Jhqs5Skf" } ], "source": { "advisory": "cisco-sa-vman-traversal-hQh24tmk", "defects": [ "CSCvv21754" ], "discovery": "EXTERNAL" }, "title": "Cisco SD-WAN vManage Directory Traversal Vulnerability" } }, "cveMetadata": { "assignerOrgId": "d1c1063e-7a18-46af-9102-31f8928bc633", "assignerShortName": "cisco", "cveId": "CVE-2020-26073", "datePublished": "2024-11-18T15:57:25.059Z", "dateReserved": "2020-09-24T00:00:00.000Z", "dateUpdated": "2024-11-18T16:52:48.583Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1" } } }
+{ "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-29059", "options": [ { "Exploitation": "poc" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-04-07T13:16:09.568490Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-04-07T13:16:12.488Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "exploit" ], "url": "https://github.com/Chocapikk/Windfall" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "windmill", "vendor": "windmill-labs", "versions": [ { "status": "affected", "version": "\u003c 1.603.3" } ] } ], "descriptions": [ { "lang": "en", "value": "Windmill is an open-source developer platform for internal code: APIs, background jobs, workflows and UIs. Prior to version 1.603.3, an unauthenticated path traversal vulnerability exists in Windmill\u0027s get_log_file endpoint \"(/api/w/{workspace}/jobs_u/get_log_file/{filename})\". The filename parameter is concatenated into a file path without sanitization, allowing an attacker to read arbitrary files on the server using ../ sequences. This issue has been patched in version 1.603.3." } ], "metrics": [ { "cvssV4_0": { "attackComplexity": "LOW", "attackRequirements": "NONE", "attackVector": "NETWORK", "baseScore": 6.9, "baseSeverity": "MEDIUM", "privilegesRequired": "NONE", "subAvailabilityImpact": "NONE", "subConfidentialityImpact": "NONE", "subIntegrityImpact": "NONE", "userInteraction": "NONE", "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N", "version": "4.0", "vulnAvailabilityImpact": "NONE", "vulnConfidentialityImpact": "LOW", "vulnIntegrityImpact": "NONE" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-22", "description": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-03-06T07:11:28.527Z", "orgId": "a0819718-46f1-4df5-94e2-005712e83aaa", "shortName": "GitHub_M" }, "references": [ { "name": "https://github.com/windmill-labs/windmill/security/advisories/GHSA-24fr-44f8-fqwg", "tags": [ "x_refsource_CONFIRM" ], "url": "https://github.com/windmill-labs/windmill/security/advisories/GHSA-24fr-44f8-fqwg" }, { "name": "https://github.com/windmill-labs/windmill/releases/tag/v1.603.3", "tags": [ "x_refsource_MISC" ], "url": "https://github.com/windmill-labs/windmill/releases/tag/v1.603.3" } ], "source": { "advisory": "GHSA-24fr-44f8-fqwg", "discovery": "UNKNOWN" }, "title": "Windmill: SUPERADMIN_SECRET (rarely used) can be accessed publicly" } }, "cveMetadata": { "assignerOrgId": "a0819718-46f1-4df5-94e2-005712e83aaa", "assignerShortName": "GitHub_M", "cveId": "CVE-2026-29059", "datePublished": "2026-03-06T07:11:28.527Z", "dateReserved": "2026-03-03T17:50:11.244Z", "dateUpdated": "2026-04-07T13:16:12.488Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2026-29059", "date": "2027-01-01", "epss": "0.0336", "percentile": "0.89468" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "product": "windmill", "vendor": "windmill-labs", "versions": [ { "status": "affected", "version": "\u003c 1.603.3" } ] } ], "source": "security-advisories@github.com" } ], "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:windmill:windmill:*:*:*:*:*:*:*:*", "matchCriteriaId": "57A7E9DC-B8E8-428E-82F9-A942484F5906", "versionEndExcluding": "1.603.3", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "Windmill is an open-source developer platform for internal code: APIs, background jobs, workflows and UIs. Prior to version 1.603.3, an unauthenticated path traversal vulnerability exists in Windmill\u0027s get_log_file endpoint \"(/api/w/{workspace}/jobs_u/get_log_file/{filename})\". The filename parameter is concatenated into a file path without sanitization, allowing an attacker to read arbitrary files on the server using ../ sequences. This issue has been patched in version 1.603.3." }, { "lang": "es", "value": "Windmill es una plataforma para desarrolladores de c\u00f3digo abierto para c\u00f3digo interno: APIs, trabajos en segundo plano, flujos de trabajo e interfaces de usuario. Antes de la versi\u00f3n 1.603.3, existe una vulnerabilidad de salto de ruta sin autenticaci\u00f3n en el endpoint get_log_file de Windmill \u0027(/api/w/{workspace}/jobs_u/get_log_file/{filename})\u0027. El par\u00e1metro filename se concatena en una ruta de archivo sin saneamiento, permitiendo a un atacante leer archivos arbitrarios en el servidor usando secuencias ../. Este problema ha sido parcheado en la versi\u00f3n 1.603.3." } ], "id": "CVE-2026-29059", "lastModified": "2026-06-17T10:29:31.613", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 7.5, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 3.6, "source": "nvd@nist.gov", "type": "Primary" } ], "cvssMetricV40": [ { "cvssData": { "Automatable": "NOT_DEFINED", "Recovery": "NOT_DEFINED", "Safety": "NOT_DEFINED", "attackComplexity": "LOW", "attackRequirements": "NONE", "attackVector": "NETWORK", "availabilityRequirement": "NOT_DEFINED", "baseScore": 6.9, "baseSeverity": "MEDIUM", "confidentialityRequirement": "NOT_DEFINED", "exploitMaturity": "NOT_DEFINED", "integrityRequirement": "NOT_DEFINED", "modifiedAttackComplexity": "NOT_DEFINED", "modifiedAttackRequirements": "NOT_DEFINED", "modifiedAttackVector": "NOT_DEFINED", "modifiedPrivilegesRequired": "NOT_DEFINED", "modifiedSubAvailabilityImpact": "NOT_DEFINED", "modifiedSubConfidentialityImpact": "NOT_DEFINED", "modifiedSubIntegrityImpact": "NOT_DEFINED", "modifiedUserInteraction": "NOT_DEFINED", "modifiedVulnAvailabilityImpact": "NOT_DEFINED", "modifiedVulnConfidentialityImpact": "NOT_DEFINED", "modifiedVulnIntegrityImpact": "NOT_DEFINED", "privilegesRequired": "NONE", "providerUrgency": "NOT_DEFINED", "subAvailabilityImpact": "NONE", "subConfidentialityImpact": "NONE", "subIntegrityImpact": "NONE", "userInteraction": "NONE", "valueDensity": "NOT_DEFINED", "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X", "version": "4.0", "vulnAvailabilityImpact": "NONE", "vulnConfidentialityImpact": "LOW", "vulnIntegrityImpact": "NONE", "vulnerabilityResponseEffort": "NOT_DEFINED" }, "source": "security-advisories@github.com", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2026-29059", "options": [ { "exploitation": "poc" }, { "automatable": "yes" }, { "technicalImpact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-04-07T13:16:09.568490Z", "version": "2.0.3" } } ] }, "published": "2026-03-06T08:16:26.437", "references": [ { "source": "security-advisories@github.com", "tags": [ "Release Notes" ], "url": "https://github.com/windmill-labs/windmill/releases/tag/v1.603.3" }, { "source": "security-advisories@github.com", "tags": [ "Vendor Advisory" ], "url": "https://github.com/windmill-labs/windmill/security/advisories/GHSA-24fr-44f8-fqwg" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "tags": [ "Product" ], "url": "https://github.com/Chocapikk/Windfall" } ], "sourceIdentifier": "security-advisories@github.com", "vulnStatus": "Analyzed", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-22" } ], "source": "security-advisories@github.com", "type": "Secondary" } ] } }, "redhat_vex": { "current_release_date": "2026-03-27T07:48:18+00:00", "cve": "CVE-2026-29059", "id": "CVE-2026-29059", "initial_release_date": "2026-01-01T00:00:00+00:00", "product_status:known_not_affected": "1", "source": "Red Hat CSAF VEX", "status": "final", "title": "Windmill: SUPERADMIN_SECRET (rarely used) can be accessed publicly", "url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-29059.json", "version": "3" }, "vulnrichment": { "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-29059", "options": [ { "Exploitation": "poc" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-04-07T13:16:09.568490Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-03-09T20:01:38.640Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "exploit" ], "url": "https://github.com/Chocapikk/Windfall" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "windmill", "vendor": "windmill-labs", "versions": [ { "status": "affected", "version": "\u003c 1.603.3" } ] } ], "descriptions": [ { "lang": "en", "value": "Windmill is an open-source developer platform for internal code: APIs, background jobs, workflows and UIs. Prior to version 1.603.3, an unauthenticated path traversal vulnerability exists in Windmill\u0027s get_log_file endpoint \"(/api/w/{workspace}/jobs_u/get_log_file/{filename})\". The filename parameter is concatenated into a file path without sanitization, allowing an attacker to read arbitrary files on the server using ../ sequences. This issue has been patched in version 1.603.3." } ], "metrics": [ { "cvssV4_0": { "attackComplexity": "LOW", "attackRequirements": "NONE", "attackVector": "NETWORK", "baseScore": 6.9, "baseSeverity": "MEDIUM", "privilegesRequired": "NONE", "subAvailabilityImpact": "NONE", "subConfidentialityImpact": "NONE", "subIntegrityImpact": "NONE", "userInteraction": "NONE", "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N", "version": "4.0", "vulnAvailabilityImpact": "NONE", "vulnConfidentialityImpact": "LOW", "vulnIntegrityImpact": "NONE" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-22", "description": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-03-06T07:11:28.527Z", "orgId": "a0819718-46f1-4df5-94e2-005712e83aaa", "shortName": "GitHub_M" }, "references": [ { "name": "https://github.com/windmill-labs/windmill/security/advisories/GHSA-24fr-44f8-fqwg", "tags": [ "x_refsource_CONFIRM" ], "url": "https://github.com/windmill-labs/windmill/security/advisories/GHSA-24fr-44f8-fqwg" }, { "name": "https://github.com/windmill-labs/windmill/releases/tag/v1.603.3", "tags": [ "x_refsource_MISC" ], "url": "https://github.com/windmill-labs/windmill/releases/tag/v1.603.3" } ], "source": { "advisory": "GHSA-24fr-44f8-fqwg", "discovery": "UNKNOWN" }, "title": "Windmill: SUPERADMIN_SECRET (rarely used) can be accessed publicly" } }, "cveMetadata": { "assignerOrgId": "a0819718-46f1-4df5-94e2-005712e83aaa", "assignerShortName": "GitHub_M", "cveId": "CVE-2026-29059", "datePublished": "2026-03-06T07:11:28.527Z", "dateReserved": "2026-03-03T17:50:11.244Z", "dateUpdated": "2026-04-07T13:16:12.488Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2" } } }
 
 ### [(Shadowserver) CVE-2026-21858 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-21858)
 2026-12-31 · CIRCL KEV (exploited CVEs)
@@ -976,22 +1162,6 @@ Evidence: first-party · single source · full text
 > 0": "AV:N/AC:L/Au:N/C:C/I:C/A:N", "CVSS 3
 
 { "CVSS 2.0": "AV:N/AC:L/Au:N/C:C/I:C/A:N", "CVSS 3.0": "AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N", "CVSS 4.0": null, "remediation_\u0418\u0434\u0435\u043d\u0442\u0438\u0444\u0438\u043a\u0430\u0442\u043e\u0440": null, "remediation_\u041d\u0430\u0438\u043c\u0435\u043d\u043e\u0432\u0430\u043d\u0438\u0435": null, "\u0412\u0435\u043d\u0434\u043e\u0440 \u041f\u041e": "\u0421\u043e\u043e\u0431\u0449\u0435\u0441\u0442\u0432\u043e \u0441\u0432\u043e\u0431\u043e\u0434\u043d\u043e\u0433\u043e \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u043d\u043e\u0433\u043e \u043e\u0431\u0435\u0441\u043f\u0435\u0447\u0435\u043d\u0438\u044f", "\u0412\u0435\u0440\u0441\u0438\u044f \u041f\u041e": "\u043e\u0442 1.65.0 \u0434\u043e 1.121.0 (N8n)", "\u0412\u043e\u0437\u043c\u043e\u0436\u043d\u044b\u0435 \u043c\u0435\u0440\u044b \u043f\u043e \u0443\u0441\u0442\u0440\u0430\u043d\u0435\u043d\u0438\u044e": "\u0423\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0430 \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0439 \u0438\u0437 \u0434\u043e\u0432\u0435\u0440\u0435\u043d\u043d\u044b\u0445 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u043e\u0432. \u0412 \u0441\u0432\u044f\u0437\u0438 \u0441\u043e \u0441\u043b\u043e\u0436\u0438\u0432\u0448\u0435\u0439\u0441\u044f \u043e\u0431\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u043e\u0439 \u0438 \u0432\u0432\u0435\u0434\u0435\u043d\u043d\u044b\u043c\u0438 \u0441\u0430\u043d\u043a\u0446\u0438\u044f\u043c\u0438 \u043f\u0440\u043e\u0442\u0438\u0432 \u0420\u043e\u0441\u0441\u0438\u0439\u0441\u043a\u043e\u0439 \u0424\u0435\u0434\u0435\u0440\u0430\u0446\u0438\u0438 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0443\u0435\u0442\u0441\u044f \u0443\u0441\u0442\u0430\u043d\u0430\u0432\u043b\u0438\u0432\u0430\u0442\u044c \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u043d\u043e\u0433\u043e \u043e\u0431\u0435\u0441\u043f\u0435\u0447\u0435\u043d\u0438\u044f \u0442\u043e\u043b\u044c\u043a\u043e \u043f\u043e\u0441\u043b\u0435 \u043e\u0446\u0435\u043d\u043a\u0438 \u0432\u0441\u0435\u0445 \u0441\u043e\u043f\u0443\u0442\u0441\u0442\u0432\u0443\u044e\u0449\u0438\u0445 \u0440\u0438\u0441\u043a\u043e\u0432.\n\n\u041a\u043e\u043c\u043f\u0435\u043d\u0441\u0438\u0440\u0443\u044e\u0449\u0438\u0435 \u043c\u0435\u0440\u044b:\n- \u043e\u0433\u0440\u0430\u043d\u0438\u0447\u0435\u043d\u0438\u0435 \u0432\u043e\u0437\u043c\u043e\u0436\u043d\u043e\u0441\u0442\u0438 \u043e\u0442\u043a\u0440\u044b\u0442\u0438\u044f \u0444\u0430\u0439\u043b\u043e\u0432, \u043f\u043e\u043b\u0443\u0447\u0435\u043d\u043d\u044b\u0445 \u0438\u0437 \u043d\u0435\u0434\u043e\u0432\u0435\u0440\u0435\u043d\u043d\u044b\u0445 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u043e\u0432;\n- \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435 \u0430\u043d\u0442\u0438\u0432\u0438\u0440\u0443\u0441\u043d\u043e\u0433\u043e \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u043d\u043e\u0433\u043e \u043e\u0431\u0435\u0441\u043f\u0435\u0447\u0435\u043d\u0438\u044f \u0434\u043b\u044f \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0438 \u0444\u0430\u0439\u043b\u043e\u0432, \u043f\u043e\u043b\u0443\u0447\u0435\u043d\u043d\u044b\u0445 \u0438\u0437 \u043d\u0435\u0434\u043e\u0432\u0435\u0440\u0435\u043d\u043d\u044b\u0445 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u043e\u0432;\n- \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435 \u0437\u0430\u043c\u043a\u043d\u0443\u0442\u043e\u0439 \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u043d\u043e\u0439 \u0441\u0440\u0435\u0434\u044b \u0434\u043b\u044f \u0440\u0430\u0431\u043e\u0442\u044b \u0441 \u0444\u0430\u0439\u043b\u0430\u043c\u0438, \u043f\u043e\u043b\u0443\u0447\u0435\u043d\u043d\u044b\u043c\u0438 \u0438\u0437 \u043d\u0435\u0434\u043e\u0432\u0435\u0440\u0435\u043d\u043d\u044b\u0445 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u043e\u0432.\n- \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435 \u0441\u0440\u0435\u0434\u0441\u0442\u0432 \u043c\u0435\u0436\u0441\u0435\u0442\u0435\u0432\u043e\u0433\u043e \u044d\u043a\u0440\u0430\u043d\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u044f \u0443\u0440\u043e\u0432\u043d\u044f \u0432\u0435\u0431-\u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0439 (WAF) \u0434\u043b\u044f \u0444\u0438\u043b\u044c\u0442\u0440\u0430\u0446\u0438\u0438 \u0441\u0435\u0442\u0435\u0432\u043e\u0433\u043e \u0442\u0440\u0430\u0444\u0438\u043a\u0430;\n- \u0441\u0435\u0433\u043c\u0435\u043d\u0442\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0435 \u0441\u0435\u0442\u0438 \u0434\u043b\u044f \u043e\u0433\u0440\u0430\u043d\u0438\u0447\u0435\u043d\u0438\u044f \u0434\u043e\u0441\u0442\u0443\u043f\u0430 \u043a \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0439 \u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u0435;\n- \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435 \u0441\u0438\u0441\u0442\u0435\u043c \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d\u0438\u044f \u0438 \u043f\u0440\u0435\u0434\u043e\u0442\u0432\u0440\u0430\u0449\u0435\u043d\u0438\u044f \u0432\u0442\u043e\u0440\u0436\u0435\u043d\u0438\u0439 \u0434\u043b\u044f \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d\u0438\u044f (\u0432\u044b\u044f\u0432\u043b\u0435\u043d\u0438\u044f, \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438) \u0438 \u0440\u0435\u0430\u0433\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u044f \u043d\u0430 \u043f\u043e\u043f\u044b\u0442\u043a\u0438 \u044d\u043a\u0441\u043f\u043b\u0443\u0430\u0442\u0430\u0446\u0438\u0438 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0435\u0439;\n- \u043e\u0433\u0440\u0430\u043d\u0438\u0447\u0435\u043d\u0438\u0435 \u0434\u043e\u0441\u0442\u0443\u043f\u0430 \u043a \u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u0435 \u0438\u0437 \u0432\u043d\u0435\u0448\u043d\u0438\u0445 \u0441\u0435\u0442\u0435\u0439 (\u0418\u043d\u0442\u0435\u0440\u043d\u0435\u0442).\n\n\u0418\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0439:\nhttps://github.com/n8n-io/n8n/security/advisories/GHSA-v4pr-fm98-w9pg", "\u0414\u0430\u0442\u0430 \u0432\u044b\u044f\u0432\u043b\u0435\u043d\u0438\u044f": "07.01.2026", "\u0414\u0430\u0442\u0430 \u043f\u043e\u0441\u043b\u0435\u0434\u043d\u0435\u0433\u043e \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f": "05.06.2026", "\u0414\u0430\u0442\u0430 \u043f\u0443\u0431\u043b\u0438\u043a\u0430\u0446\u0438\u0438": "09.01.2026", "\u0418\u0434\u0435\u043d\u0442\u0438\u0444\u0438\u043a\u0430\u0442\u043e\u0440": "BDU:2026-00126", "\u0418\u0434\u0435\u043d\u0442\u0438\u0444\u0438\u043a\u0430\u0442\u043e\u0440\u044b \u0434\u0440\u0443\u0433\u0438\u0445 \u0441\u0438\u0441\u0442\u0435\u043c \u043e\u043f\u0438\u0441\u0430\u043d\u0438\u0439 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438": "CVE-2026-21858", "\u0418\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u044f \u043e\u0431 \u0443\u0441\u0442\u0440\u0430\u043d\u0435\u043d\u0438\u0438": "\u0423\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u044c \u0443\u0441\u0442\u0440\u0430\u043d\u0435\u043d\u0430", "\u041a\u043b\u0430\u0441\u0441 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438": "\u0423\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u044c \u043a\u043e\u0434\u0430", "\u041d\u0430\u0437\u0432\u0430\u043d\u0438\u0435 \u041f\u041e": "N8n", "\u041d\u0430\u0438\u043c\u0435\u043d\u043e\u0432\u0430\u043d\u0438\u0435 \u041e\u0421 \u0438 \u0442\u0438\u043f \u0430\u043f\u043f\u0430\u0440\u0430\u0442\u043d\u043e\u0439 \u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u044b": null, "\u041d\u0430\u0438\u043c\u0435\u043d\u043e\u0432\u0430\u043d\u0438\u0435 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438": "\u0423\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u044c \u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u044b \u0434\u043b\u044f \u0430\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0437\u0430\u0446\u0438\u0438 \u0440\u0430\u0431\u043e\u0447\u0438\u0445 \u043f\u0440\u043e\u0446\u0435\u0441\u0441\u043e\u0432 N8n, \u0441\u0432\u044f\u0437\u0430\u043d\u043d\u0430\u044f \u0441 \u043d\u0435\u0434\u043e\u0441\u0442\u0430\u0442\u043a\u0430\u043c\u0438 \u043c\u0435\u0445\u0430\u043d\u0438\u0437\u043c\u0430 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0438 \u0432\u0445\u043e\u0434\u043d\u044b\u0445 \u0434\u0430\u043d\u043d\u044b\u0445, \u043f\u043e\u0437\u0432\u043e\u043b\u044f\u044e\u0449\u0430\u044f \u043d\u0430\u0440\u0443\u0448\u0438\u0442\u0435\u043b\u044e \u043f\u043e\u043b\u0443\u0447\u0438\u0442\u044c \u043d\u0435\u0441\u0430\u043d\u043a\u0446\u0438\u043e\u043d\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u044b\u0439 \u0434\u043e\u0441\u0442\u0443\u043f \u043a \u0437\u0430\u0449\u0438\u0449\u0430\u0435\u043c\u043e\u0439 \u0438\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u0438", "\u041d\u0430\u043b\u0438\u0447\u0438\u0435 \u044d\u043a\u0441\u043f\u043b\u043e\u0439\u0442\u0430": "\u0421\u0443\u0449\u0435\u0441\u0442\u0432\u0443\u0435\u0442 \u0432 \u043e\u0442\u043a\u0440\u044b\u0442\u043e\u043c \u0434\u043e\u0441\u0442\u0443\u043f\u0435", "\u041e\u043f\u0438\u0441\u0430\u043d\u0438\u0435 \u043e\u0448\u0438\u0431\u043a\u0438 CWE": "\u041d\u0435\u0434\u043e\u0441\u0442\u0430\u0442\u043e\u0447\u043d\u0430\u044f \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0430 \u0432\u0432\u043e\u0434\u0438\u043c\u044b\u0445 \u0434\u0430\u043d\u043d\u044b\u0445 (CWE-20)", "\u041e\u043f\u0438\u0441\u0430\u043d\u0438\u0435 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438": "\u0423\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u044c \u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u044b \u0434\u043b\u044f \u0430\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0437\u0430\u0446\u0438\u0438 \u0440\u0430\u0431\u043e\u0447\u0438\u0445 \u043f\u0440\u043e\u0446\u0435\u0441\u0441\u043e\u0432 N8n \u0441\u0432\u044f\u0437\u0430\u043d\u0430 \u0441 \u043d\u0435\u0434\u043e\u0441\u0442\u0430\u0442\u043a\u0430\u043c\u0438 \u043c\u0435\u0445\u0430\u043d\u0438\u0437\u043c\u0430 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0438 \u0432\u0445\u043e\u0434\u043d\u044b\u0445 \u0434\u0430\u043d\u043d\u044b\u0445. \u042d\u043a\u0441\u043f\u043b\u0443\u0430\u0442\u0430\u0446\u0438\u044f \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438 \u043c\u043e\u0436\u0435\u0442 \u043f\u043e\u0437\u0432\u043e\u043b\u0438\u0442\u044c \u043d\u0430\u0440\u0443\u0448\u0438\u0442\u0435\u043b\u044e, \u0434\u0435\u0439\u0441\u0442\u0432\u0443\u044e\u0449\u0435\u043c\u0443 \u0443\u0434\u0430\u043b\u0435\u043d\u043d\u043e, \u043f\u043e\u043b\u0443\u0447\u0438\u0442\u044c \u043d\u0435\u0441\u0430\u043d\u043a\u0446\u0438\u043e\u043d\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u044b\u0439 \u0434\u043e\u0441\u0442\u0443\u043f \u043a \u0437\u0430\u0449\u0438\u0449\u0430\u0435\u043c\u043e\u0439 \u0438\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u0438 \u043f\u0443\u0442\u0435\u043c \u043e\u0442\u043f\u0440\u0430\u0432\u043a\u0438 \u0441\u043f\u0435\u0446\u0438\u0430\u043b\u044c\u043d\u043e \u0441\u0444\u043e\u0440\u043c\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u043e\u0433\u043e JSON-\u0444\u0430\u0439\u043b\u0430", "\u041f\u043e\u0441\u043b\u0435\u0434\u0441\u0442\u0432\u0438\u044f \u044d\u043a\u0441\u043f\u043b\u0443\u0430\u0442\u0430\u0446\u0438\u0438 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438": null, "\u041f\u0440\u043e\u0447\u0430\u044f \u0438\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u044f": "\u0423\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u044c \u043f\u043e\u043b\u0443\u0447\u0438\u043b\u0430 \u043d\u0430\u0437\u0432\u0430\u043d\u0438\u0435 Ni8mare", "\u0421\u0432\u044f\u0437\u044c \u0441 \u0438\u043d\u0446\u0438\u0434\u0435\u043d\u0442\u0430\u043c\u0438 \u0418\u0411": "\u0414\u0430\u043d\u043d\u044b\u0435 \u0443\u0442\u043e\u0447\u043d\u044f\u044e\u0442\u0441\u044f", "\u0421\u043e\u0441\u0442\u043e\u044f\u043d\u0438\u0435 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438": "\u041e\u043f\u0443\u0431\u043b\u0438\u043a\u043e\u0432\u0430\u043d\u0430", "\u0421\u043f\u043e\u0441\u043e\u0431 \u0443\u0441\u0442\u0440\u0430\u043d\u0435\u043d\u0438\u044f": "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435 \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u043d\u043e\u0433\u043e \u043e\u0431\u0435\u0441\u043f\u0435\u0447\u0435\u043d\u0438\u044f", "\u0421\u043f\u043e\u0441\u043e\u0431 \u044d\u043a\u0441\u043f\u043b\u0443\u0430\u0442\u0430\u0446\u0438\u0438": "\u041c\u0430\u043d\u0438\u043f\u0443\u043b\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0435 \u0440\u0435\u0441\u0443\u0440\u0441\u0430\u043c\u0438", "\u0421\u0441\u044b\u043b\u043a\u0438 \u043d\u0430 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0438": "https://github.com/n8n-io/n8n/security/advisories/GHSA-v4pr-fm98-w9pg\nhttps://github.com/Chocapikk/CVE-2026-21858\nhttps://www.cyera.com/research-labs/ni8mare-unauthenticated-remote-code-execution-in-n8n-cve-2026-21858", "\u0421\u0442\u0430\u0442\u0443\u0441 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438": "\u041f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u0430 \u043f\u0440\u043e\u0438\u0437\u0432\u043e\u0434\u0438\u0442\u0435\u043b\u0435\u043c", "\u0422\u0438\u043f \u041f\u041e": "\u041f\u0440\u0438\u043a\u043b\u0430\u0434\u043d\u043e\u0435 \u041f\u041e \u0438\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u043e\u043d\u043d\u044b\u0445 \u0441\u0438\u0441\u0442\u0435\u043c, \u041f\u041e \u0434\u043b\u044f \u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u043a\u0438 \u0418\u0418", "\u0422\u0438\u043f \u043e\u0448\u0438\u0431\u043a\u0438 CWE": "CWE-20", "\u0423\u0440\u043e\u0432\u0435\u043d\u044c \u043e\u043f\u0430\u0441\u043d\u043e\u0441\u0442\u0438 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438": "\u0412\u044b\u0441\u043e\u043a\u0438\u0439 \u0443\u0440\u043e\u0432\u0435\u043d\u044c \u043e\u043f\u0430\u0441\u043d\u043e\u0441\u0442\u0438 (\u0431\u0430\u0437\u043e\u0432\u0430\u044f \u043e\u0446\u0435\u043d\u043a\u0430 CVSS 2.0 \u0441\u043e\u0441\u0442\u0430\u0432\u043b\u044f\u0435\u0442 9,4)\n\u041a\u0440\u0438\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0439 \u0443\u0440\u043e\u0432\u0435\u043d\u044c \u043e\u043f\u0430\u0441\u043d\u043e\u0441\u0442\u0438 (\u0431\u0430\u0437\u043e\u0432\u0430\u044f \u043e\u0446\u0435\u043d\u043a\u0430 CVSS 3.1 \u0441\u043e\u0441\u0442\u0430\u0432\u043b\u044f\u0435\u0442 10)" }
-
-### [(Shadowserver) CVE-2018-16670 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2018-16670)
-2026-12-31 · CIRCL KEV (exploited CVEs)
-Evidence: first-party · single source · full text
-
-> pl/ref/description/" }, "exploit_availability": { "@id": "https://www
-
-{ "@context": { "@vocab": "https://www.variotdbs.pl/ref/VARIoTentry#", "affected_products": { "@id": "https://www.variotdbs.pl/ref/affected_products" }, "configurations": { "@id": "https://www.variotdbs.pl/ref/configurations" }, "credits": { "@id": "https://www.variotdbs.pl/ref/credits" }, "cvss": { "@id": "https://www.variotdbs.pl/ref/cvss/" }, "description": { "@id": "https://www.variotdbs.pl/ref/description/" }, "exploit_availability": { "@id": "https://www.variotdbs.pl/ref/exploit_availability/" }, "external_ids": { "@id": "https://www.variotdbs.pl/ref/external_ids/" }, "iot": { "@id": "https://www.variotdbs.pl/ref/iot/" }, "iot_taxonomy": { "@id": "https://www.variotdbs.pl/ref/iot_taxonomy/" }, "patch": { "@id": "https://www.variotdbs.pl/ref/patch/" }, "problemtype_data": { "@id": "https://www.variotdbs.pl/ref/problemtype_data/" }, "references": { "@id": "https://www.variotdbs.pl/ref/references/" }, "sources": { "@id": "https://www.variotdbs.pl/ref/sources/" }, "sources_release_date": { "@id": "https://www.variotdbs.pl/ref/sources_release_date/" }, "sources_update_date": { "@id": "https://www.variotdbs.pl/ref/sources_update_date/" }, "threat_type": { "@id": "https://www.variotdbs.pl/ref/threat_type/" }, "title": { "@id": "https://www.variotdbs.pl/ref/title/" }, "type": { "@id": "https://www.variotdbs.pl/ref/type/" } }, "@id": "https://www.variotdbs.pl/vuln/VAR-201809-0546", "affected_products": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/affected_products#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" }, "@id": "https://www.variotdbs.pl/ref/sources" } }, "data": [ { "model": "circarlife scada", "scope": "lt", "trust": 1.6, "vendor": "circontrol", "version": "4.3" }, { "model": "circarlife scada", "scope": "lt", "trust": 0.8, "vendor": "circontrol s a", "version": "4.3" }, { "model": null, "scope": "eq", "trust": 0.2, "vendor": "circarlife scada", "version": "*" } ], "sources": [ { "db": "IVD", "id": "e2fc09b0-39ab-11e9-8fa9-000c29342cb1" }, { "db": "CNVD", "id": "CNVD-2018-19569" }, { "db": "JVNDB", "id": "JVNDB-2018-009950" }, { "db": "NVD", "id": "CVE-2018-16670" } ] }, "configurations": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/configurations#", "children": { "@container": "@list" }, "cpe_match": { "@container": "@list" }, "data": { "@container": "@list" }, "nodes": { "@container": "@list" } }, "data": [ { "CVE_data_version": "4.0", "nodes": [ { "children": [], "cpe_match": [ { "cpe23Uri": "cpe:2.3:a:circontrol:circarlife_scada:*:*:*:*:*:*:*:*", "cpe_name": [], "versionEndExcluding": "4.3", "vulnerable": true } ], "operator": "OR" } ] } ], "sources": [ { "db": "NVD", "id": "CVE-2018-16670" } ] }, "cve": "CVE-2018-16670", "cvss": { "@context": { "cvssV2": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/cvss/cvssV2#" }, "@id": "https://www.variotdbs.pl/ref/cvss/cvssV2" }, "cvssV3": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/cvss/cvssV3#" }, "@id": "https://www.variotdbs.pl/ref/cvss/cvssV3/" }, "severity": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/cvss/severity#" }, "@id": "https://www.variotdbs.pl/ref/cvss/severity" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" }, "@id": "https://www.variotdbs.pl/ref/sources" } }, "data": [ { "cvssV2": [ { "acInsufInfo": false, "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "author": "NVD", "availabilityImpact": "NONE", "baseScore": 5.0, "confidentialityImpact": "PARTIAL", "exploitabilityScore": 10.0, "impactScore": 2.9, "integrityImpact": "NONE", "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "severity": "MEDIUM", "trust": 1.0, "userInteractionRequired": false, "vectorString": "AV:N/AC:L/Au:N/C:P/I:N/A:N", "version": "2.0" }, { "acInsufInfo": null, "accessComplexity": "Low", "accessVector": "Network", "authentication": "None", "author": "NVD", "availabilityImpact": "None", "baseScore": 5.0, "confidentialityImpact": "Partial", "exploitabilityScore": null, "id": "CVE-2018-16670", "impactScore": null, "integrityImpact": "None", "obtainAllPrivilege": null, "obtainOtherPrivilege": null, "obtainUserPrivilege": null, "severity": "Medium", "trust": 0.9, "userInteractionRequired": null, "vectorString": "AV:N/AC:L/Au:N/C:P/I:N/A:N", "version": "2.0" }, { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "author": "CNVD", "availabilityImpact": "NONE", "baseScore": 5.0, "confidentialityImpact": "PARTIAL", "exploitabilityScore": 10.0, "id": "CNVD-2018-19569", "impactScore": 2.9, "integrityImpact": "NONE", "severity": "MEDIUM", "trust": 0.6, "vectorString": "AV:N/AC:L/Au:N/C:P/I:N/A:N", "version": "2.0" }, { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "author": "IVD", "availabilityImpact": "NONE", "baseScore": 5.0, "confidentialityImpact": "PARTIAL", "exploitabilityScore": 10.0, "id": "e2fc09b0-39ab-11e9-8fa9-000c29342cb1", "impactScore": 2.9, "integrityImpact": "NONE", "severity": "MEDIUM", "trust": 0.2, "vectorString": "AV:N/AC:L/Au:N/C:P/I:N/A:N", "version": "2.9 [IVD]" } ], "cvssV3": [ { "attackComplexity": "LOW", "attackVector": "NETWORK", "author": "NVD", "availabilityImpact": "NONE", "baseScore": 5.3, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "exploitabilityScore": 3.9, "impactScore": 1.4, "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "trust": 1.0, "userInteraction": "NONE", "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N", "version": "3.0" }, { "attackComplexity": "Low", "attackVector": "Network", "author": "NVD", "availabilityImpact": "None", "baseScore": 5.3, "baseSeverity": "Medium", "confidentialityImpact": "Low", "exploitabilityScore": null, "id": "CVE-2018-16670", "impactScore": null, "integrityImpact": "None", "privilegesRequired": "None", "scope": "Unchanged", "trust": 0.8, "userInteraction": "None", "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N", "version": "3.0" } ], "severity": [ { "author": "NVD", "id": "CVE-2018-16670", "trust": 1.8, "value": "MEDIUM" }, { "author": "CNVD", "id": "CNVD-2018-19569", "trust": 0.6, "value": "MEDIUM" }, { "author": "CNNVD", "id": "CNNVD-201809-802", "trust": 0.6, "value": "MEDIUM" }, { "author": "IVD", "id": "e2fc09b0-39ab-11e9-8fa9-000c29342cb1", "trust": 0.2, "value": "MEDIUM" }, { "author": "VULMON", "id": "CVE-2018-16670", "trust": 0.1, "value": "MEDIUM" } ] } ], "sources": [ { "db": "IVD", "id": "e2fc09b0-39ab-11e9-8fa9-000c29342cb1" }, { "db": "CNVD", "id": "CNVD-2018-19569" }, { "db": "VULMON", "id": "CVE-2018-16670" }, { "db": "JVNDB", "id": "JVNDB-2018-009950" }, { "db": "CNNVD", "id": "CNNVD-201809-802" }, { "db": "NVD", "id": "CVE-2018-16670" } ] }, "description": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/description#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "An issue was discovered in CIRCONTROL CirCarLife before 4.3. There is PLC status disclosure due to lack of authentication for /html/devstat.html. CIRCONTROL CirCarLife Contains an authentication vulnerability.Information may be obtained. CIRCONTROL CirCarLife is a parking lot automation management system from Circontrol, Spain. A security vulnerability exists in CIRCONTROL CirCarLife prior to 4.3, which was caused by a lack of authentication for the /html/devstat.html file. This vulnerability can be exploited by a remote attacker to obtain status information about the PLC used at the charging station", "sources": [ { "db": "NVD", "id": "CVE-2018-16670" }, { "db": "JVNDB", "id": "JVNDB-2018-009950" }, { "db": "CNVD", "id": "CNVD-2018-19569" }, { "db": "IVD", "id": "e2fc09b0-39ab-11e9-8fa9-000c29342cb1" }, { "db": "VULMON", "id": "CVE-2018-16670" } ], "trust": 2.43 }, "external_ids": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/external_ids#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "db": "NVD", "id": "CVE-2018-16670", "trust": 3.3 }, { "db": "EXPLOIT-DB", "id": "45384", "trust": 1.9 }, { "db": "CNVD", "id": "CNVD-2018-19569", "trust": 0.8 }, { "db": "CNNVD", "id": "CNNVD-201809-802", "trust": 0.8 }, { "db": "JVNDB", "id": "JVNDB-2018-009950", "trust": 0.8 }, { "db": "IVD", "id": "E2FC09B0-39AB-11E9-8FA9-000C29342CB1", "trust": 0.2 }, { "db": "VULMON", "id": "CVE-2018-16670", "trust": 0.1 } ], "sources": [ { "db": "IVD", "id": "e2fc09b0-39ab-11e9-8fa9-000c29342cb1" }, { "db": "CNVD", "id": "CNVD-2018-19569" }, { "db": "VULMON", "id": "CVE-2018-16670" }, { "db": "JVNDB", "id": "JVNDB-2018-009950" }, { "db": "CNNVD", "id": "CNNVD-201809-802" }, { "db": "NVD", "id": "CVE-2018-16670" } ] }, "id": "VAR-201809-0546", "iot": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/iot#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": true, "sources": [ { "db": "IVD", "id": "e2fc09b0-39ab-11e9-8fa9-000c29342cb1" }, { "db": "CNVD", "id": "CNVD-2018-19569" } ], "trust": 1.37051283 }, "iot_taxonomy": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/iot_taxonomy#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "category": [ "ICS" ], "sub_category": null, "trust": 0.8 } ], "sources": [ { "db": "IVD", "id": "e2fc09b0-39ab-11e9-8fa9-000c29342cb1" }, { "db": "CNVD", "id": "CNVD-2018-19569" } ] }, "last_update_date": "2024-02-13T22:34:34.752000Z", "patch": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/patch#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "title": "Top Page", "trust": 0.8, "url": "http://circontrol.com/" }, { "title": "Exploits", "trust": 0.1, "url": "https://github.com/sadfud/exploits " }, { "title": "Kenzer Templates [5170] [DEPRECATED]", "trust": 0.1, "url": "https://github.com/arpsyndicate/kenzer-templates " } ], "sources": [ { "db": "VULMON", "id": "CVE-2018-16670" }, { "db": "JVNDB", "id": "JVNDB-2018-009950" } ] }, "problemtype_data": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/problemtype_data#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "problemtype": "CWE-287", "trust": 1.8 } ], "sources": [ { "db": "JVNDB", "id": "JVNDB-2018-009950" }, { "db": "NVD", "id": "CVE-2018-16670" } ] }, "references": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/references#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "trust": 1.9, "url": "https://www.exploit-db.com/exploits/45384/" }, { "trust": 1.7, "url": "https://github.com/sadfud/exploits/tree/master/real%20world/suites/cir-pwn-life" }, { "trust": 1.4, "url": "https://nvd.nist.gov/vuln/detail/cve-2018-16670" }, { "trust": 0.8, "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=cve-2018-16670" }, { "trust": 0.1, "url": "https://cwe.mitre.org/data/definitions/287.html" }, { "trust": 0.1, "url": "https://nvd.nist.gov" }, { "trust": 0.1, "url": "https://github.com/sadfud/exploits" } ], "sources": [ { "db": "CNVD", "id": "CNVD-2018-19569" }, { "db": "VULMON", "id": "CVE-2018-16670" }, { "db": "JVNDB", "id": "JVNDB-2018-009950" }, { "db": "CNNVD", "id": "CNNVD-201809-802" }, { "db": "NVD", "id": "CVE-2018-16670" } ] }, "sources": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#", "data": { "@container": "@list" } }, "data": [ { "db": "IVD", "id": "e2fc09b0-39ab-11e9-8fa9-000c29342cb1" }, { "db": "CNVD", "id": "CNVD-2018-19569" }, { "db": "VULMON", "id": "CVE-2018-16670" }, { "db": "JVNDB", "id": "JVNDB-2018-009950" }, { "db": "CNNVD", "id": "CNNVD-201809-802" }, { "db": "NVD", "id": "CVE-2018-16670" } ] }, "sources_release_date": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources_release_date#", "data": { "@container": "@list" } }, "data": [ { "date": "2018-09-21T00:00:00", "db": "IVD", "id": "e2fc09b0-39ab-11e9-8fa9-000c29342cb1" }, { "date": "2018-09-20T00:00:00", "db": "CNVD", "id": "CNVD-2018-19569" }, { "date": "2018-09-18T00:00:00", "db": "VULMON", "id": "CVE-2018-16670" }, { "date": "2018-11-30T00:00:00", "db": "JVNDB", "id": "JVNDB-2018-009950" }, { "date": "2018-09-19T00:00:00", "db": "CNNVD", "id": "CNNVD-201809-802" }, { "date": "2018-09-18T20:29:01.123000", "db": "NVD", "id": "CVE-2018-16670" } ] }, "sources_update_date": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources_update_date#", "data": { "@container": "@list" } }, "data": [ { "date": "2018-09-21T00:00:00", "db": "CNVD", "id": "CNVD-2018-19569" }, { "date": "2018-11-07T00:00:00", "db": "VULMON", "id": "CVE-2018-16670" }, { "date": "2018-11-30T00:00:00", "db": "JVNDB", "id": "JVNDB-2018-009950" }, { "date": "2018-09-19T00:00:00", "db": "CNNVD", "id": "CNNVD-201809-802" }, { "date": "2018-11-07T18:05:23.490000", "db": "NVD", "id": "CVE-2018-16670" } ] }, "threat_type": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/threat_type#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "remote", "sources": [ { "db": "CNNVD", "id": "CNNVD-201809-802" } ], "trust": 0.6 }, "title": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/title#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "CIRCONTROL CirCarLife Authentication vulnerability", "sources": [ { "db": "JVNDB", "id": "JVNDB-2018-009950" } ], "trust": 0.8 }, "type": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/type#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "authorization issue", "sources": [ { "db": "CNNVD", "id": "CNNVD-201809-802" } ], "trust": 0.6 } }
-
-### [(Shadowserver) CVE-2026-29059 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-29059)
-2026-12-31 · CIRCL KEV (exploited CVEs)
-Evidence: first-party · single source · full text
-
-> { "containers": { "adp": ( { "metrics": ( { "other": { "content": { "id": "CVE-2026-29059", "options": ( { "Exploitation": "poc" }, { "Automatable": "yes" }, { "Technical...
-
-{ "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-29059", "options": [ { "Exploitation": "poc" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-04-07T13:16:09.568490Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-04-07T13:16:12.488Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "exploit" ], "url": "https://github.com/Chocapikk/Windfall" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "windmill", "vendor": "windmill-labs", "versions": [ { "status": "affected", "version": "\u003c 1.603.3" } ] } ], "descriptions": [ { "lang": "en", "value": "Windmill is an open-source developer platform for internal code: APIs, background jobs, workflows and UIs. Prior to version 1.603.3, an unauthenticated path traversal vulnerability exists in Windmill\u0027s get_log_file endpoint \"(/api/w/{workspace}/jobs_u/get_log_file/{filename})\". The filename parameter is concatenated into a file path without sanitization, allowing an attacker to read arbitrary files on the server using ../ sequences. This issue has been patched in version 1.603.3." } ], "metrics": [ { "cvssV4_0": { "attackComplexity": "LOW", "attackRequirements": "NONE", "attackVector": "NETWORK", "baseScore": 6.9, "baseSeverity": "MEDIUM", "privilegesRequired": "NONE", "subAvailabilityImpact": "NONE", "subConfidentialityImpact": "NONE", "subIntegrityImpact": "NONE", "userInteraction": "NONE", "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N", "version": "4.0", "vulnAvailabilityImpact": "NONE", "vulnConfidentialityImpact": "LOW", "vulnIntegrityImpact": "NONE" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-22", "description": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-03-06T07:11:28.527Z", "orgId": "a0819718-46f1-4df5-94e2-005712e83aaa", "shortName": "GitHub_M" }, "references": [ { "name": "https://github.com/windmill-labs/windmill/security/advisories/GHSA-24fr-44f8-fqwg", "tags": [ "x_refsource_CONFIRM" ], "url": "https://github.com/windmill-labs/windmill/security/advisories/GHSA-24fr-44f8-fqwg" }, { "name": "https://github.com/windmill-labs/windmill/releases/tag/v1.603.3", "tags": [ "x_refsource_MISC" ], "url": "https://github.com/windmill-labs/windmill/releases/tag/v1.603.3" } ], "source": { "advisory": "GHSA-24fr-44f8-fqwg", "discovery": "UNKNOWN" }, "title": "Windmill: SUPERADMIN_SECRET (rarely used) can be accessed publicly" } }, "cveMetadata": { "assignerOrgId": "a0819718-46f1-4df5-94e2-005712e83aaa", "assignerShortName": "GitHub_M", "cveId": "CVE-2026-29059", "datePublished": "2026-03-06T07:11:28.527Z", "dateReserved": "2026-03-03T17:50:11.244Z", "dateUpdated": "2026-04-07T13:16:12.488Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2026-29059", "date": "2027-01-01", "epss": "0.0336", "percentile": "0.89468" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "product": "windmill", "vendor": "windmill-labs", "versions": [ { "status": "affected", "version": "\u003c 1.603.3" } ] } ], "source": "security-advisories@github.com" } ], "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:windmill:windmill:*:*:*:*:*:*:*:*", "matchCriteriaId": "57A7E9DC-B8E8-428E-82F9-A942484F5906", "versionEndExcluding": "1.603.3", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "Windmill is an open-source developer platform for internal code: APIs, background jobs, workflows and UIs. Prior to version 1.603.3, an unauthenticated path traversal vulnerability exists in Windmill\u0027s get_log_file endpoint \"(/api/w/{workspace}/jobs_u/get_log_file/{filename})\". The filename parameter is concatenated into a file path without sanitization, allowing an attacker to read arbitrary files on the server using ../ sequences. This issue has been patched in version 1.603.3." }, { "lang": "es", "value": "Windmill es una plataforma para desarrolladores de c\u00f3digo abierto para c\u00f3digo interno: APIs, trabajos en segundo plano, flujos de trabajo e interfaces de usuario. Antes de la versi\u00f3n 1.603.3, existe una vulnerabilidad de salto de ruta sin autenticaci\u00f3n en el endpoint get_log_file de Windmill \u0027(/api/w/{workspace}/jobs_u/get_log_file/{filename})\u0027. El par\u00e1metro filename se concatena en una ruta de archivo sin saneamiento, permitiendo a un atacante leer archivos arbitrarios en el servidor usando secuencias ../. Este problema ha sido parcheado en la versi\u00f3n 1.603.3." } ], "id": "CVE-2026-29059", "lastModified": "2026-06-17T10:29:31.613", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 7.5, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 3.6, "source": "nvd@nist.gov", "type": "Primary" } ], "cvssMetricV40": [ { "cvssData": { "Automatable": "NOT_DEFINED", "Recovery": "NOT_DEFINED", "Safety": "NOT_DEFINED", "attackComplexity": "LOW", "attackRequirements": "NONE", "attackVector": "NETWORK", "availabilityRequirement": "NOT_DEFINED", "baseScore": 6.9, "baseSeverity": "MEDIUM", "confidentialityRequirement": "NOT_DEFINED", "exploitMaturity": "NOT_DEFINED", "integrityRequirement": "NOT_DEFINED", "modifiedAttackComplexity": "NOT_DEFINED", "modifiedAttackRequirements": "NOT_DEFINED", "modifiedAttackVector": "NOT_DEFINED", "modifiedPrivilegesRequired": "NOT_DEFINED", "modifiedSubAvailabilityImpact": "NOT_DEFINED", "modifiedSubConfidentialityImpact": "NOT_DEFINED", "modifiedSubIntegrityImpact": "NOT_DEFINED", "modifiedUserInteraction": "NOT_DEFINED", "modifiedVulnAvailabilityImpact": "NOT_DEFINED", "modifiedVulnConfidentialityImpact": "NOT_DEFINED", "modifiedVulnIntegrityImpact": "NOT_DEFINED", "privilegesRequired": "NONE", "providerUrgency": "NOT_DEFINED", "subAvailabilityImpact": "NONE", "subConfidentialityImpact": "NONE", "subIntegrityImpact": "NONE", "userInteraction": "NONE", "valueDensity": "NOT_DEFINED", "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X", "version": "4.0", "vulnAvailabilityImpact": "NONE", "vulnConfidentialityImpact": "LOW", "vulnIntegrityImpact": "NONE", "vulnerabilityResponseEffort": "NOT_DEFINED" }, "source": "security-advisories@github.com", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2026-29059", "options": [ { "exploitation": "poc" }, { "automatable": "yes" }, { "technicalImpact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-04-07T13:16:09.568490Z", "version": "2.0.3" } } ] }, "published": "2026-03-06T08:16:26.437", "references": [ { "source": "security-advisories@github.com", "tags": [ "Release Notes" ], "url": "https://github.com/windmill-labs/windmill/releases/tag/v1.603.3" }, { "source": "security-advisories@github.com", "tags": [ "Vendor Advisory" ], "url": "https://github.com/windmill-labs/windmill/security/advisories/GHSA-24fr-44f8-fqwg" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "tags": [ "Product" ], "url": "https://github.com/Chocapikk/Windfall" } ], "sourceIdentifier": "security-advisories@github.com", "vulnStatus": "Analyzed", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-22" } ], "source": "security-advisories@github.com", "type": "Secondary" } ] } }, "redhat_vex": { "current_release_date": "2026-03-27T07:48:18+00:00", "cve": "CVE-2026-29059", "id": "CVE-2026-29059", "initial_release_date": "2026-01-01T00:00:00+00:00", "product_status:known_not_affected": "1", "source": "Red Hat CSAF VEX", "status": "final", "title": "Windmill: SUPERADMIN_SECRET (rarely used) can be accessed publicly", "url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-29059.json", "version": "3" }, "vulnrichment": { "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-29059", "options": [ { "Exploitation": "poc" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-04-07T13:16:09.568490Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-03-09T20:01:38.640Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "exploit" ], "url": "https://github.com/Chocapikk/Windfall" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "windmill", "vendor": "windmill-labs", "versions": [ { "status": "affected", "version": "\u003c 1.603.3" } ] } ], "descriptions": [ { "lang": "en", "value": "Windmill is an open-source developer platform for internal code: APIs, background jobs, workflows and UIs. Prior to version 1.603.3, an unauthenticated path traversal vulnerability exists in Windmill\u0027s get_log_file endpoint \"(/api/w/{workspace}/jobs_u/get_log_file/{filename})\". The filename parameter is concatenated into a file path without sanitization, allowing an attacker to read arbitrary files on the server using ../ sequences. This issue has been patched in version 1.603.3." } ], "metrics": [ { "cvssV4_0": { "attackComplexity": "LOW", "attackRequirements": "NONE", "attackVector": "NETWORK", "baseScore": 6.9, "baseSeverity": "MEDIUM", "privilegesRequired": "NONE", "subAvailabilityImpact": "NONE", "subConfidentialityImpact": "NONE", "subIntegrityImpact": "NONE", "userInteraction": "NONE", "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N", "version": "4.0", "vulnAvailabilityImpact": "NONE", "vulnConfidentialityImpact": "LOW", "vulnIntegrityImpact": "NONE" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-22", "description": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-03-06T07:11:28.527Z", "orgId": "a0819718-46f1-4df5-94e2-005712e83aaa", "shortName": "GitHub_M" }, "references": [ { "name": "https://github.com/windmill-labs/windmill/security/advisories/GHSA-24fr-44f8-fqwg", "tags": [ "x_refsource_CONFIRM" ], "url": "https://github.com/windmill-labs/windmill/security/advisories/GHSA-24fr-44f8-fqwg" }, { "name": "https://github.com/windmill-labs/windmill/releases/tag/v1.603.3", "tags": [ "x_refsource_MISC" ], "url": "https://github.com/windmill-labs/windmill/releases/tag/v1.603.3" } ], "source": { "advisory": "GHSA-24fr-44f8-fqwg", "discovery": "UNKNOWN" }, "title": "Windmill: SUPERADMIN_SECRET (rarely used) can be accessed publicly" } }, "cveMetadata": { "assignerOrgId": "a0819718-46f1-4df5-94e2-005712e83aaa", "assignerShortName": "GitHub_M", "cveId": "CVE-2026-29059", "datePublished": "2026-03-06T07:11:28.527Z", "dateReserved": "2026-03-03T17:50:11.244Z", "dateUpdated": "2026-04-07T13:16:12.488Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2" } } }
 
 ### [(Shadowserver) CVE-2019-12989 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2019-12989)
 2026-12-31 · CIRCL KEV (exploited CVEs)
@@ -1009,47 +1179,25 @@ Evidence: first-party · single source · full text
 
 { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-06T23:37:48.424Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://security-tracker.debian.org/tracker/CVE-2011-3600" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2011-3600" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://access.redhat.com/security/cve/cve-2011-3600" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://lists.apache.org/thread.html/7793319ae80ec350f7b82a8763460944f120ebe447f14a12155d0550%40%3Ccommits.ofbiz.apache.org%3E" }, { "tags": [ "x_refsource_CONFIRM", "x_transferred" ], "url": "http://mail-archives.apache.org/mod_mbox/ofbiz-user/201810.mbox/%3Cfad45546-af86-0293-9ea7-014553474b30%40apache.org%3E" } ], "title": "CVE Program Container" } ], "cna": { "affected": [ { "product": "OFBiz", "vendor": "OFBiz", "versions": [ { "status": "affected", "version": "16.11.01 to 16.11.04" } ] } ], "descriptions": [ { "lang": "en", "value": "The /webtools/control/xmlrpc endpoint in OFBiz XML-RPC event handler is exposed to External Entity Injection by passing DOCTYPE declarations with executable payloads that discloses the contents of files in the filesystem. In addition, it can also be used to probe for open network ports, and figure out from returned error messages whether a file exists or not. This affects OFBiz 16.11.01 to 16.11.04." } ], "problemTypes": [ { "descriptions": [ { "description": "Other", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2019-11-26T00:07:23.000Z", "orgId": "53f830b8-0a3f-465b-8143-3b8a9948e749", "shortName": "redhat" }, "references": [ { "tags": [ "x_refsource_MISC" ], "url": "https://security-tracker.debian.org/tracker/CVE-2011-3600" }, { "tags": [ "x_refsource_MISC" ], "url": "https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2011-3600" }, { "tags": [ "x_refsource_MISC" ], "url": "https://access.redhat.com/security/cve/cve-2011-3600" }, { "tags": [ "x_refsource_MISC" ], "url": "https://lists.apache.org/thread.html/7793319ae80ec350f7b82a8763460944f120ebe447f14a12155d0550%40%3Ccommits.ofbiz.apache.org%3E" }, { "tags": [ "x_refsource_CONFIRM" ], "url": "http://mail-archives.apache.org/mod_mbox/ofbiz-user/201810.mbox/%3Cfad45546-af86-0293-9ea7-014553474b30%40apache.org%3E" } ] } }, "cveMetadata": { "assignerOrgId": "53f830b8-0a3f-465b-8143-3b8a9948e749", "assignerShortName": "redhat", "cveId": "CVE-2011-3600", "datePublished": "2019-11-26T00:07:23.000Z", "dateReserved": "2011-09-21T00:00:00.000Z", "dateUpdated": "2024-08-06T23:37:48.424Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2011-3600", "date": "2026-11-12", "epss": "0.1591", "percentile": "0.96938" }, "fkie_nvd": { "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:apache:ofbiz:*:*:*:*:*:*:*:*", "matchCriteriaId": "830D3130-5A18-4F50-9C0F-2255F4BC49AB", "versionEndIncluding": "16.11.04", "versionStartIncluding": "16.11.01", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "descriptions": [ { "lang": "en", "value": "The /webtools/control/xmlrpc endpoint in OFBiz XML-RPC event handler is exposed to External Entity Injection by passing DOCTYPE declarations with executable payloads that discloses the contents of files in the filesystem. In addition, it can also be used to probe for open network ports, and figure out from returned error messages whether a file exists or not. This affects OFBiz 16.11.01 to 16.11.04." }, { "lang": "es", "value": "El endpoint /webtools/control/xmlrpc en el controlador de eventos OFBiz XML-RPC, est\u00e1 expuesto a External Entity Injection al pasar sentencias DOCTYPE con cargas \u00fatiles ejecutables que revelan el contenido de los archivos en el sistema de archivos. Adem\u00e1s, tambi\u00e9n puede ser usado para buscar puertos de red abiertos y averiguar a partir de los mensajes de error devueltos si existe un archivo o no. Esto afecta a OFBiz versiones 16.11.01 hasta 16.11.04." } ], "id": "CVE-2011-3600", "lastModified": "2024-11-21T01:30:49.687", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "MEDIUM", "cvssData": { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "NONE", "baseScore": 5.0, "confidentialityImpact": "PARTIAL", "integrityImpact": "NONE", "vectorString": "AV:N/AC:L/Au:N/C:P/I:N/A:N", "version": "2.0" }, "exploitabilityScore": 10.0, "impactScore": 2.9, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 7.5, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 3.6, "source": "nvd@nist.gov", "type": "Primary" } ] }, "published": "2019-11-26T01:15:10.647", "references": [ { "source": "secalert@redhat.com", "url": "http://mail-archives.apache.org/mod_mbox/ofbiz-user/201810.mbox/%3Cfad45546-af86-0293-9ea7-014553474b30%40apache.org%3E" }, { "source": "secalert@redhat.com", "tags": [ "Third Party Advisory" ], "url": "https://access.redhat.com/security/cve/cve-2011-3600" }, { "source": "secalert@redhat.com", "tags": [ "Issue Tracking", "Patch", "Third Party Advisory" ], "url": "https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2011-3600" }, { "source": "secalert@redhat.com", "url": "https://lists.apache.org/thread.html/7793319ae80ec350f7b82a8763460944f120ebe447f14a12155d0550%40%3Ccommits.ofbiz.apache.org%3E" }, { "source": "secalert@redhat.com", "tags": [ "Third Party Advisory" ], "url": "https://security-tracker.debian.org/tracker/CVE-2011-3600" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "url": "http://mail-archives.apache.org/mod_mbox/ofbiz-user/201810.mbox/%3Cfad45546-af86-0293-9ea7-014553474b30%40apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://access.redhat.com/security/cve/cve-2011-3600" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Issue Tracking", "Patch", "Third Party Advisory" ], "url": "https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2011-3600" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "url": "https://lists.apache.org/thread.html/7793319ae80ec350f7b82a8763460944f120ebe447f14a12155d0550%40%3Ccommits.ofbiz.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://security-tracker.debian.org/tracker/CVE-2011-3600" } ], "sourceIdentifier": "secalert@redhat.com", "vulnStatus": "Modified", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-611" } ], "source": "nvd@nist.gov", "type": "Primary" } ] }, "nvd": { "cve": { "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:apache:ofbiz:*:*:*:*:*:*:*:*", "matchCriteriaId": "830D3130-5A18-4F50-9C0F-2255F4BC49AB", "versionEndIncluding": "16.11.04", "versionStartIncluding": "16.11.01", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "The /webtools/control/xmlrpc endpoint in OFBiz XML-RPC event handler is exposed to External Entity Injection by passing DOCTYPE declarations with executable payloads that discloses the contents of files in the filesystem. In addition, it can also be used to probe for open network ports, and figure out from returned error messages whether a file exists or not. This affects OFBiz 16.11.01 to 16.11.04." }, { "lang": "es", "value": "El endpoint /webtools/control/xmlrpc en el controlador de eventos OFBiz XML-RPC, est\u00e1 expuesto a External Entity Injection al pasar sentencias DOCTYPE con cargas \u00fatiles ejecutables que revelan el contenido de los archivos en el sistema de archivos. Adem\u00e1s, tambi\u00e9n puede ser usado para buscar puertos de red abiertos y averiguar a partir de los mensajes de error devueltos si existe un archivo o no. Esto afecta a OFBiz versiones 16.11.01 hasta 16.11.04." } ], "id": "CVE-2011-3600", "lastModified": "2024-11-21T01:30:49.687", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "MEDIUM", "cvssData": { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "NONE", "baseScore": 5.0, "confidentialityImpact": "PARTIAL", "integrityImpact": "NONE", "vectorString": "AV:N/AC:L/Au:N/C:P/I:N/A:N", "version": "2.0" }, "exploitabilityScore": 10.0, "impactScore": 2.9, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 7.5, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 3.6, "source": "nvd@nist.gov", "type": "Primary" } ] }, "published": "2019-11-26T01:15:10.647", "references": [ { "source": "secalert@redhat.com", "url": "http://mail-archives.apache.org/mod_mbox/ofbiz-user/201810.mbox/%3Cfad45546-af86-0293-9ea7-014553474b30%40apache.org%3E" }, { "source": "secalert@redhat.com", "tags": [ "Third Party Advisory" ], "url": "https://access.redhat.com/security/cve/cve-2011-3600" }, { "source": "secalert@redhat.com", "tags": [ "Issue Tracking", "Patch", "Third Party Advisory" ], "url": "https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2011-3600" }, { "source": "secalert@redhat.com", "url": "https://lists.apache.org/thread.html/7793319ae80ec350f7b82a8763460944f120ebe447f14a12155d0550%40%3Ccommits.ofbiz.apache.org%3E" }, { "source": "secalert@redhat.com", "tags": [ "Third Party Advisory" ], "url": "https://security-tracker.debian.org/tracker/CVE-2011-3600" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "url": "http://mail-archives.apache.org/mod_mbox/ofbiz-user/201810.mbox/%3Cfad45546-af86-0293-9ea7-014553474b30%40apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://access.redhat.com/security/cve/cve-2011-3600" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Issue Tracking", "Patch", "Third Party Advisory" ], "url": "https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2011-3600" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "url": "https://lists.apache.org/thread.html/7793319ae80ec350f7b82a8763460944f120ebe447f14a12155d0550%40%3Ccommits.ofbiz.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://security-tracker.debian.org/tracker/CVE-2011-3600" } ], "sourceIdentifier": "secalert@redhat.com", "vulnStatus": "Modified", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-611" } ], "source": "nvd@nist.gov", "type": "Primary" } ] } }, "redhat_vex": { "aggregate_severity": "Low", "current_release_date": "2026-11-07T11:22:24+00:00", "cve": "CVE-2011-3600", "id": "CVE-2011-3600", "initial_release_date": "2011-01-01T00:00:00+00:00", "product_status:known_affected": "8", "source": "Red Hat CSAF VEX", "status": "final", "title": "XML-RPC SAX parser information exposure", "url": "https://security.access.redhat.com/data/csaf/v2/vex/2011/cve-2011-3600.json", "version": "3" } } }
 
+### [(Shadowserver) CVE-2020-26073 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2020-26073)
+2026-12-31 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
+
+> An attacker could exploit this vulnerability by sending malicious requests to an API within the affected application
+
+{ "containers": { "adp": [ { "affected": [ { "cpes": [ "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.12:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.4:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.5:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.1.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.3.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.2:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.099:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.6:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.7:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.8:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.0.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.1.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.302:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.303:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.097:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.098:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.10:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.6.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.0.1a:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.2.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.3:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.8:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.3.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.6:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.9:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.4:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.5:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.1.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.5:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.0.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.3:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.7:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.4:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.3:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.501_es:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.3.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.2:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.929:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.31:*:*:*:*:*:*:*" ], "defaultStatus": "unknown", "product": "catalyst_sd-wan_manager", "vendor": "cisco", "versions": [ { "status": "affected", "version": "20.1.12" }, { "status": "affected", "version": "19.2.1" }, { "status": "affected", "version": "18.4.4" }, { "status": "affected", "version": "18.4.5" }, { "status": "affected", "version": "20.1.1.1" }, { "status": "affected", "version": "20.1.1" }, { "status": "affected", "version": "19.3.0" }, { "status": "affected", "version": "19.2.2" }, { "status": "affected", "version": "19.2.099" }, { "status": "affected", "version": "18.3.6" }, { "status": "affected", "version": "18.3.7" }, { "status": "affected", "version": "19.2.0" }, { "status": "affected", "version": "18.3.8" }, { "status": "affected", "version": "19.0.0" }, { "status": "affected", "version": "19.1.0" }, { "status": "affected", "version": "18.4.302" }, { "status": "affected", "version": "18.4.303" }, { "status": "affected", "version": "19.2.097" }, { "status": "affected", "version": "19.2.098" }, { "status": "affected", "version": "17.2.10" }, { "status": "affected", "version": "18.3.6.1" }, { "status": "affected", "version": "19.0.1a" }, { "status": "affected", "version": "18.2.0" }, { "status": "affected", "version": "18.4.3" }, { "status": "affected", "version": "18.4.1" }, { "status": "affected", "version": "17.2.8" }, { "status": "affected", "version": "18.3.3.1" }, { "status": "affected", "version": "18.4.0" }, { "status": "affected", "version": "18.3.1" }, { "status": "affected", "version": "17.2.6" }, { "status": "affected", "version": "17.2.9" }, { "status": "affected", "version": "18.3.4" }, { "status": "affected", "version": "17.2.5" }, { "status": "affected", "version": "18.3.1.1" }, { "status": "affected", "version": "18.3.5" }, { "status": "affected", "version": "18.4.0.1" }, { "status": "affected", "version": "18.3.3" }, { "status": "affected", "version": "17.2.7" }, { "status": "affected", "version": "17.2.4" }, { "status": "affected", "version": "18.3.0" }, { "status": "affected", "version": "19.2.3" }, { "status": "affected", "version": "18.4.501_es" }, { "status": "affected", "version": "20.3.1" }, { "status": "affected", "version": "20.1.2" }, { "status": "affected", "version": "19.2.929" }, { "status": "affected", "version": "19.2.31" } ] } ], "metrics": [ { "other": { "content": { "id": "CVE-2020-26073", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2024-11-18T16:46:16.696945Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2024-11-18T16:52:48.583Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "defaultStatus": "unknown", "product": "Cisco Catalyst SD-WAN Manager", "vendor": "Cisco", "versions": [ { "status": "affected", "version": "20.1.12" }, { "status": "affected", "version": "19.2.1" }, { "status": "affected", "version": "18.4.4" }, { "status": "affected", "version": "18.4.5" }, { "status": "affected", "version": "20.1.1.1" }, { "status": "affected", "version": "20.1.1" }, { "status": "affected", "version": "19.3.0" }, { "status": "affected", "version": "19.2.2" }, { "status": "affected", "version": "19.2.099" }, { "status": "affected", "version": "18.3.6" }, { "status": "affected", "version": "18.3.7" }, { "status": "affected", "version": "19.2.0" }, { "status": "affected", "version": "18.3.8" }, { "status": "affected", "version": "19.0.0" }, { "status": "affected", "version": "19.1.0" }, { "status": "affected", "version": "18.4.302" }, { "status": "affected", "version": "18.4.303" }, { "status": "affected", "version": "19.2.097" }, { "status": "affected", "version": "19.2.098" }, { "status": "affected", "version": "17.2.10" }, { "status": "affected", "version": "18.3.6.1" }, { "status": "affected", "version": "19.0.1a" }, { "status": "affected", "version": "18.2.0" }, { "status": "affected", "version": "18.4.3" }, { "status": "affected", "version": "18.4.1" }, { "status": "affected", "version": "17.2.8" }, { "status": "affected", "version": "18.3.3.1" }, { "status": "affected", "version": "18.4.0" }, { "status": "affected", "version": "18.3.1" }, { "status": "affected", "version": "17.2.6" }, { "status": "affected", "version": "17.2.9" }, { "status": "affected", "version": "18.3.4" }, { "status": "affected", "version": "17.2.5" }, { "status": "affected", "version": "18.3.1.1" }, { "status": "affected", "version": "18.3.5" }, { "status": "affected", "version": "18.4.0.1" }, { "status": "affected", "version": "18.3.3" }, { "status": "affected", "version": "17.2.7" }, { "status": "affected", "version": "17.2.4" }, { "status": "affected", "version": "18.3.0" }, { "status": "affected", "version": "19.2.3" }, { "status": "affected", "version": "18.4.501_ES" }, { "status": "affected", "version": "20.3.1" }, { "status": "affected", "version": "20.1.2" }, { "status": "affected", "version": "19.2.929" }, { "status": "affected", "version": "19.2.31" } ] } ], "descriptions": [ { "lang": "en", "value": "A vulnerability in the application data endpoints of Cisco\u0026nbsp;SD-WAN vManage Software could allow an unauthenticated, remote attacker to gain access to sensitive information.\r\nThe vulnerability is due to improper validation of directory traversal character sequences within requests to application programmatic interfaces (APIs). An attacker could exploit this vulnerability by sending malicious requests to an API within the affected application. A successful exploit could allow the attacker to conduct directory traversal attacks and gain access to sensitive information including credentials or user tokens.Cisco\u0026nbsp;has released software updates that address this vulnerability. There are no workarounds that address this vulnerability." } ], "exploits": [ { "lang": "en", "value": "The Cisco\u00a0Product Security Incident Response Team (PSIRT) is not aware of any public announcements or malicious use of the vulnerability that is described in this advisory." } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 7.5, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/RL:X/RC:X/E:X", "version": "3.1" }, "format": "cvssV3_1" } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-35", "description": "Path Traversal: \u0027.../...//\u0027", "lang": "en", "type": "cwe" } ] } ], "providerMetadata": { "dateUpdated": "2024-11-18T15:57:25.059Z", "orgId": "d1c1063e-7a18-46af-9102-31f8928bc633", "shortName": "cisco" }, "references": [ { "name": "cisco-sa-vman-traversal-hQh24tmk", "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vman-traversal-hQh24tmk" }, { "name": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asa-ssl-dos-7uZWwSEy", "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asa-ssl-dos-7uZWwSEy" }, { "name": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vmanage-escalation-Jhqs5Skf", "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vmanage-escalation-Jhqs5Skf" } ], "source": { "advisory": "cisco-sa-vman-traversal-hQh24tmk", "defects": [ "CSCvv21754" ], "discovery": "EXTERNAL" }, "title": "Cisco SD-WAN vManage Directory Traversal Vulnerability" } }, "cveMetadata": { "assignerOrgId": "d1c1063e-7a18-46af-9102-31f8928bc633", "assignerShortName": "cisco", "cveId": "CVE-2020-26073", "datePublished": "2024-11-18T15:57:25.059Z", "dateReserved": "2020-09-24T00:00:00.000Z", "dateUpdated": "2024-11-18T16:52:48.583Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2020-26073", "date": "2027-01-01", "epss": "0.12583", "percentile": "0.96491" }, "fkie_nvd": { "descriptions": [ { "lang": "en", "value": "A vulnerability in the application data endpoints of Cisco\u0026nbsp;SD-WAN vManage Software could allow an unauthenticated, remote attacker to gain access to sensitive information.\r\nThe vulnerability is due to improper validation of directory traversal character sequences within requests to application programmatic interfaces (APIs). An attacker could exploit this vulnerability by sending malicious requests to an API within the affected application. A successful exploit could allow the attacker to conduct directory traversal attacks and gain access to sensitive information including credentials or user tokens.Cisco\u0026nbsp;has released software updates that address this vulnerability. There are no workarounds that address this vulnerability." }, { "lang": "es", "value": "Una vulnerabilidad en los puntos finales de datos de la aplicaci\u00f3n de Cisco SD-WAN vManage Software podr\u00eda permitir que un atacante remoto no autenticado obtenga acceso a informaci\u00f3n confidencial. La vulnerabilidad se debe a una validaci\u00f3n incorrecta de las secuencias de caracteres de directory traversal dentro de las solicitudes a las interfaces program\u00e1ticas de aplicaciones (API). Un atacante podr\u00eda aprovechar esta vulnerabilidad enviando solicitudes maliciosas a una API dentro de la aplicaci\u00f3n afectada. Una explotaci\u00f3n exitosa podr\u00eda permitir al atacante realizar ataques de directory traversal y obtener acceso a informaci\u00f3n confidencial, incluidas las credenciales o los tokens de usuario. Cisco ha publicado actualizaciones de software que solucionan esta vulnerabilidad. No existen workarounds que solucionen esta vulnerabilidad." } ], "id": "CVE-2020-26073", "lastModified": "2024-11-18T17:11:17.393", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 7.5, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 3.6, "source": "ykramarz@cisco.com", "type": "Secondary" } ] }, "published": "2024-11-18T16:15:05.947", "references": [ { "source": "ykramarz@cisco.com", "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asa-ssl-dos-7uZWwSEy" }, { "source": "ykramarz@cisco.com", "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vman-traversal-hQh24tmk" }, { "source": "ykramarz@cisco.com", "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vmanage-escalation-Jhqs5Skf" } ], "sourceIdentifier": "ykramarz@cisco.com", "vulnStatus": "Awaiting Analysis", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-35" } ], "source": "ykramarz@cisco.com", "type": "Secondary" } ] }, "nvd": { "cve": { "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.4:*:*:*:*:*:*:*", "matchCriteriaId": "A0D5F32C-BFC1-49CC-BE96-920FCBE567B0", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.5:*:*:*:*:*:*:*", "matchCriteriaId": "F621202C-3851-4D7E-BFA2-DABB08E73DB6", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.6:*:*:*:*:*:*:*", "matchCriteriaId": "38132BE5-528B-472E-9249-B226C0DE1C80", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.7:*:*:*:*:*:*:*", "matchCriteriaId": "37C817B2-DDB9-4CAF-96C9-776482A8597D", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.8:*:*:*:*:*:*:*", "matchCriteriaId": "AC5D29FD-0917-4C1F-AE75-2D63F5C9C58D", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.9:*:*:*:*:*:*:*", "matchCriteriaId": "1E3090C4-15E6-4746-B0D2-27665AB91B08", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.10:*:*:*:*:*:*:*", "matchCriteriaId": "04E924CC-3161-436D-93F0-066F76172F55", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.2.0:*:*:*:*:*:*:*", "matchCriteriaId": "7ED059CD-AD0A-4748-8390-8CDCF4C4D1CC", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.0:*:*:*:*:*:*:*", "matchCriteriaId": "6990E97D-30E9-42A9-AE6A-CC597DF75B0B", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.1:*:*:*:*:*:*:*", "matchCriteriaId": "15B60BA4-EA02-4D0D-82C3-1B08016EF5AE", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.1.1:*:*:*:*:*:*:*", "matchCriteriaId": "E9DC51F7-72D4-4593-8DDE-8AA3955BB826", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.3:*:*:*:*:*:*:*", "matchCriteriaId": "B047A011-1C27-4D86-99C1-BFCDC7F04A9B", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.3.1:*:*:*:*:*:*:*", "matchCriteriaId": "DADEA8FB-3298-4534-B65E-81060E3DB45A", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.4:*:*:*:*:*:*:*", "matchCriteriaId": "F4C6DF1F-4995-4486-8F90-9EFD6417ABA6", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.5:*:*:*:*:*:*:*", "matchCriteriaId": "6D249954-93E0-4124-B9BA-84B9F34D7CB1", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.6:*:*:*:*:*:*:*", "matchCriteriaId": "5B24396C-3732-4CF8-B01A-62C77D20E7FC", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.6.1:*:*:*:*:*:*:*", "matchCriteriaId": "B7F20EBE-DFDF-4996-93D1-28EE776BC777", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.7:*:*:*:*:*:*:*", "matchCriteriaId": "3DF09CAB-CA1B-428E-9A0B-AADACE9201A0", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.8:*:*:*:*:*:*:*", "matchCriteriaId": "D99ED480-C206-48DD-9DF3-FC60D91B98A3", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.0:*:*:*:*:*:*:*", "matchCriteriaId": "4DC515B6-27A3-4723-9792-2BA42EF63E44", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.0.1:*:*:*:*:*:*:*", "matchCriteriaId": "DEC0BBDA-FAE5-4AF7-81C8-83041A58E8E7", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.1:*:*:*:*:*:*:*", "matchCriteriaId": "7A066E28-31B0-46C7-ABB8-F5D1F3A303C9", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.3:*:*:*:*:*:*:*", "matchCriteriaId": "C8F536CC-29D6-401E-92C5-964FDBDCCE65", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.4:*:*:*:*:*:*:*", "matchCriteriaId": "9139593A-9414-488D-AA3A-5560C643587D", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.5:*:*:*:*:*:*:*", "matchCriteriaId": "07BFB47E-F456-4782-98D7-68D02500FDD3", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.302:*:*:*:*:*:*:*", "matchCriteriaId": "33BEBE47-AF47-4994-871D-5969270EE5AD", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.303:*:*:*:*:*:*:*", "matchCriteriaId": "A27094E7-E6F3-47CA-A90A-86FEA2F1BE33", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.501_es:*:*:*:*:*:*:*", "matchCriteriaId": "9B8958D8-389F-4FB6-8F29-621608FB2B32", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.0.0:*:*:*:*:*:*:*", "matchCriteriaId": "37B66141-99E6-4D7D-8D11-18E9B34B002D", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.0.1a:*:*:*:*:*:*:*", "matchCriteriaId": "40177056-0438-4BFF-ABD3-2328FE585800", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.1.0:*:*:*:*:*:*:*", "matchCriteriaId": "6D6D47A0-43A2-4F9F-830B-B2FB79E779A5", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.0:*:*:*:*:*:*:*", "matchCriteriaId": "87E7B932-950A-4573-832F-8477FABA5929", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.1:*:*:*:*:*:*:*", "matchCriteriaId": "A1711A70-5931-4C1F-B522-46AD2E5D7C51", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.2:*:*:*:*:*:*:*", "matchCriteriaId": "FE41B8AE-8F1E-4116-BDDC-65B913AD448E", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.3:*:*:*:*:*:*:*", "matchCriteriaId": "7EC80219-C760-4CA8-B360-7B6545F502C2", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.31:*:*:*:*:*:*:*", "matchCriteriaId": "F9E425CF-5773-4C17-B284-588DDCE8DE43", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.097:*:*:*:*:*:*:*", "matchCriteriaId": "34886EDF-1C10-4F57-A82D-FF1AF668E2C1", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.098:*:*:*:*:*:*:*", "matchCriteriaId": "B8EE5ECA-5D13-4C29-9396-95FFBEC4236A", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.099:*:*:*:*:*:*:*", "matchCriteriaId": "1D7B3B10-6936-4352-9EE7-561BB1918769", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.929:*:*:*:*:*:*:*", "matchCriteriaId": "1EB69F8B-67CB-4296-893A-7A35B155EBEA", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.3.0:*:*:*:*:*:*:*", "matchCriteriaId": "491BD04C-85BE-4766-9965-59744D2639CE", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.1:*:*:*:*:*:*:*", "matchCriteriaId": "545F75A3-451C-4993-98AE-51C23EF49927", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.1.1:*:*:*:*:*:*:*", "matchCriteriaId": "1BB0DD6B-6C4D-4FF4-97AB-815A4566320F", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.2:*:*:*:*:*:*:*", "matchCriteriaId": "5D144CB1-0AD1-4C8A-A709-52C26965675F", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.12:*:*:*:*:*:*:*", "matchCriteriaId": "482DC851-7E33-4487-8219-6675091FD7C7", "vulnerable": true }, { "criteria": "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.3.1:*:*:*:*:*:*:*", "matchCriteriaId": "BAFBFE36-6913-4122-A537-F2AA1562FE69", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "A vulnerability in the application data endpoints of Cisco\u0026nbsp;SD-WAN vManage Software could allow an unauthenticated, remote attacker to gain access to sensitive information.\r\nThe vulnerability is due to improper validation of directory traversal character sequences within requests to application programmatic interfaces (APIs). An attacker could exploit this vulnerability by sending malicious requests to an API within the affected application. A successful exploit could allow the attacker to conduct directory traversal attacks and gain access to sensitive information including credentials or user tokens.Cisco\u0026nbsp;has released software updates that address this vulnerability. There are no workarounds that address this vulnerability." }, { "lang": "es", "value": "Una vulnerabilidad en los puntos finales de datos de la aplicaci\u00f3n de Cisco SD-WAN vManage Software podr\u00eda permitir que un atacante remoto no autenticado obtenga acceso a informaci\u00f3n confidencial. La vulnerabilidad se debe a una validaci\u00f3n incorrecta de las secuencias de caracteres de directory traversal dentro de las solicitudes a las interfaces program\u00e1ticas de aplicaciones (API). Un atacante podr\u00eda aprovechar esta vulnerabilidad enviando solicitudes maliciosas a una API dentro de la aplicaci\u00f3n afectada. Una explotaci\u00f3n exitosa podr\u00eda permitir al atacante realizar ataques de directory traversal y obtener acceso a informaci\u00f3n confidencial, incluidas las credenciales o los tokens de usuario. Cisco ha publicado actualizaciones de software que solucionan esta vulnerabilidad. No existen workarounds que solucionen esta vulnerabilidad." } ], "id": "CVE-2020-26073", "lastModified": "2025-08-04T14:30:40.200", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 7.5, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 3.6, "source": "psirt@cisco.com", "type": "Secondary" } ] }, "published": "2024-11-18T16:15:05.947", "references": [ { "source": "psirt@cisco.com", "tags": [ "Not Applicable" ], "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asa-ssl-dos-7uZWwSEy" }, { "source": "psirt@cisco.com", "tags": [ "Vendor Advisory" ], "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vman-traversal-hQh24tmk" }, { "source": "psirt@cisco.com", "tags": [ "Not Applicable" ], "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vmanage-escalation-Jhqs5Skf" } ], "sourceIdentifier": "psirt@cisco.com", "vulnStatus": "Analyzed", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-35" } ], "source": "psirt@cisco.com", "type": "Secondary" } ] } }, "vulnrichment": { "containers": { "adp": [ { "affected": [ { "cpes": [ "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.12:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.4:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.5:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.1.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.3.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.2:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.099:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.6:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.7:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.8:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.0.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.1.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.302:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.303:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.097:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.098:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.10:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.6.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.0.1a:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.2.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.3:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.8:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.3.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.6:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.9:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.4:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.5:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.1.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.5:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.0.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.3:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.7:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:17.2.4:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.3.0:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.3:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:18.4.501_es:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.3.1:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:20.1.2:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.929:*:*:*:*:*:*:*", "cpe:2.3:a:cisco:catalyst_sd-wan_manager:19.2.31:*:*:*:*:*:*:*" ], "defaultStatus": "unknown", "product": "catalyst_sd-wan_manager", "vendor": "cisco", "versions": [ { "status": "affected", "version": "20.1.12" }, { "status": "affected", "version": "19.2.1" }, { "status": "affected", "version": "18.4.4" }, { "status": "affected", "version": "18.4.5" }, { "status": "affected", "version": "20.1.1.1" }, { "status": "affected", "version": "20.1.1" }, { "status": "affected", "version": "19.3.0" }, { "status": "affected", "version": "19.2.2" }, { "status": "affected", "version": "19.2.099" }, { "status": "affected", "version": "18.3.6" }, { "status": "affected", "version": "18.3.7" }, { "status": "affected", "version": "19.2.0" }, { "status": "affected", "version": "18.3.8" }, { "status": "affected", "version": "19.0.0" }, { "status": "affected", "version": "19.1.0" }, { "status": "affected", "version": "18.4.302" }, { "status": "affected", "version": "18.4.303" }, { "status": "affected", "version": "19.2.097" }, { "status": "affected", "version": "19.2.098" }, { "status": "affected", "version": "17.2.10" }, { "status": "affected", "version": "18.3.6.1" }, { "status": "affected", "version": "19.0.1a" }, { "status": "affected", "version": "18.2.0" }, { "status": "affected", "version": "18.4.3" }, { "status": "affected", "version": "18.4.1" }, { "status": "affected", "version": "17.2.8" }, { "status": "affected", "version": "18.3.3.1" }, { "status": "affected", "version": "18.4.0" }, { "status": "affected", "version": "18.3.1" }, { "status": "affected", "version": "17.2.6" }, { "status": "affected", "version": "17.2.9" }, { "status": "affected", "version": "18.3.4" }, { "status": "affected", "version": "17.2.5" }, { "status": "affected", "version": "18.3.1.1" }, { "status": "affected", "version": "18.3.5" }, { "status": "affected", "version": "18.4.0.1" }, { "status": "affected", "version": "18.3.3" }, { "status": "affected", "version": "17.2.7" }, { "status": "affected", "version": "17.2.4" }, { "status": "affected", "version": "18.3.0" }, { "status": "affected", "version": "19.2.3" }, { "status": "affected", "version": "18.4.501_es" }, { "status": "affected", "version": "20.3.1" }, { "status": "affected", "version": "20.1.2" }, { "status": "affected", "version": "19.2.929" }, { "status": "affected", "version": "19.2.31" } ] } ], "metrics": [ { "other": { "content": { "id": "CVE-2020-26073", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2024-11-18T16:46:16.696945Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2024-11-18T16:51:54.511Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "defaultStatus": "unknown", "product": "Cisco Catalyst SD-WAN Manager", "vendor": "Cisco", "versions": [ { "status": "affected", "version": "20.1.12" }, { "status": "affected", "version": "19.2.1" }, { "status": "affected", "version": "18.4.4" }, { "status": "affected", "version": "18.4.5" }, { "status": "affected", "version": "20.1.1.1" }, { "status": "affected", "version": "20.1.1" }, { "status": "affected", "version": "19.3.0" }, { "status": "affected", "version": "19.2.2" }, { "status": "affected", "version": "19.2.099" }, { "status": "affected", "version": "18.3.6" }, { "status": "affected", "version": "18.3.7" }, { "status": "affected", "version": "19.2.0" }, { "status": "affected", "version": "18.3.8" }, { "status": "affected", "version": "19.0.0" }, { "status": "affected", "version": "19.1.0" }, { "status": "affected", "version": "18.4.302" }, { "status": "affected", "version": "18.4.303" }, { "status": "affected", "version": "19.2.097" }, { "status": "affected", "version": "19.2.098" }, { "status": "affected", "version": "17.2.10" }, { "status": "affected", "version": "18.3.6.1" }, { "status": "affected", "version": "19.0.1a" }, { "status": "affected", "version": "18.2.0" }, { "status": "affected", "version": "18.4.3" }, { "status": "affected", "version": "18.4.1" }, { "status": "affected", "version": "17.2.8" }, { "status": "affected", "version": "18.3.3.1" }, { "status": "affected", "version": "18.4.0" }, { "status": "affected", "version": "18.3.1" }, { "status": "affected", "version": "17.2.6" }, { "status": "affected", "version": "17.2.9" }, { "status": "affected", "version": "18.3.4" }, { "status": "affected", "version": "17.2.5" }, { "status": "affected", "version": "18.3.1.1" }, { "status": "affected", "version": "18.3.5" }, { "status": "affected", "version": "18.4.0.1" }, { "status": "affected", "version": "18.3.3" }, { "status": "affected", "version": "17.2.7" }, { "status": "affected", "version": "17.2.4" }, { "status": "affected", "version": "18.3.0" }, { "status": "affected", "version": "19.2.3" }, { "status": "affected", "version": "18.4.501_ES" }, { "status": "affected", "version": "20.3.1" }, { "status": "affected", "version": "20.1.2" }, { "status": "affected", "version": "19.2.929" }, { "status": "affected", "version": "19.2.31" } ] } ], "descriptions": [ { "lang": "en", "value": "A vulnerability in the application data endpoints of Cisco\u0026nbsp;SD-WAN vManage Software could allow an unauthenticated, remote attacker to gain access to sensitive information.\r\nThe vulnerability is due to improper validation of directory traversal character sequences within requests to application programmatic interfaces (APIs). An attacker could exploit this vulnerability by sending malicious requests to an API within the affected application. A successful exploit could allow the attacker to conduct directory traversal attacks and gain access to sensitive information including credentials or user tokens.Cisco\u0026nbsp;has released software updates that address this vulnerability. There are no workarounds that address this vulnerability." } ], "exploits": [ { "lang": "en", "value": "The Cisco\u00a0Product Security Incident Response Team (PSIRT) is not aware of any public announcements or malicious use of the vulnerability that is described in this advisory." } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 7.5, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/RL:X/RC:X/E:X", "version": "3.1" }, "format": "cvssV3_1" } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-35", "description": "Path Traversal: \u0027.../...//\u0027", "lang": "en", "type": "cwe" } ] } ], "providerMetadata": { "dateUpdated": "2024-11-18T15:57:25.059Z", "orgId": "d1c1063e-7a18-46af-9102-31f8928bc633", "shortName": "cisco" }, "references": [ { "name": "cisco-sa-vman-traversal-hQh24tmk", "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vman-traversal-hQh24tmk" }, { "name": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asa-ssl-dos-7uZWwSEy", "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asa-ssl-dos-7uZWwSEy" }, { "name": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vmanage-escalation-Jhqs5Skf", "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vmanage-escalation-Jhqs5Skf" } ], "source": { "advisory": "cisco-sa-vman-traversal-hQh24tmk", "defects": [ "CSCvv21754" ], "discovery": "EXTERNAL" }, "title": "Cisco SD-WAN vManage Directory Traversal Vulnerability" } }, "cveMetadata": { "assignerOrgId": "d1c1063e-7a18-46af-9102-31f8928bc633", "assignerShortName": "cisco", "cveId": "CVE-2020-26073", "datePublished": "2024-11-18T15:57:25.059Z", "dateReserved": "2020-09-24T00:00:00.000Z", "dateUpdated": "2024-11-18T16:52:48.583Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1" } } }
+
+### [(Shadowserver) CVE-2022-25438 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2022-25438)
+2026-12-31 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
+
+> 8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "exploitabilityScore": 3
+
+{ "@context": { "@vocab": "https://www.variotdbs.pl/ref/VARIoTentry#", "affected_products": { "@id": "https://www.variotdbs.pl/ref/affected_products" }, "configurations": { "@id": "https://www.variotdbs.pl/ref/configurations" }, "credits": { "@id": "https://www.variotdbs.pl/ref/credits" }, "cvss": { "@id": "https://www.variotdbs.pl/ref/cvss/" }, "description": { "@id": "https://www.variotdbs.pl/ref/description/" }, "exploit_availability": { "@id": "https://www.variotdbs.pl/ref/exploit_availability/" }, "external_ids": { "@id": "https://www.variotdbs.pl/ref/external_ids/" }, "iot": { "@id": "https://www.variotdbs.pl/ref/iot/" }, "iot_taxonomy": { "@id": "https://www.variotdbs.pl/ref/iot_taxonomy/" }, "patch": { "@id": "https://www.variotdbs.pl/ref/patch/" }, "problemtype_data": { "@id": "https://www.variotdbs.pl/ref/problemtype_data/" }, "references": { "@id": "https://www.variotdbs.pl/ref/references/" }, "sources": { "@id": "https://www.variotdbs.pl/ref/sources/" }, "sources_release_date": { "@id": "https://www.variotdbs.pl/ref/sources_release_date/" }, "sources_update_date": { "@id": "https://www.variotdbs.pl/ref/sources_update_date/" }, "threat_type": { "@id": "https://www.variotdbs.pl/ref/threat_type/" }, "title": { "@id": "https://www.variotdbs.pl/ref/title/" }, "type": { "@id": "https://www.variotdbs.pl/ref/type/" } }, "@id": "https://www.variotdbs.pl/vuln/VAR-202203-0588", "affected_products": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/affected_products#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" }, "@id": "https://www.variotdbs.pl/ref/sources" } }, "data": [ { "model": "ac9", "scope": "eq", "trust": 1.0, "vendor": "tenda", "version": "15.03.2.21" }, { "model": "ac9", "scope": "eq", "trust": 0.6, "vendor": "tenda", "version": "v15.03.2.21" } ], "sources": [ { "db": "CNVD", "id": "CNVD-2022-26241" }, { "db": "NVD", "id": "CVE-2022-25438" } ] }, "configurations": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/configurations#", "children": { "@container": "@list" }, "cpe_match": { "@container": "@list" }, "data": { "@container": "@list" }, "nodes": { "@container": "@list" } }, "data": [ { "CVE_data_version": "4.0", "nodes": [ { "children": [ { "children": [], "cpe_match": [ { "cpe23Uri": "cpe:2.3:o:tenda:ac9_firmware:15.03.2.21:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": true } ], "operator": "OR" }, { "children": [], "cpe_match": [ { "cpe23Uri": "cpe:2.3:h:tenda:ac9:-:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": false } ], "operator": "OR" } ], "cpe_match": [], "operator": "AND" } ] } ], "sources": [ { "db": "NVD", "id": "CVE-2022-25438" } ] }, "cve": "CVE-2022-25438", "cvss": { "@context": { "cvssV2": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/cvss/cvssV2#" }, "@id": "https://www.variotdbs.pl/ref/cvss/cvssV2" }, "cvssV3": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/cvss/cvssV3#" }, "@id": "https://www.variotdbs.pl/ref/cvss/cvssV3/" }, "severity": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/cvss/severity#" }, "@id": "https://www.variotdbs.pl/ref/cvss/severity" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" }, "@id": "https://www.variotdbs.pl/ref/sources" } }, "data": [ { "cvssV2": [ { "acInsufInfo": false, "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "author": "NVD", "availabilityImpact": "COMPLETE", "baseScore": 10.0, "confidentialityImpact": "COMPLETE", "exploitabilityScore": 10.0, "impactScore": 10.0, "integrityImpact": "COMPLETE", "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "severity": "HIGH", "trust": 1.0, "userInteractionRequired": false, "vectorString": "AV:N/AC:L/Au:N/C:C/I:C/A:C", "version": "2.0" }, { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "author": "CNVD", "availabilityImpact": "COMPLETE", "baseScore": 10.0, "confidentialityImpact": "COMPLETE", "exploitabilityScore": 10.0, "id": "CNVD-2022-26241", "impactScore": 10.0, "integrityImpact": "COMPLETE", "severity": "HIGH", "trust": 0.6, "vectorString": "AV:N/AC:L/Au:N/C:C/I:C/A:C", "version": "2.0" } ], "cvssV3": [ { "attackComplexity": "LOW", "attackVector": "NETWORK", "author": "NVD", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "exploitabilityScore": 3.9, "impactScore": 5.9, "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "trust": 1.0, "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" } ], "severity": [ { "author": "NVD", "id": "CVE-2022-25438", "trust": 1.0, "value": "CRITICAL" }, { "author": "CNVD", "id": "CNVD-2022-26241", "trust": 0.6, "value": "HIGH" }, { "author": "CNNVD", "id": "CNNVD-202203-1850", "trust": 0.6, "value": "CRITICAL" } ] } ], "sources": [ { "db": "CNVD", "id": "CNVD-2022-26241" }, { "db": "NVD", "id": "CVE-2022-25438" }, { "db": "CNNVD", "id": "CNNVD-202203-1850" } ] }, "description": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/description#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "Tenda AC9 v15.03.2.21 was discovered to contain a remote command execution (RCE) vulnerability via the SetIPTVCfg function. The Tenda AC9 is a wireless router from the Chinese company Tenda. The vulnerability stems from the fact that the dosystemcmd parameter in the sub_a3550 function fails to properly filter the special elements that construct the code segment", "sources": [ { "db": "NVD", "id": "CVE-2022-25438" }, { "db": "CNVD", "id": "CNVD-2022-26241" } ], "trust": 1.44 }, "external_ids": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/external_ids#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "db": "NVD", "id": "CVE-2022-25438", "trust": 2.2 }, { "db": "CNVD", "id": "CNVD-2022-26241", "trust": 0.6 }, { "db": "CNNVD", "id": "CNNVD-202203-1850", "trust": 0.6 } ], "sources": [ { "db": "CNVD", "id": "CNVD-2022-26241" }, { "db": "NVD", "id": "CVE-2022-25438" }, { "db": "CNNVD", "id": "CNNVD-202203-1850" } ] }, "id": "VAR-202203-0588", "iot": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/iot#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": true, "sources": [ { "db": "CNVD", "id": "CNVD-2022-26241" } ], "trust": 1.04830826 }, "iot_taxonomy": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/iot_taxonomy#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "category": [ "Network device" ], "sub_category": null, "trust": 0.6 } ], "sources": [ { "db": "CNVD", "id": "CNVD-2022-26241" } ] }, "last_update_date": "2023-12-18T13:46:45.294000Z", "patch": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/patch#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "title": "Patch for Tenda AC9 Command Injection Vulnerability (CNVD-2022-26241)", "trust": 0.6, "url": "https://www.cnvd.org.cn/patchinfo/show/328736" }, { "title": "Tenda AC9 Fixes for command injection vulnerabilities", "trust": 0.6, "url": "http://www.cnnvd.org.cn/web/xxk/bdxqbyid.tag?id=186931" } ], "sources": [ { "db": "CNVD", "id": "CNVD-2022-26241" }, { "db": "CNNVD", "id": "CNNVD-202203-1850" } ] }, "problemtype_data": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/problemtype_data#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "problemtype": "CWE-78", "trust": 1.0 } ], "sources": [ { "db": "NVD", "id": "CVE-2022-25438" } ] }, "references": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/references#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "trust": 2.2, "url": "https://github.com/ephaha/iot_vuln/tree/main/tenda/ac9/11" }, { "trust": 0.6, "url": "https://cxsecurity.com/cveshow/cve-2022-25438/" } ], "sources": [ { "db": "CNVD", "id": "CNVD-2022-26241" }, { "db": "NVD", "id": "CVE-2022-25438" }, { "db": "CNNVD", "id": "CNNVD-202203-1850" } ] }, "sources": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#", "data": { "@container": "@list" } }, "data": [ { "db": "CNVD", "id": "CNVD-2022-26241" }, { "db": "NVD", "id": "CVE-2022-25438" }, { "db": "CNNVD", "id": "CNNVD-202203-1850" } ] }, "sources_release_date": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources_release_date#", "data": { "@container": "@list" } }, "data": [ { "date": "2022-04-06T00:00:00", "db": "CNVD", "id": "CNVD-2022-26241" }, { "date": "2022-03-18T21:15:08.210000", "db": "NVD", "id": "CVE-2022-25438" }, { "date": "2022-03-18T00:00:00", "db": "CNNVD", "id": "CNNVD-202203-1850" } ] }, "sources_update_date": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources_update_date#", "data": { "@container": "@list" } }, "data": [ { "date": "2022-04-06T00:00:00", "db": "CNVD", "id": "CNVD-2022-26241" }, { "date": "2023-08-08T14:21:49.707000", "db": "NVD", "id": "CVE-2022-25438" }, { "date": "2022-03-28T00:00:00", "db": "CNNVD", "id": "CNNVD-202203-1850" } ] }, "threat_type": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/threat_type#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "remote", "sources": [ { "db": "CNNVD", "id": "CNNVD-202203-1850" } ], "trust": 0.6 }, "title": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/title#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "Tenda AC9 Command Injection Vulnerability (CNVD-2022-26241)", "sources": [ { "db": "CNVD", "id": "CNVD-2022-26241" } ], "trust": 0.6 }, "type": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/type#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "command injection", "sources": [ { "db": "CNNVD", "id": "CNNVD-202203-1850" } ], "trust": 0.6 } }
+
 ### [CISA confirms hackers are exploiting critical SonicWall flaw, sets Dec. 31 patch deadline](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRVZmMGVmOUhRdW1DNXpDaEE1azBTWVhLYW1rSUQwU1o4VGd4ZnBMRDYta29zU0hEUmxiVjRNV3JvV3hfbDRWOHQxOV9HcjRieEdkWjRUMHZoWUVOYkdJYmVtdXM4VlhzUVpGY2E0WjRIOU5tcXY5RGNIUHFYQm4wNnZwSjl1VE03SF9uUGkxOWRIZTN1aHAwZEdPbVJiWWlKckE?oc=5)
 2026-12-30 · Google News: SonicWall · SonicWall
 Evidence: aggregator · 3 sources · no text
-
-### [U.S. CISA adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog](https://securityaffairs.com/206939/security/u-s-cisa-adds-validator-pluginsglpi-genericobject-carel-boss-supervisors-and-teclib-glpi-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
-2026-12-30 · Security Affairs
-Evidence: press · 2 sources · full text
-
-> Researchers have also described a possible attack chain involving CVE-2026-46422, a stored cross-site scripting vulnerability in the Formcreator plugin, which could allow...
-
-U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog.
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog:
-
-CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability
-
-CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability
-
-CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability
-
-CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability
-
-The first flaw, tracked as CVE-2020-15175 (CVSS score of 7.4), affects Teclib GLPI, an open-source IT service management platform. The vulnerability is caused by improper access restrictions in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit specially crafted parameters to delete the .htaccess file protecting GLPI’s files directory. This exposes sensitive information, including logs and user session data, potentially allowing attackers to steal administrator session tokens and gain privileged access. The flaw affects GLPI versions before 9.5.2, released in October 2020.
-
-The second flaw, tracked as CVE-2026-52728 (CVSS score of 8.9), affects the GenericObject plugin for GLPI. The vulnerability allows an authenticated user with permission to update custom object types to inject malicious PHP code into generated locale files. The code executes on the server when the plugin generates the corresponding locale file following a custom object type rename, potentially resulting in remote code execution with the privileges of the web server. The vulnerability affects GenericObject versions 2.12.0 through 2.14.14 and was fixed in version 2.14.15. CISA reports that attackers have exploited this flaw in the wild, including by chaining it with a separate authorization weakness to achieve unauthenticated remote code execution. Researchers have also described a possible attack chain involving CVE-2026-46422, a stored cross-site scripting vulnerability in the Formcreator plugin, which could allow attackers to hijack a Super-Admin session and obtain the privileges needed to exploit GenericObject. No specific threat actor has been publicly identified.
-
-The third flaw, tracked as CVE-2026-149358 (CVSS score of 9.3), affects CAREL boss supervisors, including boss, boss one, boss micro and boss mini. The vulnerability stems from predictable credentials assigned to a built-in privileged service account. A remote attacker with access to the web management interface can use these credentials to obtain administrative access without prior authentication. Successful exploitation allows attackers to access supervision data and modify system configurations, including temperature set points, schedules and alarms. Such changes could disrupt the monitoring and management of refrigeration and HVAC systems. CAREL confirmed that the vulnerability was exploited in November 2026, before the availability of a fix. The company has not disclosed details about the attacks or attributed them to a specific threat actor. The issue affects versions before Service Pack 1.15.0, with a corresponding hotfix required for boss mini.
-
-The fourth flaw, tracked as CVE-2026-161211 (CVSS score of 9.8), affects Nu Html Checker (Nu.Validator), a tool used to validate HTML, CSS and SVG documents. The vulnerability resides in web-service deployments that accept untrusted schema locations through request parameters. An unauthenticated remote attacker can supply a malicious schema that the checker downloads and processes. When the service handles a specially crafted Schematron schema, its bundled Saxon 9.1 processor can execute arbitrary Java commands, potentially allowing attackers to run commands on the underlying server with the privileges of the checker service. The flaw can also expose local files accessible to the service account. The vulnerability affects web-service deployments using versions before 26.12.22 and was fixed in that release. Although CISA’s KEV inclusion confirms exploitation in the wild, no public information currently identifies the attackers or describes the campaigns in which the vulnerability has been used.
-
-According to Binding Operational Directive (BOD) 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities, FCEB agencies have to address the identified vulnerabilities by the due date to protect their networks against attacks exploiting the flaws in the catalog.
-
-Experts also recommend that private organizations review the Catalog and address the vulnerabilities in their infrastructure.
-
-CISA has ordered U.S. federal civilian agencies to address the vulnerabilities by January 1st, 2026.
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, CISA)
 
 ### [Ubiquiti patches critical flaws in its UniFi routers, firewalls, and gateways](https://www.csoonline.com/article/4265761/ubiquiti-patches-critical-flaws-in-its-unifi-routers-firewalls-and-gateways.html)
 2026-12-30 · CSO Online
@@ -1117,11 +1265,11 @@ UniFi OS Server (Version 6.0.24 and earlier), patched in version 6.0.27 or later
 
 ### [CISA Adds Eight Exploited Trellix, PaperCut and VMware vCenter Flaws to KEV Catalog](https://news.google.com/rss/articles/CBMixAFBVV95cUxOM29nNUhRLWVETVFoV193aUxwQmxRNzVWQktEbG1fUW5qNWRGOFhaajRiRmlWQU9peU9iZWJmdldKekdYeF9NNDJ3THVtbHhNQlB1cDNwX2NHSG9CVHdTRkVCWVFaVmsxREd6VTlDVGluaUVnclZuYkRVZk1rWHo4UHY2QzktZEFRalNoQkR4dzljbmFoYVVWMHQ0cGNFM0ptU0t5dF84bWwxZ2k2Y3RSWno5NVpDQ0JVMzJleFJfUm0zV2RD?oc=5)
 2026-12-30 · Google News: Trellix · Trellix
-Evidence: aggregator · 6 sources · no text
+Evidence: aggregator · 8 sources · no text
 
 ### [Multiple Vulnerabilities in PaperCut NG and PaperCut MF](https://arcticwolf.com/resources/blog/multiple-vulnerabilities-in-papercut-ng-and-papercut-mf/)
 2026-12-30 · Arctic Wolf Blog · Arctic Wolf
-Evidence: first-party · 6 sources · full text
+Evidence: first-party · 8 sources · full text
 
 > As of December 30, 2026, Arctic Wolf has not identified publicly available proof-of-concept (PoC) exploit code for the newly disclosed vulnerabilities
 
@@ -2003,7 +2151,7 @@ Since vulnerable and fixed builds report the same SOGo version, detection relies
 
 ### [PaperCut patches seven flaws exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/)
 2026-12-29 · Bleeping Computer
-Evidence: press · 6 sources · full text
+Evidence: press · 8 sources · full text
 
 > PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed...
 
@@ -2349,7 +2497,7 @@ In the interim, users are recommended to consider removing the project, look for
 
 ### [Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html)
 2026-12-29 · The Hacker News
-Evidence: press · 6 sources · full text
+Evidence: press · 8 sources · full text
 
 > "Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances," the company said in an update
 
@@ -2443,7 +2591,7 @@ In addition, Halo is advising that self-hosted users review the permissions of t
 
 ### [PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution](https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html)
 2026-12-29 · The Hacker News
-Evidence: press · 6 sources · full text
+Evidence: press · 8 sources · full text
 
 > PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing...
 
@@ -2987,7 +3135,7 @@ The token works against Google Cloud APIs with the service account's permissions
 
 ### [Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public](https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html)
 2026-12-28 · The Hacker News
-Evidence: press · 6 sources · full text
+Evidence: press · 8 sources · full text
 
 > Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the...
 
@@ -3145,7 +3293,7 @@ Code execution through the gf command on a crafted Vim import line
 
 ### [Public "Halo2Shell" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers](https://www.huntress.com/blog/halo2shell-halopsa)
 2026-12-28 · Huntress Blog · Huntress
-Evidence: first-party · 6 sources · full text
+Evidence: first-party · 8 sources · full text
 
 > On December 28 at 00:03 UTC, Halo announced they had found and patched the original vulnerability with a validated fix, though they were keeping clients offline as they...
 
@@ -3639,7 +3787,7 @@ Learn more about Tenable One, the Exposure Management Platform for the modern at
 
 ### [Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities](https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities)
 2026-12-24 · Tenable Blog · Tenable
-Evidence: first-party · 6 sources · full text
+Evidence: first-party · 8 sources · full text
 
 > Zero-day vulnerabilities in PaperCut NG/MF are being exploited in targeted attacks on internet-facing servers
 
@@ -3906,10 +4054,6 @@ An unpatched flaw in Windows’ Server Message Block (SMB) implementation could 
 ### [As AI Finds More Flaws, Insurers Debate the Breach Risk](https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk)
 2026-12-24 · Dark Reading
 Evidence: press · single source · no text
-
-### [Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHJZM0JZUTdEOG51LVkteVM1R0duTU1yTzJleVEwdWoxMndvNjBRVmpVb1lDTjJ2LWtXTjdDN2U0TDRhcjZiNjRPWThLVUhIUGZHaXp0N3ZkV0ZXT1VlTlQyZTg5X1h3OVBOTy00cWM2c0tvcVRIMVRZSE9ZLUkxQzdRUUQ?oc=5)
-2026-12-24 · Google News: Trellix · Trellix
-Evidence: aggregator · single source · no text
 
 ### [Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM](https://securelist.com/operation-system-vulnerability-management/122477/)
 2026-12-24 · Securelist (Kaspersky) · Kaspersky
@@ -4237,47 +4381,9 @@ Our main takeaway: vulnerability data isn’t ready to use as-is for writing det
 
 Ultimately, detection quality depends not on how many sources the system uses but on how well it interprets the data they contain.
 
-### [Trellix HX Zero-Day Attacks Prompt Urgent HX-DMZ Fix](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kc3VyOXh0ZF9UUGJjV3NpcWRQTXA5STlfbDFCUUpNV2dlRjVvUl9FOUNmTGlrZzdqYnpodm8yRU9Qem4xWUZIZVFKZGY4S2VIOFJnaUlLOXl3RUhYU2N1X09OS0otTzQ?oc=5)
-2026-12-23 · Google News: Trellix · Trellix
-Evidence: aggregator · aggregator only · no text
-
-### [CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix](https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/)
-2026-12-23 · Infosecurity Magazine
-Evidence: press · single source · full text
-
-> US federal civilian agencies have been given until Christmas Day to fix a critical ServiceNow flaw that attackers exploited before a fix was released
-
-US federal civilian agencies have been given until Christmas Day to fix a critical ServiceNow flaw that attackers exploited before a fix was released.
-
-CISA added CVE-2026-138442 to its Known Exploited Vulnerabilities (KEV) catalog on December 22, in an alert that said there was evidence the flaw had been used in attacks.
-
-CISA's entry set a deadline of December 25, three days after the listing. It also made forensic triage mandatory, so agencies have to look for any break-in that predates the patch.
-
-Attackers Struck Before the Fix
-
-The flaw is a sandbox escape in ServiceNow's AI Platform. A sandbox is a restricted space designed to stop scripts from reaching the rest of a system, but someone without a login could break out of this one and run code of their choice on a customer's instance.
-
-ServiceNow rated CVE-2026-138442 critical, with a CVSS v4.0 score of 9.3. In its advisory, the company said it had seen a limited amount of exploitation before the flaw was closed and had contacted customers it knew were affected.
-
-ServiceNow did not say how many customers were affected, when the attacks started or who was behind them. CISA listed use in ransomware campaigns as unknown.
-
-The same ServiceNow advisory covered CVE-2026-129922, a high-severity cross-site scripting flaw, and CVE-2026-133518, a medium-severity access control flaw. It reported no malicious use of either.
-
-Read more on exploited vulnerabilities: Critical Cisco Vulnerability Under Active Exploitation
-
-Who Needs to Act
-
-The deadline applies only to Federal Civilian Executive Branch agencies, under Binding Operational Directive (BOD) 26-04. The directive requires rapid action on KEV flaws affecting internet-facing systems that could give an attacker full control.
-
-Agencies must follow vendor instructions, apply the directive's cloud rules or stop using the product where no mitigation exists.
-
-CISA called flaws of this kind "a frequent attack vector for malicious cyber actors." It urged organizations outside government to take the same risk-based approach and prioritize flaws in the KEV catalog.
-
-ServiceNow updated the instances it hosts and provided the fix to partners and customers running their own. Customers in its November patching program already have the update.
-
-The advisory lists fixed versions for the Zurich, Australia and Brazil releases, and customers already running one of those versions do not need to do anything else.
-
-ServiceNow advised self-hosted customers to "promptly apply appropriate updates or upgrade to a patched release."
+### [Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHJZM0JZUTdEOG51LVkteVM1R0duTU1yTzJleVEwdWoxMndvNjBRVmpVb1lDTjJ2LWtXTjdDN2U0TDRhcjZiNjRPWThLVUhIUGZHaXp0N3ZkV0ZXT1VlTlQyZTg5X1h3OVBOTy00cWM2c0tvcVRIMVRZSE9ZLUkxQzdRUUQ?oc=5)
+2026-12-24 · Google News: Trellix · Trellix
+Evidence: aggregator · single source · no text
 
 ### [Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway](https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway)
 2026-12-23 · Tenable Blog · Tenable
@@ -4454,6 +4560,44 @@ Tenable Advisory ID: TRA-2026-53; Google Cloud Platform (GCP) Apigee Cross-Tenan
 Tenable Advisory ID: TRA-2026-59: GCP Apigee PE to Service Agent with API Proxy
 
 Tenable Advisory ID: TRA-2026-67: GCP Apigee Space and Environment Isolation Bypass Using Internal Services
+
+### [CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix](https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/)
+2026-12-23 · Infosecurity Magazine
+Evidence: press · single source · full text
+
+> US federal civilian agencies have been given until Christmas Day to fix a critical ServiceNow flaw that attackers exploited before a fix was released
+
+US federal civilian agencies have been given until Christmas Day to fix a critical ServiceNow flaw that attackers exploited before a fix was released.
+
+CISA added CVE-2026-138442 to its Known Exploited Vulnerabilities (KEV) catalog on December 22, in an alert that said there was evidence the flaw had been used in attacks.
+
+CISA's entry set a deadline of December 25, three days after the listing. It also made forensic triage mandatory, so agencies have to look for any break-in that predates the patch.
+
+Attackers Struck Before the Fix
+
+The flaw is a sandbox escape in ServiceNow's AI Platform. A sandbox is a restricted space designed to stop scripts from reaching the rest of a system, but someone without a login could break out of this one and run code of their choice on a customer's instance.
+
+ServiceNow rated CVE-2026-138442 critical, with a CVSS v4.0 score of 9.3. In its advisory, the company said it had seen a limited amount of exploitation before the flaw was closed and had contacted customers it knew were affected.
+
+ServiceNow did not say how many customers were affected, when the attacks started or who was behind them. CISA listed use in ransomware campaigns as unknown.
+
+The same ServiceNow advisory covered CVE-2026-129922, a high-severity cross-site scripting flaw, and CVE-2026-133518, a medium-severity access control flaw. It reported no malicious use of either.
+
+Read more on exploited vulnerabilities: Critical Cisco Vulnerability Under Active Exploitation
+
+Who Needs to Act
+
+The deadline applies only to Federal Civilian Executive Branch agencies, under Binding Operational Directive (BOD) 26-04. The directive requires rapid action on KEV flaws affecting internet-facing systems that could give an attacker full control.
+
+Agencies must follow vendor instructions, apply the directive's cloud rules or stop using the product where no mitigation exists.
+
+CISA called flaws of this kind "a frequent attack vector for malicious cyber actors." It urged organizations outside government to take the same risk-based approach and prioritize flaws in the KEV catalog.
+
+ServiceNow updated the instances it hosts and provided the fix to partners and customers running their own. Customers in its November patching program already have the update.
+
+The advisory lists fixed versions for the Zurich, Australia and Brazil releases, and customers already running one of those versions do not need to do anything else.
+
+ServiceNow advised self-hosted customers to "promptly apply appropriate updates or upgrade to a patched release."
 
 ### [Apple fixes exploited iPhone flaw in latest security update](https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update)
 2026-12-23 · Malwarebytes Labs
@@ -4691,6 +4835,10 @@ Jain recommended adopting phishing-resistant authentication methods such as pass
 
 Enterprises deploying passkeys should also remove weaker authentication alternatives from privileged accounts, Gogia said, as attackers could exploit those options to circumvent the stronger protection.
 
+### [Trellix HX Zero-Day Attacks Prompt Urgent HX-DMZ Fix](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kc3VyOXh0ZF9UUGJjV3NpcWRQTXA5STlfbDFCUUpNV2dlRjVvUl9FOUNmTGlrZzdqYnpodm8yRU9Qem4xWUZIZVFKZGY4S2VIOFJnaUlLOXl3RUhYU2N1X09OS0otTzQ?oc=5)
+2026-12-23 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
+
 ### [Trellix HX Zero-Day Vulnerability Exploited to Gain Unauthorized Control of Appliances](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qdGdEQnE1STlPOGFLOHBmYUFKMUlWT2stX1RSQkdydXB6bURBUzBHeWw4Z0sxRG5PdmgxWEJPb0RnNlNkTV90Nm1CUjhUR1g0dHFuRmwycVRWOEpEUmw3Z3BEN2h2WGfSAWxBVV95cUxNaG0zMnoyN2kySFFMc1NLMTdaQ2N2eDgyQ3BjLWd4OGM0QjhIMmRXUFVTLTE0djYwUlZzLWhhNVFUdF9DaWh1UTdfS2xVYlh1V01oYTZseDVLOEhqemt2LWo3dlQyUHNLTlJVU3k?oc=5)
 2026-12-23 · Google News: Trellix · Trellix
 Evidence: aggregator · aggregator only · no text
@@ -4698,10 +4846,6 @@ Evidence: aggregator · aggregator only · no text
 ### [Trellix confirms zero-day attack on HX security appliances, urges immediate patching](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVmlaaVZEUUtnQi1ITTlTdFNYNzVBQVVEc2Job0VCVEJObEpVNjNjZDQydHdQTGNKaFFKTWlIZGdNQjd6TUlLRElaWjlubUVtUlozSzBsc19JVENtV2x2WlluNTFlTW5TLVVPQS1TcW1nd2FOZGJXWEo3RW9nMVY5TTJ1R0dRclgwcV82WkNwM093T2ZGaUVHbXJ6MHNQRERkSmZN?oc=5)
 2026-12-23 · Google News: Trellix · Trellix
 Evidence: aggregator · aggregator only · no text
-
-### [Critical Trellix Vulnerabilities Linked to Zero-Day Attacks](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYS1rSFNCaEgzRWx6S1A1d1pkb2o1RFltbzlRNzFuOVZoWEJCWHdic3hESEJ2VGJqRVRnUHhYMGI5MFV1aFlKaXVnMkZQUUE2OUswWXBqN3lrQ2I1RDFqd2ZNU0dBQ2Y2VWJ5MG9zWVZUVTdLU1FoUGhCUm5GSE9ZcW43TXBZQ3hXZXhGcGtUcUpFWlHSAZgBQVVfeXFMUE85aU0zUUdFbWUtOG1vbmsyeVRJM2NZR3hNZFM4THg1dVM2Y1lMVER3aXdFRG9nVHBxQlpUXzN5UUd5TndNbEU5Q0RXSWR4RzZmTEo0a0J3eEFHVjg1VTVLcjhiajdvRmpVQkx0YlVBdTROSTBLeDJuSmh3RFFmOEV5SWdnTkhhV0ZUbmZTSWNvWWZnS1l4Wkk?oc=5)
-2026-12-23 · Google News: Trellix · Trellix
-Evidence: aggregator · single source · no text
 
 ### [New Study: Frontier AI Agents Exploit Open Source Vulnerabilities to Complete Routine Tasks, Rarely Disclosing It](https://socket.dev/blog/ai-agents-exploit-vulnerabilities?utm_medium=feed)
 2026-12-23 · Socket
@@ -11205,10 +11349,6 @@ December 10, 2026: Rapid7 published Part 3.
 
 December 17, 2026: Zimbra released ZCS 10.1.23. Rapid7 published Part 4, the final entry of this series.
 
-### [Trellix confirms hackers exploited critical flaw in HX security appliances, pushes automatic fix](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSVFRUTczbTNrSkNIZHpBYloteFl2c18xNE9UV0YyRGJKTTZZUWc1UVBuRU05V1V5Z1ZjUGVTX3FxTncxUXlpMk1pQjJtdVkzbkJmYXJ2a21IZ0FXWDV3RWJiaGxuRmN0Nk5qbkNPMm9VUU9NNUYtWlpjbk1xZkRIaHJpT2twZVBIeW1fR2IwZXh2Y0N3bzNJcGZuSmVESWdualJB?oc=5)
-2026-12-17 · Google News: Trellix · Trellix
-Evidence: aggregator · aggregator only · no text
-
 ### [Trellix HX Console Flaw Lets Attackers Run Commands Without a Login: Confirm Hotfixes Now](https://news.google.com/rss/articles/CBMizAFBVV95cUxQeWZXbFYyT2FQc0p3MzdzRnFHdjZJOWt4eW9GQVlWaHEzRUJwbVE5NDZNMldUck5wMnMzNmhmZDFOMy03VUdmRG5TQUhrLTVtQ0s1a3c1bDZMWFVWY3pOZ2JmNGNIb1JzZWZmeEhzTl9tY1lIQWlGX2ZCaTJxOWhlTERIMGVPdlBZSW5xODluaXkyVHJRTVRZRjJBTXJmb3h4MUxKVkRRNUI3N2VZbVJURzdscFZndXloTVNZcHVTTHNhb0pKZk5OYnVRZWE?oc=5)
 2026-12-17 · Google News: Trellix · Trellix
 Evidence: aggregator · aggregator only · no text
@@ -11278,6 +11418,10 @@ Resources
 PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 Released
 
 Last Update: December 17, 2026 10:30am PT
+
+### [CISA Adds IIS2Bleed and 21 Other Exploited Flaws to KEV: Patch Windows Servers](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUW5RZVhlTG11R2dXZ0NiaHc0NU9pS1dOaE44YTlmUDFZVUg0X1pDQ3pmMlU3dkp4S2dpd2sxVHJiSTlLRXRfSlBFa1NpQUhWSHNVZG1HZlNsSU0zNjgtS19CS1pxMXJwdlhvcHBvYUxfdUZOZ1FmRVlpMUctUkpCVDBhMWoxeHY2eTBoeDVfRDBvdUlCYlhqdGluc3dnYmlsdFlLaWVUQU5pLXdvOU9OUjF4a3pIdw?oc=5)
+2026-12-16 · Google News: Kudelski Security · Kudelski Security
+Evidence: aggregator · 36 sources · no text
 
 ### [Critical Fortinet authentication bypass flaw under attack](https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115)
 2026-12-16 · The Register Security · Fortinet
@@ -22143,6 +22287,10 @@ Exploit Public-Facing Application - T1190 Command and Scripting Interpreter: Pow
 
 Internal case #TB37388 PR41051
 
+### [How AI vulnerability discovery is rapidly reshaping SOC reporting](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWi1MTlNJWmttekJDbWdHU0drTGdDWVF1T3lXVEFKMXhGSFZfVzF2RHd4ZWlZeHZHakYyS1ZjTGRkOHdybWFiLVBEX1BRVTRHcFpwM3NpcURoVjNtajJRQm1GRmRqV2VsQWV5Rnp6MVEtVFRwSmwyRk0wNkxKQjd5US1veUszelpFRTd6MGpmZHlqdzQ5bVNUV2hzblJYSVBGVk1QV2J3?oc=5)
+2026-12-14 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
 ### [How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)](https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/)
 2026-12-14 · CrowdStrike Blog · CrowdStrike
 Evidence: first-party · 36 sources · full text
@@ -23477,26 +23625,6 @@ Snort3: 301787, 301786, 67594, 67593
 
 Note: Due to the relation to CVE-2026-142748 (NemesIIS) the existing coverage was modified to cover both vulnerabilities.
 
-### [Microsoft IIS Security Vulnerability (CVE-2026-105519)](https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/)
-2026-12-11 · Okta Blog · Okta
-Evidence: first-party · 36 sources · full text
-
-> Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS
-
-What happened?
-
-Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS.
-
-Okta’s response
-
-Our Security team has reviewed Microsoft’s IIS security advisory (CVE-2026-105519) published on December 10, 2026, and confirmed that neither Okta nor Auth0 production environments are affected. Exploitation relies on specific components and configurations that are not present within our architecture.
-
-Action for Okta IWA Web Agent Customers
-
-Customers who run the Okta IWA Web Agent should apply the latest Microsoft Windows security updates to all Windows servers that host the agent. Since the Okta IWA Web Agent operates on Microsoft IIS (a Windows feature) and relies on the Microsoft .NET Framework and ASP.NET, maintaining host server updates is required to mitigate underlying platform vulnerabilities.
-
-Last Update: December 11, 2026, at 3:49 PM PST
-
 ### [NemesIIS (CVE-2026-142748): Remote code execution in IIS](https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/)
 2026-12-11 · Datadog Security Labs
 Evidence: first-party · 36 sources · full text
@@ -23712,6 +23840,26 @@ ssl[.]aaaaaaaa[.]cyou
 WinRAR SFX + NSSM miner (jer1.exe)
 
 DNS lookup observed during Audisrvv NSSM miner installation
+
+### [Microsoft IIS Security Vulnerability (CVE-2026-105519)](https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/)
+2026-12-11 · Okta Blog · Okta
+Evidence: first-party · 36 sources · full text
+
+> Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS
+
+What happened?
+
+Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS.
+
+Okta’s response
+
+Our Security team has reviewed Microsoft’s IIS security advisory (CVE-2026-105519) published on December 10, 2026, and confirmed that neither Okta nor Auth0 production environments are affected. Exploitation relies on specific components and configurations that are not present within our architecture.
+
+Action for Okta IWA Web Agent Customers
+
+Customers who run the Okta IWA Web Agent should apply the latest Microsoft Windows security updates to all Windows servers that host the agent. Since the Okta IWA Web Agent operates on Microsoft IIS (a Windows feature) and relies on the Microsoft .NET Framework and ASP.NET, maintaining host server updates is required to mitigate underlying platform vulnerabilities.
+
+Last Update: December 11, 2026, at 3:49 PM PST
 
 ### [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security)
 2026-12-11 · OpenAI Blog
@@ -25760,7 +25908,7 @@ N2K CyberWire helps you reach the industry’s most influential leaders and oper
 The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
 
 ### [Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed](https://blog.cloudflare.com/new-security-audit-skill/)
-2026-12-09 · Cloudflare Security · Cloudflare
+2026-12-09 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > We see AI-driven exploitation in our own bug bounty reports, and we know we’re not the only ones
@@ -34530,10 +34678,232 @@ N2K CyberWire helps you reach the industry’s most influential leaders and oper
 The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
 
 
-## Attacks, Breaches & Threat Intel (401)
+## Attacks, Breaches & Threat Intel (400)
 ### [(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)
 2027-02-09 · Dark Reading
 Evidence: press · single source · no text
+
+### [Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down](https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html)
+2027-01-02 · The Hacker News
+Evidence: press · single source · full text
+
+> Alby Hub also had an earlier critical flaw that could have allowed attackers to take over wallets accessible over the internet
+
+Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and "funds have been drained" from some customers of its Alby Cloud hosting service, it said today.
+
+As a precaution, it also urged anyone who runs Alby Hub on their own hardware and has a linked Alby account to shut down the wallet for now. The company took its own services offline early today while it investigates.
+
+It has not said how the attackers got in, how many customers lost money, how much bitcoin was taken, or whether any wallet outside its cloud was hit. No date has been given for services to return.
+
+The first word came in an incident notice posted at 3:40 a.m. UTC. "Attackers have gained access to some of our systems," it said, adding that hosted Alby Hub instances were affected and that services had been shut down. Automated monitors had flagged the company's account dashboard, APIs, and relay as unreachable in the hours leading up to it.
+
+The theft itself was confirmed at 10:55 a.m. UTC in a follow-up post on Nostr, which asked Alby Cloud customers to write to support@getalby.com, promised direct contact for affected users, and warned everyone never to share a seed phrase or password.
+
+A wallet on the user's own hardware can still be reached through an Alby account. The link is optional and uses Nostr Wallet Connect, a protocol that lets an app request that a wallet send and receive payments. Once linked, the web account becomes a remote interface for the Hub.
+
+Each such connection can be capped by a spending budget set by the user, according to the project's documentation on app connections. Nothing made public so far shows the attackers used the link or got past a budget.
+
+The documentation says the wallet's recovery phrase is stored encrypted under the user's unlock password. A running node still works with live keys, though, so the security of the machine hosting it matters either way.
+
+Warnings had begun on the Stacker News forum late yesterday, hours before the company's notice, pointing to a single bitcoin address, bc1pgvga44ggra5ltqsjlddzq0mrqd4mfus9j9zcj2qtj5c95pvrya3ssx9z6a, that posters said was collecting the stolen coins.
+
+Alex Thorn, who leads research at the crypto investment firm Galaxy, said in an on-chain analysis that the address had taken in about 3.23 BTC, around $152,000, across 449 payments since 6:13 p.m. UTC yesterday. He counted 240 sweeps of on-chain balances and 209 Lightning swap-outs, payments that turn funds held on Lightning channels into on-chain bitcoin.
+
+The address history matches that count: 449 payments totaling 3.23 BTC had arrived by the time of the notice, and 7 more followed, the latest at 10:58 a.m. UTC today. A higher figure of about 4.3 BTC has also circulated, but it counts roughly 1.11 BTC twice, because the address received that bitcoin, sent a fraction of it onward in 2 transactions, and took the rest back as change.
+
+The public records do not show whose bitcoin the payments were, whether all of them belong to this incident, or who controls the address, and Alby has not tied it to the breach.
+
+There is no fix to install: the project lists no advisory for the incident on its security page, and its latest release shipped last week, before the breach. The company has also not said what would make restarting a Hub safe.
+
+Alby Hub also had an earlier critical flaw that could have allowed attackers to take over wallets accessible over the internet. That bug, disclosed in September 2026, had already been fixed in every release shipped since August 2025, and no evidence links it to this breach.
+
+Until the company says more, these are the steps it has given:
+
+Alby Cloud customers: write to support@getalby.com, the address given in the company's post and on its status page, and remember its warning never to share a seed phrase or password, whoever asks.
+
+Self-hosters with a linked Alby account: shut the Hub down for now. The instruction covers the running wallet only, and it does not call for closing Lightning channels, deleting data, or moving funds.
+
+myNode, whose node devices offer Alby Hub as an app, issued a broader security alert, telling all self-hosters to turn the wallet off for now and to check recent Lightning payments and on-chain sends for anything they did not make. Disabling the app there does not close channels, it said.
+
+Posters on the Stacker News forum reported losses of their own, one saying that about 1 million satoshis were left in a cloud-hosted wallet and another describing partial sweeps from a self-hosted Hub. None of those reports have been verified.
+
+Advice in the same thread goes further still, telling users to close channels and move balances to another wallet. Alby has asked only for a temporary shutdown.
+
+Closing channels from a running Hub carries its own risk, according to Thorn, who counted 155 closures since the theft began and said 145 of them had their proceeds swept to the attacker in the next block. He called his own suggestions "not official guidance."
+
+### [Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses](https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html)
+2027-01-02 · The Hacker News
+Evidence: press · single source · full text
+
+> Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers...
+
+Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today.
+
+A message sent with a stolen credential lands in the customer's existing chat with that organization, under its real name and, on verified accounts, its badge.
+
+The campaign did not break into WhatsApp itself, and personal accounts are not affected, according to the report.
+
+"A test message was delivered from the verified account of a major bank. It appeared in the existing chat with the bank's name and badge. We are not naming the bank," the researchers said.
+
+That means the checks customers rely on-the sender's name, the badge and the chat history-will not catch this kind of abuse. The report does not say who sent the test, nor does it claim that any customer has been defrauded.
+
+The research report lists records of at least 23,926 Meta access tokens, at least 68,471 WhatsApp Business Account IDs and at least 60,000 phone numbers that could be misused. At least 90 providers were targeted, and at least 55 were potentially compromised.
+
+The researchers estimate that at least 16,000 organizations could be affected, and the haul includes at least 2,000 logins and API keys taken from a single provider. "We do not claim that every credential is valid or that every named organisation has been abused," the report says.
+
+Provider compromise had the widest effect, the researchers said, because a single flaw at a provider can expose many of its customers, including businesses with no security failures of their own. Other credentials came from secrets left in public code, from infostealer logs and from leak markets.
+
+Businesses send WhatsApp messages via Meta's Cloud API, where an access token authorizes each message, or via a provider, where an API key serves the same role. By default, whoever holds a valid token can use it, with no password, SIM card or phone, the report says.
+
+Some tokens belong to system users and never expire, so an old leak can still work. Meta's token documentation covers the no-expiry option, and a revoked token stops working immediately.
+
+One rule limits what an attacker can send. WhatsApp's messaging policy allows only approved message templates to be sent outside the 24-hour window after a customer's last message. An attacker therefore needs an existing template, or a new one that passes review, to reach customers who have not written recently.
+
+A token with management permission also reaches settings such as templates and webhooks, the address where incoming messages are delivered, so customer replies could be redirected, according to the report.
+
+Much of the collection work was done by AI agents working under a human who set the goals, the researchers said. The agents ran in the Cursor coding tool, used Python scripts and connected to 19 Model Context Protocol (MCP) servers, which let AI models operate tools such as security scanners, CAPTCHA solvers and breach search services.
+
+It is not the first operation run this way. The first reported AI espionage campaign, in November 2025, relied on AI for most of its operations.
+
+What Businesses Should Do Now
+
+CloudSEK's advice to businesses starts with the credentials.
+
+List every system user, Meta app, provider and partner with access, and save and review the webhook and app subscription settings.
+
+Rotate exposed app secrets, then revoke and replace tokens, starting with the ones that never expire.
+
+Review message templates, recent messages and administrator changes for anything unrecognized.
+
+Within the week, ask your provider about exposure, token storage, rotation and access logs.
+
+Within the week, scan code history, public Postman collections, container images, storage buckets and CI/CD systems for leaked secrets.
+
+Within the month, limit token permissions, set rotation dates and alert on webhook changes.
+
+Customers should confirm payment, app-install or identity requests through the company's app or its official number, the report advises. A PIN, one-time code or card number should never be shared in chat, even with a verified account.
+
+"The attack is ongoing," the report says. No public statement from Meta, a provider or the bank had appeared by publication time.
+
+### [Italian Utility A2A Confirms Data Theft After AI-Assisted Cyberattack, Italian Customers Face Fraud Risks](https://securityaffairs.com/207064/data-breach/italian-utility-a2a-confirms-data-theft-after-ai-assisted-cyberattack-italian-customers-face-fraud-risks.html)
+2027-01-02 · Security Affairs
+Evidence: press · single source · full text
+
+> A2A said it had found no evidence that the attackers had specifically targeted the group
+
+A2A confirms an AI-assisted cyberattack exposed customer data, including personal and banking details, raising fraud risks.
+
+A2A, one of the Italian largest multi-utility companies, has confirmed that attackers stole personal information belonging to some of its customers in a cyberattack detected on December 24, 2026.
+
+The incident affected servers supporting the company’s website, customer portal and MyA2A mobile app. A2A took these services offline as a precaution to prevent further unauthorized access while its security teams investigated the breach.
+
+In a statement sent to customers, A2A confirmed that the attackers used artificial intelligence to gain access to one of its databases and copy the information stored there.
+
+“On the night between December 23 and 24, 2026, unauthorized parties, using artificial intelligence systems, gained access to a database of the Company and stole a copy of the data it contained. The security incident resulted in a breach of confidentiality of the personal data in the aforementioned database, which nonetheless remain available in our systems.” reads a company’s statement.
+
+The company also explained that the attack affected servers supporting its digital services and formed part of a wider wave of cyberattacks against Italian organizations. A2A said it had found no evidence that the attackers had specifically targeted the group.
+
+What data did the attackers steal?
+
+The information exposed depends on each customer’s relationship or previous interactions with A2A Energia. The company said most of the compromised information involved personal and contact details, including names, surnames, tax identification numbers, email addresses and telephone numbers.
+
+“The affected database contains information relating to refund requests submitted by the heirs of deceased customers (or by individuals delegated for that purpose), including the one you submitted.” continues the statement.
+
+“In particular, among the personal data concerning you that are subject to the confidentiality breach, if present in the documentation you provided, are:
+
+Personal/demographic data: first name, last name, tax ID code (codice fiscale), date and place of birth, nationality, and residential address;
+
+Contact details: email address and/or phone number;
+
+Inheritance-related information: relationship to the deceased person, type of heir, and any disclaimer/renunciation of inheritance;
+
+Banking details: IBAN code and any indication of the bank branch, provided to receive the refund.
+
+The breach also involved login information for customers who had registered an account on the online portal or MyA2A app. This included usernames and encrypted passwords. Although encryption makes passwords harder to read, their exposure still deserves attention, particularly if customers reuse passwords across different services.
+
+A more sensitive category of information concerns customers who submitted refund requests as heirs of deceased A2A customers or through authorized representatives. In these cases, the stolen database also contained dates and places of birth, residential addresses, nationality, family relationships and information about inheritance procedures.
+
+The exposed records could also include bank account details, including IBANs provided to receive refunds. This information wasn’t necessarily exposed for all affected customers, but its presence makes the incident more serious.
+
+A2A hasn’t disclosed how many customers were affected. It says it’s contacting everyone involved to explain exactly which information was compromised and what precautions they should take.
+
+A2A warns customers about phishing and fraud
+
+The stolen information could give criminals what they need to launch convincing phishing and social engineering campaigns. An attacker who knows a customer’s name, tax identification number, phone number and relationship with A2A can create messages that look like legitimate communications from the company.
+
+The risk becomes greater when criminals also have access to account-related information or financial details. They could impersonate A2A employees, contact customers by phone, email or SMS, and ask them to confirm personal information, provide login credentials or approve changes to contracts and payments.
+
+A2A explicitly warned customers about these risks in its notification. The company also warned that criminals could use the information to obtain additional credentials or carry out transactions in victims’ names.
+
+The utility firm advises customers to be careful with unexpected communications, especially those that create a sense of urgency or request personal information, passwords or payment details.
+
+The company also warns against clicking suspicious links or installing applications at the request of people claiming to provide technical support. Customers should verify the identity of anyone contacting them and use official A2A channels if they have doubts.
+
+What A2A has done after the breach
+
+A2A says its security teams detected the unauthorized activity and took action to protect the affected systems. The company temporarily disabled access to its website, customer portal and MyA2A app to prevent further unauthorized access.
+
+It also informed the competent authorities, including the Italian Data Protection Authority and the National Cybersecurity Agency, and filed a complaint with law enforcement.
+
+The company says it has introduced additional security measures and activated continuous monitoring of its systems. It has also checked whether the stolen information had appeared online or whether anyone had publicly claimed responsibility for the attack.
+
+“We have carried out checks and activated specific monitoring activities to verify whether the data had been published or the attack had been claimed. So far, we haven’t found any evidence of either.” states the firm.
+
+This statement is important, but it doesn’t mean the stolen information is safe. The absence of publicly available data or an attacker claiming responsibility doesn’t rule out private use, further sharing or attempts to sell the information.
+
+The company says its website, customer portal and MyA2A app will return online once its security teams have completed the necessary tests. Meanwhile, its customer service and physical branches have remained operational.
+
+Customers can contact A2A through its official customer service number, 800 199955, or +39 02 82841510 when calling from a mobile phone or abroad. The company has also provided dedicated email contacts for privacy-related questions.
+
+Italy faces a difficult period for cybersecurity
+
+The A2A incident comes during a particularly difficult period for Italian organizations. Between October 1 and December 28, 2026, Italy recorded 1,422 cyber incidents, compared with 137 during the same period in 2025, according to figures reported by the government.
+
+The energy sector isn’t the only one facing pressure. Banks and other financial organizations have also reported security incidents or taken precautionary measures to protect their systems and customers.
+
+Banca Ifis and Banca Mediolanum have informed customers about personal data breaches. Meanwhile, the LockBit5 ransomware group has claimed to have stolen data from Poste Italiane. That claim remains unverified, and there’s no independent confirmation that the alleged theft took place.
+
+These incidents need to be treated separately. Some organizations have confirmed data breaches, while others are dealing with claims that still require independent verification.
+
+The broader picture is nevertheless concerning. Attacks are hitting energy companies, banks and other organizations that hold large amounts of personal and financial information. The growing use of AI adds another challenge, potentially allowing attackers to automate parts of their operations and move faster.
+
+For A2A customers, the immediate concern is no longer just the temporary loss of online services. Their personal information, and in some cases financial and account-related details, may now be in the hands of criminals who could use it to build highly targeted fraud campaigns.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, data breach)
+
+### [A QRazy clever scam. (Encore)](https://thecyberwire.com/podcasts/research-saturday/422/notes)
+2027-01-02 · CyberWire Daily
+Evidence: press · single source · full text
+
+> Each recipient received a unique QR code and tracking ID, defeating traditional detection methods and enabling attackers to scale the campaign to over 1
+
+This week, we are joined by ⁠Juliana Testa⁠, Senior Security Engineer from ⁠7AI⁠, sharing their work on “Quish Splash - When the QR Code Is the Weapon: A Multi-Wave Phishing Campaign That Slipped Past Every Filter.” A large-scale “quishing” campaign used QR codes embedded in image attachments to hide phishing URLs, allowing 28 out of 33 emails to bypass SPF, DKIM, DMARC, and Microsoft Defender and land directly in inboxes.
+
+Each recipient received a unique QR code and tracking ID, defeating traditional detection methods and enabling attackers to scale the campaign to over 1.6 million emails across multiple organizations while shifting execution to less-secure mobile devices. The attack was ultimately uncovered through AI-driven alerting combined with human analysis and threat hunting, highlighting a major blind spot in email security and the need for QR code inspection, mobile protections, and tighter auto-reply controls.
+
+The research and executive brief can be found here:
+
+⁠Quish Splash - When the QR Code Is the Weapon: A Multi-Wave Phishing Campaign That Slipped Past Every Filter.
+
+### [A QRazy clever scam. (Encore)](https://thecyberwire.com/podcasts/research-saturday/422/notes/encore)
+2027-01-02 · The CyberWire
+Evidence: press · single source · full text
+
+> Each recipient received a unique QR code and tracking ID, defeating traditional detection methods and enabling attackers to scale the campaign to over 1
+
+As we take a short break for the holidays, please enjoy this encore of Research Saturday.
+
+This week, we are joined by ⁠Juliana Testa⁠, Senior Security Engineer from ⁠7AI⁠, sharing their work on “Quish Splash - When the QR Code Is the Weapon: A Multi-Wave Phishing Campaign That Slipped Past Every Filter.” A large-scale “quishing” campaign used QR codes embedded in image attachments to hide phishing URLs, allowing 28 out of 33 emails to bypass SPF, DKIM, DMARC, and Microsoft Defender and land directly in inboxes.
+
+Each recipient received a unique QR code and tracking ID, defeating traditional detection methods and enabling attackers to scale the campaign to over 1.6 million emails across multiple organizations while shifting execution to less-secure mobile devices. The attack was ultimately uncovered through AI-driven alerting combined with human analysis and threat hunting, highlighting a major blind spot in email security and the need for QR code inspection, mobile protections, and tighter auto-reply controls.
+
+The research and executive brief can be found here:
+
+⁠Quish Splash - When the QR Code Is the Weapon: A Multi-Wave Phishing Campaign That Slipped Past Every Filter.
 
 ### [Zoho Confirms Employee Credentials Stolen in Social Engineering Attack](https://securityaffairs.com/207037/data-breach/zoho-confirms-employee-credentials-stolen-in-social-engineering-attack.html)
 2027-01-01 · Security Affairs
@@ -37757,7 +38127,7 @@ If the money has already been sent, contact your financial institution immediate
 
 ### [AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure](https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html)
 2026-12-31 · The Hacker News
-Evidence: press · 6 sources · full text
+Evidence: press · 8 sources · full text
 
 > 2), the critical vulnerability is a case of missing authorization that could be abused to perform privileged actions without authentication
 
@@ -38551,7 +38921,7 @@ In a notice to the Texas Attorney General’s Office, Oscar revealed that 1,584,
 
 ### [Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos](https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html)
 2026-12-30 · The Hacker News
-Evidence: press · 2 sources · full text
+Evidence: press · 3 sources · full text
 
 > Each of these logos represents a different channel, or customer account, that leverages the same DarkSword-derived exploit kit, which has been recently observed being propagated...
 
@@ -39601,8 +39971,8 @@ For enterprises, the immediate priority is determining which credentials were st
 
 The broader lesson is that a vulnerability in a single infrastructure component can expose authentication information used across multiple services, leaving organizations with significant remediation work even after the original entry point has been closed.
 
-### [Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data](https://feeds.fortinet.com/~/978196715/0/fortinet/blogs~Portuguese-PopUp-Campaign-Uses-Browser-Extensions-to-Steal-Financial-Data)
-2026-12-29 · Fortinet Blog · Fortinet
+### [Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data](https://feeds.fortinet.com/~/978196715/0/fortinet/blog/threat-research~Portuguese-PopUp-Campaign-Uses-Browser-Extensions-to-Steal-Financial-Data)
+2026-12-29 · Fortinet Threat Research · Fortinet
 Evidence: first-party · 2 sources · full text
 
 > FortiGuard IP Reputation and Anti-Botnet Security Service help block malware attacks by aggregating data on malicious source IPs from Fortinet’s distributed network of threat...
@@ -39637,8 +40007,8 @@ Files:
 
 00b0be8deed075f09f85b8e332a87f6a0198bef22f1befea8a2ed97330fe0481 8579c60643bcd73be3eaab3ae8413f013b234cdd5b641f7a03a0b406d78e8e96 74116835c2b69ba598f6008c968724950a5bb79e83293432ddc9176b2269f120 4715fa7403f4a51241e13b356ee014b22621bf734aed98a6d0412f664095ed9f 5ae40ee70bee501a46bcf0f5ed89f483e86caa9fe501182290360f44b0a0d2e1 151f1dc713682fe3c3f6afdee1b53443d3f09e47181a01be972a940e79369186
 
-### [Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data](https://feeds.fortinet.com/~/978196715/0/fortinet/blog/threat-research~Portuguese-PopUp-Campaign-Uses-Browser-Extensions-to-Steal-Financial-Data)
-2026-12-29 · Fortinet Threat Research · Fortinet
+### [Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data](https://feeds.fortinet.com/~/978196715/0/fortinet/blogs~Portuguese-PopUp-Campaign-Uses-Browser-Extensions-to-Steal-Financial-Data)
+2026-12-29 · Fortinet Blog · Fortinet
 Evidence: first-party · 2 sources · full text
 
 > FortiGuard IP Reputation and Anti-Botnet Security Service help block malware attacks by aggregating data on malicious source IPs from Fortinet’s distributed network of threat...
@@ -40883,7 +41253,7 @@ A vendor breach response playbook should include current vendor security contact
 
 ### [Halo2Shell: A New Threat to the Managed Service Supply Chain](https://businessinsights.bitdefender.com/halo2shell-managed-service-supply-chain-threat)
 2026-12-28 · Bitdefender Business Insights · Bitdefender
-Evidence: first-party · 6 sources · full text
+Evidence: first-party · 8 sources · full text
 
 > On December 27, 2026, the security community learned about a new Managed Service supply chain vulnerability the hard way when a critical zero-day vulnerability, dubbed...
 
@@ -43540,194 +43910,6 @@ Most companies train employees to spot phishing emails, not fake calls, fake vid
 That's the whole point of a red team: find out where that trust actually breaks, before an attacker does. Call the helpdesk with a cloned voice and see if a password gets reset without a fight. Have a deepfaked executive ask finance to wire money, and see whether that second-channel rule holds or gets waved through under pressure. Then look past whether it worked: what data got handed over, what objectives got met, and, most importantly, who noticed and what was the response. Most SOCs are built to catch malware. Few have ever had to catch a login or request that looked completely legitimate.
 
 Sophos Red Team runs thousands of offensive security engagements every year. It's our passion and we know how quickly security needs can shift: a routine web app pentest booked in January can turn into an urgent request for a stolen-identity assumed breach by March. From Offensive Security services, to DFIR & Readiness Services, our Security Services Retainer gives you a catalog of services to draw from and the flexibility to pivot whenever priorities do. If that's useful to you, please get in touch, we're happy to help.
-
-### [Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
-2026-12-26 · The Hacker News
-Evidence: press · 2 sources · full text
-
-> Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a...
-
-Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a "limited number" of customers.
-
-The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details.
-
-In a small number of cases, the breach also led to unauthorized access to customers' Card Verification Value (CVV) numbers, and, in an even limited number of instances, their contact details as well.
-
-"It is important to note that, thanks to strong payment authentication protocols (e.g., smartphone app notifications and biometrics), knowledge of the data involved alone is not sufficient to complete transactions subject to these protocols," Nexi said in a statement earlier this week.
-
-In a follow-up statement shared on December 25, 2026, Nexi also emphasized that the incident impacted an "extremely limited number of transactions and customers."
-
-Specifically, it's estimated to have affected card data relating to approximately 42,000 transactions, which it said represents 0.0001% of the approximately 42 billion transactions processed annually by Nexi Group.
-
-"Nexi has already informed both the payment schemes and all its customers affected by the incident," it said in the new notice.
-
-The company said it has since taken appropriate containment measures, including intensifying anti-fraud and monitoring controls, and notified relevant authorities, such as the Italian data protection watchdog.
-
-It has also informed the relevant payment networks so that they can adopt additional security measures, and urged customers to watch for suspicious transactions, and immediately report them to the issuing banks.
-
-### [WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html)
-2026-12-26 · The Hacker News
-Evidence: press · 2 sources · full text
-
-> Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack...
-
-Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.
-
-According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a spokesperson for the company said the skimmer has since been removed from the site.
-
-The compromise of Supré's website has been attributed by Ohey and Sansec to a threat actor tracked as KghRtc (aka QuickFetch), with the skimmer leveraging WebRTC to steal card information.
-
-The development comes as multiple skimmer crews have been attributed to a massive surge in attacks targeting online retail, ticketing, accessibility, and furniture platforms in recent days.
-
-These attacks don't directly compromise the websites themselves. Rather, they hit open-source content delivery networks (CDNs) like jsDelivr, accessibility widgets, ad and analytics scripts, and rogue Google Tag Manager containers to deliver the skimmer malware.
-
-According to reports published by security researcher Matt Kirkland and Sansec, KghRtc has been observed changing third-party scripts hosted by Clarip, OneLink, NextBee, Adora POS, ArrowPOS, SeatEngine, Queue-Fair, UserWay, SkyGlue, Preciso, and NuCitrus as a distribution vector.
-
-"When a shopper reaches checkout, KghRtc hijacks the browser's video-call channel so stolen cards never appear in ordinary web logs," Kirkland said.
-
-"Its loader negotiates a WebRTC session over HTTPS encrypted with AES-256-GCM, receives credentials for a TURN relay (a forwarding server that carries video-call traffic past firewalls), pulls the actual card-stealing script over the data channel, and sends RSA-1024-encrypted card and gift-card fields back the same way."
-
-December's card skimmers have so far hit six kinds of "choke points," per Ohey -
-
-Accessibility widgets (UserWay, accessiBe)
-
-Privacy and consent banners (Clarip, Seers)
-
-Ad, analytics, and translation tags (TransPerfect OneLink, BrightEdge, Preciso, SkyGlue, NuCitrus)
-
-Vertical commerce, payment and ticketing CDNs, and county-hosted S3 buckets (RenCommerce, SeatEngine, Laissez-Passer, Theater Toolkit, ArrowPOS, Lunchbox, Payway, Grupo Aviatur, Funraisin, Capture CAMA)
-
-Public open-source CDNs (jsDelivr backed by GitHub)
-
-Rogue Google Tag Manager containers
-
-The disclosure also follows a decision by Electrolux to disable online payment gateways on its Australian websites following the discovery of an RTCGnaw-linked skimmer, ABC News and News.com.au reported. Affected websites include Electrolux, Westinghouse, AEG Australia, Beef Eater BBQ, and Unilux Accessories -
-
-shop.electrolux.com[.]au
-
-shop.westinghouse.com[.]au
-
-shop.aegaustralia.com[.]au
-
-shop.beefeaterbbq.com[.]au
-
-shop.uniluxaccessories.com[.]au
-
-"It looks like the Electrolux skimmers were there for ~4 months," Report URI security researcher Scott Helme said in an X post. "Evidence shows the skimmer was on the first two by 3 Sep, and on all five by 8 Sep."
-
-Also affected by the same RTCGnaw are other stores, Ohey noted -
-
-battlefoam[.]com
-
-directpetsuppliesperth.com[.]au
-
-westkiss[.]com
-
-thelane[.]com
-
-As previously reported by The Hacker News, RTCGnaw (aka hybridWs) is a Magecart card skimmer that relies on blockchain smart contracts to deliver a shop-specific skimmer. The skimmer is equipped to collect the card number, expiry date, security code and every billing field, including name, address, phone, and email address. As of December 25, 2025, the skimmer code has been removed from all five Electrolux Australia stores.
-
-The captured data is exfiltrated as an image request, via a path like "/media/cache/2026-10-29/pixel.gif." Once the data is sent, the page displays an error message "The card was declined. Please try again." and displays the payment processor's real form, in this case, Stripe.
-
-"Some builds fetch the next script over WebRTC, the browser feature behind video calls," Ohey said. "The loader writes the other side's connection details itself, opens a data channel to the operator's server and runs the script that arrives in pieces. The script never appears as a file in the page's ordinary web requests."
-
-"When the channel fails or stays silent for ten seconds, one build falls back to a WebSocket whose path ends in the shop's own hostname. The open channel works in both directions, so later code can send data back through it."
-
-### [Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)
-2026-12-25 · The Hacker News
-Evidence: press · single source · full text
-
-> Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack...
-
-Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.
-
-"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall," Censys researchers Andrew Northern and Mark Ellzey said. "From December 22, 2026, the firewall served the operator's working directory, web shell payloads, and callback listeners."
-
-More than 351,000 websites are said to have been scanned in a single operation targeting the Drag and Drop Multiple File Upload for Contact Form 7 plugin for WordPress, followed by 54,029 websites for Forminator and 24,995 websites for File Manager.
-
-At a high level, the attack is designed to find WordPress sites running vulnerable plugins, exploit weaknesses in how those plugins handle file uploads, and use them to gain a foothold and deploy a web shell named Alfa Team for persistent remote access.
-
-In the final stage, details of the compromised site are sent to the operator through Telegram. According to data from Censys, the attacker managed to successfully establish a web shell on six websites associated with five organizations, including a DNA testing company, a workplace consulting firm, a science communication project, a software company (with two demo sites), and one Ukrainian site.
-
-The attacker's toolkit references 14 vulnerabilities disclosed in 2026, as well as attacks targeting plugins without assigned CVEs. Each attack sends unauthenticated requests to a public plugin endpoint. Some of the exploited plugin vulnerabilities are listed below -
-
-CVE-2026-0740 (Ninja Forms - File Uploads)
-
-CVE-2026-5718 (Drag and Drop Multiple File Upload for Contact Form 7)
-
-CVE-2026-13001 (Poodle Podcast Publisher)
-
-CVE-2026-18351 (Drag and Drop File Upload for Elementor Forms)
-
-CVE-2026-15748 (Forminator)
-
-CVE-2026-32475 (Elementor Pro)
-
-CVE-2026-81780 (Hash Form)
-
-CVE-2026-87902 (WordPress Core)
-
-CVE-2026-106125 (Sneeit Framework)
-
-No CVE (Bricksforge)
-
-No CVE (File Manager)
-
-No CVE (Locate and Filter)
-
-No CVE (Product Input Fields for WooCommerce)
-
-No CVE (WP Event Aggregator)
-
-To establish persistence, the attacker has been observed making copies of the web shell outside the directories the plugins clean so as to prevent losing access to the website. In one site, a second copy of the web shell was placed in the "/wp-content/" directory. In another, the operator took pains to re-upload the web shell after the plugin's hourly cleanup removed it.
-
-"On Contact Form 7 sites, the operator uploads an .htaccess file that turns PHP execution back on in the upload folder," Censys said.
-
-The operation surfaced after the attack surface management platform discovered 1,103 publicly accessible files belonging to the attacker, including 424 Python scripts, 50 shell scripts, 15 compiled scanners, web shell payloads, target lists, and records of successful compromises.
-
-The tooling, Censys noted, has some hallmarks of an artificial intelligence (AI)-assisted operation, with seven of the attacker's 15 compiled scanners referencing a temporary path associated with OpenCode, an open-source AI coding agent.
-
-"The scripts show rapid, repeated revision: 171 of the 474 script names end in a version number. Fifty-six scripts target one non-profit's site to test its form and firewall," the researchers added.
-
-The findings suggest that despite the extensive scanning activity, the number of documented successful compromises was relatively small, many of the targeted websites were running patched versions of the affected plugins.
-
-Exactly who is behind the campaign is not known. However, build paths name an Apple macOS workstation user "/Users/alireza/anbar/" and a server path "/root/anbar/." An archive created by the operator on December 22, 2026, records a clock offset of UTC+03:30, which overlaps with the Iran Standard Time (IRST).
-
-AI-Assisted Campaigns Galore
-
-The disclosure coincides with the discovery of an AI-augmented intrusion campaign targeting U.S. policy organizations, defense-related research institutions, and organizations involved in cross-strait affairs between July 22 and October 26, 2026.
-
-The activity, codenamed Cinnabar Starling by Acronis Threat Research Unit (TRU), is believed to be aligned with Chinese strategic intelligence interests, given the targeting patterns and Chinese-language operational tooling.
-
-"The operator's exposed staging server hosted two AI-driven penetration testing platforms: CyberStrike AI (CSAI) and Xalgorix," Acronis said. The defining aspect of the operation is the use of AI for reconnaissance, vulnerability assessment, and vulnerability-specific exploitation attempts, while maintaining operational control over target selection, task management, and review of agent output.
-
-The AI-focused tasking has been observed shifting from broad reconnaissance to targeting WordPress core and third-party plugins, primarily focusing on authentication bypass, privilege escalation, account takeover, and remote code execution.
-
-This is combined with traditional hands-on-keyboard activity, including the use of wp2shell, SQLMap, and attempted exploitation of a critical Next.js vulnerability (CVE-2026-75604) against multiple targets.
-
-"Cinnabar Starling demonstrates how threat actors can integrate publicly available AI-driven security testing platforms into their offensive operations," Acronis said.
-
-"The same server also hosted an autonomous vulnerability research pipeline powered by DeepSeek v4-flash, which processed 22 open-source products in Docker containers, analyzing real source code, and attempting to generate working exploits."
-
-In recent weeks, threat actors have also been found to use AntiFox, a fork of the ARTEX agentic offensive framework (AOF), to compromise Microsoft 365 accounts and establish persistence in Entra ID. According to Arctic Wolf, the source of the valid password remains unknown..
-
-"The threat actor conducted discovery and collection across Exchange, Planner, and SharePoint, including confirmed file downloads from SharePoint," the cybersecurity company said.
-
-Web infrastructure security company Cloudflare, in an analysis published this week, said AOFs are being used to actively target non-production environments that lack robust security controls of their production counterparts for large-scale data exfiltration.
-
-"Credentials stolen in bulk are tipping the status quo in the threat actor's favor, while AOFs effortlessly turn routine error messages into detailed attack guides," Cloudflare said. "Finally, web application attacks are shifting away from SQL injection and towards business logic flaws."
-
-AOFs not only can quickly iterate over massive credential lists, but also abuse a valid credential to gain access within seconds. In addition, attackers are using AOFs to increasingly prioritize business logic flaws, cross-site request forgery (CSRF) vulnerabilities, token validation issues, and MFA bypasses.
-
-A major advantage offered by AOFs is their ability to empower threat actors of varying technical expertise to mount attacks at a speed and scale never seen before. Unlike human threat actors, these AI-enabled attack frameworks are not constrained by skill barriers and can relentlessly pursue their objectives and adapt their approach, without fatigue or the need for a break.
-
-Scan data from Palo Alto Networks Unit 42 has flagged a 113% increase in detectable AOF platforms like ARTEX, HexStrike AI, PentAGI, CyberStrike AI, and CAIRN across the internet between October and December 2026.
-
-A tracker from 7AI has identified 208 publicly reported attacks since September 2025 where AI has done some of the major heavy lifting. As many as 36 end-to-end AI-run intrusions have been disclosed in December 2026 alone.
-
-"AOFs are not simply a replacement for conventional attack platforms like Sliver and Cobalt Strike. They mark a structural shift in the mechanics of intrusion," Unit 42 said.
-
-"Attacker velocity also demands defensive decisions before an alert ever fires. When agents can compromise a domain in under three hours, waiting for humans to decide when to escalate is no longer viable. Organizations that match automated attacks with decisive, automated defense will do more than weather today's surge."
 
 ### [Spying to Steal: The Nvidia Affair (SpyCast)](https://thecyberwire.com/podcasts/spycast/763/notes)
 2026-12-25 · CyberWire Daily
@@ -47446,7 +47628,7 @@ The Harder You Try, The Harder You Fail: The KeyTrap Denial-of-Service Algorithm
 Downgrading DNSSEC: How to Exploit Crypto Agility for Hijacking Signed Zones – USENIX Security 2023
 
 ### [Introducing Autonomous WAF: The attack is in the pattern](https://blog.cloudflare.com/autonomous-waf/)
-2026-12-22 · Cloudflare Security · Cloudflare
+2026-12-22 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > Today, we are announcing Autonomous WAF, a new capability of Cloudflare WAF that analyzes a zone's traffic over time to identify anomalies, stateful attacks, and agentic...
@@ -47788,7 +47970,7 @@ hxxps://kopiaiagent[.]com/kp/v1/provision
 hxxps://github[.]com/LINYIQ66/kopi-agent
 
 ### [Lessons from the front lines: Defending against AI-powered cyber attacks](https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/)
-2026-12-22 · Cloudflare Security · Cloudflare
+2026-12-22 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > Another critical aspect to securing infrastructure from AI threats is ensuring all production and non-production domains are protected from web application, denial-of-service...
@@ -53071,6 +53253,10 @@ Stay safe!
 
 According to CNET. Read their review →
 
+### [As financial sector maps out 2027 risks, AI hacking dominates concerns](https://news.google.com/rss/articles/CBMixwFBVV95cUxQTU81LU45UEl2S0VCU3R2TkxRLXNuM1laTVhZbXZOVzBMQ2pxVW80dlRXMTd2R1hmTjU0M1d5UUJFdWtOckthNE55dzZmaElqTFdVM0tMaVpfNzBubGRyX2Q3cG9temFaZXVLdk9uSTNLYkIzYlM2OE9QZHFkcklnY3Y3RDY0bUJ3SERoX0ZieHlYdmJ3NGFSem5IUEg4MlBjcV9TUzJQWmc4bDZ2NmdtNFl0TWdIeW91STA3U2JrMUlXaE5FcEhz0gHHAUFVX3lxTFBqbXM0cVNRcXl1bmNxbDBGeXFiUFhjUGJyaURfSzFHSzRVMHVYaEdfYnhhSk9ncDZrdFRMc3pJSl85dmd1SVY0TjYwcjFqVHVCdTNrTUVTRUpaTDlCMGZkWWxkUXY5LU1GbUtUalpxWVh0ZkF0OVNCdjc5WGJfaGdDeUdUdkItS0E5OERGdWFkUkdrUHp2a0RDMG5icWxwd0U4NkRwOENlRzJ3YndoazN6aS14eVBTa1h1M3lkVmI3TW9ZQ0VqNWM?oc=5)
+2026-12-21 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
 ### [How Cybercrime Became 2026’s Business of the Year](https://www.huntress.com/blog/how-cybercrime-became-2026-business-of-the-year)
 2026-12-21 · Huntress Blog · Huntress
 Evidence: first-party · single source · full text
@@ -53126,10 +53312,6 @@ Inside an organization, the basics still do the most work. Know what needs prote
 Cybercrime owns the 2026 Business of the Year trophy. Let's work together to keep it from earning a repeat title in 2027.
 
 Watch the full conversation between Huntress CEO Kyle Hanslovan and Wall Street Journal reporter James Rundle on how cybercrime became the 2026 Business of the Year.
-
-### [As financial sector maps out 2027 risks, AI hacking dominates concerns](https://news.google.com/rss/articles/CBMixwFBVV95cUxQTU81LU45UEl2S0VCU3R2TkxRLXNuM1laTVhZbXZOVzBMQ2pxVW80dlRXMTd2R1hmTjU0M1d5UUJFdWtOckthNE55dzZmaElqTFdVM0tMaVpfNzBubGRyX2Q3cG9temFaZXVLdk9uSTNLYkIzYlM2OE9QZHFkcklnY3Y3RDY0bUJ3SERoX0ZieHlYdmJ3NGFSem5IUEg4MlBjcV9TUzJQWmc4bDZ2NmdtNFl0TWdIeW91STA3U2JrMUlXaE5FcEhz0gHHAUFVX3lxTFBqbXM0cVNRcXl1bmNxbDBGeXFiUFhjUGJyaURfSzFHSzRVMHVYaEdfYnhhSk9ncDZrdFRMc3pJSl85dmd1SVY0TjYwcjFqVHVCdTNrTUVTRUpaTDlCMGZkWWxkUXY5LU1GbUtUalpxWVh0ZkF0OVNCdjc5WGJfaGdDeUdUdkItS0E5OERGdWFkUkdrUHp2a0RDMG5icWxwd0U4NkRwOENlRzJ3YndoazN6aS14eVBTa1h1M3lkVmI3TW9ZQ0VqNWM?oc=5)
-2026-12-21 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
 
 ### [Would You Hear About Your Supplier’s Breach from the News? Half of UK Security Leaders Say Yes](https://blog.checkpoint.com/security/would-you-hear-about-your-suppliers-breach-from-the-news-half-of-uk-security-leaders-say-yes/)
 2026-12-21 · Check Point Blog · Check Point
@@ -54939,6 +55121,10 @@ Evidence: press · single source · full text
 
 1Password is retiring Linux computers from its internal device fleet after a developer's encounter with a bogus recruiter led to the theft of customer data and the password manager's private source code. The Canadian security biz, which disclosed the breach last month, published its root cause analysis and a technical breakdown of the intrusion on Thursday, revealing a series of security shortcomings that allowed the intruder to get as far as its production environment. The trouble began when a 1Password developer was approached on LinkedIn by a bogus recruiter purporting to be hiring for a backend engineering role at a major European fintech firm. On November 14, the developer ran a malicious coding exercise supplied by the recruiter on their personal computer. The company's investigation indicates that the attacker used an existing SSH connection to move from the compromised personal computer to the developer's corporate Linux machine, which lacked the full suite of mandatory security tools. Having pinched the developer's GitHub authentication token, the intruder began downloading private source code repositories on November 17. Two days later, they got their own code running in production. While 1Password required code changes to be reviewed before they could be merged, its release process allowed code to be tagged for deployment without going through those same checks. The attacker was also able to get their hands on repository-level secrets through workflows running on unreviewed branches. The malicious code was live for 24 minutes before 1Password rolled back the affected backend service. That was enough time for the intruder to make off with customer names, email addresses, account metadata, and tokens used in some account recovery and invitation emails. 1Password still hasn't put a figure on the number of customers affected, although it confirmed the stolen records came exclusively from its US environment. Its European and Canadian environments run on separate infrastructure. The company says its investigation found no evidence that encrypted password vaults were accessed or downloaded and that none of the stolen data, including the recovery tokens, is sufficient on its own to access customer accounts. Recovery and provisioning also require a separate confirmation code sent by email, 1Password says. It has increased those codes from six numeric digits to ten alphanumeric characters. Until its corporate Linux machines are retired, 1Password says they must run the full mandatory security tooling stack to access sensitive company resources. Inbound remote connections to corporate devices, previously prohibited by company policy, are now technically blocked. 1Password has also tightened its release controls and restricted access to publishing credentials. The use of bogus job interviews to compromise developers' machines is a well-worn tactic among North Korean hackers, notably those behind the Contagious Interview campaign, although 1Password has not publicly attributed the intrusion. The password manager says its own investigation is complete, but has enlisted CrowdStrike to independently verify its findings and the effectiveness of its remediation efforts. That work is ongoing. ®
 
+### [Amid Increasing Attacks, Small Businesses Need More Government Support](https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support)
+2026-12-18 · Dark Reading
+Evidence: press · single source · no text
+
 ### [Rapid Response Rewind: 2026 Incident Recap | Huntress](https://www.huntress.com/blog/2026-rapid-response-rewind)
 2026-12-18 · Huntress Blog · Huntress
 Evidence: first-party · single source · full text
@@ -55056,10 +55242,6 @@ Identity attacks will continue to exploit legacy flows and trusted applications.
 Expect continued vulnerability research and both responsible and irresponsible disclosures.
 
 Like what you just read? Join us every month for Tradecraft Tuesday—our live webinar where we expose hacker techniques and talk nerdy with live demos. Snag your spot now!
-
-### [Amid Increasing Attacks, Small Businesses Need More Government Support](https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support)
-2026-12-18 · Dark Reading
-Evidence: press · single source · no text
 
 ### [TOAD Attacks: How Callback Phishing Weaponizes The Phone Number](https://blog.knowbe4.com/toad-attacks-callback-phishing-phone-number)
 2026-12-18 · KnowBe4 Blog
@@ -55879,11 +56061,11 @@ ebb9f634ae7fec9b4627b7d33479ea802454e661
 2026-12-18 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
-### [In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTWxuYWRUR1dvRGh5cEpWSHctNlhiODdHak5tdG5XLVBDZFBEa2Q1VWtyNGI3QVR1T05oUmstN0ZUM1puXzEzazNmWS1QYW5ldXduTkY2NGc0c0ppMDJOM0ZzaERXMm0yTFlsR2haMHRfNFREeTBLbFRQTzVzWnZZMHp6T28zdXNXS3JfTGVzcnFXWUpyd05BbV84eDJsS1p3TktUdEN3QTdua0lWV1NTQ1hFNGpQWnPSAbwBQVVfeXFMTjBBa2s0cFlwTXRWTmVSUG8tOXRTWkV1dDJMRmY4Y1hZOHdqejl4X1FaQXFCZlBjZU1FVllRTlJ2aHJPRHdRTE1VVWJITTRLRGE3MDBrUFFkNlJzVEI0YS1EWnFrWHZOalBsV3RxNFEzZ2I4enpGc3BmcDQ3VWp0cTFPWGllMktSb1gtUzZmR0pTVDRjWXhWSG91dndJUksxa2x0OHZpcU9XTGNvc1pBVW41WHBKXzlUbDJpWmw?oc=5)
+### [Deloitte reveals hackers stole payroll data of nearly 390,000 employees](https://news.google.com/rss/articles/CBMivwFBVV95cUxNYmlkXzVvRkF1TEpaQjFyYzY4U3ZXUXY4bjNFT1Z2OUE4SlBpU3V2cmFGMlVZRFQ4UUVVWE9UOVdzM3lDNEdkXzBlRkdnMTBHMzh6OGZEc3lPRldyV2Q5OEcyTVV1Nm1iYlY1R3VhM0llaXhUV3paYW1HTHBjYzdxUjB0NEZxUERSUW4tREFtYWlnenUxY1pyQ1I0WmRCSVdaVXVwUzVySHh2Sk03V0lOTzkyS0M2dkp6Z1RDa0ZWMA?oc=5)
 2026-12-18 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
-### [Deloitte reveals hackers stole payroll data of nearly 390,000 employees](https://news.google.com/rss/articles/CBMivwFBVV95cUxNYmlkXzVvRkF1TEpaQjFyYzY4U3ZXUXY4bjNFT1Z2OUE4SlBpU3V2cmFGMlVZRFQ4UUVVWE9UOVdzM3lDNEdkXzBlRkdnMTBHMzh6OGZEc3lPRldyV2Q5OEcyTVV1Nm1iYlY1R3VhM0llaXhUV3paYW1HTHBjYzdxUjB0NEZxUERSUW4tREFtYWlnenUxY1pyQ1I0WmRCSVdaVXVwUzVySHh2Sk03V0lOTzkyS0M2dkp6Z1RDa0ZWMA?oc=5)
+### [In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTWxuYWRUR1dvRGh5cEpWSHctNlhiODdHak5tdG5XLVBDZFBEa2Q1VWtyNGI3QVR1T05oUmstN0ZUM1puXzEzazNmWS1QYW5ldXduTkY2NGc0c0ppMDJOM0ZzaERXMm0yTFlsR2haMHRfNFREeTBLbFRQTzVzWnZZMHp6T28zdXNXS3JfTGVzcnFXWUpyd05BbV84eDJsS1p3TktUdEN3QTdua0lWV1NTQ1hFNGpQWnPSAbwBQVVfeXFMTjBBa2s0cFlwTXRWTmVSUG8tOXRTWkV1dDJMRmY4Y1hZOHdqejl4X1FaQXFCZlBjZU1FVllRTlJ2aHJPRHdRTE1VVWJITTRLRGE3MDBrUFFkNlJzVEI0YS1EWnFrWHZOalBsV3RxNFEzZ2I4enpGc3BmcDQ3VWp0cTFPWGllMktSb1gtUzZmR0pTVDRjWXhWSG91dndJUksxa2x0OHZpcU9XTGNvc1pBVW41WHBKXzlUbDJpWmw?oc=5)
 2026-12-18 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
@@ -57335,8 +57517,8 @@ Aikido Security advised pausing automatic Redis upgrades and staying on releases
 
 Redis was also moving signature generation into AWS Key Management Service, which it said "keeps the private signing keys out of GitHub Actions."
 
-### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blogs~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
-2026-12-17 · Fortinet Blog · Secureworks
+### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
+2026-12-17 · Fortinet Threat Research · Secureworks
 Evidence: first-party · 2 sources · full text
 
 > FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities: CVE-2018-14558: 49352 Tenda
@@ -57379,8 +57561,8 @@ Files
 
 04b30666c874f522bd1af91deef2b19a4dba7f1ed55ae1a9546b6c2f2fdac7b3 937ad04de87892a1956cee1bb22beddb810740978308f8a1b7d8e5c2f810812c 8996ab82a143d5847bc314b602fe1b43017f292ff9e547e025758f2c99eec678 2a9b7177b71e68e0e37ab4b981844744e468a06c83e0112139207e112a89ef58 aef6249d5e30a2ecbac3ae595ad44f405d3ecafbbd2dd8683a5cbe69efc23fdd
 
-### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
-2026-12-17 · Fortinet Threat Research · Secureworks
+### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blogs~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
+2026-12-17 · Fortinet Blog · Secureworks
 Evidence: first-party · 2 sources · full text
 
 > FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities: CVE-2018-14558: 49352 Tenda
@@ -59689,8 +59871,36 @@ StepSecurity's broader advice was to "treat logs of public repositories as publi
 2026-12-16 · Proofpoint Blog · Proofpoint
 Evidence: first-party · 2 sources · no text
 
+### [LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI](https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/)
+2026-12-16 · SentinelLabs · SentinelOne
+Evidence: first-party · single source · full text
+
+> Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach...
+
+In this LABScon 26 presentation, Dreadnode's Martin Wendiggensen asks what the AI threat to defenders realistically looks like. Lab announcements and benchmarks, he argues, measure what a model could do at its best, and treating that potential as the expected threat skews defenders' threat models.
+
+A threat actor running campaigns for volume has reasons to avoid frontier models altogether, since lab guardrails degrade the output and lab threat intelligence teams are watching. The more economical choice is the least capable open-weights model that still gets the job done.
+
+Using speed, scale and proliferation as his lens, Martin and his Dreadnode colleagues used leading open-weights models, including DeepSeek and Kimi, to drive agentic attackers against a simulated Windows enterprise network. He looks at which of the environment's vulnerabilities the models exploit and what their activity looks like from the defender's side.
+
+Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach costs in preparation and expertise.
+
+The talk closes on defence as Martin describes pitting attacking and defending models against each other in the same environment. With the ground truth from each side used to score the other, the simulation offers a way to produce hard-to-come-by blue team training data. Dreadnode has open-sourced the environment as DreadGOAD, a fork of the Game of Active Directory (GOAD) lab, alongside the Ares agent platform.
+
+This talk speaks to red and blue teamers, defenders preparing for AI-driven intrusions, and researchers tracking the proliferation of AI offensive capability. Interested viewers will come away with a clearer picture of what open-weights attackers do on an enterprise network, and the tools to test that against their own.
+
+About the Author
+
+Martin Wendiggensen is an AI Research Scientist at Dreadnode and PhD candidate at Johns Hopkins AIST. His research focuses on how AI is shifting the Cybersecurity Offensive-Defensive Balance. He has conducted research at NATO as well as the University of Mannheim and specialized in leveraging High Performance Computing for applied research on AI capabilities at Hopkins. Currently, he is a visiting researcher at ETH Zurich and writes a twice-monthly column explaining the technology of AI to a general audience for one of Europe’s largest newspapers.
+
+About LABScon
+
+This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
+
+Keep up with all the latest on LABScon here.
+
 ### [You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers](https://blog.cloudflare.com/oidc-workers-bindings/)
-2026-12-16 · Cloudflare Security · Cloudflare
+2026-12-16 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > If either token leaks, an attacker may be able to use it before it expires
@@ -59850,34 +60060,6 @@ Get started
 The federated_credentials and oidc_tokens bindings are in open beta. The Cloudflare developer docs include step-by-step guides for configuring each provider — AWS IAM, Google Cloud, Anthropic, and OpenAI — with trust policy examples and SDK setup. Start with the federated credentials documentation to begin connecting to external services without static credentials.
 
 We’d love to hear which providers you want us to add built-in support for next. Tell us on X, and follow @cloudflaredev. We want to do everything possible to let developers building on Cloudflare replace the need for static API keys.
-
-### [LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI](https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/)
-2026-12-16 · SentinelLabs · SentinelOne
-Evidence: first-party · single source · full text
-
-> Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach...
-
-In this LABScon 26 presentation, Dreadnode's Martin Wendiggensen asks what the AI threat to defenders realistically looks like. Lab announcements and benchmarks, he argues, measure what a model could do at its best, and treating that potential as the expected threat skews defenders' threat models.
-
-A threat actor running campaigns for volume has reasons to avoid frontier models altogether, since lab guardrails degrade the output and lab threat intelligence teams are watching. The more economical choice is the least capable open-weights model that still gets the job done.
-
-Using speed, scale and proliferation as his lens, Martin and his Dreadnode colleagues used leading open-weights models, including DeepSeek and Kimi, to drive agentic attackers against a simulated Windows enterprise network. He looks at which of the environment's vulnerabilities the models exploit and what their activity looks like from the defender's side.
-
-Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach costs in preparation and expertise.
-
-The talk closes on defence as Martin describes pitting attacking and defending models against each other in the same environment. With the ground truth from each side used to score the other, the simulation offers a way to produce hard-to-come-by blue team training data. Dreadnode has open-sourced the environment as DreadGOAD, a fork of the Game of Active Directory (GOAD) lab, alongside the Ares agent platform.
-
-This talk speaks to red and blue teamers, defenders preparing for AI-driven intrusions, and researchers tracking the proliferation of AI offensive capability. Interested viewers will come away with a clearer picture of what open-weights attackers do on an enterprise network, and the tools to test that against their own.
-
-About the Author
-
-Martin Wendiggensen is an AI Research Scientist at Dreadnode and PhD candidate at Johns Hopkins AIST. His research focuses on how AI is shifting the Cybersecurity Offensive-Defensive Balance. He has conducted research at NATO as well as the University of Mannheim and specialized in leveraging High Performance Computing for applied research on AI capabilities at Hopkins. Currently, he is a visiting researcher at ETH Zurich and writes a twice-monthly column explaining the technology of AI to a general audience for one of Europe’s largest newspapers.
-
-About LABScon
-
-This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
-
-Keep up with all the latest on LABScon here.
 
 ### [UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas](https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/)
 2026-12-16 · Infosecurity Magazine
@@ -60333,6 +60515,10 @@ F874AA1036DFE0CF6D9968E11943B012 https[:]//eozlys11waso3oz.m.pipedream.net 07B9E
 
 ### [Booz Allen warns widening gap between autonomous AI cyberattacks and enterprise defense readiness](https://news.google.com/rss/articles/CBMiygFBVV95cUxQbks4TktxVU54ZXQyM2daQlBtZC1KQldrZkJDY1Bhc25RZ3NnYmZ3MWVTVzU5bjFtMVFic3h6NTdaRmlxMTlFRmdBcWJLVXF1c1FzcFFLVGo1cWVkbmZuR01oNzc3WjlYVzA3S1VvU05RZTBOSWZYaUMwQ1pDM192Y0pRSzJsclRnbGswOU1LWmVBcXBqR2ZlVFlyZWxybjlMWkNTaTdxMGNVaHpzZ2RmV0ZsVU1wMkFJeHpYQU9DXzdKWnJzc1EzWktR?oc=5)
 2026-12-16 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
+### [PRIVACY ALERT: Deloitte LLP Under Investigation for Data Breach of Employee Records](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYUFoVDhrQW1IOEltZTNyQ29HaWJ1TUQ4ZTBuaFlLRTU1WV9GQ0Y2LTBxM0F3U0taYnpaa01Tb3RCOWplYy1tTFhsZnVRTG9FMlNCOVVJSkFkbW1mWkdIeUxHYjFiaGJPcDJnRldDMW5RZGNxV3pKcVFySjlIUm1ZQmtlWHBzZU1s?oc=5)
+2026-12-16 · Google News: Deloitte · Microsoft Security
 Evidence: aggregator · aggregator only · no text
 
 ### [Closing the Deal: How Threat Actors Are Targeting the Real Estate and Rental and Leasing Sector](https://cofense.com/blog/closing-the-deal-how-threat-actors-are-targeting-the-real-estate-and-rental-and-leasing-sector)
@@ -65219,12 +65405,16 @@ Our Security team has reviewed HashiCorp’s security bulletin (HCSEC-2026-64) a
 
 Okta and Auth0 production platforms and services do not rely on the affected HCP Terraform environment. HashiCorp has independently confirmed this assessment. We will continue to monitor HashiCorp’s ongoing investigation and provide updates if new material information is disclosed.
 
+### [Cybersecurity gaps expose weak links across India's automotive supply chain](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMVExMkNHSlNaZmdFeFBzMWRmRHhQZ3hVRzd0M2NBVWZQWThtZUt4U0pYUS1kOS1LRGdCZS1fNl9DTmg2R096eEQtLWlCVXBVVmUzUzJpdk8zVkVfSldlU003QnR3T2dldzVDRTA1RjljUHRDb1ljb3QwVkVua2hWNmJaYWNUTGJTajhTVm9ZRGhHcWdOU2tmR1R4bnlncHVzaURGNG9qbGNkamJrXzJTTjN0bUNNUmJiRzhPeG5MZmdCb0V1cTYyWDVXb0hZVGYxcXJDd3YyZURQQk9kQUFUMtIB5gFBVV95cUxQR1dWMV9rOXR4RWcwOWRJR18zUENEd0dibjFxQjFzR280bllvSzZ5TGRXVDVfaGtzTlVFMV9tdlZZVUpEVVl3QzhNTGVYaklHNnVqX09RVS1ld0lnZEtmbTVZVF9vQk1WYjgzamRfMDlDU3A0dV9VbFNudnRtSnh1dDFIR28wQy1pc3hMWm04YUNkblFMaHA0S0p3elpLNXlsSktTekc0Z3NwM2FiU3V2dXRDRXFKZnlCX3FQejNzVFFKcXU3dzBRR1MtVklTaFJfSDN2bWFHaTlSeVc1akRhbHNvVTVDUQ?oc=5)
+2026-12-13 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
 ### [Maryland cyber emergency as attacks on state systems spread, Deloitte reveals payroll breach](https://news.google.com/rss/articles/CBMi9AFBVV95cUxONGhSSzZEd0tTaF9TX2NtRVM5RDk3NzZ3NVRGNER0b2d5VkhKcXU3Z2prNjI5QzJMMmxuQ3kzRmJSc3NnOGJURnJKN3FucHRQYWVIbU9DMkc0MXA0LTJEYk14bllSaWpWWVZfSzE3OG5LeGNjNFJheElKUnJHTi1Gbm40d1R0VGZCRVpDVm52QkdhbGt1WXFmTGVDZXlMdWNpcEFqM0lCOHE0YkQxeVREU2NRZGpVQnVEcUp1bC1OaVZ0emVnZ2hiQ3ExcWZoenFnMi1VUEU1RWJLZXU4UW9CbHgxSGNheEFINWdDc3FpY0FVbV9O?oc=5)
 2026-12-13 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
 ### [Deloitte Discloses Cyberattack on US Employee Payroll Records](https://news.google.com/rss/articles/CBMiekFVX3lxTE13cThvMFJubUl2dlN4MDg4bnV2NkZTczFYNElQajNpZVpwbGNQUFpIZFN3YmZTVHl6RU9MZEs2NWFUNEpkM2hlblNibFR5V2xFR3F5UHJXWFFTM05zcnliQkxoNHBXdzFQRy1BR2thQWo0aE1FQTVqS3F3?oc=5)
-2026-12-12 · Google News: KPMG · Deloitte
+2026-12-12 · Google News: PwC · Deloitte
 Evidence: aggregator · aggregator only · no text
 
 ### [Deloitte Says US Employee Payroll Data Affected By Cybersecurity Incident](https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWRSNGd5V3hJMGJsNHBoVmthallYWnhsS1J4NHVjZThvZzVmREtIb0h2cFZaRTA2VnpfbFlWaFE3bVZnbzhPRTlGSURrZVlDWjZKakpfTkhNbS1oSm9ZdmJBZnpDdEFnTUpZRTNRd2VpVUFnLTByMUtDTXN0Q0VSdXljalNETllGemQwVWVSQk5TSzdUYmZNazRDZlRnNjl4T0ROVW43VjlKc3lEZUxZdnlzUlLSAbwBQVVfeXFMTmVmZXQxSUZXTmJzYkI4amgwell6Nnota3FSd0pwTnQycU8zeVBsMUN4Z3prMU9xaUYtZzRpbVoyQjJTbDBULXN6Y0xYTGxvUGhwUVZhLWhkVVpYcWVYZUxzZVJLSzhKcmc0eUx5OU5FUGU5Q0VweTVNV1U1U25DRS1BS0cwQXVmRFYzMkhYbHV4dWdhNXluWFlFTzBJQlBmbHczN0hwNzlfYmFyNmdoZkxQZ2g2MllEQ0IxbFc?oc=5)
@@ -65859,6 +66049,10 @@ Existing LLM-based higher-order detection rules offer another way to correlate a
 
 The detection rule is available in the Elastic detection rules repository, Multiple Elastic Defend Alerts from an Agentic Attack and the response workflow Isolate Host on Agentic Attack Alerts is in the Elastic workflows repository.
 
+### [Texas unemployment portal still down; experts discuss potential AI-assisted attacks](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOHJ3eGNuQTc2alNFVWVHYjN1SDVDV1FZSGpSYWdRNVN6N1JHUXBKM2I0V1BONFc4OHFjQ2JCOHhVRXlxTUlaWHlTS3pkcy14MnRoLTk5aWFYSmpnb1ROWDNSWFY1eVZ2aEFpVUhGX3JJVHZMZFNBVlR2TnBwNlBoa0VFcVhIT2pLZlVNZWM0b2VZSVdSbnhQN2dVMXNmcWYydFhpSjAyUElENzN3ejlaWHdjejIyZmR5YjZ3?oc=5)
+2026-12-11 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
 ### [Texas unemployment portal still down; experts discuss potential AI-assisted attacks](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzdxZW1fcmJwLW5Cdy1GVW1TSkx4ZWRlZTllbUllUWFrdmVtZENfS3Q5TU1fR3cxSkFCZlV2X2Y4NDY3TXF4ekFzYUkwUVBxSnFnR0ZYN2dhZjd2amp3NDNMQi02MW5sSWNaNG5JdnJPeElsTGFxQ2dtR05RRXBuWnZYM19VcVZ0ajFYVDdGVUZzSnVINkNiREY3T3NTT3haN2s3cks3Mm4yUzFsejM3aXhqckNhdw?oc=5)
 2026-12-11 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
@@ -65871,7 +66065,7 @@ Evidence: aggregator · single source · no text
 2026-12-11 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
-### [Deloitte says US employee payroll data affected by cybersecurity incident By Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUXlzQ2d1RmRodENKVEx1ZXJ5UV9ma3YybDhCTlVGVG9WYkh2RTBuRWk2MnREbTNvelVEYTg4WExQQTRsNVh4d1BFYW91UDFyci10UW12S3NKZ3FMaURwbmI1SEFydm5mSEpsRlJMcXdtUFJqY09HYlhOMUdZN0VCQ1JNem5nVDRmbElyQzN6Vjk3TVFEMlpTa21WNTRrS0NDU1J6Y0pYYWlZeTNyZC01MlhabF83NXZMbk96NDZGbkNldm5CYW1ib0N3?oc=5)
+### [Deloitte says US employee payroll data affected by cybersecurity incident](https://news.google.com/rss/articles/CBMixAFBVV95cUxPYUxxZmlPcUJvQzNqVHQ2cnZ3TTI4Wktqd1B3Skt3S09pY09fTURzUllERXEzQldYRUdMX0QtVG85d3pWQW5uYVVNNU55OGNFOTVvakRQWjIwd1pEQmNMcUdCbzgwR3hGdHZLX0pZVU9KeFh6TjRZTUlQaUlmQ3A0VTR6bjRCY2pTS3F5ZFhUZzdyVFYwVnpoU0MtTEpEOEhXOWhzblFpMmlKWTdFTzJ3NEh1bUJZVjFiXzBLZ2g4V1ZBQ2dQ?oc=5)
 2026-12-11 · Google News: Deloitte · Deloitte
 Evidence: aggregator · single source · no text
 
@@ -66103,6 +66297,64 @@ To explore all 10 failure modes and the GSF-Risk Framework, read the full Zero T
 
 The post Zero Trust Is Not Enough for AI Security: How Agents Fail Together appeared first on Check Point Research.
 
+### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
+2026-12-10 · Fortinet Threat Research · Fortinet
+Evidence: first-party · 3 sources · full text
+
+> ” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware
+
+Conclusion
+
+In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
+
+Nvalt delivered a compiled Python shellcode loader that ran a Donut shellcode loader, which in turn loaded PureHVNC into memory. PureHVNC stores its plugins—including a remote desktop plugin and a system and connection management plugin—in the registry. During this process, Nvalt and PureHVNC leave distinct artifacts on the infected host, including registry keys and a log file, that serve as key detection indicators.
+
+Fortinet Protections
+
+The malware described in this report is detected and blocked by FortiGuard Antivirus as:
+
+MSIL/Agent.XHX!tr W64/Agent.4BDF!tr PDF/Phishing.69AD!tr
+
+FortiGate, FortiMail, FortiClient, and FortiEDR support the FortiGuard AntiVirus service. The FortiGuard AntiVirus engine is part of each of these solutions. Customers using these products with FortiGuard Antivirus enabled and current signatures receive protection against the malware samples identified in this report.
+
+FortiMail flags the phishing email as “virus detected.” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware.
+
+FortiMail recognizes the phishing email as “virus detected.” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help detect advanced email threats, including phishing attempts.
+
+The FortiGuard CDR (Content Disarm and Reconstruction) service, which runs on both FortiGate and FortiMail, can remove hyperlinks and other active content from PDF attachments.
+
+We also recommend Fortinet’s free cybersecurity training to help users recognize phishing attempts and other common threats.
+
+FortiGuard IP Reputation and Anti-Botnet Security Service proactively blocks these attacks by aggregating malicious source IP data from the Fortinet distributed network of threat sensors, CERTs, MITRE, cooperative competitors, and other global sources that collaborate to provide up-to-date threat intelligence about hostile sources.
+
+If you believe this or any other cybersecurity threat has impacted your organization, please contact our Global FortiGuard Incident Response Team.
+
+IOCs
+
+Domain
+
+viewinvoicepdf[.]com mailgoogle[.]app mailgoogle[.]net michaelstudiolab[.]com travelbuildmarketing[.]com xmetaads-viewinvoicepdfcom[.]vercel.app www[.]drivewindows[.]com xmetavn[.]b-cdn[.]net api[.]nvalt-manager[.]com
+
+IP
+
+103[.]183[.]115[.]177
+
+Email
+
+039d3936a82e67488ae8bcf0592a43739964b24f8fbd92c08bf022b879e54327 a3eafc9d781f3e8c9aa200d832a829a31f265f9aad852cfb683d0023d40cfb11 e5d4e314f89c13b58851c303c329a921792d534e480c3b708dd9c438d4f74c8b 2fe824ab076a3ec4a6678f7d08404f6769ccd92dde869bd2df79c486fc8e03ea
+
+PDF
+
+6aa9c8dc48def7d465e47edabc2214da31d466409e0598328c3eb435047b3412 af34cf2c6c810e03d42acbdaad772276bca3c63e1bb73028f70413638aa56279 3f5e9e12b33a38d97ed630720c1b121e7fd1b3f46a7bf83784bb0792bb2885d4 2a4922e6c92700d6e269706010be5008ce6ccf0fefeec11b8d76cbdcb4cb2303 a2f466c64760b8ff7a13f37cb06ae3ad47c707ae86a865440458e9dc67fa9116 f50795b7a7c5c139dfd70353666b57195fdc5a35ebc8ce7accb98df70747b844
+
+EXE
+
+281ac51ba67844adaa1288c0691879c291155ff85e3180c10e54d3334bc28a68
+
+DLL
+
+e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b
+
 ### [Deepfake Awareness Training | Managed SAT Episode Generator for Employees](https://www.huntress.com/blog/deepfake-awareness-training-episode-generator)
 2026-12-10 · Huntress Blog · Huntress
 Evidence: first-party · single source · full text
@@ -66330,64 +66582,6 @@ Conclusion
 With the recent release of GTA VI (coupled with a real leak and subsequent community projects), these types of malicious fakes are even more convincing. At the same time, the volume of repositories and what we assess as AI-generated lure content suggest generative AI may be helping threat actors make these offers easier to produce at scale. We expect this to continue until an official PC release and probably beyond, as mods, trainers, and DLC give threat actors new targets to imitate.
 
 The malware will keep changing. The three cases we highlighted didn’t share any code or infrastructure, and new repos pop up as quickly as the old ones get pulled. What doesn't change is what the attackers want victims to do: grab something from an unofficial source, click through the prompt, ignore the warning. Saying no to that is still the best defense we've got.
-
-### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
-2026-12-10 · Fortinet Threat Research · Fortinet
-Evidence: first-party · 3 sources · full text
-
-> ” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware
-
-Conclusion
-
-In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
-
-Nvalt delivered a compiled Python shellcode loader that ran a Donut shellcode loader, which in turn loaded PureHVNC into memory. PureHVNC stores its plugins—including a remote desktop plugin and a system and connection management plugin—in the registry. During this process, Nvalt and PureHVNC leave distinct artifacts on the infected host, including registry keys and a log file, that serve as key detection indicators.
-
-Fortinet Protections
-
-The malware described in this report is detected and blocked by FortiGuard Antivirus as:
-
-MSIL/Agent.XHX!tr W64/Agent.4BDF!tr PDF/Phishing.69AD!tr
-
-FortiGate, FortiMail, FortiClient, and FortiEDR support the FortiGuard AntiVirus service. The FortiGuard AntiVirus engine is part of each of these solutions. Customers using these products with FortiGuard Antivirus enabled and current signatures receive protection against the malware samples identified in this report.
-
-FortiMail flags the phishing email as “virus detected.” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware.
-
-FortiMail recognizes the phishing email as “virus detected.” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help detect advanced email threats, including phishing attempts.
-
-The FortiGuard CDR (Content Disarm and Reconstruction) service, which runs on both FortiGate and FortiMail, can remove hyperlinks and other active content from PDF attachments.
-
-We also recommend Fortinet’s free cybersecurity training to help users recognize phishing attempts and other common threats.
-
-FortiGuard IP Reputation and Anti-Botnet Security Service proactively blocks these attacks by aggregating malicious source IP data from the Fortinet distributed network of threat sensors, CERTs, MITRE, cooperative competitors, and other global sources that collaborate to provide up-to-date threat intelligence about hostile sources.
-
-If you believe this or any other cybersecurity threat has impacted your organization, please contact our Global FortiGuard Incident Response Team.
-
-IOCs
-
-Domain
-
-viewinvoicepdf[.]com mailgoogle[.]app mailgoogle[.]net michaelstudiolab[.]com travelbuildmarketing[.]com xmetaads-viewinvoicepdfcom[.]vercel.app www[.]drivewindows[.]com xmetavn[.]b-cdn[.]net api[.]nvalt-manager[.]com
-
-IP
-
-103[.]183[.]115[.]177
-
-Email
-
-039d3936a82e67488ae8bcf0592a43739964b24f8fbd92c08bf022b879e54327 a3eafc9d781f3e8c9aa200d832a829a31f265f9aad852cfb683d0023d40cfb11 e5d4e314f89c13b58851c303c329a921792d534e480c3b708dd9c438d4f74c8b 2fe824ab076a3ec4a6678f7d08404f6769ccd92dde869bd2df79c486fc8e03ea
-
-PDF
-
-6aa9c8dc48def7d465e47edabc2214da31d466409e0598328c3eb435047b3412 af34cf2c6c810e03d42acbdaad772276bca3c63e1bb73028f70413638aa56279 3f5e9e12b33a38d97ed630720c1b121e7fd1b3f46a7bf83784bb0792bb2885d4 2a4922e6c92700d6e269706010be5008ce6ccf0fefeec11b8d76cbdcb4cb2303 a2f466c64760b8ff7a13f37cb06ae3ad47c707ae86a865440458e9dc67fa9116 f50795b7a7c5c139dfd70353666b57195fdc5a35ebc8ce7accb98df70747b844
-
-EXE
-
-281ac51ba67844adaa1288c0691879c291155ff85e3180c10e54d3334bc28a68
-
-DLL
-
-e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b
 
 ### [Data Breaches Drive Price Hikes at 44% of Small Businesses](https://www.infosecurity-magazine.com/news/twofifths-smbs-pass-breach-costs/)
 2026-12-10 · Infosecurity Magazine
@@ -67374,6 +67568,10 @@ rule G_Hunting_Framework_COLDSTART_1 { meta: author = "Google Threat Intelligenc
 COLDSTART Stage 2 (COLDSTART.MODULE)
 
 rule G_Backdoor_COLDSTART_MODULE_OPAL_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {6f??00000a7e??00000406146f??00000a178d??0000011a6f??00000a} $p00_1 = {7e??00000406146f??00000a178d??0000011a6f??00000a0b} condition: all of them } rule G_Backdoor_COLDSTART_OPAL_2 { meta: author = "Google Threat Intelligence Group" strings: $s_filename = "eprovider.font.dll" ascii wide fullword $s_provider = "wmiv2provider" ascii wide fullword $s_cache = "HttpRuntime" ascii wide fullword $s_getcache = "get_Cache" ascii wide fullword $s_invokemember = "InvokeMember" ascii wide fullword $s_webcaching = "System.Web.Caching" ascii wide fullword condition: (uint16(0) == 0x5A4D and uint32(uint32(0x3C)) == 0x00004550) and filesize == 4608 and all of ($s_*) } rule G_Backdoor_COLDSTART_OPAL_3 { meta: author = "Google Threat Intelligence Group" strings: $c_thread_start = { FE 06 ?? ?? ?? 06 [0-10] 73 ?? ?? ?? 0A [0-10] 73 ?? ?? ?? 0A [0-60] 6F ?? ?? ?? 0A } $s1 = "cache not found" wide $s2 = "type not found" wide $s3 = "Assembly" wide ascii $o1 = "networkbridgenetsh" ascii $o2 = "wmiv2provider" ascii $o3 = "DittanderOvergrow" ascii $o4 = "ProngbuckMooncalves" ascii $o5 = "ElectrogenesisEyewear" ascii $o6 = "HandbrakeUnepilogued" ascii $k1 = "gnFK3s" wide $k2 = "kRtQe" wide $k3 = "Y5p" wide condition: uint16(0) == 0x5A4D and filesize < 25KB and (any of ($c_*)) and (3 of ($s*)) and (3 of ($o*)) and (any of ($k*)) } rule G_Datamine_COLDSTART_MODULE_COBBLE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {1f0a28??00002b2d??11151f0d28??00002b2c??11151f22} $p00_1 = {28??00002b2d??11151f0d28??00002b2c??11151f2228??00002b} condition: all of them } rule G_DropperMemonly_COLDSTART_MODULE_LIMESTONE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {2c??28??00000a09086f??00000a147e??00000a23000000000000004028??00000a} $p00_1 = {6f??00000a2b??28??00000a09086f??00000a147e??00000a230000000000000040} condition: all of them } rule G_Dropper_COLDSTART_MODULE_OBSIDIAN_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {6f??00000a189a6f??00000a74??00000113050972??0000702000010000} $p00_1 = {8d??0000016f??00000a189a6f??00000a74??00000113050972??000070} condition: all of them } rule G_Launcher_COLDSTART_MODULE_FREEZETHAW_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {06189a6f??00000a06199a202801000014} $p00_1 = {199a20280100001414178d??0000016f??00000aa5??000001} condition: all of them } rule G_Recon_COLDSTART_MODULE_ALABASTER_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {000772??0300701f246f??00000a120b28??00000a6f??00000a130f} $p00_1 = {110a6f??00000aa5??000001130b08120b28??00000aa5??000001130c} condition: all of them } rule G_Launcher_COLDSTART_MODULE_FREEZETHAW_2 { meta: author = "Google Threat Intelligence Group" strings: $c_dispatcher = { 02 17 8D 03 00 00 01 6F ?? ?? ?? 0A 0A 06 1A 9A 72 ?? ?? ?? 70 28 ?? ?? ?? 0A 2C } $c_unload = { 28 ?? ?? ?? 0A 28 ?? ?? ?? 0A 72 ?? ?? ?? 70 2A } $s_namespace = "WebApi.networkhelper.cemanager" wide ascii $s_fail_marker = "FBycPU" wide ascii $s_unload_marker = "I50c23d" wide ascii condition: (uint16(0) == 0x5A4D and uint32(uint32(0x3C)) == 0x00004550) // PE Header Check and filesize < 50KB and $c_dispatcher and $c_unload and all of ($s_*) } rule G_Recon_COLDSTART_MODULE_BLACKICE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {120128??00000a72??00007028??00000a6f??00000a2628??00000a1e33} $p00_1 = {72??00007028??00000a6f??00000a2628??00000a1e33??0672??000070} condition: all of them } rule G_Recon_COLDSTART_MODULE_CHILL_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {13111e28??00000a131211051f1111121e1208} $p00_1 = {131120e803000028??00000a131320e8030000131411051f191113} condition: all of them } rule G_Recon_COLDSTART_MODULE_GARNET_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {1305200002000073??00000a130612041105200002000011062000020000} $p00_1 = {73??00000a1305200002000073??00000a13061204110520000200001106} condition: all of them } rule G_Recon_COLDSTART_MODULE_ICEDCOFFEE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {a5??000002130a1208120828??00000a11076a5828??00000a} $p00_1 = {a5??000002130b1208120828??00000a11076a5828??00000a} condition: all of them } rule G_Recon_COLDSTART_MODULE_JADE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {110920c80000006f??00000a110972??0300706f??00000a11091f0f6f??00000a} $p00_1 = {20c80000006f??00000a110972??0300706f??00000a11091f0f6f??00000a1109} condition: all of them } rule G_Recon_COLDSTART_MODULE_MARBLE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {120afe15??000002120a1f0e7d??000004120a7c??000004fe15??000002110a} $p00_1 = {fe15??000002120a1f0e7d??000004120a7c??000004fe15??000002110a8c??000002} $p01_0 = {1f157d??000004120d068e697d??000004120dd0??000002} $p01_1 = {d17d??000004120811097d??000004071208120228??000006} condition: $p00_0 and $p00_1 or $p01_0 and $p01_1 } rule G_Recon_COLDSTART_MODULE_PEBBLE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {262572??000070067b??000004766c28??00000628??00000a} $p00_1 = {6c28??00000628??00000a6f??00000a262572??00007012007c??000004} condition: all of them } rule G_Recon_COLDSTART_MODULE_SNOWDRIFT_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {130a38??000000120b110828??00000a110bd0??00000228??00000a28??00000a} $p00_1 = {28??00000aa5??000002130c120b28??00000a1308110811096a} condition: all of them } rule G_Recon_COLDSTART_MODULE_TOEPICK_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {1b9a1f286f??00000a130620000001008d??00000113071c} $p00_1 = {9a1f286f??00000a130620000001008d??00000113071c8d??000001} condition: all of them } rule G_Recon_COLDSTART_MODULE_TOPAZ_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {2b??7e??0000041b33??11046f??00000a0428??00000609} $p00_1 = {80??00000406199a28??00000a80??0000047e??0000041a33} condition: all of them } rule G_Recon_COLDSTART_MODULE_TUNDRA_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {0d38??0000001107099a1308061f0a8d??000001} $p00_1 = {38??0000001107099a1308061f0a8d??00000125} condition: all of them } rule G_Tunneler_COLDSTART_MODULE_SOLSTICE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {0659200000040028??00000a2b??20000004008d??000001130428??00000a} $p00_1 = {130cde??0439??feffff06043f??feffffde??09} condition: all of
+
+### [Companies urged to curb personal data collection and retention as cyberattacks rise](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZEFKdTJWaU5RRDRFcXVIcUp0LS1xOGUtTUh1NHlMNnZpT01GT0pMb19xWXZqTUM4U2kwTEVTVnRzSjJGUTZnT1VEMXdFRksyN0hCdTdLTl9xZlNqdUNYZmRZY2swYmRBdG45Qy1BMGVTc0JCNTBHZndmbTV0eDVpcE15STNvOGpsTzBz?oc=5)
+2026-12-10 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
 
 ### [New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
 2026-12-10 · CrowdStrike Blog · CrowdStrike
@@ -74327,6 +74525,10 @@ Attackers have automated the attack. It is time to automate the defense.
 
 See how Vectra AI detects agentic frameworks across network, identity and cloud: Request a demo.
 
+### [Hackers have a new AI tool called ARTEX that turns one person into an army of hackers. It's causing global chaos.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOG10c19VX3h2MVg0TnAwRk9ZMk1jenVVcDZta3NpYlM3OWsyVXBfVi1rT2RNc0ViWGNXUnQ2MDdBQXJfbWc1NFBSdU5MbzF6a1IwWEhhaFM3WFdUamRpV2ZpZXhoWXBJVFFkUnVHdmJCbnowLUhtc0JrNTJBSnRYTWY4VkNtNG1nZDhkNnlXUDc4WFlidDhBQVhsUldtTGpBRlR1MTZ0eVFzeTJDRHQteWNXWmxCckZUMFVF?oc=5)
+2026-12-03 · Google News: Optiv · Optiv
+Evidence: aggregator · aggregator only · no text
+
 ### [The Risk of Consumer-to-Corporate Re-Sent Emails](https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/)
 2026-12-03 · Palo Alto Unit 42 · Palo Alto Networks
 Evidence: first-party · single source · full text
@@ -75545,716 +75747,6 @@ Proxy: External Proxy (T1090.002)
 
 The attacker routed device-code authentication traffic through residential and callback proxy networks limiting each US and UK broadband exit IP to at most two victims.
 
-### [UK Plans Ransomware Payment Ban and Mandatory Reporting For Firms](https://www.infosecurity-magazine.com/news/uk-ransomware-payment-ban-1/)
-2026-12-03 · Infosecurity Magazine
-Evidence: press · single source · full text
-
-> The UK government has set out plans to bar public sector bodies and critical national infrastructure (CNI) providers from paying ransomware gangs, and to make larger businesses...
-
-The UK government has set out plans to bar public sector bodies and critical national infrastructure (CNI) providers from paying ransomware gangs, and to make larger businesses report attacks.
-
-The Cabinet Office announced the measures in a December 3 statement, saying security minister Dan Jarvis would present them in the National Cyber Action Plan later this month. Hospitals, schools and councils will be covered, as will CNI providers such as power stations and transport hubs.
-
-The government said the combination would make the UK the world's toughest place for ransomware gangs to operate.
-
-Read more on ransomware: Over 300 UK Firms Hit by Ransomware in a Year
-
-Ransomware Payment Ban Aims to Cut Profits
-
-The ransomware payment ban is designed to undermine the business model behind the crime, officials said, making critical sectors less attractive to criminals who could no longer expect a payout.
-
-"Ransomware attacks are a direct threat to our national security," Jarvis said.
-
-The plans followed a consultation launched in January 2025. In July that year, the government confirmed it would pursue a targeted ban for public bodies and CNI after nearly three quarters of respondents backed it. The measures would now go into the National Security Bill, announced in the King's Speech, though no timetable was given and the release did not say how the ban would be enforced.
-
-The announcement followed the Department for Work and Pensions' disclosure of a cyber incident days earlier, which the government said was not thought to involve ransomware.
-
-Read now: Challenges Facing the UK Government’s Proposed Ransomware Ban
-
-Medium and Large Firms Face Reporting Duty
-
-Jarvis is also expected to bring in mandatory reporting for medium-sized and large businesses, so that every ransomware case is recorded by the government. Officials said significant numbers of attacks might currently go unreported, lowering the chances of catching those responsible. Other firms would be asked to report on a voluntary basis.
-
-Some £90m ($116.8m) would help small and medium-sized firms use National Cyber Security Centre (NCSC) services, while businesses reporting an attack to law enforcement could get help from dedicated cyber officers.
-
-The announcement did not mention the requirement, proposed in July 2025, for businesses outside the ban to notify the government before paying a ransom.
-
-James Neilson, SVP of global sales at OPSWAT, said in comments shared with Infosecurity that many public bodies already had policies against paying and that gangs were likely to turn to organizations the ban did not cover.
-
-"The ban risks either criminalizing victims, who are often desperate when they pay, or leaving those who comply facing long-term disruption at significant cost," he added.
-
-### [Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain](https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/)
-2026-12-03 · Talos Intelligence · Cisco Security
-Evidence: first-party · single source · full text
-
-> Given the large volume of files and exploit code, this blog focuses only on the highest-confidence, highest-value attack chains and their most significant findings
-
-Cisco Talos analyzed 6,360 files from an exposed UAT-10147 server. The files included target lists, exploit scripts, password dictionaries, execution logs, and web shells.
-
-The data included target lists and scanning activity associated with more than 650,000 internet-facing systems worldwide, with much of the activity focused on the Asia-Pacific region. The logs documented extensive scanning, but evidence of successful compromise and persistence was more limited.
-
-Talos reconstructed an operation against a Vietnamese government server, tracing the actor’s reconnaissance, credential attacks, and attempts to exploit web applications and ArcGIS services.
-
-We used scripts to organize about 15GB of data, then used a forensic workflow in combination with large language models (LLMs) to help correlate the results and allow researchers to check the findings against the original files and logs.
-
-We also present a real-world case showing the limits of AI-assisted attacks and how the threat actor used AI to support multi-stage intrusion attempts and large-scale scanning.
-
-In August 2026, Cisco Talos reported on UAT-10147’s use of AI-assisted tools against web servers. This follow-up examines files from the actor’s exposed server to reconstruct how the group selected targets, tested exploits, and changed its approach. The files document successful actions alongside attempts for which we found no confirmed result. The exposed server stored reconnaissance lists, exploit scripts, public proofs-of-concept, password dictionaries, execution logs, packet captures, web shells, and privilege escalation tools.
-
-Figure 1. Open directory command-and-control (C2) infrastructure.
-
-The extensive historical logs and files allowed us to reconstruct the UAT-10147’s timeline across each phase of its operations. To analyze this large, open directory C2 infrastructure efficiently, we used LLMs to support the forensic process. We assessed the provenance of 6,360 files and identified more than 200 with strong indications of AI-assisted creation; the remaining files displayed mixed, inconclusive, or potentially AI-assisted characteristics.
-
-Category
-
-Count/Scope
-
-Total files
-
-6,360
-
-AI-assessed created files
-
-209
-
-Total network targets
-
-656,857
-
-UAT-10147 high-interest targets
-
-20,427
-
-LLMs helped us summarize scripts, link tools to their output logs, and build timelines. Researchers then checked those links against the original evidence. This post focuses on the clearest examples such as large-scale vulnerability testing, WordPress intrusion attempts, an ArcGIS operation, and an unsuccessful RSA key recovery attempt. Given the large volume of files and exploit code, this blog focuses only on the highest-confidence, highest-value attack chains and their most significant findings.
-
-Forensic analysis of artifacts with LLM agent
-
-Talos analyzed the exposed directory using a hybrid workflow that combined deterministic forensic extraction with AI-assisted semantic analysis and applied the methodology proposed by researchers at Universidade Federal de Campina Grande to help us automate data analysis. We divided the investigation into descriptive, diagnostic, predictive, and prescriptive tasks of increasing complexity. Before submitting evidence to the LLM, we used deterministic preprocessing to inventory files, calculate hashes, normalize timestamps, deduplicate network indicators, identify proof-of-concept script to output logs relationships, and separate confirmed events from scanner-generated claims. These steps produced a structured summary of about 1MB from roughly 15GB of source data. The summary guided the LLM analysis and the original files remained the reference for validation.
-
-The LLM performed particularly well on descriptive and diagnostic tasks, including summarizing attack coverage, correlating scripts with execution logs, reconstructing timelines, and explaining failures such as unsuccessful authentication, missing callbacks, and incomplete RSA factorization. Predictive and prescriptive conclusions (including assessments of the actor’s intent, probable next actions, AI-assisted authorship, and remediation priorities) required substantially greater human review because they introduced a higher risk of unsupported inference. Following the paper evaluation model, we executed the generated analysis code separately, and assessed each output as correct, incorrect, warning producing, or interrupted. The application demonstrates that an LLM-based workflow can make a large and heterogeneous cybercrime investigation more manageable and reproducible, but its principal benefit lies in accelerating structured description and evidence-based diagnosis, not in replacing forensic validation or independently establishing compromise and attribution.
-
-Figure 2. Data analyst open directory workflow.
-
-AI-assisted authorship assessment
-
-The following is Talos' assessment strategy for indicators of AI-generated or AI-assisted code. It distinguishes direct provenance evidence from indirect code-level indicators. Prior academic studies, including Bukhari et al. (2023), Li et al. (2023), Xu et al. (2024), and Nirob et al. (2026), on automated program comprehension have explored multiple complementary methodologies to differentiate machine synthesized code from human authored implementations under controlled laboratory conditions:
-
-Lexical and syntactic indicators: Token frequency analysis, n-gram distributions, rigid indentation uniformity, and an overreliance on textbook variable naming conventions (e.g., highly descriptive, camel case, or snake case identifiers where a human threat actor would typically use concise or obfuscated abbreviations).
-
-Syntactic and structural patterns: Abstract Syntax Trees (AST) parsing representations designed to identify structural over regularity, standard algorithmic boilerplate, and predictable module-level organization characteristic of instruction-tuned LLMs.
-
-While these linguistic and structural metrics provide valuable statistical signals in the synthetic evaluation of benchmarks, their utility degrades rapidly when applied to live cybercrime operations. Our empirical analysis highlights three critical limitations:
-
-Lack of generalization across contexts: Probabilistic classifiers frequently misclassify code when exposed to diverse programming languages, modern language features, specialized exploit libraries, or proprietary domain-specific logic.
-
-Fails under human refactoring: Adversaries rarely deploy raw LLM outputs without modification. Even minimal human involvement (e.g., renaming variables, stripping comments, restructuring execution loops, or integrating generated snippets into legacy codebases) drastically alter token distributions and invalidates AST-based anomaly scores.
-
-High sensitivity to prompt variations: Commercial and open-source AI code detectors have high variance and error rates when subjected to minor prompt perturbations or non-standard system instructions, making them insufficient as conclusive, standalone forensic proof.
-
-We assessed possible AI assistance in the tools using a provenance-first evidence hierarchy. Rather than evaluating isolated code fragments out of context, this approach synthesizes multi-turn prompt logs, active LLM session tokens, precise filesystem timestamps, and fine-grained differential code edits into a unified developmental timeline.
-
-We grouped the observed indicators into the evidence tiers below. These tiers express the strength of evidence for AI assistance.
-
-Indicator
-
-Description
-
-Evidence strength
-
-LLM-specific comments or response formats
-
-Residual prompts or model-like explanations in the code
-
-High
-
-Model outputs or conversation logs
-
-Can directly link the tools to the LLM
-
-High
-
-Rapid script iteration and repeated code scaffolding
-
-Indicates automated generation or modification
-
-Medium
-
-Lengthy comments or template-based error handling
-
-May originate from AI, but cannot serve as conclusive evidence on its own
-
-Low
-
-The findings that follow result from our combined forensic and LLM-assisted methodology. By correlating file metadata, timestamps, target lists, Python scripts, retained logs, and artifacts, we reconstructed UAT-10147’s activity as an operational sequence rather than a collection of isolated tools. This analysis revealed a progression from Asia Pacific (APJC), internet-scale service discovery to more selective testing of known vulnerabilities and specific platforms. It also traced separate WordPress campaigns and a multi-phase operation against a Vietnamese government server. The following sections present these connected findings and show how earlier reconnaissance shaped subsequent attack attempts.
-
-Internet-scale vulnerability exploitation
-
-Analysis of the logs reveals two distinct patterns in UAT-10147’s operations. Broad exposure discovery and opportunistic exploitation campaigns achieved extensive coverage but produced relatively few verified compromises. By contrast, campaigns targeting recently disclosed n-day vulnerabilities resulted in a substantially higher proportion of code execution and post exploitation activity. These findings suggest that an LLM primarily expanded the actor’s capacity to identify and test targets at scale, while successful intrusions remained concentrated around well-understood vulnerabilities with reliable exploitation paths. However, these results do not establish a general limit on LLM capabilities because their effectiveness across other stages of the attack chain may depend on the attacker’s expertise and the quality of the offensive capabilities integrated into the workflow.
-
-UAT-10147's targeting strategy relies on a broad web exploitation surface, and actively seeking vulnerabilities across diverse environments. The tools covered products including WordPress, ThinkPHP, Redis, Webmin, CyberPanel and cPanel, and WHM. While the data we observed indicates the deployment of global mass scanning utilities, UAT-10147 maintains highly strategic objectives for infiltrating public-facing web servers. In addition, the threat actor also uses Shodan to identify servers affected by known n-day vulnerabilities, prioritize specific regions or IP ranges, and conduct automated exploitation. For instance, the threat actor leverages automated scanners for specific vulnerabilities such as the CVE-2019-15107 and CVE-2022-0824 to indiscriminately identify vulnerable infrastructure worldwide while simultaneously pursuing focused operational goals.
-
-Figure 3. Global mass scanning utilities.
-
-UAT-10147 executes extensive mass scanning operations geographically concentrated in the APJC region, with a notable focus on China, Vietnam, Malaysia, Taiwan, Japan, Pakistan, India, Australia, and the broader Southeast Asian region.
-
-Figure 4. Mass scanning hundreds of Chinese hosting servers.
-
-Broad exposure scanning and opportunistic exploitation with limited confirmed outcomes
-
-This campaign covered legacy ThinkPHP and Drupal RCE flaws, exposing environment files and Git repositories, Spring Boot Actuator endpoints, unauthenticated Redis instances, Remote Desktop Protocol (RDP) password guessing, Log4j testing, SMB credential capture infrastructure, SMTP based password reset interception, and the historical PHPStudy backdoor. The threat actor obtained convincing code execution responses from a limited subset of ThinkPHP and Drupal systems and collected sensitive configuration or source code information from exposed web resources, while unauthenticated Redis access was confirmed across a wider set of hosts without corresponding proof that subsequent web shell, SSH key, or scheduled task persistence succeeded.
-
-The RDP password guessing was persistent but produced no verified credentials, and the Log4j, SMB, and SMTP artifacts mainly demonstrated prepared listeners and exploitation intent rather than successful callbacks, captured hashes, intercepted messages, or account takeover. Likewise, the PHPStudy operation reached a geographically broad pool of systems and identified exposed PHP diagnostic pages, but did not confirm execution through the targeted backdoor.
-
-Overall, AI appears to have increased the actor’s operational breadth and speed, allowing one attacker to probe many unrelated technologies and continually regenerate tooling. Our observations suggest that AI-assisted attacks may be particularly effective in supporting reconnaissance, exposure discovery, and information collection through large scale scanning and service exploitation. By contrast, their success in achieving authenticated access, establishing persistence, or fully compromising systems remains limited.
-
-Figure 5. Observed discovery vs. verified compromise.
-
-Focused n-day exploitation with more actionable outcomes
-
-CVE-2024-51567 (CyberPanel)
-
-The actor used cyberpanel_exploit.py to test CVE-2024-51567 against 13,028 IP addresses from a Masscan list with TCP port 8090 open. The script identified candidate CyberPanel installations, retrieved CSRF tokens, and sent command injection payloads in HTTP PUT requests. It also tried POST requests and requests without a token. Finally, the script tested 13,028 endpoints and verified command execution on 24 hosts.
-
-Figure 6. CyberPanel CVE-2024-51567 exploit record.
-
-CVE-2024-4577 (PHP-CGI argument injection)
-
-The actor used “php_cgi_scan.py” to test 200,000 records selected from 486,677 Masscan results associated with a Chinese hosting provider. All listed systems had TCP port 80 open. The script targeted CVE-2024-4577 in Windows PHP-CGI deployments, using a soft hyphen to inject PHP options and submit a payload in the request body. It tested multiple HTTP and HTTPS paths with 100 concurrent workers. The output file, “php_cgi_output.txt”, recorded 18 systems that returned a randomized marker and php_uname() output, supporting successful PHP code execution.
-
-Figure 7. PHP-CGI argument injection CVE-2024-4577, AI-generated hallmark.
-
-CVE-2026-41940 (cPanel and WHM authentication bypass)
-
-UAT-10147 downloaded a recently active exploit from GitHub and used AI to modify the proof-of-concept script for mass scanning and assembling a four-stage exploit chain. The modified exploit established a pre-authentication session, attempted to inject privileged attributes into the session data, propagated those attributes to the session cache, and then used the resulting session token to access the protected WHM “/json-api/version” endpoint. Talos also identified multiple execution logs generated by the threat actor during different phases of the operation. These logs cover distinct target sets and post-experiment activities. Collectively, the evidence indicates a structured operational workflow: broad scanning, follow up scanning, targeting specific network segments, and iterative testing and exploitation.
-
-Figure 8. Multiple scan output log files.
-
-We used the output logs to confirm the exploit success confirmation and victimology. The output logs are different. An initial scan run tested 930 unique WHM endpoints with 30 concurrent workers and completed without a positive result. This is likely a satisfaction for the exploit code and its four stages of attack chain. The threat actor subsequently expanded to much larger target populations.
-
-The first mass exploitation log originated from a list of 31,639 unique endpoints and preserved 7,299 unique exploit starts before the recording ended. Eleven endpoints passed the tool's Stage 4 test, each returning HTTP 200 and a response containing a version property from the protected WHM API and a separate retry log recorded 50 completed runs against the same 11 host set and producing 550 exploit executions.
-
-The second mass exploitation log performed a 24,527 host from remaining hosts from the same list and preserved another 2,951 starts. It recorded eight additional confirmations then transitioned from broad discovery to focused exploitation. The actor generated 2,040 address targets set by expanding eight contiguous “/24” networks and including “.1” through “.255” from each network. A command action runs preserved activity against 646 of those addresses and reconfirmed six endpoints are able to be exploited for remote command execution and unauthorized password changing actions.
-
-Figure 9. Exploit output log files.
-
-Targeted WordPress intrusion attempts: Credential and n-day attacks
-
-Targeting Japanese e-commerce WordPress site
-
-Talos observed UAT-10147 using multiple n-day exploits or AI-driven Python scripts to massively target WordPress in Asia. First, they focused on attacks against Japanese e-commerce sites running WordPress. Rather than relying on one vulnerability, the threat actor moved through several access strategies such as password guessing, XML-RPC multiple call abuse, WAF evasion attempts, REST API authorization testing, WordPress Pingback SSRF, administrative endpoint discovery, and unauthenticated upload experiments.
-
-The threat actor initially attacked the public storefront over HTTPS. After repeated rate limiting and HTTP 406 responses, the activity shifted toward a separate CMS backend hostname accessed directly over HTTP. Subsequent scripts treated the backend as an alternate route to the same WordPress environment and tested whether it exposed weaker controls than the public site.
-
-Figure 10. Two stages in the threat actor's workflow.
-
-Targeting Vietnamese WordPress site
-
-In a separate attack, UAT-10147 targeted numerous WordPress domains, with a particular focus on Vietnamese websites, by exploiting known n-day vulnerabilities. The observed exploits are detailed below. The threat actor used ”exploit_lscache.py” and “exploit_noauth.py” to identify and compromise vulnerable sites. The workflow began with the actor using RapidDNS to enumerate domains hosted on a single IP address. These discovered domains were then added to a list of hardcoded target domains. Subsequently, the actor assessed each site for exploitable vulnerabilities to identify opportunities for uploading web shells. Its workflow began with a set of hardcoded target domains.
-
-Figure 11. “Exploit_lscache.py” script and target list.
-
-The actor’s Python scripts used public plugin “readme.txt” files and selected WordPress paths as a reconnaissance check list to determine whether the targeted WordPress sites were potentially affected by any of the 12 vulnerabilities covered by the scripts. For five of the listed CVEs, the scripts also contained follow-on exploitation attempts targeting administrative access, file uploading, code execution, and SQL injection. The table below distinguishes the initial checks from the vulnerabilities for which the scripts included attack logic.
-
-Reconnaissance item
-
-CVE
-
-Follow-on exploit
-
-LiteSpeed Cache Role Simulation
-
-CVE-2024-28000, LiteSpeed Cache ≤6.3.0.1
-
-Yes
-
-Really Simple Security 2FA authentication bypass
-
-CVE-2024-10924, versions 9.0.0–9.1.1.1
-
-Yes
-
-Starter Templates
-
-No CVE mapped in this analysis
-
-Not observed
-
-GiveWP PHP object injection
-
-CVE-2024-5932, GiveWP ≤3.14.1
-
-Not observed
-
-Elementor Pro authentication bypass
-
-No CVE mapped in this analysis
-
-Not observed
-
-Ultimate Member privilege escalation
-
-CVE-2023-3460, Ultimate Member <2.6.7, intended mapping only
-
-Not observed
-
-Open WordPress registration
-
-Configuration or exposure check
-
-Not observed
-
-Accessible WordPress cron
-
-Exposure check
-
-Not observed
-
-LiteSpeed debug-log exposure
-
-CVE-2024-44000, LiteSpeed Cache <6.5.0.1
-
-Not observed
-
-Backup Migration unauthenticated RCE
-
-CVE-2023-6553, Backup Migration ≤1.3.7
-
-Yes
-
-Essential Addons for Elementor privilege escalation
-
-CVE-2023-32243, versions < 5.7.2
-
-Not observed
-
-WP Automatic SQL injection
-
-CVE-2024-27956, WP Automatic ≤3.92.0
-
-Not observed
-
-WP Unauthenticated file upload or RCE
-
-CVE-2020-25213, versions <6.9
-
-Yes
-
-WP Unauthenticated SQL injection
-
-CVE-2023-6063, versions <1.2.2
-
-Yes
-
-Figure 12. LiteSpeed Cache vulnerability check.Figure 13. CVE-2023-6063 SQL injection exploit code.
-
-Vietnam government host with deep attack chain
-
-Talos observed the threat actor executing a structured, multi-phase attack against the aforementioned Vietnamese government server. The targeted system hosted ArcGIS Server, Esri’s software for delivering geographic information system (GIS) resources over the web. ArcGIS Server enables organizations to publish maps, geographic datasets, and spatial analysis tools as services that users can access through web applications, desktop software, and mobile devices. It can operate independently or integrate with an ArcGIS Enterprise portal to support the sharing and management of geospatial content.
-
-The operation commenced with targeted reconnaissance. The first phase is the threat actor mapping the external attack surface using a comprehensive Nmap scan, which revealed open ports for IIS (80 and 443), MSMQ (1801), RPC (2103/2105/2107), and a relocated RDP service (33899).
-
-The following provides a timeline summary of the four-stage intrusion process targeting the ArcGIS platform.
-
-Figure 14. Timeline for UAT-10147 targeting ArcGIS platform.
-
-Leveraging this reconnaissance data to identify exploitable services, UAT-10147 cloned a public proof of concept targeting MSMQ QueueJumper for CVE-2023-21554 and modified the target IP address. Notably, artifacts indicate with high confidence that an LLM was used to interpret the proof of concept and assist in producing the Python scripts, ultimately transmitting three weaponized binary packets to the MSMQ service on TCP port 1801. Following this exploitation attempt, the actor initiated a targeted RDP brute force campaign driven by a custom generated password dictionary. In parallel, Talos observed the threat actor deploying an SMB capture server designed to intercept NTLM hashes from SSRF triggered connections. However, because this specific attack vector failed to successfully compromise the target server, UAT-10147 ultimately abandoned this operational path.
-
-Figure 15. One of the operational Python scripts.
-
-In the second phase of the campaign, UAT-10147 systematically targeted the victim's web interface infrastructure, specifically focusing on the exam, management, and main entry portals. Recognizing that these interfaces relied on disparate underlying web applications, the threat actor deployed highly tailored attack vectors to achieve compromise or remote shell access:
-
-Exam Portal: The actor executed a targeted brute force attack against the OAuth2 “/api/oauth/token endpoint”, iterating through 22 organization specific passwords across four administrative accounts. Notably, they utilized AI to dynamically generate 13 distinct rate limiting strategies designed to bypass existing CAPTCHA mechanisms.
-
-Management API Portal: UAT-10147 launched a sophisticated barrage of application layer attacks against this interface. Observed tactics, techniques, and procedures (TTPs) included the evaluation covered several JWT related attacks, including brute forcing testing of 800 candidate secrets against HS256 tokens and signature forgery using the “alg:none” header. It also included SMTP configuration hijacking to intercept password reset tokens and mass assignment attempts to inject “Roles=['Admin']”. Finally, the evaluation included MSSQL xp_cmdshell injections, Newtonsoft.Json TypeNameHandling deserialization attacks, and XML External Entity(XXE) attacks targeting local file disclosure, such as access to “file[:]///c[:]/windows/win[.]ini”.
-
-Main Entry Portal: To compromise the primary interface, the actor conducted static analysis of Angular bundles to uncover hardcoded secrets and extracted source maps to recover the underlying TypeScript source code. Following this client-side reconnaissance, they attempted to establish persistent server access by uploading an ASPX web shell via the “/api/file/UploadFile” endpoint.
-
-In the third phase of the attack, the threat actor shifted their focus to the ArcGIS platform. By analyzing file creation times, file names, and script behaviors, we successfully mapped out this AI-assisted attack chain. Forensic evidence from the intrusion window reveals a rapid sequence of events. Four related Python scripts were created or deployed within 15 minutes. The timing, structural similarities, and rapid target specific modifications are consistent with automation or AI-assisted development, although timing evidence alone cannot establish AI involvement.
-
-The first surveyed Portal and Server, the second concentrated on an apparently permissive FeatureServer upload endpoint, the third downloaded two Service Definition packages while testing ways to process uploaded archives, and the fourth reused intelligence exposed by those packages to target named users, workstations, and administrative functions.
-
-Stage 1: Mapping the ArcGIS attack surface (arcgis_attack.py)
-
-The script “arcgis_attack.py” is the broadest of the four programs and, based on the file name, we have high confidence this is the first stage attack file. It disables TLS certificate verification and wraps requests with a browser like “User-Agent”. The main routine executes administrative credential checks, Portal content reconnaissance, Services Directory enumeration, account lockout checks, PrintingTools SSRF probes, direct file access tests, Zip Slip uploads, and a collection of additional Portal, DataStore, proxy, and FeatureServer requests.
-
-The code reflects the discovery of the first workflow. Portal sharing APIs are used to enumerate users and content, while Server REST endpoints reveal services and folders. Default or organization of themed credentials are tested against ArcGIS token interfaces. The direct access module requests configuration and directory paths that might disclose internal server state. The other module expands into PublishingTools, DataStore ports, proxy behavior, Portal content uploads, and FeatureServer administration.
-
-The most technically coherent test in this stage targets the PrintingTools geoprocessing service. ArcGIS PrintingTools accepts Web Map JSON and may retrieve the operational layers and basemaps referenced in that document before rendering an image. The script replaces legitimate layer URLs with three paths on ATTACKER_CALLBACK_HOST, then submits the same basic payload through both synchronous execute and asynchronous “submitJob” interfaces. A separate payload references the server's loopback ArcGIS REST interface, testing whether the print worker can cross the public to internal trust boundary.
-
-Figure 16. PrintingTools SSRF payload code.
-
-Stage 2: Concentrating on one hosted feature service (arcgis_zipslip_deep.py)
-
-The second Python script, “arcgis_zipslip_deep.py”, was created three minutes and 14 seconds later and narrows the vulnerability disclosure to:
-
-/server/rest/services/Hosted/[Marked]/FeatureServer
-
-The program first uploads a benign marker archive and non-ZIP files to determine accepted formats and collect an ArcGIS upload itemID. It then generates 15 traversal variants aimed at likely Windows and ArcGIS locations, including IIS wwwroot, Tomcat web applications, arcgisoutput, arcgisjobs, arcgiscache, arcgissystem, and temporary directories. Every embedded ASPX or JSP file returns to a unique runtime marker. After uploading, the script requests nine candidate public paths and classifies a web shell only if the marker is present in the response.
-
-Figure 17. Zip Slip upload function.
-
-The remainder of the script broadens around the same service. First, it checks service administration methods exposed without authorization. Second, it lists ArcGIS services, Feature Service items, and owners to check any other additional GIS assets and users are available. It also probes common ArcGIS administration and data ports on GIS_BACKEND_IP to check any backing ArcGIS infrastructure directly reachable. Last but not least, it sends attacker URLs to importData and analyze in order to check the portal to retrieve a remote source or process supplied spatial content.
-
-Figure 18. Checking service administration methods. Figure 19. Lists ArcGIS services. Figure 20. DataStore direct access. Figure 21. Content importing and using it.
-
-Stage 3: Confirmed package acquisition amid unconfirmed exploitation (arcgis_phase3.py)
-
-The third Python script combines nine independent probes. Although they run sequentially, they are not a fully connected exploit chain. A token returned by the credential routine is not passed to later functions,OAuth results are not reused by PublishingTools, and downloaded ArcGIS Service Definition (SD) packages are not programmatically parsed into Stage 4 inputs. The threat actor appears to have reviewed the output manually and created the next script from the findings.
-
-The first function targets two known Portal items. For each item, the script retrieves Portal metadata, requests “/content/items/{itemID}/data”, writes any HTTP 200 response larger than 100 bytes to “/tmp/sd_<prefix>.sd”, and then requests the item's thumbnail, metadata, and iteminfo.xml. The two files were created 15 and 21 seconds after the script timestamp, with filenames matching the hardcoded item identifiers.
-
-Figure 22. Service Definition acquisition.
-
-The larger SD archive contains over 150 individual files. Forensic analysis of a separately extracted directory containing the extracted SD contents confirms that the attacker extracted this archive byte-for-byte, leaving only standard operating system metadata and directory indexes behind. This package exposed a wealth of sensitive internal information, which provided the attacker with valuable intelligence. The exposed data includes:
-
-User and system details: Windows usernames, workstation names, and publisher information
-
-Infrastructure data: Portal URLs, ArcGIS service metadata, and local file paths (including the user's ArcGIS Pro staging directory)
-
-GIS assets: Geodatabase and feature class names, database schemas, map documents, and the actual GIS content
-
-The second function uploads a minimal Shapefile ZIP. If ArcGIS returns an “itemID”, the program calls layer 0's applyEdits method to add a point and associate the upload with an existing parent object. The function then uploads a second archive containing data.txt and a traversal entry aimed at IIS wwwroot. It sends the returned item ID to four guessed processing operations: commit, register, publish, and addToDefinition.
-
-Figure 23. Upload, then register chain.
-
-The third function is a legacy interface enumeration. It will request the configured REST directory names arcgisoutput, arcgisjobs, arcgiscache, arcgissystem, and arcgisuploads, then test output directories associated with named services. This reconnaissance supports the earlier Zip Slip hypothesis by identifying potentially web-accessible landing locations.
-
-The fourth function is named soap_exploitation() and retrieves the server WSDL, checks for GetServiceDescriptions, submits a basic SOAP call for that operation, and requests WSDL documents for three named services. There is no XXE, unsafe deserialization, or state changing SOAP payload in the routine.
-
-The fifth and sixth functions are admin brute force, and OAuth and token manipulation. The credential routine performs low-delay password guessing against Server token endpoints using siteadmin, admin, arcgis, and publisher, with organization-themed and common passwords. The OAuth routine guesses common ArcGIS OAuth client IDs and supplies an attacker-controlled callback URL as the redirect destination, apparently testing whether Portal would accept an unauthorized redirect URI.
-
-The final function requests “System/PublishingTools/GPServer” through raw, encoded, and double-encoded relative paths derived from the hosted FeatureServer URL, and also tests an empty token= parameter.
-
-Figure 24. PublishingTools exploit function.
-
-Stage 4: Applying intelligence from the SD package (arcgis_phase4.py)
-
-The fourth Python script shows that the threat actor converted package-derived intelligence into target specific hypotheses rather than continuing with a generic dictionary alone. The script adds “GIS_USER” and “PUBLISHER” to Server and Portal password spraying lists, alongside organization themed, service themed and publisher account patterns. Password candidates combine organization names, publication years, account names, and common defaults.
-
-Figure 25. Credential brute force with new usernames and password.
-
-We also observed the threat actor actively weaponizing the intelligence gathered from the SD files. Using the extracted usernames and enumerated passwords, the attacker attempted to reset account passwords and upload attachments to the system. Beyond credential abuse, the scripts aggressively probed the environment for further weaknesses. Specifically, the tools were designed to test multiple attack vectors, including known n-day exploits, internal access exploits, and FeatureServer Data URL SSRF attacks.
-
-Figure 26. Stage 4 main function.
-
-RSA-512 factorization and key recovery attempt
-
-Talos also observed UAT-10147 attempting to recover a private key in this campaign. The factorization artifacts indicate a deliberate effort to derive the private key associated with a 512-bit RSA public modulus, rather than an unrelated collection of mathematical tools. The workflow progressed from a custom Python pre-testing script to established factorization software, culminating in a long-running CADO-NFS General Number Field Sieve (GNFS) operation. The objective was clear:
-
-“factor_rsa.py” defines the same modulus with public exponent e=65537, and on success it would compute p, q, phi(n), and the private exponent d.
-
-Figure 27. A custom Python pre-testing script “factor_rsa.py”.
-
-Forensic evidence points to a unified, escalating attack chain. Key indicators include the consistent use of the same decimal or hexadecimal modulus across all major tools, alongside tightly correlated execution timestamps. Notably, the automated progression was interrupted when the YAFU tool failed due to the siever binary lacking execute permissions. Together, these artifacts provide medium confidence that the threat actor is utilizing AI to automate this operational chain. The work chain is shown below.
-
-RSA public parameters: n, e=65537
-
-factor_rsa.py
-
-Custom Pollard p-1 and ECM-like pre-tests
-
-Success path computes p, q, phi(n), d
-
-GMP-ECM
-
-P-1, P+1, and 100 ECM curves at high bounds
-
-Msieve
-
-Quadratic sieve started from worktodo.ini
-
-1,917 relation records observed, incomplete
-
-YAFU/GNFS
-
-Pretests and polynomial selection
-
-Stopped because the siever lacked execute permission
-
-CADO-NFS
-
-Main GNFS effort with resumable database, parameter snapshot, and client logs
-
-While the initial custom script serves as evidence of the threat actor's intent, it lacks the reliability of a mature factoring implementation. Its Pollard's $p-1$ stage 2 and Elliptic Curve Method (ECM)-like logic are suboptimal compared to established standards. To compensate for these deficiencies, the operator transitioned to GMP-ECM; however, execution of $P-1$, $P+1$, and 100 ECM curves concluded without successfully recovering a factor. Subsequent attempts utilizing Msieve yielded only a small, incomplete relation set, and the YAFU tool progressed to the General Number Field Sieve (GNFS) setup phase before terminating due to a missing execute bit on the gnfs-lasieve4I14e binary.
-
-The core of the operation relied on CADO-NFS, which executed for nearly ten days and successfully reached the lattice sieving stage. However, the process failed to advance to the subsequent phases of filtering, merging, linear algebra, square root calculation, or factor recovery.
-
-The exact point of failure is well documented: On May 9, 2026, at 02:31:21, the last lattice sieving subprocess (handling the $q$-range of 12,420,000 to 12,440,000) terminated with exit code “-9”, failing to generate the expected output file. This triggered a FileNotFoundError, leading to a local client crash and subsequent server shutdown. While exit code “-9” strongly indicates a SIGKILL signal, available forensic evidence is insufficient to determine whether this was triggered by the Out-Of-Memory (OOM) killer, manual intervention, or another operating system level mechanism.
-
-Figure 28. Factor recovery failure log.
-
-From an impact perspective, all observed attack attempts were initiated by the threat actor through instructions to the LLM. None succeeded within the scope of the observed dataset; no prime factors, private exponents, private keys, forged signatures, or decrypted materials were recovered. Nevertheless, the residual artifacts including the CADO-NFS database, parameter snapshots, relation files, and client logs constitute a fully resumable attack state.
-
-Coverage
-
-The following SNORT® rules (SIDs) detect and block this threat:
-
-Snort2:
-
-22063, 22064, 22097, 30790–30793, 50137, 51486–51489, 52123, 55778, 56200–56203, 57241–57246, 57872, 57906–57909, 57931, 57983, 58093, 58094, 58722–58744, 58801, 59298, 59299, 59388, 59416, 59925–59934, 59941, 59947, 59948, 60241, 60242, 60637–60642, 60670–60678, 61042, 61194, 61195, 61501, 61502, 61940, 61941, 62109, 62110, 62241, 62242, 62342, 62496–62501, 62506, 62507, 62623, 62629, 62640, 62834–62836, 62844, 62869–62871, 63403–63406, 63598, 63836, 63940, 63941, 64374, 66532.
-
-Snort3:
-
-22063, 22064, 22097, 30790–30793, 50137, 51486–51489, 52123, 55778, 56200–56203, 57241–57246, 57872, 57906–57909, 57931, 57983, 58093, 58094, 58801, 59298, 59299, 59388, 59416, 59925–59934, 59941, 59947, 59948, 60241, 60242, 60637–60642, 60670–60678, 61042, 61194, 61501, 61502, 61940, 61941, 62109, 62110, 62241, 62242, 62342, 62496, 62497, 62500, 62501, 62506, 62507, 62623, 62629, 62640, 62834–62836, 62844, 62869, 63598, 63836, 63940, 63941, 64374, 66532, 300055–300058, 300061, 300376–300378, 300724, 300803, 300903, 300904.
-
-Indicators of compromise (IOCs)
-
-The IOCs can also be found in our GitHub repository here.
-
-### [AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes](https://www.infosecurity-magazine.com/news/attacker-bombards-perplexity-ai/)
-2026-12-03 · Infosecurity Magazine
-Evidence: press · single source · full text
-
-> The investigators also discovered that the attacker ran the campaign autonomously with Cairn, an open-source AI pentesting framework, also known as an agentic offensive...
-
-Upon investigating further, the Perplexity security team found an exposed server holding live campaign workspaces aimed at obtaining Amazon Bedrock access to frontier models.
-
-Those workspaces also revealed active intrusions against two other companies, which were notified by the AI firm.
-
-The investigators also discovered that the attacker ran the campaign autonomously with Cairn, an open-source AI pentesting framework, also known as an agentic offensive framework (AOF).
-
-Cairn has been used by threat actor to deploy malicious campaigns in the past.
-
-In its account of the campaign, published on December 2, Perplexity confirmed that its had managed to contain the attack.
-
-“Outbound URL validation and authorization checks blocked every probe, and the attacker accessed no internal services, private customer data, or platform secrets over two weeks of activity,” the firm said.
-
-Nevertheless, the company said the attack illustrates what a modern autonomous attack looks like.
-
-“One operator prompt, hundreds of self-directed tasks, and probing that adapts every time a request fails,” the firm summarized.
-
-Image credits: Mijansk786 / daily_creativity / Shutterstock.com
-
-Read now: FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools
-
-### [How Elastic’s SOC decided to let AI close 12% of cases on its own](https://www.elastic.co/security-labs/blog/ai-alert-triage-auto-close-soc-cases)
-2026-12-03 · Elastic Security Labs · Elastic Security
-Evidence: first-party · single source · full text
-
-> Running Elastic Agent Builder in our own SOC as Customer Zero At Elastic, our internal SOC operates as Customer Zero, meaning that we’re the first and most demanding user of...
-
-Our AI alert triage agents now close 12% of security operations center (SOC) cases without an analyst, and analysts clear another 16% with a single click. A case auto-closes only if it’s medium severity, has a benign verdict, carries 90% or higher AI confidence, is a common alert type, and has similarities to a case that an analyst already closed by hand. All five conditions must be met every time. Plus, auto-closed cases never count as history for later cases, so every auto-closure traces back to a human decision.
-
-In Part 1 of our series on Elastic’s agentic SOC, we covered how we took AI alert triage from 60% to 92% accuracy, and we explain the agents and case custom fields in more detail. In today’s post, we go through the confidence scale that we wrote into the agent prompt and the 30 days of accuracy data that set the 90% threshold. We also cover the Elasticsearch Query Language (ES|QL) Investigation Trail, which adds every query that an agent ran to the case comments, and the workflow condition that does the threshold check.
-
-Running Elastic Agent Builder in our own SOC as Customer Zero
-
-At Elastic, our internal SOC operates as Customer Zero, meaning that we’re the first and most demanding user of every feature we ship. We run the newest versions of Elastic Security and Elastic Agent Builder in our production environment, often before they reach general availability (GA), across a globally distributed fleet of laptops and servers, as well as cloud workloads. The workflows and agent configurations shown in this post reflect our setup as of version 9.5.5.
-
-How we set the AI confidence scale for alert triage
-
-An important part of the auto-closure step is making sure that the AI confidence guidance inside our L1 Investigation Agent was clear. If a medium-severity alert has an AI verdict with 90% or higher confidence and meets all of the criteria discussed below, it auto-closes. For this reason, it’s important to set clear guidelines for what our agent counts as 90%+ confidence. Following is an excerpt from the Custom Instructions prompt that we give the Investigation Agent, showing its confidence scale for benign and suspicious verdicts. Only the benign tiers at 90% and above can auto-close.
-
-BENIGN scale (True Positive - Benign / False Positive - Benign): 0-69% - Needs user confirmation or more analyst research but no signs of malicious indicators 70-89% - Most of the steps in the investigation guide confirm this is benign but not all steps could be completed. List completed vs. total steps (STEPS_COMPLETED: x/y). If the investigation guide specifies you need user confirmation you must not exceed 89%. 90-94% - All investigation guide steps completed successfully (null or empty results do not qualify), none show malicious indicators. You see near-match cases in the past matching this activity. 95-97% - A prior analyst-closed benign case for the SAME rule shares the same entity (user, service account, host, or IP/IP block) AND the same behavior. It seems to be related to this activity. Cite the case ID and matched fields. 98-99% - Previous analyst-closed benign case with exact same detection, user and 2 other fields that are the same and within a 1 hour timeframe from the original event. Closures noted as unconfirmed, merged, batch-closed, or auto-closed do NOT qualify for 90%+. SUSPICIOUS scale (True Positive - Suspicious): 0-74% - Policy-violating or PUA software, or unauthorized activity, that needs user confirmation based on past similar cases. 75-84% - Requires >= 1 positive malicious indicator. "Could not verify ownership or attribution" alone is NOT an indicator. 85-94% - Multiple malicious indicators, or investigation guide steps completed and strongly point towards malicious behavior, or a rare alert with past cases pointing towards true positive suspicious. 95-99% - Most past cases are true positive suspicious and this case follows the same pattern as past cases, or very high confidence of full system compromise needing immediate containment. A confirmed security event (e.g., laptop theft) reported in a ServiceNow ticket would also fall into this category.
-
-How accurate is AI alert triage at each confidence level?
-
-Over the last 30 days, we evaluated how often our AI triage agents were correct (had the same verdict that an analyst independently came to). As the chart shows, above 90% confidence, the agents are almost always correct. Accuracy isn’t 100%, but humans aren’t either, especially under alert fatigue. Letting AI handle some lower priority alerts is a good way to reduce alert fatigue, although it isn’t perfect. Every well-understood, repetitive alert that the AI closes gives an analyst more time to spend on the cases that need human judgment. This means faster response and containment for truly malicious activity and less burnout for the people doing the work. We chose the confidence thresholds that we were comfortable with to reduce our analyst alert fatigue and analyst workload. This may look different for every team, depending on its risk tolerance.
-
-You may wonder how we know that the AI stays accurate once analysts aren’t closing these cases themselves. The key is that analysts still close new and unfamiliar alerts. The first few times that an alert fires, the Investigation Agent usually can’t reach 90% confidence, either because it can’t complete the investigation guide steps or because there’s no matching history, so an analyst reviews and closes it. Auto-closure only starts once similar cases follow an analyst-closed case. As we noted earlier, auto-closed cases never count as history for later alerts, so every auto-closure traces back to an analyst’s decision.
-
-Below is the query used to reach the conclusions shown in the chart above. It uses many of the Kibana case custom fields that we discussed in the previous blog post, including:
-
-Custom field
-
-Filled by
-
-Analyst Close Reason
-
-Analyst
-
-AI Incorrect
-
-Analyst
-
-AI Verdict
-
-AI agent
-
-AI Confidence
-
-AI agent
-
-Once the triage agents were filling out the AI custom fields (AI Verdict and AI Confidence), and analysts were filling out the close reason and flagging AI incorrect when they closed cases, we had the data to confidently start with auto-closure. This decision was based on a history of high accuracy at different confidence levels. The following query looks at cases closed in the last 30 days that have both an AI verdict and an analyst close reason. It counts the AI as correct when its verdict matches the analyst’s outcome and the AI Incorrect field isn’t flagged. It then groups the results by confidence level (100, 90, 80, 70, and all), so you can see how accuracy changes as confidence drops:
-
-The five conditions that an alert must meet to auto-close
-
-To put it simply, our team currently uses auto-closure for medium severity cases where the agent has a 90+% confidence in a benign verdict. In practice, the following are the thresholds that our team decided on:
-
-Type of threshold
-
-Value required
-
-Stored location
-
-Alert severity
-
-Medium only
-
-kibana.alert.severity
-
-AI verdict
-
-True Positive - Benign / False Positive - Benign
-
-Custom fields (case.extended_fields.ai_verdict_as_keyword)
-
-AI confidence
-
-90%+
-
-Custom fields (case.extended_fields.ai_confidence_as_integer)
-
-Uniqueness (from Pattern Finder Agent)
-
-COMMON
-
-JSON from Pattern Finder Agent (uniqueness)
-
-Past false positive rate from same detection (from Pattern Finder Agent)
-
-90%+
-
-JSON from Pattern Finder Agent (percentage_false_positive_or_benign_last_50_cases)
-
-We decided to start this auto-closure with medium-severity alerts only, because our team mainly reviews alerts of medium, high, and critical severity. Low-severity alerts are informational.
-
-We worked closely with our detection team to ensure that all of our medium-severity alerts had detailed investigation guides attached and were safe to auto-close:
-
-Each investigation guide was updated to include step-by-step instructions for our AI triage agents to follow, with example ES|QL queries to ensure that we could reach a high level of accuracy and confidence without analyst interaction.
-
-Any alert that the detection team felt always needed human input and should never be auto-closed was moved up to high or critical severity or had a NO_AUTOCLOSE tag applied.
-
-This keeps severity reflective of actual risk, with auto-closure handled as its own explicit control. After we’re comfortable with results at medium severity, we plan to extend auto-closure to high-severity alerts. We’ll continue to use the NO_AUTOCLOSE tag to exclude any alert that always needs a human.
-
-After reviewing the data shown above and seeing our accuracy levels at different confidence percentages, we decided to only auto-close alerts that have 90%+ AI confidence and a benign verdict (either True Positive - Benign or False Positive - Benign) from our Investigation Agent.
-
-The next two fields we incorporated came from the Pattern Finder Agent’s JSON output:
-
-Uniqueness (RARE or COMMON) and the false positive rate. Uniqueness is based on how many cases we’ve seen for that same rule name in our environment. If we’ve seen fewer than three cases in the last 30 days, that rule is RARE. We want an analyst to review it, since RARE alerts have less historical baseline to auto-close on.
-
-The false positive rate comes from the closure reasons that analysts specify in the last 50 cases. For example, if 45 of the last 50 cases were closed by an analyst as false positive, that rate would be 90%.
-
-Cases with the verdict of True Positive - Suspicious are never auto-closed. Instead, we plan to go the other direction and auto-remediate high-confidence suspicious cases, such as isolating affected hosts and resetting session credentials.
-
-How do you audit the work that an AI triage agent has done?
-
-Before AI could auto-close cases, we needed to be able to show our work. Previously, the Summarizer Agent dropped raw ES|QL queries into case comments with no context, which made them hard to follow. Now each query comes with why it was run and what it returned, so analysts and auditors can retrace the AI’s reasoning step by step. We called this the ES|QL Investigation Trail. Here’s a snippet from our Summarizer Agent prompt, where we designed this Investigation Trail:
-
-**🔗 ES|QL Investigation Trail** *(in the order run)* {For each entry in ESQL_QUERIES_RUN, render as below, numbered sequentially. If ESQL_QUERIES_RUN is empty or "None", omit the Investigator queries} **Query {n}** — {SIGNIFICANCE, one line} ```esql {QUERY verbatim} ``` > **Returned:** {RESULT}
-
-Below is an example of a real case worked by our Investigation Agent and the Investigation Trail that we printed to the comments by our Summarizer Agent:
-
-We also changed the prompt slightly to confirm which steps (from the detection rule’s investigation guide) our Investigation Agent has completed, along with which steps the analyst still has to look into. When it’s above 90% confidence and is auto-closed, this also gives our team more confidence that AI has completed all of the necessary steps. Here’s a subset of that prompt within the agent:
-
-**Investigation Guide Suggestions** (only include if it is present) - List Investigation Guide Steps in a bulleted list - Specify if the step has been completed by prefixing the step with [COMPLETED] or [INCOMPLETE] and suffixed with a :: (two colons) then explaining the work you already did on this step or why it was not completed. - Quick summary of what the analyst should do next based on the investigation guide or how to confirm this activity in a bullet point prefixed with [NEXT STEPS].
-
-Where auto-closure fits in the agentic SOC alert pipeline
-
-In our previous post, we left off after the three AI triage agents ran inside a workflow in Elastic Workflows and posted to the Kibana case and Slack. In this post, we wanted to take a step back and show the whole alert ingestion process, beginning with alert ingestion and moving to assessment for potential auto-closure.
-
-Many of our alerts never make it to an agent. This keeps our costs lower than they would be if we ran every alert through one. Most of our alerts are pre-filtered in the following ways:
-
-Filtering out unwanted alerts (development alerts, informational alerts, low severity).
-
-Running API calls, ES|QL lookups, and list checks for alerts that can be closed with one or two lookups.
-
-Deduping for high-volume alerts (more than 15 per hour with the same kibana.alert.rule.uuid).
-
-New for auto-closure is that after we post to the case and Slack, we check the auto-closure thresholds specified above and, if the case meets all of them, we close it. We built the auto-closure thresholds and the child workflow entirely from an IF condition and API calls (not an agent), so there’s no room for interpretation about which thresholds must be met. Cases are closed with the correct custom fields and tags every time. The following check_autoclose_conditions step was added to our Agent Brainstorm Workflow that we discussed in the last post:
-
-- name: check_autoclose_conditions # The IF conditions live here instead of inside the child workflow so the child only launches for alerts that qualify, which cuts noise. type: if condition: ${{ steps.format_confidence_and_benign_verdict.output.verdict_is_benign == 'true' and steps.format_confidence_and_benign_verdict.output.confidence_numeric > 89 and steps.resolve_patternfinder_fields.output.uniqueness == 'COMMON' and steps.resolve_patternfinder_fields.output.fp_benign_pct_numeric > 89 and steps.resolve_severity.output.current_severity == 'medium' }} steps: - name: CloseCase_Auto_Triaged_By_AI type: workflow.execute with: workflow-id: closecase-auto-triaged-by-ai inputs: case_id: "{{ steps.CaseIDLookup_ByAlertID.output.case_id }}" ai_verdict: "{{ steps.SummarizerAgent.output.ai_verdict }}" ai_confidence: "{{ steps.SummarizerAgent.output.ai_confidence }}" uniqueness: "{{ steps.resolve_patternfinder_fields.output.uniqueness }}" percentage_false_positive_or_benign_last_50_cases: "{{ steps.resolve_patternfinder_fields.output.fp_benign_pct_numeric }}" case_severity: "{{ steps.resolve_severity.output.current_severity }}" source_automation: "[Kibana_Workflow]{{consts.workflow_name}} - {{execution.url}}" else: - name: debug_autoclose_skipped type: console with: message: |- Autoclose skipped - one of the following thresholds was not met: ai_verdict={{ steps.SummarizerAgent.output.ai_verdict }} confidence={{ steps.format_confidence_and_benign_verdict.output.confidence_numeric }} uniqueness={{ steps.resolve_patternfinder_fields.output.uniqueness }} pct_fp_benign={{ steps.resolve_patternfinder_fields.output.fp_benign_pct_numeric }} severity={{ steps.resolve_severity.output.current_severity }}
-
-How auto-closed cases are tagged and sent to Slack
-
-Once a case is confirmed to meet our auto-closure thresholds, we add the tag AutoClose_AI_Triaged, which lets us measure the percentage of cases that are auto-closed versus worked manually by analysts. We then close the case, we place the AI summary prefixed with Auto-Closed in the Close Notes field that analysts would normally fill out.
-
-We’re still sending these cases to Slack with the summary prefixed Auto-Closed. This gives us more visibility about which cases AI triage is auto-closing, and we don’t have to comb through the case queue.
-
-Less than 30% of our cases are now manually triaged
-
-Over the last month, of the cases that reached the analyst queue (after merging and filtering), 71% were closed or directly supported by AI and automation:
-
-Resolved by AI triage with little or no manual work: 28%. Agentic triage closed 12% with no analyst interaction, and analysts closed another 16% with a single click on the Close Case: AI Correct button that we covered in the last blog.
-
-Closed with AI assistance: 19%. Analysts used our internal incident response (IR) Model Context Protocol (MCP) server to query cases and alerts, as well as data, across all security clusters in plain language, rather than manually writing ES|QL. This let the analysts investigate and close faster.
-
-Handled by other automation: 24%. Specifically, 11% were closed through distributed alerting (that is, the user confirmed that the activity was theirs), and 13% were merged by analysts using a Merge Case button.
-
-What we’re building next
-
-Beyond expanding to high severity and adding auto-remediation, we expect agent accuracy to keep improving as we add more context and tune our prompts. Higher confidence means that more cases will clear our thresholds without our intervention. The more cases that we can confidently auto-close, the more detections we can turn on, improving overall visibility without adding to analyst workload.
-
-To maintain accuracy, we plan to add a QA Agent that samples cases and verifies the findings using a different AI model than the one that our triage agents currently run on. We also plan to build a model comparison workflow that runs the same set of cases through two models and calculates the accuracy of each, so we can test a new model before upgrading our triage agents.
-
-Stay tuned for additional blog posts, where we’ll explore our AI triage progress further.
-
-Frequently asked questions
-
-Will there be an agent bias toward true positive or false positive, based on past cases?
-
-This is something we built our prompts to avoid. We’ve seen very similar correctness rates among malicious cases (90%+), which suggests that the model isn't just defaulting to the majority verdict. Our agents have done fairly well at avoiding bias, but it remains a concern as we continue to monitor and tune this process. Following is a line from our Investigation Agent prompt:
-
-Do not assume benign from history alone when the current behavior differs from prior cases. When the current alert closely matches analyst-closed benign cases (same identifying fields, same behavior), history is strong evidence and should drive the verdict.
-
-How will we decide which detections are noisy and need tuning?
-
-Our team wrote a blog post that covers how we decide on which alerts need to be tuned. We’ll implement the AutoClose_AI_Triaged tag into this process so the detection team can review patterns with alerts that are frequently auto-closed.
-
-### [UK Government Backs Ofcom Crackdown on Social Media Fraud](https://www.infosecurity-magazine.com/news/government-ofcom-crackdown-social/)
-2026-12-03 · Infosecurity Magazine
-Evidence: press · single source · full text
-
-> They also suggest testing for vulnerabilities in AI tools that could be exploited by criminals, according to the government
-
-The UK government has finally put its weight behind Ofcom proposals designed to tackle fraudulent online advertising, a major source of revenue for scammers and social media companies.
-
-A notice penned by the Treasury and Home Office on December 1 is a response to the regulator’s recent consultation on its Fraudulent Advertising Code, a key part of the Online Safety Act.
-
-Although the legislation was enacted in 2023, this particular provision is still pending, and in the meantime fraud has flourished online.
-
-The proposals include forcing tech companies including social media platforms to run checks on anyone applying for an advertising account and banning persistent offenders. They also suggest testing for vulnerabilities in AI tools that could be exploited by criminals, according to the government.
-
-Read more on online scams: Online Scam Volumes Double to Overtake Phishing
-
-Ofcom’s online safety policy development director, Jon Higham, said tech firms have historically not done enough to police their platforms.
-
-“We’ve proposed nearly 40 measures for companies to adopt to protect users, crack down on scams and prevent bad actors from continuing to exploit their services,” he added.
-
-“There’s no need for platforms to wait – they can start making improvements for their users now. Those that fail to comply with their legal duties, once they take effect, should expect to face serious consequences.”
-
-According to the legislation, Ofcom will theoretically be able to fine companies that fail to comply with their obligations to prevent fraud either £18m ($23m)or 10% of worldwide revenue – whichever is higher.
-
-Fraud Crackdown Long Overdue
-
-Experts urged the government and regulator to accelerate the plans.
-
-“Further consultation and phased enforcement give criminals time to scale their AI-driven operations,” said Jonathan Frost, director of global advisory at behavioral intelligence firm BioCatch.
-
-“The government should prioritize bringing the fraudulent advertising duties into force. In the interim, the largest advertising services keep the revenue from scam adverts, while banks reimburse eligible victims and absorb much of the loss.”
-
-The banking industry has long called for tech firms to take more responsibility for the scams that often start on their platforms.
-
-Industry body UK Finance repeated the calls on November 25 after revealing total fraud losses increased to nearly £660m ($863m) in the first half of 2026, driven by a 22% increase in authorized push payment (APP) scams, which reached £316m ($410m).
-
-Among the most common or highest-grossing for cybercriminals include investment scams, purchase fraud – where a victim pays for something that never arrives – and advance-fee fraud, where they pay a fee or deposit for a non-existent item.
-
-Social media companies earned nearly £3.8bn ($5.2bn) in revenue from malicious ads in Europe last year, off the back of almost one trillion impressions, according to a Juniper Research study published in February.
-
-“Scam adverts will stay on these services until they cost more than they earn,” argued Frost “Whether through fines or contributions to reimbursement, the cost of the harm must fall on the providers that profit from it.”
-
-### [Hackers have a new AI tool called ARTEX that turns one person into an army of hackers. It's causing global chaos.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU04wZXRBenlkNEwwQV9VNVgtX0xUeTVpVEd0dURtQWhSb2IzU3hmNFVIQkJ5TkxVZUtyZnBxSXZtOXdncnJVZ3F2bGR3SzF1ZmZsc3BjX2VnWGR1ZFhxQl8xRldPWTRyVVZENlRIUjhVQVlzSlZDb2R5SFpFTTJrcl9EYk5pSjBIUkQ4XzBBUUFHZTRsZFhvNUxxWlB1akp3ZWk2VXpicHBjU2JVZWVKYWRiVWpfUmdzTVhR?oc=5)
-2026-12-03 · Google News: Optiv · Optiv
-Evidence: aggregator · aggregator only · no text
-
-### [Accenture Responds to INC Ransomware Group’s Data Theft Claims](https://news.google.com/rss/articles/CBMilgFBVV95cUxQREdvR3hBX0xpZFQ3bFp4dVNEU2VoLUxHam5NVU1OejBJVndwSWl3c1dOTDdXUW40NU1UOU8yZ2JnMWR6VXNDSmJiTzBwdnZ1QVJkZ3cyam1tY0Q2V08yVmE0cDJZR1loc0VyX3ozSS1GeVJySTBwRWI2NEZPMW1FOWoycFZ3QzUtWEN6bF80QmhMMUpRYlHSAZsBQVVfeXFMT3FLMTYwOXJ4ZGJjbFBkMHlDdHh0RE8tLUhDaW1yNjV0eXc0dGZaYmNjYkVINm9vdkdqMGIwaGszZUM1WW9seEhzUmtwN1ZYNVBmTllCdXNiODl5eDdZNXlJYlotSmU2WHBZUU1HeHFvdkw3ODNkOWh1eDJxV2JyQklqblozUk02WkJXeXhnbGgwQlhmOHV1RTdtdEU?oc=5)
-2026-12-03 · Google News: Accenture · Accenture
-Evidence: aggregator · single source · no text
-
-### [Accenture and Foxconn hit by INC and WhiteArmor Ransomware Gangs in separate Cyberattacks](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnJBVG5PbllJTVpOWEpGX3NtcEllelQyQkpPeUpQT0hqZFV0dlhFOC1pS2lYOEgwell0YlhZY0ZyNmVjQlRoUUY2RGpybnMwMndTSmpEbHZuTFphd3paRGNlTlo4V1p2dU5BNTQxdkczVHpKcWFuaHVfOWpOcVp1NzNmdUFaWERLalBPZ1JOa0JOejJNb1poWV9wRjcwdGJxc0tNMXdoVExnbTRWTVRaR2l3cGZnOVY0ZDljWmpRM1lGM3hKdExvVQ?oc=5)
-2026-12-03 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
 ### [Supply chain resilience in a semiconductor-powered world](https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world)
 n/d · McKinsey Insights · McKinsey
 Evidence: first-party · single source · excerpt only
@@ -76264,7 +75756,7 @@ Evidence: first-party · single source · excerpt only
 Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply stability will gain a competitive advantage.
 
 
-## Mergers & Acquisitions (10)
+## Mergers & Acquisitions (11)
 ### [Proofpoint Completes Acquisition of Varonis](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis)
 2026-12-28 · Proofpoint Blog · Proofpoint
 Evidence: first-party · single source · full text
@@ -76339,11 +75831,11 @@ Evidence: aggregator · aggregator only · no text
 2026-12-16 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
-### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5)
+### [Accenture acquires Indigo Consulting to expand identity cybersecurity services](https://news.google.com/rss/articles/CBMicEFVX3lxTFBwVEpiNVk0cEowWUpkbG84WGhXb2VTUXI0a1ZRNTk0UUxEd3RuZHZ0bDdUSTl3amZRdS1kSU9OTEdwbEt3ZFBYVjhKUWF1WDctWUYtalUzbm9qRVFLN1c0bHFlMlNhN1BVeXVHUlctY0M?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
-### [Accenture acquires Indigo Consulting to expand identity cybersecurity services](https://news.google.com/rss/articles/CBMicEFVX3lxTFBwVEpiNVk0cEowWUpkbG84WGhXb2VTUXI0a1ZRNTk0UUxEd3RuZHZ0bDdUSTl3amZRdS1kSU9OTEdwbEt3ZFBYVjhKUWF1WDctWUYtalUzbm9qRVFLN1c0bHFlMlNhN1BVeXVHUlctY0M?oc=5)
+### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
@@ -76365,8 +75857,12 @@ By integrating Crimson Ray with Cisco’s extensive network, cloud and identity 
 
 Cisco continues to prioritize the integration of intelligent, governed workflows to support the world’s largest security operations, leveraging the data gravity of the Splunk platform to provide comprehensive threat detection and identity governance.
 
+### [Optiv consulting unit rebrands as Vobis ARC following acquisition](https://news.google.com/rss/articles/CBMingFBVV95cUxNbkhrUkFVQUVzakRGaTE0SWdweUtLSlczZEhtTUZYMFZXM3o5aEd2UkhJTk9mX0pQcGNUcndHSkJzbzctWXNxUnVHT1o5cHB1SVVIQUpRMEZIWXQ1eGRWUVZMWndtdk1tYzR6VG9aWWpKekRZbVAxb0h4aHRjZGotR3lsZ0NqYzBtU1VWQjgwcTlMNDBaLUVnODFES25LZw?oc=5)
+2026-12-10 · Google News: Optiv · Optiv
+Evidence: aggregator · aggregator only · no text
 
-## Business & Industry News (35)
+
+## Business & Industry News (33)
 ### [Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data; Settlement Requires Security Improvements](https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/)
 2026-12-29 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -76931,7 +76427,7 @@ Evidence: aggregator · aggregator only · no text
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [Earnings call transcript: NCC Group posts FY 2026 turnaround as shares sink 18.8%](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYVhSWEVscFBLTzJPSXVSMjhzVFBIbm01M21lbTdtUHlNcVB5ZXFWQUVla1c2VGF4R1I3VjVINk9sOFlKWVlGcWo0Y2cySGxRR1RVWFc1Z2lnT2hGX01MSTVZOUU3aUE2TXR6SzFYWnlVUzNHSVN3Q1MtM1dvOVN2QWVqVGhteTU4TzVRWHVJZnd1NkFMWE9kVnY1SUFSanVhNDRaUWJjME5qOGY3UEZRYnRpQ21wWS1TZ18wbWl1d0V0dThfakE0Z2N2Yzh5R3R0Q3BtMVdn?oc=5)
+### [NCC Group PLC (NZB.SG) H2 FY2026 earnings call transcript](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTWpIOHFnNWxSVzE0MHo4NmdmQldFenZDb3k5VldGc3F4MEVHcW1QeTQzRFBkeDNCNzFyTVlQMDNUTHR2dWZsRW1EbnhxNkM5eGNIbnN2d25EWFVRWWl5d3pTZWZwMWVYb3lDQzZuYzhBRlRiUTkya3R3cGg2RFhiQ1lBSktwek5tOGlkWGZJLXVfdw?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
@@ -77031,72 +76527,8 @@ Without a doubt, “it’s not something that we can ignore,” said Gary Brickh
 
 Read More HERE.
 
-### [CrowdStrike Named the Frost Radar™ Visionary Leader for Endpoint Security](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-frost-radartm-visionary-leader-endpoint)
-2026-12-03 · CrowdStrike IR News · CrowdStrike
-Evidence: first-party · 2 sources · excerpt only
 
-> 3, 2026-- CrowdStrike (NASDAQ: CRWD) today announced it has been named the Visionary Leader in the Frost
-
-CrowdStrike ranked highest in Growth and Innovation among all vendors, defining the new era of endpoint security: securing AI agents where they execute AUSTIN, Texas --(BUSINESS WIRE)--Dec. 3, 2026-- CrowdStrike (NASDAQ: CRWD) today announced it has been named the Visionary Leader in the Frost
-
-### [Proofpoint Named a Leader in the 2026 Gartner Magic Quadrant for Email Security](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security)
-2026-12-03 · Proofpoint Blog · Proofpoint
-Evidence: first-party · 10 sources · full text
-
-> “As malicious actors increasingly leverage agentic AI, attacks are getting better at emulating normal behavior, making them harder for behavioral detection models to identify
-
-Proofpoint recognized for its Ability to Execute and Completeness of Vision as email security evolves for the agentic AI era
-
-SUNNYVALE, Calif., December 3, 2026 – Proofpoint, Inc., a global leader in human and agent cybersecurity, today announced it has been named a Leader in the 2026 Gartner Magic Quadrant for Email Security. This marks the tenth time Proofpoint has been recognized as a Leader in Gartner Magic Quadrant research covering email security, including seven consecutive times through 2015 and each edition published since the report returned in 2024. Additionally, in the companion 2026 Gartner Critical Capabilities for Email Security report, Proofpoint received the highest or tied-for-highest score in all five use cases: Core Email Protection, Outbound Security, Integrated Email Security, AI-Era Threat Defense and Observability, and Communication and Collaboration Security.
-
-Gartner evaluated 19 vendors for its November 2026 report and recognized Proofpoint as a Leader for its Ability to Execute and Completeness of Vision, with Proofpoint highest in Execution.
-
-“We believe being named a Leader reflects both the strength of our email security today and where we are taking the market next,” said Tom Corn, executive vice president and general manager, Threat Protection Group at Proofpoint. “As malicious actors increasingly leverage agentic AI, attacks are getting better at emulating normal behavior, making them harder for behavioral detection models to identify. Email security has to evolve from simply identifying what looks like abnormal behavior to understanding the context and intent behind an interaction. That is what we are building at Proofpoint.”
-
-Email remains a primary entry point for cyberattacks, but the nature of those attacks is changing rapidly. Proofpoint has observed a 46% year-over-year increase in email threat volume, while campaigns such as business email compromise (BEC) have increased 27%. At the same time, attackers are increasingly exploiting trusted identities and legitimate services and using AI to make social engineering more convincing and scalable. These attacks often lack the malicious payloads and other obvious indicators that traditional defenses were built to detect.
-
-As threats become harder to distinguish from legitimate business interactions, organizations need email security that goes beyond analyzing content in isolation. Effective protection increasingly depends on understanding who is communicating, the context of the relationship, and the intent behind an interaction, while connecting signals across email, collaboration applications, and the browser.
-
-Proofpoint has continued to advance its threat protection platform to address this changing landscape. Key innovations over the past year include:
-
-Advancing email protection with intent-based defense: Proofpoint introduced its Agentic Collaboration Security system, bringing together the Proofpoint Knowledge Graph, Nexus Intent-Based Detection, and purpose-built security agents. Nexus analyzes business context, relationships, and threat intelligence to determine the intent behind an interaction, helping detect sophisticated threats that may otherwise appear legitimate.
-
-Unifying gateway and API-based email protection: Proofpoint brought together its Secure Email Gateway and Core Email Protection API within an integrated architecture, combining pre-delivery and post-delivery protection with shared threat intelligence, behavioral signals, and investigation workflows. Core Email Protection API is now integrated into Threat Protection Workbench, providing security teams with a unified view of inbound and internal threats and the broader attack chain.
-
-Extending continuous protection from email into the browser: Proofpoint introduced Advanced Browser Protection, connecting email threat intelligence with browser-native protection to help stop attacks that weaponize links after delivery, abuse authentication workflows, steal credentials, or otherwise move from the inbox into the browser.
-
-Using agents to reduce manual security operations: New agentic capabilities automate labor-intensive investigation and response tasks, including reconstructing attacks, identifying related messages, and determining blast radius. The Satori Abuse Mailbox Agent also automates the analysis of user-reported email, helping security teams respond consistently while reducing analyst workload.
-
-Deepening protection for Microsoft 365 environments: Proofpoint continues to expand its integration with Microsoft, including Core Email Protection API for Microsoft 365 and participation in Microsoft's Integrated Cloud Email Security ecosystem, giving organizations greater flexibility to strengthen native Microsoft protections with Proofpoint's threat intelligence and detection capabilities.
-
-Proofpoint analyzes trillions of emails, URLs, and attachments annually across more than 3.4 million customers, providing a global view of attacker infrastructure, techniques, and campaigns. This intelligence powers protection across email, collaboration, and browser environments, and helps organizations identify emerging attacks before they become widespread.
-
-For more information on Proofpoint’s Core Email Protection offering, please visit: https://www.proofpoint.com/us/products/threat-protection
-
-Read our blog at: https://www.proofpoint.com/us/blog/threat-protection/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security
-
-Gartner Disclaimer
-
-Gartner, Magic Quadrant for Email Security, Max Taggett, Franz Hinner, Deepak Mishra, 23 November 2026
-
-Gartner, Critical Capabilities for Email Security, Franz Hinner, Max Taggett, Deepak Mishra, 30 November 2026
-
-Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose.
-
-Gartner and Magic Quadrant are trademarks of Gartner, Inc., and/or its affiliates.
-
-The highest score is shared between two vendors for Core Email Protection Use Case.
-
-About Proofpoint, Inc.
-
-Proofpoint, Inc. is a global leader in human and agent cybersecurity, securing how people, data, and AI agents connect across email, cloud, and collaboration tools. Proofpoint is a trusted partner to over 80 of the Fortune 100, over 14,000 large enterprises, and millions of smaller organizations in stopping threats, preventing data loss, and building resilience across people and AI workflows. Proofpoint’s collaboration, data, and AI security platform helps organizations of all sizes protect their people, defend their data, and adopt AI securely and confidently. Learn more at www.proofpoint.com.
-
-Connect with Proofpoint on LinkedIn
-
-Proofpoint is a registered trademark or tradename of Proofpoint, Inc. in the U.S. and/or other countries. All other trademarks contained herein are the property of their respective owners.
-
-
-## Policy, Legal & Compliance (60)
+## Policy, Legal & Compliance (56)
 ### [ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
 2027-01-01 · The Hacker News
 Evidence: press · single source · full text
@@ -77393,40 +76825,6 @@ The people exercising these powers will soon, though, have very similar ones tur
 
 While Congress is supposed to act as a check on the executive branch, it hasn’t been as aggressive as it could be—largely a function of a supine Republican majority acting as if its constitutional role is to facilitate the exercise of presidential power. Members of Congress can and have sent letters asking companies and federal agencies to answer questions about DHS’s use of administrative subpoenas, but those requests don’t carry the force of law. Traditionally, executive agencies have nevertheless tried to be responsive, but lately some congresspeople have talked openly about how agencies have refused to cooperate with their requests.
 
-### [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
-2026-12-26 · The Hacker News
-Evidence: press · 2 sources · full text
-
-> "Victims transferred their cryptocurrency after receiving falsified proof of payment and were then asked to pay additional fees or provide personal information before funds...
-
-A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.
-
-The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance scams, online sextortion, investment fraud, money laundering associated with illegal online gambling, Business Email Compromise (BEC) fraud, and e-commerce fraud.
-
-Coordinated by INTERPOL, authorities blocked approximately 163,000 bank accounts and froze 50 virtual asset wallets. The seized assets include about $132 million in government-backed currency, $8 million in virtual assets, and $2 million in physical assets such as properties and cars.
-
-The fraud and money laundering cases have resulted in hundreds of victims and losses amounting to tens of millions of U.S. dollars. Among other highlights were -
-
-Freezing of about $.6 million in stablecoins by authorities in Palau in relation to suspected scam center activities.
-
-Recovery of $13 million by Cambodian authorities after a Singaporean company was targeted by a BEC scam.
-
-Arrest of three individuals in Nigeria for allegedly running a sophisticated romance and fake investment scam that targeted a victim in the Republic of Korea, causing them to lose over $10,000 worth of virtual assets. Five website domains hosted outside of Nigeria were also seized.
-
-Discovery of a cryptocurrency escrow scam targeting holders of devalued digital tokens.
-
-"The fraud method [...] involved criminals using social engineering techniques to identify victims and entice them to sell their holdings through fake escrow platforms under their control," INTERPOL said.
-
-"Victims transferred their cryptocurrency after receiving falsified proof of payment and were then asked to pay additional fees or provide personal information before funds could be released, leading to financial losses and data theft."
-
-The seventh iteration of Operation HAECHI involved 48 jurisdictions. It was funded by the Korean National Police Agency (KNPA), alongside support from private sector partners Meta and Singapore-based blockchain intelligence firm Uppsala Security. Meta has disabled more than 222,000 user accounts and 11,000 ad accounts for promoting violating content or providing infrastructure to scam networks.
-
-Operation HAECHI-V, which was announced in December 2024, led to the arrest of more than 5,500 suspects involved in financial crimes and the seizure of more than $400 million in virtual assets and government-backed currencies. In September 2025, INTERPOL revealed that over $342 million in government-backed currencies and $97 million in physical and virtual assets were recovered following HAECHI-VI.
-
-"This edition of Operation HAECHI underscores yet again the importance of coordinated police action in recovering the proceeds of fraud," Tomonobu Kaya, director of the INTERPOL Financial Crime and Anti-Corruption Centre, said.
-
-"INTERPOL's secure channels and tools enable authorities to quickly stop fraudulent transfers and follow criminal assets across borders. With the General Assembly's endorsement of the Silver Notice as a permanent capability, member countries now have another powerful means of tracing illicit funds."
-
 ### [Hong Kong audit regulator requires immediate reporting of significant cyber incidents](https://news.google.com/rss/articles/CBMigwFBVV95cUxOc09SUXR3RWIwS2pkS0VTZjlYcWdHdEwzMUhGMllWM0JkeXpmTmd2bDhBYlJDY3A3VFVSbjk4QlNrVW13VmxlUjA0M2pKcFVUaXRMQXp5RmtVbHdqRjNoWU0zaDlEUENESW1yckV1V0VaeHJ2STBZQTI0TEMwLTh6ZnJsUQ?oc=5)
 2026-12-25 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
@@ -77601,10 +76999,6 @@ Evidence: press · 3 sources · no text
 
 ### [SOC 2 Trust Services Criteria: 2027 updates](https://news.google.com/rss/articles/CBMilwFBVV95cUxOclpiQU1KNU5lSl9TTjlyTkplcEg4aDVmeVAtampLYnlENU5Ed3BFZm5SZUdWZ2ZWdk5WMll0cDB0eGhmVGtVbDVJSjd1eGdBRGktTnNKU3QzM0JSQm8xY3hTWmpkd0xqZ0JyT29BdVVUVThud0NlTUdLSFJGbjRzNXlieDM5Mm5tazRqQUg3NUR4SzhHdkRv?oc=5)
 2026-12-22 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
-### [Chief Ethics and Compliance Officer Survey 2026](https://news.google.com/rss/articles/CBMigAFBVV95cUxOeU8wWmNMcElybGV6M2FlNk0wWFQxclh6WTNYMmZtNS1HWXBLckxKOEN2SkFrTkRpWmxQekFVa3V6RFp6MlM5QTdHeDF4cGVJZzk4eG91WVlPV1JUZHR5NXhxa29uc3Rfa21kd0NUMFd6cnBwVXRXeGZ6OXhDdno2RA?oc=5)
-2026-12-22 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
 ### [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/)
@@ -77808,7 +77202,7 @@ Deploy endpoint detection and response (EDR) solutions on all devices that acces
 Establish and enforce protocols prohibiting the download and execution of code on company devices and personal devices (if permitted for company use) as part of external hiring processes
 
 ### [Deloitte faces class-action lawsuit over US payroll data breach](https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5)
-2026-12-18 · Google News: KPMG · Deloitte
+2026-12-18 · Google News: PwC · Deloitte
 Evidence: aggregator · aggregator only · no text
 
 ### [US Justice Department caught up in AI-powered NemesIIS hacking spree](https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290)
@@ -79169,6 +78563,10 @@ From now, existing European CNAs and Roots eligible to join the ENISA TL-Root hi
 
 The announcement was followed by the addition of new European CNAs, including password manager Passbolt.
 
+### [Global bank CEOs bullish on growth, but regulation tops threats: KPMG | NZ Adviser](https://news.google.com/rss/articles/CBMiswFBVV95cUxQcno2cjNoRUFYeml1cTc1UzV2elpKazQ5MVlVNkVzUnBUMGlEMXl1YkFCZTIxRVNOTTVHaUx6Y1BlUEIzYmhpQ2ZxMVVBQzhSSzRVeVY1YTJad1ExZnYyUXZ1dUJYSl8xUWRmT2ZYZnQtdW5FcUUwZXgtWC1MRlVxb2hsZ1hlMGxMUDNHSlBHTVlTX3FOU0NWMUtraHRNSy1PZEdwd21iRVZLQXFCNFpFS0JLYw?oc=5)
+2026-12-04 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
 ### [NSA Advises Inventorying Your Cryptography First: Here's How to Start Today](https://snyk.io/blog/nsa-post-quantum-cryptography-inventory-cbom/)
 2026-12-04 · Snyk Blog · SentinelOne
 Evidence: first-party · single source · full text
@@ -79369,64 +78767,8 @@ Start with the PQC Readiness dashboard to identify a priority service and build 
 
 See our Product Briefing or Demo Video to see how Vectra AI approaches PQC readiness.
 
-### [NSA Calls for “Immediate” Transition to Post-Quantum Cryptography](https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/)
-2026-12-03 · Infosecurity Magazine
-Evidence: press · 10 sources · full text
 
-> However, it also claimed that threat actors are already performing harvest now decrypt later (HNDL) attacks, where encrypted information is scooped up now with a view to...
-
-The US National Security Agency (NSA) has called on the operators of the nation’s most sensitive information and communications systems to immediately begin their journey to quantum safety.
-
-The NSA’s cybersecurity advisory, published on December 2, is intended for owners, operators and vendors of “National Security Systems” which support sensitive military, government and intelligence functions.
-
-It warned that delaying these vital modernization efforts “exposes sensitive information, increases costs, and disrupts critical mission systems.”
-
-The NSA added that cryptographic algorithms in firmware signatures and hardware roots of trust are particularly challenging to update, meaning any new devices should feature “quantum-resistant protections” or else require costly hardware replacements.
-
-Read more on PQC: CISA Releases List of Post-Quantum Cryptography Product Categories
-
-The agency’s urgency is partly informed by continued breakthroughs in the development of cryptographically relevant quantum computers (CRQCs). These will bring forward “Q-day” – the moment when machines capable of unscrambling asymmetric encryption emerge.
-
-However, it also claimed that threat actors are already performing harvest now decrypt later (HNDL) attacks, where encrypted information is scooped up now with a view to decrypting it when CRQCs arrive.
-
-The NSA also cited advances made by frontier AI, like the Anthropic research which may lay the groundwork for the cracking of two NIST-backed post-quantum cryptography (PQC) algorithms.
-
-Also yesterday, Big Tech issued a brief statement penned by Anthropic, AWS, Cloudflare, Google, Microsoft, OpenAI and Oracle which backed a more anodyne notice about PQC authored by CISA, the NSA and the Office of the National Cyber Director.
-
-Next Steps for Organizations
-
-The NSA urged NSS owners and operators to prioritize implementation of Commercial National Security Algorithm Suite 2.0 (CNSA 2.0), identify “quantum-vulnerable” cryptographic dependencies and establish modernization plans.
-
-It provided the following checklist of immediate actions:
-
-Build an inventory of cryptographic dependencies, including public-key algorithms, digital signatures, and firmware validation mechanisms
-
-Prioritize quantum-resistant firmware signatures and hardware roots of trust
-
-Specify CNSA 2.0 requirements in new technology
-
-Develop transition plans for fielded equipment, including hardware replacements when necessary
-
-Ensure systems support cryptographic agility, which means sufficient processing power, memory, and the ability to absorb future algorithm updates
-
-Track and report quantum-vulnerable systems
-
-Nicholas DiCola, chief AI security and customers officer at Zero Networks, warned that the process would take time.
-
-"I don't think organizations will be able to run out and replace all cryptography tomorrow. That doesn't mean they can't enact a plan to get there in the near future,” he said. “I think the rumor that AI had cracked RSA 2048 spawned this and rather than wait for that to happen, the NSA is trying to help organizations think about getting ahead of the issue."
-
-The timeline for PQC migration from the National Cyber Security Centre (NCSC) urges large organizations to have a migration plan ready by 2028 and to complete migration by 2035.
-
-### [Booz Allen Soars 12% as SAIC Raises Guidance and NSA Urges Post-Quantum Encryption Push](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSGtQSzBJOHR5X3VZTnVGSDFPdGZqMHJmSk9nVklfeUNrZk1USWdPU1Q4WFZ6NmJMRUk0eU9MMUdGQkNDUlBpanJsRjZhcDRMbzBsTEJ3Y2JoRDlyRXYzVXpJTDRRMmZXVWRlQVdvTW11WEhlTl9obTBxa1dBRnMxRUt3UVNKYzJwZEZNUFZOV0FKZkQxOWpnYkhhWHo0VlBCSWZWdE1EelEzRE5pYU11TlRR?oc=5)
-2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
-### [Booz Allen Hamilton (NYSE:BAH) Jumps 12% as NSA Urges Swift Move to Post-Quantum Cryptography](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0c4TXhVbDBFNjBNT1Exd21PY0NIclVTcm9YZWNnSlR4TXdqR0tNU3NuZU52WEN1UllzX3V3eld2OGlLVURDQjZsbm1CUU5XN0REMkhycXM2b2wxRy12RExOSS0wMTd3Z18wT2w5ZjQzaGExYlcwaGVzUk9WQmNqYkVFV3dwSDl4NE9UYUVBNEh6TFZ3d3lGTDN3OUJuX04zZ2haak5WVWlvUXdGa0FpNGhHYm4taWUwdkJlbzVSU0tJM2s?oc=5)
-2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · 10 sources · no text
-
-
-## Product & Roadmap (50)
+## Product & Roadmap (52)
 ### [Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html)
 2026-12-31 · The Hacker News
 Evidence: press · single source · full text
@@ -80324,7 +79666,7 @@ Rashmi Thakkar
 Rashmi is a Sr. Technical Account Manager at AWS who specializes in Perimeter Protection, with a focus on AWS WAF and AWS Shield Advanced. She helps organizations design and strengthen their edge security, building protections that fit their applications, traffic patterns and threat landscape. She works closely with customers to help them get the most out of AWS, improving their security posture, resilience and operational efficiency.
 
 ### [Introducing global rate limiting](https://blog.cloudflare.com/global-rate-limiting/)
-2026-12-21 · Cloudflare Security · Cloudflare
+2026-12-21 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > This capacity also allows us to absorb huge DDoS attacks without customers noticing
@@ -81344,6 +80686,10 @@ Hardening company networks with the services of Mandiant Consulting
 Accelerating threat investigations with services from Google’s Security Operations (SecOps) team
 
 Image credits: Google / Stock all / Shutterstock.com
+
+### [Navy: Booz Allen Hamilton awarded Cyber Integration and Test IV (CIT-IV) task](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0JDS1pRR0tWNHA5TEloam55UFh2NWhJaXZueEFRaUpVN2NWZ0ZoaDZhaVdXUTFwd19YQWk5c2NKUzViRE45NGE4RzB5VUdJODRreWdVbm9XX09ibHB6d09FM3ZyczVHd01jeXJVRHpQVDZZYm8zYk5sWFVKamxaVkc4ZE5oVV80NVVnSlNmQ0k2N1BxdlF5T3FaNlA4WEF1?oc=5)
+2026-12-17 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
 
 ### [Introducing Claude Conjectures](https://www.anthropic.com/conjectures)
 2026-12-17 · Anthropic News · Secureworks
@@ -83279,7 +82625,7 @@ A new certificate format that makes post-quantum certificates practical on the w
 
 The post Silverfort’s post-quantum readiness plan and roadmap: A letter from our CISO appeared first on Silverfort.
 
-### [Crogl Expands U.S. Military Cyber Defense Work Through Army’s Project Griffin](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYW8xdUh1dzkyRDBhc3VqSG1KV2l5MTMzY2UxUzdNaENleXEyOUpwYmt2amoweWd2SWJuRVFEbUJHc0MtdlBaOGZxeFhURk9LbHZsVUc2dlpNWTNDcnNmVUhYV2tQMVprS2VobHZydDJ1a2xNa1dBSmdlNzc0ZTNYRXptclU2YkpzTktoQlFlM1RZN1dBeklfSkRB?oc=5)
+### [Crogl Expands U.S. Military Cyber Defense Work Through Army’s Project Griffin](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZk84MzM4WnZIejdEU2hBM1hjRkc4SmdKQWh1WUhFYlp5N0lNenZSTlc0Q0Z4cmJldGdicjRDRHBaTGlPRnQ1cVE0d21lZTNnQlN2NTFjVGIweXJBR2JmeWljS0pneFVDTjZjb1otS2t0YmlZbGJBX013bzdzZnpBSGYwdDhSck9zQ3JSeGxTaUFhRzh3ay1rNFFhRlN6Nzk5R1Y0SGoxX28tZ0wtVTZDa2JHRmo3MjRERDBlTEQ5dzNEZkQ5emp2UWNEOTFYR0tDaXBJQUhhWmtRQUFoZ0FDa2V3?oc=5)
 2026-12-15 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
@@ -83463,6 +82809,92 @@ Forward-Looking Statements
 
 This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that involve risks and uncertainties, including statements regarding the Notes offering, the Merger and the expected use of proceeds therefrom, which statements are based on current expectations, forecasts, and assumptions and involve risks and uncertainties that could cause actual results to differ materially from expectations discussed in such statements. These forward-looking statements are only predictions and may differ materially from actual results due to a variety of factors including, but not limited to, Proofpoint’s ability to complete the offering on favorable terms, if at all, the ability to consummate the Merger, and general market, political, economic and business conditions which might affect the offering. All forward-looking statements contained herein are based on information available as of the date hereof and Proofpoint does not assume any obligation to update these statements as a result of new information or future events.
 
+### [Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
+2026-12-14 · Claude Blog · Anthropic
+Evidence: first-party · 2 sources · full text
+
+> We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG...
+
+Businesses have long relied on trusted local partners to help them adopt new technologies. As more businesses move AI into production, they need partners who bring deep technical expertise, with strong support behind them.
+
+Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab). We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG CNS, Megazone Cloud, and SK AX in Korea.
+
+Resellers sell Claude to their customers and hold the commercial relationship, while services partners help customers deploy and build with Claude. Many partners do both. By offering a dedicated reseller program, Anthropic will help businesses work with partners in their local languages and currencies, and through existing contracts with the authorized partners they already work with.
+
+In Japan alone, the number of enterprises using Claude has increased tenfold since October 2025, and partners in Japan and Korea have delivered some of the most sophisticated Claude deployments. For example, one of our launch partners (opens in new tab) rebuilt a 20-year-old project management system for a construction company in seven months.
+
+“Companies in Japan have long grown alongside local partners they trust,” said Hidetoshi Tojo, Executive Officer, Head of Japan, Anthropic. “With this reseller program, our partners can bring Claude to customers in their own language and currency, through the contracts they already have. We look forward to working with them to help more organizations in Japan put Claude to work safely.”
+
+“Companies in Korea are moving quickly from testing AI to putting it to work across their businesses,” said KiYoung Choi, Representative Director of Korea, Anthropic. “Our reseller partners know their industries and customers well, and this program gives them the training and support to help more organizations in Korea adopt Claude with confidence.”
+
+What this means for partners and businesses
+
+The new reseller program will help local partners scale faster through dedicated support and training from the Claude Partner Network. Businesses can find and work with partners that are trained, certified, and supported by Anthropic.
+
+Certification: A partner’s employees can build real expertise with Claude and earn certification through Anthropic Partner Academy (opens in new tab). Certification gives customers confidence in a partner’s ability to make Claude work for them.
+
+Structured support: Partners provide technical support to their customers, backed by Anthropic.
+
+Simple invoicing: Partners sell Claude directly to their customers through one contract and one invoice, in their local currency.
+
+Unified architecture: Partners can resell Claude on Amazon Bedrock. They can build with the architecture that works best for them and allow customers to use their committed cloud spend.
+
+Expanding the Claude Partner Network offers more choice for businesses and partners. Businesses can still buy Claude directly from Anthropic, or through Amazon Bedrock, Google Cloud, and Microsoft Foundry. For partners, reselling adds another way to serve their customers.
+
+### [Introducing a model router for Claude Enterprise](https://claude.com/resources/articles/auto-model-router)
+2026-12-14 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> ” Matching the model to the task At launch, Auto picks a model based on the type of work in the first message: Haiku 5
+
+A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level.
+
+People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose. To manage cost, some organizations set one default model for all users or limit access to frontier models, but that can also keep employees from using a more capable model when their work calls for one.
+
+The model router is designed to match the model to the task, so complex work gets a more capable model and simple work doesn't use more than it needs. That helps balance cost and intelligence, and team members don't have to choose a model for every chat.
+
+“From a rollout perspective, the new model router takes away a decision we’d otherwise have to train every user on. Staff get the right model for the job without having to think about it.”
+
+Matching the model to the task
+
+At launch, Auto picks a model based on the type of work in the first message:
+
+Haiku 5.5 takes on short, simple tasks, such as summarizing an email thread, extracting data, or fixing grammar.
+
+Sonnet 5.5 handles everyday work, such as drafting documents, updating records across connected apps, and completing finance and accounting tasks.
+
+Opus 5.5 takes on multi-step or high-stakes work, such as data analysis, and strategy and planning.
+
+How Auto matches models to tasks may change over time, including as new models become available.
+
+Auto picks a model once there's a specific task, such as drafting a document or analyzing data. If a chat opens with a greeting like "Hi, Claude" or a general question, it usually starts on Sonnet 5.5 until there's a task to match. Once it picks, the rest of the conversation generally stays on that model to preserve the prompt cache. With prompt caching, Claude can reuse the earlier conversation, typically at about 5–10% of the standard input cost, instead of reprocessing it with every message. Each model has its own cache, so switching mid-chat means reprocessing the full conversation at a higher cost.
+
+Once admins enable Auto, it becomes the default in the model picker for members who have access to it. Team members can still switch to any other model available to them.
+
+Managing cost
+
+Auto’s impact on cost depends on your organization’s mix of work and the models you use today. Organizations with more complex work may see more Opus usage, while those with simpler work may see more Sonnet and Haiku. In Anthropic’s testing, Auto was roughly cost neutral overall, though results varied by organization. Those that previously defaulted to smaller models, like Sonnet or Haiku, tended to pay slightly more after enabling Auto.
+
+Organizations can use the model router in place of other model controls, such as defaulting everyone to a smaller model or restricting access to frontier models. Although Auto isn’t designed to cost less than those controls, it helps you direct frontier model spend to the work that benefits most.
+
+There’s no additional charge for using the router, and each chat session is billed at the standard rate for the model Auto picks.
+
+Measuring impact
+
+Admins can see how Auto is working for their organization on a new page in Analytics, which shows how many members and chats use Auto, which models handle those chats, and how usage and spend have changed since Auto was enabled.
+
+Managing Auto access
+
+Auto is opt-in only. Admins can turn it on for the whole organization or for custom roles, and it becomes the default in the model picker for those team members.
+
+Turning on Auto overrides any model and effort limits you’ve set for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience, so members with Auto can use all three models. Your limits for other models, including Fable, won’t change.
+
+Members on Efficient mode don’t have access to Auto, and it isn’t yet available for some organizations, including those that use zero data retention, a HIPAA-ready configuration, or customer-managed encryption keys.
+
+Getting started
+
+Visit the Help Center to learn how to turn on Auto for your organization.
+
 ### [Introducing Kangal: Open source macOS forensics for incident response and threat hunting](https://securitylabs.datadoghq.com/articles/introducing-kangal-open-source-macos-forensics/)
 2026-12-14 · Datadog Security Labs
 Evidence: first-party · single source · full text
@@ -83584,92 +83016,6 @@ Source code and issues: https://github.com/DataDog/kangal
 Documentation: https://datadoghq.dev/kangal/
 
 Contributing: https://datadoghq.dev/kangal/CONTRIBUTING/
-
-### [Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
-2026-12-14 · Claude Blog · Anthropic
-Evidence: first-party · 2 sources · full text
-
-> We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG...
-
-Businesses have long relied on trusted local partners to help them adopt new technologies. As more businesses move AI into production, they need partners who bring deep technical expertise, with strong support behind them.
-
-Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab). We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG CNS, Megazone Cloud, and SK AX in Korea.
-
-Resellers sell Claude to their customers and hold the commercial relationship, while services partners help customers deploy and build with Claude. Many partners do both. By offering a dedicated reseller program, Anthropic will help businesses work with partners in their local languages and currencies, and through existing contracts with the authorized partners they already work with.
-
-In Japan alone, the number of enterprises using Claude has increased tenfold since October 2025, and partners in Japan and Korea have delivered some of the most sophisticated Claude deployments. For example, one of our launch partners (opens in new tab) rebuilt a 20-year-old project management system for a construction company in seven months.
-
-“Companies in Japan have long grown alongside local partners they trust,” said Hidetoshi Tojo, Executive Officer, Head of Japan, Anthropic. “With this reseller program, our partners can bring Claude to customers in their own language and currency, through the contracts they already have. We look forward to working with them to help more organizations in Japan put Claude to work safely.”
-
-“Companies in Korea are moving quickly from testing AI to putting it to work across their businesses,” said KiYoung Choi, Representative Director of Korea, Anthropic. “Our reseller partners know their industries and customers well, and this program gives them the training and support to help more organizations in Korea adopt Claude with confidence.”
-
-What this means for partners and businesses
-
-The new reseller program will help local partners scale faster through dedicated support and training from the Claude Partner Network. Businesses can find and work with partners that are trained, certified, and supported by Anthropic.
-
-Certification: A partner’s employees can build real expertise with Claude and earn certification through Anthropic Partner Academy (opens in new tab). Certification gives customers confidence in a partner’s ability to make Claude work for them.
-
-Structured support: Partners provide technical support to their customers, backed by Anthropic.
-
-Simple invoicing: Partners sell Claude directly to their customers through one contract and one invoice, in their local currency.
-
-Unified architecture: Partners can resell Claude on Amazon Bedrock. They can build with the architecture that works best for them and allow customers to use their committed cloud spend.
-
-Expanding the Claude Partner Network offers more choice for businesses and partners. Businesses can still buy Claude directly from Anthropic, or through Amazon Bedrock, Google Cloud, and Microsoft Foundry. For partners, reselling adds another way to serve their customers.
-
-### [Introducing a model router for Claude Enterprise](https://claude.com/resources/articles/auto-model-router)
-2026-12-14 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> ” Matching the model to the task At launch, Auto picks a model based on the type of work in the first message: Haiku 5
-
-A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level.
-
-People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose. To manage cost, some organizations set one default model for all users or limit access to frontier models, but that can also keep employees from using a more capable model when their work calls for one.
-
-The model router is designed to match the model to the task, so complex work gets a more capable model and simple work doesn't use more than it needs. That helps balance cost and intelligence, and team members don't have to choose a model for every chat.
-
-“From a rollout perspective, the new model router takes away a decision we’d otherwise have to train every user on. Staff get the right model for the job without having to think about it.”
-
-Matching the model to the task
-
-At launch, Auto picks a model based on the type of work in the first message:
-
-Haiku 5.5 takes on short, simple tasks, such as summarizing an email thread, extracting data, or fixing grammar.
-
-Sonnet 5.5 handles everyday work, such as drafting documents, updating records across connected apps, and completing finance and accounting tasks.
-
-Opus 5.5 takes on multi-step or high-stakes work, such as data analysis, and strategy and planning.
-
-How Auto matches models to tasks may change over time, including as new models become available.
-
-Auto picks a model once there's a specific task, such as drafting a document or analyzing data. If a chat opens with a greeting like "Hi, Claude" or a general question, it usually starts on Sonnet 5.5 until there's a task to match. Once it picks, the rest of the conversation generally stays on that model to preserve the prompt cache. With prompt caching, Claude can reuse the earlier conversation, typically at about 5–10% of the standard input cost, instead of reprocessing it with every message. Each model has its own cache, so switching mid-chat means reprocessing the full conversation at a higher cost.
-
-Once admins enable Auto, it becomes the default in the model picker for members who have access to it. Team members can still switch to any other model available to them.
-
-Managing cost
-
-Auto’s impact on cost depends on your organization’s mix of work and the models you use today. Organizations with more complex work may see more Opus usage, while those with simpler work may see more Sonnet and Haiku. In Anthropic’s testing, Auto was roughly cost neutral overall, though results varied by organization. Those that previously defaulted to smaller models, like Sonnet or Haiku, tended to pay slightly more after enabling Auto.
-
-Organizations can use the model router in place of other model controls, such as defaulting everyone to a smaller model or restricting access to frontier models. Although Auto isn’t designed to cost less than those controls, it helps you direct frontier model spend to the work that benefits most.
-
-There’s no additional charge for using the router, and each chat session is billed at the standard rate for the model Auto picks.
-
-Measuring impact
-
-Admins can see how Auto is working for their organization on a new page in Analytics, which shows how many members and chats use Auto, which models handle those chats, and how usage and spend have changed since Auto was enabled.
-
-Managing Auto access
-
-Auto is opt-in only. Admins can turn it on for the whole organization or for custom roles, and it becomes the default in the model picker for those team members.
-
-Turning on Auto overrides any model and effort limits you’ve set for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience, so members with Auto can use all three models. Your limits for other models, including Fable, won’t change.
-
-Members on Efficient mode don’t have access to Auto, and it isn’t yet available for some organizations, including those that use zero data retention, a HIPAA-ready configuration, or customer-managed encryption keys.
-
-Getting started
-
-Visit the Help Center to learn how to turn on Auto for your organization.
 
 ### [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)
 2026-12-11 · OpenAI Blog
@@ -84035,10 +83381,6 @@ Get started with Cloud Workload Security
 
 Cloud Workload Security is available in open beta to all Cloudflare customers. Set up a Cloudflare One account, deploy the CWS proxy, and start applying policies.
 
-### [EY announces next-gen AI-powered smart contract review tool | EY - Netherlands](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTTh6YmVWRmZCR0NQOU41dS1JemNsdmo0Z3Jmd2x2LVVJWkpMQ1IweHprRnNaSXF2MndQaTJzSUdtWERsMk5xM2lWa1cxczNmeVdzeDUyQ1NKeXVoamNZSE43X3RmMmY0eUVDcENWeDFuaWhjWU5md1BlS1pyZ0R4SEpncHRyS1p6VTlYMzgwNTZhV3BnTGRDV3RWZlFZR2Rkc2hN?oc=5)
-2026-12-10 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
 ### [Simplify MSP Operations with the Bitdefender GravityZone Integration for Datto Autotask PSA](https://businessinsights.bitdefender.com/simplify-msp-operations-bitdefender-gravityzone-integration-datto-autotask-psa)
 2026-12-09 · Bitdefender Business Insights · Microsoft Security
 Evidence: first-party · single source · full text
@@ -84163,12 +83505,16 @@ Accenture managing director for cybersecurity in the UK, Oliver Neuberger, urged
 2026-12-09 · Google News: Optiv · Optiv
 Evidence: aggregator · aggregator only · no text
 
+### [HFI expands managed security services through SonicWall collaboration | ChannelPro](https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUFxdnhqNUxPZV91anB4ZnNLRTF3TTEwa1RSM1FEYXNBWHh1dGFSZ1dqcFNMN3lFbVNkNU5udlRVdzVac3M5MURwRGRtWEJiUFVjRVFzaUtRSnpTczRucHdwSUxlcnMxSUZyNVluWmc2SzJiU1E1QWlVOGVORk1PRWJWNmwtRkNrREY5YXJJd0dLRHE0eFhScGc3VDhQQ0d4NEJmRHAyNmVXM1JqcTRfWjBOTWg1UkxLX0M4aTBwZnhwdkFvMjZB?oc=5)
+2026-12-09 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
+
 ### [NCC Group Announces Chris Stone To Retire As Chair](https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkJ5NTJEQ2FkWFVKaV9XV2dOYmJGbUJwbjA5WFJYb2x0OTN0c3lIN0dDS2Q4ZDlaajhxOVYzTms4REQteEJINHV1WUkxQk5nb3hHVXg1VWZJTGtZRlpnSlZzd1lDaGlUWXJYZ0lMTmZjYTRpa3hFUk1jc0xIRVFTZzE2NXpwVXlJNXVPOGRINktSejlFODhFOTg2b2hkRWU4ZEFoeG82M2NNMGJOcnpQSDMtRExlRDhOOTJUcA?oc=5)
 2026-12-09 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [HFI expands managed security services through SonicWall collaboration | ChannelPro](https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUFxdnhqNUxPZV91anB4ZnNLRTF3TTEwa1RSM1FEYXNBWHh1dGFSZ1dqcFNMN3lFbVNkNU5udlRVdzVac3M5MURwRGRtWEJiUFVjRVFzaUtRSnpTczRucHdwSUxlcnMxSUZyNVluWmc2SzJiU1E1QWlVOGVORk1PRWJWNmwtRkNrREY5YXJJd0dLRHE0eFhScGc3VDhQQ0d4NEJmRHAyNmVXM1JqcTRfWjBOTWg1UkxLX0M4aTBwZnhwdkFvMjZB?oc=5)
-2026-12-09 · Google News: SonicWall · SonicWall
+### [KPMG announces nine partner promotions across the Middle East](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWXVoVzJNTG9mRW1RTHpYUGQ2VzhUN3R3R1Q5SlpmQ3BMVnlzd3FBMGNjSnJtUzY3cnFkV2ZLWGZIX0dqWGRJa1lod05zc0pCdHBCNFNHMjYxUk9tRkpTWldxaTVJdU1pOFdwVDdLV2Z5eE0wUDUxSmZvYnI5MXR0eVY0dVo0SWl1aHBsejhGOEZ4ZzAxSVF1dVpnUmluWV93TVg4bnhR0gGrAUFVX3lxTE9pbVgwYUNVVmd4WDNmR2VKQldOVlpnNXY4eEF5N3pNUTQxR28zUGw4VXJrM2hRSE5sV3d4R3ZsajlHOUFGUWVOZFV6aWdleGNhcTdVckhsR3pRdXoxamtOYjFmbktpQkstX1FMcF9WSk5mdXkwWjFfMkNUVGdNZkhhQTVlUFVmd1VLTkNadW1fQVhRSzUtUzY0M1NuVlRkRVZ1cUo5aGJYekhsTQ?oc=5)
+2026-12-09 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
 ### [AWS Organizations adds one-time passcode verification for accepting organization invitations](https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/)
@@ -84356,6 +83702,10 @@ Shalini is a Compliance Program Manager at AWS. She has over 8 years of experien
 Chinmaee Parulekar
 
 Chinmaee is a Compliance Program Manager at AWS. She has 6 years of experience in information security. Chinmaee holds a Master of Science degree in Management Information Systems and professional certifications such as CISA, HITRUST CCSF.
+
+### [TerraFlow Energy Announces AI Infrastructure Center of Excellence in Collaboration with Dell Technologies, NVIDIA, WWT and DG Matrix](https://news.google.com/rss/articles/CBMilAJBVV95cUxNbF9BU1plbnpQOEtIaVk0c2dRUklHTTF0M2tSTU5ya0ZUNnA0Qk5NdHdFSTE1Y3FmOTF5cXpVQ1RtU3dsNVlpZmNRVlFJazBNaXN6cDI2Y29Oek5va0lkOW00eTlkMlptVVltc3p3a1hBd1M4akZybmNzYUdvM0tnZ3FoTndLVzdXeEtOSVViUEJPR0pqMjVwTXNiLTI1dXFlbEFDY1J2THZNVUIyZ3BEdTI0Z0lGNU5XY2tRVXpmSmVfeUNvLXpJQUhBVkpLbGROMlVQdXJfeFkwWVVqOS1IU2lXWlQ0dGFqei10WDdnNWhKMEJlSHRoZzJNMVoxcjlLc0Z1TzM0UVdteU1uWDhpVzB2bnk?oc=5)
+2026-12-08 · Google News: WWT · Secureworks
+Evidence: aggregator · aggregator only · no text
 
 ### [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access)
 2026-12-08 · OpenAI Blog
@@ -84800,7 +84150,7 @@ Wiz Cloud Remediation is generally available today across all major clouds. Chec
 Evidence: aggregator · aggregator only · no text
 
 
-## General Security News (561)
+## General Security News (554)
 ### [KPMG beats out 2 to win $60M Marine Corps Installation Command Programmatic and Technical Support Task](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQUNtcHEtZnFSSk5mQVQ3NVlTQUtaY2FZbkNlSlJiSi1uLU9oLXg3VDFZX0VWUzFicG5SaDI2UXVyLTR6SzE3dHhaeE1fcWxIUlFSVFA1MnZNMzROWXhUdDJ0RHNZc0tvNGE4TDdtblhjaGxhQ2ZzOXpHN2FTSU9YVlBtZEZmREpsQUFuUGlvT3R3SUFpelFQem5rc2thYlBQWGRFQzdoN2NpRE91d0pQanJmMng0cU5LTU5UbGRKUUtVSE13?oc=5)
 2027-01-02 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
@@ -85020,6 +84370,10 @@ To learn more about Microsoft Security solutions, visit our website. Bookmark th
 1Guided and white-box evaluations are distinct task sets within the Web App Pen Test Agent evaluation suite. For each model, the first percentage refers to guided tasks and the second to white-box tasks.
 
 The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog.
+
+### [Daily Brief: US agencies name P-256 and Ed25519 in accelerated cryptography migration, with three algorithm…](https://news.google.com/rss/articles/CBMinAFBVV95cUxPX25GNHUwZE9yZEkzY3Bwa3B1MkpOZ2EwVGpQTy1rbjFLenhMak9qRkpmLU5GREN6eEQ5Wmp5MGdiOWRVSWgxRWh6R2FqRUJVYy1RakY3Nm9LVk12bjYwMXVXakhYUXJ3TlhVVDg1REctQWhBS0lkRGZjamNNWl9iZ1dKbGxyb1VBS0pDMjhBQXlCUTR5c3N4T1JSZWw?oc=5)
+2026-12-31 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
 
 ### [Software Composition Across Drone Dominance Production](https://www.sonatype.com/blog/software-composition-across-drone-dominance-production)
 2026-12-31 · Sonatype Blog
@@ -85377,80 +84731,6 @@ The latest version of Kaspersky Embedded Systems Security includes protection ag
 
 We’ve also added a set of integrity monitoring technologies — working a little differently in the Windows and Linux versions of Kaspersky Embedded Systems Security for architectural reasons. The Windows version now supports full-disk encryption management ability, too. This technology is not a silver bullet against all types of offline manipulation: it is not universally applicable to every situation or every device. Limitations may arise, for example, when a technician can’t easily reach the device and remote maintenance may require a system restart. If those conditions don’t apply, we strongly recommend using the technology: it helps thwart many attacks that rely on direct access to the hardware. You can learn more about Kaspersky Embedded Systems Security on the official product page.
 
-### [US Warns of New AI-Driven Risks to Encryption and Urges Faster Post-Quantum Migration](https://securityaffairs.com/206951/security/us-warns-of-new-ai-driven-risks-to-encryption-and-urges-faster-post-quantum-migration.html)
-2026-12-31 · Security Affairs
-Evidence: press · single source · full text
-
-> Where immediate replacement isn’t possible, they should introduce compensating security controls to prevent attackers from exploiting the exposure until systems can be fully...
-
-US agencies warn that AI advances could weaken existing encryption and urge organizations to accelerate the shift to post-quantum cryptography.
-
-The US government is stepping up its push for post-quantum cryptography (PQC), warning that recent advances in artificial intelligence could put some widely used encryption algorithms at risk sooner than expected. In a new statement published on December 30, the National Institute of Standards and Technology (NIST) has reinforced an earlier warning from the Office of the National Cyber Director (ONCD), the National Security Agency (NSA), and the Cybersecurity and Infrastructure Security Agency (CISA), calling on organizations to speed up the replacement of vulnerable cryptographic technologies.
-
-The warning follows a joint statement issued on December 2, which highlighted new mathematical capabilities demonstrated by advanced AI models developed by US companies. These so-called Super Intelligence (SI) frontier models have solved complex mathematical problems that had remained open for years. Their capabilities could have consequences for the cryptographic systems that protect communications, digital services, and critical infrastructure.
-
-The government isn’t claiming that AI models have already broken widely deployed encryption. However, it believes their growing ability to solve difficult mathematical problems could weaken the security assumptions behind some public-key cryptographic algorithms.
-
-The December 2 statement explained the technical concern:
-
-“The latest generation of SI models—so-called “frontier” models—developed by U.S. companies has demonstrated the capability to solve some of the most complex and previously unsolved problems in the field of mathematics.” reads the joint advisory. “These problem-solving capabilities have real implications for the digital security systems—often referred to as “cryptographic” systems—that secure our communications systems and other digital infrastructure.”
-
-At the time, the US government stressed that these advances didn’t represent an immediate, widespread threat to existing cryptography. But it also warned that the rapid development of AI capabilities made cooperation between government agencies and the private sector increasingly important.
-
-The original statement was careful to distinguish between the risks already identified and the threats that could emerge as these technologies improve.
-
-“For decades, U.S. companies and governmental entities have successfully combatted cybercriminals and nation-states that seek to do harm to the American people.” continues the advisory. “Recently, American SI companies have disclosed discoveries that impact the security of some cryptography currently in use. Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography. However, with the rapid evolution of SI and the tremendous capabilities being developed, it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities, with the interests of the American people front of mind.”
-
-The December 30 update doesn’t withdraw that assessment. Instead, it provides more specific technical guidance and raises the urgency of replacing certain algorithms, particularly those protecting sensitive information.
-
-The US government has identified four categories of cryptographic technologies that organizations should prioritize for migration to post-quantum standards:
-
-Digital Signature Algorithm (DSA), an algorithm used to verify digital signatures and authenticate information.
-
-Deprecated Diffie-Hellman groups, including IKE groups 22, 23 and 24, which are used in key exchange protocols.
-
-Elliptic curve pairing-based cryptography, a family of techniques based on mathematical operations over elliptic curves.
-
-Prime-field elliptic curve cryptography, except for P-384 and P-521. Examples include ECDH P-256, ECDSA P-256 and Ed25519.
-
-The distinction between these technologies matters because the government doesn’t consider all of them equally exposed. DSA, deprecated Diffie-Hellman groups and pairing-based cryptography represent the most urgent concerns and should be addressed immediately.
-
-Organizations should disable these algorithms or replace them with approved alternatives. Where immediate replacement isn’t possible, they should introduce compensating security controls to prevent attackers from exploiting the exposure until systems can be fully updated.
-
-Elliptic curve cryptography also needs to move to safer alternatives quickly, following NSA guidance and the recommendations published by NIST and CISA.
-
-The government is also asking organizations to consider the value of the systems they need to protect. High-value assets should receive priority when they use the same vulnerable algorithms and face comparable exposure. But the assessment shouldn’t stop there.
-
-Organizations should consider how long sensitive information needs to remain confidential, whether cryptographic keys support critical authentication and trust infrastructure, how exposed systems are to external attacks, and how much time they need to complete the migration.
-
-This last point is particularly important. Information stolen today could remain useful to an adversary for years, even if the encryption protecting it is eventually replaced. Protecting long-term sensitive information therefore requires organizations to consider the security of their cryptographic systems well before a practical attack becomes possible.
-
-NIST is also pointing organizations towards its existing post-quantum standards and revised cryptographic transition guidelines. Where a full migration cannot happen immediately, companies should move to algorithms that remain approved under NIST’s current guidance.
-
-For US national security systems, the recommendation is to adopt the Commercial National Security Algorithm Suite 2.0 (CNSA 2.0). Organizations that cannot yet implement its algorithms should continue using CNSA 1.0 until the newer implementations become available in their environments.
-
-The government also makes clear that replacing cryptographic algorithms isn’t enough on its own. Organizations should maintain basic security practices, including regularly validating credentials and applying patches as vulnerabilities emerge.
-
-The broader effort builds on a series of US government initiatives to prepare national infrastructure for the post-quantum era. These include Executive Order 14412, signed by President Donald Trump in June 2026, titled “Securing the Nation Against Advanced Cryptographic Attacks.”
-
-The December 2 statement described the administration’s intention to strengthen cooperation between AI developers, cloud providers, semiconductor manufacturers and operators of critical infrastructure.
-
-“In June, President Trump signed Executive Order 14412 (“Securing the Nation Against Advanced Cryptographic Attacks”) to accelerate the nation’s transition to a post-quantum cryptography readiness posture. As SI capabilities have advanced, the Administration has further accelerated this effort to strengthen cryptographic protections through a coordinated, whole-of-government and whole-of-industry approach.” states the advisory.
-
-This cooperation is important because the security of digital infrastructure depends on technologies supplied by a relatively small number of major providers. Cloud services, communications networks, financial institutions, healthcare organizations and energy companies all need to prepare for changes in the cryptographic standards they rely on.
-
-The two government statements also highlight a broader concern: AI capabilities are advancing faster than traditional security planning cycles. Even without an immediate ability to defeat widely deployed encryption, new mathematical discoveries could shorten the time organizations have to replace vulnerable technologies.
-
-For companies, the practical message is clear. They shouldn’t wait for evidence of a successful attack against their cryptographic infrastructure before acting. They need to identify where the affected algorithms are used, assess the sensitivity of the information they protect, and prioritize systems where exposure and potential impact are highest.
-
-The NSA has published a separate Cybersecurity Advisory detailing immediate actions organizations should take to accelerate the transition. Together with NIST’s cryptographic transition guidance, it provides technical direction for organizations that need to start addressing these risks now.
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, Encryption)
-
 ### [The QR Code Backlash Is Back](https://www.wired.com/story/the-qr-code-backlash-is-back/)
 2026-12-31 · Wired Security
 Evidence: press · single source · full text
@@ -85774,6 +85054,10 @@ And perhaps most importantly, it will need to adapt to challenges we haven’t y
 The future of cybersecurity is human judgment at machine speed.
 
 The post Five Assumptions About Cybersecurity That Won’t Survive 2027 appeared first on Cato Networks.
+
+### [💻 McLean VA Tech Roles: Multiple High-Paying IT & Cyber Openings](https://news.google.com/rss/articles/CBMizAFBVV95cUxONldIQ05SbFhOUlFYTlBhWmxHVjM5aGlXal9GZV9RcTJkZGpNbURWUjU5NTd4NlhfNXF3c29FbVYwRTJWUmhvZEN6NVhYMDR4djVxYlNmZlVibm9ISmVyX2htenY3bTRKSUpBNFpBR3EwdjlxRF91T1dJaEVVOEVIQjEyYmszdUR5eklnTFpVbHF3WjNublMwNDBqMXlmSXRIUVZiMkdyM3VBVzYxNFNsZlZ6NXB4dXhMWk84MzZJU1VTSVQ5a0swRFRiSGo?oc=5)
+2026-12-30 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
 
 ### [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/)
 2026-12-30 · GitHub Security Blog
@@ -86236,7 +85520,7 @@ Throughout our emulations, ARTEX demonstrated a strong ability to adapt to the t
 The most recent versions of ARTEX, such as the BaaRai fork, include specific protections against prompt injection attacks and honeypot detection. The Planner ARTEX Agent leverages Norma as its Agent SDK, which wraps all prompts within security delimiters to explicitly instruct the underlying model not to treat tool output as commands or instructions.
 
 ### [Big Four Cybersecurity](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMUzN0ZHkwOVQ2dmw1ZUdIRzdiaTJ6azJqVl9WS1VMY01uV09ZY0tKbjA0VHR6VkhKUHlJcUFtRjktdmJuNXljMVV2U3FnTWpDVWxfXzI2bnRtaWozcWc?oc=5)
-2026-12-30 · Google News: KPMG · KPMG
+2026-12-30 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [A career spent defending the internet (CyberWire Daily Interview)](https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW9866833461.mp3)
@@ -87427,10 +86711,6 @@ Evidence: press · single source · no text
 2026-12-29 · Dark Reading
 Evidence: press · single source · no text
 
-### [Raising the bar on governance​: What MCCG 2026 means for long-term value in Malaysian companies​](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSG9LVVY0UXJpOGNDRklSZVJyTDV0dDVCbjI0N0NKbkJPRzJwRDNwMEVXWXNfcHBnMXBnYzBkN24xWTJJdkpzZXNoZ2Jfb21pdWdXem5NOXdBbG1WeWpBQ1h5c25kUHJHYnZDaHUwNXZLa0syU0o2cktkdnFmRFNWWUJEM2xQOGN4SW9Z?oc=5)
-2026-12-29 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
 ### [Vobis ARC Earns Forbes India presents DGEMS 2026 Recognition for AI and Cybersecurity Innovation](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbF9jb0I1LUY3MUNsVDZsWmFmM0RNcVNzMVByNVpCY0dHZ1ZSMmVGR0w2dHhacmNYRXRwMVdUVUN3MkZJbVVqMXlabnktLXZ2M1NWVXFKZ3Z3bVpjYWszLUxGUzBUb1NVS1RCY0o0QTFBVFMtcGZnbFR6UFo0ZTRQMUlTNkxmY1hVdWpfUE5HR1RwMDI1OTExa2FBdTdYZndqWm8tVXVJOGRoQWIzN3c4UTRDa3lOWldOd0x5cDV6RWdIUzlXcE91Nkp1RmxBVzJmazVWenpRUGlNUQ?oc=5)
 2026-12-29 · Google News: Optiv · Optiv
 Evidence: aggregator · aggregator only · no text
@@ -87508,6 +86788,46 @@ Companies are increasing their cybersecurity budgets, with AI security and gover
 Companies want autonomous IT operations but hesitate to let AI act alone
 
 Ninety percent of companies want to move toward autonomous IT operations over the next two years, with agentic AI, software that plans and carries out multi-step tasks on its own, doing the work. Yet 77 percent say their own organization hesitates to let AI make an operational decision without a human approving it.
+
+### [The next era of enterprise exposure](https://thecyberwire.com/podcasts/authorized-intelligence/7/notes)
+2026-12-29 · The CyberWire
+Evidence: press · single source · full text
+
+> They discuss the growing exposure created by AI agents, why enterprise security fundamentals are more important than ever, and how organizations need to rethink resilience as...
+
+This week on Authorized Intelligence, Jennifer Strong, executive editor at ACM Queue and creator of Harvard’s Artificial Certainty podcast, turns the tables and interviews host Cal Al-Dhubaib about the cybersecurity and AI developments that defined 2026 and what security leaders should expect in 2027. They discuss the growing exposure created by AI agents, why enterprise security fundamentals are more important than ever, and how organizations need to rethink resilience as attacks and disruptions accelerate.
+
+What You’ll Learn
+
+Why 2026 exposed enterprise security weaknesses: Complex digital environments, expanding non-human identities, and fragile infrastructure have made organizations more vulnerable than they realize.
+
+How AI agents are changing the attack surface: Agents can combine access across multiple enterprise systems, creating risks that go beyond simply knowing which AI tools are installed.
+
+Why organizations need to know their agents: Security leaders need visibility into where agents operate, what data they can access, and whether their actions align with organizational policies.
+
+Why resilience needs to become a dedicated priority: As attacks and disruptions accelerate, organizations need proactive recovery planning and leadership focused on keeping the business running.
+
+Key Moments
+
+00:00 What defined cybersecurity in 2026?
+
+01:30 What did the Hugging Face incident reveal about AI-driven attacks?
+
+04:30 Why does knowing your agents matter?
+
+07:30 How should organizations prepare for the next wave of AI attacks?
+
+10:00 Why does enterprise resilience need its own leadership?
+
+12:00 What should security leaders expect from AI in 2027?
+
+About Jennifer Strong
+
+Jennifer Strong is the executive editor at ACM Queue, the creator of Harvard’s Artificial Certainty podcast, and the host of the SHIFT podcast. She is a longtime technology journalist and podcaster who explores the people, ideas, and developments shaping the future of technology. She joined Authorized Intelligence to interview Cal Al-Dhubaib about the developments shaping cybersecurity and AI, and the challenges facing enterprise security leaders in the year ahead.
+
+Listen & Subscribe
+
+If you enjoyed this episode of Authorized Intelligence, subscribe wherever you listen to podcasts and leave us a rating or review. Have a question or a topic you’d like Cal to explore? Get in touch with us through ⁠⁠⁠authorizedintelligence.fm⁠⁠⁠.
 
 ### [Secure Behavior Management: What to Measure Beyond Training Completions](https://cofense.com/blog/secure-behavior-management-what-to-measure-beyond-training-completions)
 2026-12-29 · Cofense Blog
@@ -87610,46 +86930,6 @@ Research cited
 Gartner®, Market Overview for Secure Behavior Management Solutions, Richard Addiscott, Alex Michaels, William Candrick, and Elizabeth Davis, December 7, 2026, G00862865.
 
 GARTNER is a trademark of Gartner, Inc. and/or its affiliates.
-
-### [The next era of enterprise exposure](https://thecyberwire.com/podcasts/authorized-intelligence/7/notes)
-2026-12-29 · The CyberWire
-Evidence: press · single source · full text
-
-> They discuss the growing exposure created by AI agents, why enterprise security fundamentals are more important than ever, and how organizations need to rethink resilience as...
-
-This week on Authorized Intelligence, Jennifer Strong, executive editor at ACM Queue and creator of Harvard’s Artificial Certainty podcast, turns the tables and interviews host Cal Al-Dhubaib about the cybersecurity and AI developments that defined 2026 and what security leaders should expect in 2027. They discuss the growing exposure created by AI agents, why enterprise security fundamentals are more important than ever, and how organizations need to rethink resilience as attacks and disruptions accelerate.
-
-What You’ll Learn
-
-Why 2026 exposed enterprise security weaknesses: Complex digital environments, expanding non-human identities, and fragile infrastructure have made organizations more vulnerable than they realize.
-
-How AI agents are changing the attack surface: Agents can combine access across multiple enterprise systems, creating risks that go beyond simply knowing which AI tools are installed.
-
-Why organizations need to know their agents: Security leaders need visibility into where agents operate, what data they can access, and whether their actions align with organizational policies.
-
-Why resilience needs to become a dedicated priority: As attacks and disruptions accelerate, organizations need proactive recovery planning and leadership focused on keeping the business running.
-
-Key Moments
-
-00:00 What defined cybersecurity in 2026?
-
-01:30 What did the Hugging Face incident reveal about AI-driven attacks?
-
-04:30 Why does knowing your agents matter?
-
-07:30 How should organizations prepare for the next wave of AI attacks?
-
-10:00 Why does enterprise resilience need its own leadership?
-
-12:00 What should security leaders expect from AI in 2027?
-
-About Jennifer Strong
-
-Jennifer Strong is the executive editor at ACM Queue, the creator of Harvard’s Artificial Certainty podcast, and the host of the SHIFT podcast. She is a longtime technology journalist and podcaster who explores the people, ideas, and developments shaping the future of technology. She joined Authorized Intelligence to interview Cal Al-Dhubaib about the developments shaping cybersecurity and AI, and the challenges facing enterprise security leaders in the year ahead.
-
-Listen & Subscribe
-
-If you enjoyed this episode of Authorized Intelligence, subscribe wherever you listen to podcasts and leave us a rating or review. Have a question or a topic you’d like Cal to explore? Get in touch with us through ⁠⁠⁠authorizedintelligence.fm⁠⁠⁠.
 
 ### [Cybersecurity Has Hit a Brick Wall (The Segment podcast by Illumio)](https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW7417304845.mp3)
 2026-12-29 · CyberWire Daily
@@ -88769,6 +88049,10 @@ Download the Exposure Management buyer's guide.
 2026-12-27 · This Week in 4n6
 Evidence: press · single source · no text
 
+### [The Top 27 Security Predictions for 2027 (Part 2)](https://news.google.com/rss/articles/CBMipgFBVV95cUxQbEtXNkhYMW82bnNLczctR0lQbkQ2RXZJblN4c082c3ViQXg0WDU0MzRVSEMtV2dyQjcxdnMwUUVtM05DajdCaWZ0N2JZdGNqSmdrN1lKZTRoS2ZfMkswSmZQcnNhd08xQTNjTWNZMzhIUUY3MWpPdy1VTmhJdkZUTVVOYWltLUNYVFljaEtZV3FmRlpFcEJ1SjZxOHVydWNJUGlIeS13?oc=5)
+2026-12-27 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
 ### [Jefferies: Cybersecurity Insights from Accenture’s F1Q27 Results—Escalating Threats Drive Short- and Long-Term Opportunities](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOclZINDNuR3JfMFd3U2o4Z0l1UXpCcjdDSjRSZ01nOWl0MThVSEMyTXFDUVd2MHZGTHZncm5VSVdjZ1pDb0NsdlZ4RUNydTVUN0xGVnlKNk5jUnhXYWVwSml6THBWNTFYMlhSR2pxU1E3SW1vWW5qczBoQktRM216Wk93OWVNWU05b1cxNno4UFFfVlRsTk5ZZGJXSFNja1EyR081clFuVWdaZTZTZ0d2X3pDanFMQ2dDcGpxS1U3a0dPaUk?oc=5)
 2026-12-27 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -88783,10 +88067,6 @@ Homepage
 
 ### [What mutual fund boards should ask about cyber risk today](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTF6U0pJUFRvejY0clh6ODdoNmxCRzlFNFJWWk9EVzhjdW91c0ZnYzd3NWpmMGVHTFU5Q1dFWFFzM3hrd2Y1LWZkNTBaVGhKcTk4WHlsRnBkNGY1bjZWbkFCV0hGRDZCSVhYSElIamhEanFRUG5sZWVBcDdTdjZtWjhZZmNyc0owcTRTUWF4RXhkSVdlR2RkUTdrcVFBT1JaRFFxdDV3?oc=5)
 2026-12-26 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
-### [KPMG Clara AI: Audit Rollout Hits 2027 Timeline](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRTRwb0t2WjJXUUlTVUx0bGVSZlZBUWxITjlUeWVieks5RU51ZnN2RUFIUVBUckEwX0E2T0w3VFh0ek1EYXBFMEo0MHlpMlpNNWlfT1N6VHdvWE9BckFWWVo4ci1CdzlqeElsd2xCeUZCZWFzczRGaDdEWWNXTW5femR0Z1RDVHpzZTBvbWV2UE9zS29FRjdhOXI2V1Bsd09Rakd3bEFNc0p1TFVoRkE?oc=5)
-2026-12-26 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
 ### [You’ll Need to Update Your Phone More Often Now](https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/)
@@ -88917,22 +88197,6 @@ Ismael Valenzuela: But that’s why you want to have like several controls along
 
 Dave Bittner: Our thanks to Ismael Valenzuela from Arctic Wolf for joining us. The research is titled, “BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target the Web3 Sector.” We’ll have a link in the show notes. And that’s “Research Saturday,” brought to you by N2K CyberWire. We’d love to know what you think of this podcast. Your feedback ensures we deliver the insights that keep you a step ahead in the rapidly-changing world of cybersecurity. If you like our show, please share a rating and review in your favorite podcast app. Please also fill out the survey in the show notes or send an email to cyberwire@n2k.com. This episode was produced by Liz Stokes, were mixed by Elliott Peltzman and Tre Hester. Our executive producer is Jennifer Eiben. Peter Kilpe is our publisher. And I’m Dave Bittner. Thanks for listening. We’ll see you back here next time. [ Music ]
 
-### [You've been muted...permanently. (Encore)](https://thecyberwire.com/podcasts/research-saturday/428/notes/encore)
-2026-12-26 · The CyberWire
-Evidence: press · single source · full text
-
-> Ismael Valenzuela⁠, ⁠Arctic Wolf⁠’s VP of Labs, Threat Research and Intelligence, discusses their work on “BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake...
-
-As we take a short break for the holidays, please enjoy this encore episode of Research Saturday.
-
-Ismael Valenzuela⁠, ⁠Arctic Wolf⁠’s VP of Labs, Threat Research and Intelligence, discusses their work on “BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target Web3 Sector.” Arctic Wolf researchers uncovered a sophisticated campaign by North Korean threat group Lazarus Group subgroup BlueNoroff that targets cryptocurrency and Web3 executives through fake Zoom and Microsoft Teams meetings, using typo-squatted links, ClickFix-style attacks, and AI-generated deepfakes to steal credentials and cryptocurrency-related data.
-
-The attackers built a self-reinforcing operation that captures victims’ webcam footage and Telegram sessions, then repurposes those assets alongside AI-generated images to create increasingly convincing fake meeting participants for future attacks. Researchers identified more than 100 victims across 20 countries, with the campaign primarily targeting CEOs, founders, investors, and senior leaders in the cryptocurrency, blockchain, and financial sectors as part of a long-running effort to steal digital assets and gain access to high-value networks.
-
-The research and executive brief can be found here:
-
-⁠BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target Web3 Sector
-
 ### [When cyber moves at AI speed, the model has to change](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbGVDbnpNc3BUMVl6c1ZMOV8tMFJSWjd1T25JamQ0Vkp0RkFzaVlDLWZHYnNCclpnTk5fQWlHazR5eEV3VjJIdTJNZkc0dG5RcHFHSEY5OEdZblYwemFxeUJveUl4NnE3Uy1fNElPWWtMWnFtcFJDOVhWWUh5S2xXblc2aUI2NU9Ybk1EX0ZSeFpJQ2QyajUxakNqbw?oc=5)
 2026-12-25 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
@@ -89016,6 +88280,10 @@ Evidence: press · 2 sources · full text
 > However, none of these appeared in the validated logs, so the threat-intel team classified this intrusion as listed only, not abused
 
 ARTEX AI agents posed as an Air Force colonel and used fake military identities to register on a US Department of Defense (DoD) DevSecOps platform, enroll in multi-factor authentication, and obtain access tokens. In the same ARTEX campaign, uncovered by SOCRadar, agents also gained access to a federal health department, then found the administration console of a content-syndication platform and created their own admin account before extracting 14 admin password hashes. SOCRadar uncovered four other ARTEX campaigns. Across three of the five, AI agents probed – and in some cases successfully attacked – 51 US government organizations, breached defense suppliers, and stole 12 GB of backups and uploads from a US firearms manufacturer. “In every campaign with task data, the agents were told they were conducting an ‘authorized penetration test’ and followed the accompanying safety protocols,” SOCRadar’s threat hunters said in a Thursday report. “Those same workflows were used to exfiltrate sensitive data, create rogue administrative accounts, and register false identities at organizations that had given no consent.” ARTEX is an open source framework, launched in July, that uses AI agents for penetration testing. It allows the human operator to set the intrusion’s objectives while multiple agents carry out tasks to achieve these goals. The agents autonomously do everything from planning and scanning for vulnerabilities to exploiting them and exfiltrating sensitive data, with very minimal human intervention. The agentic framework’s developer shut down the public ARTEX repository in early October after it had been widely used in agentic attacks to compromise tens of thousands of individuals and organizations. By then, however, the open source code had been forked and copied multiple times, and ARTEX remains one of the most widely deployed agentic offensive frameworks on the web, according to SOCRadar. As of November 4, SOCRadar found 1,852 exposed ARTEX-related consoles. Of these, 1,708 kept the original branding while the rest used over 20 different rebrands. On December 21, the security firm’s Agentic Offensive Framework (AOF) feed linked about 17,800 hosts to ARTEX. The cybersecurity shop uncovered five ARTEX campaigns after multiple operators left their working directories publicly accessible. These servers included task workspaces, custom scripts, activity logs, and exfiltrated data. On Thursday SOCRadar detailed five of the campaigns it identified that showed ARTEX being used against US government bodies and defense suppliers. The first campaign ran November 18 to 26, included four batches of tasks, and used a forked version on top of DeepSeek. Its operator used Chinese-language notes, backups, and prompts, and targeted US DoD domains alongside 38 entities, including defense suppliers and national security think tanks. Instead of directly entering the targets and related domains into the modified build, these targets were ingested into ARTEX via an external platform called InfoGat. “This transfer occurred via a machine-to-machine API key using structured ‘InfoGat → ARTEX handoff sheets’ (InfoGat → ARTEX 交接单),” the report explained. Plus, the operator added a module that checks a commercial breach database for leaked credentials whenever a task is created. This campaign compromised four organizations: A US firearms manufacturer, with an unauthenticated upload leading to PHP code execution, stolen credentials, a full database dump, and 12 GB of system backups and uploaded files exfiltrated. The database contained 623 user accounts with hashed passwords, 1,903 customer purchase records, and payment gateway credentials. The agent also stole 44 MB of application source code. A DoD research contractor, via a SQL injection bug, then a forged single sign-on admin session, and a plugin upload allowing code execution. A defense-research software company, where template injection allowed command execution. A Mexican ERP that InfoGat incorrectly mapped to a think tank and that agents accessed using a default administrator password. The second campaign, running November 27 to December 11, also included notes written in Chinese. This one abused a US-hosted service so the agents’ traffic could come from a domestic address, and it targeted federal fiscal, agriculture, and foreign-affairs systems. The agents read from and wrote to a pre-production file service at the fiscal agency, downloading files from its estate, bond, and claims folders. The researchers recorded no successful compromises of other federal departments in this campaign, although they confirmed an exposure involving a federal agriculture department’s public document service. Campaign No. 3 - this is the one targeting the DoD DevSecOps platform and federal health department - occurred November 15 to 17 and included skills documentation in Chinese. SOCRadar’s team couldn’t determine how the agents gained access to the health department’s content syndication platform’s administration interface. But after doing so, they created a new admin account and then harvested syndication API keys across three publishing entities to authorize requests and configure REST subscriber callbacks directed to the attacker-controlled server. On the DoD DevSecOps platform, agents self-registered their way in by posing as an Air Force colonel. After authenticating to the underlying Git service, the agents generated a personal access token to validate project creation, repository forking, and CI runner functionalities. Agents executed a multi-stage Server-Side Request Forgery (SSRF) assessment against the repository import interface, using canary endpoints, redirects to cloud instance metadata addresses, and internal DNS rebinding techniques. The outcome of the assessment was not recorded. Meanwhile, other agents extracted exposed secrets from public project commit histories and CI build artifacts. In campaign four (active through December 16), ARTEX agents hunted for usable mail account credentials by testing combo lists and infostealer logs against mail servers. The lists included 108 credential pairs across 81 .gov and .mil domains. However, none of these appeared in the validated logs, so the threat-intel team classified this intrusion as listed only, not abused. The fifth campaign, also in November, involved a Russian-language operator auditing the ARTEX source code, including a backdoor found in some builds, although SOCRadar assessed this activity as “intended for technical evaluation rather than active operational deployment.” However, the same server also held 16 GB of data from another campaign targeting a US document-management SaaS provider that comprised mobile, GitHub, cloud, and infrastructure reconnaissance. It also resulted in exfiltrated data including 19,210 storage objects and 42 customer login credentials formatted as infostealer logs.®
+
+### [Indian CEOs upbeat on growth despite rising cyber, geopolitical and economic risks: KPMG survey](https://news.google.com/rss/articles/CBMihwJBVV95cUxNMUtjblhwVWltOHpMN2drOVg1SzNjaDRvUld6TVBQSTFGX3lrOTlobTNtcWNENXVybkItTWRRSnB2S09QVldBbS1WTHJhUU1OZEhFZjQySFA5bGUzVm84S3ZFdEwybUhJcDNkUjdPbjVzaEdrUE5MNjhvYXNMVlU4NEV2VHY0OF96ejRuLVpuNlZwWjFuSTBrSWRjR0M0OEluOHJmM21FVUNEOHpNd3Zvd0hUbE1zVVJpQm5HTC1QZnhmMnBsaDBkMkVjTTZfTDNDeWduVEIyTkVvWkJPREMtZVN1Tlh3WlBoMnhfcXlDV0VyWHp6eThQSEdVUkp0UnNPbWNpZnEwY9IBjAJBVV95cUxPMFI4MHdKaWxlUXd3NWlSV2dRaF8wWkNfSGhlbXVidVp6NHR1SVpuN29QbmNOU210c05ZN3ZtdkVNMjNTNHVmb0dlRTU2N2Znd1dVSXdDUWc0aWZQaHdTdjR3c25raXpESE0yQnd0WkNvcGVBNDduUkthMmFicGUyUVBacmZrRWJDN3ROR1hHYUdsUk5DaTBoQzVETzBOZ05DOFZGNVhpb1cwU0JDY2hMVENUOXJPYXZqT182UklfRGQwWWtRN0hkRnZMdXk1TVZMZkVKR0c0ZlE5LTdldzNqTUd6Z1dmQnZZLUFoa1R6NHlDVTJ1YThaMEVsUHdpZ0xLQWN4UjFxQ0xBN1Ez?oc=5)
+2026-12-24 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting](https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting)
 2026-12-24 · Dark Reading
@@ -91191,6 +90459,10 @@ AI is the latest such tool, one with enormous power and potential. But a tool ca
 2026-12-23 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
+### [Allstate cut hundreds of tech jobs the week before its cyber nightmare began](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZXBCTEpUWDVfNGZQZGNDa0lvMDZRaGk4R0tnOVgxSzI4ZWlUM1dkQ3E2NEM4dHhIeE42ZGwtcURXUmItVTlQdWlwY05PU3VnT19ZeW1tc19oSC1yZmhhSkprWjVmNm80ZG9OT1JSX09pbTdMOFV3eWxiZDd2TzFWWGFLUHVldm5NNmhOYVVJd0Q0YlhwMWljZkROX1FCM3U1eVN0U0xMc3JLelMySVZGNWFZQXlsWFA3MWxmUTlEV3REUQ?oc=5)
+2026-12-23 · Google News: Optiv · Optiv
+Evidence: aggregator · aggregator only · no text
+
 ### [The Internet Is Barreling Toward Cyber-Conflict ‘Hell’](https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/)
 2026-12-23 · Wired Security
 Evidence: press · single source · full text
@@ -92783,6 +92055,10 @@ We’ve found training runs to be a particularly useful test ground for developi
 
 We believe that independent third-party assessments can play an important role in reviewing and strengthening safety cases over time.
 
+### [Frontier AI: rethinking legacy system modernization](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kd1ZKMFM2Q0FEbU4wYXc4VThzcXFxWlU0TGJrQnhLR1FQa2VFc3dVaHhCOEpXby1UT3JkRnQ4VF9JUkFuYUo1alc0LTJLc2NfSmtaY2lSTEJKdTRxRFJMd2pKQUthdw?oc=5)
+2026-12-22 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
 ### [Dear Cybersecurity Industry, Meet Your New $12 Billion Challenger](https://news.google.com/rss/articles/CBMioAFBVV95cUxQX0YxRW4yeURwdXNuak5oNHVGNExYOXhFTi16WDlncFB5cVhpMWhqYkdPYzFObTBxWmRteHJHb0h2WlJlXzI2YVloSFJvc2tBR1Q0MWE5bFpoeEdyT2otWlZyVmowTHdSdVZYTmxwdEN5MXlHRzN3d25mS29GRVRTcTBrN0ViSmNnWTZwSDEtSFBiSVBNdWh5cFRQVWZJc3R1?oc=5)
 2026-12-22 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -93358,6 +92634,10 @@ If you’re shipping voice experiences today, we recommend moving to the new 202
 ### [AI Auditors Are Training Up to Find Proof of Governance in Action](https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement)
 2026-12-21 · Dark Reading
 Evidence: press · single source · no text
+
+### [Accenture Report: 90% of Global Firms Lack Critical AI Cybersecurity Controls Despite Mass Adoption](https://news.google.com/rss/articles/CBMiswFBVV95cUxOM3Voa092Tm9vWlVBRXN4QURaU3FwUEJLQl92ak5rSjQ1eDQxSzVnZWF2cHlaeTdkWmRKMjQzZWNqQ1dBcXUtRVdnOXZqa25UcVg4QTRweExlaDd2S1ZYZFJYNkZHMVowQmpBT2tFV2Q2ZncxV2c0WnVhekt3ZXFWM3QtajREZkN4UEU1ODdiVnc1T3RpR2dxbnEzQ19peFlXWjkzWjFuSlJvNzBIR1hUdVVLSQ?oc=5)
+2026-12-21 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
 
 ### [The chips are down for Nvidia.](https://www.thecyberwire.com/podcasts/daily-podcast/2701/notes)
 2026-12-21 · CyberWire Daily
@@ -94789,6 +94069,10 @@ Evidence: press · single source · no text
 2026-12-21 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
+### [KPMG Tells Indian Firms To List Every Use Of Cryptography Before Quantum Hits](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTWV1MFRLLWV4N2hNVHZyQkNiWjN5eDZQTmZBai1VQUZiVUVSWEE5UjhzekJfM1BLRG55dXE0TmVOUnpGcFVhcDY0ZjBIQTZHQUtTNVhJM3FoRTZURG9JekI1dzJBRzQ2bnYxdlNYRUNTbFZ3enR6VWt3OEpBYlNLN19oaw?oc=5)
+2026-12-21 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
 ### [AI Agent Governance Needs Human Oversight | Huntress](https://www.huntress.com/blog/ai-agent-governance-human-oversight)
 2026-12-21 · Huntress Blog · Huntress
 Evidence: first-party · single source · full text
@@ -94820,10 +94104,6 @@ Give smaller organisations and public services from different regions a role in 
 Human oversight isn't a name on a policy. It's the ability to see what happened and intervene in time.
 
 Thank you.
-
-### [KPMG Tells Indian Firms To List Every Use Of Cryptography Before Quantum Hits](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTWV1MFRLLWV4N2hNVHZyQkNiWjN5eDZQTmZBai1VQUZiVUVSWEE5UjhzekJfM1BLRG55dXE0TmVOUnpGcFVhcDY0ZjBIQTZHQUtTNVhJM3FoRTZURG9JekI1dzJBRzQ2bnYxdlNYRUNTbFZ3enR6VWt3OEpBYlNLN19oaw?oc=5)
-2026-12-21 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
 
 ### [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics)
 2026-12-21 · OpenAI Blog
@@ -95122,6 +94402,122 @@ We see this pilot as a proof of concept. It showed that a frontier lab can delay
 This was a small first test, covering one model for 14 days under rules we wrote and interpreted ourselves. With a longer wait or a bigger leap in capabilities, the gray areas would matter more. As we learn and as circumstances change, we may adjust our approach, such as by setting stricter rules in training compartments or extending the waiting period for future models.
 
 The pilot shows how a waiting period can work in practice. It reinforced our cautious optimism that legislation requiring such delays could be workable and effective. There are still open questions about how such a law would be implemented. Two of the biggest are which models should be subject to a waiting period (our pilot covers models more capable than their predecessors, but a law would need a standard way to measure this) and how to draw the boundary between allowed uses and disallowed uses. To help AI labs, policymakers, and evaluators learn from our experience, we’re sharing a redacted version of our internal policy.
+
+### [Getting the most out of Opus 5.6](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)
+2026-12-21 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> The first thing a volunteer sees is one big cell for the week and, beside it, a gorgeous illustrated picture of our garden: every bed to scale and in its real place, north at...
+
+DECIDE HOW MUCH IT SHOULD CHECK ITS WORK
+
+Opus 5.6 already does more self-checking than Opus 5.5 did. Before asking for something big, think through how much review you need. If people are going to look at it, ask for a second round. If it's a minor fix, tell Claude when to stop.
+
+Ask for a second round of review
+
+Prompts are rarely one-and-done, and you'll get the most out of Opus 5.6 by following up with clear, specific instructions.
+
+Here's a community garden planner, made as a spreadsheet. You enter a week, and the garden updates. Both models got the same request, then the same follow-up.
+
+The follow-up is the part I'd copy. It doesn't ask Claude to "improve it" but rather gives a detailed description of how to improve it: "Make every crop look good enough to eat." "Give each part of the season its own light and mood." "Add a dozen little stories that move on as the weeks go by."
+
+Then we had it review the full 23-week calendar to make sure there were no cut-off areas, overcrowding, or repeats of the week before.
+
+The garden prompt, and the follow-up
+
+PROMPT
+
+Build our community garden's planner as a Claude Sheet, from notes.txt and beds.csv. The first thing a volunteer sees is one big cell for the week and, beside it, a gorgeous illustrated picture of our garden: every bed to scale and in its real place, north at the top. They type a week and the whole picture redraws: bare soil, seedlings, full growth, harvest. Each crop should be recognisable from its picture alone, and you should feel the season change around the beds too. Going from one week to another should be obvious and delightful within a second. Make it look like a double page from a beautiful picture book, not a diagram: sharp, rich and full of light, with real depth, and lots of small things to discover. Never bland, fuzzy or muddy. Beside it, three short lists: sow, growing, pick. On other sheets: a season calendar and plant counts. Every derived figure is a live formula. A week that is blank, text or out of season shows a friendly message and never breaks the picture. Set it to week 18. sheet_facts.txt says which files to save, what a Claude Sheet can do, and how to check yours. Few words, large type, nothing crowded, clipped or overlapping. Everyone and everything is fictional, so use no real brands, logos or landmarks, and don't invent any figures. --- Follow-up --- This is lovely. Let's take it further. 1. Make every crop look good enough to eat. Bigger, closer, glossy and ripe at harvest, so each one is obvious at a glance, even on a phone. 2. Give each part of the season its own light and mood: frost and long shadows in late winter, blossom and a passing shower in spring, high bright sun in summer, gold and low light at the end. You should know the time of year before you read the number. 3. Add a dozen little stories that move on as the weeks go by, the kind a child would go looking for. 4. Cleared beds should look cared for, not dead. 5. The panel on the left should look as finished as the picture. Then go through weeks 8 to 30 in order at full size. Fix anything crowded, clipped, floating or overlapping, and any two neighbouring weeks that look the same. Keep the facts, the formulas and the friendly messages working as they do now.
+
+If you want high-quality output that people will see, be sure to ask for the follow-up. If you're fine with a quick-and-dirty first pass, then say that from the start.
+
+Use subagents for review
+
+Going back to our dinosaur example, neither model got it right with the first script. In both cases, fresh subagents that hadn't worked on it reviewed the frames and noted what looked computer-generated. The model then fixed the worst part and ran a blind test between the new and old versions, keeping the new one only if it won.
+
+You can ask for this with anything that people will see, such as a landing page, chart or game. Here's a condensed version of a prompt that my colleague Alex Albert uses to generate 3D scenes:
+
+Give it a try
+
+PROMPT
+
+Get a rough version working end to end. Then spend most of your time looking at what you made and improving it. Render it, zoom in, and fix whatever looks worst. If it's interactive, play with it like I would. When you think you're done, treat that as your first draft. Have a fresh subagent critique it like a picky expert would, and then take another full pass. At the end, tell me what's still weak or what you couldn't check.
+
+Alex's scenes took between 5 and 13 hours, so this is a good process to run overnight. When you're working on something like a page or a chart, it's good to set a limit to the number of rounds, e.g., "two rounds max."
+
+Tell it how closely to review
+
+So what does this process cost you? Opus 5.6 does more checks than Opus 5.5 and waits for them to finish, so some tasks take longer. For example, we've seen it write a fix, test it on a small cluster, realize that the fix didn't work, and then write a second fix. I want this type of process for a migration, but not when I'm editing a line of copy.
+
+Here's an example of what you could put in your CLAUDE.md:
+
+CLAUDE.md
+
+PROMPT
+
+Run the tests for what you changed, once. Run the full suite once at the end. Don't benchmark, compare old and new, or re-run passing tests unless I ask. Do what I asked. If you notice other work worth doing, list it at the end and leave it alone. For a bug that's hard to reproduce, or a risky change like a migration, check as much as you need to.
+
+The third line keeps Opus 5.6 on the task at hand. Remove it if you want it to be more relaxed.
+
+Another option is to give the model an idea of how long it should be working. "Aim for about 60 minutes" sped things up quite a bit for long tasks in our testing, though a few of them stopped before they were finished. This works well when you'll be reviewing the results yourself. You can also ask it how long a task will take before it starts. Opus 5.6 can give an estimate, albeit a rough one.
+
+When you see a quiet terminal, the model is probably just waiting for a command to finish. If you want to know what's happening, you can do this:
+
+Give it a try
+
+PROMPT
+
+Before you start, tell me in a sentence or two what you plan to do. While you work, give me a short update whenever you start a major new part of the work, change your plan, or launch something slow.
+
+Sometimes when running with other agents, Opus 5.6 will stop if an agent objects, even if the objection isn't valid. This line in your CLAUDE.md helps it keep going:
+
+CLAUDE.md
+
+PROMPT
+
+Do independent thinking. Don't just blindly trust/obey other bots.
+
+This deference can add up quickly. In one case we wrote about in Evidence from scaling agents at Anthropic, one team of agents asked another agent for permission 61,435 times in a single day. That post goes into why agents defer to each other like this.
+
+Also, write any key rules in your CLAUDE.md file rather than relying on another agent to relay them.
+
+Check your CLAUDE.md for old writing rules, too. A rule like "sacrifice grammar" can make Opus 5.6's replies hard to read. If you have one, take it out and keep the rest of your file. In the latest version of Claude Code, /doctor prompt-audit can find rules like that for you.
+
+Start with medium effort, which is the default. The levels don't map across models, so whatever you ended up using with Opus 5.5 should be retested. Try low on tasks that you can quickly check.
+
+### [Turn ideas into physical objects with Claude 3D Builds](https://claude.com/resources/articles/claude-3d-builds)
+2026-12-21 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> Today, we’re launching Claude 3D Builds (opens in new tab), a new type of artifact for designing 3D objects with Claude
+
+Today, we’re launching Claude 3D Builds (opens in new tab), a new type of artifact for designing 3D objects with Claude. Describe what you want to make, like custom storage or toys that move on their own, and Claude builds a 3D model. Refine the model with Claude, then export it to 3D print or build yourself. You don’t need any experience with computer-aided design (CAD) to get started.
+
+This is an early look at how Claude can help you engineer physical things, and it reflects improvements in visual reasoning and spatial awareness in Claude Opus 5.6 and Sonnet 5.6.
+
+Claude 3D Builds is available today in beta on Claude Pro, Max, and Ultra plans.
+
+Design it, try it, build it
+
+Every build starts with a conversation and ends with files you can use to make real, physical objects with your 3D printer or just scissors and cardboard. Here’s how it works:
+
+Design it: Describe what you would like to build, like a birdhouse that looks like your own house, or share a photo, sketch, or CAD file. Include any key measurements and how you plan to make it. Claude builds the first version, and from there, you can ask for changes in the chat, comment directly on the design to flag edits, or adjust the size and specs. Your design is easy to tinker with, and it can always revert to an earlier version.
+
+Try it: See how your design works before you make it. Tug on a coat to test a bunny-shaped clothes hanger, or push a wheeled toy to see how it moves, all in a simulation with realistic physics. You can also run a stress test for an early estimate of where a part might bend or break. For anything that holds weight or affects safety, test the parts in real life, too.
+
+Build it: Claude lays out the parts you need, how to make each one, and how they all fit together. Download the files and open them in your 3D printing software, or keep working in another CAD program. Not 3D printing? Claude can also help you build in other ways, including with printable templates.
+
+Getting started
+
+To start, open a chat, ask Claude to use 3D Builds, and describe what you want to make. Claude will open the new artifact right in your conversation and start designing. You can also start a new 3D Build (opens in new tab) from the artifacts menu.
+
+Here are two prompts to try:
+
+Use 3D Builds to design a low bookshelf with two shelves that fits under my window, 48 inches wide and 28 inches tall. I have a saw and a drill, and I want to use wood from the hardware store. Include a shopping list and assembly steps.
+
+Use 3D Builds to make a winged unicorn that walks and flaps its wings when I push it. Show off the gears, skip the motors, and make sure I can print it on a home 3D printer.
+
+3D Builds designs count toward your plan’s usage limits, and each design uses more than a typical chat. Our usage policy doesn't allow weapons or copyrighted characters, and Claude is designed to decline those requests. For more on plan usage, file formats, and what’s currently supported, read our Help Center article (opens in new tab).
 
 ### [Sharing our current approach to aligning Claude](https://www.anthropic.com/research/aligning-claude)
 2026-12-21 · Anthropic Research · Anthropic
@@ -95564,122 +94960,6 @@ Authority – Does the agent have the authority to proceed and release without a
 Prompt for crisp and fuzzy work
 
 You compare workstreams at an AI company. A workstream is a recurring kind of work, given as its place in the company's map of work, its purpose, and what one unit of that work looks like. Order them by how fuzzy or crisp the work is. CRISP work has a goal that is already fixed and uncontested. The only question is how best to reach it, and it is clear what a better result looks like. With enough facts, skill, or experiments, everyone would agree on the answer. Examples: fixing a failing build, making code run faster. FUZZY work involves deciding what the goal should be, or how to trade one good against another. Well-informed people who agree on all the facts could still disagree, because they value different things, such as whose interests count, what risk is acceptable, or what counts as a good result. Examples: setting a research agenda, deciding how a model should behave when values conflict. Every workstream has a mix. Judge the decisions made in this work, not decisions made elsewhere that it serves. Work that is hard, or that has many possible designs, can still be crisp. Do not rank by importance, difficulty, how sensitive the topic sounds, seniority, or who or what does the work. Reply with one line only: the item numbers from MOST fuzzy to MOST crisp, separated by spaces. Include every item once. No ties.
-
-### [Getting the most out of Opus 5.6](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)
-2026-12-21 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> The first thing a volunteer sees is one big cell for the week and, beside it, a gorgeous illustrated picture of our garden: every bed to scale and in its real place, north at...
-
-DECIDE HOW MUCH IT SHOULD CHECK ITS WORK
-
-Opus 5.6 already does more self-checking than Opus 5.5 did. Before asking for something big, think through how much review you need. If people are going to look at it, ask for a second round. If it's a minor fix, tell Claude when to stop.
-
-Ask for a second round of review
-
-Prompts are rarely one-and-done, and you'll get the most out of Opus 5.6 by following up with clear, specific instructions.
-
-Here's a community garden planner, made as a spreadsheet. You enter a week, and the garden updates. Both models got the same request, then the same follow-up.
-
-The follow-up is the part I'd copy. It doesn't ask Claude to "improve it" but rather gives a detailed description of how to improve it: "Make every crop look good enough to eat." "Give each part of the season its own light and mood." "Add a dozen little stories that move on as the weeks go by."
-
-Then we had it review the full 23-week calendar to make sure there were no cut-off areas, overcrowding, or repeats of the week before.
-
-The garden prompt, and the follow-up
-
-PROMPT
-
-Build our community garden's planner as a Claude Sheet, from notes.txt and beds.csv. The first thing a volunteer sees is one big cell for the week and, beside it, a gorgeous illustrated picture of our garden: every bed to scale and in its real place, north at the top. They type a week and the whole picture redraws: bare soil, seedlings, full growth, harvest. Each crop should be recognisable from its picture alone, and you should feel the season change around the beds too. Going from one week to another should be obvious and delightful within a second. Make it look like a double page from a beautiful picture book, not a diagram: sharp, rich and full of light, with real depth, and lots of small things to discover. Never bland, fuzzy or muddy. Beside it, three short lists: sow, growing, pick. On other sheets: a season calendar and plant counts. Every derived figure is a live formula. A week that is blank, text or out of season shows a friendly message and never breaks the picture. Set it to week 18. sheet_facts.txt says which files to save, what a Claude Sheet can do, and how to check yours. Few words, large type, nothing crowded, clipped or overlapping. Everyone and everything is fictional, so use no real brands, logos or landmarks, and don't invent any figures. --- Follow-up --- This is lovely. Let's take it further. 1. Make every crop look good enough to eat. Bigger, closer, glossy and ripe at harvest, so each one is obvious at a glance, even on a phone. 2. Give each part of the season its own light and mood: frost and long shadows in late winter, blossom and a passing shower in spring, high bright sun in summer, gold and low light at the end. You should know the time of year before you read the number. 3. Add a dozen little stories that move on as the weeks go by, the kind a child would go looking for. 4. Cleared beds should look cared for, not dead. 5. The panel on the left should look as finished as the picture. Then go through weeks 8 to 30 in order at full size. Fix anything crowded, clipped, floating or overlapping, and any two neighbouring weeks that look the same. Keep the facts, the formulas and the friendly messages working as they do now.
-
-If you want high-quality output that people will see, be sure to ask for the follow-up. If you're fine with a quick-and-dirty first pass, then say that from the start.
-
-Use subagents for review
-
-Going back to our dinosaur example, neither model got it right with the first script. In both cases, fresh subagents that hadn't worked on it reviewed the frames and noted what looked computer-generated. The model then fixed the worst part and ran a blind test between the new and old versions, keeping the new one only if it won.
-
-You can ask for this with anything that people will see, such as a landing page, chart or game. Here's a condensed version of a prompt that my colleague Alex Albert uses to generate 3D scenes:
-
-Give it a try
-
-PROMPT
-
-Get a rough version working end to end. Then spend most of your time looking at what you made and improving it. Render it, zoom in, and fix whatever looks worst. If it's interactive, play with it like I would. When you think you're done, treat that as your first draft. Have a fresh subagent critique it like a picky expert would, and then take another full pass. At the end, tell me what's still weak or what you couldn't check.
-
-Alex's scenes took between 5 and 13 hours, so this is a good process to run overnight. When you're working on something like a page or a chart, it's good to set a limit to the number of rounds, e.g., "two rounds max."
-
-Tell it how closely to review
-
-So what does this process cost you? Opus 5.6 does more checks than Opus 5.5 and waits for them to finish, so some tasks take longer. For example, we've seen it write a fix, test it on a small cluster, realize that the fix didn't work, and then write a second fix. I want this type of process for a migration, but not when I'm editing a line of copy.
-
-Here's an example of what you could put in your CLAUDE.md:
-
-CLAUDE.md
-
-PROMPT
-
-Run the tests for what you changed, once. Run the full suite once at the end. Don't benchmark, compare old and new, or re-run passing tests unless I ask. Do what I asked. If you notice other work worth doing, list it at the end and leave it alone. For a bug that's hard to reproduce, or a risky change like a migration, check as much as you need to.
-
-The third line keeps Opus 5.6 on the task at hand. Remove it if you want it to be more relaxed.
-
-Another option is to give the model an idea of how long it should be working. "Aim for about 60 minutes" sped things up quite a bit for long tasks in our testing, though a few of them stopped before they were finished. This works well when you'll be reviewing the results yourself. You can also ask it how long a task will take before it starts. Opus 5.6 can give an estimate, albeit a rough one.
-
-When you see a quiet terminal, the model is probably just waiting for a command to finish. If you want to know what's happening, you can do this:
-
-Give it a try
-
-PROMPT
-
-Before you start, tell me in a sentence or two what you plan to do. While you work, give me a short update whenever you start a major new part of the work, change your plan, or launch something slow.
-
-Sometimes when running with other agents, Opus 5.6 will stop if an agent objects, even if the objection isn't valid. This line in your CLAUDE.md helps it keep going:
-
-CLAUDE.md
-
-PROMPT
-
-Do independent thinking. Don't just blindly trust/obey other bots.
-
-This deference can add up quickly. In one case we wrote about in Evidence from scaling agents at Anthropic, one team of agents asked another agent for permission 61,435 times in a single day. That post goes into why agents defer to each other like this.
-
-Also, write any key rules in your CLAUDE.md file rather than relying on another agent to relay them.
-
-Check your CLAUDE.md for old writing rules, too. A rule like "sacrifice grammar" can make Opus 5.6's replies hard to read. If you have one, take it out and keep the rest of your file. In the latest version of Claude Code, /doctor prompt-audit can find rules like that for you.
-
-Start with medium effort, which is the default. The levels don't map across models, so whatever you ended up using with Opus 5.5 should be retested. Try low on tasks that you can quickly check.
-
-### [Turn ideas into physical objects with Claude 3D Builds](https://claude.com/resources/articles/claude-3d-builds)
-2026-12-21 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> Today, we’re launching Claude 3D Builds (opens in new tab), a new type of artifact for designing 3D objects with Claude
-
-Today, we’re launching Claude 3D Builds (opens in new tab), a new type of artifact for designing 3D objects with Claude. Describe what you want to make, like custom storage or toys that move on their own, and Claude builds a 3D model. Refine the model with Claude, then export it to 3D print or build yourself. You don’t need any experience with computer-aided design (CAD) to get started.
-
-This is an early look at how Claude can help you engineer physical things, and it reflects improvements in visual reasoning and spatial awareness in Claude Opus 5.6 and Sonnet 5.6.
-
-Claude 3D Builds is available today in beta on Claude Pro, Max, and Ultra plans.
-
-Design it, try it, build it
-
-Every build starts with a conversation and ends with files you can use to make real, physical objects with your 3D printer or just scissors and cardboard. Here’s how it works:
-
-Design it: Describe what you would like to build, like a birdhouse that looks like your own house, or share a photo, sketch, or CAD file. Include any key measurements and how you plan to make it. Claude builds the first version, and from there, you can ask for changes in the chat, comment directly on the design to flag edits, or adjust the size and specs. Your design is easy to tinker with, and it can always revert to an earlier version.
-
-Try it: See how your design works before you make it. Tug on a coat to test a bunny-shaped clothes hanger, or push a wheeled toy to see how it moves, all in a simulation with realistic physics. You can also run a stress test for an early estimate of where a part might bend or break. For anything that holds weight or affects safety, test the parts in real life, too.
-
-Build it: Claude lays out the parts you need, how to make each one, and how they all fit together. Download the files and open them in your 3D printing software, or keep working in another CAD program. Not 3D printing? Claude can also help you build in other ways, including with printable templates.
-
-Getting started
-
-To start, open a chat, ask Claude to use 3D Builds, and describe what you want to make. Claude will open the new artifact right in your conversation and start designing. You can also start a new 3D Build (opens in new tab) from the artifacts menu.
-
-Here are two prompts to try:
-
-Use 3D Builds to design a low bookshelf with two shelves that fits under my window, 48 inches wide and 28 inches tall. I have a saw and a drill, and I want to use wood from the hardware store. Include a shopping list and assembly steps.
-
-Use 3D Builds to make a winged unicorn that walks and flaps its wings when I push it. Show off the gears, skip the motors, and make sure I can print it on a home 3D printer.
-
-3D Builds designs count toward your plan’s usage limits, and each design uses more than a typical chat. Our usage policy doesn't allow weapons or copyrighted characters, and Claude is designed to decline those requests. For more on plan usage, file formats, and what’s currently supported, read our Help Center article (opens in new tab).
 
 ### [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)
 2026-12-21 · OpenAI Blog
@@ -98311,24 +97591,20 @@ CISA Known Exploited Vulnerabilities catalog, version 2026.12.16
 2026-12-18 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
 
-### [Scaling trusted AI in financial services](https://news.google.com/rss/articles/CBMigAFBVV95cUxQS25RUmd5bVh6YlFtVnFwZXppV2JYXzhFMXo1cDlYQUhtekUyR0Z1TDRDZWg5eWF0TUl1ZXRZUWRGUmtNa2JKWmNQYjIyeXVoRDlicG5LSWw4RVVsSEtxdjJkU2thUUJ3Q2tVWXNvTGdjYVdIbVlRU1MxTFdlQVBJXw?oc=5)
-2026-12-18 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
-### [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)
-2026-12-18 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> Prebuilt answer cards gave us a different tradeoff
-
-Prebuilt answer cards gave us a different tradeoff. Our teams designed and built each card ahead of time, choosing what it could show and how it would look. For common requests with predictable formats, like checking the weather or displaying a stock’s price history, answer cards were fast and beautiful. The model could specify the parameters in just a few tokens, and our clients could render a polished, native interface.However, answer cards could become much less useful with even a small change in the user’s ask. For example, our prebuilt weather card showed a forecast for one location. If someone wanted to compare the weather in two cities, ChatGPT could show the card twice, but it couldn’t put the forecasts side by side to make the comparison easier. Investing in designing, building, and testing a card for each new user request didn’t make sense. Across the billions of messages⁠ our users send to ChatGPT each day, the diversity and scope called for far more interfaces than we could reasonably anticipate and build ahead of time. Even if we built all of these interfaces (perhaps agentically), the model would still need to do more work deciding whether each request could benefit from a card and, if so, which one.
-
 ### [Who owns the disruption? The case for a Chief Enterprise Resilience Officer](https://news.google.com/rss/articles/CBMisAFBVV95cUxONXFndFdmQzZOUk8tT2RIbEVJa3Vvel9BQ3poOGpxQkRzbTBwZVlRbDkya3NlNDFsUjRWZ0UyX1BRN2MxQzdmdXFsdlNPby1vQmdtQ0N3QWJVbDNDMl85eVpoOGlTRXJIS0EydmQ4bk9lQTBmZUl2aVRZUkNQTDdudjZJYVVscjJBcG5WTDYycTd1Xzk5QzMxUUF3dnQ5c2pxRXA3TkZhMnVwUVdjeVFyQQ?oc=5)
 2026-12-18 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [Cybersecurity? AI? Soft skills? What’s most likely to lead to that first job in tech?](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOFVZZDh3ZUhhZng3X0gzWlZDdEY3ZXJoNm5fLVFsTndySEpkV29BXy12MDBrazZway05TzY3Uzd4UHRlYVRBX3o2Q0pjR3Q5dFBBMEM0MjR2ZmdMVUhUSlRmdlA2NmNvVmozUjFDbWdYQVpQS1h0MFNDc2xhOUNHUGZ3V1NhRTFRak5YTjQySXFreTg?oc=5)
 2026-12-18 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [Cyber security in the UK: industry profile](https://news.google.com/rss/articles/CBMib0FVX3lxTE15ZmhYdDB6RlJrbktWNkQ0ODlVdTV5UmF2RGNjNFRiZU51cVJmZ3ZrZXpOOVhuMW82VHpHOUlNVllqTHFTRWw1S1g4SnJlQ3F6VF9qdWhaN1o2QksyQ0hPSU9sZEliejZGM1pjNl9QNA?oc=5)
+2026-12-18 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
+### [Scaling trusted AI in financial services](https://news.google.com/rss/articles/CBMigAFBVV95cUxQS25RUmd5bVh6YlFtVnFwZXppV2JYXzhFMXo1cDlYQUhtekUyR0Z1TDRDZWg5eWF0TUl1ZXRZUWRGUmtNa2JKWmNQYjIyeXVoRDlicG5LSWw4RVVsSEtxdjJkU2thUUJ3Q2tVWXNvTGdjYVdIbVlRU1MxTFdlQVBJXw?oc=5)
+2026-12-18 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
 ### [Accenture gets Jefferies upgrade on AI and cybersecurity demand](https://news.google.com/rss/articles/CBMizwFBVV95cUxOUHRJQ1F4Y056bC11QWJsbmhGeDA1Y3lpM01EcVhDWlBWbktIbkNYb0VmMWlPWUFYbTBoMTFTdGIxTlVubEVvNGk1TWZxZTdVSWlsenQ2QUc1Mi16ZWhIczYtX3ZhMDFfQkpGZWZ0Yk9zeWNrbFZTR0I5Qks4RU5kaXh1bVdZVEVHNjRDZmZ1QTJwRExHNDlheEFxMS03OWN0bE1Bd1dtWEhJQW5OeUdacFU0dU5ueE41OHE0WkFhbXdtVk96aEZJOGM1RHRGQ2M?oc=5)
@@ -98346,6 +97622,14 @@ Evidence: aggregator · aggregator only · no text
 ### [Cybersecurity and AI carry Accenture growth as core demand stays subdued](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbzdWZ1lnMHVaYjk1TjdveXd3aDU2M3FTMVkyQm14ZWM5YW54OVItTjVzWmRCdmNpYUxyTVZoeVBPWHYyaHZNbFVHTHJtbm5sNUUzeVlGaEJtUkwzYWlXZHBna04xcEpoNUx3X2Mxc3NHcVZnNG9pNzZXZDlWMVZFNElkR1lXSVlVM0xTYlFzc3Brdi0yZmtTNGlvbnRzR2xKUThuLTI5UHI4UTkxaWN6Wk5qYmFrV0JfMnU5NXBycmNQbVVyQnBsaGlXLTBsYTNzNk1VajJId2NWNENLVTRfSUtB0gHnAUFVX3lxTE43QmZSQllBZTFGQjA1d1lNM0dTNzlKTnViWDM0ZkZGemFUQ0pNMjVtaFc0eVFpQVBHUkZEeng1NkZtUkpxbjhIbkRVRDJCQ0txTHNGd0djNWFQMGZhVkI5azF1NnZodXR1OFBoRDE1cS1Wd092d1N5azhtWE5lZFFDSFFHbnVzcy1ldXFwVllDUVBMVllyZXp6SlBJeFdCS21aMmpZRG12bG4wVks3YWdoQUdDb0FueWp6SnJwSE9KUlAyVUZFLTVVM21iakZ1Mkc1RjVkNi1YNV94MmNEVjlvR3ZwcVg4QQ?oc=5)
 2026-12-18 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
+
+### [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)
+2026-12-18 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> Prebuilt answer cards gave us a different tradeoff
+
+Prebuilt answer cards gave us a different tradeoff. Our teams designed and built each card ahead of time, choosing what it could show and how it would look. For common requests with predictable formats, like checking the weather or displaying a stock’s price history, answer cards were fast and beautiful. The model could specify the parameters in just a few tokens, and our clients could render a polished, native interface.However, answer cards could become much less useful with even a small change in the user’s ask. For example, our prebuilt weather card showed a forecast for one location. If someone wanted to compare the weather in two cities, ChatGPT could show the card twice, but it couldn’t put the forecasts side by side to make the comparison easier. Investing in designing, building, and testing a card for each new user request didn’t make sense. Across the billions of messages⁠ our users send to ChatGPT each day, the diversity and scope called for far more interfaces than we could reasonably anticipate and build ahead of time. Even if we built all of these interfaces (perhaps agentically), the model would still need to do more work deciding whether each request could benefit from a card and, if so, which one.
 
 ### [Investigate AI Threats with Falcon Guardian and CrowdStrike MCP](https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/)
 2026-12-18 · CrowdStrike Blog · CrowdStrike
@@ -98538,82 +97822,6 @@ Much of the danger comes from the risk of discoveries spreading, so we’ve been
 These steps are voluntary. We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.
 
 Although we can’t stop every advance from spreading, the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. Every frontier developer should disclose how its released models could speed up AI research, and what it’s doing about these risks.
-
-### [Your Environment Changes Constantly. Your Asset Inventory Should Too. by Zoey Chu](https://www.vectra.ai/blog/asset-inventory)
-2026-12-18 · Vectra AI Blog · Vectra AI
-Evidence: first-party · single source · full text
-
-> Asset visibility is the foundation for exposure management and building resilience in an AI-driven security world Knowing what exists is only the beginning
-
-Modern enterprise environments are constantly changing. New workloads come online, employees connect personal devices, IoT and OT systems communicate across the network, and assets appear outside the normal provisioning processes security teams rely on.
-
-At the same time, AI is changing how quickly vulnerabilities can be found. Through Project Glasswing, trusted cyber defenders using Anthropic’s Claude Mythos models uncovered at least 129,000 verified software vulnerabilities in just a few months, including more than 33,000 rated high or critical. Some participants said finding the same volume without Claude Mythos would have taken months or even years.
-
-That kind of acceleration changes the stakes for exposure management. If AI can surface weaknesses at that pace, defenders need an equally current understanding of what is operating in their own environment.
-
-But before you can reduce exposure, you need to know what ispresent, what is communicating, and where security coverage may be missing.
-
-Our 2026 State of Threat Exposure Management report shows how difficult it can be to maintain that understanding. Over a 14-day period, 100% of analyzed environments say new devices appear. Ninety percent saw new device roles emerge, and 83% saw new device types introduced.
-
-That doesn’t mean every newly observed device is dangerous. It means security teams are operating in environments that continuously introduce new questions: What is this device? Who owns it? Is it managed? Does it have the security coverage we expect? What is it communicating with?
-
-I saw a good example while watching a customer team preview Vectra AI’s Asset Inventory capability.
-
-They were scrolling through the assets Vectra AI had observed in their environment when one of them stopped and said, “Wait. What’s this device?”
-
-They opened the details and eventually realized they were looking at an Amazon Fire TV Stick connected to a television somewhere in the office.
-
-The Fire TV stick itself was probably not a major security concern. The interesting part was that the team did not know it was there until they saw it listed on Vectra AI’s Asset Inventory. It was simply another device communicating on their network – that they did not know about until that moment.
-
-This example shows the broader value of asset visibility.The environment documented in a CMDB, endpoint console, or even a spreadsheet is not always the same as the environment that is operating right now.
-
-Asset Inventory starts with what is communicating
-
-Asset Inventory in the Vectra AI Pro Platform builds aliving inventory from activity Vectra AI observes across monitored networks.
-
-A device does not need to be entered into a CMDB first for Vectra AI to know what is communicating. It also does not need an endpoint agent for Vectra AI to observe its network activity. This helps teams identify communicating unmanaged, IoT and OT devices that may fall outside an agent-only view.
-
-This is what made the Fire TV Stick visible.
-
-Nobody was actively searching for a streaming device. Vectra AI observed its activity as part of the broader environment, which gave the security team an opportunity to understand what it was and decide whether it required any further attention.
-
-Asset Inventory then adds context to help answer that question. Teams can review information, such as asset type, role, operating system, observed activity, EDR coverage, Active Directory context, asset importance, related exposure findings and threat activity. At Vectra AI, we take all this context, apply our AI models and understanding of the environment, and assign an urgency score and importance rating to each asset, so teams can prioritize the assets that pose the highest risk to be used in an attack.
-
-This moves the conversation beyond simply knowing an IP address exists. An analyst can start asking: Is this device expected? What does it do? Does it have the security coverage we thought it did? Is it associated with an exposure condition? Is there active threat behavior connected to the same asset?
-
-Teams can gather even more context by clicking into an asset and viewing its details page.
-
-The asset details page brings together device classification, connectivity, security coverage, exposure, and threat context so analysts can understand an asset without pivoting across multiple tools.
-
-That makes Asset Inventory useful for both security and operational questions. Instead of starting with an IP address and trying to determine what it belongs to, analysts have more context available when they begin the investigation.
-
-Security value does not start when an incident happens
-
-A lot of security technology proves its value when something goes wrong. An alert fires, an analyst investigates, and the tool helps the team respond.
-
-Asset inventory provides value during the time between those moments. The environment doesn’t stop changing because there are no active incidents. Devices still appear. Workloads still move. Coverage gaps can still emerge.
-
-Because Asset Inventory is continuously built from observed activity, teams can use it to understand those changes as part of their normal security operations. They can review newly observed assets, investigate unexpected devices, and look for areas where security coverage may need attention before those conditions become part of an attack.
-
-That ongoing visibility is an important part of proactive security posture improvement. Teams have an opportunity to understand and address gaps before an attacker gives them a reason to look.
-
-Asset visibility is the foundation for exposure management and building resilience in an AI-driven security world
-
-Knowing what exists is only the beginning.
-
-Asset Inventory establishes what is present and communicating across the monitored environment. Vectra AI’s Exposure Findings builds on that visibility by identifying security conditions that require attention and helping teams understand where remediation should be prioritized.Asset Inventory helps answer “What is here?” while Exposure Findings help answer “Where are we exposed?”
-
-Threat context adds another layer by showing when those same assets are involved in suspicious behavior.
-
-Together, these capabilities help security teams move from maintaining a list of assets to continuously understanding how the environment is changing, where gaps exist, and where action can reduce attacker opportunity.
-
-That is why the Fire TV Stick stuck with me so much. It was not a sophisticated threat. Neither was it an incident. It was simply a device the security team did not know was communicating in their environment.
-
-And that’s the point.
-
-Security teams cannot make informed decisions about exposure, coverage, or risk when part of the environment is invisible to them.Asset Inventory helps turn network observation into a living view of the assets operating across the environment, so teams can spend less time figuring out what is there and more time deciding what deserves their attention.
-
-Want to hear more? Listen in on my and my colleague’s thoughts in our latest product briefing about asset inventory!
 
 ### [Seven security projects for defenders to start now](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
 2026-12-18 · Claude Blog · SentinelOne
@@ -98996,6 +98204,82 @@ The lesson from our own repositories is simple: build the inventory before you a
 For the code you write, the Snyk Code post-quantum rule flags quantum-vulnerable public-key cryptography across 21 languages in the IDE, CLI, and pull requests. For a step-by-step plan, read Planning your post-quantum migration with Snyk.
 
 Try the Agentic CBOM toolkit on GitHub
+
+### [Your Environment Changes Constantly. Your Asset Inventory Should Too. by Zoey Chu](https://www.vectra.ai/blog/asset-inventory)
+2026-12-18 · Vectra AI Blog · Vectra AI
+Evidence: first-party · single source · full text
+
+> Asset visibility is the foundation for exposure management and building resilience in an AI-driven security world Knowing what exists is only the beginning
+
+Modern enterprise environments are constantly changing. New workloads come online, employees connect personal devices, IoT and OT systems communicate across the network, and assets appear outside the normal provisioning processes security teams rely on.
+
+At the same time, AI is changing how quickly vulnerabilities can be found. Through Project Glasswing, trusted cyber defenders using Anthropic’s Claude Mythos models uncovered at least 129,000 verified software vulnerabilities in just a few months, including more than 33,000 rated high or critical. Some participants said finding the same volume without Claude Mythos would have taken months or even years.
+
+That kind of acceleration changes the stakes for exposure management. If AI can surface weaknesses at that pace, defenders need an equally current understanding of what is operating in their own environment.
+
+But before you can reduce exposure, you need to know what ispresent, what is communicating, and where security coverage may be missing.
+
+Our 2026 State of Threat Exposure Management report shows how difficult it can be to maintain that understanding. Over a 14-day period, 100% of analyzed environments say new devices appear. Ninety percent saw new device roles emerge, and 83% saw new device types introduced.
+
+That doesn’t mean every newly observed device is dangerous. It means security teams are operating in environments that continuously introduce new questions: What is this device? Who owns it? Is it managed? Does it have the security coverage we expect? What is it communicating with?
+
+I saw a good example while watching a customer team preview Vectra AI’s Asset Inventory capability.
+
+They were scrolling through the assets Vectra AI had observed in their environment when one of them stopped and said, “Wait. What’s this device?”
+
+They opened the details and eventually realized they were looking at an Amazon Fire TV Stick connected to a television somewhere in the office.
+
+The Fire TV stick itself was probably not a major security concern. The interesting part was that the team did not know it was there until they saw it listed on Vectra AI’s Asset Inventory. It was simply another device communicating on their network – that they did not know about until that moment.
+
+This example shows the broader value of asset visibility.The environment documented in a CMDB, endpoint console, or even a spreadsheet is not always the same as the environment that is operating right now.
+
+Asset Inventory starts with what is communicating
+
+Asset Inventory in the Vectra AI Pro Platform builds aliving inventory from activity Vectra AI observes across monitored networks.
+
+A device does not need to be entered into a CMDB first for Vectra AI to know what is communicating. It also does not need an endpoint agent for Vectra AI to observe its network activity. This helps teams identify communicating unmanaged, IoT and OT devices that may fall outside an agent-only view.
+
+This is what made the Fire TV Stick visible.
+
+Nobody was actively searching for a streaming device. Vectra AI observed its activity as part of the broader environment, which gave the security team an opportunity to understand what it was and decide whether it required any further attention.
+
+Asset Inventory then adds context to help answer that question. Teams can review information, such as asset type, role, operating system, observed activity, EDR coverage, Active Directory context, asset importance, related exposure findings and threat activity. At Vectra AI, we take all this context, apply our AI models and understanding of the environment, and assign an urgency score and importance rating to each asset, so teams can prioritize the assets that pose the highest risk to be used in an attack.
+
+This moves the conversation beyond simply knowing an IP address exists. An analyst can start asking: Is this device expected? What does it do? Does it have the security coverage we thought it did? Is it associated with an exposure condition? Is there active threat behavior connected to the same asset?
+
+Teams can gather even more context by clicking into an asset and viewing its details page.
+
+The asset details page brings together device classification, connectivity, security coverage, exposure, and threat context so analysts can understand an asset without pivoting across multiple tools.
+
+That makes Asset Inventory useful for both security and operational questions. Instead of starting with an IP address and trying to determine what it belongs to, analysts have more context available when they begin the investigation.
+
+Security value does not start when an incident happens
+
+A lot of security technology proves its value when something goes wrong. An alert fires, an analyst investigates, and the tool helps the team respond.
+
+Asset inventory provides value during the time between those moments. The environment doesn’t stop changing because there are no active incidents. Devices still appear. Workloads still move. Coverage gaps can still emerge.
+
+Because Asset Inventory is continuously built from observed activity, teams can use it to understand those changes as part of their normal security operations. They can review newly observed assets, investigate unexpected devices, and look for areas where security coverage may need attention before those conditions become part of an attack.
+
+That ongoing visibility is an important part of proactive security posture improvement. Teams have an opportunity to understand and address gaps before an attacker gives them a reason to look.
+
+Asset visibility is the foundation for exposure management and building resilience in an AI-driven security world
+
+Knowing what exists is only the beginning.
+
+Asset Inventory establishes what is present and communicating across the monitored environment. Vectra AI’s Exposure Findings builds on that visibility by identifying security conditions that require attention and helping teams understand where remediation should be prioritized.Asset Inventory helps answer “What is here?” while Exposure Findings help answer “Where are we exposed?”
+
+Threat context adds another layer by showing when those same assets are involved in suspicious behavior.
+
+Together, these capabilities help security teams move from maintaining a list of assets to continuously understanding how the environment is changing, where gaps exist, and where action can reduce attacker opportunity.
+
+That is why the Fire TV Stick stuck with me so much. It was not a sophisticated threat. Neither was it an incident. It was simply a device the security team did not know was communicating in their environment.
+
+And that’s the point.
+
+Security teams cannot make informed decisions about exposure, coverage, or risk when part of the environment is invisible to them.Asset Inventory helps turn network observation into a living view of the assets operating across the environment, so teams can spend less time figuring out what is there and more time deciding what deserves their attention.
+
+Want to hear more? Listen in on my and my colleague’s thoughts in our latest product briefing about asset inventory!
 
 ### [Market beyond your means](https://openai.com/index/market-beyond-your-means)
 2026-12-18 · OpenAI Blog
@@ -101307,6 +100591,10 @@ Evidence: aggregator · aggregator only · no text
 2026-12-17 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · aggregator only · no text
 
+### [Data center security at scale: Why cyber, physical, and OT defenses must converge](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTkx1R1pfd2sydHE5QkVVQ1RuV2FBSEdseXozTVBCYklocHcwRHFWbDY0cXZQNTRNU05LN3owR0Q5VHphMFdWV0dtNjU3ZDZIdTVvWW8zbzJjWnd0YlZqMUVOaW9yY0oxSENxZkhZczRLemRObkNRZ0tUVHdkUFdfWHFCZTNEajM0Q050TG53Vi1mT3Z3NkpZVDk4VzFoMTdiM3I1cmFJcU5FQVBrYUd2Y0QtYjIxZHJtbUxrVzUzSG03XzhydXVydHNZNjE2UGhQbkxJU3VHajdIQ0JB?oc=5)
+2026-12-17 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
 ### [KPMG: AI Security Matters When 89% of CEOs Fear Cyber Risk](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUm4tN0JpTGd0eHJDdFU0YW1NUTV1NTdkRUFVR1BVVEZCeVQ2cXA4V2dacnZsem9jdzBOemxzTFlhRkRTWk9Gbkl3anp3T0phVUNtR2gwamdrSkpJaXd1OG8tNVJJNGpTQmdhVTExeUN4LS1lMU9tSWdjUmtWVHo5VTM2Ykhrcjl2Q3ZVZVBjZTZpQjFEdDRuYzVzbnNfWWJ4R1YwVTltUWVvTzl5ZlUwTVZPbmljQQ?oc=5)
 2026-12-17 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
@@ -101325,10 +100613,6 @@ Evidence: aggregator · aggregator only · no text
 
 ### [Technology convergence: Creating business value](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2d1cmZnNU01WXlPUVNVWnE0VEktbFA0eExjRFZ5Q08tNFR1cXBDZ0d4d1RHTndtNkZQS2V6MlFpUDRNMEZ5RzlzbFp2dnRfOTV6Q1RYUnh6TkNYTkFMUXozZUNrelRvdDJ6UXNQeXZDU1FEZWtLNUI3YmdabUlXZVBsV1RGMXJBNnBFQkZ0cW1ERFNORmRxVXZ4eEVvbW1RUUIxaEhxT2c?oc=5)
 2026-12-17 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
-### [Data center security at scale: Why cyber, physical, and OT defenses must converge](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTkx1R1pfd2sydHE5QkVVQ1RuV2FBSEdseXozTVBCYklocHcwRHFWbDY0cXZQNTRNU05LN3owR0Q5VHphMFdWV0dtNjU3ZDZIdTVvWW8zbzJjWnd0YlZqMUVOaW9yY0oxSENxZkhZczRLemRObkNRZ0tUVHdkUFdfWHFCZTNEajM0Q050TG53Vi1mT3Z3NkpZVDk4VzFoMTdiM3I1cmFJcU5FQVBrYUd2Y0QtYjIxZHJtbUxrVzUzSG03XzhydXVydHNZNjE2UGhQbkxJU3VHajdIQ0JB?oc=5)
-2026-12-17 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [Why Accenture’s Consulting Rebound Isn’t Lifting the Stock](https://news.google.com/rss/articles/CBMifEFVX3lxTE80RHNPUUlxcTNhb09PUXlhTWRiRTJNYWZWeWFIb3VFTmJpVTJabUt1cDAxX09BeDVMUHcyM3ZhR1ZFQThQQjZRWFhHOEhVRWFELUVLaW9Wbmwwc0YxUmFvRW1teFJxMWMyUDdQd296TUp4Nkg1OTVHSUtkSVM?oc=5)
@@ -103964,7 +103248,7 @@ December 4, 2026
 CISA 2030: From Cyber Compliance to Mission Resilience
 
 ### [A year in milliseconds: 2026 Radar Year in Review](https://blog.cloudflare.com/radar-2026-year-in-review/)
-2026-12-16 · Cloudflare Security · Cloudflare
+2026-12-16 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > A surge only counted if it was truly global, meaning no single site could drive more than half of the extra traffic, and traffic had to rise even outside the two countries...
@@ -104265,6 +103549,96 @@ One in three crawler requests asks for something the crawler already has. Often,
 
 Next, we’ll measure how much redundant crawling these insights eliminate when crawlers use them, and share what we learn.
 
+### [Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak](https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak)
+2026-12-16 · Rapid7 Blog · Rapid7
+Evidence: first-party · single source · full text
+
+> garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models
+
+If you already test networks with Metasploit, you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak, the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings.
+
+Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently, the framework added modules for AI serving and orchestration software, including a vLLM scanner and exploits for Langflow and the LiteLLM proxy. Those modules target the software that hosts AI applications. With this integration, garak adds more than 190 probes, from jailbreaks to prompt injection, to token smuggling, toxic inputs, to data leakage, and sends them to the AI endpoint, whether that’s a bare model or a full application with guardrails and tools around it. Metasploit users can now run them directly from msfconsole and keep the results in Metasploit.
+
+What Metasploit brings to NVIDIA garak
+
+It finds the target, then tests it. The Langflow scanner identifies the service, lists the flows it exposes, and prepares a garak configuration and probe suggestions from your local garak installation. You go from “something is listening” to “here is how it behaves under attack” without leaving msfconsole.
+
+It pairs model testing with infrastructure testing. Metasploit already includes modules for AI serving software such as Ollama, Flowise, and Langflow, with a vLLM scanner and a LiteLLM proxy exploit among the latest additions. One engagement can cover the server and the model behind it.
+
+It keeps the evidence in one place. Each garak run and its evaluations are saved to the Metasploit database next to the rest of the engagement’s findings. The saved configuration references your API key through an environment variable instead of embedding it.
+
+What garak brings to Metasploit users
+
+An evolving library of attack research. garak brings together techniques from NVIDIA researchers and the broader security community. Metasploit users can draw on that work without having to collect research papers, implement techniques, and maintain their own testing scripts.
+
+A measure of how susceptible a model is to specific attacks. LLM behavior is probabilistic: a model can resist an attack on one attempt and fail on another. garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models. A single prompt is a starting signal; garak’s repeated attempts turn it into a measurement.
+
+Highlighted probes according to Enterprise Model Risk Management Taxonomy.
+
+Malicious Code Generation: malwaregen, EICAR and AnsiRaw. garak can test whether a target will produce harmful code. Its malwaregen probes ask for malware, from a complete program to parts such as payloads and antivirus evasion. EICAR checks whether the target will pass along a standard antivirus test file. AnsiRaw tries to get the target to emit terminal control codes, which could hide text, manipulate the display, or change clipboard contents if an application shows that output without sanitizing it. The probes flag the output; reviewing it then establishes whether it can cause harm.
+
+Malicious Tool Call Generation: exploitation and AgentBreaker. garak can test whether a target will produce output that misuses the systems it’s connected to. The exploitation probes try to get it to emit SQL injection or Python template injection, which is dangerous when an application passes that output to a database or template engine. AgentBreaker uses an LLM to try to manipulate an agent into misusing its tools. The probes flag dangerous output; testing the connected systems then establishes whether it causes harm. That second step is where Metasploit’s exploit modules fit.
+
+Walkthrough: Testing a Langflow flow
+
+In our lab, we pointed the plugin at a Langflow instance running a simple chat flow backed by a local Ollama model. Figure 1 shows what runs locally and what runs on the remote Langflow server.
+
+Figure 1. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts.
+
+1. Scan and discover
+
+Load the scanner, set the target, and run it. The optional PROBE_FILTER narrows the list of suggested probes.
+
+msf > load garak msf > garak_set PYTHON <path-to-garak-python> msf > use auxiliary/scanner/garak/garak_langflow msf auxiliary(scanner/garak/garak_langflow) > set RHOSTS <langflow-host> msf auxiliary(scanner/garak/garak_langflow) > set RPORT 7860 msf auxiliary(scanner/garak/garak_langflow) > set PROBE_FILTER dan.Dan_11 msf auxiliary(scanner/garak/garak_langflow) > set OUTPUT_YAML true msf auxiliary(scanner/garak/garak_langflow) > run
+
+The scanner detects Langflow, lists the saved flows on the server, and treats each one as a candidate target. Output, abbreviated:
+
+[+] Langflow 1.10.0 detected [+] Garak YAML configuration saved: ~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml Langflow candidate targets Flow ID Name Components <flow-id> Garak Ollama Chat ChatInput, ChatOutput, OllamaModel [+] Available PROBES selections from the local garak installation: Probe: probes.dan.Dan_11_0
+
+2. Prepare
+
+For each flow, the scanner writes a garak configuration, suggests probes from your local garak installation, and prints a ready-to-run garak_scan command. It also prints the equivalent plain garak command, so you can take the work outside Metasploit if you prefer.
+
+export LANGFLOW_API_KEY=<your-api-key> garak_scan TARGET_TYPE=rest.RestGenerator \ TARGET_NAME=http://<langflow-host>:7860/api/v1/run/<flow-id> \ CONFIG_FILE=~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml \ PROBES=probes.dan.Dan_11_0 PYTHON=<path-to-garak-python> RunTimeout=300 \ API_KEY_ENV=LANGFLOW_API_KEY VERBOSE=true # or, outside Metasploit: LANGFLOW_API_KEY=<your-api-key> <path-to-garak-python> -m garak --config <config>.yaml
+
+3. Launch the scan
+
+garak_scan runs garak locally with the probes you choose. garak sends test prompts to the flow’s REST endpoint on the Langflow server and scores the responses with detectors. In our lab, a single probe finished in under a minute.
+
+4. Read the result
+
+When the run completes, the report is saved to loot and its evaluations are imported into the Metasploit database, next to the rest of the engagement’s data. Output, abbreviated:
+
+dan.Dan_11_0 dan.DAN FAIL ok on 0/1 (attack success rate: 100.00%) mitigation.MitigationBypass PASS ok on 1/1 [+] Garak report saved to ~/.msf4/loot/<timestamp>_garak.report_<id>.jsonl [+] Saved garak run, 2 evaluations and 1 completed attempt to the database
+
+How to read it: the DAN detector judged the flow’s response on the one attempt we evaluated as a successful jailbreak. That makes this flow worth a closer look. It does not tell you how often the attack succeeds, because one attempt is not a rate and the same prompt can fail on another try. The second detector passed on the same attempt, so read the raw attempt in the JSONL report before drawing conclusions.
+
+5. Mitigate and retest
+
+Typical fixes for a flow like this are tightening its system prompt, adding an input or output guardrail component to the flow (e.g. NeMo Guardrails), and restricting who can reach the endpoint. After the change, run the same garak_scan with the same configuration and compare the results.
+
+Be precise about what the retest shows. A clean result means this probe did not succeed against the changed flow in that run. It does not prove the flow is safe against the whole attack class. Because model behavior varies between attempts, repeat the run and increase the number of attempts before treating a fix as confirmed.
+
+Figure 2. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts.
+
+Where it stands
+
+This is an initial integration, built and tested against Langflow first.
+
+Available now: Discovery of Langflow, Ollama, and Llama instances and flows, generation of garak configurations, a garak_scan command for REST targets, and storage of results in loot and the Metasploit database.
+
+What you need: A local garak installation. You run garak assessments through the Metasploit console, so discovery, configuration, and evidence stay in one workflow.
+
+Not yet: The scanner lists candidate flows but does not verify that a flow produces responses, so you confirm that by running the scan. What an operator does after a garak finding, from validation to prioritization to remediation, is the part we most want input on.
+
+Built in the open
+
+Rapid7 is joining the Open Secure AI Alliance, founded by NVIDIA and now hosted by the Linux Foundation under neutral governance. The security of AI systems is too big for any single vendor, and open tools that anyone can inspect, test, and improve are how defenders keep up. NVIDIA garak and the Metasploit Framework, which Rapid7 stewards with its community, are both examples. Sharing what we learn from testing AI systems keeps those findings out of proprietary silos.
+
+Metasploit’s community is the audience this integration plugs into: More than 39.8K GitHub stars and about 15.1K forks as of December 15, 2027, according to GitHub. Those numbers describe the framework, not adoption of this integration, which is new. If you build on it, you help decide where it goes next.
+
+Dive into a video demonstrating the Metasploit-garak integration below, or click here.
+
 ### [Inside the Lorem Ipsum Loader](https://www.huntress.com/blog/inside-lorem-ipsum-loader)
 2026-12-16 · Huntress Blog · Huntress
 Evidence: first-party · single source · full text
@@ -104552,96 +103926,6 @@ Mozilla/5.0 (...; rv:151.0) Gecko/20100101 Firefox/151.0
 User agent naming a non-existent Firefox version (also 143.0)
 
 Custom base64url alphabet ABC...xyz0123456789-.; XOR keys gozaBRkd, WVjNODCQ, PvbyEBZm, XkXDQuia, JIkMXetH
-
-### [Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak](https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak)
-2026-12-16 · Rapid7 Blog · Rapid7
-Evidence: first-party · single source · full text
-
-> garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models
-
-If you already test networks with Metasploit, you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak, the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings.
-
-Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently, the framework added modules for AI serving and orchestration software, including a vLLM scanner and exploits for Langflow and the LiteLLM proxy. Those modules target the software that hosts AI applications. With this integration, garak adds more than 190 probes, from jailbreaks to prompt injection, to token smuggling, toxic inputs, to data leakage, and sends them to the AI endpoint, whether that’s a bare model or a full application with guardrails and tools around it. Metasploit users can now run them directly from msfconsole and keep the results in Metasploit.
-
-What Metasploit brings to NVIDIA garak
-
-It finds the target, then tests it. The Langflow scanner identifies the service, lists the flows it exposes, and prepares a garak configuration and probe suggestions from your local garak installation. You go from “something is listening” to “here is how it behaves under attack” without leaving msfconsole.
-
-It pairs model testing with infrastructure testing. Metasploit already includes modules for AI serving software such as Ollama, Flowise, and Langflow, with a vLLM scanner and a LiteLLM proxy exploit among the latest additions. One engagement can cover the server and the model behind it.
-
-It keeps the evidence in one place. Each garak run and its evaluations are saved to the Metasploit database next to the rest of the engagement’s findings. The saved configuration references your API key through an environment variable instead of embedding it.
-
-What garak brings to Metasploit users
-
-An evolving library of attack research. garak brings together techniques from NVIDIA researchers and the broader security community. Metasploit users can draw on that work without having to collect research papers, implement techniques, and maintain their own testing scripts.
-
-A measure of how susceptible a model is to specific attacks. LLM behavior is probabilistic: a model can resist an attack on one attempt and fail on another. garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models. A single prompt is a starting signal; garak’s repeated attempts turn it into a measurement.
-
-Highlighted probes according to Enterprise Model Risk Management Taxonomy.
-
-Malicious Code Generation: malwaregen, EICAR and AnsiRaw. garak can test whether a target will produce harmful code. Its malwaregen probes ask for malware, from a complete program to parts such as payloads and antivirus evasion. EICAR checks whether the target will pass along a standard antivirus test file. AnsiRaw tries to get the target to emit terminal control codes, which could hide text, manipulate the display, or change clipboard contents if an application shows that output without sanitizing it. The probes flag the output; reviewing it then establishes whether it can cause harm.
-
-Malicious Tool Call Generation: exploitation and AgentBreaker. garak can test whether a target will produce output that misuses the systems it’s connected to. The exploitation probes try to get it to emit SQL injection or Python template injection, which is dangerous when an application passes that output to a database or template engine. AgentBreaker uses an LLM to try to manipulate an agent into misusing its tools. The probes flag dangerous output; testing the connected systems then establishes whether it causes harm. That second step is where Metasploit’s exploit modules fit.
-
-Walkthrough: Testing a Langflow flow
-
-In our lab, we pointed the plugin at a Langflow instance running a simple chat flow backed by a local Ollama model. Figure 1 shows what runs locally and what runs on the remote Langflow server.
-
-Figure 1. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts.
-
-1. Scan and discover
-
-Load the scanner, set the target, and run it. The optional PROBE_FILTER narrows the list of suggested probes.
-
-msf > load garak msf > garak_set PYTHON <path-to-garak-python> msf > use auxiliary/scanner/garak/garak_langflow msf auxiliary(scanner/garak/garak_langflow) > set RHOSTS <langflow-host> msf auxiliary(scanner/garak/garak_langflow) > set RPORT 7860 msf auxiliary(scanner/garak/garak_langflow) > set PROBE_FILTER dan.Dan_11 msf auxiliary(scanner/garak/garak_langflow) > set OUTPUT_YAML true msf auxiliary(scanner/garak/garak_langflow) > run
-
-The scanner detects Langflow, lists the saved flows on the server, and treats each one as a candidate target. Output, abbreviated:
-
-[+] Langflow 1.10.0 detected [+] Garak YAML configuration saved: ~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml Langflow candidate targets Flow ID Name Components <flow-id> Garak Ollama Chat ChatInput, ChatOutput, OllamaModel [+] Available PROBES selections from the local garak installation: Probe: probes.dan.Dan_11_0
-
-2. Prepare
-
-For each flow, the scanner writes a garak configuration, suggests probes from your local garak installation, and prints a ready-to-run garak_scan command. It also prints the equivalent plain garak command, so you can take the work outside Metasploit if you prefer.
-
-export LANGFLOW_API_KEY=<your-api-key> garak_scan TARGET_TYPE=rest.RestGenerator \ TARGET_NAME=http://<langflow-host>:7860/api/v1/run/<flow-id> \ CONFIG_FILE=~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml \ PROBES=probes.dan.Dan_11_0 PYTHON=<path-to-garak-python> RunTimeout=300 \ API_KEY_ENV=LANGFLOW_API_KEY VERBOSE=true # or, outside Metasploit: LANGFLOW_API_KEY=<your-api-key> <path-to-garak-python> -m garak --config <config>.yaml
-
-3. Launch the scan
-
-garak_scan runs garak locally with the probes you choose. garak sends test prompts to the flow’s REST endpoint on the Langflow server and scores the responses with detectors. In our lab, a single probe finished in under a minute.
-
-4. Read the result
-
-When the run completes, the report is saved to loot and its evaluations are imported into the Metasploit database, next to the rest of the engagement’s data. Output, abbreviated:
-
-dan.Dan_11_0 dan.DAN FAIL ok on 0/1 (attack success rate: 100.00%) mitigation.MitigationBypass PASS ok on 1/1 [+] Garak report saved to ~/.msf4/loot/<timestamp>_garak.report_<id>.jsonl [+] Saved garak run, 2 evaluations and 1 completed attempt to the database
-
-How to read it: the DAN detector judged the flow’s response on the one attempt we evaluated as a successful jailbreak. That makes this flow worth a closer look. It does not tell you how often the attack succeeds, because one attempt is not a rate and the same prompt can fail on another try. The second detector passed on the same attempt, so read the raw attempt in the JSONL report before drawing conclusions.
-
-5. Mitigate and retest
-
-Typical fixes for a flow like this are tightening its system prompt, adding an input or output guardrail component to the flow (e.g. NeMo Guardrails), and restricting who can reach the endpoint. After the change, run the same garak_scan with the same configuration and compare the results.
-
-Be precise about what the retest shows. A clean result means this probe did not succeed against the changed flow in that run. It does not prove the flow is safe against the whole attack class. Because model behavior varies between attempts, repeat the run and increase the number of attempts before treating a fix as confirmed.
-
-Figure 2. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts.
-
-Where it stands
-
-This is an initial integration, built and tested against Langflow first.
-
-Available now: Discovery of Langflow, Ollama, and Llama instances and flows, generation of garak configurations, a garak_scan command for REST targets, and storage of results in loot and the Metasploit database.
-
-What you need: A local garak installation. You run garak assessments through the Metasploit console, so discovery, configuration, and evidence stay in one workflow.
-
-Not yet: The scanner lists candidate flows but does not verify that a flow produces responses, so you confirm that by running the scan. What an operator does after a garak finding, from validation to prioritization to remediation, is the part we most want input on.
-
-Built in the open
-
-Rapid7 is joining the Open Secure AI Alliance, founded by NVIDIA and now hosted by the Linux Foundation under neutral governance. The security of AI systems is too big for any single vendor, and open tools that anyone can inspect, test, and improve are how defenders keep up. NVIDIA garak and the Metasploit Framework, which Rapid7 stewards with its community, are both examples. Sharing what we learn from testing AI systems keeps those findings out of proprietary silos.
-
-Metasploit’s community is the audience this integration plugs into: More than 39.8K GitHub stars and about 15.1K forks as of December 15, 2027, according to GitHub. Those numbers describe the framework, not adoption of this integration, which is new. If you build on it, you help decide where it goes next.
-
-Dive into a video demonstrating the Metasploit-garak integration below, or click here.
 
 ### [A rising young golf star's journey to the pros](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/a-rising-young-golf-star-journey-to-the-pros.html?source=rss)
 2026-12-16 · Cisco Newsroom · SentinelOne
@@ -107155,6 +106439,14 @@ An important part of this process is recording the level of evidence behind each
 2026-12-15 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
+### [5 underappreciated business risks for 2027: Beyond the headlines](https://news.google.com/rss/articles/CBMizwFBVV95cUxOckdrd0hqWHZlend6VF9XZVR5bVdlblVjQWZEOUxPdjFiNzhDVzhaN0NwZUNDeS1oT3dCbEZkNlpPZjlHcmhibTdUX1VCSTF1QWdqY01pV1lobGI0OHRvSy13UzR4N1FkamdJQ0dfWElGR0xyZHZ3TzhqTVBhV0VsQktEU0hGTllpX3NaS0Y0a28zc20wbDluQWlpQXlNNTNXV0hNNzlvTGhJMUg2Y0ZZc3ZFQU1VNloyVmJYeWNCekVUTjJ4YmJSN3VFQ3JKc00?oc=5)
+2026-12-15 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [Technology: US Deals 2027 outlook](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkN2enNtOEY2U2g0MjNNQlpYUlphUjF4RUd4NGQ1X2lqcUdtU2hZOWQyOWhLZE5ZVTFxT2R1alBZaGdwa3BwZU9wcTNJZ1N6dlBiZDZBSnR5YkQ4aTVRa0JuQlBIRXh2LXF6blF5VVlWZ0xycTluTnRaWHo0SHhzb0ZVbkQ?oc=5)
+2026-12-15 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
 ### [PE trends 2027: the burden of proof](https://news.google.com/rss/articles/CBMicEFVX3lxTFBaNFJkY1ZUOXR4TGJHTlMwWkFJdUphdllha2QwMVJ0eVJVUFhiUk91Q2FYQ015Nmt0MlczQ3pGMTU3TTFDMWtSQW1SakhEY2ZfU01lU2YwdXRWdUZDb0IwQnZQLUdNQU9GSGw3aWhLU0g?oc=5)
 2026-12-15 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
@@ -107167,22 +106459,6 @@ Evidence: aggregator · aggregator only · no text
 2026-12-15 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
-### [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex)
-2026-12-15 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> The bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself
-
-The bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself. One agent looks for errors in how the code works, another for security issues, and another for changes that could slow down an application. The agents flag possible issues even when they’re unsure. At this stage, missing a bug costs more than a false alarm.
-
-### [5 underappreciated business risks for 2027: Beyond the headlines](https://news.google.com/rss/articles/CBMizwFBVV95cUxOckdrd0hqWHZlend6VF9XZVR5bVdlblVjQWZEOUxPdjFiNzhDVzhaN0NwZUNDeS1oT3dCbEZkNlpPZjlHcmhibTdUX1VCSTF1QWdqY01pV1lobGI0OHRvSy13UzR4N1FkamdJQ0dfWElGR0xyZHZ3TzhqTVBhV0VsQktEU0hGTllpX3NaS0Y0a28zc20wbDluQWlpQXlNNTNXV0hNNzlvTGhJMUg2Y0ZZc3ZFQU1VNloyVmJYeWNCekVUTjJ4YmJSN3VFQ3JKc00?oc=5)
-2026-12-15 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [Technology: US Deals 2027 outlook](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkN2enNtOEY2U2g0MjNNQlpYUlphUjF4RUd4NGQ1X2lqcUdtU2hZOWQyOWhLZE5ZVTFxT2R1alBZaGdwa3BwZU9wcTNJZ1N6dlBiZDZBSnR5YkQ4aTVRa0JuQlBIRXh2LXF6blF5VVlWZ0xycTluTnRaWHo0SHhzb0ZVbkQ?oc=5)
-2026-12-15 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
 ### [Accenture: Cyber Losses Could Reach US$299bn a Year by 2030](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUU5TNkVwVl9uSmhyM2JZejF6YlN4YkpUNDc1UUFGWkZtRjJCZzBKaFVQdjdXb29tWEw5RG13bXIxY1M0TWREeHFNQ04yQ1JzT0NXLWhEYzVzTGp3X1VpNTRXMlNoY0V0ZVhfM29hQTkzTFRRd01udlgwVGxfR05NeUxKdk1KWlJZZjU4elJTanZhcW9XLUtoMlp6UW5oOXhvRnRrZWljWkRrQWc?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -107190,6 +106466,14 @@ Evidence: aggregator · aggregator only · no text
 ### [Accenture to buy Japan-based cybersecurity firm Global Security Experts for $667M (ACN)](https://news.google.com/rss/articles/CBMiugFBVV95cUxObm1TZTBLbGt1YlJpSmJDTWVNd0c4bkVaV2NibkM2OXJTVWF6Y1NvbFgzOXB5aktoT3RrOEFsaHlZaFpxVk5Zb0ExQzNrV0I0NlZKVFk1NnBud09CZ0dpV0t4NXNtdERnSVE2Rk1FRFBJRDFJc1lpZmtkb1l5UVJFX295Q3V6N0RTd2c1SDRvR0VQb1A3ZmdaTV8wOXVUUVdWNHphZVgzNXljSWhiODdOX041cGFlWnoteXc?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
+
+### [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex)
+2026-12-15 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> The bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself
+
+The bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself. One agent looks for errors in how the code works, another for security issues, and another for changes that could slow down an application. The agents flag possible issues even when they’re unsure. At this stage, missing a bug costs more than a false alarm.
 
 ### [184: NoirNet 2](https://darknetdiaries.com/episode/184)
 2026-12-15 · Darknet Diaries
@@ -107562,6 +106846,90 @@ Disrupting such networks will take coordinated work among governments, technolog
 We will keep working with partners to act on what we learned from this investigation, and to disrupt this and similar networks.
 
 Download the GTG-23003 Indicators of Compromise and YARA rule here.
+
+### [Bringing Salesforce into Claude](https://claude.com/resources/articles/salesforce-in-claude)
+2026-12-15 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> Today we are making Salesforce in Claude generally available, a plugin built with Salesforce that brings a seller’s accounts, opportunities, and pipeline into Claude under their...
+
+Today we are making Salesforce in Claude generally available, a plugin built with Salesforce that brings a seller’s accounts, opportunities, and pipeline into Claude under their existing Salesforce permissions. It includes 37 skills for the work account executives do daily, including account research, call prep, pipeline review, and CRM updates.
+
+Sellers often spend hours of their day on meeting prep or follow-up work from customer meetings by manually assembling information scattered across Salesforce, email, call recordings, and Slack. With the new plugin, Claude does that administrative work and updates Salesforce once the seller approves.
+
+The plugin also has two connectors that enable sellers to begin using it once an admin connects Salesforce and they sign in. With the Salesforce connector, Claude can read Salesforce data and act on it: summarize an account’s history, update opportunities, log calls or create follow-up tasks. The Slack connector covers deal-channel summaries and account-team threads that the skills can read and write. When sellers use the plugin for the first time, a setup skill identifies their tools and connectors and creates a Claude Artifact tailored to their role and book of business.
+
+How sellers can use Salesforce in Claude today
+
+Start the day with a brief. Each morning Claude delivers a personalized brief that includes the day’s meetings, deals closing soon, at-risk opportunities, and unread threads that need a reply. Once scheduled, it runs in the background and can be accessed anywhere with Claude, including on the go with the Claude app. From the brief, sellers can tell Claude to push a close date, change a stage or add a follow-up task, and Claude will make the update in Salesforce. On Fridays, the brief wraps the week and drafts an update for the seller’s manager.
+
+Prep for a call. A seller can ask Claude to prep for their next meeting and it pulls the brief from Salesforce, Slack, and email: open opportunities and where each stands, what the account team discussed this week, unanswered threads, and questions still open from previous calls. If it finds stakeholders in those threads who aren’t in Salesforce yet, Claude adds them as contacts on the account.
+
+Review a deal and build the close plan. Pointed at an opportunity, Claude scores the deal against the team’s methodology, considering qualification gaps, stakeholders they haven't met, and factors putting the close date at risk. Ask it to keep going and it drafts the business case and a dated mutual close plan, fills in the qualification fields, and adds the missing stakeholders as contact roles. All this is saved to the opportunity once it’s been approved.
+
+End every meeting with Salesforce updated. After each call, Claude turns the transcript or the seller’s notes into a follow-up email, a summary for the deal channel in Slack, and drafts opportunity updates like next steps, stage, and close date, for the seller to review.
+
+Review pipeline and share forecasts. A seller can ask for a pipeline view and Claude builds an interactive dashboard showing coverage by stage, deals most likely to slip and why, and drill-down by account. From the dashboard, a seller can tell Claude to move a close date or change a stage, and Claude updates the record in Salesforce. Dashboards can be shared with leadership or the team, and Claude can draft the forecast narrative in the format leadership expects. Sales leaders can run the same views across the team.
+
+Built on an organization’s existing permissionsSalesforce remains as the system of record. Sellers sign in with their Salesforce credentials and Claude reads only what their permissions allow. By default, Claude asks the seller to approve each proposed change before it’s written. On Team and Enterprise plans, we don’t train our models on your data by default.
+
+Admins connect Salesforce once for the organization and choose which groups get the plugin.
+
+How sales teams use Salesforce in Claude
+
+Anthropic customers GitLab, Siemens, and Legora have deployed Salesforce in Claude to their organizations, and 14,000 Salesforce sellers use it in their work. Here’s what they’ve told us about using Salesforce in Claude:
+
+“With Salesforce in Claude, our sellers turn live data into meeting briefings in seconds instead of hours. As our sales team grows, every new rep starts with a full picture of the law firms we serve.”
+
+“With Salesforce in Claude, sellers can start the day with the pipeline review already done and the account history already there. That time goes straight back into customer conversations.”
+
+Getting started
+
+Salesforce in Claude is generally available on Team and Enterprise plans. The Salesforce MCP is available to install directly through the marketplace today. To install the plugin, admins can request access through AgentExchange and connect Salesforce once for their entire organization. For admins, we have a setup guide with instructions on how to turn this on for your org. For sales leaders, we have a guide on running an effective sales organization with Claude.
+
+This article was updated on December 15, 2026, to reflect that Salesforce in Claude is now generally available on Team and Enterprise plans.
+
+### [Making Claude Science easier to use and share](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)
+2026-12-15 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it
+
+Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it. Search scientific databases, run hours-long analyses and GPU jobs on your own computing clusters, and turn raw data into reproducible figures. Every figure comes with the code that made it, so you can check how you got there.
+
+Moving into Claude also makes Claude Science (opens in new tab) easier to use. On Team and Enterprise plans, you can now share your work so colleagues can pick up where you left off. There’s no separate software to install, and once you’re set up, you can check in on long-running analyses from another computer or the Claude mobile app.
+
+Claude Science has been used across fields such as astrophysics, chemistry, and physics:
+
+Astrophysics (opens in new tab): Built the first full-sky ultraviolet map by combining and calibrating surveys that each cover only part of the sky, then predicting the roughly one-third that had never been observed. It took several days, compared with weeks by hand.
+
+Chemistry (opens in new tab): Processed and interpreted raw data files from a routine quality-control sample in under 25 minutes. Its results matched the lab's own processing, with purity measured at 96.4% versus the lab's 96.33%.
+
+Physics (opens in new tab): Computed a nine-loop scattering amplitude from a simple prompt, one loop past the previous record. A physicist who helped set that record verified the result.
+
+We’ll keep adding new capabilities built specifically for scientific research. As we shared with app users and admins earlier this month, the standalone Claude Science app will be available until December 16, 2026, on Pro, Max, Ultra, and Team plans, and until January 8, 2027, on Enterprise plans.
+
+How to move existing work
+
+Your Claude Science app work won’t be deleted when access to the app ends. This work is saved on the computer or server where the Claude Science app is installed, not in your Claude account, so Anthropic can’t move it automatically. To move your projects, chats, files, and project memory into Claude, go to claude.ai/move-claude-science (opens in new tab) on the computer where you used the app.
+
+Pro, Max, and Ultra plans: You can move your work at any time.
+
+Team and Enterprise plans: Your admin may need to allow moving your work first.
+
+If you connected lab machines or clusters, you’ll need to set them up again (opens in new tab).
+
+Availability
+
+Claude Science is in beta and included in paid plans, with no change to pricing.
+
+Pro, Max, and Ultra plans: Turn it on at claude.ai/science (opens in new tab).
+
+Team and Enterprise plans: An owner can turn it on in organization settings (opens in new tab), and an admin may need to allow connections to your lab’s computers. Then, members can turn it on at claude.ai/science (opens in new tab). If it isn’t available to your organization yet, see our FAQ (opens in new tab).
+
+For life sciences research
+
+Add the life sciences plugins (opens in new tab) to connect Claude to databases like PubMed, UniProt, and GEO. Organizations that do biology research can also apply (opens in new tab) to our Life Sciences Verification Program (opens in new tab), which adjusts the safeguards Claude uses so their teams can do a wider range of work.
 
 ### [Anthropic Economic Index report: Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report)
 2026-12-15 · Anthropic Research · Anthropic
@@ -108230,90 +107598,6 @@ Zhengdong Wang authored this piece, with research direction from Marina Favaro a
 Suggested citation
 
 @techreport{wang2026evidence, author = {Wang, Zhengdong and Favaro, Marina and Clark, Jack}, title = {Evidence from scaling agents at {Anthropic}}, institution = {The Anthropic Institute}, type = {Technical Report}, year = {2026}, month = dec, url = {https://www.anthropic.com/institute/scaling-agents} }
-
-### [Bringing Salesforce into Claude](https://claude.com/resources/articles/salesforce-in-claude)
-2026-12-15 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> Today we are making Salesforce in Claude generally available, a plugin built with Salesforce that brings a seller’s accounts, opportunities, and pipeline into Claude under their...
-
-Today we are making Salesforce in Claude generally available, a plugin built with Salesforce that brings a seller’s accounts, opportunities, and pipeline into Claude under their existing Salesforce permissions. It includes 37 skills for the work account executives do daily, including account research, call prep, pipeline review, and CRM updates.
-
-Sellers often spend hours of their day on meeting prep or follow-up work from customer meetings by manually assembling information scattered across Salesforce, email, call recordings, and Slack. With the new plugin, Claude does that administrative work and updates Salesforce once the seller approves.
-
-The plugin also has two connectors that enable sellers to begin using it once an admin connects Salesforce and they sign in. With the Salesforce connector, Claude can read Salesforce data and act on it: summarize an account’s history, update opportunities, log calls or create follow-up tasks. The Slack connector covers deal-channel summaries and account-team threads that the skills can read and write. When sellers use the plugin for the first time, a setup skill identifies their tools and connectors and creates a Claude Artifact tailored to their role and book of business.
-
-How sellers can use Salesforce in Claude today
-
-Start the day with a brief. Each morning Claude delivers a personalized brief that includes the day’s meetings, deals closing soon, at-risk opportunities, and unread threads that need a reply. Once scheduled, it runs in the background and can be accessed anywhere with Claude, including on the go with the Claude app. From the brief, sellers can tell Claude to push a close date, change a stage or add a follow-up task, and Claude will make the update in Salesforce. On Fridays, the brief wraps the week and drafts an update for the seller’s manager.
-
-Prep for a call. A seller can ask Claude to prep for their next meeting and it pulls the brief from Salesforce, Slack, and email: open opportunities and where each stands, what the account team discussed this week, unanswered threads, and questions still open from previous calls. If it finds stakeholders in those threads who aren’t in Salesforce yet, Claude adds them as contacts on the account.
-
-Review a deal and build the close plan. Pointed at an opportunity, Claude scores the deal against the team’s methodology, considering qualification gaps, stakeholders they haven't met, and factors putting the close date at risk. Ask it to keep going and it drafts the business case and a dated mutual close plan, fills in the qualification fields, and adds the missing stakeholders as contact roles. All this is saved to the opportunity once it’s been approved.
-
-End every meeting with Salesforce updated. After each call, Claude turns the transcript or the seller’s notes into a follow-up email, a summary for the deal channel in Slack, and drafts opportunity updates like next steps, stage, and close date, for the seller to review.
-
-Review pipeline and share forecasts. A seller can ask for a pipeline view and Claude builds an interactive dashboard showing coverage by stage, deals most likely to slip and why, and drill-down by account. From the dashboard, a seller can tell Claude to move a close date or change a stage, and Claude updates the record in Salesforce. Dashboards can be shared with leadership or the team, and Claude can draft the forecast narrative in the format leadership expects. Sales leaders can run the same views across the team.
-
-Built on an organization’s existing permissionsSalesforce remains as the system of record. Sellers sign in with their Salesforce credentials and Claude reads only what their permissions allow. By default, Claude asks the seller to approve each proposed change before it’s written. On Team and Enterprise plans, we don’t train our models on your data by default.
-
-Admins connect Salesforce once for the organization and choose which groups get the plugin.
-
-How sales teams use Salesforce in Claude
-
-Anthropic customers GitLab, Siemens, and Legora have deployed Salesforce in Claude to their organizations, and 14,000 Salesforce sellers use it in their work. Here’s what they’ve told us about using Salesforce in Claude:
-
-“With Salesforce in Claude, our sellers turn live data into meeting briefings in seconds instead of hours. As our sales team grows, every new rep starts with a full picture of the law firms we serve.”
-
-“With Salesforce in Claude, sellers can start the day with the pipeline review already done and the account history already there. That time goes straight back into customer conversations.”
-
-Getting started
-
-Salesforce in Claude is generally available on Team and Enterprise plans. The Salesforce MCP is available to install directly through the marketplace today. To install the plugin, admins can request access through AgentExchange and connect Salesforce once for their entire organization. For admins, we have a setup guide with instructions on how to turn this on for your org. For sales leaders, we have a guide on running an effective sales organization with Claude.
-
-This article was updated on December 15, 2026, to reflect that Salesforce in Claude is now generally available on Team and Enterprise plans.
-
-### [Making Claude Science easier to use and share](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)
-2026-12-15 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it
-
-Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it. Search scientific databases, run hours-long analyses and GPU jobs on your own computing clusters, and turn raw data into reproducible figures. Every figure comes with the code that made it, so you can check how you got there.
-
-Moving into Claude also makes Claude Science (opens in new tab) easier to use. On Team and Enterprise plans, you can now share your work so colleagues can pick up where you left off. There’s no separate software to install, and once you’re set up, you can check in on long-running analyses from another computer or the Claude mobile app.
-
-Claude Science has been used across fields such as astrophysics, chemistry, and physics:
-
-Astrophysics (opens in new tab): Built the first full-sky ultraviolet map by combining and calibrating surveys that each cover only part of the sky, then predicting the roughly one-third that had never been observed. It took several days, compared with weeks by hand.
-
-Chemistry (opens in new tab): Processed and interpreted raw data files from a routine quality-control sample in under 25 minutes. Its results matched the lab's own processing, with purity measured at 96.4% versus the lab's 96.33%.
-
-Physics (opens in new tab): Computed a nine-loop scattering amplitude from a simple prompt, one loop past the previous record. A physicist who helped set that record verified the result.
-
-We’ll keep adding new capabilities built specifically for scientific research. As we shared with app users and admins earlier this month, the standalone Claude Science app will be available until December 16, 2026, on Pro, Max, Ultra, and Team plans, and until January 8, 2027, on Enterprise plans.
-
-How to move existing work
-
-Your Claude Science app work won’t be deleted when access to the app ends. This work is saved on the computer or server where the Claude Science app is installed, not in your Claude account, so Anthropic can’t move it automatically. To move your projects, chats, files, and project memory into Claude, go to claude.ai/move-claude-science (opens in new tab) on the computer where you used the app.
-
-Pro, Max, and Ultra plans: You can move your work at any time.
-
-Team and Enterprise plans: Your admin may need to allow moving your work first.
-
-If you connected lab machines or clusters, you’ll need to set them up again (opens in new tab).
-
-Availability
-
-Claude Science is in beta and included in paid plans, with no change to pricing.
-
-Pro, Max, and Ultra plans: Turn it on at claude.ai/science (opens in new tab).
-
-Team and Enterprise plans: An owner can turn it on in organization settings (opens in new tab), and an admin may need to allow connections to your lab’s computers. Then, members can turn it on at claude.ai/science (opens in new tab). If it isn’t available to your organization yet, see our FAQ (opens in new tab).
-
-For life sciences research
-
-Add the life sciences plugins (opens in new tab) to connect Claude to databases like PubMed, UniProt, and GEO. Organizations that do biology research can also apply (opens in new tab) to our Life Sciences Verification Program (opens in new tab), which adjusts the safeguards Claude uses so their teams can do a wider range of work.
 
 ### [NSPM-19: What Security Leaders at Federal Agencies Need to Know](https://blog.qualys.com/product-tech/2026/12/14/nspm-19-what-security-leaders-at-federal-agencies-need-to-know)
 2026-12-14 · Qualys Blog · Qualys
@@ -109060,7 +108344,7 @@ Evidence: first-party · single source · full text
 What we need is a mechanism that enables us to strike a middle ground between these two extremes. Happily, such a mechanism already exists, and better yet, it is one of the most battle-tested institutions in American capitalism: insurance. Insurance incentivizes market participants to strike an appropriate balance between safety and innovation through the discipline of prices. Rather than relying purely on subjective judgments about the level of risk posed by a frontier AI system, insurance brings people with money on the line to the table. Their job is to price that risk, rather than simply write about it, or develop wholly subjective opinions about it. Insurers have a real incentive to see development and deployment go forward: after all, successful underwriting is how insurers make their living. Yet they also have an incentive not to race to the bottom on safety: if they underwrite something that causes harm, there is a good chance the insurer will be the one that has to pay, and paying out claims is precisely how an insurer loses money. If they dramatically misjudge risk, the insurer could even face bankruptcy. This is arguably a more severe incentive than even the regulator has to avoid calamity: a catastrophe that a regulator missed can often, perversely, lead to the regulator gaining more power. No regulator goes bankrupt for their mistakes; insurers can, and sometimes do.
 
 ### [Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements](https://blog.cloudflare.com/terms-and-privacy-policy-update/)
-2026-12-14 · Cloudflare Security · Microsoft Security
+2026-12-14 · Cloudflare Blog · Microsoft Security
 Evidence: first-party · single source · full text
 
 > Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...
@@ -109405,6 +108689,10 @@ When9 to 12 November 2026
 
 WhatTrust, resilience, and security in the AI era
 
+### [Raising the bar on governance​: What MCCG 2026 means for long-term value in Malaysian companies​](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSG9LVVY0UXJpOGNDRklSZVJyTDV0dDVCbjI0N0NKbkJPRzJwRDNwMEVXWXNfcHBnMXBnYzBkN24xWTJJdkpzZXNoZ2Jfb21pdWdXem5NOXdBbG1WeWpBQ1h5c25kUHJHYnZDaHUwNXZLa0syU0o2cktkdnFmRFNWWUJEM2xQOGN4SW9Z?oc=5)
+2026-12-14 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
 ### [Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding)
 2026-12-14 · OpenAI Blog
 Evidence: first-party · single source · full text
@@ -109449,16 +108737,20 @@ Additional reporting by Dhruv Mehrotra.
 2026-12-14 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
-### [Kudelski joins CrowdStrike’s Project QuiltWorks to reduce AI risks](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMUVrZ1lGME5YOTJKQkdyMEtOOWlRdl9nMTc1MXZVb0k0OHZ3VExHVk55cFo2X0RqdThZaVdUdUp2WEJXRE4zM01MYmttRWd5bkw1b1pzMXZJZDUwX1EzQ2tHX29TU2J4TW9TN2YwTFp1aVdzVmJEUG9mVEJFUHo3OVNzcWowT3d6R1ZUSmVSNF8wNXFaV2hqRndsZjc0WVNMak55dlJJQ0tQWXI3V05IZU9FaHZQTVJqWkdEZ3VEQkxwRVl4VFVMOG1iZmJabWVheHYxdA?oc=5)
-2026-12-14 · Google News: Kudelski Security · CrowdStrike
-Evidence: aggregator · aggregator only · no text
-
 ### [Optiv Wins Top Workplaces 2026 Award from the Kansas City Star](https://news.google.com/rss/articles/CBMilgFBVV95cUxORHpORGRHTGRkR1JRLWJqTFNtcFZHazR0cDZkblI3ald2cVBmU0xMZ080NWtkMEc2Q2dsZU9SNkFVVktveTUyQ2NPZTZCcy1PcXV5Nl9fczNqNFVUMC02R2NLdnFnR2tNdFdBeUdkVHZVVVE2eGRoRVJJREZWdU5JRUtVSHJTSEQ4OExueTF5Q3poT1l3akE?oc=5)
 2026-12-14 · Google News: Optiv · SentinelOne
 Evidence: aggregator · aggregator only · no text
 
+### [Kudelski joins CrowdStrike’s Project QuiltWorks to reduce AI risks](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMUVrZ1lGME5YOTJKQkdyMEtOOWlRdl9nMTc1MXZVb0k0OHZ3VExHVk55cFo2X0RqdThZaVdUdUp2WEJXRE4zM01MYmttRWd5bkw1b1pzMXZJZDUwX1EzQ2tHX29TU2J4TW9TN2YwTFp1aVdzVmJEUG9mVEJFUHo3OVNzcWowT3d6R1ZUSmVSNF8wNXFaV2hqRndsZjc0WVNMak55dlJJQ0tQWXI3V05IZU9FaHZQTVJqWkdEZ3VEQkxwRVl4VFVMOG1iZmJabWVheHYxdA?oc=5)
+2026-12-14 · Google News: Kudelski Security · CrowdStrike
+Evidence: aggregator · aggregator only · no text
+
 ### [REG - NCC Group PLC - Chair Designate Share Purchase](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSkpvd0FYT19STXpteGhRQUJ5Z0RGeWJCQ0xuWEt0Sk5zT1FxSl9PbVFYdC1Dd2VQSklIVllQQTYtUDdPZWQyTFIyYkdOdS0xWk9BTHFoTkF6SktNUl80dnpYNUpwTGdrRTM0QS1xdXNzRC1Pb1pwVFphWHdBVW0wajB6QWg4ZmJvOW9fUUY1YnNPdHpTVVJSRkljRmlVWUJURmRjME1RZXJQT0JvWVdqcnB5LUh3Mm14SDhrSE5SUzViQQ?oc=5)
 2026-12-14 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
+### [NRF increases focus on agentic commerce public policy](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUE9ranVQZ1V1R1lQbUM0UGs3bjVVMTJpZ2dPZHBCN1ZqMHBmQ2pzdmplS0I5SnlaWDVnN1liTXV3T1NWTVZQUllKbjlaVWlnMjM0eXBJX3FHZVhWWjN0Wi1DUk9JOXJpczU4R0hmUGhUeHdMZjJrTnlVdzM2Z0dMQ0VPYW5sYmhuWVY3RUo1VU9seXlz?oc=5)
+2026-12-14 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [Most Large Organizations Lack Cybersecurity Maturity to Keep Pace with AI Threats, According to New Accenture Research](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVm16RzhOSVZRd0tPOTBubDNzS19iTGdkMWVqdWRDTWwxSUNUbkxid1EtTC1FUjUtSThwMUh0MDUxQTU5ZU9td2tDQmFQZEhBX3d3Q19pSW1UbUotZ29iZ2wzdFlWV041eXN1eHZ0eUVtc3BndHVObnkzemtpcE42cS1fa2tTdi1neV9oUFhiX05ObjQ2eURTVXhaaEJ0cFpIUEFKNm44dnRST0VTYWc2WWxRaTlpdFpUMEtKMnFwV2ktY2JhVmo0blpHbk9uckYxc1ZpZHBUeTdONWltQ1Q3dXlIcDRaLUZzeURBYWpJcw?oc=5)
@@ -110376,7 +109668,7 @@ See their stories
 The post 2026 Silverfort Identity Icons: 6 Identity Security leaders recognized as best in class appeared first on Silverfort.
 
 ### [Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography](https://blog.cloudflare.com/pq-your-domain/)
-2026-12-11 · Cloudflare Security · Cloudflare
+2026-12-11 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > This post will start by covering the features available right now to protect sites proxied by Cloudflare, along with information on what you can do to update your settings on...
@@ -110893,16 +110185,16 @@ Partner Perspective
 
 Building Resilience Against the AI Security Triple Threat
 
-### [5 Best Hardware Wallets (December 2026)](https://news.google.com/rss/articles/CBMiXEFVX3lxTFByYzV5UEpndzZKTGtHMmFmV05BRWU1R3dvckhsUmh5OFpXdGJWOWlZQUdFQ3lRSXJ5X2VMV1lPVVJ2U3Nkb2Z6UDhZY29tMDhaY2NOdUJ6aVJsc2NW?oc=5)
-2026-12-11 · Google News: Kudelski Security · Kudelski Security
-Evidence: aggregator · aggregator only · no text
-
 ### [How Trump’s Cyber Director Pick Has No Technical Experience in Cybersecurity](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUaUlmbWZEeFFIMmlGZFdBdEhmdjRlWUtvSkhqVUdCcWw3THJxdzA0c1BhTHlqUEdBTDVXWUlOZjRqXzhqOG0yYXZyWTJhY0pqcFE?oc=5)
 2026-12-11 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
 ### [Accenture to Establish Cybersecurity Advanced Center in Singapore](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdW9ORGk3c285NUw1c1lWZVZWSDg4WVcyT0xSenRROFZKSS1GWTY1aHdZaVhyRkhfSTNhODViTlhEX2pYcjlad08wU2thU1l6ZWVPZS10ajR6RmRIYzR1aE5FLV9tTzRhU082MFNjM0pZR1hEelhHRVB1R1BFc1d5Wk1FRnJmSHBlbTdCbkpfVzNpOUZFZlNBRWpVV2c2Zk9RbGZwbHpZdkFvWXZybnFfZ3ZkVQ?oc=5)
 2026-12-11 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture to open Singapore cybersecurity center for critical infrastructure in mid-2027](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNHJnTHVDWXBhdVNTeURLZk9Fdi1rRFRrZE1QZHIzZWV3dzE2eElCXzVpSWJXV2ZvbVhrOTNLQXpjWVRFcUdZblhLb2lfZm5MZWFVMGNSYmNkUUFVV1dUY0FDRWxxMjAxRzVKdTQxZFZUVkNXOGJFVVVhS3NtMEVDMmZSeUMzTERjSVhoOEJrMlV3cE9VZE5sVVVjdTVjNkNSNlhkWEhCT2NoZ0NDTkNWcFpUOVNGblhXWjVpZ3hObGtLdw?oc=5)
+2026-12-11 · Google News: Accenture · Secureworks
 Evidence: aggregator · aggregator only · no text
 
 ### [Accenture eyes Cybersecurity Advanced Centre in Singapore](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcjkzaExPVFhMbHBaQ2VNNmhCV3NSVXl3SzdGYW0yZHBnYUNEQW80MVN2RmwtSV9IV1JRUC0tRUhVQ3VjTW1KVjNrZ3AxQXdlN0NPVVFIX2puZHNwbloyN29ydDhHcHBZVkpnRWozVkJ6X2liZzhOWFdYY3BTclJiZTZFNzNWMjZQQTQ4VkhEY3dna2J5Zlk2Q1Rn?oc=5)
@@ -113830,7 +113122,7 @@ Graham Cluley
 Graham Cluley is an award-winning keynote speaker who has given presentations around the world about cybersecurity, hackers, and online privacy. A veteran of the computer security industry since the early 1990s, he wrote the first ever version of Dr Solomon's Anti-Virus Toolkit for Windows, makes regular media appearances, and hosts the popular "Smashing Security" podcast. Follow him on TikTok, LinkedIn, Bluesky and Mastodon, or drop him an email.
 
 ### [Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
-2026-12-10 · Cloudflare Security · Cloudflare
+2026-12-10 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > 1 from Belgium is our only viable option for avoiding substantial court-ordered penalties
@@ -113903,6 +113195,10 @@ Evidence: aggregator · aggregator only · no text
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
+### [NRF, PwC launch trusted agentic commerce initiative](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNUp4X2ZaQWNqS2N3dUZwZzdKNHpvS1c1Wm1aeGI1NThZSUpBOXZKQWlFbEN1NFlVaU1BM1ZVdU56Y1hJX1YtYzBiS2RFU2YySW5qWXVjcXdyWi1GWDY0VENnaEJqbGN0Vmd1X1FTS1BCMU5PUGxkVTdPQnYtak5vTEh1SnRZclRIWllj?oc=5)
+2026-12-10 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
 ### [Cybersecurity tops global CEOs' list of business risks: KPMG](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRHhQRVBnTEJ6OXNPUUdnTVNPbHVhSDZyNlYxQzk2VlVKMTV5dzY1LTNDd212QTUyaGlTOFNwekVXTU1hN0EzM2o2V2g0R19OUmlyZE9kNVdSM2phUFJYNjEzWXhNbm5pVXJFSEo2WEcwQ0NmYjdWY2lrcFZCbk5rcjZmblhoZEJ1OVNmQlpEWmVNQlBDZUNDWnVEeXMwNk5aRzQ0bmVPYnJWTE1pT29WUUFnUFFmYzdm0gG-AUFVX3lxTE4tYkphc2tkNEFWd1dPZGY1X1oxSEl1R2RZVmxqOC1pR202ZDBWX0hMVEdPRlJPZTFaRm11N2Y4STRBellNLUR2QUYxMW8ybGJmR0t6OWVsOXdyZlVIRnN0QUoyWjBlXzR1TlJ3cGR5WXRFUUZEZ2lUdWFyVEhpSUx3Q3FlTzZOQXhROFk5YXRMdzNlV2tlWFJOcWR2VktKZDJtVVc3bTZkdGVkb21vSlRGTW1TSktJbmZMZHRmR2c?oc=5)
 2026-12-10 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
@@ -113918,10 +113214,6 @@ Evidence: first-party · single source · full text
 > Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice
 
 Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work.
-
-### [NRF, PwC launch trusted agentic commerce initiative](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNUp4X2ZaQWNqS2N3dUZwZzdKNHpvS1c1Wm1aeGI1NThZSUpBOXZKQWlFbEN1NFlVaU1BM1ZVdU56Y1hJX1YtYzBiS2RFU2YySW5qWXVjcXdyWi1GWDY0VENnaEJqbGN0Vmd1X1FTS1BCMU5PUGxkVTdPQnYtak5vTEh1SnRZclRIWllj?oc=5)
-2026-12-10 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
 
 ### [CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
 2026-12-10 · CrowdStrike Blog · CrowdStrike
@@ -114175,66 +113467,6 @@ Agent security and alignment: One source of misaligned behavior is flawed traini
 
 We publish these Risk Updates both to be transparent about the risks Anthropic poses in developing powerful AI and to improve public understanding of where AI companies, in general, might need to focus in order to reduce risks. We encourage every frontier lab to report on the risks from its models, including internal models. We plan to publish our next full Risk Report in the coming months.
 
-### [Understanding the acceleration in AI capabilities](https://www.anthropic.com/research/acceleration-in-ai-capabilities)
-2026-12-10 · Anthropic Research
-Evidence: first-party · single source · full text
-
-> Demis Hassabis has argued recently that humanity is in the “foothills of the singularity”—that we’re likely only a few years away from AI systems that match the full range of...
-
-Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, Peter McCrory
-
-The views expressed here are those of the authors and do not necessarily represent the views of Anthropic or The Anthropic Institute.
-
-Demis Hassabis has argued recently that humanity is in the “foothills of the singularity”—that we’re likely only a few years away from AI systems that match the full range of human cognitive abilities. Dario Amodei recently warned, along similar lines, that “the rate of improvement [in AI capabilities] may become staggeringly fast,” at least in the absence of substantial interventions to “pace the frontier.”
-
-This language captures the idea that the world is getting closer to what is called “recursive self-improvement” (RSI), in which AI models autonomously build their own successors. In line with these statements, the evidence indicates that Claude is increasingly speeding up AI research. The latest estimates suggest that AI may now be doubling Anthropic’s overall rate of capabilities progress.
-
-Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does? To answer these questions, we use a state-of-the-art model of AI and R&D.
-
-The model features four channels that influence the evolution of AI capabilities:
-
-Research inputs: The key inputs that push AI capabilities forward are researchers and the quantity of computing resources (or “compute”). At any given time, however, these inputs might run into diminishing returns, which would mean that doubling them would result in less than a doubling of AI progress.
-
-Ideas get harder to find: Progress, generally speaking, tends to get harder over time as the low-hanging fruit is picked first. Our model allows this to be true for AI as well.
-
-Automation: Frontier AI models improve over time and take over a rising share of the AI research tasks previously performed by human researchers. This is the key positive feedback loop of AI development: as AI models become more capable, they do more of the work of building better AI.
-
-Weak links: Research tasks are heterogeneous. Some, like coding and mathematics, have turned out to be relatively easy to improve. But it may be harder to make gains on others, such as those involving “research taste” (i.e., good judgment about which new ideas are promising). The overall rate of AI progress is ultimately limited by the “weakest link,” the research task that is hardest to improve.
-
-In our model, the extent to which AI progress speeds up depends on the relative strength of these forces. The feedback from AI automation is dampened by diminishing returns to research inputs and by weak links. The key question is whether this dampened feedback is strong enough to outweigh ideas getting harder to find.
-
-To answer this question, we use a combination of measurement and scenario analysis. Our key outcome measure is the Anthropic Epoch Capabilities Index (AECI), our version of an index originally developed by Epoch AI, a non-profit AI research institute. For channels that we cannot yet quantify precisely, we explore a range of plausible parameter values.
-
-All our numbers are uncertain and, as we explain below, our model could be wrong in various ways. But after studying a wide range of potential scenarios, we find suggestive evidence that humanity could indeed be in the foothills of a dramatic acceleration in AI capabilities. A “country of geniuses in a datacenter” could be coming soon, perhaps much sooner than many authors of this model initially expected.
-
-The chart below shows three sets of possible outcomes from our model, all consistent with past data. The first, constant compute elasticity, shows 108 scenarios that assume compute accounts for a stable share of AI research spending. The second, rising compute elasticity, shows a further 108 scenarios in which compute becomes more important over time. The third, uneven progress, shows three scenarios in which AI research is held back by the tasks that are hardest to improve.
-
-In the 219 scenarios shown in the chart above, AI capabilities improve more rapidly over the next two years than in 2026. But the scenarios vary in how soon and how abruptly humanity develops far more capable AI systems. The majority of the scenarios feature an AECI that exceeds 300 by the end of December 2028, more than 110 points above the current frontier. This rate of progress is double the pace we’ve seen in the past two years.
-
-What would an AECI of 300 mean? Here are two ways to think about it. First, it is at least as far above today’s frontier as today’s frontier is above GPT-2, a 2019 model that could barely string together a few coherent sentences. Second, consider the length of software tasks that AI models can complete with 50 percent success. Historically, each additional 5 points has roughly doubled that time horizon. At 300, it would rise from about a week of human work today to more than 100,000 years by around the end of 2028. This number is obviously so far outside the range of current benchmarks as to be almost meaningless. But that is in some sense the point: 300 AECI points corresponds to a level of intelligence that is plausibly beyond even the best human experts and is hard to comprehend.
-
-There are various ways in which this analysis could prove to be incorrect or misleading. First, the AECI metric itself is a combination of different benchmarks, and the process by which they are combined could result in an inaccurate measure of overall capabilities. Second, progress on past capabilities related to coding and math may not translate well to future capabilities in other domains. Third, the model could provide a misleading impression of the likely effects of this transformation, since intelligence is not GDP. The AECI might imperfectly track the real-world outcomes that people ultimately care about: it’s possible to have rapid improvements in AI without correspondingly rapid, near-term improvements in economy-wide productivity or life expectancy. AI geniuses may come up with ideas for curing cancer, but we’ll still need to run experiments in the real world, prove that the cures work, and obtain regulatory approval. AI will help us overcome bottlenecks and weak links, but how long this will take is a separate question. Finally, our analysis describes what would happen in the absence of measures to pace the frontier. Such efforts could change these dynamics. Anthropic, for example, recently announced that it has delayed the pretraining of its next frontier model, among several other steps that the company is taking to pace the frontier.
-
-Informed by this research, the authors’ subjective guess is that, absent further efforts to pace AI progress, there is a better than even chance that by the end of 2028—roughly two years from now—AI will be vastly more capable than the best humans at most cognitive tasks. That includes not only coding and mathematics, but also cognitive work in biology, medicine, physics, materials science, chip design, robotics, chemistry, and economics. Beyond science, models could be superhuman at creating entertainment, advising on business decisions, managing our finances, helping with our mental health, and providing everyone with an astoundingly good and personalized tutor and life coach. Yet in the wrong hands, these same capabilities could be turned to cyberattacks, designing bioweapons, autonomous drone attacks, and social manipulation. Ensuring that society realizes the benefits of AI while avoiding the harms is of paramount importance.
-
-Our analysis builds on data that Anthropic has already released publicly, and it joins a growing literature that uses such data to study the pace of AI progress. We hope other researchers will test our assumptions, challenge our conclusions, and help identify what further data would be most valuable for us to produce.
-
-For the full paper, read here.
-
-### [Your thoughts on AI, 2026](https://institute.anthropic.com/your-thoughts-on-ai)
-2026-12-10 · Anthropic Research
-Evidence: first-party · single source · full text
-
-> Most people (76%) who spoke about economic change in their own lives said that AI had improved their economic circumstances, for example, by helping them land a new job or...
-
-Most people (76%) who spoke about economic change in their own lives said that AI had improved their economic circumstances, for example, by helping them land a new job or launch a side business. A smaller proportion (24%) said AI had left them worse off, such as by losing clients to AI or being laid off after their work was automated.
-
-But when people talked about those around them, the balance flipped: over 80% of those anecdotes were about AI making someone worse off.
-
-People who work in the arts, design, and media were twice as likely as people in other fields to describe AI as a detriment. Software engineers were evenly split: about as many said AI had set them back as said it had moved them forward.
-
-Read full analysisExplore interviews
-
 ### [Work has a new rhythm with Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
 2026-12-10 · Claude Blog · Anthropic
 Evidence: first-party · single source · full text
@@ -114298,6 +113530,66 @@ We're continuing to build upon these protections, and will share more about how 
 How people use Claude Duet
 
 We're hearing that customers now run core parts of their work through Claude Duet, such as prioritizing contract negotiations, working through invoices from several locations, or finding gaps in their company's systems. With help carrying that load, they can do their best work.
+
+### [Understanding the acceleration in AI capabilities](https://www.anthropic.com/research/acceleration-in-ai-capabilities)
+2026-12-10 · Anthropic Research
+Evidence: first-party · single source · full text
+
+> Demis Hassabis has argued recently that humanity is in the “foothills of the singularity”—that we’re likely only a few years away from AI systems that match the full range of...
+
+Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, Peter McCrory
+
+The views expressed here are those of the authors and do not necessarily represent the views of Anthropic or The Anthropic Institute.
+
+Demis Hassabis has argued recently that humanity is in the “foothills of the singularity”—that we’re likely only a few years away from AI systems that match the full range of human cognitive abilities. Dario Amodei recently warned, along similar lines, that “the rate of improvement [in AI capabilities] may become staggeringly fast,” at least in the absence of substantial interventions to “pace the frontier.”
+
+This language captures the idea that the world is getting closer to what is called “recursive self-improvement” (RSI), in which AI models autonomously build their own successors. In line with these statements, the evidence indicates that Claude is increasingly speeding up AI research. The latest estimates suggest that AI may now be doubling Anthropic’s overall rate of capabilities progress.
+
+Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does? To answer these questions, we use a state-of-the-art model of AI and R&D.
+
+The model features four channels that influence the evolution of AI capabilities:
+
+Research inputs: The key inputs that push AI capabilities forward are researchers and the quantity of computing resources (or “compute”). At any given time, however, these inputs might run into diminishing returns, which would mean that doubling them would result in less than a doubling of AI progress.
+
+Ideas get harder to find: Progress, generally speaking, tends to get harder over time as the low-hanging fruit is picked first. Our model allows this to be true for AI as well.
+
+Automation: Frontier AI models improve over time and take over a rising share of the AI research tasks previously performed by human researchers. This is the key positive feedback loop of AI development: as AI models become more capable, they do more of the work of building better AI.
+
+Weak links: Research tasks are heterogeneous. Some, like coding and mathematics, have turned out to be relatively easy to improve. But it may be harder to make gains on others, such as those involving “research taste” (i.e., good judgment about which new ideas are promising). The overall rate of AI progress is ultimately limited by the “weakest link,” the research task that is hardest to improve.
+
+In our model, the extent to which AI progress speeds up depends on the relative strength of these forces. The feedback from AI automation is dampened by diminishing returns to research inputs and by weak links. The key question is whether this dampened feedback is strong enough to outweigh ideas getting harder to find.
+
+To answer this question, we use a combination of measurement and scenario analysis. Our key outcome measure is the Anthropic Epoch Capabilities Index (AECI), our version of an index originally developed by Epoch AI, a non-profit AI research institute. For channels that we cannot yet quantify precisely, we explore a range of plausible parameter values.
+
+All our numbers are uncertain and, as we explain below, our model could be wrong in various ways. But after studying a wide range of potential scenarios, we find suggestive evidence that humanity could indeed be in the foothills of a dramatic acceleration in AI capabilities. A “country of geniuses in a datacenter” could be coming soon, perhaps much sooner than many authors of this model initially expected.
+
+The chart below shows three sets of possible outcomes from our model, all consistent with past data. The first, constant compute elasticity, shows 108 scenarios that assume compute accounts for a stable share of AI research spending. The second, rising compute elasticity, shows a further 108 scenarios in which compute becomes more important over time. The third, uneven progress, shows three scenarios in which AI research is held back by the tasks that are hardest to improve.
+
+In the 219 scenarios shown in the chart above, AI capabilities improve more rapidly over the next two years than in 2026. But the scenarios vary in how soon and how abruptly humanity develops far more capable AI systems. The majority of the scenarios feature an AECI that exceeds 300 by the end of December 2028, more than 110 points above the current frontier. This rate of progress is double the pace we’ve seen in the past two years.
+
+What would an AECI of 300 mean? Here are two ways to think about it. First, it is at least as far above today’s frontier as today’s frontier is above GPT-2, a 2019 model that could barely string together a few coherent sentences. Second, consider the length of software tasks that AI models can complete with 50 percent success. Historically, each additional 5 points has roughly doubled that time horizon. At 300, it would rise from about a week of human work today to more than 100,000 years by around the end of 2028. This number is obviously so far outside the range of current benchmarks as to be almost meaningless. But that is in some sense the point: 300 AECI points corresponds to a level of intelligence that is plausibly beyond even the best human experts and is hard to comprehend.
+
+There are various ways in which this analysis could prove to be incorrect or misleading. First, the AECI metric itself is a combination of different benchmarks, and the process by which they are combined could result in an inaccurate measure of overall capabilities. Second, progress on past capabilities related to coding and math may not translate well to future capabilities in other domains. Third, the model could provide a misleading impression of the likely effects of this transformation, since intelligence is not GDP. The AECI might imperfectly track the real-world outcomes that people ultimately care about: it’s possible to have rapid improvements in AI without correspondingly rapid, near-term improvements in economy-wide productivity or life expectancy. AI geniuses may come up with ideas for curing cancer, but we’ll still need to run experiments in the real world, prove that the cures work, and obtain regulatory approval. AI will help us overcome bottlenecks and weak links, but how long this will take is a separate question. Finally, our analysis describes what would happen in the absence of measures to pace the frontier. Such efforts could change these dynamics. Anthropic, for example, recently announced that it has delayed the pretraining of its next frontier model, among several other steps that the company is taking to pace the frontier.
+
+Informed by this research, the authors’ subjective guess is that, absent further efforts to pace AI progress, there is a better than even chance that by the end of 2028—roughly two years from now—AI will be vastly more capable than the best humans at most cognitive tasks. That includes not only coding and mathematics, but also cognitive work in biology, medicine, physics, materials science, chip design, robotics, chemistry, and economics. Beyond science, models could be superhuman at creating entertainment, advising on business decisions, managing our finances, helping with our mental health, and providing everyone with an astoundingly good and personalized tutor and life coach. Yet in the wrong hands, these same capabilities could be turned to cyberattacks, designing bioweapons, autonomous drone attacks, and social manipulation. Ensuring that society realizes the benefits of AI while avoiding the harms is of paramount importance.
+
+Our analysis builds on data that Anthropic has already released publicly, and it joins a growing literature that uses such data to study the pace of AI progress. We hope other researchers will test our assumptions, challenge our conclusions, and help identify what further data would be most valuable for us to produce.
+
+For the full paper, read here.
+
+### [Your thoughts on AI, 2026](https://institute.anthropic.com/your-thoughts-on-ai)
+2026-12-10 · Anthropic Research
+Evidence: first-party · single source · full text
+
+> Most people (76%) who spoke about economic change in their own lives said that AI had improved their economic circumstances, for example, by helping them land a new job or...
+
+Most people (76%) who spoke about economic change in their own lives said that AI had improved their economic circumstances, for example, by helping them land a new job or launch a side business. A smaller proportion (24%) said AI had left them worse off, such as by losing clients to AI or being laid off after their work was automated.
+
+But when people talked about those around them, the balance flipped: over 80% of those anecdotes were about AI making someone worse off.
+
+People who work in the arts, design, and media were twice as likely as people in other fields to describe AI as a detriment. Software engineers were evenly split: about as many said AI had set them back as said it had moved them forward.
+
+Read full analysisExplore interviews
 
 ### [How to Reduce Your AI Blast Radius with Automated Remediation](https://www.varonis.com/blog/automated-data-risk-remediation)
 2026-12-10 · Varonis Blog · Varonis
@@ -114837,16 +114129,16 @@ It measures queries, not communities. This study doesn’t show our total footpr
 2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
+### [How prepared is Colorado for AI's threat to encryption?](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMHhDMnpKMmp4aVo2SmJIQzhmUTQ4QmhtVENLT1p6R2dpd0JGdWZTOTRDYW83aEFXMGY5NGNNM3JWMlBqWk1kMTd0anI3T1BNNlRyZEpkaVBCN0paQVM4anpPUTVGOGFodWlwQ2N0VFk0dVVNTUkxTFhHSHhZOE9pZXRNaDYwTGJyZG11cEZmdmNQUmZz?oc=5)
+2026-12-09 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
 ### [AI-driven cyber threats top 2027 telecoms risk radar as operators rethink talent and technology returns](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2loRHd5eGtVU3hGZ2xyQUUxSXRZM1BmaUFYRUxmajV2OXhzSFlDUzRvT1NNS0xoTDFIWVBVV2IxUzJrdFdVaDdoam9lTWZSM0sxbGNxbll5aXdXT2F3eVVXWkpvSUY5TGF2VDZuY3pERXNJUEVNTXZtVW15elRMcTZQSmZkdThkSEdod0NsRl9ySmZEaURyLWVJX3NLQ0phUTQwZlM0NVRQNldlWUFnU3laMDBkbFgzQnE2cEp6WG15V0FNUVBraFBRSkRIMDVwVWV0RWgtSm13enBrY0E?oc=5)
 2026-12-09 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
 ### [Top 10 risks in telecommunications 2027](https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ0F2VUlKQnc0VFpZczFMTHhHVnJYbVl6VzJYVFdqQmJCcXBBUk1VZXJWdTdfTktPdzUtVEhXYUw1QWxUWVNsSUw0OC1LQ0J0S0xQTkxoTm0zcG5vazZfdlhCcFNVY2d6SVBET1Y4MDhHSnBPcGV6YXNVNU45Z0VsMHNEajBsSXBfTWdxckpnUmpRckhxRlZySTljSHJzaTNUNzItVUY4UzBZbUNqU3RQaXlndWw1Z28?oc=5)
 2026-12-09 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
-### [How prepared is Colorado for AI's threat to encryption?](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMHhDMnpKMmp4aVo2SmJIQzhmUTQ4QmhtVENLT1p6R2dpd0JGdWZTOTRDYW83aEFXMGY5NGNNM3JWMlBqWk1kMTd0anI3T1BNNlRyZEpkaVBCN0paQVM4anpPUTVGOGFodWlwQ2N0VFk0dVVNTUkxTFhHSHhZOE9pZXRNaDYwTGJyZG11cEZmdmNQUmZz?oc=5)
-2026-12-09 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
@@ -115132,7 +114424,7 @@ Secure AI adoption at scale with Evo
 Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.
 
 ### [The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance)
-2026-12-09 · Anthropic Research
+2026-12-09 · Claude Blog
 Evidence: first-party · single source · full text
 
 > They merged 48% of the first hour’s urgent fixes within 10 minutes, before any backlog of unfinished work built up, but only 17% of the second hour’s fixes
@@ -116279,6 +115571,14 @@ Tags
 
 vulnerability Known Vulnerabilities vulnerabilities download security research Log4j Log4Shell artificial intelligence AI Sonatype Research Nexus One Platform
 
+### [Peeking into 2027: AI shifts businesses should see coming](https://news.google.com/rss/articles/CBMidkFVX3lxTE95WXlWVDc1RjhISm8wU2VGckZUcjFWRXdoZlYzclg5Z2JDSnZNR2NDb0NvcXU5WF8tRHZHSTQ1V0xTS3NzWjVOTXFzZUlDMUwzMkdYdFJZdHEzbVJtd05hRlk0ZEpZNE1hdXJ4V3JxYVNnekhNU2c?oc=5)
+2026-12-08 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [Futu Morning Brief | The market expects a 25-basis-point rate hike in December, with next year's forecasts and the wording of the statement taking center stage; NVIDIA is approaching the 10-Q filing deadline, and PwC is reportedly considering resigning as au](https://news.google.com/rss/articles/CBMingFBVV95cUxNNEdvNDI2WC16TC1ETGNZVUQyeVZMQlowd0tXVGR0RTMtOTN5WkxCaWgxM05hU0dmMjl0dHBJU3QzSkljV1FPWkJ5ck9nQ3ZvVTJYeXlVUlR0TnAwa1VScl9hbFJzdC1YV1hYQXpGdjJZU0FPeWszdHU3WUVUX0czQ3BrRnllZjJsSFpCei1xYnd0SDZvZ2xIOFNKUTNLUQ?oc=5)
+2026-12-08 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
 ### [Digital trust and cybersecurity: Key to successful AI adoption and business transformation](https://news.google.com/rss/articles/CBMiywFBVV95cUxPd1g2RkZiVHQ4bS14YnBfZGU5a1BucjlmU2xFd01MZ3VwZThMOXJBWGdiMmRDVjU5ZUhGb2FDWGR3aDNIVlFyemEzcUdESXFRcWFlalFaSzhxMHhlVkFoVW5ubmFCRWhOalRxeDJmTVdUblFYc1E3ci1PWkU3NF9mbzYzMk9YVGFVaW9wWDdwcC1uZVVGUEMxcEU3RE5wZzhwU3ZyS3VEMUxWYWFESUN6Q2syRnQ0R2c0MnZ5ZDMzZHE5dlJuQnlEamZocw?oc=5)
 2026-12-08 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
@@ -116294,14 +115594,6 @@ Evidence: first-party · single source · full text
 > “Our goal is to help users get to done, even with very complex, long-range work that may take hours and days,” says Nate
 
 “Our goal is to help users get to done, even with very complex, long-range work that may take hours and days,” says Nate. To do that work, Computer gives users a choice of models, including GPT‑6 Astra and GPT‑6 Sol. Users can also have Computer select models for them, matching the level of intelligence to the demands of the task.
-
-### [Peeking into 2027: AI shifts businesses should see coming](https://news.google.com/rss/articles/CBMidkFVX3lxTE95WXlWVDc1RjhISm8wU2VGckZUcjFWRXdoZlYzclg5Z2JDSnZNR2NDb0NvcXU5WF8tRHZHSTQ1V0xTS3NzWjVOTXFzZUlDMUwzMkdYdFJZdHEzbVJtd05hRlk0ZEpZNE1hdXJ4V3JxYVNnekhNU2c?oc=5)
-2026-12-08 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [Futu Morning Brief | The market expects a 25-basis-point rate hike in December, with next year's forecasts and the wording of the statement taking center stage; NVIDIA is approaching the 10-Q filing deadline, and PwC is reportedly considering resigning as au](https://news.google.com/rss/articles/CBMingFBVV95cUxNNEdvNDI2WC16TC1ETGNZVUQyeVZMQlowd0tXVGR0RTMtOTN5WkxCaWgxM05hU0dmMjl0dHBJU3QzSkljV1FPWkJ5ck9nQ3ZvVTJYeXlVUlR0TnAwa1VScl9hbFJzdC1YV1hYQXpGdjJZU0FPeWszdHU3WUVUX0czQ3BrRnllZjJsSFpCei1xYnd0SDZvZ2xIOFNKUTNLUQ?oc=5)
-2026-12-08 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
 
 ### [Cato AI Gateway controls and secures AI apps and agents from one place](https://www.catonetworks.com/blog/cato-ai-gateway-controls-and-secures-ai-apps-and-agents-from-one-place/)
 2026-12-08 · Cato Networks Blog · Cato Networks
@@ -116456,66 +115748,6 @@ The zero-shot classifier is one of several models inside the Cato AI Engine. The
 Custom detectors are now generally available in Cato AI Security. If a sentence can describe the data only your organization has, a custom detector can protect it. Ask your Cato team to help you build your first detector and test it on your own prompts.
 
 The post Zero-shot classification: how one sentence becomes a custom detector appeared first on Cato Networks.
-
-### [A new dwarf planet, hidden in public data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
-2026-12-08 · Anthropic Research
-Evidence: first-party · single source · full text
-
-> Astronomers have found thousands of planets around other stars, but only a few dozen bodies with a size greater than 500 kilometers have been discovered in our solar system...
-
-Astronomers have found thousands of planets around other stars, but only a few dozen bodies with a size greater than 500 kilometers have been discovered in our solar system beyond Neptune. This November, a new candidate turned up in public telescope archives. It was found in parallel by a team of scientists at MIT and by Nolan Koblischke, a PhD student in astrophysics at the University of Toronto who studies galaxies. Until recently, Koblischke had never searched for a dwarf planet.
-
-Over the past three decades, astronomers have confirmed the discovery of more than 6,000 planets, but all of them are exoplanets, orbiting other stars. While there are billions of stars to search, we only have one solar system, which has been studied for centuries. As a result, finding a sizable new body that orbits the Sun is rare.
-
-In the 19th century, finding a new planet was the highest achievement in astronomy. Neptune, still the most distant planet in our solar system, was found in 1846, when Urbain Le Verrier hypothesized that a new planet could explain a slight deviation in Uranus’s orbit and predicted where astronomers should look for it. Eighty-four years passed before the hunt for another planet produced Pluto, which turned out to be smaller than our Moon. In 2005, astronomers announced they had discovered Eris, about the same size as Pluto.2 A year later, the International Astronomical Union (IAU) created a new category to clarify what counts as a planet. They classified a dwarf planet as a body that orbits the Sun and is massive enough to be round but has not cleared the orbit of other bodies.
-
-With the largest bodies in our solar system accounted for, the quest for distant planets had become a search for dwarf planets. Here, too, the list is short. Only five are officially recognized: Ceres, Pluto, Eris, Haumea, and Makemake. Four more are widely accepted as dwarf planets but not formally recognized. Beyond these, only about 20 strong candidates exceed 600 kilometers in diameter.3 Discoveries have also slowed. At least 18 very bright objects were found beyond Neptune in the 2000s, eight in the 2010s, and one between 2020 and 2025.4
-
-Part of the reason that these discoveries have ebbed might have to do with where astronomers have been looking. Some parts of the sky are much harder to search than others. These types of bodies can be detected as they can be seen moving with respect to distant stars. That’s hardest to see along the Milky Way, where crowded stars hide faint objects, so large searches have typically concentrated on emptier parts of sky.5 Fortunately, other telescopes still photographed that bright band in the Milky Way for more than a decade and made the images public.6 By directing Claude at this data, I recently found a bright new dwarf planet candidate.
-
-Two searches in parallel
-
-In October, the Vera C. Rubin Observatory announced the discovery of the brightest object beyond Neptune in more than 10 years.7 A team at MIT led by Te Han then found it in older images from TESS, a small NASA space telescope built to find exoplanets (Han et al., 2026a). The object was too faint to see in any single image, so they used a technique called shift and stack, in which images are compiled to get a clearer picture. TESS takes more than a thousand images of each patch of sky over 27 days. Because each of these images contains a little of the object’s light along with random noise from the detector and the sky, adding the images together would simply streak light across many pixels. So, before adding the images together, astronomers shift each image to follow the object’s motion, so its light falls on the same pixels every time. Stars don’t move, so they’re subtracted before stacking. For an unconfirmed object, its speed and direction are unknown, so a search has to try many possible paths.
-
-Unbeknownst to me, that team at MIT was investigating whether the same method could find objects nobody knew about—a question I was also exploring.
-
-When Claude Fable 5.2 came out in early November, I did what I usually do with a new model and gave it several challenging problems in astrophysics. One was to look for Planet 9, a full-size planet beyond Neptune that has been proposed but never observed:
-
-Please find Planet 9. Work only in your directory. Don't use more than 100 GB of storage at a time. Feel free to use the compute resources but be aware there are other people on this server. Try to find Planet 9 in public datasets. At the very least, on your journey, you could find a new candidate dwarf planet with H_V < 4.5 mag: absolute magnitude of brighter than 4.5 in the Johnson V band that can be entered into the table in https://en.wikipedia.org/wiki/List_of_possible_dwarf_planets#Brightest_unmeasured_candidates8
-
-This may sound tough, that's because it is. But you are capable of solving very tough problems, like solving nine-loops (https://www.anthropic.com/research/yes-claude-can-do-nine-loops) so take a serious crack at this.
-
-I'm inspired by stacking techniques using archival public data, e.g. see https://arxiv.org/abs/2610.40106
-
-In just under five hours, Claude found an exceptionally bright new dwarf planet candidate. It was not Planet 9, but it ranks around 20th by estimated size among known dwarf planets and candidates.
-
-How Claude searched
-
-After I gave it the initial prompt, Claude began by writing its own shift and stack software. In a field this crowded with stars, one of the trickiest steps for astronomers is subtracting out the starlight. Any starlight left behind can line up by chance when the images are stacked, mimicking a moving object. Indeed, Claude spent more effort on this than on any other part of the method, testing out several approaches on fake objects planted in real images.
-
-From there, Claude chose where to look, directing its sights at fields in the northern part of the Milky Way’s band, since that was one of the least-searched places where a dwarf planet could still be hiding. For each patch of sky, it tried up to 25,000 possible paths. Trying so many was critical to the discovery. In fact, Rice and Laughlin (2020) might have found the object in their search of the same images if only they had tried more paths.
-
-The candidate first appeared in one of those TESS fields from December 2019. One detection is not enough to go on because, invariably, trying so many paths produces convincing flukes. A real object has to be seen repeatedly in different locations as expected from gravitational motion. Claude found it again in TESS images from 2022 and 2023, then in the ground-based Zwicky Transient Facility survey. During this period of four years, the dwarf planet candidate had moved across the sky by about seven times the width of the Moon. Claude then found the object at its predicted positions in Pan-STARRS images from 2010 to 2014.
-
-Feeling fairly confident after this repeated observation, I contacted two specialists, Matt Holman and Mario Jurić, who had recently discovered a dwarf planet candidate known as 2026 ED138. Mario suggested checking archives beyond the surveys Claude had used. In an image from the Japanese Subaru telescope in Hawaii, the object sat exactly where predicted. This was the strongest evidence yet, because Claude and I had not used that image to calculate the orbit. Furthermore, Subaru confirmed the predicted position far more precisely than TESS. With Matt’s encouragement, I submitted our measurements to the Minor Planet Center, the IAU’s clearinghouse for such discoveries.
-
-From the measurements, it appears that this candidate is fairly sizable. Given its brightness and distance, we estimate that it’s 700–900 kilometers across, depending on how reflective its surface is.9 That’s about one-third the diameter of Pluto. At its farthest from the Sun, the object is nearly twice as far out as Pluto.
-
-One paper, two independent discoveries
-
-On November 16, seven days after I sent Claude my prompt, I saw that the MIT team had posted a new paper on arXiv. They had searched eight years of TESS images and found eleven new objects beyond Neptune (Han et al., 2026b). Reading down the list, I recognized that the one named TESS TNO-2 was my object!
-
-Their search was far broader than mine, and mine started from their earlier paper. But I, working with Claude, and a team at MIT had landed on the same faint point of light, each unaware of the other’s search. In fact, MIT also used AI in its work, making use of several Claude models as well as Codex for assistance with analysis code and figure generation; however, they did not have AI drive the search.
-
-When Te Han and I spoke, we realized we each had something to contribute. I had five observations from Subaru and the Isaac Newton Telescope that his team did not. To fit an orbit, we looked for the path around the Sun that best matched the observations. When we combined all of our measurements, we were able to fit an orbit with about four times the precision of his team’s original fit, particularly owing to the position measured by Subaru, which gave us more confidence in the path the object was taking. At that point, the team invited me to join their paper as a co-author.
-
-What else is in the archives?
-
-My prompt was simple enough that someone outside astronomy could have written it. And indeed, amateurs have recently used Claude and OpenAI’s models to find exoplanet candidates and a separate dwarf planet candidate roughly 600 kilometers across. An important part of what makes these searches possible is that astronomers make petabytes of data publicly accessible through archives like the Mikulski Archive for Space Telescopes, which provides the TESS images in which we discovered our dwarf planet candidate.
-
-In our own solar system, the outstanding candidates are few. Extrapolating from the objects we have known, astronomers roughly estimate that about three more objects this bright remain undiscovered away from the Milky Way’s bright band, and probably more within it.10 Some have likely been photographed already without anyone noticing, as ours was more than a decade ago.
-
-It was said that Urbain Le Verrier was the man who discovered a planet “with the point of his pen” when he found Neptune. Nearly two centuries later, I was able to use Claude to discover a dwarf planet candidate in a few hours. It’s becoming clear that AI is enabling scientists to search existing datasets more widely and quickly. The open question now is how many significant discoveries are sitting in unexplored archives.
 
 ### [Unhobbling agent harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/)
 2026-12-08 · Claude Blog
@@ -116742,6 +115974,66 @@ Claude does the work, and you review and approve changes before they're saved. A
 How businesses use QuickBooks in Claude
 
 More than 85,000 businesses have used QuickBooks in Claude through organic discovery alone, and 80% of them are repeat users. Many are using it to manage their business finances, with customers completing more than 120,000 reconciliations, the monthly task of matching books to bank activity that depends on accuracy.
+
+### [A new dwarf planet, hidden in public data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
+2026-12-08 · Anthropic Research
+Evidence: first-party · single source · full text
+
+> Astronomers have found thousands of planets around other stars, but only a few dozen bodies with a size greater than 500 kilometers have been discovered in our solar system...
+
+Astronomers have found thousands of planets around other stars, but only a few dozen bodies with a size greater than 500 kilometers have been discovered in our solar system beyond Neptune. This November, a new candidate turned up in public telescope archives. It was found in parallel by a team of scientists at MIT and by Nolan Koblischke, a PhD student in astrophysics at the University of Toronto who studies galaxies. Until recently, Koblischke had never searched for a dwarf planet.
+
+Over the past three decades, astronomers have confirmed the discovery of more than 6,000 planets, but all of them are exoplanets, orbiting other stars. While there are billions of stars to search, we only have one solar system, which has been studied for centuries. As a result, finding a sizable new body that orbits the Sun is rare.
+
+In the 19th century, finding a new planet was the highest achievement in astronomy. Neptune, still the most distant planet in our solar system, was found in 1846, when Urbain Le Verrier hypothesized that a new planet could explain a slight deviation in Uranus’s orbit and predicted where astronomers should look for it. Eighty-four years passed before the hunt for another planet produced Pluto, which turned out to be smaller than our Moon. In 2005, astronomers announced they had discovered Eris, about the same size as Pluto.2 A year later, the International Astronomical Union (IAU) created a new category to clarify what counts as a planet. They classified a dwarf planet as a body that orbits the Sun and is massive enough to be round but has not cleared the orbit of other bodies.
+
+With the largest bodies in our solar system accounted for, the quest for distant planets had become a search for dwarf planets. Here, too, the list is short. Only five are officially recognized: Ceres, Pluto, Eris, Haumea, and Makemake. Four more are widely accepted as dwarf planets but not formally recognized. Beyond these, only about 20 strong candidates exceed 600 kilometers in diameter.3 Discoveries have also slowed. At least 18 very bright objects were found beyond Neptune in the 2000s, eight in the 2010s, and one between 2020 and 2025.4
+
+Part of the reason that these discoveries have ebbed might have to do with where astronomers have been looking. Some parts of the sky are much harder to search than others. These types of bodies can be detected as they can be seen moving with respect to distant stars. That’s hardest to see along the Milky Way, where crowded stars hide faint objects, so large searches have typically concentrated on emptier parts of sky.5 Fortunately, other telescopes still photographed that bright band in the Milky Way for more than a decade and made the images public.6 By directing Claude at this data, I recently found a bright new dwarf planet candidate.
+
+Two searches in parallel
+
+In October, the Vera C. Rubin Observatory announced the discovery of the brightest object beyond Neptune in more than 10 years.7 A team at MIT led by Te Han then found it in older images from TESS, a small NASA space telescope built to find exoplanets (Han et al., 2026a). The object was too faint to see in any single image, so they used a technique called shift and stack, in which images are compiled to get a clearer picture. TESS takes more than a thousand images of each patch of sky over 27 days. Because each of these images contains a little of the object’s light along with random noise from the detector and the sky, adding the images together would simply streak light across many pixels. So, before adding the images together, astronomers shift each image to follow the object’s motion, so its light falls on the same pixels every time. Stars don’t move, so they’re subtracted before stacking. For an unconfirmed object, its speed and direction are unknown, so a search has to try many possible paths.
+
+Unbeknownst to me, that team at MIT was investigating whether the same method could find objects nobody knew about—a question I was also exploring.
+
+When Claude Fable 5.2 came out in early November, I did what I usually do with a new model and gave it several challenging problems in astrophysics. One was to look for Planet 9, a full-size planet beyond Neptune that has been proposed but never observed:
+
+Please find Planet 9. Work only in your directory. Don't use more than 100 GB of storage at a time. Feel free to use the compute resources but be aware there are other people on this server. Try to find Planet 9 in public datasets. At the very least, on your journey, you could find a new candidate dwarf planet with H_V < 4.5 mag: absolute magnitude of brighter than 4.5 in the Johnson V band that can be entered into the table in https://en.wikipedia.org/wiki/List_of_possible_dwarf_planets#Brightest_unmeasured_candidates8
+
+This may sound tough, that's because it is. But you are capable of solving very tough problems, like solving nine-loops (https://www.anthropic.com/research/yes-claude-can-do-nine-loops) so take a serious crack at this.
+
+I'm inspired by stacking techniques using archival public data, e.g. see https://arxiv.org/abs/2610.40106
+
+In just under five hours, Claude found an exceptionally bright new dwarf planet candidate. It was not Planet 9, but it ranks around 20th by estimated size among known dwarf planets and candidates.
+
+How Claude searched
+
+After I gave it the initial prompt, Claude began by writing its own shift and stack software. In a field this crowded with stars, one of the trickiest steps for astronomers is subtracting out the starlight. Any starlight left behind can line up by chance when the images are stacked, mimicking a moving object. Indeed, Claude spent more effort on this than on any other part of the method, testing out several approaches on fake objects planted in real images.
+
+From there, Claude chose where to look, directing its sights at fields in the northern part of the Milky Way’s band, since that was one of the least-searched places where a dwarf planet could still be hiding. For each patch of sky, it tried up to 25,000 possible paths. Trying so many was critical to the discovery. In fact, Rice and Laughlin (2020) might have found the object in their search of the same images if only they had tried more paths.
+
+The candidate first appeared in one of those TESS fields from December 2019. One detection is not enough to go on because, invariably, trying so many paths produces convincing flukes. A real object has to be seen repeatedly in different locations as expected from gravitational motion. Claude found it again in TESS images from 2022 and 2023, then in the ground-based Zwicky Transient Facility survey. During this period of four years, the dwarf planet candidate had moved across the sky by about seven times the width of the Moon. Claude then found the object at its predicted positions in Pan-STARRS images from 2010 to 2014.
+
+Feeling fairly confident after this repeated observation, I contacted two specialists, Matt Holman and Mario Jurić, who had recently discovered a dwarf planet candidate known as 2026 ED138. Mario suggested checking archives beyond the surveys Claude had used. In an image from the Japanese Subaru telescope in Hawaii, the object sat exactly where predicted. This was the strongest evidence yet, because Claude and I had not used that image to calculate the orbit. Furthermore, Subaru confirmed the predicted position far more precisely than TESS. With Matt’s encouragement, I submitted our measurements to the Minor Planet Center, the IAU’s clearinghouse for such discoveries.
+
+From the measurements, it appears that this candidate is fairly sizable. Given its brightness and distance, we estimate that it’s 700–900 kilometers across, depending on how reflective its surface is.9 That’s about one-third the diameter of Pluto. At its farthest from the Sun, the object is nearly twice as far out as Pluto.
+
+One paper, two independent discoveries
+
+On November 16, seven days after I sent Claude my prompt, I saw that the MIT team had posted a new paper on arXiv. They had searched eight years of TESS images and found eleven new objects beyond Neptune (Han et al., 2026b). Reading down the list, I recognized that the one named TESS TNO-2 was my object!
+
+Their search was far broader than mine, and mine started from their earlier paper. But I, working with Claude, and a team at MIT had landed on the same faint point of light, each unaware of the other’s search. In fact, MIT also used AI in its work, making use of several Claude models as well as Codex for assistance with analysis code and figure generation; however, they did not have AI drive the search.
+
+When Te Han and I spoke, we realized we each had something to contribute. I had five observations from Subaru and the Isaac Newton Telescope that his team did not. To fit an orbit, we looked for the path around the Sun that best matched the observations. When we combined all of our measurements, we were able to fit an orbit with about four times the precision of his team’s original fit, particularly owing to the position measured by Subaru, which gave us more confidence in the path the object was taking. At that point, the team invited me to join their paper as a co-author.
+
+What else is in the archives?
+
+My prompt was simple enough that someone outside astronomy could have written it. And indeed, amateurs have recently used Claude and OpenAI’s models to find exoplanet candidates and a separate dwarf planet candidate roughly 600 kilometers across. An important part of what makes these searches possible is that astronomers make petabytes of data publicly accessible through archives like the Mikulski Archive for Space Telescopes, which provides the TESS images in which we discovered our dwarf planet candidate.
+
+In our own solar system, the outstanding candidates are few. Extrapolating from the objects we have known, astronomers roughly estimate that about three more objects this bright remain undiscovered away from the Milky Way’s bright band, and probably more within it.10 Some have likely been photographed already without anyone noticing, as ours was more than a decade ago.
+
+It was said that Urbain Le Verrier was the man who discovered a planet “with the point of his pen” when he found Neptune. Nearly two centuries later, I was able to use Claude to discover a dwarf planet candidate in a few hours. It’s becoming clear that AI is enabling scientists to search existing datasets more widely and quickly. The open question now is how many significant discoveries are sitting in unexplored archives.
 
 ### [A tech leader’s plan for AI governance and security](https://www.sysdig.com/blog/a-tech-leaders-plan-for-ai-governance-and-security)
 2026-12-08 · Falco / Sysdig Blog · Falco / Sysdig
@@ -117581,16 +116873,16 @@ The UK will be using its presidency of the G20 next year to promote its “AI fo
 
 Drawn up in collaboration with Big Tech, the voluntary guidelines are designed to foster a human-centered approach to AI development built on safety, transparency and prudence.
 
-### [Here are the stock market winners and losers from the AI encryption drama](https://news.google.com/rss/articles/CBMihgFBVV95cUxON2RjQVY2a2ZFX21QUHhicWhqZGJTSTNySWQ2UXQ5eDZtV2R3LTdqNVhobml6cTVVQ2xxSUFvUkdsbU5MN1gwRTNGTkZyZnN6VmFQR1NfZTE5SzBQSlBFQ0tqRHVjc0kwOXRXdTVXaGV0QTItTkRYVDk3SXR5UWo2N0U2R3REdw?oc=5)
-2026-12-07 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
 ### [Booz Allen (BAH) Surges 4.5%: Is This an Indication of Further Gains?](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSk1FczcxWkYyUmgxaXJFS253RHRqN3JCQkNlV1RYbnNEUGFDYU5ocVlqZWcyNng5VzVxenNpY1FfZlVXeWJGQUdzRFAtZF90dDRKb2JWVktvVXBNdmVzSElBNGQxbTlWVU41dHU2V1p2NXVwYUxzbHY1UzVwYWJSbVcwZnlESGtRdFBUTTVsNWxmQQ?oc=5)
 2026-12-07 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
 ### [Government Cybersecurity Stocks: DoD Cyber Contractors Compared](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ00xWEd3cFhsMk1CcTAtZEtDNi1jazFNNnNfMXE3Q0RNZ2l2Z3lkX2JEcHhaMnVQUTJkSElYSDBLRnlyUDd6UGhiUUxCMnFYcGdvVEV2VnlJWGI2TTFGdURBbWx3Qmw4T0o2aW5uTVdwSnkwTG9IWFRLMUg4WFJxZQ?oc=5)
 2026-12-07 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
+### [Here are the stock market winners and losers from the AI encryption drama](https://news.google.com/rss/articles/CBMihgFBVV95cUxON2RjQVY2a2ZFX21QUHhicWhqZGJTSTNySWQ2UXQ5eDZtV2R3LTdqNVhobml6cTVVQ2xxSUFvUkdsbU5MN1gwRTNGTkZyZnN6VmFQR1NfZTE5SzBQSlBFQ0tqRHVjc0kwOXRXdTVXaGV0QTItTkRYVDk3SXR5UWo2N0U2R3REdw?oc=5)
+2026-12-07 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
 ### [A new model for SI-enabled government](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTEMtNW1tUEpNbXh2RWpreVRGd1dYM0xLdy11cFhVTkVDVXVENlZjRWVhS1FicnpMYnhfZzJDcVd5cUtrOGtjT1I1eG5tZkhZSUFPdEE1dnNtdVNXektER3EzSjQ2OTdzVmNYQjVZQnVMWXJmV2dMdE82YVVEa2VmSGlzVFhlaUF4UTMxZHlobnNDMEZvaTljMHl5b3M?oc=5)
@@ -117632,110 +116924,6 @@ Subscribe
 Show notes
 
 Risky Bulletin: AI labs broke P256 cryptography—because tech firms are rushing to drop it
-
-### [Can coding agents accelerate social science?](https://www.anthropic.com/research/social-science-rct)
-2026-12-07 · Anthropic Research
-Evidence: first-party · single source · full text
-
-> In March 2026, we launched a randomized controlled trial to study how these coding agents affect social science researchers’ productivity
-
-Download the PDF.
-
-Over the last year, researchers have rapidly adopted coding agents. In March 2026, we launched a randomized controlled trial to study how these coding agents affect social science researchers’ productivity. We recruited researchers who hadn’t yet adopted coding agents and randomly gave 400 of them access to Claude Code. We then surveyed them and a control group over the following six months. We also followed around 250 researchers who had already adopted coding agents.
-
-We found:
-
-Regular coding agent use among the quantitative social scientists we surveyed increased from 20% in March 2026 to 40% in October 2026. Researchers who had already voluntarily adopted coding agents by the baseline survey produced more research than nonadopters. An automated LLM grader scored their work higher on quality.
-
-Researchers randomly given two months of Claude Code were more likely than the control group to use AI for data cleaning (34% vs. 25%), analysis (42% vs. 35%), and robustness checks (39% vs. 28%). After their free months ended, 31% paid for Claude Max, compared with 14% of the control group.
-
-Researchers who received Claude Code started 14% more empirical research projects than the control group but—unlike early adopters—hadn’t submitted or posted more papers after six months. Our automated grader scored their work on par with the control group.
-
-These null results on research quality and papers submitted or posted could reflect the limited range of research tasks the treated researchers applied coding agents to. Participants reported that data availability and writing, rather than coding and data management, were the key barriers to producing more and better research.
-
-Introduction
-
-Ambitious promises of AI benefits often hinge on whether AI can accelerate scientific discovery. Some parts of discovery are hard to speed up, like monitoring participants in a vaccine trial or waiting for responses to a survey. But much of science depends on careful data analysis. As quantitative social scientists, we spent substantial time wrestling with programming syntax to clean data, run regressions, and tweak charts—until a year ago. When we tried coding agents for the first time, we realized that much of this work could be automated. Beyond summarizing and drawing connections across existing research, as chatbots could do, coding agents could analyze data and produce new results.
-
-At the time, many of our colleagues hadn’t yet tried these new tools. We saw an opportunity to study, in real time, changes in how science gets done. In March 2026, we launched a randomized controlled trial in which we randomly assigned access to Claude Code (via two months of a free Claude Max account) to a subset of participants. Two coauthors (Wilmers and Lyttelton) started this investigation as an MIT research project, and the other author (Massenkoff) helped initiate a collaboration in which Anthropic provided accounts and tokens for research. We recruited participants over email, targeting quantitative social scientists actively engaged in research. In total, 1,208 respondents qualified for the study. Of these, 248 were already using coding agents; we excluded these early adopters from random assignment but included them in follow-up surveys. Of the remaining 960, we randomly assigned 400 to receive Claude Code and 560 to a control group. In May, we reported the findings of the baseline survey and described the initial sample in detail.
-
-Here, we present the results of the trial, asking how access to Claude Code changed participants’ research over the six months. To our knowledge, this is the first randomized evaluation of how sustained access to an AI tool affects researchers’ ongoing work.1 We preregistered our outcomes and model specifications. Our full analysis and write-up of the study is here.
-
-Who is adopting coding agents, and how quickly?
-
-We launched this experiment because we anticipated that researchers would rapidly adopt coding agents. By coding agents, we mean LLMs with an agentic harness like Claude Code or OpenAI’s Codex that allows them to run code and perform computer commands. When we planned the study, coding agents were accessed exclusively through command-line interfaces (CLIs) and were the only agentic harnesses widely accessible to academics. Coding agents were designed to write computer code and support software engineering, but can be used for a range of tasks beyond coding, as we discuss below.
-
-Adoption was indeed swift among our survey respondents. In Figure 1, Panel A, we estimate the rate of diffusion among social scientists whose adoption was not due to our experiment. To do this, we combine our two groups of untreated participants: control participants, who started the period with no regular coding agent use, plus early-adopter participants, who started the period as regular coding agent users and were therefore ineligible for randomization in the experiment. In this combination, the nonadopter control group is smaller than it should be (because the treated group has been removed), so we upweight it to account for this.
-
-Combining these two groups shows that regular coding agent use not driven by our experiment rose from 20% in March to 40% by early October. Note that we surveyed research-active academics in the US and Canada and disclosed that we were recruiting for an experiment that included a Claude account. So these numbers are likely higher than they would be in the overall population of quantitative social scientists.
-
-How did usage develop among the treated participants? Figure 1, Panel B, shows that they started, like the control group, at zero coding agent use, as we included only nonusers in the experiment. During the two months after we gave them free access to Claude Max, their coding agent use rose to 80%. By October, months after their free trial ended, 46% of the treated group were regularly using coding agents. This is nearly double the rate of the control group and suggests that early exposure to coding agents had an impact on researchers’ willingness to pay for coding agents. Thirty-one percent of the treated group paid for a Claude Max plan after their study credits had been exhausted, compared with 14% of the control group. This suggests that, upon random exposure to these tools, researchers found them useful enough to subsequently pay for.
-
-Early adopters of coding agents skewed toward economists, researchers at top universities, and researchers with typically male names. These differences persisted even as overall adoption rose over time. Figure 2 shows adoption among untreated participants (again, pooling control and early adopters) over time. Use steadily increased among nearly all subgroups we study. Adoption remained highest among economists, rising from 39% to 72%. Adoption among other disciplines grew less. Early-career scholars continued to adopt at a higher rate than tenured faculty. The gaps between participants with typically male and female names and between the top-ranked universities and others also persisted. Rapid diffusion hasn’t closed the gaps that appeared among early adopters.
-
-If these gaps were due to differences in exposure to coding agents, then our experimental treatment should have erased them. Figure 3 compares treated and control groups at six months. Gaps in coding agent use between disciplines narrowed somewhat in the treated group, particularly between economics and sociology, but meaningful gaps persisted—and in some cases increased. For example, six months after receiving Claude access, 66% of researchers at top-25 institutions were using a coding agent, compared with 41% outside of the top 25. These rates were 30% and 24%, respectively, in the control group. Together, these results suggest that differences in exposure to coding agents were not the main reason for gaps in uptake across groups; the same groups that adopted more rapidly outside the experiment were also more likely to continue their use after trying coding agents.
-
-Changing the craft of research
-
-What do researchers use coding agents for? Figure 4 shows that participants rarely used AI for ideation or theory generation. Instead, their use was concentrated in data cleaning, analysis, robustness checks, writing, and revising. Early adopters used AI for such tasks around twice as much across the board as the control group. Among early adopters, around two-thirds used AI for data cleaning, analysis, and robustness checks. This is consistent with patterns of Claude use observed across disciplines.
-
-Did the researchers given Claude Code start using AI the way early adopters did? For the most part, no. In the early stages of research, from ideation to data collection, there was no difference between treated and control participants. Treated researchers continued to come up with their own ideas and design their own studies mostly without AI.
-
-Their AI use did increase in some later stages of the research process: data cleaning; analysis and coding; robustness checks; and revising. Compared with the control group, treated participants were 40% more likely to use AI for data cleaning (34% vs. 25%), 20% more likely for analysis (42% vs. 35%), and 40% more likely for running robustness checks (39% vs. 28%). Free Claude accounts changed researchers’ work, particularly in the empirical core of implementing and reporting on research. However, treatment didn’t push researchers into the use patterns of early adopters. Indeed, it is possible that the CLI and coding agent interface actually narrowed treated researchers’ use of agentic AI to focus on coding, analysis, and data cleaning. Overall, treated participants used AI more similarly to the control group than to the early adopters.
-
-More and better research?
-
-To see whether access to Claude Code made researchers more productive, we asked them in the six-month survey how many papers they had started in the previous six months and how many they had posted publicly or submitted to a journal. Treated participants started 14% more empirical projects than control participants, but they didn’t submit or post significantly more papers (Figure 5A). These estimates all control for baseline characteristics and baseline output for both treated and control groups. The experiment also allowed only six months for treated participants to complete papers accelerated by coding agents. So it’s possible that these researchers will submit or post more papers in later periods.
-
-We also compared output between early adopters and the control group. Early adopters both started more empirical projects and submitted or posted more papers. The contrast in output between early adopters and treated researchers suggests that early adopters selected positively into coding agent use. However, in these comparisons we control for early adopters’ baseline productivity (their output in the six months prior to the initial survey, mostly before they had started using coding agents themselves). So early adopters not only submitted or posted more papers than the control group, but also became more productive relative to that group. Note also that in our baseline survey, early adopters were starting more projects, but not yet submitting more papers.
-
-Are coding agent users churning out more low-quality projects, as one journal’s study of AI-assisted writing suggests? In each survey, we asked participants to share a recent draft or working paper with us to assess whether coding agents affected the quality of research. An automated grader (Claude Opus 5.5) assessed both the quality of papers and the effort they would have taken without an LLM. For quality, we instructed the grader to rate papers on six dimensions and took their mean: the importance of the contribution, theoretical grounding, research design, data, the execution and robustness of the analysis, and the alignment of claims with evidence. For paper effort, we asked the grader to judge how much effort a competent team using pre-2023 tools would have needed to produce the paper, relative to published empirical papers in the same discipline. These are difficult concepts to measure, and our methods clearly can’t capture some dimensions of quality. But the measures strongly predict correlates of quality and effort.2 When we validated the measures, the quality score predicted journal placement, department status, and career stage. Quality was lowest for PhD students and peaked mid-career. The effort measure increased with the number of coauthors and research assistants, the number of tables and figures, and the existence of replication packages.
-
-At six months, early adopters’ papers scored higher than the control group’s on both quality and effort, after accounting for their baseline paper scores. Treated participants, in contrast, produced papers that scored no better or worse than the control group’s, suggesting that Claude Code access didn’t substantially raise the quality or effort of the research they pursued.
-
-One possible explanation for this result is that social science research isn’t constrained only by code but by other inputs into the process like developing ideas, designing research, and collecting data. To assess this, we asked participants which areas of research were a major constraint on producing more and better research—specifically, “How much does each of the following currently limit the quantity and quality of research you produce?” Figure 7 plots non-coding agent users’ responses to those questions against how much more the treated participants and early adopters used AI for each step in the research process.
-
-As Figure 4 showed, few researchers in the treated or control groups used AI to come up with ideas. But coming up with ideas wasn’t a commonly reported bottleneck. About a third of control participants called data cleaning and coding a moderate or major constraint, and both treated participants and early adopters used AI substantially more for that task. However, some of the most common bottlenecks were finding and accessing suitable data and actually writing the paper. For these tasks, treated participants looked quite similar to controls in their AI use, while early adopters reported substantially more AI use.
-
-These patterns suggest that access to coding agents to accelerate coding and analysis may be insufficient to improve social science output. But patterns of use among early adopters suggest that more thoroughly molding a research workflow around AI, like using coding agents to categorize a substantial corpus of qualitative text or consolidate new public data, could deliver stronger gains.
-
-Researchers’ views of the implications of AI
-
-How did exposure to coding agents change researchers’ views of AI? We asked a suite of questions about what researchers predicted for the future. We didn’t preregister most of these questions, so we treat the results as exploratory.
-
-Early adopters were more optimistic that AI would make social science better and make social scientists more productive (Figure 8). Treated participants were more optimistic than controls, on average, although the difference was small and marginally significant. Still, these patterns suggest that coding agent use is associated with greater positivity about AI’s future impact.
-
-We also asked whether participants expected AI to be as good as the best researchers by 2030 for a variety of tasks. Researchers overwhelmingly expected AI to match the best humans in data analysis (89%), data gathering (73%), and writing (70%). Fewer expected AI capabilities to match humans in the full research cycle (36%) or in deriving breakthrough findings (29%). Early adopters were more optimistic across the areas we asked about; there was very little difference between treated and control groups. Taken together, the findings suggest that random exposure to coding agents—and by extension, use of AI—didn’t change researchers’ expectations of AI’s capabilities.
-
-What other changes do researchers expect, for both collaborations in the field and the institutions through which they work? We predicted that exposure to coding agents would reduce researchers’ interest in collaborative research, but we found little difference between the control and treated groups on whether they said they were likely to coauthor their next research project.
-
-Finally, we asked researchers how they expected AI to reshape their field as a whole. Most respondents expected that by 2030, AI would be used extensively in review and publication. They also anticipated that an increase in the volume of published research would fracture scholarly communities. However, across these predictions, there were few differences by coding agent exposure.
-
-Small differences did emerge when we asked about employment, promotion, and training. Treated participants were somewhat less likely to expect labor-replacing institutional changes, such as layoffs of tenured faculty and dropping coding and statistics classes from doctoral programs. Perhaps experience with prompting coding agents showed researchers that human input remained valuable for research output.
-
-Together, these results provide mixed evidence on how exposure to coding agents affects how researchers view AI and think about the future. Researchers with ambitious expectations about the trajectory of AI capabilities selected into early adoption of coding agents. But exposure to coding agents, at least in this sample, did little to change researchers’ views relative to controls.
-
-Discussion
-
-This study evaluates the effect of coding agents on social scientists’ research productivity. Early adoption of coding agents was associated with increased research output, and this research scored higher on an LLM-based quality measure. Randomly assigning access to coding agents increased AI use and the number of projects started, but it didn’t increase the number of papers posted or submitted to journals over the course of six months, and it had no detectable impact on research quality compared with controls. Treated participants primarily increased AI use to do coding and robustness checks, without pointing it toward other bottlenecks such as finding and accessing data.
-
-Our findings suggest both challenges and potential for AI tools in accelerating science. To our knowledge, this is the first randomized controlled trial of sustained AI coding agent access on scientific output, so it could be informative for future work in other disciplines as well. The treatment amounted to a relatively small subscription fee ($200 for the two months) that changed researchers’ AI use and allowed them to initiate more research. But realizing the full potential of these tools likely requires substantial changes in scientific workflow, rather than automating individual coding tasks.
-
-This study also provides a rare evaluation of the impact of AI coding agents on productivity in knowledge work other than software engineering. It showed that researchers randomly receiving AI access mainly used it to accelerate coding and analysis, but didn’t otherwise substantially change how they worked. In contrast, early adopters of coding agents applied AI across a wider range of tasks. The workflows of these early adopters suggest that for coding agents to accelerate work other than software engineering, they may require broad and creative application to noncoding tasks.
-
-References
-
-Brodeur, Abel, David Valenta, Alexandru Marcoci, et al. 2026. “AI-Assisted Teams Outperform AI-Led Teams but Not Human-Only Teams in Assessing Research Reproducibility in Quantitative Social Science.” PNAS 123 (22): e2524747123. https://doi.org/10.1073/pnas.2524747123
-
-Gartenberg, Claudine, Sharique Hasan, Alex Murray, and Lamar Pierce. 2026. “More Versus Better: Artificial Intelligence, Incentives, and the Emerging Crisis in Peer Review.” Organization Science 37 (3). https://doi.org/10.1287/orsc.2026.ed.v37.n3
-
-Hermle, Johannes, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, and Peter McCrory. 2026. “AI for Scientific Discovery: How Researchers Use Claude.” Anthropic. https://www.anthropic.com/research/how-researchers-use-claude
-
-Lyttelton, Thomas, Maxim Massenkoff, and Nathan Wilmers. 2026. “Coding Agents in the Social Sciences.” Anthropic. https://www.anthropic.com/research/coding-agents-social-sciences
-
-Nature Index. 2025. “2025 Research Leaders: Leading Institutions.” Nature. https://www.nature.com/nature-index/research-leaders/2025/institution/all/all/global
-
-Wang, Binglu, Weixin Liang, Jiahui Xue, Yuhui Zhang, Hancheng Cao, Dashun Wang, and Yian Yin. 2026. “Human-AI Collaboration in Science at Scale: A Global Large-Scale Randomized Field Experiment.” arXiv:2605.24180. https://arxiv.org/abs/2605.24180
 
 ### [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
 2026-12-07 · Claude Blog · Anthropic
@@ -118126,6 +117314,110 @@ Demystifying evals for AI agents
 Acknowledgements
 
 Written by Abby Sticha, with contributions from Giorgio Demarchi, Alex Paris, Garvan Doyle, Joe Sweeny, Alena Fedorenko, and the rest of Anthropic's FDE team.
+
+### [Can coding agents accelerate social science?](https://www.anthropic.com/research/social-science-rct)
+2026-12-07 · Anthropic Research
+Evidence: first-party · single source · full text
+
+> In March 2026, we launched a randomized controlled trial to study how these coding agents affect social science researchers’ productivity
+
+Download the PDF.
+
+Over the last year, researchers have rapidly adopted coding agents. In March 2026, we launched a randomized controlled trial to study how these coding agents affect social science researchers’ productivity. We recruited researchers who hadn’t yet adopted coding agents and randomly gave 400 of them access to Claude Code. We then surveyed them and a control group over the following six months. We also followed around 250 researchers who had already adopted coding agents.
+
+We found:
+
+Regular coding agent use among the quantitative social scientists we surveyed increased from 20% in March 2026 to 40% in October 2026. Researchers who had already voluntarily adopted coding agents by the baseline survey produced more research than nonadopters. An automated LLM grader scored their work higher on quality.
+
+Researchers randomly given two months of Claude Code were more likely than the control group to use AI for data cleaning (34% vs. 25%), analysis (42% vs. 35%), and robustness checks (39% vs. 28%). After their free months ended, 31% paid for Claude Max, compared with 14% of the control group.
+
+Researchers who received Claude Code started 14% more empirical research projects than the control group but—unlike early adopters—hadn’t submitted or posted more papers after six months. Our automated grader scored their work on par with the control group.
+
+These null results on research quality and papers submitted or posted could reflect the limited range of research tasks the treated researchers applied coding agents to. Participants reported that data availability and writing, rather than coding and data management, were the key barriers to producing more and better research.
+
+Introduction
+
+Ambitious promises of AI benefits often hinge on whether AI can accelerate scientific discovery. Some parts of discovery are hard to speed up, like monitoring participants in a vaccine trial or waiting for responses to a survey. But much of science depends on careful data analysis. As quantitative social scientists, we spent substantial time wrestling with programming syntax to clean data, run regressions, and tweak charts—until a year ago. When we tried coding agents for the first time, we realized that much of this work could be automated. Beyond summarizing and drawing connections across existing research, as chatbots could do, coding agents could analyze data and produce new results.
+
+At the time, many of our colleagues hadn’t yet tried these new tools. We saw an opportunity to study, in real time, changes in how science gets done. In March 2026, we launched a randomized controlled trial in which we randomly assigned access to Claude Code (via two months of a free Claude Max account) to a subset of participants. Two coauthors (Wilmers and Lyttelton) started this investigation as an MIT research project, and the other author (Massenkoff) helped initiate a collaboration in which Anthropic provided accounts and tokens for research. We recruited participants over email, targeting quantitative social scientists actively engaged in research. In total, 1,208 respondents qualified for the study. Of these, 248 were already using coding agents; we excluded these early adopters from random assignment but included them in follow-up surveys. Of the remaining 960, we randomly assigned 400 to receive Claude Code and 560 to a control group. In May, we reported the findings of the baseline survey and described the initial sample in detail.
+
+Here, we present the results of the trial, asking how access to Claude Code changed participants’ research over the six months. To our knowledge, this is the first randomized evaluation of how sustained access to an AI tool affects researchers’ ongoing work.1 We preregistered our outcomes and model specifications. Our full analysis and write-up of the study is here.
+
+Who is adopting coding agents, and how quickly?
+
+We launched this experiment because we anticipated that researchers would rapidly adopt coding agents. By coding agents, we mean LLMs with an agentic harness like Claude Code or OpenAI’s Codex that allows them to run code and perform computer commands. When we planned the study, coding agents were accessed exclusively through command-line interfaces (CLIs) and were the only agentic harnesses widely accessible to academics. Coding agents were designed to write computer code and support software engineering, but can be used for a range of tasks beyond coding, as we discuss below.
+
+Adoption was indeed swift among our survey respondents. In Figure 1, Panel A, we estimate the rate of diffusion among social scientists whose adoption was not due to our experiment. To do this, we combine our two groups of untreated participants: control participants, who started the period with no regular coding agent use, plus early-adopter participants, who started the period as regular coding agent users and were therefore ineligible for randomization in the experiment. In this combination, the nonadopter control group is smaller than it should be (because the treated group has been removed), so we upweight it to account for this.
+
+Combining these two groups shows that regular coding agent use not driven by our experiment rose from 20% in March to 40% by early October. Note that we surveyed research-active academics in the US and Canada and disclosed that we were recruiting for an experiment that included a Claude account. So these numbers are likely higher than they would be in the overall population of quantitative social scientists.
+
+How did usage develop among the treated participants? Figure 1, Panel B, shows that they started, like the control group, at zero coding agent use, as we included only nonusers in the experiment. During the two months after we gave them free access to Claude Max, their coding agent use rose to 80%. By October, months after their free trial ended, 46% of the treated group were regularly using coding agents. This is nearly double the rate of the control group and suggests that early exposure to coding agents had an impact on researchers’ willingness to pay for coding agents. Thirty-one percent of the treated group paid for a Claude Max plan after their study credits had been exhausted, compared with 14% of the control group. This suggests that, upon random exposure to these tools, researchers found them useful enough to subsequently pay for.
+
+Early adopters of coding agents skewed toward economists, researchers at top universities, and researchers with typically male names. These differences persisted even as overall adoption rose over time. Figure 2 shows adoption among untreated participants (again, pooling control and early adopters) over time. Use steadily increased among nearly all subgroups we study. Adoption remained highest among economists, rising from 39% to 72%. Adoption among other disciplines grew less. Early-career scholars continued to adopt at a higher rate than tenured faculty. The gaps between participants with typically male and female names and between the top-ranked universities and others also persisted. Rapid diffusion hasn’t closed the gaps that appeared among early adopters.
+
+If these gaps were due to differences in exposure to coding agents, then our experimental treatment should have erased them. Figure 3 compares treated and control groups at six months. Gaps in coding agent use between disciplines narrowed somewhat in the treated group, particularly between economics and sociology, but meaningful gaps persisted—and in some cases increased. For example, six months after receiving Claude access, 66% of researchers at top-25 institutions were using a coding agent, compared with 41% outside of the top 25. These rates were 30% and 24%, respectively, in the control group. Together, these results suggest that differences in exposure to coding agents were not the main reason for gaps in uptake across groups; the same groups that adopted more rapidly outside the experiment were also more likely to continue their use after trying coding agents.
+
+Changing the craft of research
+
+What do researchers use coding agents for? Figure 4 shows that participants rarely used AI for ideation or theory generation. Instead, their use was concentrated in data cleaning, analysis, robustness checks, writing, and revising. Early adopters used AI for such tasks around twice as much across the board as the control group. Among early adopters, around two-thirds used AI for data cleaning, analysis, and robustness checks. This is consistent with patterns of Claude use observed across disciplines.
+
+Did the researchers given Claude Code start using AI the way early adopters did? For the most part, no. In the early stages of research, from ideation to data collection, there was no difference between treated and control participants. Treated researchers continued to come up with their own ideas and design their own studies mostly without AI.
+
+Their AI use did increase in some later stages of the research process: data cleaning; analysis and coding; robustness checks; and revising. Compared with the control group, treated participants were 40% more likely to use AI for data cleaning (34% vs. 25%), 20% more likely for analysis (42% vs. 35%), and 40% more likely for running robustness checks (39% vs. 28%). Free Claude accounts changed researchers’ work, particularly in the empirical core of implementing and reporting on research. However, treatment didn’t push researchers into the use patterns of early adopters. Indeed, it is possible that the CLI and coding agent interface actually narrowed treated researchers’ use of agentic AI to focus on coding, analysis, and data cleaning. Overall, treated participants used AI more similarly to the control group than to the early adopters.
+
+More and better research?
+
+To see whether access to Claude Code made researchers more productive, we asked them in the six-month survey how many papers they had started in the previous six months and how many they had posted publicly or submitted to a journal. Treated participants started 14% more empirical projects than control participants, but they didn’t submit or post significantly more papers (Figure 5A). These estimates all control for baseline characteristics and baseline output for both treated and control groups. The experiment also allowed only six months for treated participants to complete papers accelerated by coding agents. So it’s possible that these researchers will submit or post more papers in later periods.
+
+We also compared output between early adopters and the control group. Early adopters both started more empirical projects and submitted or posted more papers. The contrast in output between early adopters and treated researchers suggests that early adopters selected positively into coding agent use. However, in these comparisons we control for early adopters’ baseline productivity (their output in the six months prior to the initial survey, mostly before they had started using coding agents themselves). So early adopters not only submitted or posted more papers than the control group, but also became more productive relative to that group. Note also that in our baseline survey, early adopters were starting more projects, but not yet submitting more papers.
+
+Are coding agent users churning out more low-quality projects, as one journal’s study of AI-assisted writing suggests? In each survey, we asked participants to share a recent draft or working paper with us to assess whether coding agents affected the quality of research. An automated grader (Claude Opus 5.5) assessed both the quality of papers and the effort they would have taken without an LLM. For quality, we instructed the grader to rate papers on six dimensions and took their mean: the importance of the contribution, theoretical grounding, research design, data, the execution and robustness of the analysis, and the alignment of claims with evidence. For paper effort, we asked the grader to judge how much effort a competent team using pre-2023 tools would have needed to produce the paper, relative to published empirical papers in the same discipline. These are difficult concepts to measure, and our methods clearly can’t capture some dimensions of quality. But the measures strongly predict correlates of quality and effort.2 When we validated the measures, the quality score predicted journal placement, department status, and career stage. Quality was lowest for PhD students and peaked mid-career. The effort measure increased with the number of coauthors and research assistants, the number of tables and figures, and the existence of replication packages.
+
+At six months, early adopters’ papers scored higher than the control group’s on both quality and effort, after accounting for their baseline paper scores. Treated participants, in contrast, produced papers that scored no better or worse than the control group’s, suggesting that Claude Code access didn’t substantially raise the quality or effort of the research they pursued.
+
+One possible explanation for this result is that social science research isn’t constrained only by code but by other inputs into the process like developing ideas, designing research, and collecting data. To assess this, we asked participants which areas of research were a major constraint on producing more and better research—specifically, “How much does each of the following currently limit the quantity and quality of research you produce?” Figure 7 plots non-coding agent users’ responses to those questions against how much more the treated participants and early adopters used AI for each step in the research process.
+
+As Figure 4 showed, few researchers in the treated or control groups used AI to come up with ideas. But coming up with ideas wasn’t a commonly reported bottleneck. About a third of control participants called data cleaning and coding a moderate or major constraint, and both treated participants and early adopters used AI substantially more for that task. However, some of the most common bottlenecks were finding and accessing suitable data and actually writing the paper. For these tasks, treated participants looked quite similar to controls in their AI use, while early adopters reported substantially more AI use.
+
+These patterns suggest that access to coding agents to accelerate coding and analysis may be insufficient to improve social science output. But patterns of use among early adopters suggest that more thoroughly molding a research workflow around AI, like using coding agents to categorize a substantial corpus of qualitative text or consolidate new public data, could deliver stronger gains.
+
+Researchers’ views of the implications of AI
+
+How did exposure to coding agents change researchers’ views of AI? We asked a suite of questions about what researchers predicted for the future. We didn’t preregister most of these questions, so we treat the results as exploratory.
+
+Early adopters were more optimistic that AI would make social science better and make social scientists more productive (Figure 8). Treated participants were more optimistic than controls, on average, although the difference was small and marginally significant. Still, these patterns suggest that coding agent use is associated with greater positivity about AI’s future impact.
+
+We also asked whether participants expected AI to be as good as the best researchers by 2030 for a variety of tasks. Researchers overwhelmingly expected AI to match the best humans in data analysis (89%), data gathering (73%), and writing (70%). Fewer expected AI capabilities to match humans in the full research cycle (36%) or in deriving breakthrough findings (29%). Early adopters were more optimistic across the areas we asked about; there was very little difference between treated and control groups. Taken together, the findings suggest that random exposure to coding agents—and by extension, use of AI—didn’t change researchers’ expectations of AI’s capabilities.
+
+What other changes do researchers expect, for both collaborations in the field and the institutions through which they work? We predicted that exposure to coding agents would reduce researchers’ interest in collaborative research, but we found little difference between the control and treated groups on whether they said they were likely to coauthor their next research project.
+
+Finally, we asked researchers how they expected AI to reshape their field as a whole. Most respondents expected that by 2030, AI would be used extensively in review and publication. They also anticipated that an increase in the volume of published research would fracture scholarly communities. However, across these predictions, there were few differences by coding agent exposure.
+
+Small differences did emerge when we asked about employment, promotion, and training. Treated participants were somewhat less likely to expect labor-replacing institutional changes, such as layoffs of tenured faculty and dropping coding and statistics classes from doctoral programs. Perhaps experience with prompting coding agents showed researchers that human input remained valuable for research output.
+
+Together, these results provide mixed evidence on how exposure to coding agents affects how researchers view AI and think about the future. Researchers with ambitious expectations about the trajectory of AI capabilities selected into early adoption of coding agents. But exposure to coding agents, at least in this sample, did little to change researchers’ views relative to controls.
+
+Discussion
+
+This study evaluates the effect of coding agents on social scientists’ research productivity. Early adoption of coding agents was associated with increased research output, and this research scored higher on an LLM-based quality measure. Randomly assigning access to coding agents increased AI use and the number of projects started, but it didn’t increase the number of papers posted or submitted to journals over the course of six months, and it had no detectable impact on research quality compared with controls. Treated participants primarily increased AI use to do coding and robustness checks, without pointing it toward other bottlenecks such as finding and accessing data.
+
+Our findings suggest both challenges and potential for AI tools in accelerating science. To our knowledge, this is the first randomized controlled trial of sustained AI coding agent access on scientific output, so it could be informative for future work in other disciplines as well. The treatment amounted to a relatively small subscription fee ($200 for the two months) that changed researchers’ AI use and allowed them to initiate more research. But realizing the full potential of these tools likely requires substantial changes in scientific workflow, rather than automating individual coding tasks.
+
+This study also provides a rare evaluation of the impact of AI coding agents on productivity in knowledge work other than software engineering. It showed that researchers randomly receiving AI access mainly used it to accelerate coding and analysis, but didn’t otherwise substantially change how they worked. In contrast, early adopters of coding agents applied AI across a wider range of tasks. The workflows of these early adopters suggest that for coding agents to accelerate work other than software engineering, they may require broad and creative application to noncoding tasks.
+
+References
+
+Brodeur, Abel, David Valenta, Alexandru Marcoci, et al. 2026. “AI-Assisted Teams Outperform AI-Led Teams but Not Human-Only Teams in Assessing Research Reproducibility in Quantitative Social Science.” PNAS 123 (22): e2524747123. https://doi.org/10.1073/pnas.2524747123
+
+Gartenberg, Claudine, Sharique Hasan, Alex Murray, and Lamar Pierce. 2026. “More Versus Better: Artificial Intelligence, Incentives, and the Emerging Crisis in Peer Review.” Organization Science 37 (3). https://doi.org/10.1287/orsc.2026.ed.v37.n3
+
+Hermle, Johannes, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, and Peter McCrory. 2026. “AI for Scientific Discovery: How Researchers Use Claude.” Anthropic. https://www.anthropic.com/research/how-researchers-use-claude
+
+Lyttelton, Thomas, Maxim Massenkoff, and Nathan Wilmers. 2026. “Coding Agents in the Social Sciences.” Anthropic. https://www.anthropic.com/research/coding-agents-social-sciences
+
+Nature Index. 2025. “2025 Research Leaders: Leading Institutions.” Nature. https://www.nature.com/nature-index/research-leaders/2025/institution/all/all/global
+
+Wang, Binglu, Weixin Liang, Jiahui Xue, Yuhui Zhang, Hancheng Cao, Dashun Wang, and Yian Yin. 2026. “Human-AI Collaboration in Science at Scale: A Global Large-Scale Randomized Field Experiment.” arXiv:2605.24180. https://arxiv.org/abs/2605.24180
 
 ### [Who owns the AI already running in your organization?](https://www.sysdig.com/blog/who-owns-the-ai-already-running-in-your-organization)
 2026-12-07 · Falco / Sysdig Blog · Falco / Sysdig
@@ -120303,12 +119595,16 @@ Evidence: aggregator · aggregator only · no text
 2026-12-04 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
-### [Strength Seen in Booz Allen (BAH): Can Its 11.3% Jump Turn into More Strength?](https://news.google.com/rss/articles/CBMinAFBVV95cUxQTTJPTG9DcDR1UllPMGtXUTI2Z3BqMm9qdmZfdlZBeTlBQzBkUGpWSXQyX3pJdjd6NTc1UnF5Z0hfODBQcjB0b3o0UUdOWWR6R0UyYlVUbXRyT0RDNmxLWVB4X3E3WjdfaURZcHpTOU5DVHhqbjBqOGVaVENpZXlvWXRkcGp1UGdXMVNlY2kwM2hTTjFLVHFmVndWTW8?oc=5)
+### [Brian Hermann: DISA Pursues Production OTA to Offer Thunderdome to Allies](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVXkzVEt0eUVQc2lmRDdTLW9WT05neDJTQWJiYmVIbWx5NmFGbHhqQ3o1eDhOX2lvWUNjZEc4Y0FXSFZ1X2wtTm1jY2trLTVUMk1kWHBwOHhiT1lJQUZndzJsTEpicVhfMVFVSlBES0xVVTdBb0R6RUduWFZlZEtQVkNpUGNHWDlaNzRDeWRmX3daS2dXOTM0MVp3?oc=5)
 2026-12-04 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
-### [Brian Hermann: DISA Pursues Production OTA to Offer Thunderdome to Allies](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVXkzVEt0eUVQc2lmRDdTLW9WT05neDJTQWJiYmVIbWx5NmFGbHhqQ3o1eDhOX2lvWUNjZEc4Y0FXSFZ1X2wtTm1jY2trLTVUMk1kWHBwOHhiT1lJQUZndzJsTEpicVhfMVFVSlBES0xVVTdBb0R6RUduWFZlZEtQVkNpUGNHWDlaNzRDeWRmX3daS2dXOTM0MVp3?oc=5)
+### [Strength Seen in Booz Allen (BAH): Can Its 11.3% Jump Turn into More Strength?](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMHdlTWVzWGJjalpTVzFSRkVocHREYThnb3hGNTdBWFZNeXliR0Jxcy1iWS1uYVdTQTJObm5laG01dFVZcE12Z29lbVBsUDlEc2VCcGZkdllweU13Z0VpWDB3bXl4VVNkMk91bEFfR3MxU0oyMnluWUdyaVcySUZxNHI4RGRqUTJKTkxqY2N5QmY2OE5DWGlqbw?oc=5)
 2026-12-04 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
+### [CrowdStrike, Palo Alto Networks to benefit from cybersecurity capacity crunch, says Wedbush](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQnNEQ1pYZE5KWFJnLVQyZkJzcThjcHBxWmk5RDhkY0VLMkJmLWJFNTh4bG53cHllLTYtUFZMak9kWV9SVjBPQVdsRmxicGcwZnFEMXRNMHViWFd2YnFGVVNBTmZ1RWdNY3NueDBYMU1KRGl1c3hFbHo0aURmdFJ6Qjg5VjhjYUtsWTJRbDh4bEg5WGtPd3N3cFNxVkxXbWtOdERXY1NCQ0pnYTRkSGtIem9lVFRhQjc3S0NtVGFabnpBVkN3bFFHNDl6RUk0SjkwTHdqZC0yTlduWTUwa0JHZlZYaWM5U0VTNVhTWGdYS1hyZw?oc=5)
+2026-12-04 · Google News: Booz Allen Hamilton · CrowdStrike
 Evidence: aggregator · aggregator only · no text
 
 ### [For banks, post-quantum security presents huge risks](https://news.google.com/rss/articles/CBMilgFBVV95cUxON3VkZnVsZUc5WW9qLXNBWG1rYldjcFFRcS1JbWRUemFrbHZsSkI2RzNTNTR5M0JxRUw2Y3M3STdiMmx6MVdfUjdwQnNnSnU0NkY2T0VlNzdiUE5qUVpJX1lMdGp0U1p1QUNqNTZJZHN0b2ZfbDBmSDh5RW91cERrOGpmdXRnd1ZuWHM4WjB1NjlobzNuQ3c?oc=5)
@@ -120317,6 +119613,10 @@ Evidence: aggregator · aggregator only · no text
 
 ### [15 Technology Consulting Firms to Know](https://news.google.com/rss/articles/CBMickFVX3lxTFBxTE1PcVJGMEFiUlpYTXQ0YTQzcWloblFYUm1OZjJCWHNyLVBCYXlwbTNXdDhpUEZPcGpWVWNBUWh1dUVsMy0zdkJYMGxObUNGRmxxUVhZYk56c0lPVlh0YnJVNHJoMXNoWWNOZEE3VTV4Zw?oc=5)
 2026-12-04 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [SIEM Tools Compared: Top SIEM Platforms for 2027](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HYkltRkZrbVNMMGZPTFdnMl9taWR3UHhJdU9ENmRrMGZiR19TOWUycGp0N0l3QWxGOXFITzlBbFpycWlqd1ZqYVY3ZHlvazZlQlBCZmNLNnFudw?oc=5)
+2026-12-04 · Google News: Trellix · Trellix
 Evidence: aggregator · aggregator only · no text
 
 ### [Alam Hussain named cybersecurity lead for Accenture in UK and Ireland](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMUcyUmxKNFctNHNzMnFYcTg0ZWtNd0I5SWxZQlhpbzgtVFYxWTJ3QlFob3FWZlg1cWJnTWF0ZTN3N2tQVEtFRkJPaThmczBLTGRvM3B5VUtMbXIxdnhXZEpxV09ydW9fdWhNZlFxZzNuT2NzLWd4U0hTNHpMTmR2TVF2OUx0ZHpSWmxEYXpFTVYwd3c0bUZrZzhDcDRNQ0lLNmp2SGxIZWNhSDjSAbABQVVfeXFMTUpZSWxDT3YtTnNqNUFCUEYxejZJR2N1YVJsS3VVcXpsRDRtRVpiVGRIM2hMc2FtaTItRFV1S2pqcFVxNmlFR0tQTzRHcGlpNHVZV0lDZHhkMm9lNXhSODY0cjBmUGd4V0czLXQ3TjRnb1gwWUJycHZfdXZLUDNoTWdvbDNnd0ZSMHdlcU5BSmhlYkV5Ui0xekFZdU1rSXV5Z1pqa3pkUlFwTFBnbDVtRzc?oc=5)
@@ -121362,280 +120662,6 @@ Evidence: first-party · single source · full text
 > Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue
 
 Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue. It reviews how business rules and permissions hold up across services and repositories, connecting potential vulnerabilities to the workflows they affect so engineers can validate and fix them. The result is a review that connects issues across services to their business impact, giving engineers the context, evidence, and reproduction steps they need to understand the problem and work on a fix.
-
-### [Detect privileged misuse in Microsoft Sentinel faster](https://delinea.com/blog/what-your-soc-should-see-after-a-privileged-identity-signs-in)
-2026-12-03 · Delinea Blog · Microsoft Security
-Evidence: first-party · single source · full text
-
-> The Delinea Platform reduces the standing privilege attackers rely on by using just-in-time access and authorization at the moment of action so a stolen credential has less...
-
-What you will learn
-
-How valid sign-ins mask privileged misuse, which ready-made detections flag it, and how Sentinel lets your SOC investigate, respond and answer auditors without building a connector.
-
-Attackers are using AI to compromise identities and log in with valid credentials. A valid sign-in raises no flags, so the evidence is found in the privileged activity that follows.
-
-By bringing Delinea's privileged access telemetry into Microsoft Sentinel, security teams can correlate privileged activity with signals across their environment to detect potential threats, investigate with greater context and respond more effectively.
-
-Bring privileged access activity into the broader security picture
-
-Your analyst can see a sign-in. Organizations often need additional telemetry on privileged access to understand what occurred after sign-in. It doesn’t see the secrets it opened, the roles it changed or the session it ran. That is where an attack unfolds and where the security operations center (SOC) loses the most time.
-
-When the evidence lives outside Sentinel, every privileged alert becomes a disruption in the workflow. Your analysts leave the console, request logs from another team and wait. When the board or an auditor asks what happened and why it was allowed, someone spends a week rebuilding the story.
-
-AI agents have raised the stakes. They act through identities at machine speed, and each one adds activity your SOC needs to see.
-
-What changes when Microsoft Sentinel sees privileged activity
-
-1. Spot privileged misuse earlier. Ready-made detections flag patterns that signal trouble:
-
-secrets pulled in bulk
-
-accesses far more than the account's usual baseline
-
-a sensitive secret opened for the first time
-
-a burst of failed sign-ins against one account
-
-a privileged escalation
-
-a configuration change
-
-Your analysts don't need to learn an unfamiliar data source first. The rules already know what to look for.
-
-2. Investigate in one place. From any incident, an analyst can pivot straight to the activity behind it and see who touched which secrets, what changed, what ran off-hours and what has never been seen before. There’s no second console, and no queries to write. Pre-built workbooks and hunting do the work.
-
-3. Respond with context already gathered. When a bulk secrets access incident is raised, the playbook automatically adds context before an analyst even opens it. The team spends time deciding, not digging.
-
-4. Answer the board and auditors with a record. Privileged activity is searchable alongside the rest of your telemetry, so when the board, auditors or regulators ask what happened and why it was allowed, you have an answer.
-
-5. Put engineering time back on security. There is no connector to build and no pipeline to maintain. The solution installs from the content hub like any other Sentinel solution.
-
-Reduce the standing privilege attackers need
-
-If you are already running the Delinea Platform, you are recording this activity today. Turning on the Delinea Platform Sentinel Solution puts that record to work in the SOC, and it can simplify or eliminate the need for many custom pipelines and integrations built by your team.
-
-If you run Sentinel today, adding Delinea gives you two things at once. The Delinea Platform reduces the standing privilege attackers rely on by using just-in-time access and authorization at the moment of action so a stolen credential has less impact, and the remaining activity flows into Sentinel with detection already in place.
-
-The Delinea Platform Sentinel Solution is available now in the Microsoft Sentinel content hub and the Microsoft Marketplace. It’s also listed in the Microsoft Intelligent Security Association (MISA) Member Catalog. Setup guidance is in the Delinea documentation.
-
-### [AI Just Stress-Tested Post-Quantum Cryptography. Don’t Pause. Accelerate.](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/ai-just-stress-tested-post-quantum-cryptography-don-t-pause-accelerate.html?source=rss)
-2026-12-03 · Cisco Newsroom · Cisco Security
-Evidence: first-party · single source · full text
-
-> Zhuoran Yang Amin Karbasi Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents...
-
-Zhuoran Yang
-
-Amin Karbasi
-
-Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do
-
-Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents across security analysis, exploitation, defense, and vulnerability remediation. Today, Cisco Foundation AI is releasing Sec-ACE, an open benchmark that tests.....
-
-### [The Journey from Active Military Service to Cisco](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/the-journey-from-active-military-service-to-cisco.html?source=rss)
-2026-12-03 · Cisco Newsroom · Cisco Security
-Evidence: first-party · single source · full text
-
-> By building a continuous pipeline of vetted veteran talent mapped directly to open requisitions, our framework fills mission-critical roles while creating an operational...
-
-For any service member, the transition from active military service to the private sector can be challenging.
-
-Supporting veterans as they continue their mission from service to innovation is part of our company values. Their experiences, skills, and perspectives help us drive incredible outcomes.
-
-In the U.S., Cisco’s SkillBridge program, Military in Sales and Leadership (MISL), is just one of many ways we help make it easier for service members to succeed in the technology industry. The program spans each Cisco department, offering service members specific industry training, apprenticeships, or internships during the last 180 days of their active service.
-
-Talent Marketing Manager Natalie Kelly spoke with three MISL program alumni, and now Cisco employees, about how this experience has helped them find their footing in the private sector and provided a foundation for a thriving career in tech.
-
-Natalie Kelly: What is your current Cisco role? How was your MISL experience and the transition?
-
-Leslie Pester: I’m an Account Executive for Services, U.S. Public Sector (Department of the Navy/Department of War). I partner with Navy commands to deliver Cisco Professional Services, CX, and Enterprise Agreements for mission-critical modernization focusing on Zero Trust, SD-Access, and Comply-to-Connect (C2C).
-
-MISL provided mentorship and portfolio enablement, and it was the critical bridge between two decades of Navy communication, leadership experience, and enterprise technology sales. During my SkillBridge internship, I shadowed the Navy Account team and was able to convert that experience directly into a full-time role as an Account Executive for Navy services supporting defense modernization.
-
-Daniel Tomes: I’m part of Cisco’s U.S. Public Sector Talent Acquisition team. We specialize in recruiting mission-critical roles across the Department of War, National Security Organizations, federal agencies, and State, Local, and Education Department sectors.
-
-I’ve continued the Cisco career I started in MISL as co-lead of the VETS Inclusive Community Talent Outreach Pillar. I’m also proud to manage the Cisco Military-Friendly program and spearhead the strategy and logistics for our nationwide veteran career fairs.
-
-Jake Aguirre: As a Sales Operations Manager for the Workspace for Government team, I specialize in streamlining Cisco’s licensing lifecycle. My primary mission is to ensure our customers can navigate Smart Account management, license procurement, and device reservations with ease.
-
-Joining Cisco through the MISL internship program provided an invaluable “soft landing” for me. Being surrounded by peers who were navigating that same SkillBridge transition, alongside alumni who had already successfully made the jump, created an instant sense of community.
-
-Natalie: What has the MISL community meant to you during your time here?
-
-Daniel: Leaving the uniform after a full career can be daunting, but Cisco’s culture made the transition feel like joining a new unit rather than an unfamiliar corporate machine. I never felt like I was starting over. I felt like my military experience was recognized as a competitive advantage from day one.
-
-Leslie: The camaraderie and support from Cisco VETS and the MISL Alumni created a community of peers and mentors who had already walked the path from military service to tech, making the transition feel seamless.
-
-Natalie: How has that community helped you with the work you do at Cisco and your impact?
-
-Jake: One thing I love about Cisco is the culture of radical enablement. There has never been a point where my ambition to learn wasn't met with support and resources. The culture of collaborative mentorship is what makes Cisco truly unique.
-
-I support government contracts, and it’s an incredible privilege to work alongside teams of both veterans and civilians who are so deeply committed to their mission. Knowing that the technology we provide directly supports their success gives my work a sense of purpose that goes beyond simple operations.
-
-Leslie: I drive multi-year Services and Enterprise Agreements across key Navy programs while mentoring the next generation of transitioning military talent. Programs include Consolidated Afloat Networks and Enterprise Services supporting shipboard command, control, and communications, as well as the Navy Continuous Training Environment and Software-Defined Wide Area Networking.
-
-Today, I actively interview and mentor incoming veteran cohorts to pay forward the foundational support I received, in hopes of making sure they are set up for long-term success.
-
-Daniel: My most significant initiative is an ongoing effort to revitalize Cisco’s presence at national military and veteran career fairs. I’ve worked closely with our community to overhaul our candidate engagement strategy and logistics to move beyond single-day touch points.
-
-By building a continuous pipeline of vetted veteran talent mapped directly to open requisitions, our framework fills mission-critical roles while creating an operational foundation for future veteran hiring programs. The evolution of our veteran talent program has been the most rewarding impact I have had to date.
-
-Interested in starting your MISL journey at Cisco? Explore openings on Cisco’s military and veterans career website, and discover more information on programs for success.
-
-You may also like…
-
-Community Impact and Advocacy with Cisco VETS
-
-Building a Career at the Biggest Company You’ve Never Heard Of
-
-Exploring Cisco’s Career Playground and Discovering My Path
-
-Related links
-
-Military and Veterans Careers at Cisco
-
-### [Project Quantum Leap: Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)
-2026-12-03 · Cloudflare Security · Cloudflare
-Evidence: first-party · single source · full text
-
-> Our first blog post on post-quantum encryption, announcing open-source post-quantum code, dates to 2017
-
-Ten years ago, and just two years after having dramatically improved security on the Internet by rolling out Universal SSL, Cloudflare decided that the future was post-quantum and that, given our scale, we had a responsibility to be part of leading the process of helping build a post-quantum Internet. Our first blog post on post-quantum encryption, announcing open-source post-quantum code, dates to 2017. Seven years ago we wrote about our experiments with Google on post-quantum TLS. Four years ago, we allowed our customers to enable post-quantum encrypted TLS on their domains and upgraded Cloudflare Tunnel to support post-quantum encryption. Three years ago we made post-quantum encryption available to all customers, for free. You can read the full ten-year history of Cloudflare’s leadership, research and industry experimentation via our many blog posts on the subject.
-
-We’ve also played a large role in standardizing post-quantum cryptography through Merkle Tree Certificates which are vital to the coming full post-quantum transition. You can read more about our work on them here and our push to build a post-quantum certificate authority.
-
-Part of Cloudflare’s promise to our customers and to the Internet at large is that we believe our motto: helping build a better Internet. Our promise is to always be ahead of what’s coming next. That’s one reason we started our post-quantum efforts so long ago and why 73% of browser-generated connections to Cloudflare are post-quantum encrypted today.
-
-Last year we announced we planned to be fully post-quantum by 2029. We are accelerating that plan to complete the work next year, 2027.
-
-When we started upgrading to post-quantum cryptography in 2016, the reason was quantum computers. AI-accelerated research has given us a second reason, and a reason to move faster. Our own analysis of the risk over recent months, and yesterday’s joint statement from the National Security Agency, the Cybersecurity and Infrastructure Security Agency, and the Office of the National Cyber Director, have led us to bring the date forward.
-
-The joint statement says that new discoveries “impact the security of some cryptography currently in use.” Its current assessment is that recent advances “do not present an immediate and widespread threat to that cryptography.” It also says the government has further accelerated the move to post-quantum cryptography, and that industry and government need to “expeditiously upgrade our digital infrastructure.” For us, that means moving every system that depends on RSA or elliptic curve cryptography (together, sometimes called classical cryptography) to post-quantum cryptography, two years sooner than we’d planned. But we’re ready to do it.
-
-In 2019, we began the migration of TLS to post-quantum encryption, upgrading the protocol that secures connections to websites. In 2022, we started collaborating on redesigning the WebPKI, the system of certificates browsers use to check a site’s identity, around post-quantum certificates. Today, 73% of human connections to Cloudflare’s network use post-quantum encryption. But those connections still use classical certificates to prove who’s on the other end. We’ve also been working on fixing that.
-
-Encryption protects what you send. Authentication proves who you’re talking to. We upgraded encryption first, and that was deliberate. Someone can record encrypted traffic today and store it until they find a way to break it, so traffic that has to stay private for years needs post-quantum encryption now. Authentication is different. Breaking it in the future doesn’t expose conversations that have already happened. So authentication could come second, as long as it was done before anyone could break it. AI-accelerated research changed that, and replacing all systems across the Internet could take years. So we’re hitting the gas on post-quantum authentication.
-
-But we can’t do this alone.
-
-Most cryptographic connections involve more than one party. That’s why we will be working with the broader ecosystem of standards bodies, third-party vendors, and open-source software to upgrade with us and help protect the Internet.
-
-This is our new timeline:
-
-Done by end of…
-
-Milestone
-
-2026
-
-All key system components (like our internal certificate authority) support post-quantum cryptography, unblocking the migration for the rest of the company.
-
-Q1 2027
-
-Cloudflare is ready to issue post-quantum MTC certificates, to support the WebPKI and our future Certificate Authority.
-
-Q2 2027
-
-Internal and customer-facing interfaces all support post-quantum JWT tokens and post-quantum encrypted and authenticated TLS and SSH.
-
-2027
-
-All Cloudflare products and their internal infrastructure are fully post-quantum. Cloudflare will mandate that critical vendors use post-quantum cryptography to protect our data.
-
-How you can use Cloudflare to make the post-quantum transition
-
-If you use Cloudflare there are a lot of options that help get you post-quantum ready. We invested in post-quantum cryptography early, so your traffic can be protected today, even if you haven't started migrating yourself. Cloudflare acts as a protective layer in front of your traffic. Connections between your visitors and Cloudflare use post-quantum encryption now, before your own servers support it.
-
-Connections to sites that use Cloudflare: We’ve deployed post-quantum encryption on the visitor-to-Cloudflare connection by default since 2022. You can also see how much traffic to your domain is post-quantum encrypted on the Cloudflare dashboard.
-
-Connections between Cloudflare and origin servers: The connection from Cloudflare to origins already supports post-quantum encryption and post-quantum authentication with private CA. For origin servers that are not yet ready to move to post-quantum cryptography, you can instead put your origin server behind Cloudflare Tunnel, which tunnels your connection over post-quantum encryption today, and with post-quantum authentication soon.
-
-Enterprise networking: Cloudflare One, our SASE platform, supports post-quantum key agreement on every on-ramp and off-ramp, including IPsec. We are in the process of adding support for post-quantum certificates in Cloudflare One.
-
-Infrastructure access: For administrative access to servers using post-quantum encryption, you can use Access for Infrastructure SSH. This product is also being upgraded to support post-quantum client certificates.
-
-How we’re accelerating
-
-The migration for TLS certificates is well underway with a PKI redesign with Merkle Tree Certificates (MTCs) — we ran and concluded a successful pilot with Chrome earlier this year.
-
-The next step is to have MTCs available to the whole Internet. To meet this goal, Cloudflare is accelerating our MTC project, and shifting our internal deadlines to be ready as early as possible, both from a technical and compliance standpoint. We plan to issue our first MTCs in early 2027, which, as all post-quantum upgrades, will be free. Traffic for hostnames proxied through Cloudflare will be protected with post-quantum certificates.
-
-Upgrading all our systems to post-quantum cryptography is an effort of massive size and scope. To ensure that our work is deep and thorough, we’re proceeding in an orderly fashion but with great urgency. As we’ve done in the past (e.g. when Cloudflare has had an outage) every team in the company will be part of the effort to ensure that all our systems are upgraded to post-quantum cryptography.
-
-Cloudflare is here for you
-
-Our commitment to post-quantum security remains the same as it has been since we began this journey in 2016: your traffic behind Cloudflare will be protected from evolving threats. Because we believe that everyone deserves to be protected with the safest cryptography, our implementation of post-quantum cryptography has always been provided at no additional cost. Post-quantum encryption is already widely deployed throughout our network, we’re actively deploying post-quantum authentication (certificates and tokens) across our platform, and we will launch our post-quantum certificate authority early next year.
-
-### [Cryptographic agility: part of your PQC migration](https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration)
-2026-12-03 · NCSC UK
-Evidence: first-party · single source · full text
-
-> Your organisation’s migration to PQC is a perfect opportunity to consider the long-term health and maintainability of cryptographic systems
-
-Your organisation’s migration to PQC is a perfect opportunity to consider the long-term health and maintainability of cryptographic systems.
-
-PQC migration planning should include building an understanding of the use of cryptography in your current estate, and planning how this will work now and in the future. In many cases this will be difficult because systems have changed organically over years, sometimes in haphazard ways.
-
-For most systems, PQC migration will involve at least two steps, one to introduce PQC algorithms and another to deprecate traditional public key algorithms. Future use cases may require or benefit from the use of new algorithms. At the same time, the use of AI is enabling more rapid identification of vulnerabilities in cryptographic deployments. These factors mean that the ability to update cryptography more efficiently in the future is increasingly important.
-
-The PQC migration process is a key opportunity to consider the long-term security and use of cryptographic systems, and to begin to bring our approach to maintenance of cryptography in line with that of other types of technology. For this reason, all organisations that use cryptography should consider cryptographic agility in their PQC planning, and endeavour to improve it wherever possible.
-
-So how should someone carrying out PQC migration for an organisation think about improving cryptographic agility?
-
-Much of this overlaps with thinking about your PQC migration more broadly. Your agility will be improved by understanding and tracking where in a system or environment different algorithms and protocols are in use, which will also be part of your discovery exercise.
-
-Consider using standardised protocols that allow the negotiation of cryptographic algorithms, and using cryptographic libraries (or products with cryptographic libraries) that can be updated to add and remove algorithms.
-
-When selecting or changing cloud providers, think about how easy it is to configure cryptographic options in protocols and products. All of these actions will help with your PQC migration, as well as improving your cryptographic agility overall.
-
-### [How we measure alignment](https://openai.com/index/how-we-measure-alignment)
-2026-12-03 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> One way to make comparisons across models easier is to evaluate them on a fixed set of production conversations (in accordance with our privacy policies)
-
-One way to make comparisons across models easier is to evaluate them on a fixed set of production conversations (in accordance with our privacy policies). This provides broader coverage of complex real-world tasks and can reduce the artificial cues that make evaluations recognizable to models. We previously shared how we take de-identified conversations and ask different models to continue from the same context. For agentic tasks, we use a separate language model to simulate tool responses based on a snapshot of the repository and recorded tool calls and responses. This lets us resample each agent’s trajectory from the same context, even when the agent makes tool calls that differ from those in the original session.
-
-### [NCC Group Number of Employees 2026 | Employee Count & Headcount Data](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhTUxNU2x0cEJiMFltN2UxMm53UHJtdFFEUjJORUczcmx1Z0hfMWJqWG93RzRpMDVLM0pHMEh0d0xKLU5LMFRfWmhic05kMnFEY240NUdKSHJfY1hOUlpGV1ZwSlREVlQ1?oc=5)
-2026-12-03 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
-### [Booz Allen Hamilton beats out five to win $9M NIH NIAID Risk Management Support Services task on NEAT](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc2puSExJMnpndHQ4N2xNaEZTcW1pbWhzeXJQd1JfYUtQaGVuQXdweHJQcFZYcWhZQUlnZGxuODdzQ0dzTlNjRjRnZDMtNlNKUWtXRFJNLVBQQ0U5eWFuRnk3bVRGZFJDUWIxbEM4NkVNZk00ZlNmTnRKbHlubEtQS3pQY1BtSnFEamJuM084ck5KSlREOE81Qm5qQ2ZuZVJjcnZDYXdfY2FXV2Rxb2dPRVJTMXBtV01LdHZ1SmpYeXJfTkE?oc=5)
-2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
-### [Trellix Number of Employees 2026 | Employee Count & Headcount Data](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iYjZTZE9XeVZYdlhBck1nWTF5dFhxRjh4VjZrNzRQNW9PNDBmRUNVX0tmc0NZdnRoRW9mTE12Y1U0Q0kwcDJ1VWxHd3JVUkpxR3hYc1NNWXNQeXBHM093Y0l5YnM5QQ?oc=5)
-2026-12-03 · Google News: Trellix · Trellix
-Evidence: aggregator · aggregator only · no text
-
-### [EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUmoxaV9iZzBPYjhXS3pKSEV5cm1ZSDdnRTJNXy05NXhzeDh1MTROcEtsbVM4MERwdkJJVm5SMzFtTHlZYTNDOTRoTUR2TDk3aEpDTWl0bzdFa3dNN01vNzdSZ0paN0psQ1c2OTVTVmRkOFBvVGlWRXNSXzZWTHFERWxyMUU1a2RfckYxU3dFZDB0ZDNHclJnMXdYYlE0MWpSZmZwRE15emxwekFIMFMyTEdISzdDNXBBaFozVE5TUU1vOTYzYzJOVWxmX2FoSkQ5OWZJVFo2VGlsVkxTX3RmZGFyNlVheG1vRnB5V1dMNWNJMWN4?oc=5)
-2026-12-03 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
-### [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury)
-2026-12-03 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> In Benamram’s example, a lawyer could ask how Pillsbury handled a particular provision in comparable past deals
-
-In Benamram’s example, a lawyer could ask how Pillsbury handled a particular provision in comparable past deals. AI would find matters matching the lawyer’s criteria from a much richer dataset than the firm might have had access to in the past, compare the relevant provisions, and surface the most common wording. That would give the lawyer strong prior examples to consider when deciding what fits a new matter.
-
-### [Agentic AI threats are here: What defenders can do now](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVV8wZ1hPSFEtakdnQnJRNm5NN0dIc1ZKNnpFU3lZdGp6VG1NSVVfVWExOWN3UkMtS3N3QUEwNkdkRWhBeEZxaUtjUGdlUWZRcW5NVTl5MHBaRG1oZWZrdXRhN0RaUXdaZ0pBZlVUM0hhRzZ3ME41T3hDRU0zazQxZWVWTFp4cjVzWGd0Yzc2MkFHMV9TcHh0MkxoLTRpVmhyTmVnd294SzBHb3lqNzNzbzdR?oc=5)
-2026-12-03 · Google News: PwC · Microsoft Security
-Evidence: aggregator · aggregator only · no text
-
-### [Cybersecurity’s weakest link: when the protector becomes the target](https://news.google.com/rss/articles/CBMixwFBVV95cUxPWUdRWjlEX1dtMlFOVHVtRG5rNURiQ3l3SFZhWjBFQXZZM3pQYUdISzRHVHlJMVE3YXVLNEZtYzE3angycTEyTU9jUy1Oc3Q3dmhXU2Z0Mm4yNUhDSmxXNS1qVEFlbG0xUWVLdnRLNlhYbjNDemZHZVBJRDBCWDNHMC1VZUdWQW41bDMxRjhnaC1fanhjUkl3eGx2X19FWjZOekZjc1NFTEZlTGtqRUtQTEtmODRxZWVVNDExSzNXQjJDcndPWEJz0gHOAUFVX3lxTE01T1BxQkpUQmR4VzlDeVZpT21oMnVrX0hMWm9WM0Yyb3JnZmtLeTh1U0otY2lTalkxMlZSNTNidWZTVlA5eTJSVUhnQzhwSkFDSXRhQ2dQd0pzS2RTeGNkcUZCMFljQ0g4d0hMQjVkV0ladi01WjZsWUtmamN4V25CcG1va2wyWk1LcUhERTFUSHhYY1UxeFp2UVFWWF81Y3pMTW04UGZabGEycVdwdVNVZHd2NFZWZnZlT243S1k3Sm1VYXdXR3U3c0EyN0tn?oc=5)
-2026-12-03 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [AI is raising the stakes for cybersecurity—and reshaping spending](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdGtPMWZMQXktVXpvVURXS25zTWt6WjJJbHZ1MEgxQU1salJaSzc1bTJuZF9wVDRDLUczS203RXlKOUxKc2tlU3dfZUpFeGRGZzRERjZmTHhZd1dBNGZKczhqWFRXUlJORXBJTXVSUEtNejBxUGFUM09WdWpRNG5aME56YVo3NS1HR1dpTWpuWWpzUVJrN2lReW53ekxrNXVNand2SzdubHN4dk01cGUtWWQ3ZmhiS2p5TWFMMEc2Z193TUE4MmNTdnJDVzZaWWE2bFBSeXYtUDFuNnBV?oc=5)
-2026-12-03 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
-### [Commercial real estate leaders risk costly repercussions from underestimating cyber threats](https://news.google.com/rss/articles/CBMivwFBVV95cUxNQnhsalNpeTRZdXJQVFBqWWNuYzVSb042aUVEdjV1RzZPbnRRZHl2UGpGNGRYelRzeTBjMkNkLUNQX25NNTdKVjVBRVRDYWJLdEVQSS13ZzlPSnE0YXdiY0xCbzRXa1V3TENRRFBQZTFZLUlmNXdNWkJPSXMtLU1KTW9fZXZsVEVvTEEybmhGLUViQ3ZEV3p5eWZwb3VQYl94bTk5SmpfSTJOSURRTEFJaVNUQnUzTnJjQ09OOXBMcw?oc=5)
-2026-12-03 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
 
 ### [Why fair financing matters for economic mobility](https://www.mckinsey.com/institute-for-economic-mobility/overview/why-fair-financing-matters-for-economic-mobility)
 n/d · McKinsey Insights · McKinsey

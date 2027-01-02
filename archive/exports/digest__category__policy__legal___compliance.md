@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2027-01-02 10:39 PHT
-60 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-02 21:28 PHT
+56 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (60)
+## Policy, Legal & Compliance (56)
 ### [ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
 2027-01-01 · The Hacker News
 Evidence: press · single source · full text
@@ -299,40 +299,6 @@ The people exercising these powers will soon, though, have very similar ones tur
 
 While Congress is supposed to act as a check on the executive branch, it hasn’t been as aggressive as it could be—largely a function of a supine Republican majority acting as if its constitutional role is to facilitate the exercise of presidential power. Members of Congress can and have sent letters asking companies and federal agencies to answer questions about DHS’s use of administrative subpoenas, but those requests don’t carry the force of law. Traditionally, executive agencies have nevertheless tried to be responsive, but lately some congresspeople have talked openly about how agencies have refused to cooperate with their requests.
 
-### [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
-2026-12-26 · The Hacker News
-Evidence: press · 2 sources · full text
-
-> "Victims transferred their cryptocurrency after receiving falsified proof of payment and were then asked to pay additional fees or provide personal information before funds...
-
-A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.
-
-The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance scams, online sextortion, investment fraud, money laundering associated with illegal online gambling, Business Email Compromise (BEC) fraud, and e-commerce fraud.
-
-Coordinated by INTERPOL, authorities blocked approximately 163,000 bank accounts and froze 50 virtual asset wallets. The seized assets include about $132 million in government-backed currency, $8 million in virtual assets, and $2 million in physical assets such as properties and cars.
-
-The fraud and money laundering cases have resulted in hundreds of victims and losses amounting to tens of millions of U.S. dollars. Among other highlights were -
-
-Freezing of about $.6 million in stablecoins by authorities in Palau in relation to suspected scam center activities.
-
-Recovery of $13 million by Cambodian authorities after a Singaporean company was targeted by a BEC scam.
-
-Arrest of three individuals in Nigeria for allegedly running a sophisticated romance and fake investment scam that targeted a victim in the Republic of Korea, causing them to lose over $10,000 worth of virtual assets. Five website domains hosted outside of Nigeria were also seized.
-
-Discovery of a cryptocurrency escrow scam targeting holders of devalued digital tokens.
-
-"The fraud method [...] involved criminals using social engineering techniques to identify victims and entice them to sell their holdings through fake escrow platforms under their control," INTERPOL said.
-
-"Victims transferred their cryptocurrency after receiving falsified proof of payment and were then asked to pay additional fees or provide personal information before funds could be released, leading to financial losses and data theft."
-
-The seventh iteration of Operation HAECHI involved 48 jurisdictions. It was funded by the Korean National Police Agency (KNPA), alongside support from private sector partners Meta and Singapore-based blockchain intelligence firm Uppsala Security. Meta has disabled more than 222,000 user accounts and 11,000 ad accounts for promoting violating content or providing infrastructure to scam networks.
-
-Operation HAECHI-V, which was announced in December 2024, led to the arrest of more than 5,500 suspects involved in financial crimes and the seizure of more than $400 million in virtual assets and government-backed currencies. In September 2025, INTERPOL revealed that over $342 million in government-backed currencies and $97 million in physical and virtual assets were recovered following HAECHI-VI.
-
-"This edition of Operation HAECHI underscores yet again the importance of coordinated police action in recovering the proceeds of fraud," Tomonobu Kaya, director of the INTERPOL Financial Crime and Anti-Corruption Centre, said.
-
-"INTERPOL's secure channels and tools enable authorities to quickly stop fraudulent transfers and follow criminal assets across borders. With the General Assembly's endorsement of the Silver Notice as a permanent capability, member countries now have another powerful means of tracing illicit funds."
-
 ### [Hong Kong audit regulator requires immediate reporting of significant cyber incidents](https://news.google.com/rss/articles/CBMigwFBVV95cUxOc09SUXR3RWIwS2pkS0VTZjlYcWdHdEwzMUhGMllWM0JkeXpmTmd2bDhBYlJDY3A3VFVSbjk4QlNrVW13VmxlUjA0M2pKcFVUaXRMQXp5RmtVbHdqRjNoWU0zaDlEUENESW1yckV1V0VaeHJ2STBZQTI0TEMwLTh6ZnJsUQ?oc=5)
 2026-12-25 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
@@ -507,10 +473,6 @@ Evidence: press · 3 sources · no text
 
 ### [SOC 2 Trust Services Criteria: 2027 updates](https://news.google.com/rss/articles/CBMilwFBVV95cUxOclpiQU1KNU5lSl9TTjlyTkplcEg4aDVmeVAtampLYnlENU5Ed3BFZm5SZUdWZ2ZWdk5WMll0cDB0eGhmVGtVbDVJSjd1eGdBRGktTnNKU3QzM0JSQm8xY3hTWmpkd0xqZ0JyT29BdVVUVThud0NlTUdLSFJGbjRzNXlieDM5Mm5tazRqQUg3NUR4SzhHdkRv?oc=5)
 2026-12-22 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
-### [Chief Ethics and Compliance Officer Survey 2026](https://news.google.com/rss/articles/CBMigAFBVV95cUxOeU8wWmNMcElybGV6M2FlNk0wWFQxclh6WTNYMmZtNS1HWXBLckxKOEN2SkFrTkRpWmxQekFVa3V6RFp6MlM5QTdHeDF4cGVJZzk4eG91WVlPV1JUZHR5NXhxa29uc3Rfa21kd0NUMFd6cnBwVXRXeGZ6OXhDdno2RA?oc=5)
-2026-12-22 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
 ### [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/)
@@ -714,7 +676,7 @@ Deploy endpoint detection and response (EDR) solutions on all devices that acces
 Establish and enforce protocols prohibiting the download and execution of code on company devices and personal devices (if permitted for company use) as part of external hiring processes
 
 ### [Deloitte faces class-action lawsuit over US payroll data breach](https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5)
-2026-12-18 · Google News: KPMG · Deloitte
+2026-12-18 · Google News: PwC · Deloitte
 Evidence: aggregator · aggregator only · no text
 
 ### [US Justice Department caught up in AI-powered NemesIIS hacking spree](https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290)
@@ -2075,6 +2037,10 @@ From now, existing European CNAs and Roots eligible to join the ENISA TL-Root hi
 
 The announcement was followed by the addition of new European CNAs, including password manager Passbolt.
 
+### [Global bank CEOs bullish on growth, but regulation tops threats: KPMG | NZ Adviser](https://news.google.com/rss/articles/CBMiswFBVV95cUxQcno2cjNoRUFYeml1cTc1UzV2elpKazQ5MVlVNkVzUnBUMGlEMXl1YkFCZTIxRVNOTTVHaUx6Y1BlUEIzYmhpQ2ZxMVVBQzhSSzRVeVY1YTJad1ExZnYyUXZ1dUJYSl8xUWRmT2ZYZnQtdW5FcUUwZXgtWC1MRlVxb2hsZ1hlMGxMUDNHSlBHTVlTX3FOU0NWMUtraHRNSy1PZEdwd21iRVZLQXFCNFpFS0JLYw?oc=5)
+2026-12-04 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
 ### [NSA Advises Inventorying Your Cryptography First: Here's How to Start Today](https://snyk.io/blog/nsa-post-quantum-cryptography-inventory-cbom/)
 2026-12-04 · Snyk Blog · SentinelOne
 Evidence: first-party · single source · full text
@@ -2274,60 +2240,4 @@ Vectra AI helps connect that question to the environment you operate. Begin with
 Start with the PQC Readiness dashboard to identify a priority service and build a migration view around it. Acting on the exposure you can observe today supports the work of protecting information that must remain confidential tomorrow.
 
 See our Product Briefing or Demo Video to see how Vectra AI approaches PQC readiness.
-
-### [NSA Calls for “Immediate” Transition to Post-Quantum Cryptography](https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/)
-2026-12-03 · Infosecurity Magazine
-Evidence: press · 10 sources · full text
-
-> However, it also claimed that threat actors are already performing harvest now decrypt later (HNDL) attacks, where encrypted information is scooped up now with a view to...
-
-The US National Security Agency (NSA) has called on the operators of the nation’s most sensitive information and communications systems to immediately begin their journey to quantum safety.
-
-The NSA’s cybersecurity advisory, published on December 2, is intended for owners, operators and vendors of “National Security Systems” which support sensitive military, government and intelligence functions.
-
-It warned that delaying these vital modernization efforts “exposes sensitive information, increases costs, and disrupts critical mission systems.”
-
-The NSA added that cryptographic algorithms in firmware signatures and hardware roots of trust are particularly challenging to update, meaning any new devices should feature “quantum-resistant protections” or else require costly hardware replacements.
-
-Read more on PQC: CISA Releases List of Post-Quantum Cryptography Product Categories
-
-The agency’s urgency is partly informed by continued breakthroughs in the development of cryptographically relevant quantum computers (CRQCs). These will bring forward “Q-day” – the moment when machines capable of unscrambling asymmetric encryption emerge.
-
-However, it also claimed that threat actors are already performing harvest now decrypt later (HNDL) attacks, where encrypted information is scooped up now with a view to decrypting it when CRQCs arrive.
-
-The NSA also cited advances made by frontier AI, like the Anthropic research which may lay the groundwork for the cracking of two NIST-backed post-quantum cryptography (PQC) algorithms.
-
-Also yesterday, Big Tech issued a brief statement penned by Anthropic, AWS, Cloudflare, Google, Microsoft, OpenAI and Oracle which backed a more anodyne notice about PQC authored by CISA, the NSA and the Office of the National Cyber Director.
-
-Next Steps for Organizations
-
-The NSA urged NSS owners and operators to prioritize implementation of Commercial National Security Algorithm Suite 2.0 (CNSA 2.0), identify “quantum-vulnerable” cryptographic dependencies and establish modernization plans.
-
-It provided the following checklist of immediate actions:
-
-Build an inventory of cryptographic dependencies, including public-key algorithms, digital signatures, and firmware validation mechanisms
-
-Prioritize quantum-resistant firmware signatures and hardware roots of trust
-
-Specify CNSA 2.0 requirements in new technology
-
-Develop transition plans for fielded equipment, including hardware replacements when necessary
-
-Ensure systems support cryptographic agility, which means sufficient processing power, memory, and the ability to absorb future algorithm updates
-
-Track and report quantum-vulnerable systems
-
-Nicholas DiCola, chief AI security and customers officer at Zero Networks, warned that the process would take time.
-
-"I don't think organizations will be able to run out and replace all cryptography tomorrow. That doesn't mean they can't enact a plan to get there in the near future,” he said. “I think the rumor that AI had cracked RSA 2048 spawned this and rather than wait for that to happen, the NSA is trying to help organizations think about getting ahead of the issue."
-
-The timeline for PQC migration from the National Cyber Security Centre (NCSC) urges large organizations to have a migration plan ready by 2028 and to complete migration by 2035.
-
-### [Booz Allen Soars 12% as SAIC Raises Guidance and NSA Urges Post-Quantum Encryption Push](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSGtQSzBJOHR5X3VZTnVGSDFPdGZqMHJmSk9nVklfeUNrZk1USWdPU1Q4WFZ6NmJMRUk0eU9MMUdGQkNDUlBpanJsRjZhcDRMbzBsTEJ3Y2JoRDlyRXYzVXpJTDRRMmZXVWRlQVdvTW11WEhlTl9obTBxa1dBRnMxRUt3UVNKYzJwZEZNUFZOV0FKZkQxOWpnYkhhWHo0VlBCSWZWdE1EelEzRE5pYU11TlRR?oc=5)
-2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
-### [Booz Allen Hamilton (NYSE:BAH) Jumps 12% as NSA Urges Swift Move to Post-Quantum Cryptography](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0c4TXhVbDBFNjBNT1Exd21PY0NIclVTcm9YZWNnSlR4TXdqR0tNU3NuZU52WEN1UllzX3V3eld2OGlLVURDQjZsbm1CUU5XN0REMkhycXM2b2wxRy12RExOSS0wMTd3Z18wT2w5ZjQzaGExYlcwaGVzUk9WQmNqYkVFV3dwSDl4NE9UYUVBNEh6TFZ3d3lGTDN3OUJuX04zZ2haak5WVWlvUXdGa0FpNGhHYm4taWUwdkJlbzVSU0tJM2s?oc=5)
-2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · 10 sources · no text
 

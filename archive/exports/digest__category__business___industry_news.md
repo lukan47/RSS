@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2027-01-02 10:39 PHT
-35 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2027-01-02 21:28 PHT
+33 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (35)
+## Business & Industry News (33)
 ### [Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data; Settlement Requires Security Improvements](https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/)
 2026-12-29 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -567,7 +567,7 @@ Evidence: aggregator · aggregator only · no text
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [Earnings call transcript: NCC Group posts FY 2026 turnaround as shares sink 18.8%](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYVhSWEVscFBLTzJPSXVSMjhzVFBIbm01M21lbTdtUHlNcVB5ZXFWQUVla1c2VGF4R1I3VjVINk9sOFlKWVlGcWo0Y2cySGxRR1RVWFc1Z2lnT2hGX01MSTVZOUU3aUE2TXR6SzFYWnlVUzNHSVN3Q1MtM1dvOVN2QWVqVGhteTU4TzVRWHVJZnd1NkFMWE9kVnY1SUFSanVhNDRaUWJjME5qOGY3UEZRYnRpQ21wWS1TZ18wbWl1d0V0dThfakE0Z2N2Yzh5R3R0Q3BtMVdn?oc=5)
+### [NCC Group PLC (NZB.SG) H2 FY2026 earnings call transcript](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTWpIOHFnNWxSVzE0MHo4NmdmQldFenZDb3k5VldGc3F4MEVHcW1QeTQzRFBkeDNCNzFyTVlQMDNUTHR2dWZsRW1EbnhxNkM5eGNIbnN2d25EWFVRWWl5d3pTZWZwMWVYb3lDQzZuYzhBRlRiUTkya3R3cGg2RFhiQ1lBSktwek5tOGlkWGZJLXVfdw?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
@@ -666,68 +666,4 @@ Without a doubt, “it’s not something that we can ignore,” said Gary Brickh
 “You should be thinking about this right now,” Brickhouse told CRN. “It’s a stark reminder to security professionals that this is going to happen. This is coming.”
 
 Read More HERE.
-
-### [CrowdStrike Named the Frost Radar™ Visionary Leader for Endpoint Security](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-frost-radartm-visionary-leader-endpoint)
-2026-12-03 · CrowdStrike IR News · CrowdStrike
-Evidence: first-party · 2 sources · excerpt only
-
-> 3, 2026-- CrowdStrike (NASDAQ: CRWD) today announced it has been named the Visionary Leader in the Frost
-
-CrowdStrike ranked highest in Growth and Innovation among all vendors, defining the new era of endpoint security: securing AI agents where they execute AUSTIN, Texas --(BUSINESS WIRE)--Dec. 3, 2026-- CrowdStrike (NASDAQ: CRWD) today announced it has been named the Visionary Leader in the Frost
-
-### [Proofpoint Named a Leader in the 2026 Gartner Magic Quadrant for Email Security](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security)
-2026-12-03 · Proofpoint Blog · Proofpoint
-Evidence: first-party · 10 sources · full text
-
-> “As malicious actors increasingly leverage agentic AI, attacks are getting better at emulating normal behavior, making them harder for behavioral detection models to identify
-
-Proofpoint recognized for its Ability to Execute and Completeness of Vision as email security evolves for the agentic AI era
-
-SUNNYVALE, Calif., December 3, 2026 – Proofpoint, Inc., a global leader in human and agent cybersecurity, today announced it has been named a Leader in the 2026 Gartner Magic Quadrant for Email Security. This marks the tenth time Proofpoint has been recognized as a Leader in Gartner Magic Quadrant research covering email security, including seven consecutive times through 2015 and each edition published since the report returned in 2024. Additionally, in the companion 2026 Gartner Critical Capabilities for Email Security report, Proofpoint received the highest or tied-for-highest score in all five use cases: Core Email Protection, Outbound Security, Integrated Email Security, AI-Era Threat Defense and Observability, and Communication and Collaboration Security.
-
-Gartner evaluated 19 vendors for its November 2026 report and recognized Proofpoint as a Leader for its Ability to Execute and Completeness of Vision, with Proofpoint highest in Execution.
-
-“We believe being named a Leader reflects both the strength of our email security today and where we are taking the market next,” said Tom Corn, executive vice president and general manager, Threat Protection Group at Proofpoint. “As malicious actors increasingly leverage agentic AI, attacks are getting better at emulating normal behavior, making them harder for behavioral detection models to identify. Email security has to evolve from simply identifying what looks like abnormal behavior to understanding the context and intent behind an interaction. That is what we are building at Proofpoint.”
-
-Email remains a primary entry point for cyberattacks, but the nature of those attacks is changing rapidly. Proofpoint has observed a 46% year-over-year increase in email threat volume, while campaigns such as business email compromise (BEC) have increased 27%. At the same time, attackers are increasingly exploiting trusted identities and legitimate services and using AI to make social engineering more convincing and scalable. These attacks often lack the malicious payloads and other obvious indicators that traditional defenses were built to detect.
-
-As threats become harder to distinguish from legitimate business interactions, organizations need email security that goes beyond analyzing content in isolation. Effective protection increasingly depends on understanding who is communicating, the context of the relationship, and the intent behind an interaction, while connecting signals across email, collaboration applications, and the browser.
-
-Proofpoint has continued to advance its threat protection platform to address this changing landscape. Key innovations over the past year include:
-
-Advancing email protection with intent-based defense: Proofpoint introduced its Agentic Collaboration Security system, bringing together the Proofpoint Knowledge Graph, Nexus Intent-Based Detection, and purpose-built security agents. Nexus analyzes business context, relationships, and threat intelligence to determine the intent behind an interaction, helping detect sophisticated threats that may otherwise appear legitimate.
-
-Unifying gateway and API-based email protection: Proofpoint brought together its Secure Email Gateway and Core Email Protection API within an integrated architecture, combining pre-delivery and post-delivery protection with shared threat intelligence, behavioral signals, and investigation workflows. Core Email Protection API is now integrated into Threat Protection Workbench, providing security teams with a unified view of inbound and internal threats and the broader attack chain.
-
-Extending continuous protection from email into the browser: Proofpoint introduced Advanced Browser Protection, connecting email threat intelligence with browser-native protection to help stop attacks that weaponize links after delivery, abuse authentication workflows, steal credentials, or otherwise move from the inbox into the browser.
-
-Using agents to reduce manual security operations: New agentic capabilities automate labor-intensive investigation and response tasks, including reconstructing attacks, identifying related messages, and determining blast radius. The Satori Abuse Mailbox Agent also automates the analysis of user-reported email, helping security teams respond consistently while reducing analyst workload.
-
-Deepening protection for Microsoft 365 environments: Proofpoint continues to expand its integration with Microsoft, including Core Email Protection API for Microsoft 365 and participation in Microsoft's Integrated Cloud Email Security ecosystem, giving organizations greater flexibility to strengthen native Microsoft protections with Proofpoint's threat intelligence and detection capabilities.
-
-Proofpoint analyzes trillions of emails, URLs, and attachments annually across more than 3.4 million customers, providing a global view of attacker infrastructure, techniques, and campaigns. This intelligence powers protection across email, collaboration, and browser environments, and helps organizations identify emerging attacks before they become widespread.
-
-For more information on Proofpoint’s Core Email Protection offering, please visit: https://www.proofpoint.com/us/products/threat-protection
-
-Read our blog at: https://www.proofpoint.com/us/blog/threat-protection/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security
-
-Gartner Disclaimer
-
-Gartner, Magic Quadrant for Email Security, Max Taggett, Franz Hinner, Deepak Mishra, 23 November 2026
-
-Gartner, Critical Capabilities for Email Security, Franz Hinner, Max Taggett, Deepak Mishra, 30 November 2026
-
-Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose.
-
-Gartner and Magic Quadrant are trademarks of Gartner, Inc., and/or its affiliates.
-
-The highest score is shared between two vendors for Core Email Protection Use Case.
-
-About Proofpoint, Inc.
-
-Proofpoint, Inc. is a global leader in human and agent cybersecurity, securing how people, data, and AI agents connect across email, cloud, and collaboration tools. Proofpoint is a trusted partner to over 80 of the Fortune 100, over 14,000 large enterprises, and millions of smaller organizations in stopping threats, preventing data loss, and building resilience across people and AI workflows. Proofpoint’s collaboration, data, and AI security platform helps organizations of all sizes protect their people, defend their data, and adopt AI securely and confidently. Learn more at www.proofpoint.com.
-
-Connect with Proofpoint on LinkedIn
-
-Proofpoint is a registered trademark or tradename of Proofpoint, Inc. in the U.S. and/or other countries. All other trademarks contained herein are the property of their respective owners.
 

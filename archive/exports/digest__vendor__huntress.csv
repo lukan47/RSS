@@ -1053,7 +1053,7 @@ Yes. A quarter of workers say they’d paste a client contract into a personal A
 How long does it take to detect a data breach?
 
 On average, organizations take 247 days to identify and contain a breach. Breaches that last more than 200 days cost about $1.3 million more to resolve, which is why round-the-clock monitoring matters.",first-party,1,full
-2e1cd43bdcd4,2e1cd43bdcd4,2026-12-28 00:00 UTC,Vulnerabilities & Patching,Huntress,Huntress Blog,Vulnerability Management; Endpoint Security; Identity Security Posture Management; Network Security,Article,"Public ""Halo2Shell"" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers",https://www.huntress.com/blog/halo2shell-halopsa,"On December 28 at 00:03 UTC, Halo announced they had found and patched the original vulnerability with a validated fix, though they were keeping clients offline as they...","Acknowledgements: Special thanks to Rich Mozeleski, Sharon Martin, Josh Springthorpe, Jamie Levy, and Susannah Matt for their contributions to this investigation and write-up.
+2e1cd43bdcd4,8d26cf072eab,2026-12-28 00:00 UTC,Vulnerabilities & Patching,Huntress,Huntress Blog,Vulnerability Management; Endpoint Security; Identity Security Posture Management; Network Security,Article,"Public ""Halo2Shell"" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers",https://www.huntress.com/blog/halo2shell-halopsa,"On December 28 at 00:03 UTC, Halo announced they had found and patched the original vulnerability with a validated fix, though they were keeping clients offline as they...","Acknowledgements: Special thanks to Rich Mozeleski, Sharon Martin, Josh Springthorpe, Jamie Levy, and Susannah Matt for their contributions to this investigation and write-up.
 
 Background
 
@@ -1207,7 +1207,7 @@ Reverse shell helper
 
 powershell.exe -WindowStyle Hidden -EncodedCommand running as SYSTEM
 
-Command run through the reverse shell",first-party,6,full
+Command run through the reverse shell",first-party,8,full
 38dc5f6d1a64,38dc5f6d1a64,2026-12-23 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Network Security,Article,When the Plan Becomes Real: An MSP's Incident Response Playbook,https://www.huntress.com/blog/an-msp-incident-response-playbook,"Attackers know that offices run lean around the holidays and long weekends, which makes this stretch of the year a smart moment to dust off your plan","Most MSPs have an incident response plan somewhere, in a binder or a shared folder. Far fewer have put it to work at 2 a.m., when an alert lands and a client's business hangs on the next few decisions.
 
 The gap between having a plan and running one is where most damage gets done. Attackers know that offices run lean around the holidays and long weekends, which makes this stretch of the year a smart moment to dust off your plan. The same logic applies whenever your team is out of the office.

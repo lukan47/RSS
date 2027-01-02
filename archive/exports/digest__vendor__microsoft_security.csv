@@ -1851,6 +1851,7 @@ The installation of applications that require justified Full Disk Access permiss
 
 As macOS 27.3 will retain all Full Disk Access and Device Control and Data Access configurations, this may be a good time to revisit any applied Privacy & Security permission choices that exist on your system.",first-party,1,full
 50b2dd0cf199,50b2dd0cf199,2026-12-16 14:46 UTC,"Policy, Legal & Compliance",Microsoft Security,Dark Reading,Compliance Management,Article,Privacy Is Hard. NIST Updates Framework to Make It Easier,https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help,,,press,1,none
+85e09e05d974,85e09e05d974,2026-12-16 08:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Google News: Deloitte,Data Security Posture Management,Article,PRIVACY ALERT: Deloitte LLP Under Investigation for Data Breach of Employee Records,https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYUFoVDhrQW1IOEltZTNyQ29HaWJ1TUQ4ZTBuaFlLRTU1WV9GQ0Y2LTBxM0F3U0taYnpaa01Tb3RCOWplYy1tTFhsZnVRTG9FMlNCOVVJSkFkbW1mWkdIeUxHYjFiaGJPcDJnRldDMW5RZGNxV3pKcVFySjlIUm1ZQmtlWHBzZU1s?oc=5,,,aggregator,0,none
 0196b99f5734,0196b99f5734,2026-12-15 17:46 UTC,"Policy, Legal & Compliance",Microsoft Security,Orca Security Blog,AI Security; Cloud Risk Management; Data Security Posture Management; Threat Intelligence,Article,What CISA’s Agentic Attack Alert Means for Cloud Defenders,https://orca.security/resources/blog/cisa-agentic-offensive-frameworks-cloud-defenders/,"Each critical attack path should come with a clear owner and a clear remediation, so the time from detection to closed risk is measured in hours, not sprints","On November 30, CISA confirmed what researchers have been tracking for months: AI attack tools are now part of real intrusions against US networks. The agency said it has “observed and responded to numerous incidents” involving agentic offensive frameworks, AI-driven tools that plan and run intrusions with little human help, across federal, state and critical infrastructure organizations. These attacks are no longer research demos or vendor predictions.
 
 The speed is what should worry cloud teams. Canada’s Cyber Centre and the FBI have both described ARTEX-driven attacks that went from picking a target to holding privileged access to cloud systems in less than three hours.
@@ -1974,7 +1975,7 @@ For years, cloud security teams have been told attackers are getting faster. CIS
 The defenders who win will be the ones who see their whole estate, understand which gaps form real attack paths, and close them before an agent finds them.
 
 Interested in learning more about the Orca Platform? Schedule a personalized 1:1 demo.",first-party,1,full
-92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Security,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
+92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Blog,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
 
 Our legal terms should reflect this new era and the way our customers increasingly use our services. So today we are publishing updates to our Enterprise Subscription Agreement (ESA), Self-Serve Subscription Agreement (SSA), and Privacy Policy to help us more clearly describe how we handle data, including to support our customers with solutions that react to threats in real time. For customers on our standard terms, the updates will take effect on January 15, 2027.
 
@@ -3187,53 +3188,3 @@ Command and Control
 Proxy: External Proxy (T1090.002)
 
 The attacker routed device-code authentication traffic through residential and callback proxy networks limiting each US and UK broadband exit IP to at most two victims.",first-party,1,full
-ba9ffe3754f1,ba9ffe3754f1,2026-12-03 13:00 UTC,General Security News,Microsoft Security,Delinea Blog,Identity Security Posture Management; Compliance Management,Article,Detect privileged misuse in Microsoft Sentinel faster,https://delinea.com/blog/what-your-soc-should-see-after-a-privileged-identity-signs-in,The Delinea Platform reduces the standing privilege attackers rely on by using just-in-time access and authorization at the moment of action so a stolen credential has less...,"What you will learn
-
-How valid sign-ins mask privileged misuse, which ready-made detections flag it, and how Sentinel lets your SOC investigate, respond and answer auditors without building a connector.
-
-Attackers are using AI to compromise identities and log in with valid credentials. A valid sign-in raises no flags, so the evidence is found in the privileged activity that follows.
-
-By bringing Delinea's privileged access telemetry into Microsoft Sentinel, security teams can correlate privileged activity with signals across their environment to detect potential threats, investigate with greater context and respond more effectively.
-
-Bring privileged access activity into the broader security picture
-
-Your analyst can see a sign-in. Organizations often need additional telemetry on privileged access to understand what occurred after sign-in. It doesn’t see the secrets it opened, the roles it changed or the session it ran. That is where an attack unfolds and where the security operations center (SOC) loses the most time.
-
-When the evidence lives outside Sentinel, every privileged alert becomes a disruption in the workflow. Your analysts leave the console, request logs from another team and wait. When the board or an auditor asks what happened and why it was allowed, someone spends a week rebuilding the story.
-
-AI agents have raised the stakes. They act through identities at machine speed, and each one adds activity your SOC needs to see.
-
-What changes when Microsoft Sentinel sees privileged activity
-
-1. Spot privileged misuse earlier. Ready-made detections flag patterns that signal trouble:
-
-secrets pulled in bulk
-
-accesses far more than the account's usual baseline
-
-a sensitive secret opened for the first time
-
-a burst of failed sign-ins against one account
-
-a privileged escalation
-
-a configuration change
-
-Your analysts don't need to learn an unfamiliar data source first. The rules already know what to look for.
-
-2. Investigate in one place. From any incident, an analyst can pivot straight to the activity behind it and see who touched which secrets, what changed, what ran off-hours and what has never been seen before. There’s no second console, and no queries to write. Pre-built workbooks and hunting do the work.
-
-3. Respond with context already gathered. When a bulk secrets access incident is raised, the playbook automatically adds context before an analyst even opens it. The team spends time deciding, not digging.
-
-4. Answer the board and auditors with a record. Privileged activity is searchable alongside the rest of your telemetry, so when the board, auditors or regulators ask what happened and why it was allowed, you have an answer.
-
-5. Put engineering time back on security. There is no connector to build and no pipeline to maintain. The solution installs from the content hub like any other Sentinel solution.
-
-Reduce the standing privilege attackers need
-
-If you are already running the Delinea Platform, you are recording this activity today. Turning on the Delinea Platform Sentinel Solution puts that record to work in the SOC, and it can simplify or eliminate the need for many custom pipelines and integrations built by your team.
-
-If you run Sentinel today, adding Delinea gives you two things at once. The Delinea Platform reduces the standing privilege attackers rely on by using just-in-time access and authorization at the moment of action so a stolen credential has less impact, and the remaining activity flows into Sentinel with detection already in place.
-
-The Delinea Platform Sentinel Solution is available now in the Microsoft Sentinel content hub and the Microsoft Marketplace. It’s also listed in the Microsoft Intelligent Security Association (MISA) Member Catalog. Setup guidance is in the Delinea documentation.",first-party,1,full
-1357769c9e18,1357769c9e18,2026-12-03 08:00 UTC,General Security News,Microsoft Security,Google News: PwC,AI Security,Article,Agentic AI threats are here: What defenders can do now,https://news.google.com/rss/articles/CBMisgFBVV95cUxOVV8wZ1hPSFEtakdnQnJRNm5NN0dIc1ZKNnpFU3lZdGp6VG1NSVVfVWExOWN3UkMtS3N3QUEwNkdkRWhBeEZxaUtjUGdlUWZRcW5NVTl5MHBaRG1oZWZrdXRhN0RaUXdaZ0pBZlVUM0hhRzZ3ME41T3hDRU0zazQxZWVWTFp4cjVzWGd0Yzc2MkFHMV9TcHh0MkxoLTRpVmhyTmVnd294SzBHb3lqNzNzbzdR?oc=5,,,aggregator,0,none

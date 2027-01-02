@@ -107,7 +107,7 @@ References
 
 PaperCut Security Advisory
 
-PaperCut December 10 Security Advisory",first-party,6,full
+PaperCut December 10 Security Advisory",first-party,8,full
 97595cbc86b2,cd4f9e6e7244,2026-12-30 18:32 UTC,Vulnerabilities & Patching,Arctic Wolf,Arctic Wolf Blog,Vulnerability Management; Threat Intelligence; Network Security,Article,Multiple Critical and High-Severity Vulnerabilities in Ubiquiti UniFi OS,https://arcticwolf.com/resources/blog/multiple-critical-and-high-severity-vulnerabilities-in-ubiquiti-unifi-os/,6 (Critical) File Name or Path Control / Information Disclosure A file name or path control vulnerability allows a threat actor with network access and low privileges to obtain...,"On December 30, 2026, Ubiquiti published a security advisory addressing ten vulnerabilities impacting UniFi OS. UniFi OS provides the core operating system and centralized management platform for Ubiquiti networking consoles, gateways, storage systems, and video recording appliances.
 
 A threat actor could exploit these vulnerabilities to bypass authentication, escalate privileges, expose sensitive data, modify external directory accounts, or alter system configurations. At the time of writing, no publicly available proof-of-concept (PoC) exploits have been identified for these vulnerabilities, and none are listed in CISA’s Known Exploited Vulnerabilities (KEV) catalog. Ubiquiti has not reported active exploitation of these vulnerabilities in the wild. However, given their severity and potential impact, Arctic Wolf strongly recommends that customers prioritize upgrading to the fixed versions.
